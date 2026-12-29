@@ -362,7 +362,7 @@ def main():
                     check_text_nfc_glyphs(f"{loc}.o[{oi}]", lbl, common_glyphs, errors)
 
                 try:
-                    o_rebuilt = rebuild_options(vopts, o_labels) if v_active else ""
+                    o_rebuilt = rebuild_options(vopts, o_labels) if v_active else vopts
                 except ValueError as e:
                     errors.append(f"{loc}: {e}")
                     continue
