@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "diktat_hooks_012",
+    "count": 64
+  },
+  "items": {
+    "sdtuMacarioPostCadenGreetingEnraged": {
+      "en": "After a brief wait, Macario appears before you.\n\n\"Oh captain, captain, captain. That didn't go very well, did it.\" He shakes his head. \"You didn't follow my advice, did you.\"\n\nHe holds very still now. \"You tried to get clever, didn't you. Do you see what happens when you try to be clever? All you had to do was follow instructions.\"\n\nThe muscles under his skin tighten, and he draws in breath to speak...",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuPostCaden1": {
+      "en": "\"It's all about building the pieces of a story - and with Caden so eager to believe stories, Hyder so eager to follow rules, why, it makes my work simple!\" He brings his hands together, satisfied.\n\n\"I tell you, captain, I would be bored silly if it weren't for the inventiveness of Luddic zealots and the Hegemony's meddling. Are you familiar with Orcus Rao? Oh, he's a character. A worthy opponent, I think. Indulge me a moment, I think you'll find the comparison with yourself amusing...\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuPostCadenInterruption": {
+      "en": "Some kind of alert chirps on Macario's side. He holds up a finger indicating that you should wait, and he turns aside with a killing look on his face.\n\nHe opens a secondary comms, \"This had better be very important,\" he says, almost sing-song.\n\nHis expression goes slack, processing what he's being told. Then his brow furrows. \"Acknowledged,\" he says, then turns back to you with a fragile smile.\n\n\"I must beg you for a quick favor, dear captain.\""
+    },
+    "sdtuPostCadenInterruptionOptsA": {
+      "opts": [
+        "Let him talk.",
+        "\"My favors don't come cheap.\"",
+        "\"Beg? Oh, please proceed.\""
+      ]
+    },
+    "sdtuPostCadenInterruptionOptsB": {
+      "opts": [
+        "\"Of course. I serve the Sindrian Diktat.\"",
+        "Let him talk.",
+        "\"My favors don't come cheap.\"",
+        "\"Beg? Oh, please proceed.\""
+      ]
+    },
+    "sdtuPostCadenIntBegPlease": {
+      "en": "The facade of a smile draws thinner, a delicate thing, like a razor's edge."
+    },
+    "sdtuPostCadenInt2sd": {
+      "en": "You see a flash of impatience cross his face."
+    },
+    "sdtuPostCadenInt2": {
+      "en": "Macario closes his eyes for a moment. \"A matter of great urgency and interest has arisen. I need you to make a fast intercept to this transponder location, coming in through the fringe jump-point. One of my, ah, agents who has been working in Tri-Tachyon space is being pursued. They have information of enormous value.\"\n\n\"Your reward upon securing the integrity of this information and, secondarily, this agent, would be commensurate with the value of said information.\" \n\nHe takes a breath. \"That value is immense.\"",
+      "opts": [
+        "Continue"
+      ],
+      "highlights": [
+        "fringe jump-point"
+      ]
+    },
+    "sdtuPostCadenEnd": {
+      "en": "\"Go now.\" He looks down, rubbing one hand with the other, genuine worry seeming to have infiltrated his expression.",
+      "opts": [
+        "\"What's so important about this information?\"",
+        "Cut the comm link"
+      ]
+    },
+    "sdtuPostCadenEndWhat": {
+      "en": "\"No time,\" he snarls, \"Go!\"\n\nThe comm link cuts from his end.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuPostCadenPreInterceptTryTalk": {
+      "en": "The comms go unanswered. The crest of the Sindrian Diktat internal security ministry slowly turns."
+    },
+    "sdtuDebrisOpen": {
+      "en": "Your sensors officer surveys the dead and cooling debris field; summary scans indicate no active vac-suits or intact ship compartments. Macario's agent is almost certainly dead.\n\nThe transponder, however, is still alive - barely.\n\nA salvage drone retrieves the upper portion of a burnt and blasted corpse. Your ops chief personally extracts the intact datacore, just a quick twist with a pair of pliers.\n\nIt awaits your inspection.",
+      "opts": [
+        "Inspect the core"
+      ]
+    },
+    "sdtuDebrisData0": {
+      "en": "Your technology officer makes quick work of cleaning up the core and setting up a short-range EM field interface.\n\nIt doesn't take long for a report: the contents of the filesystem held on the core are encrypted, of course, by Tri-Tachyon's best.\n\nThere is readable metadata, however.",
+      "opts": [
+        "View the metadata"
+      ]
+    },
+    "sdtuDebrisData1": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuDebrisData2": {
+      "en": "\"It's hard to say,\" your tech officer looks hesitant. \"I mean, Andrada. A list of names? I'd say family of some kind, but it doesn't match anything in the public demography file on Philip Andrada.\"\n\n\"But um, it comes down to the metadata. If you examine that, all of the encrypted archives were created over a period of about a month back in cycle 182. And then all them except ANDRADA-PERSEUS have been updated within the last week or so.\"",
+      "opts": [
+        "\"What happened to Perseus?\""
+      ]
+    },
+    "sdtuDebrisData3": {
+      "en": "\"Or what didn't happen,\" your tech officer glances up, and, nervous at being seen as impertinent, quickly continues. \n\n\"Perseus was last updated near the end of cycle 205. As if, well, as if a telemetry feed stopped. Or lost contact.\"",
+      "opts": [
+        "\"Or someone died.\""
+      ]
+    },
+    "sdtuDebrisData4": {
+      "en": "Your technology officer nods at the implication.\n\n\"I'll throw the standard breakers at the decrypt job, but it's theoretically impossible it'll crack before the end of the universe. If you want to read these files, we're going to need another way in.\"\n\nYou have backups of the files made.\n\nWhatever has Macario got his fingers into?",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "sdtuDebrisData4heg": {
+      "en": "Your technology officer nods at the implication.\n\n\"I'll throw the standard breakers at the decrypt job, but it's theoretically impossible it'll crack before the end of the universe. If you want to read these files, we're going to need another way in.\"\n\nYou have backups of the files made.\n\nWhatever has Macario got his fingers into?",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "sdtuMercGreeting": {
+      "en": "The comms open.\n\n\"Independent fleet,\" the merc says with bored professionalism. \"I have been contracted to undertake an operation which is still ongoing. You must leave this volume immediately.\""
+    },
+    "sdtuMercOptionsB": {
+      "opts": [
+        "\"You are in Sindrian Diktat space! I give the orders here.\""
+      ]
+    },
+    "sdtuMercOptionsC": {
+      "opts": [
+        "\"What are you doing?\""
+      ]
+    },
+    "sdtuMercOptionsD": {
+      "opts": [
+        "\"I was expecting to meet a ship or fleet here.\""
+      ]
+    },
+    "sdtuMercOptionsE": {
+      "opts": [
+        "\"Who are you working for?\""
+      ]
+    },
+    "sdtuMercOptionsF": {
+      "opts": [
+        "\"I must investigate that debris field.\""
+      ]
+    },
+    "sdtuMercOptionsG": {
+      "opts": [
+        "\"I'll just be going now.\""
+      ]
+    },
+    "sdtuMercOptionsH": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuMercSDCom1": {
+      "en": "The mercs eyebrows raise and $heOrShe takes a moment to refer to a secondary display as if to confirm your claim.\n\n\"I see,\" $heOrShe says. \"Very inconvenient. Nonetheless, I must insist.\""
+    },
+    "sdtuMercReact1whatDoing": {
+      "en": "$HeOrShe pauses for a moment, then carefully says \"I... request... that you stay clear of the nearby debris field until it has dispersed.\""
+    },
+    "sdtuMercReact1meetShip": {
+      "en": "\"Mm,\" $heOrShe looks just a touch uncomfortable.\n\n\"Then I would suggest that waiting around will not be a productive use of time.\""
+    },
+    "sdtuMercReact1whoWork": {
+      "en": "\"Ah,\" $heOrShe frowns. \"My mission parameters require that I not reveal the identity of my employer. Enormous penalty clause there.\""
+    },
+    "sdtuMercReact1onMyWay": {
+      "en": "\"Burn bright... and far,\" $heOrShe says.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuMercReact1debris": {
+      "en": "\"You must not,\" the merc says without blinking.\n\n\"I shall inform you now that I have been tasked with using deadly force to ensure that the debris remains untouched.\"",
+      "opts": [
+        "\"I'll be on my way, then.\"",
+        "\"Then use force to stop me.\""
+      ]
+    },
+    "sdtuMercReactWeaker": {
+      "en": "The merc closes $hisOrHer eyes with a sigh. \"You've put me in a difficult and, worse, potentially very expensive position, captain.\"\n\n\"Please don't mention this incident to anyone.\"\n\nThe comms cut. Your tactical officer informs you that the merc's fleet appears to be standing down.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuMercReactStronger": {
+      "en": "\"As you will,\" the merc says, then cuts the feed.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuMercHegReact1": {
+      "en": "$HeOrShe lifts a finger to $hisOrHer ear, and sits up as if $heOrShe has been told something important. \"Wait, you are $playerName. Commissioned auxiliary of the Hegemony?\"\n\n\"My apologies, captain. I have specific orders not to interfere with your activities, and,\" $heOrShe double-checks a datapad, \"It seems I am to, um, render assistance insofar as it does not compromise my mission.\"",
+      "opts": [
+        "\"What are you doing?\"",
+        "\"I was expecting to meet a ship or fleet here.\"",
+        "\"Who are you working for?\"",
+        "\"I'll be on my way, then.\""
+      ]
+    },
+    "sdtuMercHegReact1whatDoing": {
+      "en": "\"My apologies, but my orders are to not provide operational information to any outside party except insofar as is required to carry out the mission. Though, of course, your status confers something of a loophole...\"\n\n$HeOrShe thinks for a moment. \"I have attacked and destroyed a few ships that my employer wished destroyed. I am to ensure there are no survivors, and allow no rescue attempt.\""
+    },
+    "sdtuMercHegReact1meetShip": {
+      "en": "\"Mm,\" $heOrShe looks uncomfortable. \"If you were expecting to meet someone on the small fleet I just destroyed, that puts us in a somewhat awkward position.\"\n\n\"Business, you know. ...I hope you weren't close?\" The merc makes an awkward shrug."
+    },
+    "sdtuMercHegReact1whoWork": {
+      "en": "\"Ah,\" $heOrShe frowns. \"I am specifically required to not identify my employer. Mission parameters, you see.\"\n\nThe merc winks, \"But I'm sure a clever captain could infer important facts due to the disposition I've been ordered to show toward a Hegemony-commissioned captain.\"\n\n\"And I must say,\" $heOrShe stretches and lets out a sigh. \"The nightlife at Ragnar Complex is rather a disappointment.\""
+    },
+    "sdtuMercHegReact1onMyWay": {
+      "en": "The merc $post makes the vac-ops 'all safe' sign with $hisOrHer hand.\n\n\"Bright burns and profitable runs.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuMercGreetingGotDebris": {
+      "en": "The comms open with a soft chime.\n\n\"Independent $shipOrFleet,\" the merc says in a perfunctory monotone, \"I have been contracted to destroy any ship or fleet,\" $heOrShe pauses politely so you may understand that you are just such a ship or fleet, \"-which interferes with the debris field you just plundered. This communication is made not as a negotiation, but simply a matter of professional courtesy.\"\n\n$HeOrShe produces a perfectly bland customer-service smile then hits the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdtuMercGreetingGotDebrisHeg": {
+      "en": "The comms open with a soft chime.\n\n\"Independent $shipOrFleet,\" the merc says in a perfunctory monotone, \"I have been contracted to destroy any ship or fleet which interferes with the debris field you just salvaged. This communication is not a negotiation, but rather-\" \n\nThe merc pauses, lifting a finger to $hisOrHer ear as if being told something on a private channel.\n\n\"You are $playerName,\" $heOrShe says, looking at you anew. \"Commissioned auxiliary of the Hegemony.\"",
+      "opts": [
+        "\"I am.\"",
+        "\"May I assume that this fact changes your disposition?\""
+      ]
+    },
+    "sdtuMercGreetingGotDebrisHeg2a": {
+      "en": "\"You may,\" $heOrShe admits, almost embarrassed."
+    },
+    "sdtuMercGreetingGotDebrisHeg2": {
+      "en": "\"My apologies, captain. I have specific orders not to interfere with your activities, and,\" $heOrShe double-checks a datapad, \"It seems I am to, um, render assistance insofar as it does not compromise my mission.\"\n\n\"You've put me in an awkward spot,\" the merc rubs $hisOrHer brow.  \"But I suppose I must simply let you go. Bright burns?\"",
+      "opts": [
+        "\"Burn bright.\""
+      ]
+    },
+    "sdtuMercGreetingGotDebrisHeg2b": {
+      "en": "\"My apologies, captain. I have specific orders not to interfere with your activities, and,\" $heOrShe double-checks a datapad, \"It seems I am to, um, render assistance insofar as it does not compromise my mission.\"\n\n\"Ah, there was one more thing,\" the merc rubs $hisOrHer brow. \"Oh yes. You should visit the Ragnar Complex, in the Valhalla system. Great opportunities for someone like... you.\" $HeOrShe pauses, eyes fixed and unblinking to ensure that you got the message.\n\nThat accomplished, $heOrShe transitions to a thin smile, as if this business was concluded to everyone's satisfaction. \"Bright burns,\" $heOrShe says.",
+      "opts": [
+        "\"Explain your meaning- why Ragnar Complex?\"",
+        "\"Burn bright.\""
+      ]
+    },
+    "sdtuMercSeeRao": {
+      "en": "As you begin to speak, the link has already been terminated."
+    },
+    "sdtuMacarioNewsEnd": {
+      "en": "He wastes no time with greetings or posturing.\n\n\"I would not be so naive to ask you to delete your copy of this data,\" Macario says with inhuman calm. \"I'm sure your people are quite capable of creating a thorough charade of compliance.\"",
+      "opts": [
+        "\"What happened to Perseus?\"",
+        "\"Who are these seven Andradas?\"",
+        "\"Are these the heirs of Andrada? Only six left.\"",
+        "\"I appreciate you not wasting my time. So was Perseus your doing?\"",
+        "\"My silence is very much for sale.\""
+      ]
+    },
+    "sdtuNewsEndWhat": {
+      "en": "Macario stares unblinking. \"Have I so underestimated you?\""
+    },
+    "sdtuNewsEndWho": {
+      "en": "\"Andrada, of course.\" Macario simply raises an eyebrow, \"I thought that was obvious.\""
+    },
+    "sdtuNewsEndHeirs": {
+      "en": "\"On so few the future hangs, captain,\" Macario says hollowly, unblinking."
+    },
+    "sdtuNewsEndOnlySix": {
+      "en": "\"Tragic,\" Macario says automatically. \"Isn't it.\""
+    },
+    "sdtuNewsEndYourDoing": {
+      "en": "\"You wound me with the accusation, captain,\" Macario says with a hint of cold amusement."
+    },
+    "sdtuNewsEndSale": {
+      "en": "\"Naturally,\" Macario says, taking a moment to tap at a datapad."
+    },
+    "sdtuNewsEndOptions": {
+      "en": "\"There will come a time soon when decisions must be made, dear captain,\" he takes a moment to tap at a datapad.\n\n\"I trust you have gained some appreciation for my... generous leadership style.\"",
+      "opts": [
+        "\"What are you loyal to, Macario?\"",
+        "\"You mentioned 'advanced spacecraft hull' in a previous conversation...\""
+      ]
+    },
+    "sdtuNewsEndOptionsSD": {
+      "en": "\"There will come a time soon when decisions must be made, dear captain,\" he takes a moment to tap at a datapad.\n\n\"I trust you have gained some appreciation for my... generous leadership style.\"",
+      "opts": [
+        "\"I serve the Sindrian Diktat. Glory to the Supreme Executor!\"",
+        "\"What are you loyal to, Macario?\"",
+        "\"You mentioned 'advanced spacecraft hull' in a previous conversation...\""
+      ]
+    },
+    "sdtuNewsEndHullEagle": {
+      "en": "\"Did I?\" He chuckles. \"Mercenary to the end eh? I'll have arrangements made.\"\n\n\"I am so pleased that you value what I can provide. This will be important, and soon.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuNewsEndHull": {
+      "en": "\"Did I?\" He chuckles. \"Mercenary to the end eh? I'll have arrangements made.\"\n\n\"I am so pleased that you value what I can provide. This will be important, and soon.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuNewsEndLoyal": {
+      "en": "\"Power, of course. I'm just like you.\"\n\n He slowly rubs his hands together, watching.\n\n\"Don't bother denying it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuNewsEndGlory": {
+      "en": "\"Yes, glory to all of that. Of course,\" he says quickly.\n\n\"You are simply... the perfect specimen to serve the Supreme Executor.\"\n\nA mix of expressions crosses his face as he continues to examine you, like something he found but did not expect. Then, like a phase-shift, he is suddenly calm.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuReturnNewsEnd": {
+      "en": "His eyes open wide, \"Don't you see it, captain? I have no need to emblazon my face upon history. Merely... \" he grows quiet, \"Mm, to direct it. Correct it. Trim the loose ends which hold us back, tie us down.\"\n\n\"That is all captain,\" he says, re-asserting a mask of calm. \"For now. I'm sure we shall speak again soon.\"\n\nThe comms cut to the crest of the Sindrian Diktat internal security ministry.",
+      "opts": [
+        "Close the comm-link"
+      ]
+    },
+    "sdRaiderComms": {
+      "en": "The comms flicker to display the Sindrian Diktat $Post. $HeOrShe greets you with a sneer.\n\n\"We shall not allow itinerant space trash to continue meddling in the affairs of the Sindrian Diktat. Your like has no place in the great Andradan future of the Persean Sector! Prepare to be destroyed!\"",
+      "opts": [
+        "\"What is the meaning of this? I am commissioned by the Sindrian Diktat!\"",
+        "\"How am I possibly meddling with the Sindrian Diktat?\"",
+        "Cut the comm link"
+      ]
+    },
+    "sdRaiderCommsAskHow": {
+      "en": "Your question short-circuits $hisOrHer building tirade. $HeOrShe sputters, then recovers.\n\n\"The fuel, you fool! You are using indirect coward's tactics in a feeble attempt to undermine the beating heart of the Sindrian war-machine by undercutting the fuel market. Don't think we can't see your every move.\"\n\n\"Now.\" $HeOrShe stands stiffly, \"By the authority of the Supreme Executor, I will bomb your pitiable fuel production operation and I will bomb the population of vagabonds, criminals, and degenerates you've gathered to run it; I will leave only ash. Glory to the Sindrian Diktat!\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdRaiderCommsAskCommission": {
+      "en": "$HeOrShe looks conflicted, and leans in. \"Perhaps you are not without hope, captain. This demonstration of Diktat power is made because you have dared - however ignorantly, however inadvertently - to interfere with Sindrian exports. Fuel is the heart of Sindria's economy, and your attempts to compete in fuel production are a threat, a hostile act, however feeble.\" $HeOrShe pauses to let you consider the depths of your betrayal. \"Now you see, captain.\"\n\n$HeOrShe shakes $hisOrHer head, almost regretful. Then speaks loudly, \"I have my orders. And I have the clarity of vision to see my orders carried out to their end, no matter what the cost! If I die, the Sindrian Diktat will live on! Glory to the Supreme Executor!\"\n\nThe $post is standing and saluting the abstract gaze of Philip Andrada, putting on quite a show for $hisOrHer bridge officers.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExComms": {
+      "en": "After a crackle of static the comms come to shuddering stability. The Sindrian Diktat $post looks upon you imperiously. \n\n\"Hailing independent fleet! We are-\" $HeOrShe is interrupted by a subordinate officer leaning into view and whispering something.\n\n$HeOrShe puts on a knowing look, simmering with hostility. \"Of course, Captain $PlayerName. We know full well of you and your methods.\"",
+      "opts": [
+        "\"My methods?\"",
+        "\"Perhaps you shouldn't let others' opinions color our first meeting.\"",
+        "\"Good, that saves me from having to introduce myself.\"",
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExCommsA": {
+      "en": "\"Yes, your methods,\" $heOrShe says. \"The natural respite of the degenerate spacer: underhanded deception; poisoning; lies.\""
+    }
+  }
+}

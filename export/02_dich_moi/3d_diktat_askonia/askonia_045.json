@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_045",
+    "count": 68
+  },
+  "items": {
+    "SDSECadenGreetProHectorTalkAlt2": {
+      "en": "Guard High Deputy Executor Caden appears before you.\n\n\"Ah, Captain $playerName. Glory to the Sindrian Diktat!\" he booms enthusiastically. \"It stirs the heart to see a 'loyal' follower of the Supreme Executor's vision.\"\n\nHe smirks at his own cleverness.\n\n\"Terrible what Macario's saying you've done. I do suggest you avoid meeting any of our other fleets; there's a kill-on-sight order, you know. It was Macario's idea and he has no authority over me, so I've chosen to treat you with... patience.\""
+    },
+    "SDSECadenRelayHint": {
+      "en": "Macario's informants could be listening. It may be best to begin this conversation through a private channel via the Sindria Relay.",
+      "highlights": [
+        "Sindria Relay"
+      ]
+    },
+    "SDSECadenTalkOption": {
+      "opts": [
+        "\"Wait! I must speak to you about Dolos Macario.\""
+      ]
+    },
+    "SDSECadenTalkOptionProMac": {
+      "opts": [
+        "\"Wait! I must speak to you about Dolos Macario.\""
+      ]
+    },
+    "SDSECadenGreetPostRelay": {
+      "en": "Guard High Deputy Executor Caden appears before you.\n\n\"Captain $playerName. Glory to the Sindrian Diktat!\" he booms enthusiastically. \"Dolos tells me such things, such terrible things about what he claims you've done.\""
+    },
+    "SDSECadenPostRelayIntro": {
+      "en": "Caden laughs, as if acting out a part.\n\n\"I never trusted him. Too bony,\"  he muses. \"Spends his time in a perverse little room watching holo-feeds.\"\n\n\"So what do you have to say for yourself, spacer?\""
+    },
+    "SDSECadenPostRelayIntroNoCatch": {
+      "en": "Caden laughs cruelly.\n\n\"Ever word you speak is a degenerate spacer lie. I will have ears for such dross only when you plead for mercy - then I will order your execution to proceed!\"\n\nHe's pleased with this retort, and with a dramatic gesture orders his comms officer to cut the link.",
+      "opts": [
+        "Close comms"
+      ]
+    },
+    "SDSECadenPostRelay1OptsA": {
+      "opts": [
+        "\"I pledged myself to the Sindrian Diktat - and Macario has called me traitor.\""
+      ]
+    },
+    "SDSECadenPostRelay1OptsB": {
+      "opts": [
+        "\"I pledged myself to the Sindrian Diktat. I serve the blood of Andrada...\""
+      ]
+    },
+    "SDSECadenPostRelay1OptsC": {
+      "opts": [
+        "\"I said I would give you support in the coming crisis. So here I stand.\""
+      ]
+    },
+    "SDSECadenPostRelay1OptsD": {
+      "opts": [
+        "\"I bear good news- material support from a top Tri-Tachyon executive.\""
+      ]
+    },
+    "SDSECadenPostRelay1OptsProMac": {
+      "opts": [
+        "\"I pledged myself to the Sindrian Diktat - and Macario has called me traitor... as a ruse.\""
+      ]
+    },
+    "SDSECadenPostRelay1OptsProHecFallback": {
+      "opts": [
+        "\"I am here to prove my loyalty to the Sindrian Diktat no matter Macario's lies!\""
+      ]
+    },
+    "SDSEcadenPostRelayMac": {
+      "en": "Caden shrugs.\n\n\"Dolos is fickle, isn't he. Always over-complicating what ought to be simple. Waste of time, waste of resources. But he can be useful, so I indulge his whimsy from time to time.\"\n\nHe turns from his pacing and looks at you through the link.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayMacProMac": {
+      "en": "Caden shrugs.\n\n\"Dolos is fickle. And endlessly over-complicating what ought to be simple. Wasted effort, wasted resources. But he can be useful, so I indulge his whimsy from time to time.\"\n\nHe turns from his pacing and looks at you through the link.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayBlood": {
+      "en": "\"Yes, yes,\" he waves a hand impatiently. \"Of course you did and do. An admirable declaration... for a spacer.\""
+    },
+    "SDSEcadenPostRelaySupport": {
+      "en": "\"Of course. This loyalty is unexpected, but admirable... from a spacer.\" Caden looks pleased with himself, puffing up his chest, setting medals jangling."
+    },
+    "SDSEcadenPostRelayArroyo": {
+      "en": "\"Tri-Tachyon?\" He scoffs. \"Fools! Decadent fools, cowards who invent robots to play war. What do robots know of glory?\"\n\nHe looks far and away, becoming somehow unsatisfied with this line of thought.\n\nCaden turns back to you.\n\n\"This is an unexpected loyalty, but admirable... for a spacer. War is not won on an empty stomach eh?\" He pats his stomach, setting medals jangling.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelay1": {
+      "en": "\"It is well known that your people tend toward cowardice, forever smuggling drugs and acting as rather poor, self-serving mercenaries who overwhelm worthier opponents through surprise and number.\"\n\n\"Macario has seen fit to unburden himself of you. Now your loyalty is tested. What of it?\""
+    },
+    "SDSEcadenPostRelay1ruse": {
+      "en": "\"It is well known that your people tend toward cowardice, forever smuggling drugs and acting as rather poor, self-serving mercenaries who overwhelm worthier opponents through surprise and number.\"\n\n\"Macario used you. Now your loyalty, so far as you are capable of loyalty, is tested. What of it?\""
+    },
+    "SDSEcadenPostRelay1optProMac": {
+      "opts": [
+        "\"We need to work together. All of us, for Hector. For the Sindrian Diktat!\""
+      ]
+    },
+    "SDSEcadenPostRelay1optD": {
+      "opts": [
+        "\"Hector needs you. I, too, swore to uphold the blood of Andrada...\""
+      ]
+    },
+    "SDSEcadenPostRelay1optA": {
+      "opts": [
+        "\"We must preserve Philip Andrada's glorious vision! It is what he'd want.\""
+      ]
+    },
+    "SDSEcadenPostRelay1optC": {
+      "opts": [
+        "\"Macario betrayed us both. Were not you to be Supreme Executor?\""
+      ]
+    },
+    "SDSEcadenPostRelay1optB": {
+      "opts": [
+        "\"Macario will destroy the Sindrian Diktat if he isn't stopped!\""
+      ]
+    },
+    "SDSEcadenPostRelay2a": {
+      "en": "\"You speak far too familiarly of the Supreme Executor's mind, spacer,\" Caden says, expression is pitiless.\n\n\"None knew him as did I. Certainly some clone, some child brainwashed by Dolos knows nothing, nothing at all.\""
+    },
+    "SDSEcadenPostRelay2b": {
+      "en": "He gives you a cold look at that. But it is not dismissive.\n\n\"I was to be Supreme Executor,\" he growls. \"Not some clone, some child brainwashed by Dolos.\""
+    },
+    "SDSEcadenPostRelay2c": {
+      "en": "\"Speak not of that!\" he shouts, spittle flying. \"You have no right! I was to be Supreme Executor! Not some clone, some child brainwashed by Dolos!\""
+    },
+    "SDSEcadenPostRelay2d": {
+      "en": "He scoffs, expression more cruel than pitying.\n\n\"A spacer's oath. What's that worth? More than the blood of a clone?\""
+    },
+    "SDSEcadenPostRelay2": {
+      "en": "\"And why should I listen to you, spacer? I never lost faith in the glory of Philip's transcendent philosophy. Never. It is others who failed. All around me, they fall. Their will is weak. Cowards. Traitors!\"\n\nHe paces, like a cloned animal of Old Earth caged too long.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelay2StatusA": {
+      "en": "Caden wipes his brow, giving you a skeptical look. He looks suddenly tired. You notice the sweat-stains on his uniform."
+    },
+    "SDSEcadenPostRelay2StatusB": {
+      "en": "Caden sticks his jaw out, striking a defiant pose against all who question Andradaism."
+    },
+    "SDSEcadenPostRelay2StatusC": {
+      "en": "Caden sticks his chest out, medals flashing. His pride in his position is obvious. He looks eager to act."
+    },
+    "SDSEcadenPostRelay2StatusD": {
+      "en": "Caden looks red and fervid, eyes gleaming with fire for Andradaism. He can't stop pacing."
+    },
+    "SDSEcadenPostRelay2StatusFailed": {
+      "en": "His eyes dart around, his hand brushing his uniform pocket, then dropping to his side. You get the distinct impression that Caden is not in a receptive mood."
+    },
+    "SDSEcadenPostRelay2OptsA": {
+      "opts": [
+        "\"We must unite under Hector Andrada's leadership!\" (explain)"
+      ]
+    },
+    "SDSEcadenPostRelay2OptsB": {
+      "opts": [
+        "\"You should work with, rather than against, Oxana Hyder.\" (explain)"
+      ]
+    },
+    "SDSEcadenPostRelay2OptsC": {
+      "opts": [
+        "\"Dolos Macario is your real enemy. Not Hyder, nor Hector.\" (explain)"
+      ]
+    },
+    "SDSEcadenPostRelay2OptsOut": {
+      "opts": [
+        "\"I see that you are... very busy.\" (leave)"
+      ]
+    },
+    "SDSEcadenPostRelay2OptsDEV": {
+      "opts": [
+        "<dev> add 3 cadenPoints and print total"
+      ]
+    },
+    "SDSEcadenPostRelay2OptsDEVsel2": {
+      "en": "DEV added 3 points, total is $cadenPoints"
+    },
+    "SDSEcadenPostRelayProHector1": {
+      "en": "You explain that the blood of Andrada will prevail over Macario's trickery and deception. Hector is a young man and he needs the experience of an old warrior, an example to lead him; indeed, a hero of the Sindrian Diktat. \n\nHe needs Horacio Caden. The Sindrian Diktat needs Horacio Caden. Indeed, Askonia - no, the Persean Sector needs Caden. It is not a place of fame and glory he might have imagined, but with Hector's father cut down... who but Horacio Caden to take Philip's place?\n\nIt is what Philip would have wanted.\n\nCaden sulks, but you can swear he nods as you describe his heroism and wisdom.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayProHector1fail": {
+      "en": "You begin to explain that the blood of Andrada will prevail over Macario's trickery and deception. Hector is a young man and he needs the experience of an old warrior, an example to lead him; indeed, a hero of the- \n\nCaden sulks, then, frustrated, interrupts with a shout.\n\n\"Enough! I won't be pandered to by a degenerate spacer. Loyal you may claim to be, but I shall not tolerate presumption! Not from spacer trash.\"\n\nHe takes a few seconds to catch his breath, glaring.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayProHyder1": {
+      "en": "You explain that you see Hyder and Caden both as fighters - though she more tentative, obsessed with rules and order of logistics without truly understanding the glory of battle as described by Andrada's transcendent philosophy.\n\nBut that's why Hyder needs Horacio Caden: to serve as heroic example. This entire ploy by Macario to divide the fleets only weakens the Sindrian Diktat while enemies around a pretender.\n\nCaden should make an ally of Hyder - subservient, of course - to use his skill, experience, and knowledge of Andrada's transcendent philosophy to overcome Hyder's innate failings.\n\nThe Diktat must come first and all must serve its cause.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayProHyder2": {
+      "en": "\"Even spacers like yourself,\" he says, claiming the line of reasoning for himself.\n\n\"It must be obvious if even you can see it,\" he concludes proudly."
+    },
+    "SDSEcadenPostRelayProHyder1fail": {
+      "en": "You begin to explain that you see Hyder and Caden both as fighters - though she more tentative, obsessed with rules and order of logistics without truly understanding the glory of battle as described by Andrada's transcendent philosophy.\n\nBut that's why Hyder needs Horacio Caden: to serve as heroic example. This entire ploy by Macario to divide the fleets only-\n\n\"Cease your talk!\" Caden interrupts with a shout.\n\n\"You speak defeatism! A capital offense if so I deem it. And you dare compare Hyder with myself? She's fit only to run a commissary. By Andrada's immortal glory, you're testing my patience, spacer.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayAntiMac1": {
+      "en": "You ask, does Dolos Macario embody the transcendent philosophy of Philip Andrada?\n\nHe is deceptive, physically cowardly, and avoids the glory of battle and contest of will, favoring trickery instead.\n\nWorse, he appears to believe he is better than the great work laid out by Philip Andrada! By seeking to manipulate, mold, and corrupt both the polity and heir of Andradaism reified, he mocks and sullies their perfection.\n\nMacario is the rot in the heart of the Sindrian Diktat that must be purged. And everyone, everyone, from Gilead to Kazeron to Chicomoztoc, can see that it is Horacio Caden who holds the knife.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayAntiMac2": {
+      "en": "Caden looks off and away at a particular angle, a practiced pose to emphasize what's left of his jawline. \n\n\"And I suppose it must fall to me, as usual, the last one who has the will and the power to save the Sindrian Diktat.\"\n\nHe takes a deep breath, then releases it.\n\n\"So must it be.\""
+    },
+    "SDSEcadenPostRelayAntiMac1fail": {
+      "en": "You ask, does Macario embody the transcendent philosophy of Philip Andrada? He is deceptive, physically cowardly, and avoids the glory of battle and contest of will, instead favoring trickery and lies.\n\nWorse, he appears to believe he is better than-\n\nCaden interrupts you with a snort.\n\n\"Why would you attempt to lecture, of all people, ME about the Transcendent Philosophy? You are vermin before the master.\"\n\nHe gestures dismissively. \"Cease before I order the oxygen torn from your lungs.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEcadenPostRelayOut1": {
+      "en": "\"Yes.\" He looks up, eyes bloodshot.\n\n\"Yes, there is much to be done. Glory to the Sindrian Diktat.\"",
+      "opts": [
+        "\"Glory to the Sindrian Diktat!\""
+      ]
+    },
+    "SDSEcadenPostRelayOut2": {
+      "en": "\"To the death,\" he mutters, hair lank.\n\nThe comms cut.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEachillesDeclaresStart0": {
+      "en": "\"$PlayerSirOrMadam.\" It's your comms officer.",
+      "opts": [
+        "\"What is it?\""
+      ]
+    },
+    "SDSEachillesDeclares2": {
+      "en": "\"I think you're going to want to see this,\" they say. \"Another signal flagged high interest by the content sweep.\"\n\nA pause, a concerned look.\n\n\"Sindrian Diktat priority override codes, but... loc-tag says it's from the Zagan system?\""
+    },
+    "SDSEachillesDeclares2optsA": {
+      "opts": [
+        "\"Put it through.\""
+      ]
+    },
+    "SDSEachillesDeclares2optsDEV": {
+      "opts": [
+        "DEV leave without doing declaration"
+      ]
+    },
+    "SDSEachillesDeclaresStart": {
+      "en": "\"-was a visionary.\"\n\nAchilles Andrada stares out at you, his gaze appears directed at an elevated point behind you.\n\n\"But in time, surrounded by corrupt and immoral advisors, my father's vision grew dim - and the Sindrian Diktat fell under those who conspired to deceive my aging father. They hid news of his death while plotting a treasonous coup.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclare0": {
+      "en": "\"You may know my brother, Hector,\" a pause for some laughs, some jeers.\n\nAchilles is hard-faced, raising a hand for silence. A dignified rebuke after the set-up for mockery.\n\n\"He is a victim.\" His hand movement quells all objection. \"A puppet controlled by Dolos Macario, my father's disloyal spymaster. You know HIM as the 'Spider of Sindria', and many are the rumors of his degenerate crimes - of torture, kidnapping, and above all treason. Treason against the final will of my father, the Supreme Executor!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclare1": {
+      "en": "Achilles looks down for a moment, apparently concerned, projecting vulnerability - for a moment.\n\n\"Help me free my brother from that beast,\" he says quietly.\n\nThen he looks up, eyes piercing through the holo. Voice growing stronger, deeper.\n\n\"Help me free Askonia.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclare2": {
+      "en": "\"I am the heir to Andrada!\"\n\nAchilles uses the voice of command.\n\n\"I will be your Supreme Executor! I ask not for a blind pledge with a gun at your back; only that my loyal citizens of the Sindrian Diktat remember - remember the hope and vision of Philip Andrada when he gave up his life to bring order to chaos. I make that same pledge to you.\"\n\n\"I give my life to bring order from chaos. For you, for Askonia, for the Sindrian Diktat!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclare3": {
+      "en": "The view pulls back - a warship hangar, lines of fighters and munitions ready to load. A crowd of officers and crew, marines and technicians, cheer.\n\nAn unfamiliar banner unfurls behind Achilles - he stands alone before it.\n\nGens Kato's PR was skillfully restrained, crafting the image of a man who looks ready to fight, surrounded by the weapons of war and the warriors who will die using them.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclaresEnd": {
+      "en": "It has begun. A war between clone-brothers over the Sindrian Diktat, over who will become the",
+      "opts": [
+        "Close the feed"
+      ]
+    },
+    "SDSEandradaDeathAchillesAttend1": {
+      "en": "Some hours later, you (and your bodyguards) step off your shuttle wearing your finest uniforms.\n\nAn attendant in Gens Kato livery meets you, reading instructions off a datapad.\n\n\"Um, $titlePL $PlayerName? $PlayerSirOrMadam. Yes, you and your, uh, party; if you could please come with me?\"",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "SDSEandradaDeathAchillesAttend2": {
+      "en": "You follow the attendant to the spacedock, then through a luxuriously spacious access bridge into a large hangar within a warship.\n\nLines of fighters and munitions ready to be loaded dominate a crowd of officers and crew, marines and technicians. More are streaming in by the minute, led to their positions by flustered attendants.\n\nMost are wearing uniforms - an odd design to your eyes, as if the ghost army of some long-lost battlegroup appeared out of deep space. Looking closer, you see something of the utilitarian League Armada fit done up with tyrian trim on off-white field with gold touches.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeathAchillesAttend3": {
+      "en": "You're led to a section of VIPs and their associates - dominated by Gens Kato, but with many notable client gens. Businessfolk of many worlds, glowering mercenaries, and a proud but more humbly dressed group set along the corridors with the best access from softly buzzing camera drones - refugees of Askonia, primarily Opis.\n\nA bold association.\n\nYou are feted with drinks and snacks, the attention of VIPs, and the lingering look of more than a few media drones. The chatter grows to a respectable din. Speculation directed toward an empty stage at one end of the hangar.\n\nThe lights dim, and the chatter subsides.",
+      "opts": [
+        "Look to the stage"
+      ]
+    },
+    "SDSEachillesDeclaresCerStart": {
+      "en": "A lone figure emerges as a shadow into the bright spotlight. Judicious application of muffling fields ensures an awed hush.\n\nAchilles Andrada stands, eyes cast downward, face in shadow for a long moment. You can feel the tension build.",
+      "opts": [
+        "Listen"
+      ]
+    },
+    "SDSEachillesDeclaresCerStart2": {
+      "en": "\"My father,\" he begins. \"Was a man who showed many faces. A war hero.\" The muffling field adjusts to let am uneasy murmur through, then asserts itself to allow the next words. \"-And the Hegemony's greatest traitor.\" \n\n\"He was a ruthless man. A genius, and to some, a monster. As great and terrible as a force of nature; the iron hand of history set in motion.\"\n\n\"Above all, he was a visionary.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclaresCerStart3": {
+      "en": "Achilles stares out at the crowd, his gaze directed at some elevated point. A practiced pose.\n\n\"But in time, surrounded by corrupt and immoral advisors, my father's vision grew dim - and the Sindrian Diktat rotted under those who conspired to deceive my aging father. They hid news of his death while plotting a treasonous coup.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclareCer0": {
+      "en": "\"You may know my brother, Hector,\" a pause for some laughs, some jeers.\n\nAchilles is hard-faced, raising a hand for silence. A dignified rebuke after the set-up for mockery.\n\n\"He is a victim.\" His hand movement quells all objection.\n\n\"A puppet controlled by Dolos Macario, my father's disloyal spymaster. You know HIM as the 'Spider of Sindria', and many are the rumors of his degenerate crimes - of torture, kidnapping, and above all treason. Treason against the final will of my father, the Supreme Executor!\"",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

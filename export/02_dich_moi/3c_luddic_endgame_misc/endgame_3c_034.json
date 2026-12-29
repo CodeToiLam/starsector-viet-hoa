@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_034",
+    "count": 55
+  },
+  "items": {
+    "BFFIpsRuseNiceGoBribe": {
+      "en": "Cowed by your promises of mercy - and, perhaps, your credits - the Pather leader provides you with security codes and your ops team mounts what appears to be a lightning-raid which catches the defenders completely by surprise."
+    },
+    "BFFIpsRuseMeanGo": {
+      "en": "Cowed by your brutal posturing, the Pather leader provides you with security codes and your ops team mounts what appears to be a lightning-raid which catches the defenders completely by surprise."
+    },
+    "BFFIpsRuseGo2": {
+      "en": "It appears to be \"Moloch's own luck,\" as one captured Pather describes it in the aftermath.\n\nYour teams seize comms buffers, datastores, and a demolitions squad reduces the nanoforge to only so much glowing rubble, spilling jets of atmo and feed-gases into space which occasionally ignite in floral bursts amidst the debris.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpatherStationDefeated": {
+      "en": "The primary defenses are destroyed, the command and control section holed and venting fiery atmo. The superstructure's own spin is pulling the station apart like slow butchery.\n\nYou destroyed the nanoforge, but did not secure the evidence Bornanew needed to find the mole in the Cathedral of Holy Exodus on Tartessus.\n\n\"It is the best that could be done,\" Bornanew says, eyes downcast. His notebook is closed, before him. \"I must submit myself to the Excubitor Orbis for judgment. On Hesperus.\""
+    },
+    "BFFIaddStationRaidOption": {
+      "opts": [
+        "Assemble your officers to plan a raid to capture the nanoforge"
+      ]
+    },
+    "BFFIpatherStationRaidStart": {
+      "en": "You convene your officers, and Bornanew, to evaluate the situation.\n\nPather resistance is expected to be fierce; the core of their militants have a zealous faith, little fear of death, and are often experienced fighters. However they eschew top of the line technology and combat enhancement, whether cybernetic or biochemical.\n\nBornanew clears his throat and speaks. \"Certain classes of combat drugs are accepted among Luddic Path militants. They favor, ah, 'natural' sources.\" He takes in the confused looks. \"Plants,\" he adds.\n\nCapturing high-value datastores before they're wiped creates exceptional difficulties. The assault must be lightning-quick, and disabling rather than destructive as much as possible.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpatherStationRaidStartNoBorn": {
+      "en": "You convene your officers to evaluate the situation.\n\nPather resistance is expected to be fierce; the core of their militants have a zealous faith, little fear of death, and are often experienced fighters. However they eschew top of the line technology and combat enhancement, whether cybernetic or biochemical.\n\nCapturing high-value datastores before they're wiped creates exceptional difficulties. The assault must be lightning-quick, and disabling rather than destructive so much as possible.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpatherStationRaidOutro1": {
+      "en": "You watch from the command center as marine squads launch the opening salvo from seemingly innocuous cargo containers. Powered armor units burst forth like locusts; combat techs inject malware into the station network, demolitions breach emergency blast doors, and assault teams cut a swath to key targets.\n\nNodes on the adaptive objective graph, woven through the station tactical display, are achieved one after another. Points blink from blood-red to amber or green, depending on found conditions. Indeed, some comms relays and data clusters auto-destruct upon unauthorized access, but others quietly fail, allowing techs to seize the contents.\n\nThe last red-indicated volume is the industrial section housing what is indeed the station's nanoforge; the Pathers had regrouped for a last stand. And so it is."
+    },
+    "BFFIpatherStationRaidOutro2": {
+      "en": "They were caught off-guard. Despite the large numbers of armed zealots of the Path, your strike teams concentrated force where their defenses, fighting to the death, could not hold.\n\nTeams return to waiting evac drones and shuttles, trailed by tethered spoils: memory blocks torn from their cradles, a few bagged prisoners.\n\nA blue-white flash illuminates the returning victors. Behind them, the industrial section spins itself apart, structural plates shattered into glowing shards, struts tortuously bent, and that atmo which hasn't burned off in a glowing plume forms a rapidly expanding, dissipating cloud, illuminated from within by dying light.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpatherStationRaidDestroyed": {
+      "en": "The prize, turned over to your Tech officer's analysis team by a crew of sweating salvors, is a largely uncorrupted backup archive. Standard Domain tech, it hardly looks like the Pathers even knew it was quietly doing its job behind a thin access panel.\n\nThe technicians descend upon it with a suite of interfacers, passing every scrap of data to the analysts working in an isolated computing environment to reconstruct the system, starting with comms buffers and metadata.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpsDestroyed0a": {
+      "en": "A cloud of icons, sigils, words forms. Names, front companies, ships, codewords, and references to theological agitprop. Bornanew follows closely, his hands not nearly as deft with the interface as your dedicated techs.\n\nYou can see in his body language the exact moment that he finds something he recognizes.",
+      "opts": [
+        "\"$global.jethroName. What is it?\""
+      ]
+    },
+    "BFFIpsDestroyed1": {
+      "en": "\"Keepfaith,\" Bornanew says. Fumbling with his datapad, the shared workspace highlights all references to that string of letters, then focuses, arranging comms logs and metadata into blocks, compressing everything else down into unobtrusive corners.\n\nHe leans back, his eyes darting around some internal catalogue. His paper notebook appears in his hands and he flips to a page as if to check something. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpsDestroyed2": {
+      "en": "\"Cedra Keepfaith,\" he explains. \"A subcurate of the Holy Cathedral of Exodus on Tartessus, in the Eos Exodus system. She has authority over the scriptorium.\"\n\nHe sees your look, then explains. \"Books. They repair and reproduce books for the library. And,\" his voice drops, \"the vaults. She would have access.\"",
+      "opts": [
+        "\"So this Keepfaith is your Pather mole?\""
+      ]
+    },
+    "BFFIpsDestroyed3": {
+      "en": "\"She would fit,\" he says, thinking. \"My impression was that her ambitions in the Church have not been satisfied for many years, be that fair or no. She was not humble upon our meeting.\" \n\n\"These logs appear to reference correspondence with her. She turned down credits, it appears. Would gratification of spite be payment enough?\" \n\nHe turns to you, done with speculation. \"Certainly she did not act alone, but this connects her to the act. She must be arrested and taken to the Inquisitors for investigation and judgment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpsDestroyed4": {
+      "en": "A junior officer pokes their head into the briefing room, \"$PlayerSirOrMadam, my apologies. The chief thought you'd want to see this.\"\n\nTwo burly salvors, still in their sweaty suit-liners, haul a crate and set it on the deckplates with a solid thump. With an impish grin, one of them looses the catches and together they pull the top-cover away.\n\nIt's filled with work-gloves. All of like chirality.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpsDestroyed5": {
+      "en": "Bornanew lets out a breath.\n\n\"I ought to have anticipated this.\" He sounds annoyed with himself. \"Costs no more to run a batch of one than of...\" He reaches in, picking up a glove, then pressing into the cargo container to feel for density. \"Five-twelve?\" He turns to you. \"Perhaps five hundred eleven, without our other hard-won specimen?\"\n\nHe wipes his hands, as if something unpleasant had got on them. \"These will need to be destroyed.\"",
+      "opts": [
+        "Order it done"
+      ]
+    },
+    "BFFIpsDestroyed6": {
+      "en": "It is done with swift enthusiasm by a crew monitored by your ops chief.\n\nThe last step is the capture of Bornanew's mole on Tartessus."
+    },
+    "BFFIpsDestroyedBornMed0": {
+      "en": "A cloud of icons, sigils, words forms. Names, front companies, ships, codewords, and references to theological agitprop. Your tech officer's hands blur as they manipulate an interface invisible to you; his subtle cybermods blink rapidly. And then stop, steady.\n\n\"Captain, we may have something.\"\n\nTheir eyes refocus on the real world again, taking a moment to adapt to mundanity. \"Something for your, ah, consultant. The Knight.\"",
+      "opts": [
+        "\"What have you found?\""
+      ]
+    },
+    "BFFIpsDestroyedBornMed1": {
+      "en": "\"A word. Maybe a code? A name? It comes up several times, relating to Tartessus and the template they fed into the forge.\"\n\n\"The word is 'Keepfaith'. One word. Maybe it means something special to the Ludd... ics?\"",
+      "opts": [
+        "\"Clean up some representative samples for me.\""
+      ]
+    },
+    "BFFIpsDestroyedBornMed2": {
+      "en": "\"Aye, $playerSirOrMadam,\" they reply, and their eyes become unfocused, face slack, cybermods blinking rapidly once more.\n\nYou turn, bracing yourself for a negotiation with your medical chief to allow a brief conversation with Bornanew.",
+      "opts": [
+        "Go to the medbay"
+      ]
+    },
+    "BFFIpsDestroyedBornMed3": {
+      "en": "\"Keepfaith,\" Bornanew says, repeating the last word of your question.\n\nHe leans back in his bed, his eyes darting around some internal catalogue. His notebook appears in his hands - it is impressive to have snuck an outside object past the wary eye of your senior medical officer - and he flips to a page to check something. \n\n\"Subcurate Cedra Keepfaith. Authority over the scriptorium of the Holy Cathedral of Exodus, on Tartessus, in the Eos Exodus system.\"",
+      "opts": [
+        "\"Over the what?\""
+      ]
+    },
+    "BFFIpsDestroyedBornMed4": {
+      "en": "\"Apologies,\" he says, closing the notebook, then tapping its cover. \"Books. They repair and reproduce books for the library. And,\" his voice drops, \"the vaults. She would have access.\"",
+      "opts": [
+        "\"So this Keepfaith is your Pather mole.\""
+      ]
+    },
+    "BFFIpsDestroyedBornMed5": {
+      "en": "\"She would fit,\" he says, thinking. \"Her ambitions... were great, and unfulfilled.\"\n\n\"These logs show correspondence. She turned down a payment of credits from the Path.\" He takes several slow breaths. \"Would spite be payment enough for her?\"\n\n\"Didn't act alone.\" His eyes close, his breaths coming roughly now. \"But she was their access. Must be arrested. Taken to the Inquisitors.\"\n\nThe distinct sound of your chief medical officer clearing their throat sounds from the doorway.",
+      "opts": [
+        "\"Get some rest. We're going to Tartessus.\""
+      ]
+    },
+    "BFFIarrestOptionDev": {
+      "opts": [
+        "> DEV - BFFI skip to confrontation with Keepfaith"
+      ]
+    },
+    "BFFIarrestOptionDev2": {
+      "opts": [
+        "> DEV - BFFI set Bornanew was shot by Sedge"
+      ]
+    },
+    "BFFIarrest2dev": {
+      "en": "Set $global.bornanewWasShotBySedge to true."
+    },
+    "BFFIarrestOption": {
+      "opts": [
+        "Shuttle down to the cathedral with $global.jethroName"
+      ]
+    },
+    "BFFIarrestCurate1": {
+      "en": "Bornanew's credentials - in truth, those of Archcurate Jaspis - fell the meddling traffic control bureaucrats who stand in your way, one after another.\n\nA Knight-novice, of equal rank but rather lesser age than $global.jethroName, puts on a grimace as he is forced to reassign the shuttle-slot of some curate from the landing pad nearest to the Cathedral of Holy Exodus.    \n\nNearest is a relative term. On Tartessus, the Church of Galactic Redemption takes the view that spaceborn traffic is a shameful act to be hidden away from the eyes of land-dwellers. As your shuttle lands, Bornanew observes that the cathedral is somewhat over the horizon.",
+      "opts": [
+        "Board what passes for transport on Tartessus"
+      ]
+    },
+    "BFFIidolTalkIntro1": {
+      "en": "* * *\n\nYou step off the rickety bus, a boxy thing of agriplastic and mold-pressed wood scrap hiding a battery and motor, with a crowd of day-laborers and pilgrims.\n\nThis is not one of the major shrines of the Pilgrim's Path, of course, but the Cathedral of Holy Exodus is held in high esteem in the local system and beyond.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIidolTalkIntro1Shot": {
+      "en": "* * *\n\nYou step off the rickety bus, a boxy thing of agriplastic and mold-pressed wood scrap hiding a battery and motor, with a crowd of sweating day-laborers and pilgrims. Bornanew, still shaky on his feet as he recovers from his injuries, takes your arm as he steps down to the road.\n\nThis is not one of the major shrines of the Pilgrim's Path, of course, but the Cathedral of Holy Exodus is held in high esteem in the local system and beyond.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIidolTalkIntro2": {
+      "en": "\"And it is the seat of not more than a few 'divergent' notions of doctrine,\" Bornanew tells you in a low voice.\n\n\"At least according to the 'Ineffablist' school backed by the Reverend Archcurate Jaspis, among others. Here, though a minority of the Church ecumene, there is a local majority of so-called 'Mundanians'. Do not misunderstand me; they are not schismatics.\" He lets a moment of silence pass.\n\n\"Nonetheless.\""
+    },
+    "BFFIidolTalkHubIntroBB": {
+      "en": "\"And it is the seat of not more than a few heretical notions of doctrine, I'm afraid,\" Bornanew tells you in a low voice.\n\n\"At least according to the 'Ineffablist' school backed by the Reverend Archcurate Jaspis, among others. Here, though a minority of the Church ecumene, there is a local majority of so-called 'Mundanians'. Do not misunderstand me, they are not schismatics. Yet.\" He lets a moment of silence pass.\n\n\"Nonetheless.\""
+    },
+    "BFFIidolTalkHubOptB": {
+      "opts": [
+        "\"Are you telling me there is going to be trouble?\""
+      ]
+    },
+    "BFFIidolTalkHubOptC": {
+      "opts": [
+        "\"So what's wrong with the 'Mundanians'?\""
+      ]
+    },
+    "BFFIidolTalkHubOptD": {
+      "opts": [
+        "\"What distinguishes the Ineffablist doctrine?\""
+      ]
+    },
+    "BFFIidolTalkHubOptE": {
+      "opts": [
+        "\"'Idolators', huh. And what do they call you?\""
+      ]
+    },
+    "BFFIidolTalkHubOptF": {
+      "opts": [
+        "\"You fight over this? It sounds interminable.\""
+      ]
+    },
+    "BFFIidolTalkMundanianMore": {
+      "en": "\"The Mundanians,\" he continues, \"hold that Ludd's individual humanity provides a... spiritual focus. A manner of relation, a holy sympathy. Physical objects said to be associated with Ludd may play a role, hence the practice of veneration through - not of - relics. At least that is how they would describe it.\"\n\n\"The ban on venerating the worldly individual of Ludd is clear, but what of proximal objects? The Word is not so definitive.\""
+    },
+    "BFFIidolTalkMundanianMoreBB": {
+      "en": "\"Mundanians,\" he continues, \"hold that Ludd's individual humanity provides a... spiritual focus. A manner of relation, a holy sympathy. Physical objects said to be associated with Ludd may play a role, hence the practice of veneration through - not of - relics. At least that is how they would describe such heresy. It is the apologia of Idolators.\"\n\n\"The ban on venerating the worldly individual of Ludd is clear, but the Word is less direct on the matter of proximal objects.\""
+    },
+    "BFFIidolTalkIneffablistMore": {
+      "en": "\"We consider the conscious unknowing of Ludd's secular individuality a sign of devotion and a functional virtue.\"\n\nHe gives you a look. \"Meaning we view the veneration of relics as idolatry. Some amongst us call the Mundanians 'Idolators' for their views. There are other... conflicts of practice, as well.\""
+    },
+    "BFFIidolTalkIneffablistMoreBB": {
+      "en": "\"We consider the conscious unknowing of Ludd's secular individuality a sign of devotion and a functional virtue. This is as the Word tells it.\"\n\nHe gives you a look. \"Meaning we view the veneration of relics as idolatry. Some amongst us call the Mundanians 'Idolators' for their views, and not without justification.\""
+    },
+    "BFFIidolTalkIdolators": {
+      "en": "\"Ah.\" Bornanew looks a little embarrassed.\n\n\"They call us 'Ignorants'. For we choose to wallow in our own ignorance. From a certain point of view.\""
+    },
+    "BFFIidolTalkNameCallingOut": {
+      "en": "\"And, ah,\" Bornanew's brow furrows. \"Mind your use of such nomenclature. It would be inconvenient to cause offense at some inopportune moment.\"\n\n\"Besides, name-calling is unseemly for a Knight who ought hold himself to higher standards. I am sworn to face conflict directly by the truth of the path illuminated by faith.\""
+    },
+    "BFFIidolTalkNameCallingOut2": {
+      "en": "\"Best not to cast such words about thoughtlessly.\""
+    },
+    "BFFIidolTalkInjuredMomentA": {
+      "en": "Bornanew halts for a moment, his breathing heavy.\n\n\"I beg you spare a moment, captain,\" he says self-consciously. \"It... has taken much of me.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIidolTalkInjuredMomentB": {
+      "en": "Bornanew halts for a moment, his breathing heavy.\n\n\"I beg you spare a moment, captain,\" he says self-consciously. \"It... has taken much of me.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIidolTalkBoringInj": {
+      "en": "\"You were saying... boring, yes. I suppose it is,\" he says diplomatically.\n\n\"I shan't belabor the point. I tell you this now because there may be opposition to my investigation, and to my arrest of Cedra Keepfaith.\""
+    },
+    "BFFIidolTalkBoring": {
+      "en": "\"I suppose it is,\" he says diplomatically.\n\n\"I shan't belabor the point. I tell you this now because there may be opposition to my investigation, and to my arrest of Cedra Keepfaith.\""
+    },
+    "BFFIidolTalkTroubleInj": {
+      "en": "He takes one more deep breath, then replies calmly, eyes on the path ahead.\n\n\"There was... passive opposition to my investigation. I intend to arrest Subcurate Cedra Keepfaith. Opposition may become... less passive.\""
+    },
+    "BFFIidolTalkTrouble": {
+      "en": "He replies calmly, eyes on the path ahead.\n\n\"There was... passive opposition to my investigation. I intend to arrest Subcurate Cedra Keepfaith. Opposition may become... less passive.\""
+    },
+    "BFFIidolTalkOpposition": {
+      "opts": [
+        "\"So you're just going to walk in, unarmed, and make an arrest?\"",
+        "\"You mention this now? We should have prepared.\"",
+        "\"Opposition? Shall I call in a squad of marines?\"",
+        "\"Not to worry. I'm prepared.\" (pat your weapon)"
+      ]
+    },
+    "BFFIidolTalkOppositionInjured": {
+      "opts": [
+        "\"With your injury... you're sure you want to do this?\"",
+        "\"So you're just going to walk in, unarmed, to arrest a curate?\"",
+        "\"Opposition? Shall I call in a squad of marines?\"",
+        "\"Not to worry. I'm prepared.\" (pat your weapon)"
+      ]
+    },
+    "BFFIarrestOppoA": {
+      "en": "\"I suppose I am,\" he says, turning to smile and give a bow, hands together, to a group of elderly pilgrims resting under a tree.\n\n\"This must be done as Ludd would, with open hands and heart.\""
+    },
+    "BFFIarrestOppoAbb": {
+      "en": "\"I am,\" he says, turning give a bow, hands together, to a group of elderly pilgrims resting under a tree. \"This must be done as Ludd would, with open hands.\"\n\n\"Besides,\" he adds with a wry smile, \"you've seen fit to remain armed.\""
+    },
+    "BFFIarrestOppoB": {
+      "en": "\"I am prepared,\" he says, turning to smile and give a bow, hands together, to a group of elderly pilgrims resting under a tree.\n\n\"This must be done as Ludd would, with open hands and heart.\""
+    }
+  }
+}

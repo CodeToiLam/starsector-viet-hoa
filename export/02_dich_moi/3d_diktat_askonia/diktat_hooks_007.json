@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "diktat_hooks_007",
+    "count": 72
+  },
+  "items": {
+    "sdtuPatrolOptionHelpYou": {
+      "opts": [
+        "\"I can help you out of this... for a price.\""
+      ],
+      "highlights": [
+        "10,000 credits"
+      ]
+    },
+    "sdtuPatrolOptionOops": {
+      "opts": [
+        "\"Oops, wrong comms-ID. I need to go now.\""
+      ]
+    },
+    "sdtuTraitorPatrolWarrantReaction": {
+      "en": "Now you see true fear fall across $hisOrHer face. Macario's reputation doing its work.\n\n\"This... this could be faked. It must be a fake,\" the Diktat $rank's eyes dart around, looking for some escape. \"Why would he send you?\" "
+    },
+    "sdtuTraitorPatrolDemandSurrenderA": {
+      "en": "A series of emotions flood across $hisOrHer face. Despair, betrayal, sadness. Anger, then rage.\n\n\"No,\" $heOrShe growls, then cuts the comms. \n\nThe opposing fleet assumes an aggressive posture."
+    },
+    "sdtuTraitorPatrolDemandSurrenderB": {
+      "en": "$HeOrShe laughs cruelly. \"You would make such a demand, from that puny $shipOrFleet?\"\n\n\"It is I who will see your fleet burn! I hereby declare you a criminal and traitor for the crimes of falsifying official documents, threatening an officer, and attempting to undermine the authority of the Supreme Executor.\"\n\n\"A death in space is better than you deserve, terrorist scum.\" $HeOrShe looks over $hisOrHer should and gives a wave. The comms cut out and the opposing fleet maneuvers to an attack posture."
+    },
+    "sdtuPatrolForAPrice": {
+      "en": "$PersonRank $PersonName hears out your offer, and reluctantly agrees. Better a life on the run than a death in one of Macario's INTSEC torture sites.\n\nIn short order, a credits transfer comes in, and an officer-class escape pod is launched from the opposing flagship toward your $shipOrFleet.\n\nYour comms officer interrupts as you oversee the 'rescue' operation.\n\n\"Captain. We have incoming priority comms from the Sindrian Diktat fleet.\"",
+      "opts": [
+        "Open the comm-link"
+      ]
+    },
+    "sdtuPatrolForAPrice2": {
+      "en": "Just what you needed, another Diktat officer.\n\n\"Rogue fleet,\" the upjumped lieutenant barks - a poor sign for your chances of coming to an understanding.\n\n\"You have picked up the escape pod of a traitor who has abandoned their post, an act of treason against the will of the Supreme Executor. Surrender the traitor now or prepare to be boarded!\"\n\nYour tactical officer pings you, alerting you to the fact that the Diktat patrol's disposition appears to be in disarray.",
+      "opts": [
+        "\"It is you who is the traitor, and I have documents to prove it!\"",
+        "\"Lieutenant, is it? You're welcome for the promotion.\"",
+        "Cut the comm link."
+      ]
+    },
+    "sdtuPatrolForAPrice3b": {
+      "en": "The comm link is cut from the other end. It seems like they're not in the mood to talk."
+    },
+    "sdtuPatrolForAPrice3c": {
+      "en": "The comm link is cut from the other end. It seems like they're not in the mood to talk."
+    },
+    "sdtuPatrolForAPrice3d": {
+      "en": "The former CO of the Sindrian Diktat fleet seems to have jumped ship without unlocking executive override. It'll take them a while to reassert control; Andrada learned from his own lessons when it came to mutinies.\n\nDisengaging would be trivial.\n\nAfter all, if this reaction is anything to go by, you're going to have a pressing engagement with Deputy Star Marshal Hyder.",
+      "opts": [
+        "\"Nav, get us out of here.\""
+      ]
+    },
+    "sdtuPatrolConvinceMutiny": {
+      "en": "You have your comms officer transmit your appeal on all channels: $PersonRank $PersonName is a traitor in the eyes of the Supreme Executor as per the warrant provided to you by his Chief High Inspector, Dolos Macario. \n\nAnyone who assists this arrest will be doing their duty to the Sindrian Diktat. Anyone who interferes will be branded a traitor and abettor of terrorism to be dealt with as INTSEC sees fit.\n\nWith each word, you can watch $PersonRank $PersonName on a muted comm feed growing more enraged - and more unsure. In perfect silence, you see $himOrHer looking around wildly, shouting words you cannot hear, then arms from out-of-scene grab $himOrHer.\n\nThe comm-feed cuts out for a moment.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuPatrolConvinceMutiny2": {
+      "en": "\"This is the second-in-command now assuming control of this fleet in light of the previous commander's treason,\" they almost manage to hide their smirk at the usurpation of their superior officer.\n\n\"We shall now transfer the traitor to your authority to return to INTSEC for questioning, trial, and execution. Glory to the Lion of Sindria! Death to traitors!\"\n\nThey salute.",
+      "opts": [
+        "\"I'm sure loyalty won't go unnoticed, lieutenant.\"",
+        "\"Uh, death to traitors to you, too.\""
+      ]
+    },
+    "sdtuPatrolConvinceMutiny3": {
+      "en": "The second-in-command is good to their word, and their former commanding officer is handed over to you, not in chains, but held by a set of thick plastic restraints, stripped of uniform insignia, and dulled by sedatives.\n\nYou have them secured in the brig.\n\nNow to have a difficult conversation with Deputy Star Marshal Hyder.",
+      "opts": [
+        "\"Nav, get us out of here.\""
+      ]
+    },
+    "sdtuTraitorPatrolDefeated": {
+      "en": "Your sensors officer reports an officer-class escape pod floating in a spray of debris. A quick jaunt by a salvage crew confirms that the escape pod holds Macario's \"traitor\". You order them secured in the brig.\n\nThere is also an intact cargo pod containing an advanced weapon system - part of the shipment being smuggled under Hyder's orders."
+    },
+    "sdtuReleaseOfficerOption": {
+      "opts": [
+        "Release the Sindrian Diktat officer you promised to help escape"
+      ]
+    },
+    "sdtuReleaseOfficer": {
+      "en": "The former Sindrian Diktat fleet commander looks miserable and unsteady in a borrowed jumpsuit. They mumble some words of thanks and disappear into the human jetsam of the Persean Sector.\n\nWhether they end up dead by the hand of a Diktat reprisal-assassin, crewing a pirate vessel, or joined up with some odd sect of Luddics, you have fulfilled a promise."
+    },
+    "sdtuHyderAngryGreeting": {
+      "en": "Oxana Hyder appears on the comms, already seething."
+    },
+    "SDTUHyderTalkRound1Text1": {
+      "en": "\"You have kidnapped an officer of the Sindrian Diktat, an officer under my command. I offer you this one chance to stand down and surrender honorably before your fleet is destroyed.\""
+    },
+    "SDTUHyderTalkRound1Text2": {
+      "en": "\"You attacked a flotilla of the Sindrian Diktat navy and kidnapped the commanding officer - an officer acting under my direct orders. I offer you this one chance to stand down and surrender honorably before your fleet is destroyed.\""
+    },
+    "SDTUHyderTalkStartHeg": {
+      "en": "\"How far the Hegemony has fallen, if the Auxiliary has come to this,\" she adds under her breath."
+    },
+    "SDTUHyderTalkRound1Option1a": {
+      "opts": [
+        "\"That fleet was smuggling weapons. Macario calls it treason.\""
+      ]
+    },
+    "SDTUHyderTalkRound1Option1b": {
+      "opts": [
+        "\"That officer was smuggling weapons. Macario calls it 'treason'.\""
+      ]
+    },
+    "SDTUHyderTalkRound1Option2": {
+      "opts": [
+        "\"The truth is that this is Macario's scheme to test your loyalty.\""
+      ]
+    },
+    "SDTUHyderTalkRound1Option3": {
+      "opts": [
+        "\"If it helps, it was Macario's idea. At least after he shot the man who thought it up first.\""
+      ]
+    },
+    "SDTUHyderTalkRound1Option4": {
+      "opts": [
+        "\"If it helps, they abandoned their command to flee Macario.\""
+      ]
+    },
+    "SDTUHyderTalkRound1Option5": {
+      "opts": [
+        "\"The crew mutinied and handed the officer over without a fight.\""
+      ]
+    },
+    "sdtuHyderOfficerSmuggling": {
+      "en": "\"Following orders,\" Hyder grits her teeth, \"even secret orders, from the highest authority of the navy to ensure the effective operation of military assets is not treason.\"\n\nDisgust fully enters her voice now, \"No matter how Macario tries to twist the truth.\"\n\n\"Half of the so-called 'intelligence operations' performed under his authority could well be called treason, but I don't make it my business to meddle as he does.\""
+    },
+    "sdtuHyderOfficerScheme": {
+      "en": "Hyder looks at you for a moment, her opinion perhaps shifting.\n\n\"I appreciate your honesty. It is more than I would expect from one of Macario's creatures.\""
+    },
+    "sdtuHyderOfficerSchemeHeg": {
+      "en": "Hyder looks at you for a moment, her opinion perhaps shifting.\n\n\"I appreciate your honesty. It is the least I would expect from a bearer of a Hegemony commission. I can't say I understand why you are playing at being one of Macario's creatures.\""
+    },
+    "sdtuHyderOfficerShot": {
+      "en": "She frowns. Then, instead of denying your claim, says \"Typical of Macario. He mistakes cruelty for discipline and fear for obedience. He's a sad prototype of the Diktat's 'new man'.\"\n\nHyder looks at you for a moment, her opinion perhaps shifting. It's easy to see that she hates Macario, and easy to re-align her anger away from yourself.\n\n\"You are correct to conduct yourself honestly, despite the appearance of the circumstances,\" she says."
+    },
+    "sdtuHyderTalk1Responses": {
+      "opts": [
+        "\"So you don't approve of Macario's methods.\"",
+        "\"He might interpret your own words as treason.\"",
+        "\"I approve of his goals, if not his methods.\""
+      ]
+    },
+    "sdtuHyderTalk1DServeHeg": {
+      "en": "\"He conducts himself without a shred of honor while wrapped in the banner of the Supreme Executor. He twists the words of Philip Andrada to serve his own degenerate desires.\"\n\nShe pauses, seething."
+    },
+    "sdtuHyderTalk1DontApprove": {
+      "en": "\"He conducts himself without a shred of honor while wrapped in the banner of the Supreme Executor. He twists the words of Philip Andrada to serve his own degenerate desires.\"\n\nShe pauses, seething."
+    },
+    "sdtuHyderTalk1WordsAsTreason": {
+      "en": "\"He would in an instant,\" she spits, \"if it served his next degenerate scheme.\""
+    },
+    "sdtuHyderTalk1GoalsNotMethods": {
+      "en": "\"Then I would demand you re-evaluate your perception of his goals,\" Hyder says haughtily."
+    },
+    "sdtuHyderTalk1Results": {
+      "en": "\"Macario says what is useful to himself. Observe the results of his actions: paranoia, inefficiency, and lawlessness.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderOfficerForAPrice": {
+      "en": "\"A commander should never abandon their command,\" Hyder states this like cold fact. \"Never.\"\n\n\"Dereliction of duty is treason enough. Better to face Macario's machinations with an honorable death than let his lies and subterfuge corrupt our sacred duty.\" "
+    },
+    "sdtuHyderOfficerMutiny": {
+      "en": "\"A crew's duty is to follow the orders of a superior officer. That officer assumes moral responsibility for failure. Disobedience requires court-martial for the grave crime of mutiny.\"\n\n\"It is better to face Macario's machinations with an honorable death than allow his subterfuge to corrupt sacred duty.\" "
+    },
+    "sdtuHyderTalk1OfficerResponsesA": {
+      "opts": [
+        "\"Look, I just did the job. Your laws and your ethics are your business.\""
+      ]
+    },
+    "sdtuHyderTalk1OfficerResponsesB": {
+      "opts": [
+        "\"That seems harsh. It is Macario who manufactured the dilemma.\""
+      ]
+    },
+    "sdtuHyderTalk1OfficerResponsesF": {
+      "opts": [
+        "\"You're right, a true officer would stand by their position, even unto death.\""
+      ]
+    },
+    "sdtuHyderTalk1OfficerResponsesG": {
+      "opts": [
+        "\"You're right, a true officer would stand by their position, even unto death.\" (lie)"
+      ]
+    },
+    "sdtuHyderTalk1OfficerResponsesC": {
+      "opts": [
+        "\"The crew merely intended to uphold the law; it is Macario who manufactured the dilemma.\""
+      ]
+    },
+    "sdtuHyderTalk1OfficerResponsesD": {
+      "opts": [
+        "\"You're right. Mutiny is absolutely unacceptable in a warfleet.\""
+      ]
+    },
+    "sdtuHyderTalk1OfficerResponsesE": {
+      "opts": [
+        "\"You're right. Mutiny is absolutely unacceptable in a warfleet.\" (lie)"
+      ]
+    },
+    "sdtuHyderTalk1JustJob": {
+      "en": "Her eyes narrow. \"They are. And seeing as you are presently within the legal and ethical volume of the Sindrian Diktat, you must respect our laws.\""
+    },
+    "sdtuHyderTalk1Harsh": {
+      "en": "\"He did,\" she admits, and without hesitation continues: \"Nonetheless, my officer failed their mission and their position. An officer who delivers defeat to their commander must face that fact honorably, not discard their uniform and duty to flee like a coward. To that point.\""
+    },
+    "sdtuHyderTalk1HarshCrew": {
+      "en": "\"Your command-instinct to look to the wellbeing of the crew is admirable,\" she concedes.\n\nThen her eyes narrow, \"But beware over-indulgence in mercy; it will make you weak. As Andrada said, 'A true leader understands that victory is bought with casualties'.\"\n\n\"So: if the greatest good is to uphold the law, then this crew shall serve that cause by providing an example of its execution.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderTalk1Unacceptable2": {
+      "en": "\"Then we stand together on this matter of honor,\" she says with a nod."
+    },
+    "sdtuHyderTalkRound2startLaw": {
+      "en": "\"Speaking of the law.\" Hyder crosses her arms. \"You have an officer subordinate to my command. I will take them into custody to deal with per naval court-martial.\""
+    },
+    "sdtuHyderTalkRound2start": {
+      "en": "Hyder crosses her arms. \"You have an officer subordinate to my command. I will take them into custody to deal with per a naval court-martial.\""
+    },
+    "sdtuHyderTalkRound2OptionsB": {
+      "opts": [
+        "\"I will transfer them to your custody immediately.\""
+      ]
+    },
+    "sdtuHyderTalkRound2OptionsC": {
+      "opts": [
+        "\"Macario issued the arrest warrant. I will take the officer to him.\""
+      ]
+    },
+    "sdtuHyderTalkRound2OptionsD": {
+      "opts": [
+        "\"I promised to release this officer on an independent world.\""
+      ]
+    },
+    "sdtuHyderTalkRound2OptionsD2": {
+      "opts": [
+        "\"I promised to release them on an independent world, and I did.\""
+      ]
+    },
+    "sdtuHyderTalkRound2OptionsE": {
+      "opts": [
+        "\"Unfortunately, they were killed in battle.\" (lie)"
+      ]
+    },
+    "sdtuHyderTalk2Transfer": {
+      "en": "\"Good,\" Hyder says, then gives orders to a subordinate to begin the process of prisoner transfer.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderTalk2TransferPromise": {
+      "en": "You had made a deal to set the officer free on the first independent world you visited. They will view you poorly for this breach of trust, but then, they are simply one rogue Sindrian Diktat officer with very few friends.\n\nIf it is any consolation, Hyder's court-martial is likely to be a less cruel fate than whatever Macario had in mind."
+    },
+    "sdtuHyderTalk2ToMacario": {
+      "en": "\"I see,\" Hyder says flatly.\n\n\"I offer this: your objection will be recorded, then you will transfer the prisoner. I shall assume responsibility for the question of jurisdiction. This will fulfill your obligation and leave the matter to the law of the Sindrian Diktat.\"",
+      "opts": [
+        "\"I accept. I'll have the prisoner sent to you immediately.\"",
+        "\"I must insist. This is Macario's prisoner.\""
+      ]
+    },
+    "sdtuHyderTalk2Promised": {
+      "en": "\"I see,\" Hyder says flatly. \"I appreciate that, as an officer, you are bound to keep your word. However the law of the ruling polity of a volume overrides your personal promise.\"\n\n\"I offer this: your objection will be recorded, then you will transfer the prisoner. This will fulfill your honorable obligation as well as uphold the law.\"",
+      "opts": [
+        "\"Then, with objection, I shall transfer the prisoner to your custody.\"",
+        "\"I must insist. If my words mean nothing, then I am nothing.\"",
+        "\"I must insist. If my words mean nothing, then I am nothing.\" (lie)"
+      ]
+    },
+    "sdtuHyderTalk2Promised3A": {
+      "en": "Hyder looks thoughtful. \"Then we find ourselves at an impasse, captain, with each sworn to uphold their highest duty and loyalty.\" \n\nA pause, then she continues, \"Your conviction is undeniable, captain. Let us table the matter.\"\n\nIt sounds like she's going to let you get away with the prisoner, without admitting it. Interesting. Best play along.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderTalk2Promised3B": {
+      "en": "Hyder's expression hardens. \"Does your oath of commission to the Sindrian Diktat mean nothing? You gave your word then.\"",
+      "opts": [
+        "\"You are right, that loyalty is higher. I will order the transfer.\" ",
+        "\"I would be a coward and a liar if I did not follow my judgment. I accept all consequences.\""
+      ]
+    },
+    "sdtuHyderTalk2Promised3B2": {
+      "en": "\"Interesting.\" She looks away for a moment, thinking another thought, but quickly returns focus to you.\n\n\"Your conviction is undeniable, captain, and that is worth something. Let us table the matter.\"\n\nIt sounds like she's going to let you get away with the prisoner, without admitting it. Interesting. Best play along.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderTalk2PromisedB": {
+      "en": "\"I see,\" Hyder says flatly. \"I appreciate that, as an officer, you were bound to keep your word. However the law of the ruling polity of a volume overrides your personal promise.\"\n\nShe closes her eyes for a moment, sighs, then says \"Provide me with a report of your last sighting of the officer in question. I shall consider this the least acceptable diligence in upholding our law.\"",
+      "opts": [
+        "\"I shall do so.\"",
+        "\"I must insist on not doing so. If my word means nothing, then I am nothing.\"",
+        "\"I must insist on not doing so. If my word means nothing, then I am nothing.\" (lie)"
+      ]
+    },
+    "sdtuHyderReleasedInsist2": {
+      "en": "Hyder looks displeased. \"Then we find ourselves at an impasse, captain, with each sworn to uphold what each believes to be their duty.\" \n\nA pause, then she continues, \"Your conviction is as undeniable as it is misplaced, captain. Let us table the matter.\"\n\nIt sounds like she's going to let you get away with it without admitting it. Interesting. Best play along.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderReleaseInsistCom1": {
+      "en": "Hyder's expression hardens. \"Does your oath of commission to the Sindrian Diktat mean nothing? You gave your word then. What of now?\"",
+      "opts": [
+        "\"You are right, the oath I swore is more important. I will make the report.\" ",
+        "\"I would be a coward if I did not follow my judgment. I accept all consequences.\""
+      ]
+    },
+    "sdtuHyderReleaseInsistCom1b": {
+      "en": "She looks at you, calculating something that doesn't please her."
+    },
+    "sdtuHyderTalk2ReleasedInfoB": {
+      "en": "You order your comms officer to write a brief report fulfilling the letter of Hyder's demands, and it is quickly sent off.\n\n\"I deem this sufficient,\" Hyder says after giving her datapad a quick glance.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderTalk2ReleasedInfo": {
+      "en": "You order your comms officer to write a brief report fulfilling the letter of Hyder's demands, and it is quickly sent off.\n\n\"I deem this sufficient,\" Hyder says after giving her datapad a quick glance.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuHyderTalk2Battle": {
+      "en": "\"I see,\" Hyder says flatly."
+    },
+    "sdtuHyderTalk2BattleCheckA": {
+      "en": "\"I find difficulty in accepting your word in this matter, as you did not fight a battle with our patrol fleet while this officer was in command.\" \n\n\"I would be terribly disappointed if I discovered you were lying.\"",
+      "opts": [
+        "\"I stand by my word. As an officer.\"",
+        "\"With apologies, I promised to release this officer on an independent world.\"",
+        "\"With apologies, Macario also told me to lie about this to gauge your reaction.\" (lie)"
+      ]
+    },
+    "sdtuHyderTalk2BattleLieA": {
+      "en": "\"Indeed,\" says Hyder. \n\nYou can see on her face that she believes you are lying and is choosing not to call you out on it in this moment. Macario was right- she would not make a good politician.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

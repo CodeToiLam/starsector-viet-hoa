@@ -1,0 +1,381 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_037",
+    "count": 81
+  },
+  "items": {
+    "SDSEtalkToSiyavongGoAchillesDontLike": {
+      "en": "\"You don't have to like him, $titlePL,\" Siyavong explains patiently.\n\n\"All you need do is recognize that he represents an alternative to a worse outcome,\" he says.\n\n\"Besides, I am not asking you to 'like' him in pretense or truth. Do and say as you will! Just pledge him your support and appear to mean it.\" "
+    },
+    "SDSEtalkToSiyavongGoAchilles2": {
+      "en": "His smile grows a little, but he does not answer.\n\nThe comms cut, leaving you with the crest of the Persean League Fleet Intelligence Service."
+    },
+    "SDSEtalkSiyavongWantSelDone": {
+      "en": "\"No?\"\n\nHe sets the TriPad down, carefully.\n\n\"Then I leave you to your own designs,\" he says, looking away. \"Good day, $titlePL...\"",
+      "opts": [
+        "Cut the comms",
+        "\"I want to discuss compensation.\"",
+        "\"Is there some other way I can help?\"",
+        "\"I've changed my mind. I'll pledge to Achilles.\""
+      ]
+    },
+    "SDSEtalkSiyavongOtherWay": {
+      "en": "\"Probably,\" he says casually, \"but I must respect your decision and leave that as an exercise for you to engage.\"\n\n\"Is that all?\""
+    },
+    "SDSEtalkSiyavongOtherWayR": {
+      "en": "\"Possibly,\" he says carefully. \"But not within the parameters I have been assigned. They were quite specific, I'm afraid.\""
+    },
+    "SDSEtalkSiyavongCompensation": {
+      "en": "His half-smile grows the aspect of a smirk.\n\n\"We have mercenaries a-plenty, $titlePL. Your situation is somewhat unique, hence my... request.\"\n\n\"I suppose,\" he raises his eyes in long-suffering patience, \"I ought to reiterate to you that Fleet Intelligence, and indeed the League - despite the boorishness of certain figureheads - understands that every relationship is a two-way exchange. And I view it as my duty to make good on it.\"\n\nHe drops the smirk.\n\n\"If my word is not good enough for you, then leave now. You've come to the wrong place.\""
+    },
+    "SDSEtalkSiyavongChangeMind": {
+      "en": "He raises an eyebrow skeptically, gives a small, affirmative nod, then picks up his datapad once more."
+    },
+    "SDSEtalkSiyavongChangeMindB": {
+      "en": "He raises an eyebrow skeptically, gives a small, affirmative nod. \"We can work with that.\"\n\nThen picks up his datapad once more."
+    },
+    "SDSEtalkSiyavongFakeCommsOut": {
+      "en": "It's up to you, then.\n\nOr perhaps there is another interested party who would be more flexible, and willing to help...",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToSiyavongToAchillesOpt": {
+      "opts": [
+        "\"What is this ceremony involving Achilles Andrada?\""
+      ]
+    },
+    "SDSEtalkToSiyavongToAchillesSel": {
+      "en": "\"$TitlePL.\" Siyavong says with a sigh.\n\nHis half-smile seems to have acquired a long-suffering aspect you hadn't quite noticed before.\n\n\"I would have Achilles Andrada explain himself.\"\n\nHe rubs his hands together. \"I believe that is all?\"\n\nIt isn't really a question."
+    },
+    "SDSEtalkToHorus": {
+      "en": "The comm-link connects to the office of Horus Yaribay.\n\nAfter a moment, his face appears and upon seeing you immediately grows a look of concern.\n\n\"Why, captain,\" he says, then pauses. \"News of... you has caused quite a stir.\"",
+      "opts": [
+        "\"Perhaps we can help each other.\"",
+        "\"I've come to you for help.\"",
+        "\"I like to think that any publicity is good publicity.\""
+      ]
+    },
+    "SDSEtalkToHorus1a": {
+      "en": "\"Perhaps,\" he says, with a certain noncommittal tone which suggests that you are far more in need of help than he is."
+    },
+    "SDSEtalkToHorus1b": {
+      "en": "\"Ah. Of course,\" he says with a certain noncommittal tone which suggests you are in need of quite a lot of help."
+    },
+    "SDSEtalkToHorus1c": {
+      "en": "\"I'm not sure I am able to fully endorse the sentiment,\" he says, look of concern only growing. \"Nonetheless.\""
+    },
+    "SDSEtalkToHorusNoCommission": {
+      "en": "\"Considering the provocative nature of these... rumors, I don't think it is a good idea to associate myself or my Gens with you.\"\n\n\"I apologize,\" he says, sounding legitimately sorry. \"I do not trust the word of Dolos Macario, but seeing as how you are an outsider without even a commission of the League... I cannot introduce vulnerability to Gens Yaribay out of mere charity or politeness.\"\n\n\"Good day, captain,\" he says, reaching for the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEtalkToHorusNoCommissionB": {
+      "en": "\"Considering the provocative claims, I don't think it is a good idea to associate myself or my Gens with you. I do apologize,\" he says, not sounding particularly sorry. \"I do not trust the word of Dolos Macario, but seeing as how you are an outsider... I cannot introduce vulnerability to Gens Yaribay out of mere charity or politeness.\"\n\n\"Besides,\" his voice grows darker now, \"there's the matter of the diplomatic credentials I gave you, which, in some oversight, still appear to be considered valid...\"",
+      "opts": [
+        "\"Oh? How odd...\""
+      ]
+    },
+    "SDSEtalkToHorusTakeCredsB": {
+      "en": "\"It is possible I was too trusting. Or your security may be negligent,\" he says, looking increasingly displeased.\n\n\"There have been suggestions that the credentials of my Gens given to you have been used in inappropriate circumstances. We shall investigate, of course. And, of course, my staff shall immediately revoke said credentials - and it would be wise for us to end all association one with another.\"\n\n\"Now I bid you a good day, captain,\" he says, and reaches for the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEtalkToHorusFailOut": {
+      "en": "It seems that Horus Yaribay is unwilling to work with you.\n\nYou'll have to find someone else who might be willing to help. Or, you think, you might just handle this yourself and take what opportunities arise as the situation unfolds.",
+      "opts": [
+        "\"I'll go to Finlay Siyavong.\"",
+        "\"I can figure this out on my own.\""
+      ]
+    },
+    "SDSEtalkToHorusFailToSiyavong": {
+      "en": "Siyavong seems to know where his sense of duty lies, at least."
+    },
+    "SDSEtalkToHorusFailOnMyOwn": {
+      "en": "You've made it this far by your own ambition and quick-thinking. You'll make it through whatever Dolos Macario and the Sindrian Diktat throw at you next."
+    },
+    "SDSEtalkToHorus1": {
+      "en": "\"You've been attacked by a major polity-level propaganda campaign, $titlePL. In light of our relationship, I consider this a form of attack upon myself and my Gens. Whatever the truth, a failure to act in light of the reputational damage would be negligent.\"\n\nHe places his hands together, and puts on a charitable look.",
+      "opts": [
+        "\"What do you suggest?\""
+      ]
+    },
+    "SDSEtalkToHorus2a": {
+      "en": "\"I believe,\" he says, \"that the Fleet Intelligence Service could be counted upon to assist the bearer of a Persean League commission. It is their remit, after all.\"",
+      "opts": [
+        "\"You're suggesting I go to Finlay Siyavong?\""
+      ]
+    },
+    "SDSEtalkToHorus2b": {
+      "en": "\"I believe that the Fleet Intelligence Service would be more than willing to assist a demarchon of the Persean League...\""
+    },
+    "SDSEtalkToHorus2c": {
+      "en": "\"I believe that the Fleet Intelligence Service would be more than willing to assist a captain in good standing and friendly to the Persean League...\""
+    },
+    "SDSEtalkToHorus3a": {
+      "opts": [
+        "\"You're suggesting I speak with Finlay Siyavong?\""
+      ]
+    },
+    "SDSEtalkToHorus3b": {
+      "opts": [
+        "\"I've already spoken with Finlay Siyavong about the matter.\""
+      ]
+    },
+    "SDSEtalkToHorus4a": {
+      "en": "\"Precisely. And I do recall now that you've had contact with him before now. I-\""
+    },
+    "SDSEtalkToHorus4b": {
+      "en": "\"Ah! I see, of courses. Your initiative is commendable, no doubt. I-\""
+    },
+    "SDSEtalkToHorus4aDidHect": {
+      "en": "\"Ah, yes of course! I recall now that you've had contact with him before now.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToHorus4bDidHect": {
+      "en": "\"Ah! I see, of courses. Your initiative is commendable, no doubt.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToHorusInt0": {
+      "en": "He interrupts himself to look over at someone off-link.",
+      "opts": [
+        "Wait"
+      ]
+    },
+    "SDSEtalkToHorusInt": {
+      "en": "\"I'm in the middle of- what?\" A pause. A worried look grows, and he waves someone off.\n\n\"$TitlePL. There may be... news of great import. I shall have the feed forwarded so that we may both see it.\"\n\nHe gestures to someone off-link.",
+      "opts": [
+        "Wait"
+      ]
+    },
+    "SDSEtalkToHorusInt2": {
+      "en": "Horus looks forward in anticipation, then frowns. The audio has cut, but you can see him speaking again to, presumably, his secretary.\n\nHe looks directly into the feed, at you, and holds up a finger. \"Wait,\" it says.\n\nThe image freezes, then the feed goes blank. Words form.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToHorus5": {
+      "en": "\"Well,\" he says. \"These are becoming interesting times, are they not?\""
+    },
+    "SDSEtalkToHorusAgainOpt": {
+      "opts": [
+        "\"We need to talk about Askonia.\""
+      ]
+    },
+    "SDSEhorusTalkOpsFortuna": {
+      "opts": [
+        "\"I should tell you about Fortuna Kato's plans for Achilles Andrada.\" (explain)"
+      ]
+    },
+    "SDSEhorusTalkOpsA": {
+      "opts": [
+        "\"Have you decided which side Gens Yaribay will support in Askonia?\""
+      ]
+    },
+    "SDSEhorusTalkOpsA2": {
+      "opts": [
+        "\"Listen to yourself, Horus! You lead a great Gens, you must be decisive!\""
+      ]
+    },
+    "SDSEhorusTalkOpsB": {
+      "opts": [
+        "\"I suggest you back Fortuna's plan for Achilles.\""
+      ]
+    },
+    "SDSEhorusTalkOpsC": {
+      "opts": [
+        "\"I suggest you back Reynard against Fortuna's crazy scheme.\""
+      ]
+    },
+    "SDSEhorusTalkOpsD": {
+      "opts": [
+        "\"You need to choose yourself. By backing the Hegemony.\""
+      ]
+    },
+    "SDSEhorusTalkOpsE": {
+      "opts": [
+        "\"Yes, we should wait before taking action.\" (delay)"
+      ]
+    },
+    "SDSEhorusTalkFortunaReturn": {
+      "en": "\"Firstly it implies a diminishment. She could have simply contacted me herself as a sign of respect. But it may also serve as an affordance which concedes to me a greater range of response. Were I to deny her in a direct negotiation, it might close the door of possibility upon certain concessions due to a perceived loss of face. So in another sense, she is requesting terms. A counter-proposal.\"\n\nHe appears to consider the possibilities in a signalling-game perhaps too subtle for an outsider to the Gens system to quite appreciate.\n\nOr he's overthinking it.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusTalkFortunaReturn2": {
+      "en": "\"Of course,\" he says after a long pause, \"this means Achilles will make a counter-declaration.\"\n\nHe looks at you through the link. \"Very soon.\""
+    },
+    "SDSEhorusTalkAsel": {
+      "en": "\"Sides, sides, hm,\" he rubs his chin. \"There are many forces at work here, $titlePL. Many perspectives to consider.\"\n\n\"I'm, I'm-\" Horus coughs and clears his throat, then is discouraged to find that the question has become no easier to answer.\n\n\"Perhaps I shall take a cautious approach,\" he concludes. \"Wait and see in order to act at an appropriate time.\""
+    },
+    "SDSEhorusTalkA2sel": {
+      "en": "At once, his jaw tightens in anger, and he almost speaks.\n\nBut after a moment he releases a breath, appearing to accept the validity of your criticism.\n\n\"You are correct,\" hey says, eyes closed, \"$titlePL. It is my burden and duty to lead.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusTalkA3": {
+      "en": "He takes a deep breath.\n\n\"This appears to be turning into a Second Askonia Crisis. And I fear it is an opportunity to work toward the goal I have elaborated previously - to take a step, perhaps, toward bringing the Persean Sector together.\"\n\n\"Reconciliation with the Hegemony,\" he says softly.\n\nHorus looks through the link. \"It is you that provided me with what I needed - a direct, secure line of communication with the High Hegemon. And now I am presented with the opportunity where concrete action can be taken. It feels like a cliff, but... to fly, you must believe.\"\n\n\"Thank you, $titlePL.\" He smiles, in a far-off way. \"For clarity.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusTalkBsel": {
+      "en": "\"You truly believe I ought? It would be undermining the Prime Demarchon... it may weaken the League. Fortuna and I agree on many things, and much to do with Reynard, but her vision is,\" he considers his words. \"It is limited, and I think stubbornly small-minded in some respects. Take for instance her bigotry against the Luddics...\"",
+      "opts": [
+        "\"Nothing else will break Reynard's strangehold. You must support Fortuna.\"",
+        "\"On second thought, there's much to consider.\" (back)"
+      ]
+    },
+    "SDSEhorusTalkCsel": {
+      "en": "\"You truly believe so?\"\n\nHe looks strained. \"I suppose my Gens has much to gain if Fortuna's plans fail. And to be second is no shameful thing. I must look first to the safety of Gens Yaribay...our future is inexorably bound to Gens Hannan given the present state of affairs.\"\n\nHe pauses, then muses, \"There will always be more opportunities, in time...\"",
+      "opts": [
+        "\"Do it. Gens Yaribay will be rewarded for your loyalty.\"",
+        "\"On second thought, there's much to consider.\" (back)"
+      ]
+    },
+    "SDSEhorusTalkDsel": {
+      "en": "\"The Hegemony,\" he says.\n\n\"It's risky, very risky. They must destroy the Sindrian Diktat as a polity. There is sure to be much chaos in the aftermath...\"",
+      "opts": [
+        "\"You must, though. This is your chance!\"",
+        "\"On second thought, there's much to consider.\" (back)"
+      ]
+    },
+    "SDSEhorusTalkBackSel": {
+      "en": "\"A wise move, I'm sure,\" Horus says uneasily."
+    },
+    "SDSEhorusTalkBackSelB": {
+      "en": "\"A wise move, I'm sure,\" Horus says uneasily."
+    },
+    "SDSEhorusTalkBackSelC": {
+      "en": "\"A wise move, I'm sure,\" Horus says uneasily."
+    },
+    "SDSEhorusTalkDeclineSel": {
+      "en": "\"As you would have it,\" Horus says, frown growing."
+    },
+    "SDSEhorusTalkDeclineSelB": {
+      "en": "\"As you would have it,\" Horus says, frown growing."
+    },
+    "SDSEhorusTalkDeclineSelD": {
+      "en": "\"As you would have it,\" Horus says, frown growing."
+    },
+    "SDSEhorusSelectSide": {
+      "en": "\"You speak with conviction and clarity. I shall seriously consider your counsel, $titlePL.\""
+    },
+    "SDSEhorusSelectSideDuring": {
+      "en": "\"You speak with conviction and clarity. I believe... I do believe I shall do as you suggest, $titlePL.\"\n\nHe still looks uneasy, but a sense of confidence in having made a hard decision settles in his expression."
+    },
+    "SDSEhorusSelectSideCommentA": {
+      "en": "He pauses. \"I appreciated your... discretion. With the Menes situation. Now too.\""
+    },
+    "SDSEhorusSelectSideCommentB": {
+      "en": "He pauses. \"Your assistance in opening contact with High Hegemon Daud was much appreciated. Now, too.\""
+    },
+    "SDSEhorusSelectSideCommentC": {
+      "en": "He pauses. \"Your assistance in opening contact with the High Hegemon was much appreciated,\" he says. \"To say nothing of your... discretion with the Menes situation. Just so, now.\""
+    },
+    "SDSEhorusSelectSideFort": {
+      "en": "\"Well then,\" he sits up. \"I shall have to arrange a meeting with Fortuna Kato. It's time we spoke vis-a-vis.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideFortSDR": {
+      "en": "\"Well then,\" he sits up. \"I shall meet Fortuna Kato as soon as possible. It's time we spoke vis-a-vis.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideRey": {
+      "en": "\"Well then,\" he sits up. \"I shall make inquiries with the office of the Prime Demarchon to ascertain Reynard's policies concerning Gens Kato. Common orbit may yet be found.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideReySDR": {
+      "en": "\"Well then,\" he sits up. \"I shall reach out to the office of the Prime Demarchon and offer my support against Fortuna's reckless plans.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideFallback": {
+      "en": "\"Well then,\" he sits up. \"I have inquiries and envoys to send, if you do not mind.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideHeg": {
+      "en": "\"I must speak with my envoys, reach out to certain contacts. There is much to arrange. We must speak again when the conflict breaks into the open.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideHegAsk": {
+      "en": "\"We must...\"\n\nHe pauses.\n\n\"Do I have your support in what I aim to accomplish? I would be remiss not to ask you explicitly. You are not my employee, nor am I your patron.\"",
+      "opts": [
+        "\"Of course. I consider us partners in this endeavor.\"",
+        "\"No, you chose your path. I must choose my own.\""
+      ]
+    },
+    "SDSEhorusSelectSideHegAsk2": {
+      "en": "\"I am glad to hear that.\" His smile is genuine."
+    },
+    "SDSEhorusSelectSideHeg2": {
+      "en": "\"In truth, I've had my eyes on the Askonia situation for some time. The history of Opis, of... Andrada. It is at the center of the conflict between League and Hegemony.\"\n\nHe waves a hand, brushing the past away.\n\n\"There is a man, a contact, on Nortia. He is an organizer for the Askonia Charterist Alliance. The Hegemony favors his organization.\"\n\n\"So shall I. Give him supplies, fuel, credits - whatever he needs. My people will arrange a meeting.\""
+    },
+    "SDSEhorusSelectSideHeg2optsA": {
+      "opts": [
+        "\"Nortia. The ACA. Got it.\""
+      ]
+    },
+    "SDSEhorusSelectSideHeg2optsB": {
+      "opts": [
+        "\"Arnaud Iscare? I've spoken with him already, yes.\""
+      ]
+    },
+    "SDSEhorusSelectSideHeg2optsC": {
+      "opts": [
+        "\"Arnaud Iscare? I've already given him everything the ACA required.\""
+      ]
+    },
+    "SDSEhorusSelectSideHeg3": {
+      "en": "Horus sounds more confident somehow, a new sense of purpose driving him as he lays out plans.\n\n\"I'll have my Gens provide you with a warehouse on Kazeron containing everything you need. And credits.\""
+    },
+    "SDSEhorusSelectSideHeg3met": {
+      "en": "\"Oh, that is most fortuitous! A most driven man, is he not?\"\n\nHe smiles, a new sense of purpose driving him. \"I'll have my Gens provide you with a warehouse on Kazeron containing everything you need.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideHeg3done": {
+      "en": "Horus furrows his brow as he taps at a datapad. Then looks up.\n\n\"That was you? Stars above... of course.\" He smiles, a new sense of purpose driving him. \"Nonetheless, I'll have my Gens provide you with a warehouse on Kazeron with fuel and supplies. I expect that you may have other contacts, or means, that might assist... our cause.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideHeg4": {
+      "en": "\"I ask, also, that you assist the rebels however you might, even those who may be somewhat at cross-purpose with the ACA. Our cause is to correct where the Hegemony went so wrong - the Sindrian Diktat itself must be destroyed, no matter which clone of the arch-mutineer would lead it.\"\n\n\"Andrada made many enemies - most of all the Hegemony - and they will thank us for helping them.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhorusSelectSideOut": {
+      "en": "\"Don't forget, $titlePL - speak with Finlay Siyavong. But remember above all that he cannot give you orders, only advice. You need not do as he says.\"\n\nHorus picks up his TriPad again, and hums approvingly as he flicks through notifications. He looks up.\n\n\"I believe that is all?\""
+    },
+    "SDSEhorusSelectSideOutC": {
+      "en": "\"Don't forget, $titlePL - speak with Finlay Siyavong. But remember above all that he cannot give you orders, only advice. You need not do as he says.\"\n\nHorus picks up his TriPad again, and hums approvingly as he flicks through notifications. He looks up.\n\n\"I believe that is all?\""
+    },
+    "SDSEhorusSelectSideOutB": {
+      "en": "Horus picks up his TriPad again, and hums approvingly as he flicks through notifications. He looks up.\n\n\"I believe that is all?\""
+    }
+  }
+}

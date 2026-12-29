@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:patterns",
+    "mode": "add_diacritics",
+    "part": "java_pat_011",
+    "count": 73
+  },
+  "items": {
+    "jp0386": {
+      "en": "^Activate %s to get to (.+?) more quickly\\.$",
+      "vi_old": "Kich hoat %s de toi $1 nhanh hon.",
+      "note": "regex_replacement"
+    },
+    "jp0387": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% armor damage taken$",
+      "vi_old": "$1-$2% sat thuong Armor nhan vao",
+      "note": "regex_replacement"
+    },
+    "jp0388": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% missile hitpoints$",
+      "vi_old": "$1+$2% mau ten lua",
+      "note": "regex_replacement"
+    },
+    "jp0389": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) maximum flux vents$",
+      "vi_old": "$1+$2 flux vents toi da",
+      "note": "regex_replacement"
+    },
+    "jp0390": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) maximum burn level$",
+      "vi_old": "$1+$2 toc do Burn toi da",
+      "note": "regex_replacement"
+    },
+    "jp0391": {
+      "en": "^(.+) suffers damage from (.+) activation$",
+      "vi_old": "$1 bi hu hai khi kich hoat $2",
+      "note": "regex_replacement"
+    },
+    "jp0392": {
+      "en": "^(- )?\\+%s cargo capacity \\(maximum: %s\\)$",
+      "vi_old": "$1+%s suc chua hang hoa (toi da: %s)",
+      "note": "regex_replacement"
+    },
+    "jp0393": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% hull damage taken$",
+      "vi_old": "$1-$2% sat thuong Hull nhan vao",
+      "note": "regex_replacement"
+    },
+    "jp0394": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% overload duration$",
+      "vi_old": "$1-$2% thoi gian Overload",
+      "note": "regex_replacement"
+    },
+    "jp0395": {
+      "en": "^(- )?(\\d+(?:\\.\\d+)?)% faster repair rate$",
+      "vi_old": "$1Toc do sua chua nhanh hon $2%",
+      "note": "regex_replacement"
+    },
+    "jp0396": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% detected-at range$",
+      "vi_old": "$1-$2% tam bi dich phat hien",
+      "note": "regex_replacement"
+    },
+    "jp0397": {
+      "en": "^Leave the old spacer to (?:his|her) rest$",
+      "vi_old": "De nguoi tho khong gian gia yen nghi",
+      "note": "regex_replacement"
+    },
+    "jp0398": {
+      "en": "^(- )?\\+%s fuel capacity \\(maximum: %s\\)$",
+      "vi_old": "$1+%s suc chua nhien lieu (toi da: %s)",
+      "note": "regex_replacement"
+    },
+    "jp0399": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% ordnance points$",
+      "vi_old": "$1+$2% diem OP",
+      "note": "regex_replacement"
+    },
+    "jp0400": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% maneuverability$",
+      "vi_old": "$1+$2% do co dong",
+      "note": "regex_replacement"
+    },
+    "jp0401": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% fuel consumption$",
+      "vi_old": "$1-$2% tieu hao nhien lieu",
+      "note": "regex_replacement"
+    },
+    "jp0402": {
+      "en": "^ECM rating: (\\d+(?:\\.\\d+)?%)( \\(max\\))?$",
+      "vi_old": "ECM ham doi: $1$2",
+      "note": "regex_replacement"
+    },
+    "jp0403": {
+      "en": "^(- )?\\+%s damage dealt \\(maximum: %s\\)$",
+      "vi_old": "$1+%s sat thuong gay ra (toi da: %s)",
+      "note": "regex_replacement"
+    },
+    "jp0404": {
+      "en": "^(\\d+(?:\\.\\d+)?)% enemy ecm neutralized$",
+      "vi_old": "Vo hieu hoa $1% ECM dich",
+      "note": "regex_replacement"
+    },
+    "jp0405": {
+      "en": "^\\\"So good to see you again,\\s*(.+?)!\\\"$",
+      "vi_old": "\"Rat vui duoc gap lai ban, $1!\"",
+      "note": "regex_replacement"
+    },
+    "jp0406": {
+      "en": "^(- )?%s faster command point recovery$",
+      "vi_old": "$1Hoi diem chi huy nhanh hon %s",
+      "note": "regex_replacement"
+    },
+    "jp0407": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% flux capacity$",
+      "vi_old": "$1+$2% suc chua Flux",
+      "note": "regex_replacement"
+    },
+    "jp0408": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) command points$",
+      "vi_old": "$1+$2 diem chi huy",
+      "note": "regex_replacement"
+    },
+    "jp0409": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% accessibility$",
+      "vi_old": "$1+$2% kha nang tiep can (Accessibility)",
+      "note": "regex_replacement"
+    },
+    "jp0410": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% fuel salvaged$",
+      "vi_old": "$1+$2% nhien lieu truc vot duoc",
+      "note": "regex_replacement"
+    },
+    "jp0411": {
+      "en": "^Out of ([A-Za-z0-9][A-Za-z0-9 \\-']+)$",
+      "vi_old": "Het $1",
+      "note": "regex_replacement"
+    },
+    "jp0412": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% weapon recoil$",
+      "vi_old": "$1-$2% do giat vu khi",
+      "note": "regex_replacement"
+    },
+    "jp0413": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% sensor range$",
+      "vi_old": "$1+$2% tam cam bien",
+      "note": "regex_replacement"
+    },
+    "jp0414": {
+      "en": "^-(\\d+(?:\\.\\d+)?)% enemy weapon range$",
+      "vi_old": "-$1% tam ban vu khi dich",
+      "note": "regex_replacement"
+    },
+    "jp0415": {
+      "en": "^(.+): supporting the opposing side\\.$",
+      "vi_old": "$1: chi vien cho phe doi lap.",
+      "note": "regex_replacement"
+    },
+    "jp0416": {
+      "en": "^(- )?\\+%s top speed \\(maximum: %s\\)$",
+      "vi_old": "$1+%s toc do toi da (toi da: %s)",
+      "note": "regex_replacement"
+    },
+    "jp0417": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% damage taken$",
+      "vi_old": "$1-$2% sat thuong nhan vao",
+      "note": "regex_replacement"
+    },
+    "jp0418": {
+      "en": "^(- )?(\\d+(?:\\.\\d+)?)% larger fleets$",
+      "vi_old": "$1Ham doi lon hon $2%",
+      "note": "regex_replacement"
+    },
+    "jp0419": {
+      "en": "^Learned location of (.+?) blueprint$",
+      "vi_old": "Da biet vi tri ban thiet ke $1",
+      "note": "regex_replacement"
+    },
+    "jp0420": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% fleet size$",
+      "vi_old": "$1+$2% quy mo ham doi",
+      "note": "regex_replacement"
+    },
+    "jp0421": {
+      "en": "^Deliver AI core to (.+?) at Ancyra$",
+      "vi_old": "Giao AI Core cho $1 tai Ancyra",
+      "note": "regex_replacement"
+    },
+    "jp0422": {
+      "en": "^Deliver report to (.+?) at Jangala$",
+      "vi_old": "Giao bao cao cho $1 tai Jangala",
+      "note": "regex_replacement"
+    },
+    "jp0423": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% top speed$",
+      "vi_old": "$1+$2% toc do toi da",
+      "note": "regex_replacement"
+    },
+    "jp0424": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) stability$",
+      "vi_old": "$1+$2 do on dinh",
+      "note": "regex_replacement"
+    },
+    "jp0425": {
+      "en": "^Ready in (\\d+(?:\\.\\d+)?) seconds$",
+      "vi_old": "San sang sau $1 giay",
+      "note": "regex_replacement"
+    },
+    "jp0426": {
+      "en": "^(.+) performed emergency repairs$",
+      "vi_old": "$1 da sua chua khan cap",
+      "note": "regex_replacement"
+    },
+    "jp0427": {
+      "en": "^Link in (\\d+(?:\\.\\d+)?) seconds$",
+      "vi_old": "Ket noi sau $1 giay",
+      "note": "regex_replacement"
+    },
+    "jp0428": {
+      "en": "^Contact (.+?) and retrieve data$",
+      "vi_old": "Lien lac voi $1 va thu thap du lieu",
+      "note": "regex_replacement"
+    },
+    "jp0429": {
+      "en": "^Deliver data to (.+?) at Ancyra$",
+      "vi_old": "Giao du lieu cho $1 tai Ancyra",
+      "note": "regex_replacement"
+    },
+    "jp0430": {
+      "en": "^-(\\d+(?:\\.\\d+)?)% weapon range$",
+      "vi_old": "-$1% tam ban vu khi",
+      "note": "regex_replacement"
+    },
+    "jp0431": {
+      "en": "^Return to (.+?) with the ships$",
+      "vi_old": "Quay ve gap $1 cung cac tau thu hoi",
+      "note": "regex_replacement"
+    },
+    "jp0432": {
+      "en": "^(.+): supporting your forces\\.$",
+      "vi_old": "$1: chi vien cho luc luong cua ban.",
+      "note": "regex_replacement"
+    },
+    "jp0433": {
+      "en": "^(.+): supporting the enemy\\.$",
+      "vi_old": "$1: chi vien cho phe dich.",
+      "note": "regex_replacement"
+    },
+    "jp0434": {
+      "en": "^(.+?) Blueprint - Recovered$",
+      "vi_old": "Ban Thiet Ke $1 - Da thu hoi",
+      "note": "regex_replacement"
+    },
+    "jp0435": {
+      "en": "^Agree to (?:his|her) terms$",
+      "vi_old": "Dong y voi dieu kien cua nguoi do",
+      "note": "regex_replacement"
+    },
+    "jp0436": {
+      "en": "^The item is inside (.+?)\\.$",
+      "vi_old": "Mon do nam ben trong $1.",
+      "note": "regex_replacement"
+    },
+    "jp0437": {
+      "en": "^(- )?\\+%s fuel production$",
+      "vi_old": "$1+%s san luong nhien lieu",
+      "note": "regex_replacement"
+    },
+    "jp0438": {
+      "en": "^The item inside a (.+?)\\.$",
+      "vi_old": "Mon do nam ben trong mot $1.",
+      "note": "regex_replacement"
+    },
+    "jp0439": {
+      "en": "^Learned location of (.+?)$",
+      "vi_old": "Da biet vi tri cua $1",
+      "note": "regex_replacement"
+    },
+    "jp0440": {
+      "en": "^(.+): joining the enemy\\.$",
+      "vi_old": "$1: gia nhap phe dich.",
+      "note": "regex_replacement"
+    },
+    "jp0441": {
+      "en": "^(- )?\\+%s command points$",
+      "vi_old": "$1+%s diem chi huy",
+      "note": "regex_replacement"
+    },
+    "jp0442": {
+      "en": "^(.+?) Blueprint Location$",
+      "vi_old": "Vi Tri Ban Thiet Ke $1",
+      "note": "regex_replacement"
+    },
+    "jp0443": {
+      "en": "^Neural transfer in (.+)$",
+      "vi_old": "Chuyen giao than kinh sau $1",
+      "note": "regex_replacement"
+    },
+    "jp0444": {
+      "en": "^Contact (.+?) at Ancyra$",
+      "vi_old": "Lien lac voi $1 tai Ancyra",
+      "note": "regex_replacement"
+    },
+    "jp0445": {
+      "en": "^(.+) \\(partial effect\\)$",
+      "vi_old": "$1 (hieu qua mot phan)",
+      "note": "regex_replacement"
+    },
+    "jp0446": {
+      "en": "^Interdict! \\((\\d+)s\\)$",
+      "vi_old": "Bi chan duong! ($1s)",
+      "note": "regex_replacement"
+    },
+    "jp0447": {
+      "en": "^(.+) \\(full effect\\)$",
+      "vi_old": "$1 (hieu qua toi da)",
+      "note": "regex_replacement"
+    },
+    "jp0448": {
+      "en": "^Destination:\\s*(.+)$",
+      "vi_old": "Diem den: $1",
+      "note": "regex_replacement"
+    },
+    "jp0449": {
+      "en": "^Destination: (.+)$",
+      "vi_old": "Diem den: $1",
+      "note": "regex_replacement"
+    },
+    "jp0450": {
+      "en": "^(.+?) - Recovered$",
+      "vi_old": "$1 - Da thu hoi",
+      "note": "regex_replacement"
+    },
+    "jp0451": {
+      "en": "^%s units to (.+)$",
+      "vi_old": "%s don vi den $1",
+      "note": "regex_replacement"
+    },
+    "jp0452": {
+      "en": "^Delivery - (.+)$",
+      "vi_old": "Giao hang - $1",
+      "note": "regex_replacement"
+    },
+    "jp0453": {
+      "en": "^Sneak into (.+)$",
+      "vi_old": "Len dot nhap vao $1",
+      "note": "regex_replacement"
+    },
+    "jp0454": {
+      "en": "^(.+?) Location$",
+      "vi_old": "Vi Tri $1",
+      "note": "regex_replacement"
+    },
+    "jp0455": {
+      "en": "^Faction: (.+)$",
+      "vi_old": "Phe phai: $1",
+      "note": "regex_replacement"
+    },
+    "jp0456": {
+      "en": "^(.+) \\(off\\)$",
+      "vi_old": "$1 (tat)",
+      "note": "regex_replacement"
+    },
+    "jp0457": {
+      "en": "^Target: (.+)$",
+      "vi_old": "Muc tieu: $1",
+      "note": "regex_replacement"
+    },
+    "jp0458": {
+      "en": "^(.+) \\(on\\)$",
+      "vi_old": "$1 (bat)",
+      "note": "regex_replacement"
+    }
+  }
+}

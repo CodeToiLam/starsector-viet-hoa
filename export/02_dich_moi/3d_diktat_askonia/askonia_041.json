@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_041",
+    "count": 60
+  },
+  "items": {
+    "SDSEvisitRelayForRaoUpload2": {
+      "en": "\"This'll take a minute,\" says Tech. \"It's big. Don't know what Rao's cooked up, considering, uh.\"\n\nWith an apologetic look your tech officer shuts up and adopts a stiff at-attention posture as if to make up for the breach of protocol.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayForRaoUpload4": {
+      "en": "\"That's it, ah, $playerSirOrMadam,\" Tech reports. \"Confirmation ping returns true. Lots of traffic...\"\n\nA quick salute and they retreat to their post in a secondary ops-lab."
+    },
+    "SDSEvisitRelayForRaoUpload4hyder": {
+      "en": "\"That's it, ah, $playerSirOrMadam,\" Tech reports. \"Confirmation ping returns true. Lots of traffic...\"\n\nA quick salute and they retreat to their post in a secondary ops-lab.",
+      "opts": [
+        "Open a link to Oxana Hyder's fleet"
+      ]
+    },
+    "SDSEvisitRelayTalkHector": {
+      "en": "Your tech officer gives a casual salute and looks to ops - who nods - then taps something on a datapad.\n\nThey were excited about the operation from the start; one is not often tested by hacking major faction-owned comm relays as the consequences are dire indeed - and that's if one survives the nearly inevitable hostile fleet action carried out at the first sign of someone tampering with 'essential infrastructure'.\n\n\"Intialized intrusion/search suite. Connecting, $playerSirOrMadam. Uploading package to remote datacore...\" ",
+      "opts": [
+        "\"Keep me posted. High-level. I don't need every detail.\""
+      ]
+    },
+    "SDSEvisitRelayTalkHector2": {
+      "en": "\"Um. Um,\" Tech stutters. \"$PlayerSirOrMadam?\"",
+      "opts": [
+        "\"Yes? I said high-level updates only.\""
+      ]
+    },
+    "SDSEvisitRelayTalkHector3": {
+      "en": "\"Found a comms-ID,\" your technology officer says, disappointment cutting through their usual enthusiasm.\n\n\"Hector Andrada. Office of, uh. It says Office of Supreme Executor of the Sindrian Diktat.\" \n\nThey turn to look at you.",
+      "opts": [
+        "\"That'd be him. Comms, put me through.\""
+      ]
+    },
+    "SDSEvisitRelayTalkHector4": {
+      "en": "The connection stutters through a series of hyperwave adjustment cycles, then proceeds to a holding signal- awaiting pickup.\n\nYour comms officer assures you that the signal should appear to be from a lieutenant star marshal ensconced in the star fortress of Sindria. A priority signal, even.\n\nThe link shudders, flashes an ornate crest of the Supreme Executor, then returns to a holding pattern.",
+      "opts": [
+        "Wait."
+      ]
+    },
+    "SDSErelayHyderSel": {
+      "en": "The connection stutters through a series of hyperwave adjustment cycles, then proceeds to a holding signal- awaiting pickup.\n\nAfter a moment, Hyder herself appears, at attention.\n\nA look of shock flashes across her face as she registers it is indeed you she is looking at, not a lieutenant star marshal ensconced in the star fortress orbiting Sindria, as she expected.",
+      "opts": [
+        "\"Deputy Star Marshal Hyder. We have much to discuss.\"",
+        "\"Hi, remember me?\""
+      ]
+    },
+    "SDSErelayCadenSel": {
+      "en": "The connection stutters through a series of hyperwave adjustment cycles, then proceeds to a holding signal- awaiting pickup.\n\nAs your comms officer has assured you, the signal should appear to be from a lieutenant star marshal ensconced in the star fortress of Sindria. No reason why Caden shouldn't pick up a priority signal.\n\nThe link shudders, flashes, then returns to the holding signal.",
+      "opts": [
+        "Wait."
+      ]
+    },
+    "SDSErelayMacarioSel": {
+      "en": "It takes more than a few minutes for the comms to bounce between what you assume are low-level functionaries who, luckily, read the request tags without summoning the courage to ask you your business directly.\n\nBut, finally, Dolos Macario appears before you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSErelayTransition1": {
+      "en": "\"$PlayerSirOrMadam, you're going to want to see this. Picked it up from the relay. Full broadcast, priority override of commercial bands. Content sweep flagged high interest.\"\n\nAn announcement from Sindria, holofeed. Almost, but not quite, live.",
+      "opts": [
+        "Pull it up on your display"
+      ]
+    },
+    "SDSEvisitRelayTalkMacario1": {
+      "en": "\"Captain.\"\n\nChief High Inspector-General Dolos Macario grins at you with a bony rictus.\n\n\"What a surprise,\" he says, unsurprised.",
+      "opts": [
+        "\"We need to talk.\"",
+        "\"You seem unsurprised.\"",
+        "\"You seem to have misunderstood our... partnership.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacario2a": {
+      "en": "He smirks knowingly."
+    },
+    "SDSEvisitRelayTalkMacario2b": {
+      "en": "He smirks, knowingly."
+    },
+    "SDSEvisitRelayTalkMacario2": {
+      "en": "\"Oh, did-\" His voice fills with feigned concern. \"Did you hear troubling rumors on the holo? I owe you my most sincere apologies. A ruse becomes necessary from time to time, you see. It may be hard to appreciate from your position but I work... very hard.\" His eyes turn down as he adjusts his uniform. \"Very hard to ensure my plans are...\"\n\nHe turns to look at what must be a mirror to attach another medal to his coat, then straightens his collar.\n\n\"Perfect.\"\n\nHe turns back toward the feed with an impish look."
+    },
+    "SDSEvisitRelayTalkMacario2optsA": {
+      "opts": [
+        "\"Let's start with rescinding the kill order. Then my commission reinstated.\"",
+        "\"Cutting me out would be a mistake. We could rule Askonia.\"",
+        "\"I expected no less; power is a game. What's our next step?\"",
+        "\"Are you trying to discard me, Dolos? You wouldn't be so foolish.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacario2optsB": {
+      "opts": [
+        "\"Let's start with rescinding the kill order. Then my commission reinstated.\"",
+        "\"I expected no less; power is a game. What's our next step?\"",
+        "\"I am loyal to the Sindrian Ditkat. We need to work together.\"",
+        "\"I am loyal to the Blood of Andrada, Dolos. Not you.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMac2optsDefault": {
+      "opts": [
+        "\"Are you trying to discard me, Dolos? You wouldn't be so foolish.\"",
+        "\"I want my commission back, Dolos.\"",
+        "\"You call this a ruse? The fleets of the Diktat are hunting me!\"",
+        "\"I am loyal to the Sindrian Ditkat, Dolos. We can still fix this.\"",
+        "\"I am loyal to Andrada, Dolos. Not you. You've gone too far.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacCyn3a": {
+      "en": "He blinks at you, perhaps even surprised.\n\n\"I have,\" he emphasizes the word outrageously, \"made a mistake. I did not credit you with quite that scale of ambition.\"\n\nHe looks back to his mirror, adjusting a stray hair. \"It doesn't become you,\" he says. Then an odd sound escapes his throat.\n\n\"You'll be watching the public comms, I trust?\" His eyes dart back to the feed. \"What with hacking our comms relay. A capital crime, mind.\"\n\nHe gives a one-shoulder shrug, setting medals ajingle.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayTalkMacario2c": {
+      "en": "He looks back to his mirror, adjusting a stray hair. \n\n\"You'll get everything you deserve, captain. Have faith.\" An odd sound escapes his throat. \"There will be... news.\"\n\n\"You'll be watching, I trust?\" His eyes dart to the feed. \"What with having hacked into our comms relay. A capital crime, mind.\"\n\nHe gives a one-shoulder shrug, setting his medals ajingle.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayTalkMacario3a": {
+      "en": "He looks back to his mirror. Adjusts a stray hair. \n\n\"You'll get everything you deserve, captain. Hold faith. There will be some... very important news.\"\n\n\"You'll be watching?\" His eyes dart to the feed. \"Of course you will. What with having hacked into our comms relay. A capital crime, mind.\"\n\nHe gives a one-shoulder shrug, setting his medals ajingle.",
+      "opts": [
+        "\"My demand stands. I swore an oath.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacario3b": {
+      "en": "He looks back to his mirror, adjusting a stray hair. \n\n\"You will wait right there, captain. We have to, ah, link up. Keep faith! There is important news coming.\"\n\n\"You'll be watching the feeds, I trust,\" he says. \"What with having hacked into our comms relay.\"\n\nHe gives a one-shoulder shrug, setting his medals ajingle.",
+      "opts": [
+        "\"You want me to wait here - for what? An ambush?\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacario3c": {
+      "en": "He looks back to his mirror, adjusting a stray hair. \n\n\"And you've given them some good practice. Maintain your faith. There is... very important news coming.\"\n\n\"You'll be watching, I trust?\" His eyes dart to the feed. \"What with having hacked into our comms relay. A capital crime, mind.\"\n\nHe gives a one-shoulder shrug, setting his medals ajingle.",
+      "opts": [
+        "\"This isn't about faith. You need to call off the hunt.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacario3d": {
+      "en": "He looks back to his mirror, adjusting a stray hair. \n\n\"We all have our part to play, captain. Maintain your faith. There will be... very important news coming.\"\n\n\"You'll be watching, I trust?\" His eyes dart to the feed. \"What with having hacked into our comms relay. A capital crime against the Diktat, mind.\"\n\nHe gives a one-shoulder shrug, setting his medals ajingle."
+    },
+    "SDSEvisitRelayTalkMacario3e": {
+      "en": "He looks back to his mirror, adjusting a stray hair. A smile flickers over his thin lips.\n\n\"I admire your loyalty, captain. We can't all be one of Andrada's New Men, can we? Hold that faith. There will be... important news concerning the future of the Sindrian Diktat.\"\n\n\"You'll be watching, I trust?\" His eyes dart to the feed. \"What with having hacked our comms relay. A capital crime, mind.\"\n\nHe gives a little one-shoulder shrug, setting medals ajingle."
+    },
+    "SDSEvisitRelayTalkMacario3opts": {
+      "opts": [
+        "\"You need me, Dolos. No one can do what I can do.\"",
+        "\"I'm going to clear my name with or without your help.\"",
+        "\"Hector will hear of this.\"",
+        "\"You put me in this position. Your 'ruse', your lies.\""
+      ]
+    },
+    "SDSEvisitRelayTalkMacario4b": {
+      "en": "Macario's teeth flash; it couldn't be called a smile."
+    },
+    "SDSEvisitRelayTalkMacario4c": {
+      "en": "\"He will.\" Macario's teeth flash. \"I'll make sure of it.\""
+    },
+    "SDSEvisitRelayTalkMacario4d": {
+      "en": "Macario's teeth flash; it couldn't be called a smile."
+    },
+    "SDSEvisitRelayTalkMacario4": {
+      "en": "He lifts his cap, black, bearing the gold wings of the Diktat. He doesn't put it on quite yet.\n\n\"It'll soon be done,\" he says quietly, his eyes focused elsewhere.\n\nThe comms snap off, leaving you with the darkness.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayTalkHectorOpen1": {
+      "en": "\"Captain.\"\n\nChief High Inspector-General Dolos Macario grins at you, a bony rictus.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayTalkHectorOpen2a": {
+      "en": "\"What a pleasant surprise.\"\n\n\"Oh-\" He feigns concern, \"were you trying to contact the Supreme Executor? I apologize; he's still... getting prepared.\"\n\nMacario suppresses something- a laugh? - with a choked sound."
+    },
+    "SDSEvisitRelayTalkHectorOpen2b": {
+      "en": "\"I'm sure he'll be along shortly.\"\n\nHe turns to look at what must be a mirror, and attaches another medal to his coat, then adjusts the collar.\n\n\"Perfect.\"\n\nHe looks back into the feed, impishly.",
+      "opts": [
+        "\"You're not going to get away with this.\"",
+        "\"I'm going to stop you, Dolos.\"",
+        "\"I'm going to kill you, Dolos.\"",
+        "\"You made a terrible mistake! My loyalty to the Sindrian Diktat is undiminished!\""
+      ]
+    },
+    "SDSEvisitRelayTalkCaden2": {
+      "en": "\"Captain.\"\n\nChief High Inspector-General Dolos Macario grins at you, a bony rictus."
+    },
+    "SDSEvisitRelayTalkCaden3a": {
+      "en": "\"What a pleasant surprise. Oh-\" He feigns concern, \"were you trying to contact Horacio? I apologize; he's still... preparing himself.\"\n\nMacario suppresses something- a laugh? - with an odd gulp.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayTalkCaden3b": {
+      "en": "\"I'm sure he'll be along shortly,\" he manages after a moment, then turns to look at what must be a mirror, attaches another medal to his coat, then adjusts his collar.\n\n\"Perfect.\"\n\nHe looks back into the feed, impishly.",
+      "opts": [
+        "\"You're not going to get away with this.\"",
+        "\"I'm going to stop you, Dolos.\"",
+        "\"I'm going to kill you, Dolos.\"",
+        "\"You made a terrible mistake! My loyalty to the Sindrian Diktat is undiminished!\""
+      ]
+    },
+    "SDSEvisitRelayDolosOpenA": {
+      "en": "\"I already have.\"\n\nHis grin stretches painfully.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosOpenB": {
+      "en": "\"You've already failed.\"\n\nHis grin stretches painfully.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosOpenC": {
+      "en": "\"I've made it a point to forget how many times I've been told precisely that.\"\n\nHis face splits into a painful-looking grin.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosOpenD": {
+      "en": "This earns you a look of surprise.\n\n\"Captain, I don't-\" he begins, then halts, almost as if embarrassed.\n\n\"You'll have to explain what you mean.\"",
+      "opts": [
+        "\"I am committed to the Andradan principles! Despite your wavering, I intend to uphold my pledge!\"",
+        "\"You're a traitor, Macario, and I'll destroy you - to save the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEvisitRelayDolosOpenD2a": {
+      "en": "\"How... how telling.\"\n\nHe wears a strange expression as he examines you anew through the link for a moment. Then he shifts his uniform, assembling a stern, proud look. Perfect for the holos.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosOpenD3": {
+      "en": "He speaks without awaiting a response.\n\n\"There is news of great import regarding the future of the Sindrian Diktat. I'll send a fleet to escort you so that your situation can be... corrected.\" He blinks. \"You may yet prove your loyalty to the blood of Andrada by... serving as an example.\"\n\nHe lifts his cap, black, bearing the gold wings of the Diktat. He doesn't put it on quite yet.\n\nThen the comms snap off, leaving you with only the darkness.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosOpenD2b": {
+      "en": "He nods, now. \"I see. I'm sure someone will find your devotion admirable, although...\"\n\nThen he shrugs, a mocking apology.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosEnd": {
+      "en": "\"Now away with you. I have a ceremony to attend; I'm sure you'll be watching.\"\n\nHe turns back to the link for just a moment.\n\n\"Have the dignity to die... soonish, will you?\"\n\nThe comms snap off.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEvisitRelayDolosEnd2": {
+      "en": "You hear your comms officer's voice.\n\n\"$PlayerSirOrMadam. I apologize for the intrusion, but there's an alert.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSErelayHyderStart1": {
+      "en": "She swats the privacy field control, and a vague blurriness grows around her."
+    },
+    "SDSEHyderGreetingTrustNegA": {
+      "en": "\"You.\" She spits the word.\n\n\"I recall you all but declared yourself Supreme Executor the last time we spoke. You have no tact and less honor. You're nothing but Macario's pet imp, sent to tempt and corrupt.\"\n\n\"And now, what has happened? He's cut you loose? Declared you terrorist and murderer - for all I know it's true. Maybe it doesn't-\"\n\nShe pauses mid-chastisement, reaching toward her ear and turning aside.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEHyderGreetingTrustNegB": {
+      "en": "\"You.\" She spits the word.\n\n\"I recall you were Macario's lickspittle. Now he's cut you loose, it appears. Declared you his nemesis, a terrorist and murderer. For all I know it's true.\"\n\n\"I don't trust a word you-\"\n\nShe pauses mid-chastisement, reaching toward her ear and turning aside.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEHyderGreetingTrustNegC": {
+      "en": "\"You.\" She spits the word. \"Macario's lickspittle.\"\n\n\"I see he's cut you loose, declared you his nemesis. A terrorist and murderer. For all I know it's true.\"\n\n\"Now you hack our comms? Not only do you have no honor, you waste your-\"\n\nShe pauses mid-chastisement, reaching toward her ear and turning aside.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEHyderGreetingTrust0": {
+      "en": "\"Last we spoke you were acting as Macario's minion. Now you're declared his arch-nemesis, a terrorist and murderer. To speak with you is treason.\"\n\n\"Was betrayal your reward? Not that I believe Dolos, of course.\"\n\nHer expression doesn't soften.\n\n\"Not the way he tells it, anyway. Were the killings just a job? Or are you another convenient Spider's patsy whose worth is spent?\""
+    },
+    "SDSEHyderGreetingTrust0optsA": {
+      "opts": [
+        "\"It isn't like that at all. Let me explain, I have proof.\" (explain)"
+      ]
+    },
+    "SDSEHyderGreetingTrust0optsB": {
+      "opts": [
+        "\"What I have to say is more important than old disagreements.\""
+      ]
+    },
+    "SDSEHyderGreetingTrust0optsC": {
+      "opts": [
+        "\"We must join together against Macario - he threatens Philip Andrada's glorious legacy!\""
+      ]
+    },
+    "SDSEHyderGreetingTrust1": {
+      "en": "\"Captain $PlayerName.\" She pauses, then takes a deep breath.\n\n\"I do not believe Macario. At least, I don't believe whatever has happened went the way he tells it. The entire announcement... secret heirs, after all this time?\" \n\nShe looks at you, suspicious, but clearly wanting answers.",
+      "opts": [
+        "\"The existence of Andrada's clone-sons is the true part, actually.\""
+      ]
+    },
+    "SDSEHyderGreetingTrust2": {
+      "en": "\"Captain $PlayerName.\"\n\nShe pauses, then takes a deep, deliberate breath.\n\n\"I do not believe the news, the lies, which Macario has spread concerning you. I can only imagine he is, once more, attempting to tarnish the reputation of an honorable leader.\"\n\n\"Besides,\" she says, shaking her head, \"...secret heirs, hidden conspiracies suddenly revealed? After all this time?\" ",
+      "opts": [
+        "\"The existence of Andrada's clone-sons is true, actually.\""
+      ]
+    },
+    "SDSEHyderGreetingTrustToldAlready": {
+      "en": "\"Captain $PlayerName.\"\n\nShe pauses, then takes a deep, deliberate breath.\n\n\"I do not believe the news, the lies, which Macario has spread concerning you. I can only imagine he is, once more, attempting to tarnish the reputation of an honorable leader.\"\n\n\"Besides,\" she says, shaking her head, \"if the files you gave me are all true...\" ",
+      "opts": [
+        "\"They are. I've confirmed all of it.\""
+      ]
+    },
+    "SDSEHyderGreetTrustAlreadyHector": {
+      "en": "\"Captain $PlayerName.\"\n\nShe pauses, then takes a deep, deliberate breath.\n\n\"Much has happened. Philip, declared dead. Macario presenting this... clone of Philip as successor. Your files were real.\"",
+      "opts": [
+        "\"They are. I've confirmed all of it.\""
+      ]
+    },
+    "SDSEHyderGreetTrustAlreadyHector2": {
+      "en": "\"Macario's... declaration about you. What he says you did. I must assume they are lies, for I don't believe you are a child-murderer. And Dolos will lie to cover the truth, habitually.\"\n\n\"How many of them live? The clones.\"",
+      "opts": [
+        "\"It's complicated. But only one has serious backing- Achilles.\""
+      ]
+    },
+    "SDSEHyderGreetTrustAlreadyHector3": {
+      "en": "\"The Persean League,\" she says. \"Of course. Reynard Hannan is too proud of his own power to honor his word concerning the League's neutrality. And the League too decadent to stop him...\"",
+      "opts": [
+        "\"In this case, Fortuna Kato appears to be the prime mover...\""
+      ]
+    },
+    "SDSEHyderGreetTrustAlreadyHector4": {
+      "en": "\"Is that so? That does align with recent intel concerning Gens Kato. It must be some deeper plot,\" she says, brow furrowed. \"Kato would not be allowed to act unless Hannan approved, unless- who knows! It's all plot and counter-plot, receding forever.\"\n\nShe shakes her head, frustrated."
+    }
+  }
+}

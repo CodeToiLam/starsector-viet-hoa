@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "source": "data/campaign/market_conditions.csv",
+    "mode": "add_diacritics",
+    "part": "market_conditions_002",
+    "count": 77
+  },
+  "items": {
+    "market_conditions.csv::population_9::desc": {
+      "en": "A precious refuge for humanity in a dangerous galaxy, $marketName is home to billions of souls.",
+      "vi_old": "Noi tru ngu quy gia cua nhan loai giua thien ha hiem nguy, $marketName co hang ty sinh mang."
+    },
+    "market_conditions.csv::population_10::name": {
+      "en": "Population",
+      "vi_old": "Dan so"
+    },
+    "market_conditions.csv::population_10::desc": {
+      "en": "$MarketName is a dominant population center in the Sector, a rival to Old Earth as home to tens of billions of humans.",
+      "vi_old": "$MarketName la trung tam dan cu khong lo cua Sector, sanh ngang Old Earth voi hang chuc ty con nguoi."
+    },
+    "market_conditions.csv::event_food_shortage::name": {
+      "en": "Food Shortage",
+      "vi_old": "Khan hiem luong thuc"
+    },
+    "market_conditions.csv::event_food_shortage::desc": {
+      "en": "There's a temporary lack of available food on $market.\n- Stability reduced by $stabilityPenalty\n- Approximately $neededFood units of food needed to end shortage\n- Food prices increased due to lowered food supply\n- Increased reputation and experience from selling food",
+      "vi_old": "$market dang tam thoi thieu luong thuc.\n- Do on dinh giam $stabilityPenalty\n- Can khoang $neededFood don vi luong thuc de cham dut nan khan hiem\n- Gia luong thuc tang do nguon cung thap\n- Ban luong thuc tai day tang them uy tin va kinh nghiem"
+    },
+    "market_conditions.csv::recent_unrest::name": {
+      "en": "Recent Unrest",
+      "vi_old": "Bat on gan day"
+    },
+    "market_conditions.csv::recent_unrest::desc": {
+      "en": "$Market has recently experienced tumultous events with a lingering effect on stability.",
+      "vi_old": "$Market vua trai qua nhung bien co day song gio, de lai du chan xau len do on dinh."
+    },
+    "market_conditions.csv::event_trade_disruption::name": {
+      "en": "Trade Disruption",
+      "vi_old": "Dinh tre thuong mai"
+    },
+    "market_conditions.csv::event_trade_disruption::desc": {
+      "en": "Trade fleets going to or from $market are taking significant losses. Piracy or war are most likely to blame.\n\nThe following commodities are affected:\n$commoditySummary",
+      "vi_old": "Cac doan tau buon ra vao $market dang chiu ton that nang ne. Hai tac hoac chien tranh thuong la thu pham.\n\nCac mat hang bi anh huong:\n$commoditySummary"
+    },
+    "market_conditions.csv::event_smuggling::name": {
+      "en": "Smuggling",
+      "vi_old": "Buon lau"
+    },
+    "market_conditions.csv::event_smuggling::desc": {
+      "en": "$market is experiencing a high volume of smuggling activity.\n\n- Stability reduced by $smugglingPenalty",
+      "vi_old": "$market dang co hoat dong buon lau ram ro.\n\n- Do on dinh giam $smugglingPenalty"
+    },
+    "market_conditions.csv::event_bounty::name": {
+      "en": "System Bounty",
+      "vi_old": "Tien thuong he sao"
+    },
+    "market_conditions.csv::rogue_ai_core::name": {
+      "en": "Rogue AI Core",
+      "vi_old": "Loi AI noi loan"
+    },
+    "market_conditions.csv::rogue_ai_core::desc": {
+      "en": "There is a rogue AI core operating on or near $market. Its long-term plans and ambitions, beyond its own survival, are unknown.\n\nAt a minimum, the need to be on guard against its possible actions makes day-to-day operations less efficient and creates fertile ground for alarming rumours.",
+      "vi_old": "Co mot loi AI noi loan dang hoat dong tren hoac gan $market. Ke hoach dai han cua no - ngoai viec tu ton tai - van la an so.\n\nIt nhat thi viec phai luon de phong cung lam cong viec hang ngay kem hieu qua va gieo rac tin don hoang mang."
+    },
+    "market_conditions.csv::pirate_activity::name": {
+      "en": "Pirate Activity",
+      "vi_old": "Hai tac hoanh hanh"
+    },
+    "market_conditions.csv::pirate_activity::desc": {
+      "en": "There have been signs that pirates are targeting shipping and colonies in this system - from port inspectors being pressured to turn a blind eye, to inconsistencies in cargo manifests, to other increased criminal activity.\n\nThe pirates most likely have a base somewhere relatively nearby.",
+      "vi_old": "Co dau hieu hai tac dang nham vao tau buon va thuoc dia trong he sao nay - tu nhan vien cang bi ep nham mat lam ngo cho den nhung sai lech trong van don hang hoa.\n\nRat co the chung co mot can cu an nau gan day."
+    },
+    "market_conditions.csv::hostile_activity::name": {
+      "en": "Hostile Activity",
+      "vi_old": "Hoat dong thu dich"
+    },
+    "market_conditions.csv::piracy_respite::name": {
+      "en": "Piracy Respite",
+      "vi_old": "Tam yen binh"
+    },
+    "market_conditions.csv::piracy_respite::desc": {
+      "en": "This colony is experiencing a respite from the depredations of piracy otherwise so common in the Sector.",
+      "vi_old": "Thuoc dia nay dang duoc huong khoang lang hiem hoi khoi nan hai tac von qua pho bien o Sector."
+    },
+    "market_conditions.csv::established_polity::name": {
+      "en": "Established Polity",
+      "vi_old": "Chinh quyen on dinh"
+    },
+    "market_conditions.csv::blockaded::name": {
+      "en": "Blockaded",
+      "vi_old": "Bi phong toa"
+    },
+    "market_conditions.csv::blockaded::desc": {
+      "en": "The system that this colony is in is experiencing a blockade, and regular trade shipping is suffering from harassment or worse. The effects will continue until the blockading force leaves or is soundly defeated.",
+      "vi_old": "He sao cua thuoc dia nay dang bi phong toa; giao thuong thuong ngay bi quay roi hoac te hon. Tinh trang nay se keo dai cho den khi luc luong phong toa rut lui hoac bi danh bai."
+    },
+    "market_conditions.csv::pather_cells::name": {
+      "en": "Luddic Path Cells",
+      "vi_old": "Mang luoi Luddic Path"
+    },
+    "market_conditions.csv::shipping_disruption::name": {
+      "en": "Trade Disruption",
+      "vi_old": "Gian doan van tai"
+    },
+    "market_conditions.csv::habitable::name": {
+      "en": "Habitable",
+      "vi_old": "Co the song duoc"
+    },
+    "market_conditions.csv::habitable::desc": {
+      "en": "Human beings can survive unprotected exposure to the surface conditions of $market.",
+      "vi_old": "Con nguoi co the song sot ma khong can do bao ho tren be mat $market."
+    },
+    "market_conditions.csv::ruins_scattered::name": {
+      "en": "Scattered Ruins",
+      "vi_old": "Tan tich rai rac"
+    },
+    "market_conditions.csv::ruins_scattered::desc": {
+      "en": "This world was only lightly touched by the great project of the Domain before the collapse. Only scattered, broken domes remain, perchance holding lost caches of valuable materials.",
+      "vi_old": "The gioi nay chi moi duoc du an vi dai cua Domain cham qua nhe nhang truoc Collapse. Chi con vai mai vom vo nat rai rac, biet dau van giau nhung kho do co gia tri."
+    },
+    "market_conditions.csv::ruins_widespread::name": {
+      "en": "Widespread Ruins",
+      "vi_old": "Tan tich rong khap"
+    },
+    "market_conditions.csv::ruins_widespread::desc": {
+      "en": "Widespread ruins, blips from radiation sources, and the distinctive burred radar-ping of foamed cerametal structures can be found across $market, evidence of a small but concerted colonization effort dating to the late expansion period of the Domain.",
+      "vi_old": "Nhung khu phe tich trai rong, dau hieu phong xa va tieng vang dac trung cua ket cau cerametal hien len khap $market - chung tich cho mot no luc dinh cu nho nhung bai ban vao cuoi thoi ky mo rong cua Domain."
+    },
+    "market_conditions.csv::ruins_extensive::name": {
+      "en": "Extensive Ruins",
+      "vi_old": "Tan tich day dac"
+    },
+    "market_conditions.csv::ruins_extensive::desc": {
+      "en": "Ruined cities can be found across the surface of $market, spilling from their broken hearts pitted roadways and crumbling magrail lines to the skeletons of factories, aquaponics domes, and comm-towers.",
+      "vi_old": "Nhung thanh pho do nat trai dai tren $market, tu loi trung tam vo vun toa ra cac tuyen duong nut gay, duong ray tu sup do, khung xuong nha may, vom thuy canh va thap lien lac."
+    },
+    "market_conditions.csv::ruins_vast::name": {
+      "en": "Vast Ruins",
+      "vi_old": "Tan tich khong lo"
+    },
+    "market_conditions.csv::ruins_vast::desc": {
+      "en": "$Market is covered in vast ruins; cities, factories, mines, farms, homes. The dead are in dread abundance, entwined with salvageable materials, goods, tools, and weapons. This world is a tomb for the hubris of the Domain's project of galactic colonization and hegemony. ",
+      "vi_old": "$Market chim trong nhung dai tan tich bat tan: thanh pho, nha may, ham mo, nong trai, nha o. Nguoi chet nhieu den lanh gay, nam lan lon cung vat lieu, hang hoa, cong cu va vu khi co the truc vot. Mot ngoi mo cho su kieu ngao cua Domain."
+    },
+    "market_conditions.csv::cold::name": {
+      "en": "Cold",
+      "vi_old": "Lanh"
+    },
+    "market_conditions.csv::cold::desc": {
+      "en": "The low temperatures found on $market necessitate specialized equipment to perform normal operations, complicating life support and infrastructure.",
+      "vi_old": "Nhiet do thap tren $market doi hoi thiet bi chuyen dung de van hanh binh thuong, gay kho khan cho duy tri su song va ha tang."
+    },
+    "market_conditions.csv::very_cold::name": {
+      "en": "Extreme Cold",
+      "vi_old": "Cuc lanh"
+    },
+    "market_conditions.csv::very_cold::desc": {
+      "en": "Extreme cold necessitates specialized equipment and protocol to perform operations safely on $market, complicating logistics, life support, and infrastructure.",
+      "vi_old": "Cai lanh khac nghiet bat buoc phai dung thiet bi va quy trinh dac biet de hoat dong an toan tren $market, lam phuc tap hau can, duy tri su song va ha tang."
+    },
+    "market_conditions.csv::hot::name": {
+      "en": "Hot",
+      "vi_old": "Nong"
+    },
+    "market_conditions.csv::hot::desc": {
+      "en": "The high temperature conditions of $market necessitate specialized equipment to perform normal operations, complicating life support and infrastructure.",
+      "vi_old": "Nhiet do cao tren $market doi hoi thiet bi chuyen dung de van hanh binh thuong, gay kho khan cho duy tri su song va ha tang."
+    },
+    "market_conditions.csv::very_hot::name": {
+      "en": "Extreme Heat",
+      "vi_old": "Cuc nong"
+    },
+    "market_conditions.csv::very_hot::desc": {
+      "en": "Extreme heat necessitates specialized equipment and protocol to safely operate on $market, seriously complicating logistics, life support, and long-term stability of infrastructure.",
+      "vi_old": "Cai nong thieu dot doi hoi thiet bi va quy trinh dac biet de hoat dong an toan tren $market, gay tro ngai nang cho hau can, duy tri su song va do ben cua ha tang."
+    },
+    "market_conditions.csv::tectonic_activity::name": {
+      "en": "Tectonic Activity",
+      "vi_old": "Hoat dong kien tao"
+    },
+    "market_conditions.csv::tectonic_activity::desc": {
+      "en": "The surface of $market is unstable and prone to violent quakes. Any structures require special reinforcement and any excavation will involve a great deal of risk.",
+      "vi_old": "Be mat $market bat on va hay xay ra dong dat du doi. Moi cong trinh deu can gia co dac biet, con khai thac ham mo thi day rui ro."
+    },
+    "market_conditions.csv::extreme_tectonic_activity::name": {
+      "en": "Extreme Tectonic Activity",
+      "vi_old": "Kien tao cuc doan"
+    },
+    "market_conditions.csv::extreme_tectonic_activity::desc": {
+      "en": "$market's crust roils chaotically with extreme quakes and cataclysmic volcanism events. Any operations will require exceptional care and use of many-times redundant warning systems so that the worst dangers can be avoided. Construction on this world can only ever be considered semi-permanent.",
+      "vi_old": "Lop vo $market cuon trao hon loan voi dong dat kinh hoang va nui lua phun trao huy diet. Moi hoat dong phai het suc than trong kem he thong canh bao da lop. Cong trinh tai day chi co the xem la tam bo."
+    },
+    "market_conditions.csv::no_atmosphere::name": {
+      "en": "No Atmosphere",
+      "vi_old": "Khong co khi quyen"
+    },
+    "market_conditions.csv::no_atmosphere::desc": {
+      "en": "No appreciable atmosphere exists on $market. Its surface is exposed to the hard weathering of space, a steady drizzle of radiation and micrometeorites.",
+      "vi_old": "$market gan nhu khong co bau khi quyen. Be mat phoi tran truoc moi truong khong gian khac nghiet, hung chiu con mua buc xa va vi thien thach lien mien."
+    },
+    "market_conditions.csv::thin_atmosphere::name": {
+      "en": "Thin Atmosphere",
+      "vi_old": "Khi quyen mong"
+    },
+    "market_conditions.csv::thin_atmosphere::desc": {
+      "en": "A rarefied atmosphere clings determinedly to $market's surface.",
+      "vi_old": "Mot bau khi quyen loang bam tru kien cuong tren be mat $market."
+    },
+    "market_conditions.csv::toxic_atmosphere::name": {
+      "en": "Toxic Atmosphere",
+      "vi_old": "Khi quyen doc hai"
+    },
+    "market_conditions.csv::toxic_atmosphere::desc": {
+      "en": "The atmosphere of $market is exceptionally toxic and corrosive, abrading unprotected surfaces and requiring the hermetic sealing of any inhabited spaces.",
+      "vi_old": "Bau khi quyen $market cuc ky doc va an mon, bao mon moi be mat khong bao ve va bat buoc cac khu vuc co nguoi phai bit kin tuyet doi."
+    },
+    "market_conditions.csv::dense_atmosphere::name": {
+      "en": "Dense Atmosphere",
+      "vi_old": "Khi quyen dac"
+    },
+    "market_conditions.csv::dense_atmosphere::desc": {
+      "en": "The surface of $market is shrouded in a thick atmosphere, turbulent vortices at its crown and a cloying soup at its lowest foothold. Sensors are impaired, and operations must be made with care.",
+      "vi_old": "Be mat $market chim trong bau khi quyen day dac, bao xoay du doi o tang cao va dac quanh ngot ngat o tang thap. Cam bien bi anh huong, moi thao tac phai can trong."
+    },
+    "market_conditions.csv::mild_climate::name": {
+      "en": "Mild Climate",
+      "vi_old": "Khi hau on hoa"
+    },
+    "market_conditions.csv::mild_climate::desc": {
+      "en": "The climate of $market is welcoming and docile; a light mist greets each sunrise before retreating into soft clouds that glow appealingly at every sunset.",
+      "vi_old": "Khi hau $market diu em va hieu khach; suong mong chao binh minh truoc khi tan thanh nhung ang may ruc sang moi buoi hoang hon."
+    },
+    "market_conditions.csv::extreme_weather::name": {
+      "en": "Extreme Weather",
+      "vi_old": "Thoi tiet cuc doan"
+    },
+    "market_conditions.csv::extreme_weather::desc": {
+      "en": "Violent storms bristling lightning rage across the skies of $market. Though a sublime beauty from orbit, this produces harsh surface conditions making transportation and habitation highly inconvenient.",
+      "vi_old": "Nhung con bao gam rit day tia set quet ngang bau troi $market. Dep hung vi khi nhin tu quy dao, nhung lai bien giao thong va cu tru tren mat dat thanh con ac mong."
+    },
+    "market_conditions.csv::low_gravity::name": {
+      "en": "Low Gravity",
+      "vi_old": "Trong luc thap"
+    },
+    "market_conditions.csv::low_gravity::desc": {
+      "en": "Gravity is exceptionally low, though significantly above zero-g, on the surface of $market. Workflow and operation of (relatively) heavy machinery is complicated by the non-standard procedures required to deal with altered conditions of friction, weight, and pressure dynamics.",
+      "vi_old": "Trong luc tren $market cuc ky thap (du van cao hon khong trong luc). Quy trinh lam viec va van hanh may moc nang bi xao tron do ma sat, trong luong va ap suat thay doi."
+    },
+    "market_conditions.csv::high_gravity::name": {
+      "en": "High Gravity",
+      "vi_old": "Trong luc cao"
+    },
+    "market_conditions.csv::high_gravity::desc": {
+      "en": "The force of gravity on the surface of $market is crushingly high. Humans require powered exoskeletons for regular movement and find even basic actions exhausting. Continual habitation is grueling at best. All operations take place with a heightened danger of falls and - if specialized engineering is not performed with adequete paranoia - structural collapse.",
+      "vi_old": "Trong luc tren $market de nang den nghet tho. Con nguoi phai mac khung xuong tro luc moi di lai binh thuong va van met la sau moi thao tac co ban. Moi cong trinh deu co nguy co sup do neu thiet ke thieu can trong."
+    },
+    "market_conditions.csv::irradiated::name": {
+      "en": "Irradiated",
+      "vi_old": "Nhiem xa"
+    },
+    "market_conditions.csv::irradiated::desc": {
+      "en": "The surface of $market is ravaged by radiation. Any living being must be confined to a shielded habitat to live for long here. Unhardened circuits and nanoscale materials or machinery will also rapidly fail in these harsh conditions.",
+      "vi_old": "Be mat $market bi buc xa tan pha. Moi sinh vat song lau tai day phai o trong khu vuc co chan buc xa. Mach dien khong gia co va vat lieu nano cung se nhanh chong hong hoc."
+    },
+    "market_conditions.csv::inimical_biosphere::name": {
+      "en": "Inimical Biosphere",
+      "vi_old": "Sinh quyen doc hai"
+    },
+    "market_conditions.csv::inimical_biosphere::desc": {
+      "en": "The biosphere of $market is deadly to unprotected human beings. While the conditions are fascinating to biological scientists, surface technicians are hampered by strict quarantine protocols when carrying out routine tasks.",
+      "vi_old": "He sinh thai tren $market chet nguoi voi bat ky ai khong co do bao ho. Du gioi sinh hoc rat me man, cac ky thuat vien lai phai vat lon voi quy trinh cach ly nghiem ngat trong moi cong viec."
+    },
+    "market_conditions.csv::water_surface::name": {
+      "en": "Water-covered Surface",
+      "vi_old": "Be mat dai duong"
+    },
+    "market_conditions.csv::water_surface::desc": {
+      "en": "This is an ocean world with no substantial solid surface to land, walk, or build upon. Operations are complicated by the need for specialized training and equipment.",
+      "vi_old": "Day la the gioi toan nuoc, khong co dat lien dang ke de ha canh hay xay dung. Moi hoat dong doi hoi dao tao va trang bi chuyen biet."
+    },
+    "market_conditions.csv::poor_light::name": {
+      "en": "Poor Light",
+      "vi_old": "Anh sang yeu"
+    },
+    "market_conditions.csv::poor_light::desc": {
+      "en": "The light of $market's primary only provides feeble illumination and energy to this world.",
+      "vi_old": "Ngoi sao chu chi chieu toi $market mot luong anh sang va nang luong leo let."
+    },
+    "market_conditions.csv::dark::name": {
+      "en": "Darkness",
+      "vi_old": "Bong toi"
+    },
+    "market_conditions.csv::dark::desc": {
+      "en": "The surface of $market is dark and full of shadow, receiving effectively zero illumination from its primary.",
+      "vi_old": "Be mat $market chim trong bong toi tham tham, gan nhu khong nhan duoc tia sang nao tu ngoi sao chu."
+    },
+    "market_conditions.csv::meteor_impacts::name": {
+      "en": "Meteor Impacts",
+      "vi_old": "Mua thien thach"
+    },
+    "market_conditions.csv::meteor_impacts::desc": {
+      "en": "This world is bombarded at an appalling rate by regular meteor-showers. Any human inhabitant, however temporary, must keep a wary eye skyward. Any permanent installations would be best buried deep and well fortified.",
+      "vi_old": "The gioi nay bi cac con mua thien thach oanh tac thuong xuyen den ron nguoi. Ai dat chan den day cung phai de mat nhin len troi. Cong trinh lau dai tot nhat nen chon sau duoi dat va kien co hoa."
+    },
+    "market_conditions.csv::pollution::name": {
+      "en": "Pollution",
+      "vi_old": "O nhiem"
+    },
+    "market_conditions.csv::pollution::desc": {
+      "en": "Human industry has left this world filled with dioxins, sulphur compounds, ash, and the steady ticking of decaying radioactive dust. Scraps of plastic cling to shards of foam-metal, the sky tuned to a dead channel.",
+      "vi_old": "Cong nghiep loai nguoi da phu kin the gioi nay bang dioxin, hop chat luu huynh, tro bui va bui phong xa lach tach. Rac nhua mac ket tren manh kim loai xop, duoi mot bau troi duc ngau nhu kenh song chet."
+    },
+    "market_conditions.csv::ore_sparse::name": {
+      "en": "Sparse Ore Deposits",
+      "vi_old": "Quang tho it"
+    }
+  }
+}

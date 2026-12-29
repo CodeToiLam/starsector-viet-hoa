@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_016",
+    "count": 55
+  },
+  "items": {
+    "WormholeInstabilityInfoNormal": {
+      "en": "According to the embedded documentation, a newly-deployed wormhole anchor requires many months to fully calibrate the nascent wormhole to its new position in spacetime. Attempting to traverse the wormhole early consistently results in unambiguous disaster.",
+      "vi_old": "Theo tai lieu tich hop, neo lo sau moi trien khai can nhieu thang de hieu chuan lo sau voi vi tri moi trong khong-thoi gian. Lao vao qua som chac chan dan den tham hoa."
+    },
+    "WormholeInstabilityInfoCalibrated": {
+      "en": "According to the embedded documentation, a newly-deployed wormhole anchor will generally require many months to fully calibrate the nascent wormhole with its new position in spacetime. Attempting to traverse the wormhole early consistently results in unambiguous disaster and forms of particles of particular interest to theoretical physicists.\n \nIn this case, however, the work has already been done: the calibration data from the cache you discovered will allow this wormhole anchor to stabilize itself almost immediately.",
+      "vi_old": "Theo tai lieu tich hop, neo lo sau moi trien khai thuong can nhieu thang de hieu chuan. Lao vao qua som se gay tham hoa va tao ra may loai hat ma gioi vat ly ly thuyet cuc ky thich.\n\nNhung trong truong hop nay, moi viec da xong xuoi: du lieu hieu chuan tu kho bau ban tim duoc se giup neo lo sau on dinh gan nhu lap tuc."
+    },
+    "WormholeDeploymentFinished": {
+      "en": "A look of relief passes over your nav officer as control over the hyperdrive is returned; a quick status query checks out green on all subsystems.\n\nThe wormhole anchor has been successfully deployed.",
+      "vi_old": "Ve nhe nhom hien ro tren mat si quan hoa tieu khi quyen dieu khien dong co tro ve; moi he thong phu deu bao xanh.\n\nNeo lo sau da duoc trien khai thanh cong.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "cob_hackOpt": {
+      "opts_en": [
+        "Hack"
+      ],
+      "opts_vi_old": [
+        "Hack he thong"
+      ]
+    },
+    "cob_neutrinoBurstOpt": {
+      "opts_en": [
+        "Overload the array to emit a neutrino burst, uncovering nearby slipstreams"
+      ],
+      "opts_vi_old": [
+        "Ep qua tai tram de phat xung neutrino, lo dien song truot gan day"
+      ]
+    },
+    "cob_requestFleetSupport": {
+      "opts_en": [
+        "Contact one of your military bases to request fleet support"
+      ],
+      "opts_vi_old": [
+        "Lien lac can cu quan su goi ham doi yem tro"
+      ]
+    },
+    "cob_resetOpt": {
+      "opts_en": [
+        "Introduce false readings into the data feed"
+      ],
+      "opts_vi_old": [
+        "Bom du lieu gia vao mang"
+      ]
+    },
+    "cob_snifferOpt": {
+      "opts_en": [
+        "Install a comm sniffer"
+      ],
+      "opts_vi_old": [
+        "Cai dat thiet bi nghe len (comm sniffer)"
+      ]
+    },
+    "cob_snifferOptUninstall": {
+      "opts_en": [
+        "Uninstall comm sniffer"
+      ],
+      "opts_vi_old": [
+        "Go thiet bi nghe len"
+      ]
+    },
+    "cob_sabOpt": {
+      "opts_en": [
+        "Break it for salvage"
+      ],
+      "opts_vi_old": [
+        "Thao do lay vat tu"
+      ]
+    },
+    "cob_controlOpt": {
+      "opts_en": [
+        "Take control of the $shortName"
+      ],
+      "opts_vi_old": [
+        "Chiem quyen kiem soat $shortName"
+      ]
+    },
+    "cob_controlOpt2": {
+      "opts_en": [
+        "Claim the $shortName and bring it online"
+      ],
+      "opts_vi_old": [
+        "Tiep quan va khoi dong $shortName"
+      ]
+    },
+    "cob_leaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "cob_disableOpts": {
+      "en": "A nearby hostile fleet is tracking your movements, making interfering with this $shortName impossible.",
+      "vi_old": "Mot ham doi dich gan do dang bam sat ban, khong the can thiep $shortName luc nay."
+    },
+    "cob_disableOpts2": {
+      "en": "A nearby $faction fleet is tracking your movements, making interfering with this $shortName impossible.",
+      "vi_old": "Mot ham doi $faction gan do dang bam sat ban, khong the can thiep $shortName luc nay."
+    },
+    "cob_confirmOpts": {
+      "opts_en": [
+        "Proceed",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Tien hanh",
+        "Thoi vay"
+      ]
+    },
+    "cob_confirmOptsBurstNo": {
+      "en": "You do not have the resources required to proceed.",
+      "vi_old": "Ban khong co du tai nguyen de thuc hien.",
+      "opts_en": [
+        "Proceed",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Tien hanh",
+        "Thoi vay"
+      ]
+    },
+    "cob_neutrinoBurst": {
+      "en": "The $shortName can be overloaded to emit a neutrino burst directly into hyperspace, providing valuable topographical readings and detecting slipstreams within $COB_burstRange light-years.",
+      "vi_old": "Co the ep qua tai $shortName de ban xung neutrino thang vao Hyperspace, lay du lieu dia hinh va phat hien cac song truot (Slipstream) trong pham vi $COB_burstRange nam anh sang."
+    },
+    "cob_salvageMakeshift": {
+      "en": "Breaking the $shortName down for salvage will recover some of the resources used in its original construction and will allow another structure to be built at this location.",
+      "vi_old": "Thao do $shortName se thu hoi mot phan tai nguyen xay dung ban dau va mo lai vi tri nay de xay cong trinh khac."
+    },
+    "cob_salvageDomain": {
+      "en": "Breaking the $shortName down for salvage will recover some of the resources used in its original construction.\n\nIt's an irreplaceable Domain artifact, with a quality that nothing currently capable of being built in the Sector can match.",
+      "vi_old": "Thao do $shortName se thu hoi mot phan tai nguyen xay dung.\n\nDay la co vat Domain khong the thay the, voi chat luong ma khong cong trinh nao o Sector hien tai sanh noi."
+    },
+    "cob_salvageOtherOwned": {
+      "en": "$TheFaction will certainly regard such an attack on vital infrastructure as an act of war, but given the makeshift nature of the structure, it's doubtful blame would be assigned to you with full certainty.",
+      "vi_old": "$TheFaction chac chan se xem vu pha hoai ha tang trong yeu nay la hanh dong tuyen chien, nhung vi day chi la cong trinh do che, kho long quy trach nhiem chinh xac cho ban."
+    },
+    "cob_salvageOtherOwnedDomain": {
+      "en": "$TheFaction will certainly regard such an attack on vital infrastructure as an act of war.",
+      "vi_old": "$TheFaction chac chan se xem vu pha hoai ha tang trong yeu nay la hanh dong tuyen chien."
+    },
+    "cob_ownedButNoImpact": {
+      "en": "$TheFaction has no presence in this system, and destroying this $shortName will have no impact on your standing.",
+      "vi_old": "$TheFaction khong co hien dien trong he sao nay, nen pha huy $shortName se khong anh huong den uy tin cua ban."
+    },
+    "cob_takeControlPrompt": {
+      "en": "Taking control of the $shortName will grant your in-system fleets and colonies the benefits it provides.",
+      "vi_old": "Kiem soat $shortName se giup ham doi va thuoc dia cua ban trong he sao huong tron loi ich tu no."
+    },
+    "cob_takeControlWarning": {
+      "en": "$TheFaction will certainly regard such a takeover of vital infrastructure as an act of war.",
+      "vi_old": "$TheFaction chac chan se xem viec chiem doat ha tang trong yeu nay la hanh dong tuyen chien."
+    },
+    "cob_ownedButNoImpactControl": {
+      "en": "$TheFaction has no presence in this system, and taking control of this $shortName will have no impact on your standing.",
+      "vi_old": "$TheFaction khong co hien dien trong he sao nay, nen tiep quan $shortName se khong anh huong uy tin cua ban."
+    },
+    "cob_hackPrompt": {
+      "en": "Hacking $aOrAn $shortName will surreptitiously provide your fleets with the same benefits as the faction that currently controls it.\n\nThe hack will eventually be picked up and cleared out by maintenance subroutines, but should remain effective for at least three months.",
+      "vi_old": "Hack $shortName se am tham dem lai cho ham doi ban dung nhung loi ich nhu phe dang kiem soat no.\n\nCuoi cung cac chuong trinh bao tri se phat hien va don sach, nhung se duy tri duoc it nhat ba thang."
+    },
+    "cob_resetPrompt": {
+      "en": "Introducing false readings into the outbound data feed is likely to distract patrols and similar fleets by making them chase what isn't actually there.\n\nEventually, the firmware auto-calibration routines will clean out the corruption, but the process will take at least a month.",
+      "vi_old": "Bom du lieu sai lech se lam nhieu loan cac doi tuan tra, khien chung duoi theo nhung muc tieu khong he ton tai.\n\nVe sau quy trinh tu hieu chuan se xoa sach loi nay, nhung mat it nhat mot thang."
+    },
+    "cob_hackPrompt2": {
+      "en": "Installing a comm sniffer will give you access to local intel as if you were in this star system.\n\nThe comm sniffer will remain active until it is detected and cleared out by the comm network's maintenance subroutines. The odds of this happening increase drastically when comm sniffers are installed on multiple relays in the network.",
+      "vi_old": "Cai thiet bi nghe len se cho ban quyen truy cap tin tuc (Intel) cua he sao nay nhu the ban dang o tai cho.\n\nNo se hoat dong cho toi khi bi mang luoi bao tri phat hien; nguy co bi lo tang manh neu ban cai cung luc tren nhieu tram."
+    },
+    "cob_hackPrompt3": {
+      "en": "Uninstalling this comm sniffer will reduce the overall detectability of your other sniffers by the comm network maintenance protocols.",
+      "vi_old": "Go thiet bi nghe len nay se giam nguy co bi phat hien doi voi cac thiet bi khac con lai trong mang luoi."
+    },
+    "cob_neutrinoBurstDescPre": {
+      "en": "The operation is successful, and your sensors officer is poring over the incoming data in short order. Any nearby slipstreams will now be visible on the map.",
+      "vi_old": "Chien dich thanh cong; si quan cam bien lap tuc soi du lieu gui ve. Moi song truot gan day gio da hien ro tren ban do."
+    },
+    "cob_controlDesc": {
+      "en": "Your crews quickly complete a physical takeover of the structure, removing automated safeguards and installing black-box transmitters tuning its output frequency to your transponder codes.",
+      "vi_old": "Thuy thu doan nhanh chong chiem giu cau truc, go khoa tu dong va lap bo phat hop den chinh tan so theo ma transponder cua ban."
+    },
+    "cob_controlDesc2": {
+      "en": "Your crews quickly complete an assessment of the structure. Replacing several common burned-out components seems to bring the $shortName back to operational status.",
+      "vi_old": "Thuy thu doan danh gia nhanh cau truc. Chi can thay vai linh kien chay xem thong dung la $shortName da hoat dong tro lai."
+    },
+    "cob_snifferDesc": {
+      "en": "A quick scan on the maintenance shortwave reveals several common vulnerabilities to choose from, and the sniffer script is uploaded within a few minutes.",
+      "vi_old": "Quet nhanh song ngan bao tri lo ra vai lo hong pho bien, va doan ma nghe len duoc tai len chi trong vai phut."
+    },
+    "cob_snifferDesc2": {
+      "en": "A soft chime from the comms console indicates the sniffer is installed and fully operational.",
+      "vi_old": "Mot tieng chuong nhe bao hieu thiet bi nghe len da cai dat xong va dang hoat dong."
+    },
+    "cob_snifferDesc3": {
+      "en": "A soft chime from the comms console indicates the sniffer is offline.",
+      "vi_old": "Mot tieng chuong nhe bao hieu thiet bi nghe len da ngat ket noi."
+    },
+    "cob_hackDesc": {
+      "en": "A quick scan on the maintenance shortwave reveals several common vulnerabilities to choose from. Your comms officer installs the data-collection script, and confirms receipt of telemetry from the $shortName.",
+      "vi_old": "Quet nhanh song ngan bao tri lo ra vai lo hong pho bien. Si quan lien lac cai doan ma thu thap va xac nhan da nhan tin hieu tu $shortName."
+    },
+    "cob_resetDesc": {
+      "en": "A quick scan on the maintenance shortwave reveals several common vulnerabilities to choose from. Your comms officer uploads the virus, which you elect not to question the provenance of.",
+      "vi_old": "Quet nhanh song ngan bao tri lo ra vai lo hong pho bien. Si quan lien lac tai len con virus ma ban chon khong hoi nguon goc."
+    },
+    "scavBuyHTDataOpt": {
+      "opts_en": [
+        "Offer to pay for charts of local hyperspace and slipstream routes"
+      ],
+      "opts_vi_old": [
+        "De nghi tra tien mua ban do tuyen Hyperspace va slipstream quanh day"
+      ]
+    },
+    "scavBuyHTDataSel1": {
+      "en": "You discuss the data the scavenger has available in the roundabout telling-but-not-telling these sorts of negotiations entail, and eventually settle on a price of $ht_dataCost credits.\n\nThe dataset includes the locations of all slipstreams within $ht_dataRange lights of your current location, and useful information about hyperspace topography.",
+      "vi_old": "Ban trao doi ve du lieu ma tay gom phe lieu dang nam giu theo cai kieu vong vo nua kin nua ho quen thuoc cua nhung cuoc nga gia loai nay, va cuoi cung chot gia $ht_dataCost Credits.\n\nBo du lieu ghi lai vi tri moi dong slipstream trong pham vi $ht_dataRange nam anh sang tinh tu toa do hien tai cua ban, cung cac thong tin huu ich ve dia hinh Hyperspace.",
+      "opts_en": [
+        "Transfer the payment",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Chuyen tien thanh toan",
+        "Thoi bo qua"
+      ]
+    },
+    "scavBuyHTDataSel2": {
+      "en": "You discuss the data the scavenger has available in the roundabout way these sorts of negotiations entail, eventually settling on a price of $ht_dataCost credits. The dataset includes the locations of all slipstreams within $ht_dataRange lights of your current location.\n\nYou've recently acquired hypertopographic data not too far from your current hyperspace location, so this new data would not meaningfully contribute to your overall charts.",
+      "vi_old": "Ban trao doi ve du lieu ma tay gom phe lieu dang nam giu theo cai kieu vong vo quen thuoc cua nhung cuoc nga gia loai nay, cuoi cung chot gia $ht_dataCost Credits. Bo du lieu ghi lai vi tri moi dong slipstream trong pham vi $ht_dataRange nam anh sang tinh tu toa do hien tai cua ban.\n\nGan day ban vua thu thap duoc du lieu dia hinh Hyperspace khong xa vi tri nay cho lam, nen goi du lieu moi se chang dong gop them duoc gi dang ke cho hai do tong the cua ban.",
+      "opts_en": [
+        "Transfer the payment anyway",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Van chuyen tien thanh toan",
+        "Thoi bo qua"
+      ]
+    },
+    "buyHTDataConfirmSel": {
+      "en": "The $post nods approval as your payment is transferred, and immediately executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi_old": "Vi $post gat dau hai long khi khoan thanh toan duoc chuyen toi, roi lap tuc kich hoat luong truyen du lieu Hyperspace va slipstream theo dung thoa thuan."
+    },
+    "buyHTDataConfirmSelSpacer": {
+      "en": "\"It's good to share what we know out here, ya never know what ghosties are hiding nor where,\" $heOrShe says, nodding as your payment is transferred. \"And I don't mind the credits,\" $heOrShe adds with a wink, then executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi_old": "\"Ngoai nay chia se duoc gi cu chia se, biet dau co may thu ma quai nao dang nap san cho nao,\" nguoi kia gat dau khi tien ve tai khoan. \"Va them it Credits thi cang hay,\" nguoi kia nhay mat noi them, roi kich hoat luong truyen du lieu Hyperspace va slipstream theo dung thoa thuan."
+    },
+    "buyHTDataConfirmSelFaithful": {
+      "en": "The $post nods approval as your payment is transferred, and says \"May your path be blessed and, by Providence, be a safer one hereon.\" \n\n$HeOrShe executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi_old": "Vi $post gat dau hai long khi khoan thanh toan duoc chuyen toi, roi noi \"Cau cho hanh trinh cua nguoi duoc ban phuoc va, nho su Quan Phong, tu nay duoc binh an hon.\"\n\nNguoi kia kich hoat luong truyen du lieu Hyperspace va slipstream theo dung thoa thuan."
+    },
+    "buyHTDataConfirmSelAristo": {
+      "en": "The $post nods approval as your payment is transferred, \"A fine move, my good captain,\" $heOrShe says, then executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi_old": "Vi $post gat dau hai long khi khoan thanh toan duoc chuyen toi. \"Mot nuoc di sang suot, thuyen truong quy men,\" nguoi kia noi, roi kich hoat luong truyen du lieu Hyperspace va slipstream theo dung thoa thuan."
+    },
+    "buyHTDataConfirmSelVillain": {
+      "en": "The $post nods approval as your payment is transferred, and says \"A wise choice, my... friend. One can never be too careful out here. \"\n\nAfter a slightly long pause and a strange smile $heOrShe executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi_old": "Vi $post gat dau hai long khi khoan thanh toan duoc chuyen toi, roi noi \"Lua chon khon ngoan day, ban... hien cua ta. Ra ngoai do chang bao gio la qua can than ca.\"\n\nSau mot khoang lang hoi lau cung nu cuoi ky quac, nguoi kia kich hoat luong truyen du lieu Hyperspace va slipstream theo dung thoa thuan."
+    },
+    "buyHTDataConfirmSelBusiness": {
+      "en": "\"A good deal,\" the $post says as your payment is transferred. $HeOrShe immediately executes the datastream to transfer the agreed-upon hyperspace and slipstream data.\n\n\"Pleasure doing business with you,\" $heOrShe adds.",
+      "vi_old": "\"Giao dich dep,\" vi $post noi khi khoan thanh toan duoc chuyen toi, roi lap tuc kich hoat luong truyen du lieu Hyperspace va slipstream theo dung thoa thuan.\n\n\"Han hanh duoc lam an voi ban,\" nguoi kia noi them."
+    },
+    "buyHTDataNeverMindSel": {
+      "en": "$HeOrShe takes your denial in good spirit and asks if there is anything else you wished to discuss.",
+      "vi_old": "Nguoi kia vui ve chap nhan loi tu choi cua ban va hoi xem con viec gi khac ban muon trao doi khong."
+    },
+    "buyHTDataNeverMindSelSpacer": {
+      "en": "\"Now don't be blaming me if you get lost out here,\" $heOrShe says with good humor.",
+      "vi_old": "\"Dung co do loi cho toi neu ban bi lac ngoai do day nhe,\" nguoi kia cuoi vui ve."
+    },
+    "buyHTDataNeverMindSelFaithful": {
+      "en": "\"Providence provides for those that provide for themselves, you know.\" $heOrShe says charitably.",
+      "vi_old": "\"Su Quan Phong chi che cho cho nhung ai tu biet cham lo cho minh thoi, ban biet day,\" nguoi kia noi voi giong khoan dung."
+    },
+    "buyHTDataNeverMindSelAristo": {
+      "en": "$HeOrShe sniffs. \"I was only contemplating it as a favor to you, of course.\"",
+      "vi_old": "Nguoi kia khit mui. \"Di nhien toi chi can nhac chuyen nay nhu mot an hue danh cho ban thoi.\""
+    },
+    "buyHTDataNeverMindSelVillain": {
+      "en": "\"Pity,\" $heOrShe says. \"Now you be careful out here; you wouldn't want to get eaten by ghosts.\"",
+      "vi_old": "\"Tiec that,\" nguoi kia noi. \"Nho di dung can than ngoai do day; chang ai muon bi lu ma quai nuot chung dau.\""
+    },
+    "buyHTDataNeverMindSelBusiness": {
+      "en": "\"I hate missing out on a profitable deal, but I respect your position,\" $heOrShe says.",
+      "vi_old": "\"Toi ghet de vuot mat mot phi vu sinh loi, nhung toi ton trong quyet dinh cua ban,\" nguoi kia noi."
+    },
+    "bar_shuttleDescGeneric": {
+      "en": "You take a shuttle down to the main concourse and quickly find a likely-looking establishment.",
+      "vi_old": "Ban bat mot chuyen tau con thoi xuong sanh chinh va nhanh chong tim thay mot quan bar trong kha on."
+    },
+    "bar_descGeneric": {
+      "en": "As you enter the bar you are buffeted by the human white-noise of conversation and revelry. Ad-holos buzz softly from ceiling-mounted units, shining garish highlights through glasses and bottles as spacer crews mingle with merchants and locals trading drinks for rumor, jobs, and opportunities.",
+      "vi_old": "Vua buoc vao quan, ban lap tuc bi bao vay boi thu tieng on nen ron ra cua chuyen tro va nhau nhet. Nhung bang quang cao holo re re nhe tren tran, hat thu anh sang loe loet xuyen qua ly tach va chai ruou khi dam thuy thu ngoai khong gian ngoi lan lon cung thuong nhan va dan dia phuong, doi tung ly ruou lay tin don, viec lam va co hoi."
+    }
+  }
+}

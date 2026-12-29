@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_052",
+    "count": 76
+  },
+  "items": {
+    "SDRreynardAskonia2askVSDC": {
+      "en": "\"Not particularly,\" he says.\n\n\"They hate Gens Kato more than they hate me, and that is useful. Fortuna doesn't have the wisdom to tolerate their little 'irrationalities', nor reign in the excesses of her somewhat dull grandson... What's his name, Dandan? On Mazalot, you'll recall.\"\n\nHe motions a dismissal. \"Those fanatics will make themselves useful, one way or another.\""
+    },
+    "SDRreynardAskonia2askARC": {
+      "en": "\"And I won't have been the first.\"\n\nReynard looks away, quite collected.\n\n\"Take the so-called Thulian raiders, in this very system. I could easily erase them. Quite easily.\" His hand motions a demonstration.\n\n\"But I do not. Why? They provide something useful to interested parties. The people of the League are reminded to be thankful for Kazeron's contributions to Fleet. Fleet is kept focused on patrols and skirmishes, away from politics. Interfactional traders are reminded of the safety their tariffs pay to provide.\"\n\n\"It's a beautiful tension,\" he says, speaking more for himself than for you. \"As in Askonia, as across the Sector entire.\""
+    },
+    "SDRreynardAskTalkFortunaDeal1": {
+      "en": "\"Cut a deal? For what?\" Reynard raises an eyebrow. \"I have credits, I have power, I have my Gens, and I have Kazeron.\"\n\nHe leans forward.\n\n\"My intent, you see, is to provide Fortuna with education.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRreynardAskTalkFortunaDeal2": {
+      "en": "\"She must learn to quell her ambitions, to accept her place in the order of things.\"\n\n\"But she chose... this.\" He shakes his head in mock-sadness. \"She chose this, and now I must teach her why things are as they are.\""
+    },
+    "PostSDRreynardTalk1": {
+      "en": "\"I've been meaning to speak to you about Askonia.\"",
+      "opts": [
+        "\"There is much to discuss.\""
+      ]
+    },
+    "PostSDRreynardRewardVSDC": {
+      "en": "\"You gave the Luddic fanatics of Volturn their weapons.\" He snaps his fingers.\n\n\"Your reward.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRreynardRewardARC": {
+      "en": "\"You gave Fortuna Kato's wayward granddaughter her revolution on Umbra.\" He snaps his fingers.\n\n\"For your service.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRreynardRewardSuccess": {
+      "en": "\"You served me well and carried out my instructions,\" he says, quite satisfied - with himself, mostly, from his tone and expression."
+    },
+    "PostSDRreynardRewardFailA": {
+      "en": "\"You appear to have had difficulty carrying out my complete instructions,\" he says, frowning. \"If you only half-arm an already doomed insurrection, it doesn't have quite the same effect.\""
+    },
+    "PostSDRreynardRewardFailB": {
+      "en": "\"You appear to have had difficulty carrying out my complete instructions,\" he says, frowning. \"If you only half-arm an already doomed insurrection, it doesn't have quite the same effect.\""
+    },
+    "PostSDRreynardRewardFailC": {
+      "en": "\"You appear to have difficulty following instructions,\" he says coldly. \"You failed to fully outfit even a single doomed uprising.\"\n\n\"What use are you?\""
+    },
+    "PostSDRreynardTalkCaden": {
+      "en": "\"I must be honest, the results were somewhat more... explosive than ever I thought possible.\" He looks over his fingernails, which are flawless.\n\n\"...Sindria as well as Opis?\" He tsk-tsks."
+    },
+    "PostSDRreynardTalkAchillesClient": {
+      "en": "\"It's a pity about the Achilles clone, of course. He never did manage to quite throw off Fortuna's overbearing manipulation.\"\n\nReynard speaks dismissively, but there's some bitter undercurrent he cannot, or will not, conceal."
+    },
+    "PostSDRreynardTalkAchilles": {
+      "en": "\"I ought to offer my congratulations to Achilles. He exceeded expectations,\" Reynard says. \"And even managed to throw off Fortuna's fussy oversight. Good for him.\""
+    },
+    "PostSDRreynardTalkHector": {
+      "en": "\"I ought to offer my congratulations to that clone, Hector. He exceeded anyone's expectations.\""
+    },
+    "PostSDRreynardTalkHectorDev": {
+      "en": "\"I'd offer my congratulations to that Hector clone, but,\" Reynard shrugs. \"He made a bit of a mess of things, didn't he.\""
+    },
+    "PostSDRreynardTalkSD": {
+      "en": "\"And the Sindrian Diktat remains a useful buffer.\" He smirks. \"For the security of the Persean League.\""
+    },
+    "PostSDRreynardTalkSDfail": {
+      "en": "\"Pity about the Sindrian Diktat,\" he says. \"It was useful, very useful, for a time.\""
+    },
+    "PostSDRreynardTalkCont": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRreynardTalkOpts2a": {
+      "en": "\"You played your part well, $titlePL.\"\n\nHe gifts you with an approving smile, though it is just a little too bright, his teeth just a little sharper than they ought to be.\n\n\"Perhaps if you prove that wasn't a fluke... well, the generosity of Gens Hannan is not casually granted, but I assure you it is... substantial.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRreynardTalkOpts2b": {
+      "en": "\"You did a poor job given even the simple, straightforward tasks I tasked you to perform.\"\n\nHe sits up now, an expression of displeasure growing.\n\n\"I gave you such opportunity, showed such generosity. What did you provide in return?\"\n\n\"Mediocrity.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRreynardTalk3a": {
+      "en": "\"We will do great things for Gens Hannan, $titlePL,\" his voice is warm, yet somehow possessive. \"We will make history together.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PostSDRreynardTalk3aMac": {
+      "en": "\"We will do great things for Gens Hannan, $titlePL,\" his voice is warm, yet somehow possessive. \"We will make history together.\"\n\n\"But I'm forgetting something.\"\n\nReynard pauses, quite self-aware.",
+      "opts": [
+        "Say nothing",
+        "\"Dolos Macario.\""
+      ]
+    },
+    "PostSDRreynardTalk3b": {
+      "en": "He looks away. \"My patience has been tried. Good day.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PostSDRreynardToJoveB": {
+      "en": "You detect the barest flash of annoyance for ruining his timing but Reynard recovers his poise immediately."
+    },
+    "PostSDRreynardToJoveA": {
+      "en": "\"Dolos Macario, yes,\" he says.\n\n\"Contact the man who calls himself K-O Jove, on Qaras. I know you've met him already. He's been given instructions as well as payment for the service he shall provide. He will arrange matters to suit your requirements.\"\n\n\"Enjoy yourself,\" he says, attention wandering elsewhere. \"I'm sure Dolos won't.\""
+    },
+    "PostSDRreynardToJoveC": {
+      "en": "\"Dolos Macario, yes,\" he says.\n\n\"Contact the man who calls himself K-O Jove, on Qaras. I know you made some small deal with him, but that was half a bluff on his part. I've seen that he has the resources required to actually deliver upon his promise, and that he'll speak no more of payments to you.\"\n\n\"Enjoy yourself,\" he says, attention wandering elsewhere. \"I'm sure Dolos won't.\""
+    },
+    "SD7SarroyoAskForAdvice": {
+      "opts": [
+        "\"I'd like your advice concerning a... development in the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEarroyoAskForHelp": {
+      "opts": [
+        "\"I need your help with the situation brewing in the Sindrian Diktat.\""
+      ]
+    },
+    "SDRarroyoAskForHelp": {
+      "opts": [
+        "\"I want your help with the Sindrian Diktat situation.\""
+      ]
+    },
+    "SDRarroyoDiscussHelpOpt": {
+      "opts": [
+        "\"I'd like to discuss your intervention in the Askonia situation.\""
+      ]
+    },
+    "SDRarroyoDiscussHelp": {
+      "en": "\"What about it?\" He lifts his TriPad and gives it a casual once-over. \"It's going well.\"",
+      "opts": [
+        "\"Okay, good. Just checking in.\"",
+        "\"I need you to switch who you're supporting.\"",
+        "\"I want you to stop. Cease operations, pull your support.\""
+      ]
+    },
+    "SDRarroyoDiscussHelpAgain": {
+      "en": "\"What about it?\" He lifts his TriPad and gives it a casual once-over. \"It's going well.\"",
+      "opts": [
+        "\"Okay, good. Just checking in.\"",
+        "\"I want you to stop. Cease operations, pull your support.\""
+      ]
+    },
+    "AarroyoSDSEdiscussHelpDone": {
+      "en": "\"Nope,\" he says. \"We're done with that. End of conversation.\"\n\nHe raises a hand as if to pre-empt any objections.\n\n\"I'm not going to get involved in another political boondoggle only to have you back out. That's the last we're going to speak of this.\""
+    },
+    "ArroyoSDSEdiscussHelpSwitch": {
+      "en": "\"Really?\"\n\nHe gives you a questioning look, then examines his TriPad again.\n\n\"The numbers are good. I'm making a nice profit. What's the problem?\"",
+      "opts": [
+        "\"It's not about credits, it's about results.\"",
+        "\"Okay, good. Just checking in.\""
+      ]
+    },
+    "ArroyoSDSEdiscussHelpSwitch2no": {
+      "en": "\"My answer is no.\"\n\nHe looks thoughtful. \"It's not even about the credits. It's about the principle of making a decision about my business and owning it. If this,\" he flaps a hand, \"is how you run your business, more power to you. Let me know how it turns out.\"\n\nArroyo crosses his arms. He's not going to budge."
+    },
+    "ArroyoSDSEdiscussHelpSwitch2": {
+      "en": "\"It's not about credits? What else is could it be about? Actually, don't answer. I don't care.\"\n\nHe crosses his arms.\n\n\"But okay. Fine. The only way I'm going to agree is if you cover my expenses to pivot the operation. Let's call it 80,000 credits.\""
+    },
+    "ArroyoSDSEswitchHelpA": {
+      "opts": [
+        "\"I want you to assist Hector, the true heir to Andrada.\" (transfer credits)"
+      ],
+      "highlights": [
+        "80,000"
+      ]
+    },
+    "ArroyoSDSEswitchHelpB": {
+      "opts": [
+        "\"I want you to back Achilles' faction. He's a reformer.\" (transfer credits)"
+      ],
+      "highlights": [
+        "80,000"
+      ]
+    },
+    "ArroyoSDSEswitchHelpC": {
+      "opts": [
+        "\"I want you to help supply the rebel uprisings against the Sindrian Diktat.\" (transfer credits)"
+      ],
+      "highlights": [
+        "80,000"
+      ]
+    },
+    "ArroyoSDSEswitchHelpD": {
+      "opts": [
+        "\"I want you to stop. Cease operations, pull your support.\""
+      ]
+    },
+    "ArroyoSDSEswitchHelpBack": {
+      "opts": [
+        "\"Never mind.\""
+      ]
+    },
+    "ArroyoSDSEswitchHelpHector": {
+      "en": "\"That raving blowhard?\"\n\nArroyo holds his look of contempt for just a moment. His TriPad pings as the credit transfer is confirmed.\n\n\"Sure,\" he says agreeably. \"I'll have my people set up the shell companies.\""
+    },
+    "ArroyoSDSEswitchHelpAchilles": {
+      "en": "\"That ice-cold puppet of Gens Kato?\"\n\nArroyo holds his look of contempt for just a moment. His TriPad pings as the credit transfer is confirmed.\n\n\"Sure,\" he says agreeably. \"I'll have my people set up the shell companies.\""
+    },
+    "ArroyoSDSEswitchHelpRebels": {
+      "en": "\"That dumping-ground circus of pirates, zealots, and terrorists?\"\n\nArroyo holds his look of contempt for just a moment. His TriPad pings as the credit transfer is confirmed.\n\n\"Sure,\" he says agreeably. \"I'll have my people set up the shell companies.\""
+    },
+    "ArroyoSDSEdiscussHelpStop": {
+      "en": "\"Really?\" He looks at the TriPad again. \"Smuggling weapons is more profitable than I thought. And easier, in the current chaos, which contributes to point A.\"\n\n\"Seems like a bad move to quit while we're ahead.\"\n\nHe pauses, looking you over. Looking displeased. Arroyo's frown grows.\n\n\"Fine. If you insist, I'll pull the plug - but you have to cover my expenses to pivot the operation. Call it 80,000 credits. Maybe I can sell the extra stock to pirates. Or the Pathers.\"\n\n\"Bet you'd like that,\" he says under his breath.",
+      "opts": [
+        "\"Never mind.\"",
+        "Transfer the credits"
+      ],
+      "highlights": [
+        "80,000"
+      ]
+    },
+    "ArroyoSDSEdiscussHelpStop2": {
+      "en": "Arroyo's TriPad chimes confirmation of the credits transfer.\n\n\"Huh. You really paid.\" He looks away, brow furrowed.\n\n\"Fine. A deal is a deal. Now get out of here before you sell me some other stupid idea.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ArroyoAskForAdviceSD1a": {
+      "en": "\"This is about those files, isn't it.\"\n\nHe gives you an accusing look.\n\n\"You decrypted them. And now... what?\"",
+      "opts": [
+        "Explain about the seven clone-sons of Philip Andrada ",
+        "\"Is this going to stress you out? Should I stop?\""
+      ]
+    },
+    "ArroyoAskForAdviceSD1b": {
+      "en": "He looks suspicious.\n\n\"Production problems in the fuel industry, disruption of the supply chain? Hmm,\" he taps at a TriPad. \"I've got capital to work with on the fuel angle...\"\n\nArroyo looks up from reviewing his charts and portfolios. \"Or is this more. It is, isn't it.\"",
+      "opts": [
+        "Explain about the seven clone-sons of Philip Andrada ",
+        "\"Never mind, I don't want to stress you out.\""
+      ]
+    },
+    "ArroyoAskForAdviceSDstressA": {
+      "en": "\"No. I'm already stressed out because you brought this up, whatever 'this' is.\"\n\nHe leans back. \"Besides, I have good chems for this sort of thing.\"\n\n\"Now, explain.\"",
+      "opts": [
+        "Explain about the seven clone-sons of Philip Andrada "
+      ]
+    },
+    "ArroyoAskForAdviceSDstressB": {
+      "en": "\"I'm already stressed out imagining what insane scheme you've tied yourself up in this time.\"\n\n\"Now, explain.\"",
+      "opts": [
+        "Explain about the seven clone-sons of Philip Andrada "
+      ]
+    },
+    "ArroyoAskForAdviceSD2foundNone": {
+      "en": "You begin to explain about the files, about what appear to be seven clone-sons of Andrada in seven star systems.\n\nArroyo is leaning on one hand, the fingers digging deep into his temple.",
+      "opts": [
+        "\"Plus, Andrada himself appears to be incapacitated. Braindead, probably.\""
+      ]
+    },
+    "ArroyoAskForAdviceSD2foundSome": {
+      "en": "You begin to explain about the files, about what appear to be seven clone-sons of Andrada in seven star systems. You've confirmed a few, and each seems to have been raised in unique circumstances...\n\nArroyo is leaning on one hand, the fingers digging deep into his temple.",
+      "opts": [
+        "\"Plus, Andrada himself appears to be incapacitated. Braindead, probably.\""
+      ]
+    },
+    "ArroyoAskForAdviceSD2foundLots": {
+      "en": "You begin to explain about the files, about what appear to be seven clone-sons of Andrada in seven star systems. You've confirmed most of the files' content, finding clones of Andrada raised in various unique circumstances... and there may be a conspiracy targeting them. \n\nArroyo is leaning on one hand, the fingers digging deep into his temple.",
+      "opts": [
+        "\"Plus, Andrada himself appears to be incapacitated. Braindead, probably.\""
+      ]
+    },
+    "ArroyoAskForAdviceSD3": {
+      "en": "He takes a deep breath, then slowly lets it out.\n\n\"I see,\" he says finally. \"So what?\""
+    },
+    "ArroyoAskForAdviceSDoptE": {
+      "opts": [
+        "\"This is important. What's your read on the situation?\""
+      ]
+    },
+    "ArroyoAskForAdviceSDoptA": {
+      "opts": [
+        "\"Don't you think this is important?\""
+      ]
+    },
+    "ArroyoAskForAdviceSDoptA2": {
+      "opts": [
+        "\"Why aren't you surprised by the clones?\""
+      ]
+    },
+    "ArroyoAskForAdviceSDoptB": {
+      "opts": [
+        "\"Can you profit from this?\""
+      ]
+    },
+    "ArroyoAskForAdviceSDoptC": {
+      "opts": [
+        "\"So what should I do?\""
+      ]
+    },
+    "ArroyoAskForAdviceSDoptD": {
+      "opts": [
+        "\"I think we're done with this subject.\""
+      ]
+    },
+    "ArroyoAskForAdviceSDdone": {
+      "en": "\"I think we're done with that.\" He picks up a TriPad. \"Anything else?\""
+    },
+    "ArroyoAskAdviceSDimportantB": {
+      "en": "\"Never said it wasn't,\" he says. \"If you detect a certain exasperation in my manner credit it to your recklessness.\"\n\nHe takes a steady, calming breath.\n\n\"And I can't say I'm the least bit surprised Andrada had this scheme cooking for... since the beginning of his hostile takeover, from the sounds of it. Makes sense given his fundamentals.\""
+    },
+    "ArroyoAskAdviceSDimportant": {
+      "en": "\"Sure,\" he says. \"And I'm not surprised Andrada had something like this cooking... from the beginning of his hostile takeover, from the sounds of it. It makes sense given his fundamentals.\""
+    },
+    "ArroyoAskAdviceSDimportant2": {
+      "en": "\"Imagine you're an egotistical maniac,\" he gives you a look. \"Not merely egotistical a normal, justified amount, like me. Imagine a real loose fitting.\"\n\n\"If you really needed a backup, you could create children. Clones are a step better, though. More control. A more perfect vessel because you can count on them looking like you, more or less. Appeals to the ego, right?\"\n\n\"Setting that aside, your first option would be life-extension, of course. But what if you're a paranoid dictator under tech restrictions and constant threat of hostile covert ops? Hard to find life-extension care you can trust.\"",
+      "opts": [
+        "\"Why?\""
+      ]
+    },
+    "ArroyoAskAdviceSDimportant3": {
+      "en": "He rubs his fingers through his beard, thoughtful.\n\n\"They're delicate operations, potentially long recovery time. Need to stay awake to make sure no one gets any ideas. So do it quick and sophisticated. Domain-era tech like that has a limited pool of practitioners, and they're closely watched.\"\n\n\"Imagine if even one technician was compromised. Could do it subtle, switch a few codes in a custom protein-nanite top-up... built-in delay, make whatever went wrong look natural. Or like the fault of someone else.\"\n\nArroyo puts his hands behind his head, and leans back in his luxurious chair.\n\n\"Glad I'm not him.\"",
+      "opts": [
+        "\"Are you saying Philip Andrada was murdered by a life extension treatment?\""
+      ]
+    },
+    "ArroyoAskAdviceSDimportant4": {
+      "en": "\"Does it matter what got him?\"\n\nHe manages the suggestion of a shrug; not easy in his pose.\n\n\"I'm saying it could be done. And if I wanted to live a long, happy life - and I do - then I wouldn't go around making major powers of the Persean Sector my enemy.\""
+    },
+    "ArroyoAskAdviceSDprofit": {
+      "en": "\"Oh yes,\" he says confidently.\n\n\"And I'll consider my advice to you in this conversation to be sufficient payment for the tip-off. So don't try angling for a cut. You've got to do the work yourself.\"\n\nHe smirks."
+    },
+    "ArroyoAskAdviceSDwhatDo": {
+      "en": "\"If I were you,\" he says, \"I'd forget about all of it, sell my fleet, and invest in something stable so I could live a long, comfortable life.\"\n\nHe glares at you pre-emptively. \"And if you don't like that advice, you shouldn't have asked in the first place.\""
+    },
+    "ArroyoAskAdviceSDdoneSel": {
+      "en": "\"Good. Me too.\" He picks up a TriPad.\n\n\"Anything else going on? Maybe something nice? Something that won't get poison slipped in my dinner or get me arrested by a covert-ops snatch-squad?\""
+    },
+    "ArroyoAskForHelpSDlayLow": {
+      "en": "His expression makes it clear he does not welcome the topic.\n\n\"Help? I told you to lay low and you agreed.\""
+    },
+    "ArroyoAskForHelpSDagain": {
+      "en": "\"Well, I already agreed to help.\" Arroyo looks you over. \"Just don't push your luck.\"\n\n\"What's the plan?\""
+    },
+    "ArroyoAskForHelpSDagainYes": {
+      "en": "His look is skeptical, bordering on dismissive.\n\n\"Back on this, huh,\" he says.\n\nBut he does appear to be listening."
+    },
+    "ArroyoAskForHelpSDdecrypt": {
+      "en": "\"I told you I didn't want to get involved,\" he says. \"Remember when you came to me waving around some top-level secret files you stole from the... who was it - oh, right, the leader of the Sindrian Diktat's secret police with a reputation for torture and assassination? Remember that?\"\n\nHe looks away, shaking his head. \"I make it a policy never to get involved with someone named after an animal. Never ends well.\""
+    },
+    "ArroyoAskForHelpSDsel": {
+      "en": "His expression makes it clear he does not welcome the topic.\n\n\"Now why exactly would I want to get involved in that 'situation'?\""
+    },
+    "ArroyoAskForHelpSDselFromPR": {
+      "en": "His expression makes it clear he does not welcome the topic."
+    }
+  }
+}

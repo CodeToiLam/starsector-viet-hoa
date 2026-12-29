@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_146",
+    "count": 39
+  },
+  "items": {
+    "gaDHOabyssEndElekIntro1": {
+      "en": "\"You... went there? The scan coordinates?\" His eyes are wide.\n\n\"It was a rogue planetoid, yes? What did you find? Did you collect data? I must have it.\"",
+      "vi_old": "\"Ban... da den do sao? Toa do quet duoc ay?\" Mat ong ta mo to.\n\n\"Do la mot tieu hanh tinh lang thang, phai khong? Ban tim thay gi? Co thu thap du lieu khong? Toi nhat dinh phai co no.\""
+    },
+    "gaDHOabyssEndElekIntro1askedPay": {
+      "en": "\"You... went there? The scan coordinates?\" His eyes are wide.\n\n\"It was a rogue planetoid, yes? What did you find? Did you collect data? I must have it. And yes, yes, I'll pay for it. But I need to know that the data is good.\"",
+      "vi_old": "\"Ban... da den do sao? Toa do quet duoc ay?\" Mat ong ta mo to.\n\n\"Do la mot tieu hanh tinh lang thang, phai khong? Ban tim thay gi? Co thu thap du lieu khong? Toi nhat dinh phai co no. Va phai, phai, toi se tra tien cho no. Nhung toi can biet chac du lieu do co gia tri.\""
+    },
+    "gaDHOabyssEndStartOptsA": {
+      "opts_en": [
+        "\"First, I want to talk about what I found. It was... hazardous.\""
+      ],
+      "opts_vi_old": [
+        "\"Truoc het, toi muon noi ve thu toi tim thay. No... rat nguy hiem.\""
+      ]
+    },
+    "gaDHOabyssEndStartOptsB": {
+      "opts_en": [
+        "\"Transmitting data now...\" "
+      ],
+      "opts_vi_old": [
+        "\"Dang truyen du lieu...\" "
+      ]
+    },
+    "gaDHOabyssEndStartOptsB2": {
+      "opts_en": [
+        "\"Transmitting data now...\" "
+      ],
+      "opts_vi_old": [
+        "\"Dang truyen du lieu...\" "
+      ]
+    },
+    "gaDHOabyssEndStartOptsC": {
+      "opts_en": [
+        "\"Let's talk about payment first. Then the data.\""
+      ],
+      "opts_vi_old": [
+        "\"Hay ban chuyen thu lao truoc da. Roi moi den du lieu.\""
+      ]
+    },
+    "gaDHOabyssEndFoundFirst": {
+      "en": "Academician Elek seems to pick up on the tone in your voice.\n\n\"Yes? Very well, do elaborate.\" He places his hands together in a well-practiced pose of attentive contemplation, though his impatience shines through quite unambiguously.\n\nYou tell Elek about finding the sensor array, processing the data, then travelling into the Abyss. Elek nods along, fascinated enough to only interrupt occasionally to correct some pedantic detail or other.",
+      "vi_old": "Hoc gia Elek duong nhu nhan ra giong dieu khac la cua ban.\n\n\"Sao nao? Duoc thoi, hay trinh bay cu the di.\" Ong ta chap hai tay lai theo mot tu the tram ngam cham chu rat thuan thuc, du su sot ruot van lo ro khong the giau noi.\n\nBan ke cho Elek nghe ve viec tim thay mang cam bien, xu ly du lieu, roi tien vao Abyss. Elek gat gu theo doi, du cuon hut den muc chi thinh thoang ngat loi nham sua lai vai chi tiet vun vat kieu bat be.",
+      "opts_en": [
+        "Tell him about the Onslaught Mk.I"
+      ],
+      "opts_vi_old": [
+        "Ke cho ong ta nghe ve chiec Onslaught Mk.I"
+      ]
+    },
+    "gaDHOabyssEndFoundFirst1": {
+      "en": "He goes quiet when you get to the Onslaught Mk.I - and begins shaking his head as you describe the Threat.\n\n\"No, this is terribly unlikely,\" he says. \"The imaginings of some absurd holo-novel. Which of my students put you up to this jape?\"",
+      "vi_old": "Ong ta im bat khi ban nhac den chiec Onslaught Mk.I - va bat dau lac dau ngoay ngoay khi ban mo ta Threat.\n\n\"Khong, chuyen nay hoang duong het suc,\" ong ta noi. \"Cu nhu tri tuong tuong cua mot cuon tieu thuyet holo vo van nao do. Ten sinh vien nao cua toi da xui ban bay ra tro dua nay day?\"",
+      "opts_en": [
+        "\"My combat recordings and sensor data prove it. Transmitting now.\"",
+        "\"My combat recordings and sensor data prove it. I'll transmit after payment.\"  "
+      ],
+      "opts_vi_old": [
+        "\"Ban ghi chien dau va du lieu cam bien cua toi se chung minh. Dang truyen ngay day.\"",
+        "\"Ban ghi chien dau va du lieu cam bien cua toi se chung minh. Toi se truyen sau khi nhan tien.\"  "
+      ]
+    },
+    "gaDHOabyssEndFoundFirst2": {
+      "en": "\"What?\" He lets out an impatient huff.\n\n\"For your nonsense story? I'll need to examine the data itself before I believe a word of it.\"\n\nHe taps his datapad, opening a stream for you, then fixes you with a skeptical glare.\n\n\"I say, $playerSirOrMadam - prove it.\"",
+      "vi_old": "\"Cai gi?\" Ong ta phi mui sot ruot.\n\n\"Cho cau chuyen hoang duong do cua ban a? Toi phai tu minh kiem tra du lieu da roi moi tin lay mot chu.\"\n\nOng ta cham vao datapad, mo mot kenh truyen cho ban, roi nhin ban voi anh mat hoai nghi.\n\n\"Toi noi that day, $playerSirOrMadam - chung minh di.\"",
+      "opts_en": [
+        "Transmit the data"
+      ],
+      "opts_vi_old": [
+        "Truyen du lieu"
+      ]
+    },
+    "gaDHOabyssEndElekMyData": {
+      "en": "Elek narrows his eyes. \"You presume much, $playerSirOrMadam.\"\n\n\"But if the data is as valuable as I expect - to science, that is...\" He gives you a skeptical look, then taps at his datapad, opening a datalink.\n\n\"Prove it.\"",
+      "vi_old": "Elek nheo mat. \"Ban tu tin hoi qua roi day, $playerSirOrMadam.\"\n\n\"Nhung neu du lieu do quy gia dung nhu toi ky vong - cho nen khoa hoc ay...\" Ong ta liec ban day hoai nghi, roi cham vao datapad mo mot duong truyen.\n\n\"Chung minh di.\"",
+      "opts_en": [
+        "Transfer the data"
+      ],
+      "opts_vi_old": [
+        "Chuyen giao du lieu"
+      ]
+    },
+    "gaDHOabyssEndRewardPaid": {
+      "en": "\"Here we are,\" he says, raising his eyebrows at you. \"What I would have paid the other freelancer I hired had they returned. And promptly surrendered the research data that would be useless to anyone but me.\"\n\nYour TriPad pings softly as Elek gives you a cold look.",
+      "vi_old": "\"Xong day,\" ong ta noi, nhun may nhin ban. \"Dung so tien toi dinh tra cho nguoi lam thue kia neu ho con tro ve va ngoan ngoan giao nop so du lieu nghien cuu von vo dung voi tat ca moi nguoi tru toi.\"\n\nChiec TriPad cua ban keu ting nhe trong luc Elek nhin ban voi anh mat lanh lung."
+    },
+    "gaDHOabyssEndRewardPaidA": {
+      "opts_en": [
+        "\"Good. Transferring data now.\""
+      ],
+      "opts_vi_old": [
+        "\"Tot. Dang chuyen giao du lieu ngay day.\""
+      ]
+    },
+    "gaDHOabyssEndRewardPaidB": {
+      "opts_en": [
+        "\"Plus 25% for hazard.\""
+      ],
+      "opts_vi_old": [
+        "\"Cong them 25% tien phu cap nguy hiem.\""
+      ]
+    },
+    "gaDHOabyssEndRewardPaidC": {
+      "opts_en": [
+        "Tell him about the Onslaught Mk.I"
+      ],
+      "opts_vi_old": [
+        "Ke cho ong ta nghe ve chiec Onslaught Mk.I"
+      ]
+    },
+    "gaDHOabyssEndElekMyDiscovery": {
+      "en": "\"You're a heartless mercenary with no appreciation for science,\" Elek says, his tone growing heated.\n\n\"You'd never have found... whatever you found... without me!\" He seems to realize in the moment how weak this sounds, and recomposes himself.\n\n\"This is practically piracy, you know.\"",
+      "vi_old": "\"Ban dung la mot ten linh danh thue vo cam, chang biet chut gi den gia tri cua khoa hoc,\" Elek noi, giong nong nay dan.\n\n\"Ban chang bao gio tim thay... bat cu thu gi ban tim thay... neu khong co toi!\" Ngay luc do ong ta duong nhu nhan ra loi noi cua minh yeu ot den muc nao, nen voi vang tran tinh lai.\n\n\"Ban co biet lam the nay chang khac nao hai tac khong.\"",
+      "opts_en": [
+        "\"No, this is business. And I took on great risk to see it done.\"",
+        "\"Yes, it is. And if you don't pay me, you'll never get your precious data.\""
+      ],
+      "opts_vi_old": [
+        "\"Khong, day la lam an. Va toi da chap nhan rui ro lon de hoan thanh no.\"",
+        "\"Dung day. Va neu ong khong tra tien, ong se chang bao gio co duoc dong du lieu quy bau do dau.\""
+      ]
+    },
+    "gaDHOabyssEndElekMyDiscovery2": {
+      "en": "He takes a deep breath and looks at you for a long time. He begins, but does not speak as he thinks better of it once, twice. You can see the anger in his eyes.\n\nBut you hold the data.\n\nHow many cycles of his academic career has he invested already? How many more will he get out of these results? He is a man of science, of reason. And of pride. But can he set it aside for a few minutes?",
+      "vi_old": "Ong ta hit mot hoi sau va nhin ban hoi lau. Ong ta dinh mo mieng, nhung roi lai nin di mot lan, hai lan vi suy nghi lai. Ban co the thay ro con tuc gian trong mat ong ta.\n\nNhung ban dang nam giu du lieu.\n\nOng ta da do vao do bao nhieu chu ky su nghiep hoc thuat roi? Va se thu ve duoc bao nhieu thanh qua tu nhung ket qua nay? Ong ta la mot nguoi cua khoa hoc, cua ly tri. Va cua ca long tu ton. Nhung lieu ong ta co the dep no sang mot ben trong vai phut khong?",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDHOabyssEndElekMyDiscovery3": {
+      "en": "Academician Cornelius Elek forms a tight, unkind smile.\n\n\"I see you are an unyielding negotiator, $playerSirOrMadam. I bow to the inescapable logic of your proposal.\"\n\nWith trembling hand, he taps at his datapad.\n\n\"I shall pay you 50,000 credits for the data. It is the amount I promised the freelancer who installed the modifications and... failed to return.\"",
+      "vi_old": "Hoc gia Cornelius Elek nhech mot nu cuoi cang cung, chang lay gi lam thien cam.\n\n\"Xem ra ban la mot tay dam phan khong khoan nhuong, $playerSirOrMadam. Toi xin chiu thua truoc logic khong the choi cai trong de nghi cua ban.\"\n\nVoi ban tay run ray, ong ta cham vao datapad.\n\n\"Toi se tra ban 50,000 Credits cho so du lieu do. Do la khoan tien toi da hua voi nguoi lam thue da lap dat bo cai tien va... khong tro ve.\"",
+      "opts_en": [
+        "\"I accept.\"",
+        "\"That's a failure's rate. I DID return, and from the Abyss. 100k.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi dong y.\"",
+        "\"Do la gia cho ke that bai. Toi DA tro ve, lai con tu tan Abyss. 100k.\""
+      ]
+    },
+    "gaDHOabyssEndElekMyDiscovery4a": {
+      "en": "\"Here we are,\" he says, raising his eyebrows at you.\n\nYour TriPad pings softly.",
+      "vi_old": "\"Xong day,\" ong ta noi, nhun may nhin ban.\n\nChiec TriPad cua ban keu ting nhe.",
+      "opts_en": [
+        "\"Correct. Transferring data now.\"",
+        "\"Plus 25% for hazard.\""
+      ],
+      "opts_vi_old": [
+        "\"Chinh xac. Dang chuyen giao du lieu ngay day.\"",
+        "\"Cong them 25% tien phu cap nguy hiem.\""
+      ]
+    },
+    "gaDHOabyssEndElekMyDiscovery4b": {
+      "en": "\"A heartless mercenary,\" he says coldly. \"I stand by my words. But if you truly have found what you claim... it is the dictate of logic.\"\n\nHis fingers strike the device somewhat harder than necessary.",
+      "vi_old": "\"Mot ten linh danh thue vo cam,\" ong ta lanh lung buong loi. \"Toi van giu nguyen nhan xet cua minh. Nhung neu ban thuc su da tim thay nhung gi ban tuyen bo... thi do la menh lenh cua ly tri.\"\n\nNgon tay ong ta go vao thiet bi manh hon muc can thiet.",
+      "opts_en": [
+        "\"Correct. Transferring data now.\"",
+        "\"Plus 25% for hazard.\""
+      ],
+      "opts_vi_old": [
+        "\"Chinh xac. Dang chuyen giao du lieu ngay day.\"",
+        "\"Cong them 25% tien phu cap nguy hiem.\""
+      ]
+    },
+    "gaDHOabyssEndAskRewardHaz100": {
+      "en": "\"What? Stars above, you spacers! I give a centimeter and you try to take a parsec!\"\n\n\"We'll...\" His tone softens as he seems to recall your threat.\n\n\"We'll discuss it after I review the data. It is only logical to establish the degree of hazard before I make a potentially spurious additional payment.\"\n\n\"Speaking of which,\" he taps his datapad impatiently.",
+      "vi_old": "\"Cai gi? Troi dat oi, may nguoi du hanh vu tru! Toi nhuong mot centimet ma ban doi lan han mot parsec sao!\"\n\n\"Chung ta se...\" Giong ong ta diu xuong khi duong nhu nho ra loi de doa cua ban.\n\n\"Chung ta se ban chuyen do sau khi toi xem xet du lieu. Phai xac dinh muc do nguy hiem truoc khi toi chi tra mot khoan phu cap co nguy co thieu can cu, do moi la hop logic.\"\n\n\"Nhan tien noi den chuyen do,\" ong ta sot ruot go tay len datapad.",
+      "opts_en": [
+        "Transfer the data"
+      ],
+      "opts_vi_old": [
+        "Chuyen giao du lieu"
+      ]
+    },
+    "gaDHOabyssEndAskRewardHazard": {
+      "en": "\"What?\" He looks surprised. \"Stars above, you spacers... we'll discuss it after I review the data you collected. It is only logical to establish the degree of hazard before I make some potentially spurious additional payment.\"\n\n\"Speaking of precisely that,\" he taps his datapad impatiently.",
+      "vi_old": "\"Cai gi?\" Ong ta trong ngac nhien. \"Troi dat oi, may nguoi du hanh vu tru... chung ta se ban chuyen do sau khi toi xem xet du lieu ban thu thap duoc. Phai xac dinh muc do nguy hiem truoc khi toi chi tra mot khoan phu cap co nguy co thieu can cu, do moi la hop logic.\"\n\n\"Nhan tien noi dung den chuyen do,\" ong ta sot ruot go tay len datapad."
+    },
+    "gaDHOabyssEndAskRewardHazOptA": {
+      "opts_en": [
+        "Transfer the data"
+      ],
+      "opts_vi_old": [
+        "Chuyen giao du lieu"
+      ]
+    },
+    "gaDHOabyssEndAskRewardHazOptB": {
+      "opts_en": [
+        "Tell him about what you found"
+      ],
+      "opts_vi_old": [
+        "Ke cho ong ta ve nhung gi ban tim thay"
+      ]
+    },
+    "gaDHOabyssEndAskRewardHazOptD": {
+      "opts_en": [
+        "Transfer the data",
+        "Tell him about what you found"
+      ],
+      "opts_vi_old": [
+        "Chuyen du lieu",
+        "Ke cho ong ta ve nhung gi ban tim thay"
+      ]
+    },
+    "gaDHOabyssEndAskRewardHazOptC": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDHOabyssEndAskRewardHazOptE": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDHOvisitElekStartB": {
+      "opts_en": [
+        "Ask where you could find the office of Cornelius Elek"
+      ],
+      "opts_vi_old": [
+        "Hoi duong den van phong cua Cornelius Elek"
+      ]
+    },
+    "gaDHOvisitElekIntroMetz": {
+      "opts_en": [
+        "\"I'm $playerName. We've spoken before. I returned your datacore.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi la $playerName. Chung ta tung noi chuyen roi. Toi la nguoi tra lai loi du lieu cho ong.\""
+      ]
+    },
+    "gaDHOvisitElekIntroRejected": {
+      "opts_en": [
+        "\"I'm $playerName, remember? I've found your sensor array on the Fringe.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi la $playerName, nho chu? Toi da tim thay cum cam bien cua ong ngoai vung Fringe.\""
+      ]
+    },
+    "gaDHOvisitElekIntroArrayFirst": {
+      "opts_en": [
+        "\"I'm $playerName. I found your modified sensor array on the Fringe.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi la $playerName. Toi da tim thay cum cam bien cai tien cua ong ngoai vung Fringe.\""
+      ]
+    },
+    "gaDHOvisitElekIntro2z": {
+      "en": "Elek looks you over, the spark of recognition failing to ignite.\n\n\"I'm afraid I don't recall,\" he says. \"What, may I ask, is the purpose of your visit?\"",
+      "vi_old": "Elek nhin ban tu dau den chan, nhung anh mat van trong rong, khong chut an tuong.\n\n\"Toi e rang minh khong nho,\" ong ta noi. \"Xin phep hoi, muc dich chuyen vieng tham cua quy vi la gi?\"",
+      "opts_en": [
+        "\"I found your modified sensor array on the Fringe.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi da tim thay cum cam bien cai tien cua ong ngoai vung Fringe.\""
+      ]
+    },
+    "gaDHOvisitElekIntro2y": {
+      "en": "He stares. \n\n\"You did?\" he asks. \"That was- What happened to... to... we hired a freelancer, a small fleet. A couple of my students were to oversee the work.\"",
+      "vi_old": "Ong ta sung so nhin ban.\n\n\"Quy vi tim thay that sao?\" ong ta hoi. \"Vay la- Chuyen gi da xay ra voi... voi... chung toi da thue mot tay lam thue, mot ham doi nho. Vai sinh vien cua toi cung di cung de giam sat cong viec.\""
+    },
+    "gaDHOvisitElekIntro2x": {
+      "opts_en": [
+        "\"I don't know anything about that. I just found the array.\"",
+        "\"They probably didn't make it. I'm sorry.\"",
+        "\"If they're not back yet, they're probably dead.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi khong biet gi ve chuyen do. Toi chi tinh co tim thay cum cam bien.\"",
+        "\"Co le ho khong qua khoi roi. Toi lay lam tiec.\"",
+        "\"Neu gio van chua thay ve thi chac ho chet ca roi.\""
+      ]
+    },
+    "gaDHOvisitElekAltIntroA2a": {
+      "en": "I, hmm, I see.\" Elek rubs his hands together, distracted.\n\nHe stares at the floor. Then, without looking up, begins to speak again.",
+      "vi_old": "\"Toi, hmm, toi hieu roi.\" Elek xoa xoa hai tay vao nhau, dau oc de dau dau.\n\nOng ta nhin cham cham xuong san. Roi, khong ngoai len, ong ta lai cat tieng."
+    },
+    "gaDHOvisitElekAltIntroA2b": {
+      "en": "Elek begins to say something, and fails. He rubs his hands together nervously.\n\n\"I... I see. Yes, you're probably... it's very...\"\n\nHe trails off, staring into space. He looks sad and a little bit confused. Without looking at you, he begins to speak again.",
+      "vi_old": "Elek dinh noi dieu gi do, nhung roi khong thot nen loi. Ong ta bon chon xoa hai tay vao nhau.\n\n\"Toi... toi hieu. Phai, co le quy vi noi dung... ngoai do rat...\"\n\nGiong ong ta nho dan, mat nhin vo dinh vao khoang khong. Trong ong ta buon ba va hoi hoang mang. Khong nhin ve phia ban, ong ta lai tiep tuc noi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDHOvisitElekAltIntroA2c": {
+      "en": "Elek begins to say something, and fails. He rubs his hands together nervously. \"I... I see. Yes, you're probably... it's very dangerous...\"\n\nHe trails off, staring into space. He looks sad and a little bit confused. Without looking at you, he begins to speak again.",
+      "vi_old": "Elek dinh noi dieu gi do, nhung roi khong thot nen loi. Ong ta bon chon xoa hai tay vao nhau. \"Toi... toi hieu. Phai, co le quy vi noi dung... ngoai do rat nguy hiem...\"\n\nGiong ong ta nho dan, mat nhin vo dinh vao khoang khong. Trong ong ta buon ba va hoi hoang mang. Khong nhin ve phia ban, ong ta lai tiep tuc noi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDHOvisitElekAltIntro3": {
+      "en": "\"The array, it was intact? You said it was modified? So they installed it successfully.\"\n\nHe looks up, now, hopefully.",
+      "vi_old": "\"Cum cam bien do van con nguyen ven chu? Quy vi bao no da duoc cai tien? Vay la ho da lap dat thanh cong.\"\n\nBay gio ong ta ngoai len, anh mat loe len tia hy vong.",
+      "opts_en": [
+        "\"Yes. And it worked. It gave me coordinates for something in the Abyss.\"",
+        "\"Yes. I think this is a good time to discuss payment.\""
+      ],
+      "opts_vi_old": [
+        "\"Dung vay. Va no hoat dong. No cho toi toa do cua thu gi do trong vung Abyss.\"",
+        "\"Dung vay. Va toi nghi day la luc thich hop de ban chuyen thu lao.\""
+      ]
+    },
+    "gaDHOvisitElekAltIntroPayment": {
+      "en": "\"Payment?\" He looks as irate as he does bewildered.\n\n\"I didn't hire you, $playerSirOrMadam. You were telling me about my discovery!\"",
+      "vi_old": "\"Thu lao?\" Ong ta trong vua buc tuc vua ngo ngac.\n\n\"Toi dau co thue quy vi, $playerSirOrMadam. Chung ta dang noi ve phat hien cua toi!\"",
+      "opts_en": [
+        "\"Right. It worked. And gave me coordinates for something in the Abyss.\"",
+        "\"Fine. We can talk about MY discovery first. Then payment.\"",
+        "\"MY discovery. And we'll talk about payment if you want any part in it.\""
+      ],
+      "opts_vi_old": [
+        "\"Phai roi. No da hoat dong va cho toi toa do cua thu gi do trong vung Abyss.\"",
+        "\"Duoc thoi. Chung ta co the noi ve phat hien CUA TOI truoc. Roi tinh tien cong sau.\"",
+        "\"Phat hien CUA TOI. Va neu ong muon dinh dang gi den no thi lo ma ban chuyen thu lao di.\""
+      ]
+    },
+    "gaDHOvisitElekAltIntroPayment2a": {
+      "en": "Elek narrows his eyes. \"You presume much.\"\n\n\"But if the data, my data, is intact...\" He gives you another skeptical look, then taps at his datapad, opening a datalink.",
+      "vi_old": "Elek nheo mat. \"Quy vi tu cho minh quyen lon qua day.\"\n\n\"Nhung neu du lieu - du lieu cua toi - van con nguyen ven...\" Ong ta liec ban them mot cai day nghi ngo, roi go vao chiec datapad, mo mot ket noi du lieu.",
+      "opts_en": [
+        "Transfer the data recovered from the sensor array"
+      ],
+      "opts_vi_old": [
+        "Chuyen du lieu thu thap duoc tu cum cam bien"
+      ]
+    }
+  }
+}

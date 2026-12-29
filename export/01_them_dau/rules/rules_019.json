@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_019",
+    "count": 33
+  },
+  "items": {
+    "oc_offerApologySel": {
+      "en": "A nod. \"Thank you, $playerSirOrMadam. I won't let you down.\"\nOR\n\"Glad to hear it, $playerSirOrMadam,\" $heOrShe says. \"I'll let my bridge crew know you've taken a personal interest.\"\nOR\n\"I appreciate your transparency, $playerSirOrMadam.\"\n\n$HeOrShe performs a salute.\nOR\n\"Understood, $playerSirOrMadam. I'll ensure that my performance exceeds expectations.\"",
+      "vi_old": "Mot cai gat dau. \"Cam on, $playerSirOrMadam. Toi se khong lam ngai that vong.\"\nOR\n\"Rat mung nghe vay, $playerSirOrMadam,\" $heOrShe noi. \"Toi se bao lai voi anh em cau tau la ngai luon quan tam.\"\nOR\n\"Toi tran trong su thang than cua ngai, $playerSirOrMadam.\"\n\n$HeOrShe dung nghiem chao.\nOR\n\"Da ro, $playerSirOrMadam. Toi se dam bao hieu qua vuot mong doi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "oc_savingOnCombaPaySel": {
+      "en": "$HeOrShe nods skeptically. \"Um. Understood, $playerSirOrMadam.\"\nOR\n\"Acknowledged, $playerSirOrMadam.\"\n\n$HisOrHer tone is distinctly unimpressed.\nOR\n\"I see, uh, $playerSirOrMadam,\" $heOrShe says uneasily, then performs an unenthusiastic salute.\nOR\n\"$PlayerSirOrMadam,\" $heOrShe answers robotically. You can see the disappointment in $hisOrHer eyes.",
+      "vi_old": "$HeOrShe gat dau hoai nghi. \"Um. Da ro, $playerSirOrMadam.\"\nOR\n\"Da ghi nhan, $playerSirOrMadam.\"\n\nGiong $HisOrHer nghe ro la khong may an tuong.\nOR\n\"Toi hieu, a, $playerSirOrMadam,\" $heOrShe noi guong gao roi chao mot cai uon oai.\nOR\n\"$PlayerSirOrMadam,\" $heOrShe dap vo hon nhu cai may. Ban thay ro su that vong trong mat $hisOrHer.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "oc_convinceToStaySel": {
+      "en": "It takes quite some time - describing what you do as \"pleading\" would sound more undignified than the fictions all parties involved tacitly agree to maintain - but you do your best to smooth over hard feelings, rebuild trust, and some make not-quite-promises about the future which finally convince them to stick with your operation.\n\nAfter all, they could be guarding ore shipments from starving pirates. At least you present a glimpse of ambition, a glimmer of possibility, a chance at glory!\n\nThey may roll their eyes at such talk, but you can tell it sparks at something primary. These are mercenary officiers, not accountants; they live for this.",
+      "vi_old": "Mat kha nhieu thoi gian - goi do la \"nan ni\" thi hoi mat the dien - nhung ban co het suc xoa diu, dung lai long tin va hua hen mo ho ve tuong lai de thuyet phuc ho o lai.\n\nSau cung, ho van co the dang ngoi gac may tau cho quang truoc dam hai tac doi an. It nhat di voi ban van co chut tham vong, tia hy vong va co hoi luu danh!\n\nDu ngoai mieng co dao mat ngao ngan, ban van thay tia lua nao do bung len. Ho la si quan chien dau chu dau phai ke toan; ho song vi nhung thu nay.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "oc_letThemGoSel": {
+      "en": "There's nothing to be done but accept the resignation.\n\nThey'll go off-duty until your $shipOrFleet docks at a port of call then go their own way.",
+      "vi_old": "Chang con cach nao khac ngoai chap nhan don xin nghi.\n\nHo se tam nghi cho den khi $shipOrFleet cap ben cang ke tiep roi duong ai nay di.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "oc_cutCommLinkOfficerConvSel": {
+      "en": "You cut the comm link, shake your head, and consider your options.",
+      "vi_old": "Ban ngat ket noi, lac dau va can nhac cac buoc tiep theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "mercs_leavingInitial": {
+      "en": "As your $shipOrFleet docks at $entity.name, you receive a high-priority call from one of the mercenary officers in your employment.",
+      "vi_old": "Khi $shipOrFleet cua ban cap ben tai $entity.name, ban nhan duoc cuoc goi uu tien tu mot si quan danh thue trong bien che.",
+      "opts_en": [
+        "Accept the comm request"
+      ],
+      "opts_vi_old": [
+        "Chap nhan ket noi"
+      ]
+    },
+    "mercs_checkLeaving": {
+      "en": "\"Greetings, commander! My contracted time is up, and I'd like to think we've both benefited from the arrangement.\n\nNow, I think I'll have a go at spending all the credits I've earned - little chance to do that cooped up on a ship in the middle of nowhere, is there?\"",
+      "vi_old": "\"Chao chi huy! Hop dong cua toi het han roi, va toi muon nghi rang ca hai ben deu hai long.\n\nGio thi toi di tieu bot dong Credits vua kiem duoc day - nam co tren tau giua chon khong nguoi nay thi tieu vao dau duoc chu?\""
+    },
+    "mercs_checkLeavingInDebt": {
+      "en": "\"Ah, commander.\" $HeOrShe has put on a slightly pained expression, but is clearly willing to power through an uncomfortable conversation.\n\n\"Please accept my condolences for your current state of financial insolvency.\"\n\n\"As per the conditions set out in our agreement, I now have the option to terminate our contract - an option that I am choosing to exercise.\"",
+      "vi_old": "\"A, chi huy.\" $HeOrShe thoang ve ai ngai nhung van thang than noi het.\n\n\"Xin chia buon voi tinh canh vo no hien tai cua ngai.\"\n\n\"Theo dieu khoan hop dong, gio toi co quyen cham dut - va toi chon thuc hien quyen do.\""
+    },
+    "mercs_leavingOptions": {
+      "opts_en": [
+        "Convince $himOrHer to extend the contract",
+        "Wish $himOrHer well in $hisOrHer future endeavors",
+        "Tell $himOrHer off for $hisOrHer disloyalty"
+      ],
+      "opts_vi_old": [
+        "Thuyet phuc $himOrHer gia han hop dong",
+        "Chuc $himOrHer thuan buom xuoi gio o $hisOrHer chang duong moi",
+        "Mang $himOrHer mot tran vi toi $hisOrHer phan boi"
+      ]
+    },
+    "mercs_convincedOpt": {
+      "en": "With a charismatic display of appeal to $hisOrHer ambition and ego, along with the implication - not promise - that good fortune is just around the corner, you're able to convince $himOrHer to sign an extension to the contract.",
+      "vi_old": "Bang tai an noi cuon hut danh thang vao tham vong va cai toi cua $hisOrHer - kem loi an y rang van may sap den - ban da thuyet phuc duoc $himOrHer ky gia han hop dong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "mercs_letGoOpt": {
+      "en": "You accept $hisOrHer decision professionally and, after exchanging a few pleasantries, cut the comm link.",
+      "vi_old": "Ban chap nhan quyet dinh cua $hisOrHer mot cach chuyen nghiep, xa giao vai cau roi tat may.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "mercs_letGoOptJerk": {
+      "en": "The mercenary seems none too pleased by the dressing-down, as evidenced by $himOrHer cutting the connection while you were in the middle of a particularly scathing analysis of $hisOrHer ancestry.",
+      "vi_old": "Ten danh thue ro rang chang vui ve gi khi bi chui - bang chung la $himOrHer dap phut may ngay khi ban con dang cong kich du doi to tien nha $hisOrHer.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "delivery_checkCompletion": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "delivery_completedButNoDocking": {
+      "en": "You're unable to complete your delivery contract at this time.",
+      "vi_old": "Hien tai ban khong the hoan thanh hop dong giao hang."
+    },
+    "dmi_bountyHunterText": {
+      "en": "\"$entity.dmi_name sends $entity.dmi_hisOrHer regards,\" the $entity.dmi_hunter snarls. \"If you don't remember $entity.dmi_himOrHer, perhaps you remember a shipment of $entity.dmi_commodity that you were entrusted with.\"\n\nThe comm link goes dead in a crackle of static.",
+      "vi_old": "\"$entity.dmi_name gui loi hoi tham den $entity.dmi_hisOrHer,\" ten $entity.dmi_hunter gam gu. \"Neu khong nho $entity.dmi_himOrHer, biet dau may con nho lo hang $entity.dmi_commodity duoc giao cho.\"\n\nKenh lien lac tat ngum trong tieng re.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "psi_pilotGreeting": {
+      "en": "$personName looks you over. You look back, and even via the comms it looks like $personFirstName has had higher-quality repair work done than their spacer crew comrade. $HeOrShe almost looks natural. \"So,\" $heOrShe says, \"You know the story.\" $HeOrShe sighs, and says aside \"If only that old crust of a spacer would keep their mouth shut... \"\n\n\"Still, it's no sweat off my back where you go finding trouble. And you wouldn't be the first who's come sniffing after me, I'll warn you of that for free. How much is the location of this planet worth to you?\"",
+      "vi_old": "$personName nhin danh gia ban. Qua man hinh, trong nhu $personFirstName duoc sua sang co the bang tay nghe xin hon han nguoi dong doi kia, gan nhu tu nhien. \"Vay la,\" $heOrShe noi, \"anh biet cau chuyen roi.\" $HeOrShe tho dai noi nho: \"Gia ma lao gia kia chiu ngam mom lai...\"\n\n\"Du sao toi cung chang ban tam anh lao dau vao rac roi. Ma anh khong phai ke dau tien danh hoi theo toi dau, bao truoc mien phi day. Toa do hanh tinh do dang gia bao nhieu voi anh?\"",
+      "opts_en": [
+        "Barter with $personName then consider the price",
+        "\"Forget it.\" Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Mac ca gia voi $personName",
+        "\"Thoi bo di.\" Ngat lien lac"
+      ]
+    },
+    "psi_pilotGreetingTalkedTo": {
+      "en": "\"So. You're back. Ready to talk credits?\"",
+      "vi_old": "\"Quay lai roi a. San sang noi chuyen Credits chua?\"",
+      "opts_en": [
+        "Barter with $personName, then consider the price",
+        "\"Forget it.\" Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Mac ca gia voi $personName",
+        "\"Thoi bo di.\" Ngat lien lac"
+      ]
+    },
+    "psi_pilotBarter": {
+      "en": "You haggle with $himOrHer over price, making the point that there is - allegedly - some hostile force at this red planet, and further, $heOrShe has already sold the information to someone else. \"Yes, yes,\" $heOrShe says, \"But I know you space-captains. You just love a mystery. You'll never let it lie. Like we should have.\" \n\nEventually you work out a figure of $psi_credits for the pilot's information.",
+      "vi_old": "Ban mac ca voi $himOrHer, nhan manh rang hanh tinh do do (nghe don) co luc luong thu dich, va hon nua $heOrShe da ban tin nay cho ke khac roi. \"U, u,\" $heOrShe cuoi, \"nhung toi la gi ma khong hieu dam thuyen truong cac anh? Me bi an lam, khong bao gio chiu de yen nhu le ra bon toi nen lam.\"\n\nCuoi cung hai ben chot gia $psi_credits cho thong tin cua vien phi cong.",
+      "opts_en": [
+        "Pay $psi_credits for the location of the mysterious red planet",
+        "Decline the offer"
+      ],
+      "opts_vi_old": [
+        "Tra $psi_credits de lay toa do hanh tinh do bi an",
+        "Tu choi"
+      ]
+    },
+    "psi_payPilot": {
+      "en": "You initiate the credits transfer and receive the coordinates in response. \"Nice knowing you.\"\n\n$personName doesn't give you time to respond before ending the transmission. ",
+      "vi_old": "Ban chuyen Credits va nhan lai toa do. \"Rat vui duoc biet anh.\"\n\n$personName chang cho ban kip dap da cup may."
+    },
+    "psi_redPlanetOpenDialog": {
+      "en": "Your $shipOrFleet approaches $entityName.\n\nThe sensors are having difficulty evaluating the tenuous megastructure enveloping its entire surface. Your sensors officer takes the initiative and applies some exotic parameters to the interferometer feed; inputs go green and a few seconds later the sub-AI tentatively identifies a stable planetary-scale energy field with highly unusual properties.",
+      "vi_old": "$shipOrFleet cua ban tiep can $entityName.\n\nCam bien vat lon moi danh gia noi sieu cau truc mong manh phu kin be mat hanh tinh. Si quan cam bien chu dong ap vai tham so la vao giao thoa ke; den bao chuyen xanh va vai giay sau he thong AI tam nhan dien mot truong nang luong quy mo hanh tinh on dinh voi dac tinh cuc ky ky la."
+    },
+    "psi_defenderDesc": {
+      "en": "As your $shipOrFleet moves in closer, sensors detect multiple contacts rising up from the murky red depths.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, cam bien phat hien nhieu muc tieu dang bay len tu day sau do duc."
+    },
+    "psi_continuePostDefenders": {
+      "en": "Your $shipOrFleet finishes its approach to $entityName without further incident.",
+      "vi_old": "$shipOrFleet cua ban hoan tat tiep can $entityName ma khong gap them tro ngai.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "psi_beatDefenders": {
+      "en": "Further scans reveal that the energy field is not entirely uniform - perhaps owing to a running-down power source - and your bridge crew is able to pick up a distress beacon transmitting from the surface.\n\nThe transmission is set on repeat and garbled in ways that are indicative of aging equipment. You make out enough to gather that part of a research team was stranded here - at a secret Tri-Tachyon research facility - after the fully automated defenses over-weighed certain executive security contingency orders in the wake of one of the AI Wars and decided it was now imperative to shoot down any craft attempting to leave the planet.",
+      "vi_old": "Quet sau hon cho thay truong nang luong khong deu nhau - co le vi nguon dien sap can - va cau tau bat duoc mot tin hieu SOS phat len tu be mat.\n\nBan tin lap di lap lai va meo mo vi thiet bi qua cu. Ban nghe mang mang du hieu rang mot phan doi nghien cuu da bi mac ket tai day - mot co so bi mat cua Tri-Tachyon - sau khi he thong phong thu tu dong hieu qua muc mot menh lenh an ninh thoi Chien tranh AI va quyet dinh ban ha bat cu con tau nao dam roi khoi hanh tinh.",
+      "opts_en": [
+        "Send a salvage team down to the facility",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Cu doi truc vot xuong co so",
+        "Roi di"
+      ]
+    },
+    "psi_exploreFacility": {
+      "en": "A tiny shuttle with a jury-rigged shield generator darts through a spot failure in the shield. A landing at the primary control center is achieved without incident and the crew is able to deactivate the shield entirely upon breaching the facility. Follow-up shuttles with heavier equipment launch quickly thereafter, and soon the salvage operation is in full swing.",
+      "vi_old": "Mot chiec tau con nho gan khien do che lao lot qua khe ho cua truong nang luong, ha canh an toan ngay trung tam dieu khien va tat han tam khien sau khi dot nhap. Cac tau con mang thiet bi nang lap tuc phong xuong, va chien dich truc vot nhanh chong bat dau.",
+      "opts_en": [
+        "Pick through the salvage"
+      ],
+      "opts_vi_old": [
+        "Chon loc chien loi pham"
+      ]
+    },
+    "salRuins_scattered": {
+      "en": "Scattered, broken domes dot the planet's surface, perchance holding lost caches of valuable materials.",
+      "vi_old": "Nhung mai vom vo nat rai rac tren be mat hanh tinh, biet dau van giau nhung kho do quy gia bi lang quen.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuins_widespread": {
+      "en": "Widespread ruins, blips from radiation sources, and the distinctive burred radar-ping of foamed cerametal structures can be found across $marketName, evidence of a small but concerted colonization effort dating to the late expansion period of the Domain.",
+      "vi_old": "Nhung khu phe tich trai rong, tin hieu phong xa va tieng vong radar dac trung cua cau truc cerametal hien len khap $marketName - dau tich mot no luc dinh cu nho nhung bai ban cuoi thoi Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuins_extensive": {
+      "en": "Ruined cities can be found across the surface of $marketName, spilling from their broken hearts pitted roadways and crumbling magrail lines to the skeletons of factories, aquaponics domes, and comm-towers.",
+      "vi_old": "Nhung thanh pho do nat trai dai khap $marketName, tu loi trung tam vo vun toa ra cac tuyen duong nut gay, duong ray tu sup do, khung xuong nha may, vom thuy canh va thap lien lac.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuins_vast": {
+      "en": "$marketName is covered in vast ruins; cities, factories, mines, farms, homes. The dead are in dread abundance, entwined with salvageable materials, goods, tools, and weapons. This world is a tomb for the hubris of the Domain's project of galactic colonization and hegemony. ",
+      "vi_old": "$marketName chim trong nhung dai tan tich bat tan: thanh pho, nha may, ham mo, nong trai, nha o. Nguoi chet nhieu den lanh gay, nam lan lon cung vat lieu, hang hoa, cong cu va vu khi. Mot ngoi mo cho su kieu ngao cua Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuins_alreadyExplored": {
+      "en": "The ruins on the surface of $marketName have been stripped of anything easily accessible, and further exploitation requires a permanent presence.",
+      "vi_old": "Cac tan tich tren $marketName da bi vet sach moi thu de lay; muon khai thac sau hon can phai xay dung hien dien lau dai."
+    },
+    "salRuinsGG_scattered": {
+      "en": "Scattered, sinking buoyant platforms dot the clouds of $marketName, perchance holding lost caches of valuable materials.",
+      "vi_old": "Nhung dai noi chim dan rai rac giua tang may cua $marketName, biet dau van giau nhung kho do quy gia.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuinsGG_widespread": {
+      "en": "Low-orbit platforms blip with radiation sources and the distinctive burred radar-ping of foamed cerametal can be found widespread through the clouds of $marketName, evidence of a small but concerted colonization effort dating to the late expansion period of the Domain.",
+      "vi_old": "Cac dai quy dao thap loe tin hieu phong xa cung tieng vang cerametal trai khap tang may $marketName - chung tich cho mot no luc dinh cu cuoi thoi Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuinsGG_extensive": {
+      "en": "Ruined buoyant cities and factories can be seen in the clouds of $marketName, slowly sinking into the crushing depths, trailing kilometers of tether. Low-orbit factories, ring-habs, and comm-relays slowly succumb to atmospheric drag and occasionally but dramatically burn a line across the swirling face of the planet.",
+      "vi_old": "Nhung thanh pho va nha may noi do nat an hien giua tang may $marketName, chim dan xuong day tham sau, keo theo hang kilomet cap neo. Nhung xuong quy dao va tram tiep song dan bi khi quyen niu roi, bung chay thanh vet sang qua mat hanh tinh.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    },
+    "salRuinsGG_vast": {
+      "en": "The clouds of $marketName are filled with the vast ruins of buoyant sky-cities, dead jewels of farms, habitats, and transport hubs trailing on near-invisible tethers. Low-orbit factories, hab-rings, and power transmitters sparkle in the twilight, a steady slew of debris catching in the atmosphere and burning lines on the face of the planet. The dead are in dread abundance, entwined with salvageable materials, goods, tools, and weapons. This world is a stormy tomb for the hubris of the Domain's project of galactic colonization and hegemony.",
+      "vi_old": "Tang may $marketName day ap xac nhung thanh pho tren may hung vi, nhung vien ngoc chet cua nong trai, khu o va dau moi giao thong treo lo lung tren day cap mo ao. Nguoi chet nam lan lon giua do truc vot. Mot ngoi mo bao giong cho su kieu ngao cua Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi_old": [
+        "Tham hiem tan tich"
+      ]
+    }
+  }
+}

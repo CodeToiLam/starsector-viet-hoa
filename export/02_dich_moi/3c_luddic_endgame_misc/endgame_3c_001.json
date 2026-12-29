@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_001",
+    "count": 52
+  },
+  "items": {
+    "abyssalLightBegin": {
+      "en": "A cold light fills the viewscreen, stark against the utter darkness of the hyperspace abyss. It seems to pulse, shifting dimmer and then brighter, following no discernable pattern. It does not flicker like a flame, nor like a failing comms signal, but like... something at the edge of your consciousness. It is...\n\nYou find you are able to anticipate the rhythm, more seen than heard, the dancing light filling your vision...\n\nA polite cough from your sensors officer brings you back to the present. \"$PlayerSirOrMadam?\""
+    },
+    "abyssalLightBeginAgain": {
+      "en": "The cold light fills the viewscreen, stark against the abyss. The subtle pulse of the light begs for attention, but gives no promise of comfort.\n\nYou give your head half a shake, centering your attention on your bridge officers to give your next order."
+    },
+    "abyssalLight_whatOpt": {
+      "opts": [
+        "\"Sensors, what are we looking at?\""
+      ]
+    },
+    "abyssalLight_opsOpt": {
+      "opts": [
+        "\"Ops. Is there a problem?\""
+      ]
+    },
+    "AbyssalLightLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "abyssalLight_whatSel": {
+      "en": "\"It's an abyssal light, $playerSirOrMadam.\"\n\nYour sensors officer quickly realizes that this statement is as obvious as it is unilluminating.\n\n\"And. We don't know exactly what it... is. There's fragmentary pre-Collapse data. Some academicians speculate that it might be a spontaneous buildup of dark energy, maybe, around a temporary hyperspace quasistructure, a sort of knot in higher dimensions that alters the physical effects of... whatever it is.\"\n\nYou catch your ops chief making the spacer hand-sign for 'all seals confirmed safe', a sort of ward against evil.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "abyssalLight_whatSel2": {
+      "en": "\"They're not known, um, to be dangerous,\" your sensors officer continues, tapping at the console. \"The drive field should keep us safe.\"\n\n\"It does appear to be highly unstable. They always are, and they're difficult to properly scan. I think if we tried an active scan or fired off an interdiction pulse it would collapse; the resulting discharge might allow us to chart local hyperspace topography.\""
+    },
+    "abyssalLightAskOps": {
+      "en": "Your ops chief, normally unflappable, almost flinches.\n\n\"$PlayerSirOrMadam. No, $playerSirOrMadam.\"\n\nYou let the silence linger, letting ops know that denial is not enough of an answer.\n\n\"Captain.\" Ops looks at you directly. \"It's said to be... bad luck to meddle with things this deep in hyperspace.\" Ops stands up straighter, \"I've no technical opinion; I raise the point only as a matter of crew morale. Mere dockside superstition, I'm sure.\"",
+      "opts": [
+        "\"Understood, I'll be mindful. Thank you chief.\"",
+        "\"Such superstition has no place on my bridge, is that understood?\""
+      ]
+    },
+    "abyssalLightAskOpsOutA": {
+      "en": "\"$PlayerSirOrMadam,\" your ops chief says, then turns back to the main display, determined to make nothing more of it."
+    },
+    "abyssalLightAskOpsOutB": {
+      "en": "\"Understood, $playerSirOrMadam.\" Your ops chief turns back to the main display, determined to make nothing more of it."
+    },
+    "abyssalLightDwellerBegin": {
+      "en": "Cold light fills the primary display, stark against the abyss. The subtle pulse begs for your attention yet offers no promise of comfort.\n\nAfter a moment you consciously pull your eyes from the pitiless sight, centering your attention on your bridge officers to give your next order.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "abyssalLightDwellerNonLight": {
+      "en": "Cold light begins to grow in the primary display. A subtle pulse begs for your attention.\n\n\"Captain, I-\" It's your navigation officer, who glances at sensors and receives a nod. \"The light is moving. Coming closer.\"\n\nYou consciously pull your eyes from that comfortless light - diminished but not bereft of its call through even the meager medium of the primary display.\n\nIt's come to you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "abyssalLight_dwellerContSel": {
+      "en": "\"$PlayerSirOrMadam!\" Your sensors officer's voice is strained. \"Picking up - from the light - they came from out of nowhere!\" \n\nNavigation interrupts, \"$ShipOrFleet drive bubble in the red, instability increasing... holding... alert to multiple penetrations. N-space fissures detected inside the volume.\"\n\nA pause as the bridge crew takes in the eruption of alerts on their displays. Tactical takes initiative and activates the combat alarm to send all crew to battle stations. Frantic activity from all posts, chatter between the stations coordinating response.\n\nSensors calls over the low din: \"It's homing in on our active sensor emissions.\"",
+      "opts": [
+        "Order a sensor sweep, full power, focused on the anomalous drive-bubble penetrations",
+        "Wait",
+        "\"Go to maximum emission control! EMCON zero-zero alpha, immediate execute.\""
+      ]
+    },
+    "abyssalLight_dwellerContSelJuv": {
+      "en": "\"$PlayerSirOrMadam!\" Your sensors officer's voice is strained. \"Picking up - from the light, anomalous readings. Running systems-check...\"\n\nNavigation interrupts, \"$ShipOrFleet drive bubble warning... and holding. This is strange, I'm detecting an N-space fissure inside the volume.\"\n\nA pause as the bridge crew takes in the alerts and odd readings. Hyperspace ambushes are a known risk but they don't look like this.\n\nNonetheless, Tactical takes the initiative to activate the combat alarm to send crew to battle stations."
+    },
+    "abyssalLight_maxSensorsSel": {
+      "en": "\"Aye $playerSirOrMadam! Executing.\" Sensors barks, then deftly executes a series of overrides. \n\nYour $shipOrFleet status is up on the central display - drive bubble an unsteady amber, incursions of N-space fissures marked in garish red. A blink of white as active sensors trigger and-\n\n-pressure on the drive bubble spikes, an amber flash, a cacophony of alarms...\n\n* * *\n\nA hidden blackness waiting, lurking, jolts awake. Tendrils lunge eagerly, hungrily, through fissures in the dark behind the night."
+    },
+    "abyssalLight_emConSel": {
+      "en": "At your command, the unperceived chorus of a multitude of ship systems and machinery dies down with a deepening sigh into muted quietude.\n\nAll that remains is the breath and bodies of your bridge crew, a strange assertion of your shared humanity. \n\nBackup e-lighting, simple chemical things, provide an eerie glow. A series of dimly pulsing commands illuminate your executive interface - a flock of ardent subsystems ready to awaken from minimum operation at your touch.\n\n* * *\n\nA hidden blackness feels the brush of a shadow. Less than a morsel, unworthy of wakefulness. By some analog of distributed instinct a few listless tendrils explore this disturbance, this ripple in the darkness behind the night."
+    },
+    "abyssalLight_dwellerWaitSel": {
+      "en": "You wait.\n\nAlarms are reset, battle restraints engaged. Activity on the bridge gradually quiets as all officers, crew, and systems reach a state of readiness, even anticipation - fight or flight.\n\nThe incursions crawl closer to the center of your display volume, expanding unwaveringly and intentionally. \n\nAll eyes are on command interfaces, and all attention is on your next order."
+    },
+    "shroudedSubstrateBegin": {
+      "en": "You join your technology officer and engineering chief in a small briefing room overlooking the shop bay dedicated to what has been euphemistically dubbed \"special salvage\".\n\nHaz-suited technicians attend to the containment machinery, stepping over coils of tube and wire. A mess of makeshift components were pulled from the common microforge libraries then torn apart and re-engineered to operate in this unusual, even extraordinary, application.\n\nEngineering wears a frown, tapping a TriPad as they observe the ongoing work. Tech can barely contain their excitement. \n\n\"$PlayerSirOrMadam,\" they say in unison at your arrival.",
+      "opts": [
+        "\"So. What is it?\"",
+        "Leave"
+      ]
+    },
+    "shroudedSubstrateBegin2": {
+      "en": "\"Exotic matter!\" Tech exclaims.\n\nEngineering interrupts. \"Another way of saying 'we don't know what it is', and 'it doesn't act how physics says it should'.\" \n\nYour technology officer begins again, enthusiasm tempered - somewhat. \"Obviously, I was about to- $playerSirOrMadam,\" Tech turns to face only you, perhaps to curb further interruptions. \"Analysis is preliminary and proceeding,\" a quick glimpse at the frowning engineering chief, \"carefully.\""
+    },
+    "shroudedSubstrateOptA": {
+      "opts": [
+        "\"So... what is it?\""
+      ]
+    },
+    "shroudedSubstrateOptGA": {
+      "opts": [
+        "\"The Galatia Academy would be interested, I think.\""
+      ]
+    },
+    "shroudedSubstrateOptB": {
+      "opts": [
+        "\"Is it valuable?\""
+      ]
+    },
+    "shroudedSubstrateOptC": {
+      "opts": [
+        "\"Is it useful?\""
+      ]
+    },
+    "shroudedSubstrateOptD": {
+      "opts": [
+        "\"Can it be destroyed?\""
+      ]
+    },
+    "shroudedSubstrateOptE": {
+      "opts": [
+        "\"Can it be weaponized?\""
+      ]
+    },
+    "shroudedSubstrateOptF": {
+      "opts": [
+        "\"Show me what you can do.\""
+      ]
+    },
+    "shroudedSubstrateOptSelA": {
+      "en": "Your engineering chief makes a show of looking to Tech expectantly, mouth quite intentionally shut. It appears they've had this argument already.\n\n\"As, um.\" Tech passes a look of consternation back toward your chief engineer.\n\n\"In truth, I could not say, exactly. And unfortunately we're not equipped to perform a full scientific investigation. Clearly it is a part of, or a product of the, the... hostile force which we bested. But to know what it IS... you'd need a full science team and laboratory facilities to even begin to approach the right questions, to say nothing of answers...\"",
+      "opts": [
+        "\"Like the Galatia Academy.\"",
+        "\"Like Tri-Tachyon.\""
+      ]
+    },
+    "shroudedSubstrateOptSelAga": {
+      "en": "\"Yes, exactly.\" Tech nods. \"Although...\"",
+      "opts": [
+        "\"Although?\""
+      ]
+    },
+    "shroudedSubstrateOptSelAga2": {
+      "en": "Your engineering chief answers. \"Yes, there's nothing like this in the public archives. The Galatia Academy is supposed to be neutral. But as you know, $playerSirOrMadam, the Hegemony will reach in to put its hands on the controls, so to speak, if it sees something it doesn't like. The Hegemony doesn't like disruption. And this...\"\n\nA hand is extended to indicate the contents of the workbay.\n\nTech nods agreement, \"The Ministry of Technology Standards would surely seize such specimens. I could not say what they would do with them, but we would not see them ever again. That much is certain.\"",
+      "opts": [
+        "\"Tri-Tachyon then.\""
+      ]
+    },
+    "shroudedSubstrateOptSelAga2b": {
+      "en": "Your engineering chief answers. \"Yes, there's nothing like this in the public archives. The Galatia Academy is supposed to be neutral. But as you know, $playerSirOrMadam, the Hegemony will reach in to put its hands on the controls, so to speak, if it sees something it doesn't like. The Hegemony doesn't like disruption. And this...\"\n\nA hand is extended to indicate the contents of the workbay.\n\nTech nods agreement, \"The Ministry of Technology Standards would surely seize such specimens. I could not say what they would do with them, but we would not see them ever again. That much is certain.\""
+    },
+    "shroudedSubstrateOptSelAtt": {
+      "en": "Tech nods, \"Yes, their facilities would be more than able to perform this research. And,\" a smile, \"they are likely to pay very well, if what they say is true.\"",
+      "opts": [
+        "\"What exactly do 'they' say?\"",
+        "\"Who is this 'they'?\""
+      ]
+    },
+    "shroudedSubstrateOptSelAttA": {
+      "en": "\"The Company pays very well indeed for unique specimens,\" Tech explains. \"Artifacts; Domain tech, xenobiology. Anything unknown to the present Persean Sector, anything strange which might demonstrate uncommon principles or serve an unexpected use.\""
+    },
+    "shroudedSubstrateOptSelAttB": {
+      "en": "\"Independent salvors, scavengers, fringe surveyors,\" Tech explains.\n\n\"Those sorts of people who might find artifacts, specimens; Domain tech, xenobiology. Anything unknown to the present Persean Sector, anything strange which might demonstrate uncommon principles or serve unexpected use. Tri-Tachyon makes it known that great rewards will be paid if they are brought 'examples of special interest'.\""
+    },
+    "shroudedSubstrateOptSelB": {
+      "en": "\"Extremely,\" Tech answers, exchanging a look with your chief engineer. \"If the energy output ratio scales as projected...\"\n\n\"It's dangerous,\" Engineering says. \"It's almost too easy to build a weapon with this 'substrate'. Imagine if the Pathers-\"\n\n\"-Yes, yes, another Mairaath,\" Tech interrupts. \"As with any applied technology, sufficiently powerful, it could... $playerSirOrMadam. To answer your query, yes, extremely valuable.\""
+    },
+    "shroudedSubstrateOptSelC": {
+      "en": "\"Very,\" your technology officer exchanges another look with Engineering. \"In my professional opinion.\"\n\n\"When stabilized, and... provoked, it appears to create energy from... somewhere else. Or transform it, enhance it. The gain is spectacular.\"\n\nYour chief engineer steps forward. \"That test with the laser-cutter would have blown a hole through the hull if,\" a glance at Tech, \"if we were not following protocol by using a blast-plate backing in the test zone.\"\n\n\"Look, I did concede you were correct to-\" Tech catches your expression and shuts up, putting on a deferential look."
+    },
+    "shroudedSubstrateOptSelD": {
+      "en": "Engineering smirks at Tech.\n\n\"It is essentially unstable, if left alone,\" Tech admits. \"Without containment, it will,\" a pause, searching for the word. \n\n\"Fade away? No, withdraw. Slowly. The process is non-linear, and appears to accelerate, given time. Although it's hard to measure exact terms of mass, volume, or... output. It all just becomes... less.\""
+    },
+    "shroudedSubstrateOptSelE": {
+      "en": "Tech looks to Engineering, who can barely suppress a grin despite a previous air of skepticism. Your chief engineer nods, and flips a TriPad around.\n\n\"It's pretty simple, $playerSirOrMadam. Scale up the testing rig using modified common equipment to produce outputs in the combat application range. A robust chassis is not difficult. We're already equipped to repair modular components of most weapon systems using microforged components and existing supply stocks.\" \n\nThey pause, looking into the workbay once more. \"The key is this 'substrate'. It provides the core, the... amplification, the transformation.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "shroudedSubstrateOptSelE2": {
+      "en": "Tech speaks up, \"Using sensor data recorded during our encounter with the, um, hostile entities, we believe it is possible to reliably reproduce certain effects which have been observed.\"\n\nThe schematics scrolling before you are complex, but you recognize the conduits and capacitors common to energy weapon mounts. And something strange at the center of each design, some beating heart which does not belong within these human creations.\n\nYou trust your officers enough not to ask if the projected power outputs are an error - you've already seen what these things are capable of."
+    },
+    "shroudedSubstrateOptSelF": {
+      "en": "\"$PlayerSirOrMadam,\" they say once more in unison.\n\nShrouded Substrate available: $player.shroudedSubstrateAvailable unit(s).",
+      "opts": [
+        "Select weapons to assemble",
+        "Leave"
+      ]
+    },
+    "shroudedSubstrateWasAnalyzed": {
+      "en": "You consult with your technical officer and engineering chief in a small briefing room overlooking a workbay adapted to store and analyze the unusual specimens you've found. They are poring over schematics, deep in an argument over implementation details. You are pleased to note that their disagreement plays out within a foundation built of professional respect.  \n\nThey notice you and, in unison, say \"$PlayerSirOrMadam.\"\n\nShrouded Substrate available: $player.shroudedSubstrateAvailable unit(s).",
+      "opts": [
+        "Select weapons to assemble",
+        "Leave"
+      ]
+    },
+    "SubstrateWeaponsPicked": {
+      "en": "Your technical officer and chief engineer pore over the schematics, arguing over implementation details. You are pleased to note that their disagreement plays out within a foundation built of professional respect.  \n\nShrouded Substrate available: $player.shroudedSubstrateAvailable unit(s).",
+      "opts": [
+        "Select weapons to assemble",
+        "Leave"
+      ]
+    },
+    "ShroudedHullmodItemRCMantle1a": {
+      "en": "You find your technology officer and chief engineer in deep discussion over one of the unusual specimens held in the \"special salvage' bay."
+    },
+    "ShroudedHullmodItemRCMantle1b": {
+      "en": "You find your technology officer and chief engineer in another discussion over one of the unusual specimens held in the \"special salvage' bay."
+    },
+    "ShroudedHullmodItemRCMantle2": {
+      "en": "Engineering is frowning, manipulating a diagram of a ship with abrupt flicks at the interface. \"It'd have to be anchored to the flux grid. Only way to keep it wrapped close enough to the hull geometry.\"\n\n\"Precisely,\" Tech says. \"To keep the exotic material from diminishing! It will draw energy from incoming projectiles, storing it in the, um... meta-plasma?\"\n\nEngineering snorts dismissively.\n\n\"Merely a working term,\" Tech says defensively.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ShroudedHullmodItemRCMantle3": {
+      "en": "\"We can't store energy forever in this theoretical, pretend-plasma,\" Engineering says. \"It'll have to go somewhere.\"\n\n\"Invert the polarity of the flux converters and flicker the drive field. Boom, a gentle bump to local time-space.\" Tech looks self-satisfied. \"Um, by which I mean the ship itself.\"\n\n\"You hope it's a gentle bump.\" Engineering frowns, pulling up agrav inertial suppression timing charts. \"If it works.\""
+    },
+    "ShroudedHullmodItemRCMantle4a": {
+      "en": "\"It'll work,\" Tech says.",
+      "opts": [
+        "\"Prove it. I want a full proposal and testing schedule by end-of-shift.\""
+      ]
+    },
+    "ShroudedHullmodItemRCMantle4b": {
+      "en": "\"It'll work,\" Tech says. \"Remember last time?\"",
+      "opts": [
+        "\"Prove it. I want a full proposal and testing schedule by end-of-shift.\""
+      ]
+    },
+    "ShroudedHullmodItemRCMantle5": {
+      "en": "Both jump to attention, having been so involved in their argument that neither noticed you approach.\n\n\"$PlayerSirOrMadam, yes $playerSirOrMadam,\" they say, saluting."
+    },
+    "ShroudedHullmodItemRCMantle5l": {
+      "en": "Both jump to attention, having been so involved in their argument that neither noticed you approach.\n\n\"$PlayerSirOrMadam, yes $playerSirOrMadam,\" they say, saluting.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ShroudedHullmodItemRCMantle6": {
+      "en": "You consider the undeniable possibility that the Luddic faith would view any use of this technology as literally demonic. You could be declared a heretical outlaw and hunted by the Knights of Ludd and Luddic Path alike.",
+      "opts": [
+        "\"As you were.\""
+      ]
+    },
+    "ShroudedHullmodItemRCTH1a": {
+      "en": "You find your technology officer and chief engineer in deep discussion over one of the unusual specimens held in the \"special salvage' bay."
+    },
+    "ShroudedHullmodItemRCTH1b": {
+      "en": "You find your technology officer and chief engineer in another deep discussion over one of the unusual specimens held in the \"special salvage' bay."
+    }
+  }
+}

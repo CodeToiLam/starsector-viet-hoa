@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_131",
+    "count": 17
+  },
+  "items": {
+    "fwtOpenCommGenericAggroPay": {
+      "en": "\"Bright stars, captain. I regret to inform you that my visit is not merely social,\" $heOrShe looks genuinely regretful. \"I hate doing this, but I shall make it quick so that we may move on with our lives once this small awkwardness is finished.\" \n\n$Rank $personName clears $hisOrHer throat, \"You have something my superior wants. I'm sure you know what it is. Hand it over now and I'll give you the $entity.fwt_payment credits my employers have generously set aside for this transaction.\" \n\nYou realize that $heOrShe is, of course, talking about $entity.fwt_thingDesc.\n\n$HeOrShe releases a breath, \"That wasn't so bad, right? And you'll be paid for your trouble. Quite a deal.\" $HeOrShe taps $hisOrHer console idly, then looks up and adds \"I shudder to consider having to kill you.\" ",
+      "vi_old": "\"Sao troi sang ro, thuyen truong. Toi lay lam tiec phai thong bao chuyen ghe tham nay khong phai de xa giao dau,\" $heOrShe trong co ve ay nay that su. \"Toi ghet phai lam chuyen nay lam, nhung toi se ket thuc nhanh gon de ai nay con di tiep sau khi xong vu kho xu nay.\"\n\n$Rank $personName dang hang mot tieng, \"Ngai dang co thu ma cap tren cua toi muon. Toi chac ngai biet do la gi. Giao ra ngay bay gio, va toi se tra cho ngai $entity.fwt_payment credits ma ho hao phong danh rieng cho giao dich nay.\"\n\nBan nhan ra thu $heOrShe nhac den tat nhien la $entity.fwt_thingDesc.\n\n$HeOrShe tho phao nhe nhom, \"Cung dau den noi te lam, dung khong? Ma ngai con duoc tra cong vi su phien toai nay nua. Mot mon hoi do chu.\" $HeOrShe go tay hung ho len bang dieu khien, roi nguoc mat len noi them: \"Toi rung minh khi nghi den viec phai giet ngai day.\"",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Hand over $entity.fwt_theThing in exchange for a payment"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Giao nop $entity.fwt_theThing de nhan tien"
+      ]
+    },
+    "fwtOpenCommGenericNoAggroPay": {
+      "en": "The comms-link crackles to life. \"Bright stars and steady burns, captain! It's your lucky day,\" $heOrShe says with a conviction you feel like you can't trust, \"You've found something very special that my, ah, superiors have been looking for. They've sent me all the way out here to pay you $entity.fwt_payment credits for handing it over to me for safekeeping.\"\n\nYou realize that $heOrShe is talking about $entity.fwt_thingDesc.\n\n\"The cost of fuel these days, why, I'm doing you a favor.\" $HeOrShe pauses, then says \"This is an opportunity that can profit us both. I hope you can see that.\"",
+      "vi_old": "Kenh lien lac re len. \"Sao troi sang ro va hanh trinh em ai, thuyen truong! Hom nay la ngay may man cua ngai day,\" $heOrShe noi bang mot su tu tin khien ban thay khong the nao tin noi, \"Ngai da tim thay mot thu rat dac biet ma cap tren cua toi dang rao riet san lung. Ho phai toi vuot ca quang duong dai ra tan day de tra cho ngai $entity.fwt_payment credits doi lay viec giao no cho toi bao quan.\"\n\nBan nhan ra $heOrShe dang noi toi $entity.fwt_thingDesc.\n\n\"Gia nhien lieu dao nay dat do the nao ngai biet day, toi dang lam on cho ngai chu chang choi dau.\" $HeOrShe ngung mot nhip roi noi tiep: \"Day la co hoi co loi cho ca hai ben. Toi mong ngai nhin ra dieu do.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Accept the deal, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh lien lac",
+        "Dong y giao dich va giao nop $entity.fwt_theThing"
+      ]
+    },
+    "fwt_acceptSelNoPay": {
+      "en": "The $faction $personRank looks more than a little surprised that you accepted $hisOrHer terms.\n\n\"Well. Good.\" $HeOrShe nods. \"An unexpected but wise decision.\" $HeOrShe seems unsure of what else to say at this point, then shrugs and snaps the comms off.\n\nYou consider your next move.",
+      "vi_old": "Vi $personRank cua $faction trong co ve ngo ngang khi ban chap nhan dieu kien.\n\n\"Ra vay. Tot thoi.\" $HeOrShe gat dau. \"Mot quyet dinh ngoai du doan nhung khon ngoan.\" $HeOrShe loay hoay khong biet noi gi them, ben nhun vai roi tat phut kenh lien lac.\n\nBan bat dau tinh nuoc di tiep theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwt_acceptSelPay": {
+      "en": "The $faction $personRank looks pleased as $heOrShe transmits payment.\n\n\"Excellent! Great. Good doing business with you, $playerName.\" You exchange a few hollow pleasantries and cut the comm link.",
+      "vi_old": "Vi $personRank cua $faction trong day hai long khi chuyen tien thanh toan.\n\n\"Tuyet voi! Tot lam. Rat vui duoc lam an voi ngai, $playerName.\" Hai ben trao doi vai cau xa giao rong tuech roi ngat kenh lien lac.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtOpenCommPirates": {
+      "en": "The display flickers with holo-snow before resolving into a swaggering pirate captain.\n\n\"Ah look at you there, what a fine $shipOrFleet. A little birdie told me you have $fwt_thingDesc and come next shift I'm going to be the one a-holding $fwt_itOrThem. Do you see my meaning, captain? It'd be a crying shame if anything happened to your fine $shipOrFleet.\"\n\n$HeOrShe pretends to be pondering deeply, \"Now, 'way I see this going, are you gonna make the smart choice and hand $fwt_itOrThem over all peaceful-like, or are you gonna be sucking vacuum after I blow your $shipOrFleet out of orbit? Think, now, think.\"",
+      "vi_old": "Man hinh loang loang nhieu anh roi hien ro khuon mat mot ten thuyen truong hai tac day ngao man.\n\n\"A nhin nguoi kia, mot don vi $shipOrFleet ngon lanh that day. Con chim nho mach ta rang nguoi dang giu $fwt_thingDesc, va den ca truc sau thi chinh ta se la nguoi nam giu $fwt_itOrThem. Hieu y ta chu, thuyen truong? Se phi lam neu co chuyen gi do xay ra voi $shipOrFleet dep de cua nguoi day.\"\n\n$HeOrShe lam bo tram ngam sau sac, \"Gio theo cach ta thay thi the nay - nguoi chon kieu khon ngoan giao nop $fwt_itOrThem that em ai, hay muon hit chan khong sau khi ta ban no tung $shipOrFleet cua nguoi khoi quy dao? Nghi ky di nao.\"",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Bluff to get rid of the pirate",
+        "Hand over $fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Lua bip de duoi ten hai tac",
+        "Giao nop $fwt_theThing"
+      ]
+    },
+    "fwtPirateBluff": {
+      "en": "Your stare bores into the pirate like twin tachyon lances as you bellow your words, \"You dare claim property of the Warlord Kanta?\"\n\nThe blood drains from the pirate captain's face. \"She... but... by, stars and blood. Captain, please accept my apologies! I would never... she doesn't need to hear of this, isn't that right? Please- please accept a token of $fwt_piratePayment credits for this unfortunate delay.\"\n\n$HeOrShe is almost pleading now, \"So, captain. Captain, you won't mention this little incident?\"",
+      "vi_old": "Anh mat ban xoang thang vao ten hai tac nhu cap tia tachyon khi ban gam len: \"Nguoi dam dom ngo tai san cua Lanh chua Kanta sao?\"\n\nMau tren mat ten thuyen truong hai tac rut sach. \"Ba ay... nhung... troi dat oi, mau me oi. Thuyen truong, xin hay chap nhan loi xin loi cua toi! Toi chang bao gio dam... ba ay khong can biet chuyen nay dau, dung khong? Lam on - lam on nhan chut le phi $fwt_piratePayment credits cho su cham tre dang tiec nay.\"\n\n$HeOrShe gan nhu dang van nai: \"Vay la, thuyen truong. Thuyen truong se khong nhac gi toi chuyen nho nhat nay chu?\"",
+      "opts_en": [
+        "\"We'll see.\""
+      ],
+      "opts_vi_old": [
+        "\"De xem da.\""
+      ]
+    },
+    "fwtPirateBluff1": {
+      "en": "The pirate nods grimly, \"Yes... yes of course.\" $HeOrShe studies you, attempting to divine if you'll tell Kanta of $hisOrHer transgression.\n\nAnd if so, what steps might be taken to change one's name and appearance. Then, perhaps, the wisdom of crewing on a long salvage expedition on the fringe of the Persean Sector far, far away from anyone with the name 'Kanta'.\n\nYou take this cue to terminate the comms and roll your eyes at the pirate's cowardice.",
+      "vi_old": "Ten hai tac gat dau nang ne: \"Vang... vang tat nhien roi.\" $HeOrShe nhin ban cham cham, co doan xem ban co mach voi Kanta ve hanh vi vuot quyen vua roi khong.\n\nVa neu co, han se phai tinh chuyen doi ten doi mat. Roi co khi phai can nhac xin di theo mot doan truc vot dai han tan ria Persean Sector - cang xa bat ky ai mang cai ten 'Kanta' cang tot.\n\nBan nhan dip nay tat kenh lien lac, dao mat truoc su hen nhat cua ten hai tac.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtAcceptPirates": {
+      "en": "\"So you're just giving $fwt_itOrThem to me?\" The pirate captain still looks skeptical. \"Good, I suppose. Smart move. Very economical.\" $heOrShe mutters while confirming the handover on a battered datapad.\n\n\"That's that then, captain. No battle, no glory...\" $heOrShe looks away wistfully, \"It's these new times, I tell you. All business, no adventure, why back in-\" \n\nThe link is terminated on the other end without fanfare.",
+      "vi_old": "\"Nguoi cu the giao $fwt_itOrThem cho ta that a?\" Ten thuyen truong hai tac van nua tin nua ngo. \"Cung tot thoi. Nuoc co khon ngoan. Kinh te lam.\" $heOrShe lam bam khi xac nhan giao nhan tren chiec datapad te tua.\n\n\"Xong xuoi het roi nhe, thuyen truong. Chang giao tranh, chang vinh quang...\" $heOrShe dua mat di cho khac day nuoi tiec, \"Thoi buoi bay gio ay ma. Toan lam an voi tinh toan, chang con chut phieu luu nao, hoi xua ben-\"\n\nDau ben kia tat phu kenh lien lac khong them mot loi chao.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtOpenCommPatherAggroNoPay": {
+      "en": "The comms flicker with snow, and as the $faction $rank begins to speak you realize it's due to ill-maintained equipment of the Pather flagship. \n\n\"The blessed Path led me to you. Will you suffer the hammer and the sword? Or will you repent - by surrendering $entity.fwt_theThing, which you carry to no good end?\"\n\n\"Don't think me a mere fanatic, captain,\" $heOrShe says. \"I pray for heretic and apostate alike each day, and I pray now that I may destroy $entity.fwt_TheThing in cleansing vacuum rather the hellfire-death of your flagship. Accept my mercy.\"",
+      "vi_old": "Man hinh nhieu loang loang, va khi vi $rank cua $faction cat tieng, ban nhan ra nguyen nhan la tu thiet bi cu ky chang duoc bao duong tren soai ham Pather.\n\n\"Con Duong phuoc lanh da dan ta den voi nguoi. Nguoi se chiu cay bua va luoi guom? Hay se sam hoi - bang cach giao nop $entity.fwt_theThing ma nguoi dang mang theo cho muc dich bat thien?\"\n\n\"Dung nghi ta chi la ke cuong tin mu quang, thuyen truong,\" $heOrShe noi. \"Ta cau nguyen cho ca di giao lan ke boi dao moi ngay, va gio ta cau mong co the huy diet $entity.fwt_TheThing giua chan khong thanh tay thay vi trong bien lua dia nguc cung soai ham cua nguoi. Hay don nhan long thuong xot cua ta.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Bluff to get rid of the Pather",
+        "Accept, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh lien lac",
+        "Lua bip de duoi ten Pather",
+        "Dong y va giao nop $entity.fwt_theThing"
+      ]
+    },
+    "fwtBluffPather": {
+      "en": "You shock the Pather by seeming to accept $hisOrHer words at face value. Truly, $heOrShe prays for you?\n\nYou get the Pather explaining exactly how you've stumbled into a path of sin and how you might yet be saved. You nod, serious and appearing conflicted.\n\nMeanwhile, your fingers type out precise instructions to your operations chief.",
+      "vi_old": "Ban khien ten Pather sung sot khi to ve don nhan tung loi han noi mot cach chan thanh. That u, $heOrShe cau nguyen cho ban sao?\n\nBan goi chuyen de ten Pather thao thao giai thich minh da sa nga vao con duong toi loi the nao va van con co hoi duoc cuu roi ra sao. Ban gat dau nghiem trang, ra ve day giang xe noi tam.\n\nTrong khi do, nhung ngon tay ban thoan thoat go chi thi chinh xac gui toi si quan tac chien.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtBluffPather1": {
+      "en": "Sounding almost in tears, you make a show of repenting, accepting a transmission of Luddic Path holovids - speeches by a Brother Cotton figure prominently in the files.\n\n\"It is time,\" the Pather says, \"To take your first step.\" You nod, then turn and give the order to eject $entity.fwt_theThing so that it may be cleansed in the holy vacuum.\n\nA blip drifts across the tactical display; the Pather blasts it into a spray of exotic particles.",
+      "vi_old": "Voi giong nghe nghen nhu sap khoc, ban dien mot man sam hoi mui man, chap nhan goi du lieu holovid cua Luddic Path - noi bat nhat la cac bai giang cua Brother Cotton.\n\n\"Da den luc,\" ten Pather noi, \"de nguoi buoc buoc dau tien.\" Ban gat dau, quay di ra lenh tha $entity.fwt_theThing ra ngoai de no duoc thanh tay giua chan khong thieng lieng.\n\nMot dom sang troi ngang qua man hinh chien thuat; ten Pather lap tuc ban tan no thanh mot dam hat la.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtBluffPather2": {
+      "en": "\"Now,\" $heOrShe intones, closing $hisOrHer eyes \"We pray.\"\n\nThe Pather captain transmits a classic Luddic prayer, begging forgiveness and doing least-harm to holy Creation and so on.\n\nYou terminate the comms at what feels like an appropriate moment. Next, you congratulate your ops chief on putting together a sensor-equivalent approximation of $entity.fwt_theThing on such short notice.",
+      "vi_old": "\"Gio day,\" $heOrShe tram giong va nham mat lai, \"chung ta cung cau nguyen.\"\n\nTen thuyen truong Pather doc vang mot bai kinh Luddic kinh dien, cau xin tha thu va nguyen it gay ton hai nhat cho Cong Trinh Sang Tao thieng lieng.\n\nBan ngat kenh lien lac vao dung thoi diem cam thay hop ly. Ngay sau do, ban khen ngoi si quan tac chien da kip dung mot vat the gia co tin hieu cam bien y het $entity.fwt_theThing trong thoi gian ngan den the.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwt_acceptPather": {
+      "en": "The $rank nods solemnly as you accept $hisOrHer terms. You order $fwt_theThing ejected into space. The Pather blasts it into a spray of exotic particles. \n\n\"Now,\" $heOrShe intones, closing $hisOrHer eyes \"We pray.\"\n\nThe Pather captain transmits a classic Luddic prayer, begging forgiveness and doing least-harm to holy Creation and so on.\n\nYou terminate the comms at what feels like an appropriate moment to bow out.",
+      "vi_old": "Vi $rank gat dau nghiem trang khi ban chap nhan dieu kien. Ban ra lenh tha $fwt_theThing ra ngoai khong gian. Ten Pather ban tan no thanh mot dam hat la.\n\n\"Gio day,\" $heOrShe tram giong va nham mat lai, \"chung ta cung cau nguyen.\"\n\nTen thuyen truong Pather doc vang mot bai kinh Luddic kinh dien, cau xin tha thu va nguyen it gay ton hai nhat cho Cong Trinh Sang Tao thieng lieng.\n\nBan ngat kenh lien lac vao dung luc hop ly de rut lui.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtOpenComm": {
+      "en": "The comms plays a catchy Tri-Tachyon jingle before the logo fades into the impeccable Tri-Tachyon $rank.\n\n\"I'm here to give you $entity.fwt_payment credits.\" $HeOrShe smiles, perfectly. \"Got your attention? Of course, of course; it's human nature.\" \n\n\"However,\" $heOrShe holds up a hand and you note the strange affect of a ruinously expensive handmade mechanical wrist chronometer, \"You shall have to give me something in return. Something I know that you have, $entity.fwt_thingDesc. A simple, fair trade. No threats, no deception, just an honest business dealing. Transfer $fwt_itOrThem to my flagship and I shall give you the credits.\"",
+      "vi_old": "Kenh lien lac phat mot doan nhac hieu Tri-Tachyon bat tai truoc khi logo mo dan, de lo vi $rank Tri-Tachyon chinh chu khong ti vet.\n\n\"Toi den day de trao cho ngai $entity.fwt_payment credits.\" $HeOrShe mim cuoi hoan hao. \"Gay duoc su chu y roi chu? Tat nhien, tat nhien - do la ban tinh con nguoi ma.\"\n\n\"Tuy nhien,\" $heOrShe gio tay len va ban chu y den phong cach la lung cua chiec dong ho deo tay co khi lam thu cong dat do kinh khung, \"ngai se phai trao lai cho toi mot thu. Mot thu toi biet ngai dang giu - $entity.fwt_thingDesc. Mot cuoc trao doi cong bang, don gian. Khong de doa, khong lua loc, chi la lam an dang hoang. Chuyen $fwt_itOrThem sang soai ham cua toi, va toi se chuyen credits cho ngai.\"",
+      "opts_en": [
+        "Accept the deal",
+        "Decline the deal"
+      ],
+      "opts_vi_old": [
+        "Dong y giao dich",
+        "Tu choi giao dich"
+      ]
+    },
+    "fwt_acceptTriTach": {
+      "en": "\"Beautiful, captain,\" the Tri-Tachyon $rank confirms the cargo transfer and looks to be almost in the throes of some kind of spiritual force. $HisOrHer arms are raised, $hisOrHer face radiating pleasure. \"Nothing could be easier. And here,\" a subtle flicker of cybernetic implants, \"Is your payment.\"\n\n\"I sincerely hope that chance aligns such that we may do business again - and soon,\" $heOrShe says. \"Bright stars and long burns. Be sure to add me on TriLink!\"\n\nYou close the channel, then dismiss the notification that appears on your TriPad.",
+      "vi_old": "\"Tuyet dep, thuyen truong,\" vi $rank Tri-Tachyon xac nhan viec chuyen hang voi ve mat gan nhu dang chim trong mot trang thai xuat than nao do. Hai tay gio cao, guong mat rang ro man nguyen. \"Khong gi de dang hon the. Va day,\" anh mat co hoc khe loe sang, \"la khoan thanh toan cua ngai.\"\n\n\"Toi that long mong duyen so lai dua chung ta lam an cung nhau lan nua - va that som,\" $heOrShe noi. \"Sao troi sang ro va hanh trinh dai lau. Nho ket ban tren TriLink nhe!\"\n\nBan dong kenh lien lac, roi gat bo thong bao vua hien len tren TriPad.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwt_acceptTriTach1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwt_decline": {
+      "en": "\"Ah.\" The Tri-Tachyon $rank's perfect smile disappears. You catch the subtle flicker of active cybernetics in $hisOrHer eyes, though you could not say for sure what $heOrShe is doing. \n\n\"I see,\" $heOrShe says. \"A missed opportunity. I sincerely believe that next time you'll see the efficacy of my proposal. Until then, bright stars and long burns.\" \n\nYou start reaching to terminate the comms. \"I nearly forgot,\" $heOrShe says quickly, \"-be sure to add me on TriLink so that I can-\" \n\nYou hit the button. A moment later, you dismiss the pop-up notification on your TriPad.",
+      "vi_old": "\"A.\" Nu cuoi hoan hao cua vi $rank Tri-Tachyon vut tat. Ban bat gap tia sang khe loe cua thiet bi dieu khien than kinh trong doi mat han, du chang the chac chan $heOrShe dang lam gi.\n\n\"Toi hieu roi,\" $heOrShe noi. \"Mot co hoi bi bo lo. Toi that long tin lan sau ngai se nhan ra tinh hieu qua trong de xuat cua toi. Cho den luc do, sao troi sang ro va hanh trinh dai lau.\"\n\nBan vua voi tay dinh tat kenh. \"Toi suyt quen mat,\" $heOrShe noi nhanh, \"-nho ket ban tren TriLink de toi co the-\"\n\nBan bam nut. Mot thoang sau, ban tat bo thong bao vua nay len tren TriPad.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

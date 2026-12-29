@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_048",
+    "count": 70
+  },
+  "items": {
+    "IscareBarEventSelNotMetSDcom": {
+      "en": "As you approach, he looks over and says \"Captain $playerName! Don't be so surprised, you've a fascinating reputation to the, shall we say, movers and shakers of the Sector.\"\n\nHis smile is like a pulsar beam.\n\nWith a casual wave, he dismisses the other officers with the promise to join them in a moment, then catches your eye. \"Dilettantes. Why, you bear a shiny commission from the Sindrian Diktat and all of my friends do not!\" He laughs, a little too loud, shaking his head. \"I couldn't possibly keep you from your duties, captain, so I must bid you a good day.\"\n\nHe performs a gracious half-bow, then retreats back to his group.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "IscareBarEventSelMetSDcom": {
+      "en": "As you approach, he looks over and says \"Captain! It's a pleasure to meet you again. I trust Baird was not... too much?\"\n\nHe grins brightly, his smile not unlike a pulsar beam. \n\n\"Friends! This is Captain $playerName. I'm sure you've heard of $playerHimOrHer. Commissioned by the Sindrian Diktat! Can you believe it?\" He laughs. \"None of my friends are so honored! I can only wonder what is wrong with them.\" He laughs again, a little too loud. Everyone else simply looks uncomfortable - perhaps Iscare has had a bit much to drink.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IscareBarEventSelMetSDcom2": {
+      "en": "\"Well,\" he says, still grinning, but perhaps with a splash of self-consciousness. \"I couldn't possibly keep you from your duties, captain, so I must bid you a good day.\"\n\nHe performs a gracious half-bow, then retreats. His 'friends' all mumble excuses and disappear as well, leaving you alone with a couple half-finished drinks.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "IscareBarEventSelNotMetRao": {
+      "en": "As you approach, he looks over and says \"Captain $playerName! Don't be so surprised, you've a fascinating reputation to the movers and shakers of the Sector, from grand Kazeron even to a minor orbit of... say, Ragnar.\"\n\nHis smile is like a pulsar beam.\n\nWith a casual wave, he dismisses the other officers with the promise to join them in a moment, then catches your eye. \"Dilettantes. Compared to yourself, I mean, of course. I'm told we could use a talented captain like you.\""
+    },
+    "IscareBarEventSelNotMetHorus": {
+      "en": "As you approach, he looks over and says \"Captain $playerName! Don't be so surprised, you've a fascinating reputation to the movers and shakers of the Sector, from grand Kazeron even to a minor orbit of... say, Ragnar.\"\n\nHis smile is like a pulsar beam.\n\nWith a casual wave, he dismisses the other officers with the promise to join them in a moment, then catches your eye. \"Dilettantes. Compared to yourself, I mean, of course. I'm told we could use a talented captain like you.\""
+    },
+    "IscareBarEventSelNotMet": {
+      "en": "As you approach, he looks over and says \"Captain $playerName! Don't be so surprised, you've a fascinating reputation to the, shall we say, movers and shakers of the Sector.\"\n\nHis smile is like a pulsar beam.\n\nWith a casual wave, he dismisses the other officers with the promise to join them in a moment, then catches your eye. \"Dilettantes. Compared to yourself, I mean, of course. We could use a talented captain like you.\""
+    },
+    "IscareBarEventSelMet": {
+      "en": "As you approach, he looks over and says \"Captain! It's a pleasure to meet you again. I trust Baird was not... too much?\"\n\nHe grins brightly, his smile not unlike a pulsar beam. \n\n\"Friends! This is Captain $playerName. I'm sure you've heard of $playerHimOrHer. Captain $playerLastName, these are my new friends.\"",
+      "opts": [
+        "\"Pleased to meet you. Ah...?\"",
+        "\"Hello, um, fellow captains.\"",
+        "Say nothing"
+      ]
+    },
+    "IscareBarEventMet2": {
+      "en": "Without introducing them he quickly, but charmingly, dismisses the other officers with a promise to join them in a moment.\n\n\"You've done well, very well for yourself. We could use a talented leader like you.\""
+    },
+    "IscareBarEventMetStartOptsRao": {
+      "opts": [
+        "\"So you're Rao's contact with the ACA?\""
+      ]
+    },
+    "IscareBarEventMetStartOptsHorus": {
+      "opts": [
+        "\"You know Horus Yaribay sent me to you?\""
+      ]
+    },
+    "IscareBarEventMetStartOptsA": {
+      "opts": [
+        "\"We? The Galatia Academy?\""
+      ]
+    },
+    "IscareBarEventMetStartOptsB": {
+      "opts": [
+        "\"Use me? I've already done work for Provost Baird.\""
+      ]
+    },
+    "IscareBarEventMetStartOptsC": {
+      "opts": [
+        "\"Use me? I've already contacted Provost Baird.\""
+      ]
+    },
+    "IscareBarEventMetStartOptsD": {
+      "opts": [
+        "\"Why do I feel like you're trying to sell me something.\""
+      ]
+    },
+    "IscalreBarEvent1a": {
+      "en": "He laughs a bit too heartily.\n\n\"Not at all, my friend,\" he says, then leans in. \"This isn't about the provost.\""
+    },
+    "IscalreBarEvent1b": {
+      "en": "He laughs a bit too heartily.\n\n\"Of course, of course,\" he says, then leans in. \"This isn't about the provost.\""
+    },
+    "IscalreBarEvent1c": {
+      "en": "He laughs a bit too heartily.\n\n\"I would never! I'm an academician, after all - a man of knowledge and only the highest ideals, I should hope,\" he says loudly. Then he leans in to speak more quietly."
+    },
+    "IscalreBarEvent1r": {
+      "en": "He laughs a bit too heartily, glancing around. It's unclear if he's embarrassed at your tactlessness or nervous of being overheard.\n\n\"I've not a clue what you mean, good captain! I'm merely a humble academician - a man of knowledge and only the highest ideals,\" he says loudly. Then he leans in to speak more quietly."
+    },
+    "IscalreBarEvent1h": {
+      "en": "He laughs a bit too heartily, glancing around. It's unclear if he's embarrassed at your tactlessness or nervous of being overheard.\n\n\"I've not a clue what you mean, good captain! I'm merely a humble academician - a man of knowledge and only the highest ideals,\" he says loudly. Then he leans in to speak more quietly."
+    },
+    "IscalreBarEvent2": {
+      "en": "\"This is about freedom, my friend. This is about the Askonia Charterist Alliance, the first resistance movement opposed to the tyranny of the Sindrian Diktat, that cruel regime created by Andrada when he murdered Opis.\"\n\n\"Which was once my home,\" he says, almost a whisper.\n\nA shadow has fallen across his cheerful facade; in his eyes, you see genuine pain, still fresh after many cycles."
+    },
+    "IscareBarEventDiscOptsTell": {
+      "opts": [
+        "\"Tell me about the Charterist Alliance.\""
+      ]
+    },
+    "IscareBarEventDiscOptsRao": {
+      "opts": [
+        "\"So you approve of Rao's plan for Askonia?\""
+      ]
+    },
+    "IscareBarEventDiscOptsHorus": {
+      "opts": [
+        "\"Do you approve of Yaribay's vision? Reconciliation of the League and Hegemony?\""
+      ]
+    },
+    "IscareBarEventDiscOptsD": {
+      "opts": [
+        "\"Your cause sounds just. How can I help?\""
+      ]
+    },
+    "IscareBarEventDiscOptsA": {
+      "opts": [
+        "\"Look, I'm just trying to get by. I'm not interested in a lost cause.\""
+      ]
+    },
+    "IscareBarEventDiscOptsDagain": {
+      "opts": [
+        "\"I'd like to give additional support to the Charterists.\""
+      ]
+    },
+    "IscareBarEventDiscOptsB": {
+      "opts": [
+        "\"If you need a merc, I need to know what you're paying.\""
+      ]
+    },
+    "IscareBarEventDiscOptsC": {
+      "opts": [
+        "\"Are you trying to recruit me to a terrorist organization?\""
+      ]
+    },
+    "IscareBarEventDiscOptsARC": {
+      "opts": [
+        "\"What about the ARC, on Umbra?\""
+      ]
+    },
+    "IscareBarEventDiscOptsASDC": {
+      "opts": [
+        "\"What about the Luddics on Volturn?\""
+      ]
+    },
+    "IscareBarEventDiscOptsBaird": {
+      "opts": [
+        "\"Does Provost Baird know about... this?\""
+      ]
+    },
+    "IscareBarEventDiscOptsE": {
+      "opts": [
+        "\"Maybe another time...\""
+      ]
+    },
+    "IscareBarEventDiscOptsF": {
+      "opts": [
+        "\"I'll see you around, maybe.\""
+      ]
+    },
+    "IiscareBarEventAskRao": {
+      "en": "\"Oh captain,\" he says cheerfully. \"You know what they say about the best-laid plans?\"",
+      "opts": [
+        "\"No. What do they say?\"",
+        "\"They usually don't work?\""
+      ]
+    },
+    "IiscareBarEventAskRao2a": {
+      "en": "\"I don't quite recall,\" he says, rubbing his chin. \"Something terribly poetic, no doubt.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IiscareBarEventAskRao2b": {
+      "en": "\"Really?\" He seems taken aback.\n\n\"I wasn't actually sure how it went, so I'll have to take your word for it. Perhaps I should have chosen a less ominous turn of phrase... nonetheless, it's fitting enough.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IiscareBarEventAskRao2": {
+      "en": "\"Anyhow,\" he says, looking up and away. \"In a lonely Sector one must see how far one can go with the help of a powerful friend, you understand? Not all who share my, ah, passion for freedom see this on quite the same level, of course, but,\" he smile turns colder. \"They've not once turned down a shipment of arms.\"\n\nHe seems satisfied with that, and takes a substantial drink from his glass.\n\n\"Let us deal with the problem of victory after it's been achieved, that's what I say.\""
+    },
+    "IiscareBarEventAskHorus": {
+      "en": "\"Oh captain,\" he says cheerfully. \"It is quite a vision, quite a dream. But do you know what they say about the best-laid plans?\"",
+      "opts": [
+        "\"No. What do they say?\"",
+        "\"They usually don't work?\""
+      ]
+    },
+    "IscareBarEventDiscSelARC": {
+      "en": "\"Ah, them.\" He drums his fingers on the bar.\n\n\"We've agreed to form a united front against the Andrada regime, so I can't speak too poorly of our present allies.\"\n\n\"But,\" he looks away, \"They're unrealistic. Opportunistic, even, considering their role in destabilizing our polity during the Askonia Crisis - that's what created the opening for the Hegemony's invasion in the first place! And then Andrada's mutiny and conquest.\"\n\n\"They should have followed the Chartery's processes. Yes, the system was slow and imperfect - but look at us now!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IscareBarEventDiscSelARC2": {
+      "en": "\"They insist they're building some starry-eyed utopia and don't care who or what they tear down to get there. Just look at how they live - as destitute pirates. That's their utopia!\"\n\n\"Nonetheless,\" he takes a breath, \"I respect their dedication. Imoinu Kato - she's got the spirit, everyone can see that. Brings much-needed attention to the cause shared by the United Front.\"\n\n\"But if you ask me?\" He speaks quietly, \"I think she's just going to get herself killed.\" "
+    },
+    "IscareBarEventDiscOptASDC": {
+      "en": "\"So you've met Curate Standfast?\" He smiles warmly. \"She's a tough biddy, isn't she?\"\n\n\"The Volturnian Self-Defense Covenant is an invaluable ally in the United Front. Their fighters are dedicated... zealous even,\" he puts on a distant, impressed look.\n\n\"That's my answer. Fanatical, though under-equipped. I salute their contribution to the cause.\"",
+      "opts": [
+        "\"But?\""
+      ]
+    },
+    "IscareBarEventDiscOptASDC2": {
+      "en": "He grins. \"Yes, alright. You've got me.\"\n\nHis expression turns more serious. \"I worry about what they might become. If we win - when we win - will they lay down arms? Will they allow Volturn to restore the Charter we lived under before this nightmare began?\"\n\nIscare gives you an open look.\n\n\"Or will they establish a theocracy? Will they enforce their religion with militant zeal, like the Knights of Ludd? Or worse, like the Path? I don't think Moyra Standfast wants any of that, but it's bigger than her, isn't it.\"\n\n\"I don't have the answers. And that worries me.\""
+    },
+    "IscareBarEventDiscOptBaird": {
+      "en": "He settles his face into a neutral expression.\n\n\"The Galatia Academy is founded on a policy of strict neutrality, and I follow Baird's leadership in upholding that policy.\"\n\nHe winks."
+    },
+    "IscareBarEventTellCharterists": {
+      "en": "\"We are going to restore Askonia to what it was before Andrada enslaved Sindria, and conquered Volturn and the rest. We're going to make Askonia independent, free, and prosperous!\"\n\n\"Of course, Opis can never be restored,\" he says bitterly. \"Nor the lives of millions dead. But it's for them, for the memory of Opis, that we must fight!\"\n\nHe remembers in the moment to maintain appearances, putting on a smile and giving a wave to some contact across the bar before returning his attention to you.\n\nThere is a darkness - a killing darkness - in his eyes quite at odds with the breezy attitude he's put on display.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IscareBarEventTellCharterists2": {
+      "en": "\"If you contribute to our cause, your dedication would not be forgotten. I won't insult you by promising you'll be repaid in full - after all, we may all die tomorrow, who knows?\" A bitter laugh. \"But if - no, when we make it through, when we topple the Andrada regime and freedom reigns once more in Askonia... the ACA won't forget your help.\"\n\nHe produces a grim, tentative smile.\n\n\"What do you say?\""
+    },
+    "IscareBarEventDiscLostCause": {
+      "en": "\"I'm sorry you feel that way, captain,\" he says. \"Truly I am.\"\n\n\"But if you change your mind... us Charterists aren't going anywhere.\"\n\nHe taps his TriPad then he gives your shoulder a friendly pat and returns to the cluster of spacer captains he was speaking to previously.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "IscareBarEventNeedMerc": {
+      "en": "\"Perhaps there's been a misunderstanding,\" he says smoothly. \"My present interest is more in the area of fundraising - credits, fuel, supplies. For when the time comes.\"\n\n\"Now with that said,\" he says with a smile as he taps at his TriPad, \"we may have a role for mercenaries when the time comes.\""
+    },
+    "IscareBarEventHowHelp": {
+      "en": "\"That's what I want to hear,\" he says with a laugh.\n\n\"As for help - well, you know how these sorts of things work, don't you?\" He taps his TriPad. \"We need supplies, fuel, and above all credits.\""
+    },
+    "IscareBarEventHowHelpAgain": {
+      "en": "He shakes his head, smiling. \"I cannot express how pleased I am to hear that.\""
+    },
+    "IscareBarEventMaybeLater": {
+      "en": "\"You've got a lot to think about,\" he says, \"I can tell. The Charterists aren't going anywhere, and we can use all the help we can get.\"\n\nHe gives your shoulder a friendly pat as he leaves, heading toward one of the spacer captains he was speaking with before.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "IscareBarEventSeeYou": {
+      "en": "\"Count on it.\"\n\nHe gives your shoulder a friendly pat as he leaves, heading toward one of the spacer captains he was speaking with before.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "IscareBarEventTryRecruit": {
+      "en": "He blinks, then laughs.\n\n\"You've been watching too much regime propaganda, my friend! We're the continuation of the legitimate government that was ousted by Andrada's genocidal invasion - he's the terrorist, not us! The ACA is, in effect, fighting for the re-establishment of the Chartery of Askonia.\"\n\nHe jabs two fingers at the bar with each word, \"Freedom, prosperity, and independence.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IscareBarEventTryRecruit2": {
+      "en": "\"Now does that make us terrorists? To a ruthless dictator like Philip Andrada, I suppose it does. And if we strike terror into his black heart, all the better!\"\n\nHe gives the bar a pound for emphasis, settling glasses rattling. Then gives an apologetic smile and a small salute to the bartender before turning his attention back to you."
+    },
+    "IscareReceiveCommsID": {
+      "en": "Your TriPad produces a soft ping."
+    },
+    "PostSDRIscareOpenComms": {
+      "en": "The comms snap open and resolve to show Arnaud Iscare already with a charming look.\n\n\"Captain $PlayerLastName! So good to see you again.\""
+    },
+    "PostSDRIscareOpenCommsAgain": {
+      "en": "The link is accepted and Arnaud Iscare looks up with a charmingly affected look of surprise.\n\n\"Captain? Back so soon?\" He smiles. \"How many I be of assistance?\""
+    },
+    "PostSDRIscareCommentStart": {
+      "en": "Despite his bright tone, his look is weary.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRIscareComment1a": {
+      "en": "\"Sindria,\" he says, staring outward for a moment. \"Opis and now Sindria, by the stars, how history repeats itself- darkly.\""
+    },
+    "PostSDRIscareComment1b": {
+      "en": "\"But it is a joyful time, captain! The so-called Sindrian Diktat is dead and gone - and the last of the Andradas with it!"
+    },
+    "PostSDRIscareComment1c": {
+      "en": "\"We still have Hector to deal with, don't we. Another Phillip. A dim shadow of his father, at least.\"\n\nHe smirks at his wordplay.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRIscareComment1d": {
+      "en": "\"We still have Achilles to deal with, don't we.\" He taps a finger on his cheek.\n\n\"A pale shadow of his clone-father, but an Andrada nonetheless. The work is unfinished.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRIscareComment1e": {
+      "en": "\"We still have Achilles to deal with, don't we.\" He taps a finger on his cheek.\n\n\"I can't help but hold two contradictory hopes: that the League will hold him close so that he may not repeat the crimes of his clone-father... and that the League will stay well aloof, so that the Sindrian Diktat can be finished off once and for all through uprising and intervention!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRIscareComment2a": {
+      "en": "\"But Nortia, sweet Nortia remains free. There is still much to be done, no?\"\n\n\"One day, ALL of Askonia will again be strong and free,\" he says, then grins with a new weariness."
+    },
+    "PostSDRIscareComment2b": {
+      "en": "\"But Nortia, oh Nortia, the fight goes on. At least under the Hegemony it shall be fought with words and, and... process. A slow process, compromise, but at least not warships and bombs.\"\n\n\"One day, all Askonia will again be strong and free,\" he says, then grins with renewed weariness.\n\nThe Hegemony does not easily give up polities it has 'returned' to the fold."
+    },
+    "PostSDRIscareComment2c": {
+      "en": "\"But Nortia, oh Nortia, the fight goes on. One day, all Askonia will again be strong and free.\"\n\nHe grins, though with a new weariness."
+    },
+    "SDRIscareOpenComms": {
+      "en": "The comms snap open and resolve to show Arnaud Iscare already with a charming look.\n\n\"Captain $PlayerLastName! So good to see you again.\""
+    },
+    "SDRIscareOpenCommsAgain": {
+      "en": "The link is accepted and Arnaud Iscare looks up with a charmingly affected look of surprise.\n\n\"Captain? Back so soon?\" He smiles. \"How many I be of assistance?\""
+    },
+    "SDRIscareOpenCommsNotHereAgain": {
+      "en": "There is no response to your comms request.\n\nIscare is either not on Nortia or is not responding to comms at this time."
+    },
+    "SDRIscareOpenCommsSD": {
+      "en": "The comms connect and show the charming smile of Arnaud Iscare. You hear his voice, though the image does not move.\n\n\"I'm sorry, friend, but duty calls. I'm currently travelling the Persean Sector looking for the best and brightest for the Galatia Academy and will return in-\" His voice takes on the buzz of an algorithmically generated insert, but there seems to be some kind of error because the word is indecipherable. \n\n\"If you'd like to leave a message...\"",
+      "opts": [
+        "Cut the link"
+      ]
+    },
+    "IscareNotHereA": {
+      "en": "The comms connect and show the charming smile of Arnaud Iscare. A message begins, though the image does not move.\n\n\"I'm sorry, friend, but duty calls. I'm currently travelling the Persean Sector looking for the best and brightest for the Galatia Academy and will return in-\" His voice takes on the buzz of an algorithmically generated insert, \"two days.\" \n\n\"If you'd like to leave a message...\"",
+      "opts": [
+        "Cut the link"
+      ],
+      "highlights": [
+        "two"
+      ]
+    }
+  }
+}

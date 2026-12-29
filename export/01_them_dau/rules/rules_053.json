@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_053",
+    "count": 21
+  },
+  "items": {
+    "gaPZ_rkFollowPath": {
+      "en": "The knight's face is stony. \"Prove your devotion now. Unburden your soul of Mammon's shackles. Transfer $gaPZ_rkTithe credits in tithe to the Path of Ludd. Immediately.\"\n\n$HeOrShe pauses, then says smugly \"Remember that it is a sin to swear false oaths, $playername.\" The Knight brow furrows just a little, like $heOrShe knows your answer already, savoring that $heOrShe has caught you in a lie.",
+      "vi_old": "Guong mat vi hiep si tro nen lanh cung nhu da. \"Hay chung minh long thanh kinh ngay bay gio. Goi bo xien xich cua Mammon khoi linh hon nguoi di. Chuyen $gaPZ_rkTithe Credits tien thap phan cho Luddic Path. Ngay lap tuc.\"\n\nMot khoang dung ngan, roi giong noi day dac y vang len. \"Nho rang the doi la mot trong toi, $playername.\" Hang may vi hiep si hoi nhiu lai, nhu the da biet truoc cau tra loi cua ban va dang nham nhi cam giac bat qua tang mot loi noi doi.",
+      "opts_en": [
+        "\"Perhaps half that amount would be sufficient?\"",
+        "Transfer the tithe",
+        "\"No deal. Shields up!\" (end)"
+      ],
+      "opts_vi_old": [
+        "\"Co le mot nua so do la du roi chu?\"",
+        "Chuyen tien thap phan",
+        "\"Khong co giao dich nao het. Nang Shield len!\" (ket thuc)"
+      ]
+    },
+    "gaPZ_rkHaggle": {
+      "en": "At last the knight smiles, and it is a smile of cold fury. \"Evil will always betray itself, you see? Your heart is polluted with greed, and pride, and deceit. In Ludd's name I shall strike you down, hammer and sword.\"\n\nThe comm-line goes dark. The knight's face hangs in the air like a specter for just a moment of bluish afterimage.",
+      "vi_old": "Cuoi cung vi hiep si cung mim cuoi - mot nu cuoi chua day con thinh no lanh leo. \"Cai ac luc nao cung tu phoi bay, thay chua? Tam long nguoi da vay ban boi long tham, su kieu ngao va doi tra. Nhan danh Ludd, ta se danh guc nguoi bang ca bua lan guom.\"\n\nKenh lien lac tat ngum. Guong mat vi hiep si van con lo lung nhu mot bong ma xanh nhat trong khoang khac.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_rkAgree": {
+      "en": "A console chimes, and the rogue knight looks almost surprised, and definitely a little disappointed. \"You have... chosen,\" $heOrShe says haltingly, \"But I am still not sure if the path in your heart truly leads toward the Path, or if this is the deceit of a coward who will give anything to save their own miserable life from judgment.\"\n\nThe Knight looks stoic once more, \"It is not for me to decide now if your soul can be redeemed- it is not for any of us. But the worldly concern of your Path? That is a burden chosen by Brother Cotton. Find him. If the light of Ludd truly illuminates the Path before you, you will know how.\" $HeOrShe looks away, annoyed, \"Then you can be his problem.\"\n\nWith that, the rogue knight snaps the comms-line dark. $HisOrHer face hangs in the air for just a moment as a bluish afterimage before fading to nothing.",
+      "vi_old": "Bang dieu khien vang len mot tieng chuong nhe. Vi hiep si noi loan trong co ve gan nhu bat ngo, va chac chan la co chut that vong. \"Nguoi da... chon,\" giong ay hoi ngap ngung, \"Nhung ta van chua chac con duong trong long nguoi co thuc su dan den Con duong hay khong, hay day chi la man lua loc cua mot ke hen nhat san sang bo ra bat cu thu gi de cuu lay mang song tham hai khoi su phan xet.\"\n\nGuong mat lai tro ve ve binh than khac ky. \"Viec linh hon nguoi co duoc cuu roi hay khong chua phai luc de ta phan quyet - cung chang phai viec cua bat ky ai trong chung ta. Nhung moi lo toan tran the tren Con duong cua nguoi? Do la ganh nang ma Su huynh Cotton da chon mang. Hay di tim ong ta. Neu anh sang cua Ludd thuc su soi ro loi di truoc mat nguoi, nguoi se biet cach tim thay ong ta.\" Anh mat ngoanh di, day kho chiu. \"Khi ay nguoi se la rac roi cua ong ta.\"\n\nNoi dut loi, vi hiep si ngat phut duong truyen. Anh mat mo xanh con vuong lai trong khong khi mot khoang khac truoc khi tan bien vao hu vo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZCallistoTalk": {
+      "en": "\"Hello, this is Callisto Ibrahim of Ibrahim Interstellar Transport and Salvage.\" \n\nShe frowns and looks you over, assessing, \"If you're looking for work I've got all the pilots I need right now, but I can take your comms ID in case something comes up.\"",
+      "vi_old": "\"Xin chao, toi la Callisto Ibrahim, chu hang Van tai va Truc vot Lien sao Ibrahim.\"\n\nBa cau may, luot nhin ban tu dau den chan nhu dang dinh gia. \"Neu cau dang tim viec thi toi du phi cong roi, nhung cu de lai ma lien lac di, lo dau sau nay lai co phi vu moi.\"",
+      "opts_en": [
+        "Ask about the Hamatsu",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Hoi ve tau Hamatsu",
+        "Ngat lien lac"
+      ]
+    },
+    "gaPZ_calHamatsu": {
+      "en": "She narrows her eyes.\n\n\"Is this about Kelise Astraia? It is, isn't it.\"",
+      "vi_old": "Ba nheo mat lai.\n\n\"Chuyen nay la ve Kelise Astraia phai khong? Dung roi chu gi.\"",
+      "opts_en": [
+        "\"It is.\"",
+        "\"How'd you know?\""
+      ],
+      "opts_vi_old": [
+        "\"Dung vay.\"",
+        "\"Sao ba biet?\""
+      ]
+    },
+    "gaPZ_calHamatsu1b": {
+      "en": "\"Don't even get me started.\" Ibrahim seethes, \"She chartered my ship for some hush-hush salvage operation. Supposedly,\" she stresses that word with disbelief, \"And she comes in demanding highly unusual modifications with potentially dangerous hyperdrive field interactions!\"\n\n\"Well, I got her to throw in a fair chunk of hazard pay, a rush fee, and a bit more to keep quiet about it like she wanted.\"",
+      "vi_old": "\"Dung bat toi phai bat dau ke ra nua.\" Ibrahim nghien rang gian du. \"Co ta thue tau cua toi cho mot phi vu truc vot bi mat. Goi la the,\" ba nhan manh cum tu do voi ve day hoai nghi, \"Roi co ta xoc vao doi lap dat hang loat cai tien bat thuong co the gay tuong tac truong dong co sieu khong gian day nguy hiem!\"\n\n\"Du sao toi cung ep co ta tra them mot khoan phu cap rui ro kha dam, phi lam gap, roi them chut tien nua de giu kin mieng dung nhu y co ta.\"",
+      "opts_en": [
+        "\"...You don't sound very quiet.\""
+      ],
+      "opts_vi_old": [
+        "\"...Nghe khong giong ba dang giu kin lam dau.\""
+      ]
+    },
+    "gaPZ_calHamatsu2": {
+      "en": "\"Yeah,\" she scowls, \"Because disappearing with my favorite starship is a pretty big breach of contract. I'll tell whoever I damn well please. For all I know she ran my Hamatsu into a black hole in some Tri-Tachyon boondoggle search for a more efficient drive field to license back to us poor spacers just trying to get by.\" \n\nIbrahim takes a couple deep breaths, then turns to you, a little calmer. \"What's your interest in all this?\"",
+      "vi_old": "\"U,\" ba cau co. \"Vi om tron con tau ruot cua toi ma bien mat la pha vo hop dong nang ne lam day. Toi thich ke cho ai thi toi ke. Biet dau co ta da lai con Hamatsu cua toi lao thang vao ho den nao do trong mot tro dot tien vo bo cua Tri-Tachyon, chi de kiem mot loai truong dong co tiet kiem hon roi ban giay phep lai cho dam dan vu tru ngheo kho nhu chung toi vat lon kiem song.\"\n\nIbrahim hit sau vai hoi roi quay sang ban, da bot nong nay hon. \"The cau dinh liu gi den chuyen nay?\"",
+      "opts_en": [
+        "\"I need to find out where Kelise Astraia went.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi can tim xem Kelise Astraia da di dau.\""
+      ]
+    },
+    "gaPZ_calHamatsu3": {
+      "en": "\"I'll tell you what; I want to find her too. There'll be something in it for you if you can get me anything to go on. I'd go looking myself, but,\" Ibrahim waves a hand through the air; business, bureaucracy, other commitments.\n\n\"Better yet, find the Hamatsu and bring it back to me,\" she closes her eyes, looking pained, \"in one piece, I hope. I've got a lot of memories in that old piece of space-junk.\"\n\n\"Let me get you started. My captain on the Hamatsu sent an encrypted flight plan before they left spacedock, after finishing the modifications.\" She taps at a desk console.",
+      "vi_old": "\"Noi thang cho cau biet: toi cung muon tim co ta. Neu cau moi ra duoc bat cu dau moi nao, toi se co phan thuong xung dang cho cau. Toi cung muon tu di tim lam, nhung ma...\" Ibrahim phay tay trong khong khi; chuyen lam an, giay to hanh chinh, hang ta cam ket khac.\n\n\"Tot hon nua la hay tim con Hamatsu va mang no ve cho toi,\" ba nham mat lai, ve mat day xot xa, \"hy vong la con nguyen ven. Toi co nhieu ky niem lam trong cai dong sat vun cu ky do.\"\n\n\"De toi chi cho cau diem khoi dau. Thuyen truong cua toi tren tau Hamatsu da gui mot ke hoach bay ma hoa truoc khi roi ben cang, ngay sau khi hoan tat viec cai tien.\" Ba go nhe len bang dieu khien tren ban.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_calHamatsu4": {
+      "en": "A hyperspace nav overlay appears, \"Hybrasil is here. The Hamatsu fueled up and planned to travel to $gaPZ_relaySystem. Whether they made it, I don't know. Outer Fringe, no hypercomm coverage. They could have changed course. That rad-addled Tri-Tach engineer was tight-lipped about her intentions and ensured that the contract had my captain bound to follow changes in flight plan by her order.\"\n\nIbrahim swipes the display away, and it is replaced by a schematic of the Hamatsu, with certain additions to the drive field inductors highlighted. \"These are the modifications she had done. If we're agreed that you'll find the Hamatsu for me, captain... \"\n\nShe looks to you, waiting for an answer.",
+      "vi_old": "Mot ban do dan duong Hyperspace hien len. \"Hybrasil o day. Tau Hamatsu da bom day nhien lieu va du dinh di den $gaPZ_relaySystem. Co toi noi khong thi toi chiu. Ngoai ria Outer Fringe lam gi co song lien lac sieu khong gian. Ho co the da doi huong. Mu ky su Tri-Tachyon dau oc bi nhiem xa do kin mieng kinh khung, lai con cai dieu khoan buoc thuyen truong cua toi phai tuan lenh doi ke hoach bay bat cu khi nao co ta yeu cau.\"\n\nIbrahim gat man hinh do di, thay bang ban ve ky thuat cua con Hamatsu voi mot so bo phan duoc gan them vao cuon cam ung truong dong co duoc to sang. \"Day la may thu co ta cho lap them. Neu chung ta da thong nhat la cau se tim con Hamatsu giup toi, thuyen truong...\"\n\nBa nhin ban, cho doi mot cau tra loi.",
+      "opts_en": [
+        "\"I'll find it.\"",
+        "\"I can't make any promises.\" ",
+        "\"I can't commit to that.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi se tim no.\"",
+        "\"Toi khong dam hua truoc dau.\"",
+        "\"Toi khong the nhan loi cam ket do.\""
+      ]
+    },
+    "gaPZ_calHamatsu5a": {
+      "en": "Ibrahim nods, frowning. \"It would mean a lot.\"",
+      "vi_old": "Ibrahim gat dau, mat van cau lai. \"Dieu do co y nghia rat lon voi toi.\""
+    },
+    "gaPZ_calHamatsu5b": {
+      "en": "Ibrahim nods. \"I would not expect it. I only ask that you try.\"",
+      "vi_old": "Ibrahim gat dau. \"Toi cung dau dam ky vong chac chan. Chi mong cau co gang thu thoi.\""
+    },
+    "gaPZ_calHamatsu5c": {
+      "en": "Ibrahim looks at you, frowning. After what feels like a half minute of thought, she finally sighs and says \"I'll take a chance with you, captain. It's not like any faction authorities are going to help me with this one.\"",
+      "vi_old": "Ibrahim nhin ban, cau may. Sau khoang nua phut suy nghi nang ne, cuoi cung ba tho dai va noi: \"Toi cu danh cuoc voi cau vay, thuyen truong. Cung chang co nha chuc trach phe phai nao thuc su chiu giup toi trong vu nay dau.\""
+    },
+    "GAPZCallisttoCont": {
+      "en": "She returns her focus to the schematics, zooming in.\n\n\"I've had my techs have a look. It seems to be an addition, an enhancement, to the drive field. Press a button and it pumps in a lot of energy all at once, pushes the envelope into a strange harmonic. Theoretically it won't do anything hazardous to the ship, but messing with the default settings of the hyperdrive is never a good way to stay in this business.\"\n\n\"Or alive.\"",
+      "vi_old": "Ba quay lai tap trung vao ban ve, phong to len.\n\n\"Toi da nho tho ky thuat cua minh xem qua. No giong nhu mot bo phan bo sung, mot co che cuong hoa cho truong dong co. Bam nut mot cai la no bom mot luong nang luong khong lo cung luc, ep khung truong nhay sang mot dao dong dieu hoa ky la. Ve ly thuyet thi khong gay hai gi cho tau, nhung choc ngoay vao thiet lap mac dinh cua dong co sieu khong gian chua bao gio la cach khon ngoan de tru vung trong cai nghe nay ca.\"\n\n\"Hoac de giu duoc mang song.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_calHamatsu6": {
+      "en": "Ibrahim shakes her head, \"I figured, Tri-Tachyon engineer? Maybe she knows what she's doing and I could get a cut in on it. What a fool I was. Anyway, I've sent you the schematics in case it helps with the search.\"\n\n\"That's all I have, captain,\" she says, not hopeful, but not resigned. \"All I can say is burn hard, burn bright.\"",
+      "vi_old": "Ibrahim lac dau. \"Luc dau toi nghi, ky su Tri-Tachyon ma? Biet dau co ta biet minh dang lam gi va toi co the kiem chut loi nhuan tu do. Dung la toi ngu that. Du sao thi toi cung gui cho cau ban ve roi, phong khi no co ich cho viec tim kiem.\"\n\n\"Toi chi co bay nhieu thoi, thuyen truong,\" ba noi, khong qua hy vong nhung cung chua han bo cuoc. \"Toi chi biet chuc cau mot cau - Burn that manh, chay that sang.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZmercOpenComm": {
+      "en": "The comms open and you are faced with a dead-eyed mercenary captain.\n\n\"$PlayerName,\" $heOrShe says, \"You have been looking in places that you should not be looking. Talking to people you should not be talking to. Asking questions that you should not be asking. Your death will be a lesson for others.\"\n\n$HeOrShe moves with unconcerned deliberation to switch off the comms.",
+      "vi_old": "Kenh lien lac mo ra, doi dien voi ban la mot ten thuyen truong linh danh thue voi doi mat vo hon.\n\n\"$PlayerName,\" han cat giong. \"Nguoi da nhin vao nhung noi khong nen nhin. Noi chuyen voi nhung ke khong nen noi chuyen. Hoi nhung cau khong nen hoi. Cai chet cua nguoi se la bai hoc cho nhung ke khac.\"\n\nHan than nhien, cham rai dua tay ve phia nut ngat lien lac.",
+      "opts_en": [
+        "\"Wait! Who are you working for?\"",
+        "\"Stop! I can pay you off.\"",
+        "Cut comm link and prepare for combat"
+      ],
+      "opts_vi_old": [
+        "\"Khoan da! Nguoi dang lam viec cho ai?\"",
+        "\"Dung lai! Toi co the tra tien de nguoi bo qua.\"",
+        "Ngat lien lac va chuan bi chien dau"
+      ]
+    },
+    "gaPZ_mercWait": {
+      "en": "The merc pauses at your words, and you see a wave of consternation pass over $hisOrHer face at your lack of understanding. $HeOrShe reproaches you, \"The Company of course. The only one that matters.\"\n\nTri-Tachyon, naturally.",
+      "vi_old": "Ten linh danh thue khung lai khi nghe ban noi, va mot thoang sung sot luot qua khuon mat han truoc su ngay tho cua ban. Han nhac nho bang giong trach moc: \"Cong ty, tat nhien roi. Cai cong ty duy nhat co y nghia.\"\n\nTri-Tachyon, con ai vao day nua.",
+      "opts_en": [
+        "\"Stop! I can pay you off.\"",
+        "Cut comm link and prepare for combat"
+      ],
+      "opts_vi_old": [
+        "\"Dung lai! Toi co the tra tien de nguoi bo qua.\"",
+        "Ngat lien lac va chuan bi chien dau"
+      ]
+    },
+    "gaPZ_mercPay": {
+      "en": "\"You could pay me $playerName, all the credits in the Sector,\" $heOrShe says in near-monotone, \"But you do not understand: I am a weapon. I have been bought, aimed, and fired toward you. Nothing can change that.\"\n\nThe merc reaches for the comms-disconnect switch again. \"Good-bye, captain.\"",
+      "vi_old": "\"Nguoi co the tra cho ta, $playerName, toan bo so Credits trong ca Sector nay,\" han noi bang chat giong gan nhu deu deu vo cam, \"Nhung nguoi khong hieu: ta la mot vu khi. Ta da duoc mua, duoc ngam ban, va da bi bop co phong thang ve phia nguoi. Khong gi co the thay doi dieu do.\"\n\nTen linh danh thue lai voi tay den cong tac ngat ket noi. \"Vinh biet, thuyen truong.\"",
+      "opts_en": [
+        "Cut comm link and prepare for combat"
+      ],
+      "opts_vi_old": [
+        "Ngat lien lac va chuan bi chien dau"
+      ]
+    },
+    "gaPZRelayPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, preventing you from sending an EVA team to examine the probe.",
+      "vi_old": "Mot ham doi dich gan do dang bam sat moi chuyen dong cua ban, khien ban khong the cu doi EVA ra kiem tra thiet bi tham do.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaPZRelayInteractionWrongStage": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaPZRelayInteractionStart": {
+      "en": "At first scan, this appears to be a utilitarian probe or instrument platform of the sort used for commercial navigation signaling, staking mining claims, and intra-system comm relays. \n\nCloser approach reveals a crumbled mass of stealth cladding torn from the hull and drifting in near orbit. Whoever put this platform here did not want it to be found - but a small meteor swarm or, perhaps, light weapons fire thwarted their efforts. Radiation sensors indicate a damaged nuclear battery within. No significant artificial EM activity is apparent.",
+      "vi_old": "Qua luot quet dau tien, day trong giong mot thiet bi tham do hoac tram do dac tho so dung cho viec phat tin hieu dan duong thuong mai, danh dau khu vuc khai thac mo, va lam tram tiep song noi he.\n\nKhi tiep can gan hon, ban thay mot mang lop vo tang hinh da nat vun bi xe toac khoi than thiet bi, troi dat quanh quy dao gan do. Bat ke ai dat tram nay o day deu khong muon no bi phat hien - nhung mot con mua thien thach nho, hoac co le la loat dan vu khi hang nhe, da pha hong no luc che giau cua ho. Cam bien phong xa cho thay ben trong co mot pin hat nhan bi hu hai. Khong ghi nhan hoat dong dien tu nhan tao nao dang ke.",
+      "opts_en": [
+        "Investigate the instrument platform",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Kiem tra tram thiet bi do dac",
+        "Roi di"
+      ]
+    },
+    "gaPZ_investigateRelay": {
+      "en": "Your bridge display focuses on figures in hardsuits deploying from a work-drone to swarm the probe, equipment cases and feed-lines trailing. Your operations chief grumbles over the comms, enforcing strict call-and-response procedure in accordance with safety protocols.\n\nThe salvage team soon discovers a nonstandard miniaturized hypercommunications relay core at the center of the probe's structure. Your ops chief turns from the console to give you that look which says this salvage job just got a lot more interesting.",
+      "vi_old": "Man hinh cau tau cua ban tap trung vao nhung bong nguoi trong bo giap EVA roi khoi drone cong tac de vay quanh thiet bi tham do, keo theo valy thiet bi va day dan. Truong bo phan tac vu cua ban lam bam qua kenh lien lac, bat buoc thuc hien nghiem ngat quy trinh goi - dap theo dung giao thuc an toan.\n\nKhong lau sau, doi truc vot phat hien mot loi tiep song lien lac sieu khong gian thu nho phi tieu chuan nam ngay trung tam cau truc thiet bi. Truong bo phan tac vu roi mat khoi bang dieu khien, nhin ban bang cai anh mat quen thuoc: phi vu truc vot nay vua tro nen thu vi hon nhieu roi.",
+      "opts_en": [
+        "\"What've you found, chief?\""
+      ],
+      "opts_vi_old": [
+        "\"Tim thay gi roi, truong phong?\""
+      ]
+    }
+  }
+}

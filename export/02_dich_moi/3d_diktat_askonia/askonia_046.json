@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_046",
+    "count": 91
+  },
+  "items": {
+    "SDSEachillesDeclareCer1": {
+      "en": "Achilles looks down for a moment, apparently concerned, projecting vulnerability - for a moment.\n\n\"Help me free my brother from that beast,\" he says quietly.\n\nThen he looks up, eyes piercing in the carefully arranged lighting. Voice growing stronger, deeper.\n\n\"Help me free Askonia.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclareCer2": {
+      "en": "\"I shall be the heir to Andrada!\"\n\nAchilles uses the voice of command.\n\n\"I shall be your Supreme Executor! I ask not for a blind pledge with a gun at your back; I ask only that my loyal citizens of the Sindrian Diktat remember - remember the hope and vision of Philip Andrada when he gave up his life to bring order to chaos. I make that same pledge to you.\"\n\n\"I give my life to bring order from chaos. For you, for Askonia, for the Sindrian Diktat!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclareCer3": {
+      "en": "The lighting shifts subtly, illuminating the hangar. As if on cue, the crowd cheers.\n\nAn unfamiliar banner unfurls behind Achilles - he stands alone before it.\n\nGens Kato's PR was skillfully restrained, crafting the image of a man who looks ready to fight, surrounded by the weapons of war and the warriors who will die using them.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEachillesDeclaresCerEnd": {
+      "en": "It has begun. A war between clone-brothers over the Sindrian Diktat, over who will become the",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SDSEachillesDeclaresCerFinish": {
+      "en": "Your bodyguards clear a path through the excited crowd - now given free license to pop the lids off pressurized drink capsules. You suspect the medics will be busy administering remedies come the end of next shift.\n\nYou step back onto your shuttle, already receiving updates from Tactical about massive fleet movements in close orbit."
+    },
+    "SDSEachillesEndMoreCheckA": {
+      "en": "Now, now it is time for Hector to launch his own fleet into orbit of Sindria.\n\nYou must thread the gauntlet of Sindrian naval power to bring your appeal to the Supreme Executor directly. He can restore your commission; he can recognize your loyalty and devotion to the Sindrian Diktat!"
+    },
+    "SDSEachillesEndMoreCheckB": {
+      "en": "Now it is the time that Hector must launch his own fleet from Sindria to face the usurper, the pretender, Achilles.\n\nYou must bring your appeal to the Supreme Executor directly. You must thread the gauntlet of Sindrian naval power without being intercepted by a Sindrian Diktat fleet given Macario's kill-on-sight order. Will Caden hold his ships back? Would Hyder? \n\nOnly Hector can restore your commission. Only Hector can recognize your loyalty and devotion to the Sindrian Diktat and make things as they should be."
+    },
+    "AchillesGreetingPreSDR": {
+      "en": "The comms stall on the crest of the Persean League navy.\n\nAfter several minutes, you pass the link to your comms officer to watch.",
+      "opts": [
+        "Wait"
+      ]
+    },
+    "AchillesGreetingPreSDRpreRelay": {
+      "en": "The comms stall on the crest of the Persean League navy.\n\nAfter several minutes, you pass the link to your comms officer to watch.",
+      "opts": [
+        "Wait"
+      ]
+    },
+    "AchillesGreetingPreSDRwait": {
+      "en": "You review a few reports from your senior officers, supply and fuel levels. A bizarre suggestion from a junior officer to switch to a four shift rotation...\n\n\"$PlayerSirOrMadam,\" you hear your comms officer. \"I have Achilles... Achilles Andrada for you.\"",
+      "opts": [
+        "\"Put him through.\""
+      ]
+    },
+    "AchillesGreetingPreSDRwait2": {
+      "en": "He appears before you, posture rigid, uniform perfectly ordered."
+    },
+    "AchillesPreSDRGreetingDefault": {
+      "en": "\"Captain $playerLastName,\" Achilles says in stoic acknowledgement. \"My time is in great demand.\""
+    },
+    "AchillesPreSDRGreetingHostile": {
+      "en": "\"Captain $playerLastName,\" Achilles says in stoic acknowledgement. \"I do not welcome your conversation, so make it quick.\""
+    },
+    "AchillesGreetingHostileSD": {
+      "en": "\"Captain $playerLastName,\" Achilles says in stoic acknowledgement. \"You are sworn to my lost brother and we shall soon do battle. What have you to say?\""
+    },
+    "AchillesGreetingFakeSupport": {
+      "en": "\"Captain $playerLastName,\" Achilles says stoically. \"Your presence at the announcement of my Supreme Executorship was not unnoticed.\"\n\nHe lowers his head slightly, a slow nod. An acknowledgement that you acted as honorably as the situation allowed, even if you are no friend, much less an ally."
+    },
+    "SDRAchillesTauntA": {
+      "opts": [
+        "\"The Persean League has made you weak. Hector is going to crush you.\""
+      ]
+    },
+    "SDRAchillesTauntB": {
+      "opts": [
+        "\"The blood of Andrada runs thin in you. Perhaps your cloning was botched?\""
+      ]
+    },
+    "SDRAchillesTauntAsel": {
+      "en": "\"I think not,\" Achilles says, a distinct chill entering his voice. \"On both counts.\"\n\nAchilles reaches for the comms cut off.\n\n\"This conversation serves no purpose. Consider it terminated.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRAchillesTauntBsel": {
+      "en": "\"That's not how it works, captain,\" he says.\n\n\"Perhaps you've been reading too much into the more esoteric sections of my father's 'transcendent philosophy'. He trained as an admiral, not a cloning technician; to be great at one field does not give mastery of all others.\"\n\n\"He forgot that, in time.\"\n\nAchilles reaches for the comms cut off.\n\n\"I shall not.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRAchillesTauntOut": {
+      "en": "The link terminates rather abruptly."
+    },
+    "AchillesSupport1optsSiyavong": {
+      "opts": [
+        "\"I've come to pledge my support for your cause. Because Finlay Siyavong told me to.\"",
+        "\"I've come to pledge my support. Because it's what the Persean League wants.\""
+      ]
+    },
+    "AchillesSupport1optsFortunaMerc": {
+      "opts": [
+        "\"Fortuna Kato is paying me to pledge you my support. So here I am.\""
+      ]
+    },
+    "AchillesSupport1optsFortuna": {
+      "opts": [
+        "\"I've come to pledge my support for your cause. Because Fortuna Kato asked.\""
+      ]
+    },
+    "AchillesSupportPledgeViaPatron": {
+      "opts": [
+        "\"I have come to pledge my support to your cause.\""
+      ]
+    },
+    "AchillesSupportPledgeViaRelayFirst": {
+      "opts": [
+        "\"I have come to pledge my support to your cause.\""
+      ]
+    },
+    "AchillesSupportPledgeNoGens": {
+      "opts": [
+        "\"I have come to pledge my support to your cause.\""
+      ]
+    },
+    "AchillesSupportPledgeOptGeneric": {
+      "opts": [
+        "\"I have decided to pledge my support to your cause.\""
+      ]
+    },
+    "AchillesSupportPledgeOptCheckLie": {
+      "opts": [
+        "\"I have come to pledge my support to your cause.\" (lie)"
+      ]
+    },
+    "AchillesSupport1optsHorusFake": {
+      "opts": [
+        "\"I agreed to pledge to you, but I cannot truly support your cause.\""
+      ]
+    },
+    "AchillesSupport1optsReynardA": {
+      "opts": [
+        "\"I agreed to pledge to you, but I cannot truly support your cause.\""
+      ]
+    },
+    "AchillesSupport1optsReynardB": {
+      "opts": [
+        "\"The Prime Demarchon, Reynard Hannan, is conspiring against you.\""
+      ]
+    },
+    "AchillesSupport1optionsInesis": {
+      "opts": [
+        "\"I've secured support for your cause from a Tri-Tach agent on Achaman Station.\""
+      ]
+    },
+    "AchillesSupport1optionsArroyo": {
+      "opts": [
+        "\"I've secured a line of support for you from a wealthy Tri-Tachyon executive.\""
+      ]
+    },
+    "AchillesCommsTookYouOpt": {
+      "opts": [
+        "\"Took you long enough to answer your comms.\""
+      ]
+    },
+    "SDRachillesAskVSDCopt": {
+      "opts": [
+        "\"I've come to ask you to make a compromise with the Volturnian Self Defense Covenant.\""
+      ]
+    },
+    "SDRachillesSupportColony": {
+      "opts": [
+        "\"You will have the support of my organization, my colony, as well.\""
+      ]
+    },
+    "SDRachillesSupportColonies": {
+      "opts": [
+        "\"You will have the support of my organization, my colonies, as well.\""
+      ]
+    },
+    "SDRachillesSupportColonyDEVadd": {
+      "opts": [
+        ">> (dev) add to colony count (can repeat)"
+      ]
+    },
+    "AchillesSupport1optsCutComms": {
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDRachillesAskVSDCsel": {
+      "en": "\"Unthinkable,\" he snaps.\n\n\"Those Pather terrorists have been carrying out a campaign of sabotage and assassination to directly undermine my cause. And for what? One would hope that they recognize that I am not my father - or my brother - and am not to fault for the excesses of either.\"\n\nAchilles takes a deep breath. \"I've already shown considerable restraint, captain. Considerable.\"\n\nHis tone makes his feelings about further discussion of the topic quite clear."
+    },
+    "SDRachillesPledgeColonySel": {
+      "en": "\"$TitlePL.\" Achilles begins to speak, then falters.\n\nIt's the first time you've seen him like this. He seems uncomfortable owing anyone such gratitude as would be appropriate.\n\n\"I'll assign a liaison officer, and,\" he pauses again. \"I should say... thank you, $titlePL.\""
+    },
+    "SDRachillesPledgeColony3": {
+      "en": "\"I expect you'll want something,\" he says, flashing a cynical look. \"But first we're going to have a war to win.\""
+    },
+    "SDRachillesPledgeColony3early": {
+      "en": "\"I expect you'll want something,\" he says, flashing a cynical look. \"But first we're going to have a war to win.\""
+    },
+    "SDRachillesPledgeSupport": {
+      "en": "Achilles almost smiles, then acknowledges your words with a nod, not a bow.\n\n\"This is becoming quite the motley coalition. Your support is welcome and you shall find that I am not ungrateful.\""
+    },
+    "SDRachillesPledgeSupportLie": {
+      "en": "Achilles watches you carefully, acknowledging your words with a nod, not a bow.\n\n\"This is becoming quite the motley coalition. Your support is welcome and you shall find that I am not ungrateful.\""
+    },
+    "SDRachillesPledgeSupportGeneric": {
+      "en": "Achilles almost smiles, then acknowledges your words with a nod, not a bow.\n\n\"This is becoming quite the motley coalition. Your support is welcome and you shall find that I am not ungrateful.\""
+    },
+    "SDSEachillesOpenComms2": {
+      "en": "You review a few reports from your senior officers, supply and fuel levels, a bizarre suggestion to switch to a four shift rotation...\n\n\"$PlayerSirOrMadam, I have Achilles... Achilles Andrada for you.\"\n\nYour comms officer.",
+      "opts": [
+        "\"Put him through.\""
+      ]
+    },
+    "SDSEachillesTalkSupport1": {
+      "en": "He appears before you, posture rigid, uniform perfectly ordered.\n\nAchilles acknowledges you with a look, content to wait for you to speak first."
+    },
+    "SDSEachillesTalkSupport1b": {
+      "en": "He appears before you, wearing his new uniform.\n\nAchilles acknowledges you with a look, content to wait for you to speak first."
+    },
+    "SDSEachillesTalkSupTookYou": {
+      "en": "He blinks, expressionless.\n\nSaying nothing for several moments more. As if to drive the point home that he does not owe you an explanation or even a reaction.\n\n\"Captain,\" he says finally. \"You did not come here to whine, I hope.\""
+    },
+    "SDSEachillesTalkSupPL2a": {
+      "en": "He nods, as if this was expected.\n\n\"This is becoming quite the motley coalition.\" Achilles almost smiles. \"Your support is welcome; I am not ungrateful.\""
+    },
+    "SDSEachillesTalkSupPL2b": {
+      "en": "\"Agent Siyavong.\" Achilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. Your support is welcome; I am not ungrateful.\""
+    },
+    "SDSEachillesTalkSupFortuna": {
+      "en": "\"Fortuna. Of course.\"\n\nAchilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. Your support is welcome, and I am not ungrateful.\""
+    },
+    "SDSEachillesTalkSupFortunaMerc": {
+      "en": "\"Fortuna. Of course.\" Achilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. Your support is welcome, whatever its motive, and I am not ungrateful.\""
+    },
+    "SDSEachillesTalkSupPL2c": {
+      "en": "\"The work of Agent Siyavong, no doubt.\" Achilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. But your support is welcome, whatever the means by which it was obtained; I am not ungrateful.\""
+    },
+    "SDSEachillesTalkSupport2b": {
+      "en": "He blinks, slowly. Expressionless.\n\nSaying nothing for several moments more. As if to drive the point home that he does not owe you an explanation or even a reaction.\n\n\"Captain,\" he says finally.",
+      "opts": [
+        "\"I've secured a line of support for you from... an agent on Achaman Station.\""
+      ]
+    },
+    "SDSEachillesTalkSupPL2notSupport": {
+      "en": "He nods, as if this was expected. He doesn't look pleased, however, and understandably.\n\n\"I can only assume this is more bedamned Gens politicking,\" he says. \"It has the smell of Reynard Hannan about it.\"",
+      "opts": [
+        "\"I tell you this because it would be dishonorable to deceive you.\"",
+        "\"I tell you this because I don't like being manipulated.\""
+      ]
+    },
+    "SDSEachillesTalkSupPL2notSupportH": {
+      "en": "He nods, as if this was expected. He doesn't look pleased, however, and understandably.\n\n\"I can only assume this is more bedamned Gens politicking,\" he says. \"It has the smell of Reynard Hannan about it.\"",
+      "opts": [
+        "\"No, actually I am working with Horus Yaribay.\""
+      ]
+    },
+    "SDSEachillesTalkSupPL2notSupportH2": {
+      "en": "Achilles is taken aback.\n\n\"Unexpected. I always considered Horus Yaribay to be a tr-\" He catches himself.\n\n\"An uncertain leader. With unconventional beliefs, given his position.\"",
+      "opts": [
+        "\"I tell you this because it would be dishonorable to deceive you.\"",
+        "\"I tell you this because I don't like being manipulated.\""
+      ]
+    },
+    "SDSEachillesTalkSupPL2notSupportA": {
+      "en": "\"I respect your candor, if not your choice of master,\" he says."
+    },
+    "SDSEachillesTalkSupPL2notSupportB": {
+      "en": "\"Then I may say with confidence that we share that much,\" he says, though his voice is not warm."
+    },
+    "SDSEachillesTalkSupPL2notSupport2": {
+      "en": "\"A public demonstration of support, even if it is given no true substance, is nonetheless useful.\""
+    },
+    "SDSEachillesTalkReynard": {
+      "en": "\"This was anticipated,\" he says, then gives you an inquisitive look.\n\n\"But why are you here, now, telling me this?\"",
+      "opts": [
+        "\"To warn you. I want you to win despite Reynard.\"",
+        "\"Because it would be dishonorable to deceive you.\"",
+        "\"Because it amuses me.\"",
+        "\"Because I don't like being manipulated.\""
+      ]
+    },
+    "SDSEachillesTalkReynard2a": {
+      "en": "\"Good,\" he says like your position is both obvious and unquestionably correct."
+    },
+    "SDSEachillesTalkReynard2b": {
+      "en": "\"I respect your candor,\" he says. \"And I must ask the question: do I have your support?\"",
+      "opts": [
+        "\"Yes.\"",
+        "\"No.\" "
+      ]
+    },
+    "SDSEachillesTalkReynard2c": {
+      "en": "\"It is strange, $playerName, to taunt me to my face after so much effort. It is a waste. And for what?\"\n\nHe, for one, sounds unamused. His expression clears and is replaced by something stoic, hardened over many cycles.\n\n\"You are no use to me. Do not interfere.\"\n\nThe comms cut.\n",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEachillesTalkReynard2d": {
+      "en": "\"An understandable position,\" he says calmly. \"Your choice must be your own.\"\n\n\"I must ask the question, $titlePL: do I have your support?\"",
+      "opts": [
+        "\"Yes.\"",
+        "\"No.\" "
+      ]
+    },
+    "SDSEachillesTalkNoSupportPolite": {
+      "en": "\"Too bad,\" he says. \"As we have nothing more to discuss, I will consider the conversation concluded.\"\n\nWithout another word he reaches over and presses the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEachillesTalkNoSupport": {
+      "en": "\"Then we have nothing more to talk about,\" he says conclusively, then reaches over and presses the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEachillesTalkSupport2inesis": {
+      "en": "\"Yes, we've had unusually sophisticated materiel coming in. Good Tri-Tachyon tech. Unlocked, it seems, by an insider. The kind of kit that usually comes from lucky convoy-raiding.\""
+    },
+    "SDSEachillesTalkSupport2arroyo": {
+      "en": "\"Of course.\" He doesn't quite smile.\n\n\"My logistics team noted that the black market prices were unusually generous. My new shadowy 'benefactor' might make enemies of the usual con-artists if they aren't careful.\""
+    },
+    "SDSEachillesTalkSupport2ttSDR": {
+      "en": "\"It is useful to diversify sources of material support. I expect you appreciate the implications, captain.\"\n\nHe nods toward you. \"I do.\""
+    },
+    "SDSEachillesTalkSupport2tt": {
+      "en": "He nods, satisfied and even amused.\n\n\"It is welcome,\" he says. \"I admit, my staff - yes, I have a staff now - was a little surprised when your partner first made contact.\""
+    },
+    "SDRachillesEarlySupportColony": {
+      "opts": [
+        "\"You will have the support of my organization, my colony, as well.\""
+      ]
+    },
+    "SDRachillesEarlySupportColonies": {
+      "opts": [
+        "\"You will have the support of my organization, my colonies, as well.\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optA": {
+      "opts": [
+        "\"The way I see it, if I can be rich, you can be Supreme Executor.\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optB": {
+      "opts": [
+        "\"Remember, I'm doing this for the Persean League.\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optC": {
+      "opts": [
+        "\"I do think you'll be the best for Askonia.\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optD": {
+      "opts": [
+        "\"You must not become a client, a puppet, of Fortuna Kato.\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optE": {
+      "opts": [
+        "\"I want to ensure Macario is removed. I assume you're agreed?\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optF": {
+      "opts": [
+        "\"I'm only doing this so I can see Macario dead.\""
+      ]
+    },
+    "SDSEachillesTalkSupport2optG": {
+      "opts": [
+        "\"It wasn't cheap.\""
+      ]
+    },
+    "SDSEachillesSupportForCredits": {
+      "en": "He smiles, a cold smile.\n\n\"Have no fear that I misconstrue your ultimate loyalty, captain. I've heard that very sentiment often, and clearly.\""
+    },
+    "SDSEachillesSupportForPL": {
+      "en": "He smiles, a cold smile.\n\n\"Have no fear that I misconstrue your ultimate loyalty, captain. I've already heard that very sentiment often, and clearly.\""
+    },
+    "SDSEachillesSupportNoKato": {
+      "en": "He smiles, a cold smile.\n\n\"Trust that I have no intention of becoming that, captain.\""
+    },
+    "SDSEachillesSupportNoKatoBut": {
+      "en": "\"Trust that I have no intention of becoming that, captain.\"\n\nHe smiles, a cold smile.\n\n\"Strange, though, this behaviour... from a client of Fortuna Kato. Or do you call it a partnership?\""
+    },
+    "SDSEachillesSupportForAskonia": {
+      "en": "\"I cannot disagree.\"\n\nHe smiles, though it is a cold smile. \"Leadership in Askonia has been rather scarce of late, has it not?\""
+    },
+    "SDSEachillesSupportDestroyMac": {
+      "en": "He smiles, a cold smile.\n\n\"I am entirely untroubled by your motivation, captain. After all it is likely, though not certain, that he was behind the assassination attempt that Fleet Intelligence is content to call 'a bar fight'.\""
+    },
+    "SDSEachillesSupportDestroyMacOnly": {
+      "en": "He smiles, a cold smile.\n\n\"I have no qualms with your motive, captain. After all it is likely, though not certain, that he tried to have me assassinated in what League intelligence is content to call 'a bar fight'. The other possibilities...\""
+    },
+    "SDSEachillesSupportWasntCheap": {
+      "en": "\"You made a wager, captain, and I presume you accept the risk that entails.\"\n\nHe smiles, a cold smile.\n\n\"I'll see that you win, however. Though not for the sake of your accounts.\""
+    },
+    "SDSEachillesSupportInterruptFail": {
+      "en": "\"Now,\" he says. \"There is much to see done.\""
+    }
+  }
+}

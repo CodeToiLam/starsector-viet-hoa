@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_024",
+    "count": 50
+  },
+  "items": {
+    "PKSentinelAskDangerSpecific": {
+      "en": "\"Yes... yes, we saw lights in the sky about a cycle ago.\" Skiron says.\n\n\"We don't have advanced instrumentation, so we could not identify the opposed forces. We're pretty sure from the visible drive spectra - and weapons-blink - that it wasn't a Tri-Tachyon warfleet.\"",
+      "opts": [
+        "\"Weapons-blink? There was a battle?\""
+      ]
+    },
+    "PKSentinelAskDangerSpecific2": {
+      "en": "\"Um,\" she looks cowed. \"So we believe. None of the elder-crew still live. But they told stories of such conflicts as seen from distant worlds, and... we have training manuals. And holos, though most have broken down by now.\"\n\n\"But we have trained in accordance with The Protocols!\" she says, rallying. \"Our data is limited, it is true, but we have recorded all observations and movements in great detail.\" (\"The Protocols are Truth,\" they say behind her.) \n\n\"Our interpretation suggests a mix of low to mid-tech warships were engaged in combat, with occasional flashes of higher-energy spectra.\" She looks proud, but nervous, as she delivers these details.\n\n\"Whoever - whatever - it was, they did not contact us.\""
+    },
+    "PKSentinelCrewSel": {
+      "en": "Commander Skiron smiles, \"That would be much appreciated, Captain $playerName. With their help, we can solve many problems, and maintain an outpost worthy of Command. The Protocols will guide us until Command establishes contact.\"\n\n(\"The Protocols will guide us,\" they repeat behind her.)\n\nYou give orders to your senior officers to make it so. Some trained crew and communication equipment will fill in the most glaring gaps in the colony's infrastructure, bringing it up to a level considered at least marginally civilized by the standards of the Persean Sector."
+    },
+    "PKSentinelOutSequenceInterrupt": {
+      "en": "As you walk back through the settlement, under the subtle stares of Skiron's workcrews, you note how easily a few technicians with light equipment could upgrade the comms and infrastructure to the bare minimum of space-faring civilization.",
+      "opts": [
+        "Keep walking.",
+        "\"I could leave 100 crew here; specialists to help your colony survive.\""
+      ]
+    },
+    "PKSentinelCrewSelAlt": {
+      "en": "Commander Skiron halts, and looks around with a half-smile, \"That would be much appreciated, Captain $playerName. With their help, we can maintain an outpost worthy of Command. The Protocols will guide us until Command establishes contact.\"\n\n(\"The Protocols will guide us,\" they repeat softly behind her.)\n\nYou issue orders through comms to your senior officers to make it so.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelOutSequence": {
+      "en": "You are escorted to the rim of the rocky plateau where your shuttle awaits. Skiron reminds you again to return to Hegemony space and tell 'Command' about Sentinel.\n\nAbout to step aboard, you notice a stark white fragment of bone in a gravelly rill. You pause in your step; it must be a fibula, or tibia. Maybe. You suspect that the Protocols would demand orderly containment of the honored dead.\n\nSo, this?\n\nWhatever it was, it was done many cycles ago.",
+      "opts": [
+        "Return to orbit"
+      ]
+    },
+    "PKSentinelOutSequenceAgain": {
+      "en": "You are escorted to the rim of the rocky plateau where your shuttle awaits. Skiron reminds you again to return to Hegemony space and tell 'Command' about Sentinel.\n\nThe fragment of bone you saw in cold gravel the first time you left this world is missing. Or perhaps this is just a similar-looking ditch on a monotonously bleak world.",
+      "opts": [
+        "Return to orbit"
+      ]
+    },
+    "PKSentinelInteractionAgain": {
+      "en": "The bitterly cold surface of $fullName rolls beneath you, the poles locked in endless winter. Only lucky arrangements of weather produce marginal habitability in small regions.\n\nThe settlement of XIV Battlegroup castaways emits a weak radio signal just-detectable in the midst of such a conjunction.",
+      "opts": [
+        "Take a shuttle down",
+        "Leave"
+      ]
+    },
+    "pkSentinelVisitAgain1": {
+      "en": "You land at a polite distance, on a rocky plateau, and are again met by an armed party led by Commander Alo Skiron. She says a formal greeting and invites you to take refreshment and speak in the central meeting hall of the colony.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pkSentinelVisitAgain2": {
+      "en": "It is warm inside, and bedecked with uniforms, weapons, and insignia like a reverent shrine to the XIV Battlegroup-era Hegemony.\n\nYou pretend to sip a wretched yeast-derived brew.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pkSentinelVisitAgain3": {
+      "en": "\"Have you brought word of our survival to Command?\" Skiron asks, trying very hard not to convey her impatience. \"It is essential that we report our intel, and receive orders.\"\n\n(\"Duty is Survival; Command is Salvation,\" her attendants murmur behind her.)"
+    },
+    "PKTellAboutSentinel": {
+      "opts": [
+        "\"There's a lost fringe colony, Sentinel, that you ought to know about...\" (explain)"
+      ]
+    },
+    "PKTellAboutSentinelSelLetfCrew": {
+      "en": "The $post nods along with surprise and concern as you tell $himOrHer about the lost crew forming a colony on Sentinel and surviving for over 100 cycles while maintaining 'Protocol'.\n\n\"You did the right thing,\" $heOrShe says when you tell of how you left crew to assist the thin-stretched colonists. \"I'll bring this to the Strategic Assembly immediately. I expect we'll dispatch relief and reinforcements.\" $HeOrShe quirks a comradely grin, \"Got more Tachy tricks to root out on the Fringe, eh? It'll be good hunting for the fleets. Wish I could go myself.\"\n\n\"Right,\" $heOrShe says, \"I must make my report. Excellent work, citizen.\""
+    },
+    "PKTellAboutSentinelSel": {
+      "en": "The $post nods along with surprise and concern as you tell $himOrHer about the lost crew forming a colony on Sentinel and surviving for over 100 cycles while maintaining 'Protocol'.\n\n\"I must bring this matter to the Strategic Assembly immediately. I expect we'll dispatch relief and reinforcements.\"\n\n\"Right,\" $heOrShe says, \"I must make my report. Good work, citizen.\""
+    },
+    "PKTellAboutSentinelSelLetfCrew2": {
+      "en": "The $post nods along with surprise and concern as you tell $himOrHer about the lost crew forming a colony on Sentinel and surviving for over 100 cycles while maintaining 'Protocol'.\n\n\"You did the right thing,\" $heOrShe says when you tell of how you left crew to assist the thin-stretched colonists, and brought certain medically infirm for treatment in the Core Worlds. \n\n\"Have them off-loaded; my adjutant will make the arrangements. I'll bring this to the Strategic Assembly immediately. I expect we'll dispatch relief and reinforcements.\" $HeOrShe quirks a comradely grin, \"Got more Tachy tricks to root out on the Fringe, eh? It'll be good hunting for the fleets. Wish I could go myself.\"\n\n\"Right,\" $heOrShe says, \"I must make my report. Excellent work, citizen.\""
+    },
+    "PKTellAboutSentinelSel2": {
+      "en": "The $post nods along with surprise and concern as you tell $himOrHer about the lost crew forming a colony on Sentinel and surviving for over 100 cycles while maintaining 'Protocol'.\n\n\"You did the right thing,\" $heOrShe says when you tell of how you have transported select medical cases from the thin-stretched colonists.\n\n\"Have them off-loaded; my adjutant will make the arrangements. I must bring this matter to the Strategic Assembly immediately. I expect we'll dispatch relief and reinforcements as soon as possible.\"\n\n\"Right,\" $heOrShe says, \"I must make my report. Good work, citizen.\""
+    },
+    "PKTellAboutSentinelOutOptA": {
+      "opts": [
+        "\"There was also the matter of a planetkiller weapon...\""
+      ]
+    },
+    "PKTellAboutSentinelOutOptB": {
+      "opts": [
+        "\"I also discovered that the original flotilla modified their fleet to accept AI core control.\""
+      ]
+    },
+    "PKTellAboutSentinelOutOptC": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PKTellAboutSentinelAIFleet": {
+      "en": "$HeOrShe goes still. \"I see,\" $heOrShe says. \"That is a troubling allegation. Though if what you say is true, it was done over a hundred cycles ago.\"\n\nThe $rank sighs. \"I shall include it in my report. Rest assured that we shall get to the bottom of this matter, citizen. In the meantime, I advise that you keep speculation about what you think you saw to yourself.\"\n\nA pause, then, \"We would not want to get COMSEC involved, I am sure. Imagine the bureaucracy,\" $heOrShe tries to lighten the threat with an unconvincing smile as $heOrShe reaches for the comms cut-off. \"I must go.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PKTellAboutSentinelAIFleetHegCom": {
+      "en": "$HeOrShe goes still. \"I see,\" $heOrShe says. \"That is a troubling allegation. Though if what you say is true, it was done over a hundred cycles ago.\"\n\nThe $rank sighs. \"I shall include it in my report. Rest assured that we shall get to the bottom of this matter, auxiliary. In the meantime, as per the conditions of your condition, I suggest that you keep speculation about what you think you saw to yourself.\"\n\nA pause, then, \"We would not want to get COMSEC involved, am I right? Imagine the bureaucracy,\" $heOrShe tries to lighten the threat with an unconvincing smile as $heOrShe reaches for the comms cut-off. \"I must go.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "shrineFleetConvOption": {
+      "opts": [
+        "\"I'd like to know more about your pilgrimage.\""
+      ]
+    },
+    "shrineFleetConvOptionSelAtrocities": {
+      "en": "$HeOrShe fixes you with desperate eyes. \"Please, $playerSirOrMadam, show mercy. I carry simple pilgrims who have nothing of value.\""
+    },
+    "shrineFleetConvOptionSelHostile": {
+      "en": "$HeOrShe fixes you with desperate eyes. \"Please, $playerSirOrMadam, show mercy. I carry simple pilgrims who have nothing of value.\""
+    },
+    "shrineFleetConvOptionSelNeutral": {
+      "en": "\"I am but the captain, though I have made the pilgrimage myself several times,\" $heOrShe says.\n\n\"The pilgrims I shepherd seek spiritual contemplation of galactic redemption at a holy shrine built according to the teaching of Ludd.\"\n\n$HeOrShe pauses, then with a charitable look says \"All are welcome on this pilgrimage.\""
+    },
+    "shrineFleetConvOptionSelFriend": {
+      "en": "$HeOrShe makes a brief sign of prayer, \"Blessings be upon you, fellow walker-of-the-path. I carry pilgrims seeking spiritual contemplation at a holy shrine.\""
+    },
+    "shrineFleetConvAskAboutJob": {
+      "opts": [
+        "\"Is there good money in running pilgrims?\""
+      ]
+    },
+    "shrineFleetConvAskShrineDetails": {
+      "opts": [
+        "\"Tell me about the shrine you are travelling to.\""
+      ]
+    },
+    "shrineFleetConvAskShrineQuestA": {
+      "opts": [
+        "\"I've been visiting the shrines. Just visiting.\""
+      ]
+    },
+    "shrineFleetConvAskShrineQuestB": {
+      "opts": [
+        "\"I too am on a pilgrimage of sorts.\""
+      ]
+    },
+    "shrineFleetConvOutDefault": {
+      "opts": [
+        "Talk about something else"
+      ]
+    },
+    "shrineFleetConvHostile2": {
+      "opts": [
+        "\"We shall see.\""
+      ]
+    },
+    "shrineFleetConvHostile3": {
+      "opts": [
+        "\"What? I'm no monster.\""
+      ]
+    },
+    "shrineFleetConvOutHostile": {
+      "opts": [
+        "\"Enough talk of shrines.\""
+      ]
+    },
+    "shrineFleetConvOutEnd": {
+      "en": "$HeOrShe nods, acceding."
+    },
+    "shrineFleetConvShrineQuestA1": {
+      "en": "\"Indeed. Purely secular interest, I'm sure.\"\n\n$HeOrShe raises both hands in placation. \"I mean no offense, of course. Though you do not count yourself among the faithful, I appreciate your interest in our beliefs - and I won't deny some small joy in the possibility that your interest may bring you closer to Ludd, one way or another.\"\n\n\"I am not here to proselytize, but I shall answer your inquiries faithfully.\" $HeOrShe smiles to $himOrHerself."
+    },
+    "shrineFleetConvShrineQuestB1": {
+      "en": "\"Indeed? Then I welcome you in the spirit of Ludd,\" $heOrShe makes a sign of devotion, \"May Providence provide you with a bright path alongside those I shepherd to the spiritual betterment they, too, seek.\""
+    },
+    "shrineConvJobResponse": {
+      "en": "$name shakes $hisOrHer head with a patient smile.\n\n\"I like to think of the reward as a spiritual bounty. Most pilgrims are simple people; those who cannot pay their own way have their passage paid by the Church, or by the charitable offerings of the more prosperous among the Faithful.\"\n\n\"Of course, from time to time, one encounters a new convert who is accustomed to a more... worldly lifestyle. They tend to favor less humble accommodations than my fleet offers. You might find such characters seeking passage in a spacer bar.\""
+    },
+    "shrineConvShrineDetailsResponse": {
+      "en": "\"Each shrine is built to venerate the holy ideals taught to us by the prophet Ludd. Each is dedicated to a particular passage, concept, or in memoriam of an event. It's... \"\n\n$HeOrShe catches $himOrHerself, \"... Well, it can get complex. One of the clergy attending to the shrine can best explain their meaning and assist pilgrims in applying that meaning to their own spiritual journey.\""
+    },
+    "shrineConvShrineResponseKilla": {
+      "en": "\"We are travelling to the dead world of Killa.\"",
+      "opts": [
+        "\"Killa is a ruin. How can there be a shrine?\""
+      ]
+    },
+    "shrineConvShrineResponseVolturn": {
+      "en": "\"We're travelling to Volturn, though it is... a troubled place.\"",
+      "opts": [
+        "\"Volturn? The Sindrian Diktat allows you to visit the shrine?\""
+      ]
+    },
+    "shrineConvShrineResponseJangala": {
+      "en": "\"We are travelling to Jangala.\"",
+      "opts": [
+        "\"A shrine on Jangala? Isn't the biosphere toxic?\""
+      ]
+    },
+    "shrineConvAskVolturn": {
+      "en": "$HeOrShe looks troubled. \n\n\"The last I heard they had instituted some kind of 'temporary lockdown' in the name of 'public safety',\" $heOrShe says, then gets a defiant look. \"Andrada means to repress the Faith. He would stamp us out, if he could. If,\" $heOrShe repeats, \"he could.\""
+    },
+    "shrineConvAskJangala": {
+      "en": "\"To humans, yes. Eventually. My understanding is that because we can't live there, and yet it is full of life, is a lesson in humility and acceptance.\"\n\n\"I hear, there are certain extremists of the faithful who willingly expose themselves to the xeno-life without a mask. No medications, nothing.\" $HeOrShe leans back, looking equally appalled and delighted.\n\n\"I could never do that! The stories one hears, mercy of blessed Ludd...\"",
+      "opts": [
+        "\"... Stories?\"",
+        "Continue"
+      ]
+    },
+    "shrineConvAskJangala2": {
+      "en": "$HeOrShe seems to remember $hisOrHer role, taking on a more professional countenance, \"But that is idle talk, and you know what is said of idleness. Where were we...\""
+    },
+    "shrineConvAskKillaFriendly": {
+      "en": "\"Ah.\" $HeOrShe thinks for a moment. \"I suppose that seeing as we are among friends and faithful, we may speak openly of such things.\"\n\n$HisOrHer warmth fades, replaced by a solemn tone. \"The shrine of Killa commemorates those murdered by the abhorrent and unholy 'planet-killer' device, and indeed is dedicated to all of those murdered in wars of wrath.\"\n\n\"It is... a grim reminder, a warning, a place of grief. One all too often forgotten.\" $HeOrShe goes quiet for a moment.",
+      "opts": [
+        "\"Can you tell me how to find it?\"",
+        "\"Tell me more about this 'planet-killer'.\"",
+        "Continue"
+      ]
+    },
+    "shrineConvAskKillaPK": {
+      "en": "\"Um,\" $name looks at you strangely. \"It's really all in the name: Planet-killer.\"\n\n\"It is a terrible thing, and I prefer not to speak of it lightly.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "shrineConvAskKillaVisit": {
+      "en": "\"I'm sorry, captain,\" $name says, looking uncomfortable. \"The shrine... it is a sacred place, and obscure by design. I am a fleet commander foremost, so it is not my place to start you on such a weighty pilgrimage. You must speak to one of the clergy entrusted with care for the shrines.\"\n\n\"Perhaps on Gilead, or Jangala?\" $heOrShe adds apologetically, trailing off.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "shrineConvAskKilla": {
+      "en": "$HeOrShe thinks for a moment, the speaks in a solemn tone. \"The shrine of Killa commemorates those murdered by the abhorrent and unholy 'planet-killer' device. It is dedicated to all of those murdered in wars of wrath.\"\n\n\"It is... a grim reminder, a warning, a place of grief. One all too often forgotten.\" $HeOrShe goes quiet for a moment.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "shrineConvAskKillaEnd": {
+      "en": "\"Um. Let us speak of other things,\" $heOrShe says."
+    }
+  }
+}

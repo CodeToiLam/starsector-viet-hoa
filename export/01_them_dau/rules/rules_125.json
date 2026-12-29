@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_125",
+    "count": 21
+  },
+  "items": {
+    "rdsmOfferTextContact": {
+      "en": "\"Our partnership has been productive,\" $heOrShe says, \"I trust you can handle the simple requirements of this task.\" \n\n$HeOrShe taps at a datapad, summoning a starmap. \"There is an abandoned $rdsm_target on $rdsm_planetName in the $rdsm_systemName, $rdsm_dist light-years away. It was once property of the $rdsm_megacorpName megacorporation, not that it's mattered for 200 cycles.\"\n\n\"I will provide you with a datacore and a precise diagram of the $rdsm_target. Exchange my datacore for the one you will find per my specifications. Make it look natural, like it's been untouched since the Collapse.\" \n\n\"If there's anything else around to plunder in the colony, have at it. My only concern is that the datacore is in place and the one you find is returned here to me. You'll be paid $rdsm_reward credits when you return to me with the datacore.\"",
+      "vi_old": "\"Quan he hop tac cua chung ta rat hieu qua,\" nguoi do noi, \"Toi tin ban co the xu ly gon yeu cau don gian cua viec nay.\"\n\nNguoi do go nhe len datapad, goi len mot ban do sao. \"Co mot $rdsm_target bi bo hoang tren $rdsm_planetName thuoc he $rdsm_systemName, cach day $rdsm_dist nam anh sang. No tung la tai san cua sieu tap doan $rdsm_megacorpName, du suot 200 chu ky qua chang ai con ban tam nua.\"\n\n\"Toi se dua ban mot datacore cung so do chi tiet cua $rdsm_target. Hay trao datacore cua toi lay cai ban tim thay theo dung chi dan. Lam sao cho that tu nhien, nhu the no chua tung bi dung toi ke tu thoi Collapse.\"\n\n\"Neu o khu thuoc dia do con thu gi khac de vo vet thi cu tu nhien. Dieu duy nhat toi quan tam la datacore cua toi nam dung cho va cai goc duoc mang ve giao cho toi. Ban se nhan $rdsm_reward credits khi mang datacore ve day.\"",
+      "opts_en": [
+        "\"What's on this datacore that's so important?",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Co gi trong datacore nay ma quan trong den vay?\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rdsmOfferTextContactDeciv": {
+      "en": "\"Our partnership has been productive,\" $heOrShe says, \"I trust you can handle the simply requirements of this task.\" \n\n$HeOrShe taps at a datapad, summoning a starmap. \"There is an abandoned $rdsm_target on $rdsm_planetName in $rdsm_systemName, $rdsm_dist light-years away. It was once property of the $rdsm_megacorpName megacorporation, not that it's mattered for 200 cycles.\"\n\n\"I will provide you with a datacore and a precise diagram of the $rdsm_target. Exchange my datacore for the one you will find per my specifications. Make it look natural, like it's been untouched since the Collapse.\" \n\n\"If there's anything else around to plunder in the colony, have at it. My only concern is that the my datacore is in place and the one you find is returned here to me. And one more thing...\"",
+      "vi_old": "\"Quan he hop tac cua chung ta rat hieu qua,\" nguoi do noi, \"Toi tin ban co the xu ly gon yeu cau don gian cua viec nay.\"\n\nNguoi do go nhe len datapad, goi len mot ban do sao. \"Co mot $rdsm_target bi bo hoang tren $rdsm_planetName thuoc he $rdsm_systemName, cach day $rdsm_dist nam anh sang. No tung la tai san cua sieu tap doan $rdsm_megacorpName, du suot 200 chu ky qua chang ai con ban tam nua.\"\n\n\"Toi se dua ban mot datacore cung so do chi tiet cua $rdsm_target. Hay trao datacore cua toi lay cai ban tim thay theo dung chi dan. Lam sao cho that tu nhien, nhu the no chua tung bi dung toi ke tu thoi Collapse.\"\n\n\"Neu o khu thuoc dia do con thu gi khac de vo vet thi cu tu nhien. Dieu duy nhat toi quan tam la datacore cua toi nam dung cho va cai goc duoc mang ve giao cho toi. A, con mot chuyen nua...\"",
+      "opts_en": [
+        "\"Payment?\"",
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "\"Tien cong?\"",
+        "Tiep tuc"
+      ]
+    },
+    "rdsmOfferTextContactDeciv2b": {
+      "en": "$HeOrShe smiles carnivorously, \"Yes, of course. You'll be paid $rdsm_reward credits when you return and deliver the datacore.\"\n\n\"You should be aware, however, that there have been reports of decivs on $rdsm_marketName. They may be... hostile. I recommend bringing at least $rdsm_marinesReq to ensure the safety of your operation.\"",
+      "vi_old": "Nguoi do nhech mep cuoi day them khat, \"Phai roi, tat nhien. Ban se nhan $rdsm_reward credits khi quay ve giao datacore.\"\n\n\"Tuy nhien, ban nen biet la co bao cao ve dam decivs tren $rdsm_marketName. Chung co the... hung han day. Toi khuyen ban nen mang theo it nhat $rdsm_marinesReq de dam bao an toan cho chien dich.\"",
+      "opts_en": [
+        "\"Why do a swap, why not just take the datacore?\"",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Sao lai phai trao, khong lay thang datacore luon cho xong?\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rdsmOfferTextContactDeciv2": {
+      "en": "\"You should be aware, however, that there have been reports of decivs on $rdsm_marketName. They may be... hostile.\" $HeOrShe smiles rather carnivorously, then says \"I recommend bringing at least $rdsm_marinesReq to ensure the safety of your operation.\"\n\n\"You'll be paid $rdsm_reward credits when you return to me with the datacore.\"",
+      "vi_old": "\"Tuy nhien, ban nen biet la co bao cao ve dam decivs tren $rdsm_marketName. Chung co the... hung han day.\" Nguoi do nhech mep cuoi day ve san moi, roi noi \"Toi khuyen ban nen mang theo it nhat $rdsm_marinesReq de dam bao an toan cho chien dich.\"\n\n\"Ban se nhan $rdsm_reward credits khi mang datacore ve cho toi.\"",
+      "opts_en": [
+        "\"What's on this datacore that's so important?",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Co gi trong datacore nay ma quan trong den vay?\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rdsmOfferAsk1": {
+      "en": "\"I should think you'd know better than to ask,\" $heOrShe produces a thin smile. \"Perhaps you fear some risk to your $shipOrFleet and reputation? I didn't take you for a coward, but I'll indulge you this once.\"\n\n\"I have intel which suggests that the datacore contains specifications for an obscure industrial process which is marginally more effective than common methods. Without specialized knowledge, its value is difficult to recognize. Equally difficult is finding a buyer who is in a position to make good use of this alternative process. The stars have aligned for me, however, and I am willing to share a portion of my anticipated profits for your service.\"\n\n\"Satisfied?\"",
+      "vi_old": "\"Toi tuong ban phai biet khong nen hoi chuyen do chu,\" nguoi do no mot nu cuoi nhat. \"Hay la ban so rui ro cho $shipOrFleet va danh tieng cua minh? Toi khong nghi ban nhat gan dau, nhung toi se chieu long ban lan nay.\"\n\n\"Toi co tin tinh bao cho biet datacore do chua thong so cua mot quy trinh cong nghiep it nguoi biet, nhinh hon mot chut so voi cac phuong phap pho thong. Neu khong co kien thuc chuyen mon thi kho ma nhan ra gia tri cua no. Tim duoc nguoi mua du suc tan dung quy trinh thay the nay cung kho khong kem. Nhung van may dang dung ve phia toi, va toi san long chia mot phan loi nhuan du kien de tra cong cho ban.\"\n\n\"Hai long chua?\"",
+      "opts_en": [
+        "\"Why do a swap, why not just take the datacore?\"",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Sao lai phai trao, khong lay thang datacore luon cho xong?\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rdsmOfferAsk2": {
+      "en": "$HeOrShe rolls $hisOrHer eyes. \"So that the process contained therein appears to be a new invention,\" $heOrShe says slowly, as if to a simple child.\n\n\"The swapped core will soon be discovered by a scavenger who will find that it contains the common-knowledge process rather than the unique one actually developed by $rdsm_megacorpName. This will create substantial evidence to 'prove' that the process is a unique discovery, which will make it much more profitable to patent in the polities across the Sector that bother with that sort of thing.\"\n\n\"It comes down to credits, $playerName. From your perspective, $rdsm_reward credits. And that's all that should concern you. Understand?\"",
+      "vi_old": "Nguoi do dao mat ngan ngam. \"De cai quy trinh ben trong trong nhu mot phat minh moi,\" nguoi do noi cham rai, nhu dang giai thich cho mot dua tre.\n\n\"Loi bi trao vao se som duoc mot tay nhat rac tim thay; han se phat hien ben trong chi chua quy trinh pho thong chu khong phai cai doc dao ma $rdsm_megacorpName thuc su phat trien. Dieu nay tao ra bang chung thuyet phuc de 'chung minh' rang quy trinh kia la mot phat kien doc nhat, giup viec dang ky bang sang che tai cac the luc con coi trong chuyen do trong Sector tro nen beo bo hon nhieu.\"\n\n\"Cuoi cung cung chi quy ve credits thoi, $playerName. Ve phia ban, la $rdsm_reward credits. Va do la tat ca nhung gi ban can quan tam. Hieu chua?\"",
+      "opts_en": [
+        "\"But what if someone finds another copy of $rdsm_megacorpName's process?\"",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Nhung neu ai do tim duoc mot ban sao khac cua quy trinh tu $rdsm_megacorpName thi sao?\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rdsmOfferAsk3": {
+      "en": "\"You don't quit, do you?\"\n\n$HeOrShe sighs. \"My buyer will simply declare that they faked this hypothetical second discovery to undermine the patent.\"",
+      "vi_old": "\"Ban khong chiu buong tha dung khong?\"\n\nNguoi do tho dai. \"Khach mua cua toi se don gian tuyen bo rang ho da lam gia cai phat hien thu hai gia dinh do de pha hoai bang sang che.\"",
+      "opts_en": [
+        "\"And that hypothetical second copy of the process was recovered before the fake datacore was found...\""
+      ],
+      "opts_vi_old": [
+        "\"Va cai ban sao gia dinh do lai duoc tim thay truoc ca khi datacore gia duoc phat hien...\""
+      ]
+    },
+    "rdsmOfferAsk4": {
+      "en": "\"I will arrange for the prompt discovery of the datacore you leave behind by an unknowing scavenger,\" $heOrShe snaps, patience nearly at an end. \"Obviously.\"\n\n\"Enough chatter. Are you in or out?\"",
+      "vi_old": "\"Toi se thu xep de mot tay nhat rac vo tinh som phat hien cai datacore ban de lai,\" nguoi do gat len, su kien nhan gan nhu can kiet. \"Hien nhien roi.\"\n\n\"Noi the du roi. Lam hay khong lam?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rdsmPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, making a ground operation impossible.",
+      "vi_old": "Mot ham doi thu dich gan do dang bam sat nhat cu nhat dong cua ban, khien chien dich do bo xuong mat dat la bat kha thi."
+    },
+    "rdsmStandardPlanetInteraction": {
+      "en": "Your sensors officer reports that a high-powered scan of the coordinates provided shows the $rdsm_megacorpName $rdsm_target is long abandoned, but appears to be in relatively good shape.",
+      "vi_old": "Si quan cam bien bao cao rang ket qua quet cong suat cao tai toa do duoc cung cap cho thay $rdsm_target cua $rdsm_megacorpName da bi bo hoang tu lau, nhung xem ra van con kha nguyen ven.",
+      "opts_en": [
+        "Send a team down to retrieve the data",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Cu mot doi xuong lay du lieu",
+        "Roi di"
+      ]
+    },
+    "rdsmDecivInteractionRaid": {
+      "en": "Your sensors officer reports that a high-powered scan of the coordinates provided shows the $rdsm_megacorpName $rdsm_target is long abandoned, but appears relatively intact.\n\nHowever, there is also a fresh burnt-out shuttle in a nearby landing complex. On the obvious approach path is the scar of a debris field, apparently created by the low-velocity impact of a second shuttle. Nearby ruins show signs of some light orbital bombardment, likely retaliatory.\n\nIt appears as though a lightly-equipped scavenger attempted this operation once before and was caught off guard by the local decivs. Your sensors officer coordinates targeted scans with Tactical to estimate hostile combat capabilities.",
+      "vi_old": "Si quan cam bien bao cao rang ket qua quet cong suat cao tai toa do duoc cung cap cho thay $rdsm_target cua $rdsm_megacorpName da bi bo hoang tu lau, nhung van con kha nguyen ven.\n\nTuy nhien, con co mot chiec tau con thoi bi chay rui van con moi tai khu bai dap gan do. Tren truc tiep can de thay nhat la mot vet seo manh vo, ro rang do mot chiec tau con thoi thu hai dam xuong o toc do thap tao ra. Nhung tan tich lan can co dau vet pha kich quy dao nhe, co le de tra dua.\n\nCo ve mot tay nhat rac trang bi mong da tung thu phi vu nay mot lan va bi dam decivs dia phuong danh up bat ngo. Si quan cam bien cua ban phoi hop quet muc tieu cung bo phan Tactical de uoc tinh suc chien dau cua dich."
+    },
+    "rdsmDecivInteractionRaidOptions": {
+      "opts_en": [
+        "Consider a ground operation to retrieve the data",
+        "Drop 10 units of supplies at a nearby location to distract the locals",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Can nhac mot chien dich do bo de lay du lieu",
+        "Tha 10 don vi supplies gan do de danh lac huong dan dia phuong",
+        "Roi di"
+      ]
+    },
+    "rdsmFinishedRaid": {
+      "en": "Your marines provide security while a small salvage team carefully accesses the $rdsm_megacorpName $rdsm_target and swaps out the specified data core.",
+      "vi_old": "Linh marine cua ban lam nhiem vu canh gac trong khi mot doi thu hoi nho than trong tiep can $rdsm_target cua $rdsm_megacorpName va trao doi datacore theo chi dinh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "rdsmPlanetGetData": {
+      "en": "You order a small salvage team deployed.\n\nUnder the close watch of your operations chief, they access the $rdsm_target and exchange the new datacore for the old.",
+      "vi_old": "Ban ra lenh trien khai mot doi thu hoi nho.\n\nDuoi su giam sat chat che cua truong ban tac chien, ho tiep can $rdsm_target va trao datacore moi lay cai cu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "rdsmPlanetGetDataDistraction": {
+      "en": "You order a few cargo crates loaded with supplies then rigged with visual-audio-radio emergency beacons and disposable landing rockets.\n\nIt's an old trick when dealing with decivs, but it usually works. Whether they accept the supplies as payment, bribery, or simply relatively high tech goods in an environment largely cut off from interstellar commerce, the value of these crates is literally astronomical.\n\nYou watch a cluster of crates shrink to spots, then disappear into the face of $name.",
+      "vi_old": "Ban ra lenh chat supplies vao vai thung container roi gan den bao hieu khan cap hinh anh - am thanh - vo tuyen va ten lua ha canh dung mot lan.\n\nDay la chieu cu khi doi pho voi decivs, nhung thuong van hieu qua. Du chung coi supplies la tien cong, qua hoi lo, hay don gian la hang hoa cong nghe cao trong mot noi gan nhu bi co lap khoi thuong mai lien sao, gia tri cua may thung nay van lon den muc kho tuong tuong.\n\nBan nhin cum container thu nho thanh vai cham, roi bien mat xuong be mat $name.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "rdsmPlanetGetDataDistraction1": {
+      "en": "\"Drop telemetry reads successful surface contact,\" your sensors officer reports, who taps at their console then mumbles something into another comms channel. \"Confirmed by $shipOrFleet instruments.\"\n\nTactical signals acknowledgement, then says \"Mission is go.\" \n\nThe landing shuttles glitter with a burst of propulsion then drop in silent formation toward the surface. The cargo drop was close enough to the target zone to distract any decivs present, but far enough - hopefully - to clear or persuade away any active resistance.\n\nWithin minutes, shuttles report unimpeded landing. Salvor crews deploy immediately through the settling dust cloud, only lightly armed to ensure maximum operational speed.",
+      "vi_old": "\"Du lieu do xa ghi nhan tiep dat thanh cong,\" si quan cam bien bao cao, tay go nhe len bang dieu khien roi lam bam gi do vao mot kenh lien lac khac. \"Thiet bi tren $shipOrFleet da xac nhan.\"\n\nBo phan Tactical bao hieu da nhan, roi noi \"Chien dich bat dau.\"\n\nNhung chiec tau con thoi loe sang voi mot cu dot dong co roi ha xuong be mat trong doi hinh im lang. Lo hang duoc tha du gan khu vuc muc tieu de thu hut moi dam decivs co mat, nhung - hy vong la - du xa de don sach hoac du do moi su khang cu roi khoi do.\n\nChi trong vai phut, cac tau con thoi bao cao ha canh khong gap tro ngai. Doi thu hoi trien khai ngay lap tuc qua dam may bui dang lang xuong, chi mang vu khi nhe de dat toc do tac chien toi da.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "rdsmPlanetGetDataDistraction2": {
+      "en": "The small salvage team accesses the $rdsm_megacorpName $rdsm_target, cutting through sealed locks and blasting weak points as needed. Their work is sloppy, even crude, compared to your ops chief's usual standards - intentionally so. The physical evidence of your crews' intrusion is meant to appear to be the work of local decivs' random plundering rather than a targeted job.\n\nObjective found, your salvors swap out the specified data core and install the fake. They carefully create the appearance of random tampering, plundering a few obvious modular and interface components that would be of interest to cut-off decivs, then re-dust the scene.\n\nFrom orbit, your sensors officer spots movement in nearby terrain; armed locals. The salvors perform a quick evac before they can bring heavy weapons to bear and, aside from a few light energy weapon burns on the shuttle plating, there's no harm done.",
+      "vi_old": "Doi thu hoi nho tiep can $rdsm_target cua $rdsm_megacorpName, cat xuyen qua nhung o khoa niem phong va pha cac diem yeu khi can thiet. Cach lam cua ho lon xon, tham chi tho thien, so voi tieu chuan thuong ngay cua truong ban tac chien - nhung do la co tinh. Dau vet dot nhap cua doi ban phai trong giong nhu tro cuop pha bua bai cua dam decivs dia phuong hon la mot vu danh up co chu dich.\n\nTim thay muc tieu, doi thu hoi trao datacore theo chi dinh va lap cai gia vao. Ho than trong tao hien truong nhu bi luc loi ngau nhien, vo vet vai bo phan module va cong giao tiep de thay ma dam decivs bi co lap se ham, roi phu bui lai hien truong.\n\nTu tren quy dao, si quan cam bien phat hien co chuyen dong o dia hinh gan do - dan dia phuong co vu trang. Doi thu hoi khan truong rut lui truoc khi chung kip mang vu khi hang nang ra, va ngoai vai vet chay xem nhe do vu khi nang luong tren lop vo tau con thoi thi moi thu deu on ca.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "rdsmreturnToContact": {
+      "opts_en": [
+        "\"I have the $rdsm_megacorpName datacore for you.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi co datacore cua $rdsm_megacorpName cho anh day.\""
+      ]
+    },
+    "rdsmreturnToContact2": {
+      "en": "$PersonName's eyes light up. \"Excellent work, captain!\"\n\nYou give orders for delivery of the core while $heOrShe transfers you your reward.",
+      "vi_old": "Anh mat cua $PersonName sang ruc len. \"Lam tot lam, thuyen truong!\"\n\nBan ra lenh chuyen giao loi du lieu trong khi khoan tien cong duoc chuyen vao tai khoan."
+    },
+    "RSOMblurb": {
+      "en": "\"A rival has established a secret outpost to move a large quantity of $rsom_product. I'd like you to ruin their plans for me.\"",
+      "vi_old": "\"Mot doi thu vua dung mot tien don bi mat de luu chuyen mot lo lon $rsom_product. Ta muon nguoi pha hong ke hoach cua chung giup ta.\""
+    },
+    "RSOMofferOption": {
+      "opts_en": [
+        "Ask about ruining $hisOrHer rival's secret outpost"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec pha hong tien don bi mat cua doi thu"
+      ]
+    }
+  }
+}

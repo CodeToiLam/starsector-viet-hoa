@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "add_diacritics",
+    "part": "hull_mods_005",
+    "count": 38
+  },
+  "items": {
+    "hull_mods.csv::unstable_coils::name": {
+      "en": "Phase Coil Instability",
+      "vi_old": "Cuon Phase Bat On"
+    },
+    "hull_mods.csv::unstable_coils::desc": {
+      "en": "The phase coils on this ship are impossible to calibrate properly due to subtle flaws. Reduces the phase-time bonus by %s, reduces the peak performance time by %s, and increases the rate at which combat readiness degrades by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Cuon Phase loi: giam %s hieu ung gian thoi gian khi Phase, giam %s peak time va tang %s toc do tut do san sang chien dau (CR).\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::comp_structure::name": {
+      "en": "Structural Damage",
+      "vi_old": "Ket Cau Nut Vo"
+    },
+    "hull_mods.csv::comp_structure::desc": {
+      "en": "This ship's hull has likely taken extreme damage in the past, possibly to the point of breaking apart. Armor rating reduced by %s, hull integrity reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Khung tau tung vo nang: giam %s giap va %s than tau.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::glitched_sensors::name": {
+      "en": "Glitched Sensor Array",
+      "vi_old": "Cam Bien Nhieu Loan"
+    },
+    "hull_mods.csv::glitched_sensors::desc": {
+      "en": "The ship's sensor array is damaged past any repair short of a complete hull overhaul. Weapon range in combat reduced by %s. Sensor strength reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Radar hong khong sua het: giam %s tam ban trong tran va giam %s suc manh radar.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::malfunctioning_comms::name": {
+      "en": "Malfunctioning Comms",
+      "vi_old": "Lien Lac Truc Trac"
+    },
+    "hull_mods.csv::malfunctioning_comms::desc": {
+      "en": "The comm system has suffered serious damage, making punching through battlefield jamming even more of a challenge. Fighter engagement range reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Lien lac hong nang: giam %s tam hoat dong cua tiem kich.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::defective_manufactory::name": {
+      "en": "Defective Manufactory",
+      "vi_old": "Xuong Che Tao Loi"
+    },
+    "hull_mods.csv::defective_manufactory::desc": {
+      "en": "The manufactory that produces fighter chassis is unreliable, and most components have minor defects. Fighter speed reduced by %s, and damage taken increased by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Day chuyen tiem kich loi: giam %s toc do tiem kich va tang %s sat thuong tiem kich nhan vao.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::damaged_deck::name": {
+      "en": "Damaged Flight Deck",
+      "vi_old": "San Bay Hu Hai"
+    },
+    "hull_mods.csv::damaged_deck::desc": {
+      "en": "The flight decks on this ship have taken major damage and seriously interfere with normal operation. Time to launch replacement fighters is increased by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Boong phong hong nang: tang %s thoi gian thay the tiem kich.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::fragile_subsystems::name": {
+      "en": "Unreliable Subsystems",
+      "vi_old": "He Thong Phu Kem Ben"
+    },
+    "hull_mods.csv::fragile_subsystems::desc": {
+      "en": "A widespread loss of redundant components reduces peak operating time by %s, and increases the rate at which combat readiness degrades by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Thieu linh kien du phong: giam %s peak time va tang %s toc do tut do san sang chien dau (CR).\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::comp_storage::name": {
+      "en": "Compromised Storage",
+      "vi_old": "Khoang Chua Hu Hai"
+    },
+    "hull_mods.csv::comp_storage::desc": {
+      "en": "The storage capacity of this ship is significantly degraded. Crew, cargo, and fuel capacity reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Kho chua xuong cap: giam %s suc chua thuy thu, hang hoa va nhien lieu.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::increased_maintenance::name": {
+      "en": "Increased Maintenance",
+      "vi_old": "Tang Chi Phi Bao Tri"
+    },
+    "hull_mods.csv::increased_maintenance::desc": {
+      "en": "Increases the monthly maintenance supply cost by %s. Increases minimum crew required by %s. Decreases maximum combat readiness by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Tang %s vat tu bao tri hang thang, tang %s thuy thu toi thieu va giam %s do san sang chien dau (CR) toi da.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::increased_maintenance::short": {
+      "en": "Increases maintenance cost and crew requirements, decreases maximum combat readiness.",
+      "vi_old": "Tang chi phi bao tri va thuy thu, giam do san sang chien dau (CR) toi da."
+    },
+    "hull_mods.csv::erratic_injector::name": {
+      "en": "Erratic Fuel Injector",
+      "vi_old": "Bo Bom That Thuong"
+    },
+    "hull_mods.csv::erratic_injector::desc": {
+      "en": "Increases fuel use by %s and decreases the zero-flux boost by %s su/second.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Tang %s tieu hao nhien lieu va giam %s su/giay toc do cong them khi 0 Flux.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::erratic_injector::short": {
+      "en": "Increases fuel use and decreases the zero-flux boost.",
+      "vi_old": "Ton nhien lieu hon va giam buff toc do 0 Flux."
+    },
+    "hull_mods.csv::faulty_auto::name": {
+      "en": "Faulty Automated Systems",
+      "vi_old": "Tu Dong Hoa Bi Loi"
+    },
+    "hull_mods.csv::faulty_auto::desc": {
+      "en": "Increases minimum crew required by %s and decreases maximum combat readiness by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Tang %s thuy thu toi thieu va giam %s do san sang chien dau (CR) toi da.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::faulty_auto::short": {
+      "en": "Increases minimum crew required, decreases maximum combat readiness.",
+      "vi_old": "Ton them thuy thu toi thieu, giam do san sang chien dau (CR) toi da."
+    },
+    "hull_mods.csv::damaged_mounts::name": {
+      "en": "Damaged Weapon Mounts",
+      "vi_old": "Gia Vu Khi Hu Hai"
+    },
+    "hull_mods.csv::damaged_mounts::desc": {
+      "en": "Reduces weapon turn rate by %s, increases recoil by %s, and reduces the durability of all weapons by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Giam %s toc do xoay vu khi, tang %s do giat va giam %s do ben moi vu khi.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::damaged_mounts::short": {
+      "en": "Reduces weapon turn rate and increases recoil.",
+      "vi_old": "Xoay vu khi cham va giat manh hon."
+    },
+    "hull_mods.csv::degraded_life_support::name": {
+      "en": "Degraded Life Support",
+      "vi_old": "Ho Tro Su Song Kem"
+    },
+    "hull_mods.csv::degraded_life_support::desc": {
+      "en": "Decreases maximum crew capacity by %s, and maximum combat readiness by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Giam %s suc chua thuy thu toi da va %s do san sang chien dau (CR) toi da.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::degraded_life_support::short": {
+      "en": "Decreases maximum crew capacity and combat readiness.",
+      "vi_old": "Giam suc chua thuy thu va do san sang chien dau (CR) toi da."
+    },
+    "hull_mods.csv::degraded_shields::name": {
+      "en": "Degraded Shields",
+      "vi_old": "Shield Suy Giam"
+    },
+    "hull_mods.csv::degraded_shields::desc": {
+      "en": "Increases the amount of damage taken by shields by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Tang %s sat thuong len khien.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::degraded_shields::short": {
+      "en": "Increases damage taken by shields.",
+      "vi_old": "Khien chiu nhieu sat thuong hon."
+    },
+    "hull_mods.csv::destroyed_mounts::name": {
+      "en": "Destroyed Weapon Mounts",
+      "vi_old": "Gia Vu Khi Pha Huy"
+    },
+    "hull_mods.csv::destroyed_mounts::desc": {
+      "en": "Some of the original weapon mounts on this ship have been damaged beyond repair and can no longer be used.",
+      "vi_old": "Mot so khe vu khi goc bi pha hong vinh vien, khong dung duoc nua."
+    },
+    "hull_mods.csv::ill_advised::name": {
+      "en": "Ill-Advised Modifications",
+      "vi_old": "Cai Tien Dai Dot"
+    },
+    "hull_mods.csv::ill_advised::desc": {
+      "en": "This hull's systems have been drastically modified from spec, likely without certified engineering oversight. Its systems appear to work correctly under routine conditions, but have a significant chance of critical malfunction when stressed.",
+      "vi_old": "He thong bi do che tuy tien, khong theo chuan. Chay em khi ranh, nhung rat de dinh loi nang khi vao giao tranh cang."
+    }
+  }
+}

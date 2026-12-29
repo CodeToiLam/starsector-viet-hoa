@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_009",
+    "count": 94
+  },
+  "items": {
+    "ZGRstartPitch12didSale": {
+      "en": "\"Return with more finds,\" she says, turning her back to you to look upon the vista of mountaintops and shining arcologies growing like crystals from the slums of Eochu Bres.\n\n\"And I'll make you glitter.\""
+    },
+    "ZGRstartPitchEndRewardInfo": {
+      "opts": [
+        "\"What are you offering to pay me. Specifically.\""
+      ]
+    },
+    "ZGRstartPitchEndRequestFuel": {
+      "opts": [
+        "\"I could use fuel. Lots of fuel. And tankers to carry it.\""
+      ]
+    },
+    "ZGRstartPitchEndRequestSup": {
+      "opts": [
+        "\"I'm going to need supplies. And a freighter to carry them.\""
+      ]
+    },
+    "ZGRstartPitchEndOutroOpt": {
+      "opts": [
+        "\"I believe we've come to an arrangement.\""
+      ]
+    },
+    "ZGRstartPitchEndOutroOptB": {
+      "opts": [
+        "\"I'll consider your offer.\""
+      ]
+    },
+    "ZGRstartPitchEndOutroOptOMKIscan": {
+      "opts": [
+        "\"I've considered your offer. One million credits for scan and samples from the Onslaught Mk.I. Agreed?\""
+      ]
+    },
+    "ZGRstartPitchRewardInfo": {
+      "en": "\"Credits. Next question.\""
+    },
+    "ZGRstartPitchEndRequestFuel2": {
+      "en": "\"Done.\" She speaks without turning.\n\nYour TriPad pings a notification from your purser."
+    },
+    "ZGRstartPitchEndRequestFuel2no": {
+      "en": "She looks at you over her shoulder.\n\n\"You'll find that my charity is a shallow well, captain. I will trust in your boundless initiative,\" $personLastName says."
+    },
+    "ZGRstartPitchEndRequestSup2": {
+      "en": "\"Can't let you starve on the road to glory, can we.\" She speaks without turning.\n\nYour TriPad pings a notification from your purser."
+    },
+    "ZGRstartPitchEndRequestSup2no": {
+      "en": "\"You'll find that my charity is a shallow well, captain. I shall trust your initiative on this matter,\" $personLastName says, rocking on her heels impatiently."
+    },
+    "ZGRstartPitchOutroB": {
+      "en": "\"You'll get no better,\" she says, her tone a dismissal.\n\n* * *\n\nYou expect the Director will shed no tears if you and your crew perish. But she has a reputation for rewarding success and effective, if shadowy, investment and development.\n\nAnd for brutally cutting underperforming elements.\n\nYou could make good money and powerful connections. Or die in the Abyss, screaming to yourself in a darkness blacker than space."
+    },
+    "ZGRstartPitchOutro": {
+      "en": "* * *\n\nYou expect the Director will shed no tears if you and your crew perish. But she has a reputation for effective, if shadowy, investment and development.\n\nAnd for brutally cutting underperforming elements while rewarding success.\n\nYou could make good money and powerful connections. Or die in the Abyss, screaming to yourself in a darkness blacker than space."
+    },
+    "GRBHbarStart2": {
+      "en": "As you enter, an impeccably dressed young-appearing man lounging at the bar stands and approaches with an easy, open expression. His eyes literally twinkle - subtle cybernetics - as he greets you.\n\n\"Captain $playerName, I cannot express how happy I am to connect.\" His handshake lingers a moment too long.",
+      "opts": [
+        "\"And what's your business?\"",
+        "\"Always pleased to meet a fan. Did you want a holo with me?\"",
+        "\"Excuse me, I have important business to attend to.\"",
+        "\"Excuse me, I have important drinking to attend to.\""
+      ]
+    },
+    "GRBHstartRespA": {
+      "en": "His perfect eyebrows lift. \"Just this,\" he says."
+    },
+    "GRBHstartRespB": {
+      "en": "He laughs beautifully, perfect teeth flashing."
+    },
+    "GRBHstartRespC": {
+      "en": "\"Naturally,\" he says, perfect teeth flashing. \"I won't delay you a millisec- here.\""
+    },
+    "GRBHstartRespD": {
+      "en": "\"Naturally,\" he says, perfect teeth flashing. \"I won't delay you a millisec- here.\""
+    },
+    "GRBHstartResp2": {
+      "en": "It takes a moment for you to realize that you are holding a card. Placed through some sleight-of-hand, no doubt.",
+      "opts": [
+        "Examine it"
+      ]
+    },
+    "GRBHexamine": {
+      "en": "The subtle, off-white material has a luxurious heft. An embossed Tri-Tachyon crest is just visible through the barely translucent polyply stock.\n\nThis is an affectation of the business class dating all the way back to Terran prehistory called a 'business-card', a sort of analog commlink ID data-packet. It reads:",
+      "opts": [
+        "\"Thanks. I think.\"",
+        "\"I take it you're not Director Glamor-Rotanev?\"",
+        "\"What's this for?\""
+      ]
+    },
+    "GRBHexamineA": {
+      "en": "He laughs beautifully.\n\n\"Most welcome. You're holding the opportunity of a lifetime,\" he says with a wink. \"I recommend you have a chat with Director Glamor-Rotanev. At your earliest convenience, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GRBHexamineB": {
+      "en": "He laughs beautifully.\n\n\"Oh, oh no,\" he says, almost bashful. \"You're holding the opportunity of a lifetime. I recommend you have a chat with Director Glamor-Rotanev. At your earliest convenience, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GRBHexamineC": {
+      "en": "He laughs beautifully.\n\n\"You're holding the opportunity of a lifetime,\" he says with a wink. \"I recommend you have a chat with Director Glamor-Rotanev. At your earliest convenience, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GRBHexamineAagain": {
+      "en": "He laughs beautifully, again.\n\n\"Most welcome. You're holding the opportunity of a lifetime,\" he says with a wink. \"I recommend you have a chat with Director Glamor-Rotanev. At your earliest convenience, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GRBHexamineBagain": {
+      "en": "He laughs beautifully, again.\n\n\"Oh, oh no,\" he says, almost bashful. \"You're holding the opportunity of a lifetime. I recommend you have a chat with Director Glamor-Rotanev. At your earliest convenience, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GRBHexamineCagain": {
+      "en": "He laughs beautifully, again.\n\n\"You're holding the opportunity of a lifetime,\" he says with a wink. \"I recommend you have a chat with Director Glamor-Rotanev. At your earliest convenience, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GRBHoutro1": {
+      "en": "He puts his hands together with a soft clap, and does something not quite like a bow.\n\n\"My task here is concluded. Enjoy yourself. Tonight's tab shall be on Mz. Glamor-Rotanev.\"\n\nHe turns, and exits the bar, leaving you with the 'business-card'.",
+      "opts": [
+        "Pocket the card and look back to the bar"
+      ]
+    },
+    "ttContactBribeRepPreLock": {
+      "opts": [
+        "\"I need to fix my reputation with the Tri-Tachyon Corporation.\""
+      ]
+    },
+    "ttContactBribeRep": {
+      "opts": [
+        "\"I need to fix my reputation with the Tri-Tachyon Corporation.\""
+      ]
+    },
+    "ttContactBribeRepIntroButWar": {
+      "en": "$HeOrShe gives you a skeptical look, then speaks. \"Here's the problem, champ. You've got a commission with $theOtherCommissionFaction. And they're at war with the Tri-Tachyon Corporation.\"\n\n\"You want to get out of fighting and back to doing business?\" $HeOrShe spreads $hisOrHer hands. \"Resign the commission, that's my advice.\"\n\n\"And by the way, talking to you isn't going to do wonders for my reputation on the inside. I hope your encryption is good.\""
+    },
+    "ttContactBribeRepIntroButWarNotTT": {
+      "en": "$HeOrShe gives you a skeptical look, then speaks. \"Here's the problem: You've got a commission with $theOtherCommissionFaction. And they're at war with the Tri-Tachyon Corporation.\"\n\n\"You want to get out of fighting and back to doing business?\" $HeOrShe spreads $hisOrHer hands. \"Resign the commission, that's my advice.\"\n\n\"And by the way, talking to you isn't going to do wonders for my reputation with my contacts in The Company. I hope your encryption is good.\""
+    },
+    "ttContactBribeRepIntroNotTT": {
+      "en": "$HeOrShe doesn't quite snort dismissively, but it's close.\n\n\"You're in quite a hole. Tri-Tachyon will want compensation for damages. And while the Company isn't sentimental, I don't have to be an insider to understand that you've offended some key executives.\"\n\n$HeOrShe considers this for a moment, \"They will have to be paid off. Credits soothe most wounds... if you have enough credits.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ttContactBribeRepIntro": {
+      "en": "$HeOrShe doesn't quite snort dismissively, but it's close.\n\n\"You're in quite a hole. Tri-Tachyon will want compensation for damages. And while the Company isn't sentimental, you've offended a lot of people.\"\n\n$HeOrShe considers this for a moment, \"They will have to be paid off. Credits soothe most wounds... if you have enough credits.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ttContactBribeRep500kOffer": {
+      "en": "\"I can probably do it for 500,000 credits. No one is going to be your friend, but this gets your foot in the door so you can patch things up.\"",
+      "opts": [
+        "\"Great. Transferring credits now.\"",
+        "Decline"
+      ],
+      "highlights": [
+        "500,000"
+      ]
+    },
+    "ttContactBribeRep500kAccept": {
+      "en": "$HeOrShe nods. You can see $heOrShe has that grim look one gets when they have to make a lot of uncomfortable comms calls.\n\n\"Now I've got work to do, starting with comming some local contacts. Be on your best behavior, $playerName, and we can make this work.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttContactBribeRep1mOffer": {
+      "en": "\"You've been difficult before, $playerName,\" $heOrShe shakes $hisOrHer head. \"It can't be done for less than 1,000,000 credits.\"",
+      "opts": [
+        "\"One million, let's do it.\"",
+        "Decline"
+      ],
+      "highlights": [
+        "1,000,000"
+      ]
+    },
+    "ttContactBribeRep1mAccept": {
+      "en": "$HeOrShe nods. You can see $heOrShe has that grim look one gets when they have to make a lot of uncomfortable comms calls.\n\n\"I've got a lot of work to do, and a lot of credits to throw around, starting with some local contacts. Be on your very best behavior, $playerName. I don't want to do this again.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttContactBribeRep10mIntro": {
+      "en": "\"I don't know why I still talk to you,\" $heOrShe muses. \"You've made a very expensive enemy in Tri-Tachyon again and again. And now you return, begging forgiveness? It will take a fortune in bribes. You understand this, don't you?\"",
+      "opts": [
+        "\"Yes, yes. How much?\""
+      ]
+    },
+    "ttContactBribeRep10mOffer": {
+      "en": "$HeOrShe sighs deeply, leaning back and, rubbing $hisOrHer face with $hisOrHer hands. Finally, $heOrShe gets back up to face the holo-feed.\n\n\"10,000,000 credits. Count those zeroes carefully, captain.\"",
+      "opts": [
+        "\"Make it happen. Transferring now.\"",
+        "\"That seems outrageously expensive.\"",
+        "Decline"
+      ],
+      "highlights": [
+        "10,000,000"
+      ]
+    },
+    "ttContactBribeRep10mOutrageous": {
+      "en": "\"Does it? Good!\" $heOrShe says spitefully.\n\n\"You've been an outrage! It's going to be very expensive! Deal with the consequences!\""
+    },
+    "ttContactBribeRep10mAccept": {
+      "en": "\"So,\" $heOrShe looks grim. \"We're really doing this.\" $HeOrShe looks away, up at nothing. \n\n\"You should have bought a planet to go live on for the rest of your life. It'd probably be cheaper. And I wouldn't have to pull some strings that I'd rather avoid.\"\n\n$HisOrHer gaze returns to the holo-feed. \"But here we are. Now I'm going to go spend a fortune to make people tolerate you. Don't screw it up.\"\n\nThe comm-link terminates.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttContactBribeRepNope": {
+      "en": "\"No,\" $heOrShe says abruptly. \"I've put myself out there for you... too much. The credits are good, but... I can't believe I'm saying this,\" $heOrShe closes $hisOrHer eyes.\n\n\"Credits are not enough,\" $heOrShe admits, then locks you with a fierce look.\n\n\"You've made a complete meltdown of... everything! Again and again! You're absolutely radioactive! I'm not doing it, I'm not sticking my neck out for you. No number of credits can change my mind. This discussion is over.\"\n\n$PersonName terminates the comm-link.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttContactBribeRepDecline": {
+      "en": "\"I'm simply presenting you with an option,\" $heOrShe says, all business. \"Let me know if you reconsider.\""
+    },
+    "defaultCallistoGreeting": {
+      "en": "She frowns and looks you over, assessing.\n\n\"Hello, this is Callisto Ibrahim of Ibrahim Interstellar Transport and Salvage.\""
+    },
+    "ibrahimGreetingGaveKantaHamatsu": {
+      "en": "The link waits, drops connection, then re-tries. The comms don't seem to be working correctly.\n\nOr Ibrahim has keyed your id to an auto-disconnect.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "defaultAndradaGreeting": {
+      "en": "After an interminable wait watching Sindrian Diktat propaganda montages, the comm-link connects you with a stiff-looking junior officer in the uniform of the Lion's Guard, Andrada's personal ideologically-disciplined military order.\n\n\"Victory to the Lion of Sindria!\" $heOrShe greets you with alarming enthusiasm. \"How shall you serve the Supreme Executor's vision?\" \n\nYou feel somewhat put on the spot by this demand."
+    },
+    "defaultAndradaOfficeReplies1": {
+      "opts": [
+        "\"I want to talk to Andrada.\""
+      ]
+    },
+    "defaultAndradaOfficeReplies2": {
+      "opts": [
+        "\"I wish to petition the glorious Supreme Executor Admiral Andrada.\""
+      ]
+    },
+    "defaultAndradaOfficeReplies3": {
+      "opts": [
+        "\"Aren't you supposed to ask how you can help me?\""
+      ]
+    },
+    "defaultAndradaOfficeReplies4": {
+      "opts": [
+        "\"I don't know. Tell me how I serve the glory of the Lion's vision.\""
+      ]
+    },
+    "defaultAndradaOfficeReplies5": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "DEVhyderMenuOption": {
+      "opts": [
+        ">> (dev) dev options for Hyder"
+      ]
+    },
+    "DEVhyderMenuOptionSel": {
+      "en": "Hyder's trust is: $trust",
+      "opts": [
+        "Increase trust",
+        "Lower trust",
+        "Back"
+      ]
+    },
+    "defaultCadenGreeting": {
+      "en": "Guard High Deputy Executor Caden appears; he barely looks at the comms.\n\n\"Independent fleet: maintain distance and you will not be fired upon. Hear and obey,\" he declares.\n\n\"Final victory to the Supreme Executor!\" Caden shouts with genuine enthusiasm."
+    },
+    "defaultCadenGreetHostile": {
+      "en": "Guard High Deputy Executor Caden appears, face red, eyes staring with blank hatred.\n\n\"You shall be extinguished by the might of the Lion's Guard!\" he shouts. \"Glory to the Sindrian Diktat, eternal victory to the Supreme Executor!\"\n\nThe comms snap off.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "defaultCadenGreetPostSDTU": {
+      "en": "The image of Guard High Deputy Executor Caden appears. He is not even looking at the comms-feed.\n\n\"Independent fleet: maintain distance and you will not be fired upon. Hear and obey,\" Caden declares, taking a breath.\n\n\"Final victory to the Supreme Executor!\" he shouts."
+    },
+    "defaultCadenGreetPostSDTUcom": {
+      "en": "Guard High Deputy Executor Caden appears before you. \n\n\"Glory to the Sindrian Diktat, captain!\" he booms enthusiastically. \"It stirs the heart to see another proud follower of the Supreme Executor's vision upholding the Great Cause.\" \n\nHe blinks, perhaps realizing that he doesn't actually have anything to say to you. \"Stay strong and stay vigilant just as Supreme Executor Andrada taught us. Glory to the Sindrian Diktat!\""
+    },
+    "defaultCadenGreetPostSDTUbacker": {
+      "en": "Guard High Deputy Executor Caden appears before you.\n\n\"Ah, Captain $playerName. Glory to the Sindrian Diktat!\" he booms enthusiastically. \"It stirs the heart to see a loyal follower of the Supreme Executor's vision, and,\" he leans in, \"One who will stand with me when the time comes, when strength and loyalty will be required to secure the future of the Persean Sector.\"\n\nHe leans back, satisfied. \"Stay strong and vigilant - as Supreme Executor Andrada taught us. Glory to the Sindrian Diktat!\""
+    },
+    "postSDTUMacarioGreeting": {
+      "en": "Dolos Macario, the Spider of Sindria, appears before you. He looks bored.\n\n\"Captain, o captain,\" he greets you, his tone bored. \"Not yet.\" He winks and hits the shut-off.\n\nThe crest of the Sindrian Diktat internal security ministry slowly turns. ",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PostSD7SMacarioStart": {
+      "en": "The comms request idles, repeating. \n\nFinally, some young flunky in a perfectly pressed black uniform appears.\n\n\"Glory to Andrada, the Lion of Sindria. This is the Ministry of Internal Security, office of the Chief High Inspector-General.\"\n\nThe officer eyes you suspiciously.\n\n\"If you have subversion to report, please terminate this link and connect to the Patriotic Citizen-Security Reports section.\""
+    },
+    "devVolturnOpenOption": {
+      "opts": [
+        ">> (dev) Volturn test options"
+      ]
+    },
+    "devVolturnOptA": {
+      "opts": [
+        "unhide Moyra Standfast in comm directory and set as met"
+      ]
+    },
+    "devVolturnOptB": {
+      "opts": [
+        "start conversation with Moyra Standfast"
+      ]
+    },
+    "devVolturnOptC": {
+      "opts": [
+        "Set Volturn shrine as visited"
+      ]
+    },
+    "devVolturnOptD": {
+      "opts": [
+        "force dialog for visiting Volturn Shrine"
+      ]
+    },
+    "devVolturnOptShrineA": {
+      "opts": [
+        "toggle market.didShrineIntro"
+      ]
+    },
+    "devVolturnOptShrineB": {
+      "opts": [
+        "toggle market.didShrineIntroPostSDR"
+      ]
+    },
+    "devVolturnOptShrineAcheck": {
+      "en": "market.didShrineIntro is TRUE"
+    },
+    "devVolturnOptShrineBcheck": {
+      "en": "market.didShrineIntroPostSDR is TRUE"
+    },
+    "devVolturnOptShrineAcheck2": {
+      "en": "market.didShrineIntro is FALSE"
+    },
+    "devVolturnOptShrineBcheck2": {
+      "en": "market.didShrineIntroPostSDR is FALSE"
+    },
+    "devVolturnOptBack": {
+      "opts": [
+        "back"
+      ]
+    },
+    "devVolturnUnhideStandfast": {
+      "en": "Done. Also set metStandfast to true."
+    },
+    "devVolturnStartStandfastConv": {
+      "en": "Starting conversation with Standfast..."
+    },
+    "DEVvolturnSetShrineVisited": {
+      "en": "Done."
+    },
+    "DEVvolturnForceVisitShrine": {
+      "en": "Done."
+    },
+    "DevVolturnOptShrineAselOn": {
+      "en": "Done."
+    },
+    "DevVolturnOptShrineBselOn": {
+      "en": "Done."
+    },
+    "DevVolturnOptShrineAselOff": {
+      "en": "Done."
+    },
+    "DevVolturnOptShrineBselOff": {
+      "en": "Done."
+    },
+    "devSDTUhyderOptions": {
+      "opts": [
+        "Hyder test options"
+      ]
+    },
+    "devSDTUchooseWeapon": {
+      "opts": [
+        "CHOOSE YOUR WEAPON"
+      ]
+    },
+    "devSDTUmacarioGaveExecutor": {
+      "en": "Done. You're not actually getting an Executor though, ha-ha."
+    },
+    "devSDTUhyderOptsA": {
+      "opts": [
+        "set met Hyder",
+        "Set player got Hyder's trust",
+        "set sdtu_toldCadenMacarioBacksHyder",
+        "set sdtu_toldCadenHyderBacksHyder",
+        "set sdtu_toldMacarioHyderBacksHyder",
+        "set sdtu_toldMacarioHyderWantsToDefect",
+        "set Hyder believes about ANDRADA files",
+        "back to SDTU dev options",
+        "set contacted Hyder about ANDRADA files"
+      ]
+    },
+    "devSDSEhyderContactedFiles": {
+      "en": "set player.sdse_contactedAboutAndradaFiles to true"
+    },
+    "devSDSEhyderBelievesAboutFiles": {
+      "en": "set $believesAboutSD7S to true on Hyder"
+    },
+    "devSDTUtoldCadenMacarioBacksHyder": {
+      "en": "Done. This will make Caden jealous and sandbag Hector's cause."
+    },
+    "devSDTUtoldCadenHyderBacksHyder": {
+      "en": "Done. This MAY turn Macario against Hyder, provided you didn't give him contradictory lies"
+    },
+    "devSDTUtoldMacarioHyderBacksHyder": {
+      "en": "Done. This MAY turn Macario against Hyder, provided you didn't give him contradictory lies"
+    },
+    "devSDTUtoldMacarioHyderWantsToDefect": {
+      "en": "Done. This MAY turn Macario against Hyder, provided you didn't give him contradictory lies"
+    },
+    "devSDTUsetHyderTrust": {
+      "en": "Done. Hyder now trusts the player. (both flag set and internal trust int)"
+    },
+    "devSDTUsetMetHyderEver": {
+      "en": "Done."
+    },
+    "devAnhStartOption": {
+      "opts": [
+        "DEV start \"Passage to Volturn\" / ANH"
+      ]
+    }
+  }
+}

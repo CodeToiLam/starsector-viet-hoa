@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "diktat_hooks_005",
+    "count": 70
+  },
+  "items": {
+    "sdtuRamRespRemember": {
+      "en": "\"I knew who you were before entering that bar, yes,\" Ram says with a self-satisfied smirk. \n\n\"I am not merely a uniform. I follow orders, yes, but I have been watching the way of things for a long time. I have been speaking with like-minded officers loyal to the Andradan Movement, who know the blood and sweat of our struggle.\"\n\nRam leans in, an odd gleam to his eyes now apparent. \"It is obvious that the Sindrian Diktat has fallen to rot. Do you imagine Andrada is truly in command? With the ministries fallen to self-serving infighting? He would never allow it. Things have changed since the old days. He would sooner die than let his vision come to this... this degeneracy! Something must be done!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamRespThugsBeat": {
+      "en": "\"You survived,\" Ram says, with the barest hint of ruthless delight. \"You are a survivor, yes? Stronger now for overcoming. In the words of the Supreme Executor, 'Pain's gift is clarity.'\"\n\n\"You see, I was merely acting my part in the grand tower of authority necessary to maintain order. If it were not me in the uniform that day, it would have been another.\" Ram leans in, an odd gleam to his eyes now apparent. \"Don't you see? It is bigger than me or you. Hold your animal instinct in check, and listen.\"\n\n\"The Sindrian Diktat is drifting, leaderless. Do you imagine Andrada is really in command? With the ministries fallen to infighting and self-serving corruption? He would never allow it. He would sooner die than let his vision come to this! Something must be done!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamRespHateSD": {
+      "en": "\"Precisely,\" Ram leans in, an odd gleam to his eyes now apparent.\n\n\"It has become a hateful thing, hasn't it? It is nothing like the early days, when strong men pure of spirit knew what needed to be done. The course of state has strayed! It is obvious that Supreme Executor Andrada is no longer at the helm, that he no longer truly leads us. It is tragic, isn't it? A great man reduced to this by declining health and bad advisors. It is obvious but unsaid that the ministries have fallen to in-fighting and self-serving corruption.\"\n\n\"The great tower of authority, that great man which once gave order to the world... it is all crumbling. Something must be done!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamAndThen1": {
+      "en": "He takes a deep breath with closed eyes, then looks on you with renewed vigor. \"And you. You are an outsider, you are the perfect wedge for my plan to alter the course of history.\"\n\nHe holds a hand up to stop your reply.\n\n\"No, not yet. We must speak in the flesh,\" he taps something, and your comm-link receives coordinates - an address on Volturn. \"There is a safehouse under my personal authority. OpSec will be assured.\"\n\n$Rank Ram gives a quick nod and signs off.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamWrapA": {
+      "en": "He wants to set up some kind of secret meeting. It could not be a more perfect opportunity for revenge. \n\nYour mind races with possibilities- a hidden weapon to cover the kinetic element, a secret holorec rig to record whatever treason or blackmail or scheme he has planned. It would not be so difficult to have a small squad of your most elite marines ready to move at an invisible signal."
+    },
+    "sdtuRamWrapB": {
+      "en": "He wants to set up some kind of secret meeting. It is unclear whether his actions are legal within the Diktat, and unclear what power-play between competing ministries this might represent.\n\nYou would do well to have a hidden weapon, and a holorec rig to record whatever treason, blackmail, or other scheme Ram might be planning. It would not even be difficult to have a squad of elite marines ready to move at an invisible signal."
+    },
+    "sdtuRamStartMission": {
+      "en": "You consider your options for this encounter."
+    },
+    "sdtuVolturnMeetRamOption": {
+      "opts": [
+        "Prepare a shuttle to Yannick Ram's safehouse"
+      ]
+    },
+    "sdtuRamPrepareHub": {
+      "en": "You inspect the shuttle that will take you to the surface of Volturn. Your tech officer, armorer, personal guards, and pilot attend."
+    },
+    "sdtuRamPrepDone": {
+      "opts": [
+        "Board the shuttle and fly to Ram's Safehouse"
+      ]
+    },
+    "sdtuRamPrepWeapon": {
+      "opts": [
+        "Prepare a concealable weapon"
+      ]
+    },
+    "sdtuRamPrepWire": {
+      "opts": [
+        "Equip a secret holorecorder rig"
+      ]
+    },
+    "sdtuRamPrepMarines": {
+      "opts": [
+        "Bring a squad of marines as backup"
+      ]
+    },
+    "sdtuRamPrepAbort": {
+      "opts": [
+        "On second thought, cancel the flight for now"
+      ]
+    },
+    "sdtuRamPrepWeaponSel": {
+      "en": "Your armorer has a set of immaculate metal cases brought to the hangar for your inspection. Each is opened in turn, displaying an impressive variety of hand weapons. Matte black predominates; there are tiny plastic bombs, a spectrum of pistols, ceramic knives with powered or unpowered blades, a series of chemical sprays in hidden capsules, and even a false fingertip containing a monomolecular cutting filament.\n\nWhat would Ram never expect?"
+    },
+    "sdtuRamPrepWeaponGren1": {
+      "opts": [
+        "A clutch of small plastic grenades"
+      ]
+    },
+    "sdtuRamPrepWeaponPistol1": {
+      "opts": [
+        "A matte-black polycarbonate pistol"
+      ]
+    },
+    "sdtuRamPrepWeaponKnife1": {
+      "opts": [
+        "A vicious ceramic vibroknife"
+      ]
+    },
+    "sdtuRamPrepWeaponSpray1": {
+      "opts": [
+        "A tiny capsule of spray-poison"
+      ]
+    },
+    "sdtuRamPrepWeaponWire1": {
+      "opts": [
+        "The monomolecular wire"
+      ]
+    },
+    "sdtuRamPrepWeaponNone1": {
+      "opts": [
+        "No weapon; you don't need one"
+      ]
+    },
+    "sdtuRamPrepWeaponSword1a": {
+      "opts": [
+        "The sword of an officer, like you used on Eventide"
+      ]
+    },
+    "sdtuRamPrepWeaponSword1b": {
+      "opts": [
+        "The sword of an officer, like you used on Eventide"
+      ]
+    },
+    "sdtuRamPrepWeaponGren2": {
+      "en": "Your armorer walks you through the process of activating as well as deactivating the grenades, and familiarizes you with their timing and throw-weight. You conceal a half-dozen of them about your uniform.\n\nThe infernal little things pack a devilish punch."
+    },
+    "sdtuRamPrepWeaponPistol2": {
+      "en": "Your armorer ensures the pistol is unloaded, then hands it and two cellmags to you. It's a little shadow of a thing, and darker still, the armorer explains, on most personal scanners.\n\nYou load the pistol, ensure its status is green and safety is locked, then conceal it on your person. It weighs barely anything, but can punch a fist-sized hole through flesh without breaching standard bulkheads."
+    },
+    "sdtuRamPrepWeaponKnife2": {
+      "en": "Your armorer demonstrates activating the knife; the blade blurs slightly and you hear the keening of a small insect at the edge of your hearing. This knife, when active, could slice a new opening into your shuttle.\n\nYour armorer deactivates it, then expertly flips the knife around to offer you the handle. You conceal it on your person. "
+    },
+    "sdtuRamPrepWeaponSpray2": {
+      "en": "Your armorer affixes the sprays inside your uniform cuffs - they would pass for subtle fabric-stiffening clips - and, with safeties on, demonstrates the motion required to activate the spray.\n\nWith a mere flick of the hand and a demon's exhalation you could ensure the rapid loss of consciousness or death of a small cluster of adult humans within a range of a few meters. The poisons would then react with self-contained nanotech pseudo-proteins to dissolve into a wisp of molecules which could be plausibly found on any imperfectly maintained spacefaring vessel."
+    },
+    "sdtuRamPrepWeaponWire2": {
+      "en": "\"Ah,\" your armorer can't help but smile, \"A classic.\"\n\nThey affix the false-fingertip to your hand, allowing it a moment to match the color and texture of your finger, then demonstrate how to unspool the weighted tip into a deadly filament which you can use like an molecule-width cutting garrote, or swing in a severing arc."
+    },
+    "sdtuRamPrepWeaponNone2": {
+      "en": "Your ops chief lifts an eyebrow but manages to hide their smile. Your armorer merely nods compliance, then begins securing the miniature arsenal."
+    },
+    "sdtuRamPrepWeaponSword2": {
+      "en": "Your armorer lifts an eyebrow then gives a quiet order via hand-comms. Within the minute, a crewmember brings your sword, handing it off to your armorer who then offers the flat to you using two hands, as is correct.\n\nYou secure the scabbard to your belt in the style of the conservative elements of the Hegemony officer corps. The weight of hand-forged steel is reassuring."
+    },
+    "sdtuRamPrepWireSel": {
+      "en": "Your technology officer proudly offers you a small case.\n\nThe holorec unit is a whisper of transmitter wire visible only when it catches the light, fine as a hair, and a couple small dermal patches to be placed around your face and head. Even without the passive-camo system active, it is difficult to see the individual components of the rec unit without knowing what to look for."
+    },
+    "sdtuRamPrepMarinesSel": {
+      "en": "You order a half-dozen of your most experienced marines to don stealth-op gear.\n\nTheir outer suits shimmer and rustle, and six sleek black marines in light armor transform before you into a group of civilian technicians wearing vague impressions of vac-safety gear and overalls.\n\nYou have to but whisper the code-phrase and they will perform a rapid assault - through airlock and bulkhead if necessary - to secure your position."
+    },
+    "sdtuRamSafehouse0": {
+      "en": "With a flash of the Sindrian Diktat's crest, the shuttle receives navigation instructions from orbital traffic control. The whorls of storms and rivers of clouds hang before you, over the shining Volturnian sea. Closer, you begin to make out the lights of floating habitats, sprawling farm envelopes, and transient mining platforms.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse1": {
+      "en": "The shuttle hits atmo with a barely perceptible change in the craft's harmonics.\n\nAs the surface grows closer, the glittering lights and reflections of artificial structures resolve into a sprinkling of garbage; plumes of smoke from processing plants, oil-slicks from extraction platforms, a spew of jetsam trailing from the overcrowded habs.\n\nThe current regime has allowed the industrial conglomerates to self-regulate provided they are politically reliable.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse2": {
+      "en": "Ram's safehouse is in a logistics and warehousing complex attached to the spur of one such industrial cluster.\n\nThe air is thick with the sweet stench of petrochem.",
+      "opts": [
+        "Step inside the safehouse"
+      ]
+    },
+    "sdtuRamSafehouse2wire": {
+      "en": "Your disguised marine squad fans out, passing plausibly for workers on a shift-break snacking on nutrition bars and igniting narcosticks."
+    },
+    "sdtuRamSafehouse2marines": {
+      "en": "A quick glance at your datapad shows your perspective in perfect miniature; the holorec unit is working perfectly. "
+    },
+    "sdtuRamSafehouse3": {
+      "en": "A plainclothes INTSEC goon - obvious from their demeanor - opens the door, looks you over disapprovingly, and relieves you of your holstered sidearm before leading you down metal stairs to a dark inner room below the street level.\n\nYannick Ram sits at a cheap conference table, dismissing the goon with a wave. The door thuds shut behind you, its weight suggesting armor or shielding.\n\n\"Captain, captain. I am so pleased that you have joined me. We have much to discuss, much to do,\" Ram stands with a chilly smile.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse4": {
+      "en": "\"Simply put, the plan - and my fellow patriots are in agreement - is to test and provoke the leaders of the Sindrian Diktat's three arms of power. They will either prove their loyalty to the vision of the Supreme Executor, Lion of Sindria, Philip Andrada, or they will show themselves to be corrupt cowards and traitors who must be executed to ensure the purity of the Great Cause.\"\n\n\"First, the navy. While the Grand Star Marshal is nominally in charge, he lies half-conscious in a clinic on Sindria. The Supreme Executor should have replaced him a cycle ago, but,\" Ram pauses significantly, \"has not.\"\n\n\"In his place, Deputy Star Marshal Oxana Hyder commands the Askonia System Defense Armada. She is... unimaginative, and I suspect she regrets leaving the Hegemony behind during the Battle of Salus.\"",
+      "highlights": [
+        "Oxana Hyder"
+      ]
+    },
+    "sdtuRamSafehouseReaction0": {
+      "opts": [
+        "Play it cool for now; let him talk more"
+      ]
+    },
+    "sdtuRamSafehouseReaction0b": {
+      "opts": [
+        "Let him keep talking for a moment"
+      ]
+    },
+    "sdtuRamSafehouseReaction1": {
+      "opts": [
+        "Enough of this; prepare your weapon"
+      ]
+    },
+    "sdtuRamSafehouseReaction2": {
+      "opts": [
+        "Let him talk; make sure the holorec is getting everything"
+      ]
+    },
+    "sdtuRamSafehouseReaction3": {
+      "opts": [
+        "Prepare your weapon while he's distracted with himself"
+      ]
+    },
+    "sdtuRamMakeshift0": {
+      "opts": [
+        "See if you can find a makeshift weapon while he's distracted"
+      ]
+    },
+    "sdtuRamMakeshift1": {
+      "opts": [
+        "See if you can find a makeshift weapon while he's distracted"
+      ]
+    },
+    "sdtuRamSafehouseReaction4": {
+      "opts": [
+        "Call in the marine squad"
+      ]
+    },
+    "sdtuRamSafehouseReactionB": {
+      "en": "Your eyes dart around, looking for something useful. The table itself is light metal and plastic, as are the folding chairs. Their mass is insufficient for a bludgeon.\n\nThe lighting is provided by a few rapidly degrading peel-off glowstrips; useless. In the shadows of the room your eyes catch on some liquid storage barrels - water? - and  a few hand-cargo containers. Padded, with rounded corners for zero-G safety.\n\nRam has a sidearm on his belt. It would take him but a moment to draw it. Or if he came closer to you..."
+    },
+    "sdtuRamSafehouseReactionC": {
+      "en": "With Ram distracted by pacing and ranting, you take a peek at your datapad. The holorec rig reads all-green, but the signal seems to be rapidly degrading. There must be some kind of interference- an automated counter-signal unit in the safehouse? \n\nWill Ram be alerted if you keep transmitting?",
+      "opts": [
+        "Keep transmitting; more blackmail material means more leverage",
+        "Turn off transmission; record to hard memory to not set off an alert"
+      ]
+    },
+    "sdtuRamSafehouseReactionD": {
+      "en": "With a light touch you feel the comforting mass of your weapon of choice. Ram sees nothing, distracted by his own monologue."
+    },
+    "sdtuRamSafehouseReactionD1": {
+      "en": "You slip one of the grenades into your hand and hold it in place with your thumb."
+    },
+    "sdtuRamSafehouseReactionD2": {
+      "en": "You slip the tiny pistol out of its hiding place by pretending to stretch your shoulders. You have it in your lap now, covered by your crossed hand."
+    },
+    "sdtuRamSafehouseReactionD3": {
+      "en": "You slip the vibroknife out of its hiding place by pretending to stretch. Now it is hidden in the cuff of your uniform, read to draw and activate."
+    },
+    "sdtuRamSafehouseReactionD4": {
+      "en": "You pull the cuffs of your uniform straighter, ensuring the deadly spray will hit your intended target, and flex your wrist in anticipation of deployment."
+    },
+    "sdtuRamSafehouseReactionD5": {
+      "en": "You rub your hands together, twisting the false fingertip just so. It is ready to deploy the deadly monomolecular wire with a flick of your hand."
+    },
+    "sdtuRamSafehouseReactionD6": {
+      "en": "You brush the leg of your uniform as if clearing it of imagined dust, loosing the protective clasp that keeps the sword from drifting out of its scabbard. You tense your muscles, ready to draw steel in a single motion."
+    },
+    "sdtuRamSafehouseReactionDto5": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouseReactionDto6": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouseReactionE": {
+      "en": "You whisper the codeword under your breath as Ram rants.\n\nNothing. You tap your earpiece, making as if you are scratching your ear, and it gives the tiny buzz denoting signal disconnection.\n\nThere must be some kind of active interference. This secure comms rig is outrageously overrated for even moderately fortified military defenses. Ram must be running a highly sophisticated automated counter-signal unit. Would it alert him to your attempt at comms?\n\nHis disposition, though agitated, seems unchanged.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse5": {
+      "en": "\"Next, Guard High Deputy Executor Horacio Caden. By the decree of Diktat, he holds the second-in-command rank to the Supreme Executor, and leads the Lion's Guard which is sworn to protect the person of Philip Andrada and the integrity of his political and spiritual vision.\"\n\nRam clenches his jaw; anger now showing through. \"Caden has clearly failed. He is a dogmatic simpleton, repeating the words of the Lion without feeling them, knowing them! They do not BURN in his heart as they do in ours!\" \n\nCaptain Ram is almost shouting toward the ceiling. Perhaps addressing Caden and the other misguided followers of the Sindrian Diktat.",
+      "highlights": [
+        "Horacio Caden"
+      ]
+    },
+    "sdtuRamSafehouse6": {
+      "en": "There's a muffled thump.\n\nRam's goon dropping something? But the weight of the door suggests it would take a great deal more force to make a sound which could be heard in this room.\n\n\"... Which brings me to Chief High Inspector-General Dolos Macario,\" Ram continues, almost spitting, \"Head of the internal security services of which I am of course a part. Never was there a more...\" \n\nRam pauses in his tirade, lifting a hand to his ear. He turns to you with a confused look. ",
+      "opts": [
+        "Continue"
+      ],
+      "highlights": [
+        "Dolos Macario"
+      ]
+    },
+    "sdtuRamSafehouse7": {
+      "en": "The door flies open in a flash, the thud of a shockwave buffets you back a half-step, ears ringing.\n\nBlurred shadows burst in, targeting lasers flickering, firearms covering you and Ram. Through the settling cloud of dust steps a man in a long black coat over a perfect black uniform.\n\nRam gapes, hands raised; now, mercifully, at a loss for words.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse8": {
+      "en": "The pistol in the man's hand barks once.\n\nYannick Ram falls to the ground, dead.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse9": {
+      "en": "\"Captain $playerName,\" says Dolos Macario, head of the Sindrian Diktat internal security ministry, in-person.\n\nThe Spider of Sindria, they call him, who lurks in the Lion's shadow and strings up his enemies, extracts their secrets, and makes them suffer before they are 'disappeared'.\n\nMacario's weapon is aimed at you, now. \n\n\"What an awkward first meeting.\" He glances down, then looks back up, smiling like a corpse. \"My humblest apologies.\""
+    },
+    "sdtuRamMacarioResponseA": {
+      "opts": [
+        "\"He earned this.\"",
+        "\"He was mine to kill. For justice.\"",
+        "\"He was mine to kill. For revenge.\"",
+        "Continue"
+      ]
+    },
+    "sdtuRamMacarioResponseB": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamSafehouse9checkRevA1": {
+      "en": "Macario looks at you reasonably, \"In that we are agreed.\""
+    },
+    "sdtuRamSafehouse9checkRevA2": {
+      "en": "\"Justice?\" Macario raises his eyebrows, \"How interesting.\""
+    },
+    "sdtuRamSafehouse9checkRevA3": {
+      "en": "\"Then it seems that I owe you a death,\" Macario says, nodding reasonably. \"That I can provide.\""
+    },
+    "sdtuRamSafehouse10wepCheckA": {
+      "en": "\"But first,\" he dips his pistol once toward the floor. \"Would you be so good?\"\n\nAs you hesitate, he says \"The grenades. All of them. Six, I believe.\""
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_022",
+    "count": 23
+  },
+  "items": {
+    "gaMeetHegLieutenantOnCoatlSel": {
+      "en": "You start to introduce yourself, but before you get two words out Lieutenant Tseen Ke interrupts, \"Captain $playerName! Of course, how could I forget? What an operation,\" he rolls his eyes in mock-exasperation - dealing with academicians, right?\n\nHe buys you that pint - and a couple more - as he relives those memories. \"We got 'im, you know,\" he says, \"Kallichore. That's his name. Was the boss of the academy who approved that mad science experiment, almost doomed everyone in the system, can you believe that?\"",
+      "vi_old": "Ban dinh tu gioi thieu, nhung chua kip noi hai chu thi Trung uy Tseen Ke da ngat loi: \"Thuyen truong $playerName! Tat nhien roi, sao toi quen duoc chu? Dung la mot chien dich nho doi,\" anh ta dao mat nua dua nua that - lam viec voi dam hoc gia ma.\n\nAnh ta moi ban ly bia da hua - roi them vai ly nua - trong luc ke lai nhung ky uc do. \"Bon toi tom duoc lao ta roi, anh biet khong,\" anh noi. \"Kallichore. Ten han la the. Chinh la sep hoc vien da duyet cai thi nghiem dien ro suyt giet ca he sao do, tin noi khong?\"",
+      "opts_en": [
+        "Just smile and nod",
+        "\"You're right. Totally irresponsible.\"",
+        "\"Maybe the risk was worth it.\""
+      ],
+      "opts_vi_old": [
+        "Chi mim cuoi va gat dau",
+        "\"Anh noi dung. Hoan toan vo trach nhiem.\"",
+        "\"Biet dau rui ro do lai dang gia.\""
+      ]
+    },
+    "gaMeetHegLieutenantOnCoatlSelB": {
+      "en": "You start to introduce yourself, but before you can get out two words the lieutenant interrupts, \"Captain $playerName! Of course, how could I forget? What an operation,\" he rolls his eyes in mock-exasperation.\n\n\"I'm Caliban Tseen Ke. I was on the Galatia Academy station arresting the irresponsible parties,\" he lets out a laugh, \"while you cleaned up the mess those eggheads made of the jump-points.\"\n\nHe buys you a pint - and a couple more - as he relieves those memories. \"We got 'im, you know,\" he says, \"Kallichore. That's his name. Was the boss of the academy who approved that mad science experiment. Almost doomed everyone in the system, can you believe that?\"",
+      "vi_old": "Ban dinh tu gioi thieu, nhung chua kip noi hai chu thi vien trung uy da ngat loi: \"Thuyen truong $playerName! Tat nhien roi, sao toi quen duoc chu? Dung la mot chien dich nho doi,\" anh ta dao mat nua dua nua that.\n\n\"Toi la Caliban Tseen Ke. Chinh toi o tren tram Galatia Academy bat giu dam vo trach nhiem do,\" anh ta bat cuoi, \"trong luc anh don dep bai rac may tay dau to do gay ra o cac diem nhay.\"\n\nAnh ta moi ban ly bia da hua - roi them vai ly nua - khi on lai chuyen cu. \"Bon toi tom duoc lao ta roi, anh biet khong,\" anh noi. \"Kallichore. Ten han la the. Chinh la sep hoc vien da duyet cai thi nghiem dien ro suyt giet ca he sao do, tin noi khong?\"",
+      "opts_en": [
+        "Just smile and nod",
+        "\"You're right. Totally irresponsible.\"",
+        "\"Maybe the risk was worth it.\""
+      ],
+      "opts_vi_old": [
+        "Chi mim cuoi va gat dau",
+        "\"Anh noi dung. Hoan toan vo trach nhiem.\"",
+        "\"Biet dau rui ro do lai dang gia.\""
+      ]
+    },
+    "gaMeetHegLtCoatl4": {
+      "en": "The lieutenant is silent for a moment, looking at you.\n\nThen he bursts out laughing, and slaps your back. \"Hey I like you, $playerName. If you ever find yourself back around Coatl, look me up. The navy contracts out some odd jobs; you never know what might come up.\"\n\nHe suppresses a belch and stands, \"Duty calls,\" then stumbles toward the lavatories.",
+      "vi_old": "Vien trung uy im lang mot lat, cham chu nhin ban.\n\nRoi anh ta bat cuoi sang sac, vo manh vao lung ban. \"Nay, toi quy $playerName day. Neu co dip quay lai quanh Coatl, nho ghe tim toi nhe. Hai quan thinh thoang thue ngoai vai phi vu la lam; biet dau lai co viec hay ho.\"\n\nAnh ta nen mot tieng o roi dung day, \"Nhiem vu goi roi,\" doan loang choang buoc ve phia nha ve sinh.",
+      "opts_en": [
+        "Take a look around the bar"
+      ],
+      "opts_vi_old": [
+        "Dao quanh quan bar"
+      ]
+    },
+    "genericBarEventBackToBar": {
+      "opts_en": [
+        "Take a look around the bar"
+      ],
+      "opts_vi_old": [
+        "Dao quanh quan bar"
+      ]
+    },
+    "gaDefaultDescription": {
+      "en": "The stark white hull of Galatia Academy Station crawls past in a slow, magisterial rotation; the ivory torus looms before you.\n\nYour request to the docking queue is approved. Your comms officer helpfully mutes the chirpy, automated vid-feed presenting a bowdlerized history of the Galatia Academy and its role in providing education and research to the Persean Sector while remaining above political influence.\n\nThe landing promenade is filled with modest civilian transports, a few high-end personal craft, and, at the far end, a row of freighters offloading supplies. A junior academy agent greets you in a landing lounge with promotional paraphernalia in hand.",
+      "vi_old": "Lop vo trang toat cua Galatia Academy Station troi qua trong vong quay cham rai, uy nghi; khoi xuyen mau nga hien ra sung sung truoc mat ban.\n\nYeu cau vao hang cho cap ben duoc chap thuan. Si quan lien lac nhanh nhen tat tieng kenh video tu dong reo rat dang trinh chieu mot ban lich su da duoc got giua cua Galatia Academy va vai tro cung cap giao duc, nghien cuu cho Persean Sector ma van dung ngoai anh huong chinh tri.\n\nDai sanh cap ben dong duc nhung chiec tau van tai dan su gian di, vai tau ca nhan cao cap, va o dau ben kia la mot hang tau cho hang dang bo do tiep te. Mot nhan vien cap thap cua hoc vien don ban tai phong cho voi xap an pham quang ba tren tay."
+    },
+    "gaScholarshipPitch": {
+      "en": "\"Greetings, captain. Perhaps you are an alumni? Have you considered donating to a scholarship trust with the Academy?\"",
+      "vi_old": "\"Kinh chao thuyen truong. Co le ngai la cuu sinh vien? Ngai da can nhac quyen gop cho quy hoc bong cua Hoc vien chua?\""
+    },
+    "gaScholarshipPitchRepeat": {
+      "en": "The agent smiles brightly. \"Have you given some thought to setting up that scholarship fund with the Academy?\"",
+      "vi_old": "Nhan vien no nu cuoi rang ro. \"Ngai da nghi den chuyen lap quy hoc bong do cung Hoc vien chua?\""
+    },
+    "gaAddOptionMeetProvost": {
+      "opts_en": [
+        "Request a meeting with the provost"
+      ],
+      "opts_vi_old": [
+        "Yeu cau gap Vien truong"
+      ]
+    },
+    "gaAddOptionInfodump": {
+      "opts_en": [
+        "Ask about the Galatia Academy"
+      ],
+      "opts_vi_old": [
+        "Hoi ve Galatia Academy"
+      ]
+    },
+    "gaAddOptionCommDir": {
+      "opts_en": [
+        "Open the comm directory"
+      ],
+      "opts_vi_old": [
+        "Mo danh ba lien lac"
+      ]
+    },
+    "gaAddOptionLeave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaOpenCommDirSel": {
+      "en": "You connect to the academy's comm directory and browse the public and otherwise known listings.",
+      "vi_old": "Ban ket noi voi danh ba lien lac cua hoc vien va luot xem cac muc cong khai cung nhung dia chi co san."
+    },
+    "gaInfoDump": {
+      "en": "The agent launches into a polished spiel, \"The Academy was founded pre-collapse, a humble institution of research and higher education on the grand frontier of the Domain. The dual foci were practical matters in fields from applied terraforming to engineering sciences and more theoretical pursuits, including study of local astrophysics and xenobiology. The Collapse of course, changed everything, and in the following cycles... \"\n\nYour eyes wander over the people coming and going. Groups of energetic youth display earnest association with various subcultures by modifying their standard Academy uniforms- knockoff hivescum holo tags, ironic Luddic weave, Hegemony officer coats done up in off-code colors and patterns, ill-fitted spacer rigging. A few proper academicians in pale coats study their datapads or walk swiftly in small groups to meetings and lectures.",
+      "vi_old": "Nhan vien bat dau mot bai gioi thieu tron tru, \"Hoc vien duoc thanh lap truoc Collapse, von la mot vien nghien cuu va giao duc dai hoc khiem ton noi bien cuong vi dai cua Domain. Hai trong tam la cac linh vuc thuc tien tu cai tao hanh tinh ung dung den khoa hoc ky thuat, cung cac nghien cuu ly thuyet bao gom vat ly thien van dia phuong va sinh hoc ngoai hanh tinh. Tat nhien Collapse da thay doi tat ca, va trong nhung chu ky tiep theo...\"\n\nAnh mat ban dao qua dong nguoi di lai. Nhung nhom thanh nien day nang luong say sua the hien chat rieng qua cach che bien bo dong phuc chuan cua Hoc vien - the holo gia kieu dan o chuot, vai det Luddic mang tinh cham biem, ao khoac si quan Hegemony nhuom sai mau va hoa tiet quy chuan, bo day dai tho vu tru rong thung thinh. Vai hoc gia dung muc trong ao choang mau nhat cam cui doc datapad hoac rao buoc nhanh theo nhom nho den cac buoi hop va giang duong."
+    },
+    "goToGA_barEvent": {
+      "en": "As you approach, he looks over and says \"Captain $playerName! Don't look so surprised, you've got a fascinating reputation to, shall we say, movers and shakers the Sector over.\" \n\nHe dismisses the other officers with a promise to join them in a moment, then catches your eye, \"Dilettantes. Compared to yourself, I mean. I trust you've heard of the academy's new provost?\"",
+      "vi_old": "Khi ban tien lai gan, ong ta ngoanh sang va noi \"Thuyen truong $playerName! Dung ngac nhien the chu, danh tieng cua anh hap dan lam day trong mat gioi, phai noi sao nhi, nhung nhan vat mau mat tren khap Sector.\"\n\nOng ta tien may vien si quan kia bang loi hua se quay lai ngay, roi nhin thang vao mat ban, \"Toan lu tay mo. Y toi la so voi anh. Toi tin la anh da nghe ve vien truong moi cua hoc vien roi chu?\"",
+      "opts_en": [
+        "\"The new what?\"",
+        "\"Oh, the Galatia Academy has a new chief executive?\""
+      ],
+      "opts_vi_old": [
+        "\"Cai gi moi co?\"",
+        "\"O, Galatia Academy co lanh dao moi a?\""
+      ]
+    },
+    "goToGA_barEvent1a": {
+      "en": "\"My apologies,\" he grins apologetically, \"We ivory-tower academics get so lost in our own world. Everything revolves around the next paper, the next conference.\"\n\nThe senior academician waves an arm to dismiss all of that.\n\n\"The new provost. After that embarrassing incident with Provost Kallichore, the Academy has come under new leadership - bold leadership. To the new provost, Anahita Baird!\" He raises his glass in a toast.\n\nYou discover that you're holding a glass of something as well.",
+      "vi_old": "\"Thu loi cho toi,\" ong ta cuoi guong, \"Dam hoc gia thap nga chung toi cu mai me trong the gioi rieng. Moi thu deu xoay quanh bai bao tiep theo, hoi nghi tiep theo.\"\n\nVi hoc gia cao nien phat tay nhu de gat bo tat ca nhung chuyen do.\n\n\"Vien truong moi day. Sau su co dang xau ho voi Vien truong Kallichore, Hoc vien da buoc sang mot ban lanh dao moi - tao bao hon. Nang ly chuc mung vien truong moi, Anahita Baird!\" Ong ta gio ly len.\n\nBan chot nhan ra tren tay minh cung dang cam mot ly ruou nao do.",
+      "opts_en": [
+        "Raise a glass",
+        "Set it down on the bar"
+      ],
+      "opts_vi_old": [
+        "Nang ly",
+        "Dat ly xuong quay bar"
+      ]
+    },
+    "goToGA_barEvent1b": {
+      "en": "\"Ah, I knew you were as intelligent as you look.\" He winks.\n\n\"Yes, the academy is renewing itself! After that embarrassing incident with Provost Kallichore, the Academy has come under new leadership- bold leadership. To the new provost, Anahita Baird!\" He raises his glass in a toast. You discover that you're holding a glass of something as well.",
+      "vi_old": "\"A, toi biet ngay anh thong minh nhu ve ngoai ma.\" Ong ta nhay mat.\n\n\"Phai, hoc vien dang tu lam moi minh! Sau su co dang xau ho voi Vien truong Kallichore, Hoc vien da buoc sang mot ban lanh dao moi - tao bao hon. Nang ly chuc mung vien truong moi, Anahita Baird!\" Ong ta gio ly len. Ban chot nhan ra tren tay minh cung dang cam mot ly ruou nao do.",
+      "opts_en": [
+        "Raise a glass",
+        "Set it down on the bar"
+      ],
+      "opts_vi_old": [
+        "Nang ly",
+        "Dat ly xuong quay bar"
+      ]
+    },
+    "goToGA_barEvent2a": {
+      "en": "You raise your glass, and the senior academician enthusiastically hits it with their own, then downs the drink.",
+      "vi_old": "Ban nang ly len, va vi hoc gia cao nien hao hung cuong nhiet cham ly minh vao ly ban, roi uong can."
+    },
+    "goToGA_barEvent2b": {
+      "en": "You set the glass down, giving the academician a skeptical look. He shrugs, and downs his own drink without your accompaniment.",
+      "vi_old": "Ban dat ly xuong, nhin vi hoc gia voi anh mat hoai nghi. Ong ta nhun vai, tu minh uong can ly ruou khong can ban cung ly."
+    },
+    "goToGA_barEvent3": {
+      "en": "\"To fresh blood, my enemies slaughtered and their lands conquered. Isn't that right? I mean this in purely metaphorical terms, of course, but I daresay the Hegemony purge has cleared out the old guard and opened up some opportunities. Which brings me to you.\"\n\nA hand lands on your shoulder, somewhat intrusively.\n\n\"The new provost asked me to find someone like you, and now I've found you. Come to the Galatia Academy- in the Galatia system of course, but you don't need me to tell you that, ha-ha. Meet with Provost Baird.\"",
+      "vi_old": "\"Vi nhung dong mau moi, ke thu cua toi bi tieu diet va dat dai cua chung bi chinh phuc. Dung khong nhi? Tat nhien toi chi noi theo nghia bong thoi, nhung toi dam chac cuoc thanh trung cua Hegemony da quet sach lop cu va mo ra vai co hoi. Dieu do dua toi den voi anh.\"\n\nMot ban tay dat len vai ban, hoi thieu y tu.\n\n\"Vien truong moi nho toi tim mot nguoi nhu anh, va gio toi da tim thay. Hay den Galatia Academy - trong he Galatia tat nhien roi, nhung anh dau can toi nhac chuyen do, ha-ha. Hay den gap Vien truong Baird.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "goToGA_barEvent4": {
+      "en": "His face turns serious for a moment, \"She has a vision for the future, captain. And in times as extraordinary as these, she might just realize it. Hear what she has to say. Keep an open mind.\"\n\nHis tone lightens again, and $heOrShe glances at the officers he was previously carousing with. \"Now if you would pardon me, I do believe that I owe a round for my new friends. I shall see you around the Galatia Academy soon, I'm sure.\"",
+      "vi_old": "Guong mat ong ta chot nghiem lai trong giay lat, \"Ba ay co tam nhin cho tuong lai, thuyen truong a. Va trong thoi buoi phi thuong nhu the nay, co khi ba ay lai hien thuc hoa duoc no. Hay nghe nhung gi ba ay noi. Cu giu tinh than coi mo.\"\n\nGiong ong ta lai tro nen nhe nhang, lien liec nhin dam si quan ong ta vua nhau nhet luc nay. \"Gio thi neu anh khong phien, toi nghi minh con no nhung nguoi ban moi mot chau. Chac chan toi se som gap lai anh o Galatia Academy.\"",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi_old": [
+        "Quay lai quan bar"
+      ]
+    },
+    "gaRequestMeeting": {
+      "en": "The academy agent makes a quiet request through their personal comms then gives you a patient look.\n\n\"The new provost is very, very busy. New administration after the, um, recent unpleasantness, you know? This could take some time. Days, weeks sometimes. You might want to leave your comms ID with me and come back in-\"\n\nThe comms unit chimes softly.\n\n\"Yes? ... Really? I mean, yes, we’ll come up immediately.\" The agent turns to you, \"Provost Baird will see you. Right now. Please follow me, captain.\"",
+      "vi_old": "Nhan vien hoc vien khe gui yeu cau qua thiet bi lien lac ca nhan roi nhin ban voi ve kien nhan.\n\n\"Vien truong moi rat, rat ban. Ban lanh dao moi sau, um, nhung chuyen kho chiu gan day ma, anh biet day? Co the mat kha lau. Vai ngay, doi khi vai tuan. Anh nen de lai ma lien lac cho toi roi quay lai sau-\"\n\nThiet bi lien lac ngan len khe khang.\n\n\"Vang? ... That a? Y toi la, vang, chung toi se len ngay.\" Nhan vien quay sang ban, \"Vien truong Baird se gap ngai. Ngay bay gio. Xin moi di theo toi, thuyen truong.\"",
+      "opts_en": [
+        "Follow the junior academy agent"
+      ],
+      "opts_vi_old": [
+        "Di theo nhan vien cap thap"
+      ]
+    },
+    "gaRequestMeeting1": {
+      "en": "You are led through a discreet secure-access door to a series of passages that bypass the public concourses. A travel-lift activates at the academy agent’s presence and you step inside at the agent's encouraging nod.\n\nThe lift pod is wrapped by diamond-matrix through which you can see the canyon-like sweep of plazas pass by, filled with crowds of students, academics, and technicians. Raising your gaze, you see that the pod is approaching a tiered substructure which seems to hang over the curve of the station interior. The pod slows and you shuffle to adjust to the local grav-effect field gradient.\n\nYou must be near the core of Galatia Station.",
+      "vi_old": "Ban duoc dan qua mot canh cua an ninh kin dao vao loat hanh lang tat qua cac dai sanh cong cong. Mot thang may di chuyen tu kich hoat khi nhan vien hoc vien toi gan, va ban buoc vao theo cai gat dau khich le cua nguoi do.\n\nKhoang thang may duoc boc lop ma tran kim cuong, nhin xuyen ra nhung quang truong sau hun hut nhu hem nui troi qua, dong nghit sinh vien, hoc gia va ky thuat vien. Nguoc len, ban thay khoang thang dang tien ve mot cum kien truc phan tang nhu treo lo lung tren vom cong ben trong tram. Khoang thang giam toc va ban khe dieu chinh buoc chan de thich nghi voi gradient truong trong luc cuc bo.\n\nChac han ban dang o gan loi cua Galatia Station.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaRequestMeeting2": {
+      "en": "A guard wearing a mirrored faceplate dismisses the junior agent and ushers you to an antechamber filled with small groups waiting to meet with the provost. They have perfect hair and perfect skin unmarred by the radiation and burns that mark a spacer. Those cybernetics you can spot are consciously stylish adornments rather than crude augments. Many have brought their young progeny with them. The stench of wealth and influence is palpable.\n\nHeads turn as you are led past all of them toward a set of large doors inlaid with wood from what looks like real trees. You feel their glares on you like point defense fire on heavy armor.",
+      "vi_old": "Mot linh gac deo mat na trang guong cho nhan vien cap thap lui ra va moi ban vao phong cho chat nich nhung nhom nho dang doi gap vien truong. Ho co mai toc hoan hao va lan da min mang khong he mang vet buc xa hay bong nhiet dac trung cua dan vu tru. Nhung bo phan dieu khien sinh hoc ma ban thoang thay deu la do trang suc thoi trang co chu dich chu khong phai cay ghep tho so. Nhieu nguoi con dat theo con cai nho tuoi. Mui cua cai va quyen the nong nac den muc gan nhu cham vao duoc.\n\nNhieu cai dau quay lai khi ban duoc dan thang qua tat ca ho, tien toi doi canh cua lon kham loai go trong nhu go cay that. Ban cam nhan anh mat gam ghe cua ho ghim vao minh nhu hoa luc PD ban vao lop giap nang.",
+      "opts_en": [
+        "Play it cool. Eyes forward.",
+        "Smile and wink at them. You're special and know it."
+      ],
+      "opts_vi_old": [
+        "Giu binh tinh. Nhin thang phia truoc.",
+        "Mim cuoi nhay mat voi ho. Minh dac biet va minh biet dieu do."
+      ]
+    }
+  }
+}

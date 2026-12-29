@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_100",
+    "count": 25
+  },
+  "items": {
+    "gaTJPlanetContact2": {
+      "en": "The EMP goes off like a flashbulb on your bridge holodisplay of the planet below. All stations set to high alert, you wait tense minutes for any sign of Baird's informant.\n\n\"There!\" shouts your tactical officer.\n\nThe bridge display zooms in to a small energy source that just made low orbit - a tiny cargo shuttle without even a closed cockpit. Visual scans can just make out a suited figure riding on its light chassis, weak thrusters pushing a course toward intercept.",
+      "vi_old": "Xung EMP loe len nhu den flash tren man hinh ba chieu hanh tinh ben duoi cua dai chi huy. Moi vi tri vao trang thai bao dong cao, ban cho doi nhung phut cang thang de tim dau hieu nguoi cua Baird.\n\n\"Kia roi!\" si quan tac chien het len.\n\nMan hinh dai chi huy phong to mot nguon nang luong nho vua vuot len quy dao thap - mot chiec tau cho hang mini tham chi khong co buong lai kin. Anh quet hinh anh chi du de thay mot bong nguoi mac do bao ho dang bam tren khung tau nhe, dong co day yeu ot co gang bam theo huong don dau.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaTJPlanetContact3": {
+      "en": "A space ops team ushers the freed academician into a debriefing chamber. \"Captain,\" $gaTJ_heOrShe says with panic in $gaTJ_hisOrHer eyes, \"There's no time. They got a signal out before the comms went down. I've got this,\" $gaTJ_heOrShe fumbles with a pouch on $gaTJ_hisOrHer vacuum rig, pulling out the datachip from earlier.\n\n\"It's a software patch. Roots and modifies hyperdrive field software. Then, on command, you can engage Transverse Jump. Jump from normal to hyperspace,\" a manic gleam comes into $gaTJ_researcherName's eyes, \"Anywhere.\"",
+      "vi_old": "Mot doi tac chien khong gian dua vi hoc gia vua duoc giai cuu vao phong lay loi khai. \"Thuyen truong,\" nguoi do noi voi anh mat hoang loan, \"Khong con thoi gian dau. Chung da kip phat tin hieu truoc khi lien lac bi cat. Toi co thu nay,\" vi hoc gia luc loi trong mot tui tren bo do chan khong, rut ra chiec datachip luc nay.\n\n\"Day la mot ban va phan mem. Chiem quyen goc va chinh sua phan mem truong hyperdrive. Sau do, chi can ra lenh la co the kich hoat Transverse Jump. Nhay thang tu khong gian thuong vao Hyperspace,\" mot tia sang dien dai loe len trong mat $gaTJ_researcherName, \"Tu bat cu dau.\"",
+      "highlights": [
+        "Transverse Jump"
+      ]
+    },
+    "gaTJPlanetContact4response1": {
+      "opts_en": [
+        "\"No need. I already know how to do that.\""
+      ],
+      "opts_vi_old": [
+        "\"Khong can dau. Toi da biet cach lam chuyen do.\""
+      ],
+      "highlights": [
+        "Transverse Jump"
+      ]
+    },
+    "gaTJPlanetContact4response2": {
+      "opts_en": [
+        "Take the datachip",
+        "\"That won't be necessary.\""
+      ],
+      "opts_vi_old": [
+        "Lay chiec datachip",
+        "\"Viec do khong can thiet.\""
+      ]
+    },
+    "gaTJPlanetContactHaveTJ": {
+      "en": "\"You... what?\" $gaTJ_researcherName looks at you, confused. \"I've heard rumors. Just spacers' stories, I thought. There's no way you could tune the hyperdrive field that accurately on manual control. And if you made one mistake...\" \n\n$gaTJ_HeOrShe shakes $gaTJ_hisOrHer head, forlorn in the conclusion that $gaTJ_heOrShe has been rescued by a captain whose primary reactor is missing some shielding.\n\nYou take the datachip from $gaTJ_researcherName's trembling hand. Provost Baird wants this thing, so she'll get it. You order the academician to be seen to quarters - and watched - as you return to the bridge to decide whether to Transverse Jump directly to hyperspace or deal with the incoming mercs the old-fashioned way.",
+      "vi_old": "\"Thuyen truong... cai gi co?\" $gaTJ_researcherName nhin ban, hoang mang. \"Toi tung nghe loi don. Tuong chi la chuyen tao lao cua dam phi hanh gia thoi. Khong doi nao nguoi ta tinh chinh truong hyperdrive chinh xac den muc do bang tay duoc. Chi can sai mot ly...\"\n\nVi hoc gia lac dau, tuyet vong voi ket luan rang minh vua duoc cuu boi mot thuyen truong co lo phan ung chinh thieu tam chan buc xa.\n\nBan cam lay chiec datachip tu ban tay run ray cua $gaTJ_researcherName. Vien truong Baird muon thu nay, vay ba ta se co no. Ban ra lenh dua vi hoc gia ve phong nghi - va canh gac chat - trong khi quay tro lai dai chi huy de quyet dinh xem nen dung Transverse Jump nhay thang vao Hyperspace hay giai quyet dam linh danh thue dang ap sat theo kieu truyen thong.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ],
+      "highlights": [
+        "Transverse Jump"
+      ]
+    },
+    "gaTJPlanetContactTakeChip": {
+      "en": "You take the datachip from the escapee's trembling hand.\n\n\"Yes, yes,\" $gaTJ_researcherName says, \"Use this and we can escape. Those mercs, captain, they're the expensive ones. No mere pirates, they're... \" $gaTJ_heOrShe shudders, \"They're cruel. And they have the best ships money can buy. You have to get us out of here.\"\n\nYou order the academician to be seen to quarters - and watched - as you return to the bridge.",
+      "vi_old": "Ban cam lay chiec datachip tu ban tay run ray cua ke dao tau.\n\n\"Phai roi, phai roi,\" $gaTJ_researcherName noi, \"Dung thu nay va chung ta co the thoat. Dam linh danh thue do, thuyen truong a, la hang dat tien. Khong phai lu hai tac tep riu dau, chung...\" nguoi do rung minh, \"Chung tan ac lam. Va chung co nhung con tau tot nhat ma tien mua duoc. Thuyen truong phai dua chung ta thoat khoi day.\"\n\nBan ra lenh dua vi hoc gia ve phong nghi - va canh gac chat - khi quay tro lai dai chi huy.",
+      "opts_en": [
+        "Investigate the datachip"
+      ],
+      "opts_vi_old": [
+        "Kiem tra chiec datachip"
+      ]
+    },
+    "gaTJPlanetContactTakeNN": {
+      "en": "A look of fear crosses the escapee's face, \"Captain! But you must. Please, just take it,\" $gaTJ_heOrShe moves forward, trying to push the datachip into your hands. And freezes as your bodyguards' sidearms appear.\n\n\"The merc fleets- they'll be coming for you now,\" $gaTJ_researcherName pleads. \"They won't negotiate, captain. You have to get us out of here,\" \n\nYou wave your bodyguards down and take the chip. Provost Baird wants this thing, so it must be worth something. You order the academician to be seen to quarters - and watched - as you return to the bridge.",
+      "vi_old": "Ve so hai loang qua khuon mat ke dao tau, \"Thuyen truong! Nhung ngai phai lay no. Lam on, cu cam di,\" nguoi do buoc toi, co nhet chiec datachip vao tay ban. Roi dung hinh khi ve si cua ban rut sung ngan ra.\n\n\"May ham doi linh danh thue - chung sap tim den thuyen truong day,\" $gaTJ_researcherName van nai. \"Chung khong dam phan dau, thuyen truong. Ngai phai dua chung ta thoat khoi day.\"\n\nBan ra hieu ve si ha sung va cam lay con chip. Vien truong Baird muon thu nay, han no phai co gia tri. Ban ra lenh dua vi hoc gia ve phong nghi - va canh gac chat - khi quay tro lai dai chi huy.",
+      "opts_en": [
+        "Investigate the datachip"
+      ],
+      "opts_vi_old": [
+        "Kiem tra chiec datachip"
+      ]
+    },
+    "gaTJinvestigateChip": {
+      "en": "As your $shipOrFleet prepares to de-orbit, you plug the datachip into a secure terminal to see what Provost Baird decided to risk your life for. It is encrypted, of course, and the routine ICE-breaker doesn't crack it. Rarely does, but one must be thorough.\n\nYou think for only a moment before inputting the secure comm frequency given to you by Sebestyen to contact this 'researcher'. The crypto unfolds, leaving you with a tiny code package that seems to want to interface with a standard Domain hyperdrive kernel. You call your navigation officer over to consult.",
+      "vi_old": "Khi $shipOrFleet cua ban chuan bi roi quy dao, ban cam chiec datachip vao mot thiet bi dau cuoi bao mat de xem thu gi khien Vien truong Baird dem mang song cua ban ra danh cuoc. Tat nhien no da duoc ma hoa, va bo ICE-breaker thong thuong khong be khoa duoc. Hiem khi duoc, nhung van phai lam dung quy trinh.\n\nBan chi nghi vai giay truoc khi nhap tan so lien lac bao mat ma Sebestyen giao de goi cho 'nha nghien cuu' kia. Lop ma hoa bung mo, de lo mot goi ma nho duong nhu muon giao tiep voi nhan hyperdrive chuan cua Domain. Ban goi si quan dan duong den tham van.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaTJinvestigateChip2": {
+      "en": "\"It appears to 'tune' the hyperdrive field,\" they explain. \"And if this does what it says it does, it would be able to create the effect of a sort of pseudo jump-point around the ship itself.\" The excitement in their voice is palpable, \"Theoretically an entire fleet could launch itself into hyperspace from ... anywhere!\" \n\nYou react without surprise to this development, thanking the officer for the input.\n\n\"Um, yes, $PlayerSirOrMadam,\" they say uncertainly. \"I'll return to my station and await your orders.\"\n\nYou upload a copy of the datachip's contents to your personal TriPad. Just in case.",
+      "vi_old": "\"Co ve no 'tinh chinh' truong hyperdrive,\" nguoi do giai thich. \"Va neu no lam dung nhu mo ta, no co the tao ra hieu ung kieu nhu mot jump-point gia ngay xung quanh con tau.\" Su phan khich trong giong noi khong sao giau noi, \"Ve mat ly thuyet, ca mot ham doi co the tu phong minh vao Hyperspace tu... bat cu dau!\"\n\nBan khong to ve ngac nhien truoc phat hien nay, chi cam on si quan vi nhan xet.\n\n\"A, vang, $PlayerSirOrMadam,\" nguoi do dap voi ve lung tung. \"Toi xin quay ve vi tri va cho lenh.\"\n\nBan tai mot ban sao noi dung chiec datachip vao TriPad ca nhan. De phong thoi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaTJMissionReturn": {
+      "en": "\"Captain! Thank you for returning- \" Sebestyen freezes, then lowers his voice, \"-for returning the ah, researcher. Provost Baird will be very pleased. She's restarting the hyperspace- um, well, I shouldn't ruin it. I'm sure there'll be a proper announcement when they're all ready.\"",
+      "vi_old": "\"Thuyen truong! Cam on vi da dua-\" Sebestyen dung hinh, roi ha giong, \"-vi da dua, a, nha nghien cuu ve. Vien truong Baird se rat hai long. Ba ay dang khoi dong lai du an Hyperspace- a, thoi, toi khong nen tiet lo truoc. Chac chan se co thong bao chinh thuc khi moi thu san sang.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaTJReturnFinish": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaIntro2surveyOpen": {
+      "en": "Your sensors officer frowns at a blinking indicator. \"Captain, there appears to be a faint signal coming from low orbit.\"\n\nThey pull a detailed scan of the transmission source to the primary bridge display, an orbital nav grid overlaid with icons and telemetry.\n\n\"The transmission is very weak. We only picked it up as the survey array ran through its calibration cycle. It looks like an automated instrument package deployed in low orbit. Power source is degraded. It's got to have been here for a while.\"",
+      "vi_old": "Si quan cam bien nhiu may nhin mot den bao nhap nhay. \"Thuyen truong, co ve co mot tin hieu yeu phat ra tu quy dao thap.\"\n\nHo dua ban quet chi tiet cua nguon phat len man hinh chinh dai chi huy, mot luoi dan duong quy dao phu day bieu tuong va thong so tu xa.\n\n\"Tin hieu rat yeu. Chung toi chi bat duoc khi mang khao sat chay chu ky hieu chuan. Trong nhu mot cum thiet bi tu dong duoc trien khai tren quy dao thap. Nguon nang luong da suy giam. Han no nam o day cung lau lam roi.\"",
+      "opts_en": [
+        "\"And the signal?\""
+      ],
+      "opts_vi_old": [
+        "\"Con noi dung tin hieu?\""
+      ]
+    },
+    "gaIntro2surveyOpenAgain": {
+      "opts_en": [
+        "Order the data core retrieved"
+      ],
+      "opts_vi_old": [
+        "Ra lenh thu hoi loi du lieu"
+      ]
+    },
+    "gaIntro2surveyOpenAgain2": {
+      "opts_en": [
+        "Order the data core retrieved"
+      ],
+      "opts_vi_old": [
+        "Ra lenh thu hoi loi du lieu"
+      ]
+    },
+    "gaIntro2start2": {
+      "en": "Your sensors officer activates the audio output: a garbled loop, wailing in and out of coherence. A recorded voice? \n\n\"The transmitter must be damaged. But with a little work,\" a hint of pride enters their voice, \"There.\"\n\n\"-ment of the Galatia Academy. If found, I implore you to return the data core to the academy for a reward of 18,000 credits authorized by Provost Tomas Kallichore. Message will repeat.\"",
+      "vi_old": "Si quan cam bien bat loa ngoai: mot doan ghi am meo mo, giat cuc luc ro luc tat. Giong nguoi ghi am?\n\n\"Bo phat chac bi hong roi. Nhung chinh chut xiu la,\" mot chut tu hao thoang trong giong ho, \"Duoc roi day.\"\n\n\"-cua Galatia Academy. Neu tim thay, toi khan cau ban tra lai loi du lieu cho hoc vien de nhan phan thuong 18,000 Credits do Vien truong Tomas Kallichore phe duyet. Thong diep se lap lai.\"",
+      "opts_en": [
+        "Order the data core retrieved",
+        "Leave it be"
+      ],
+      "opts_vi_old": [
+        "Ra lenh thu hoi loi du lieu",
+        "Mac ke no"
+      ]
+    },
+    "gaIntro2retrieval": {
+      "en": "Your ops chief oversees a retrieval mission by-the-book, staging approach-and-scan to maximize safety in the event of environmental or technological hazards. The salvor team is used to your chief's attention to detail and within the hour place the instrument package data core in an EM-sealed crate.",
+      "vi_old": "Truong bo phan tac chien giam sat chien dich thu hoi theo dung bai ban, ap dung quy trinh tiep can va quet de dam bao an toan toi da phong truong hop nguy hiem moi truong hoac cong nghe. Doi truc vot da qua quen voi su ky luong nay va trong vong mot gio da dat loi du lieu cua cum thiet bi vao mot thung niem phong chan tu.",
+      "opts_en": [
+        "Inspect the data",
+        "Just take the core"
+      ],
+      "opts_vi_old": [
+        "Kiem tra du lieu",
+        "Chi mang loi du lieu di"
+      ]
+    },
+    "gaIntro2inspect": {
+      "en": "Cursory inspection by your technology officer - to make sure this isn't some kind of bomb or rogue AI core - reveals a data core packed to its limit with compressed telemetry streams. \n\n\"It's a... a lot of data,\" they say, scrolling through vast columns of numbers.",
+      "vi_old": "Kiem tra so bo cua si quan ky thuat - de dam bao day khong phai mot qua bom hay mot AI Core noi loan - cho thay mot loi du lieu nhet day kich tran cac luong thong so tu xa da nen.\n\n\"Rat... rat nhieu du lieu,\" ho noi, cuon qua nhung cot so khong lo.",
+      "opts_en": [
+        "\"What is it?\"",
+        "\"Good. Then the Academy will pay me for its recovery.\""
+      ],
+      "opts_vi_old": [
+        "\"No la gi?\"",
+        "\"Tot. Vay hoc vien se tra tien cho toi vi da thu hoi no.\""
+      ]
+    },
+    "gaIntro2what": {
+      "en": "\"Well,\" your technology officer's brow furrows, \"Recordings. Sensor logs. Detecting, um.\" They pause the data-feed, examining some of the numbers. \"Some kind of... field strength?\"\n\nYou are beginning to get the impression that your tech officer doesn't know what this device was measuring.",
+      "vi_old": "\"A thi,\" si quan ky thuat nhiu may, \"Cac ban ghi. Nhat ky cam bien. Phat hien, a.\" Ho tam dung luong du lieu, xem xet vai con so. \"Mot dang... cuong do truong?\"\n\nBan bat dau co cam giac si quan ky thuat cua minh cung chang biet thiet bi nay dung de do cai gi.",
+      "opts_en": [
+        "\"Fascinating. No doubt the Academy will appreciate its recovery.\"",
+        "\"Good. Then the Academy will pay me for its recovery.\"",
+        "\"If you don't know, I'd rather you say so.\""
+      ],
+      "opts_vi_old": [
+        "\"Thu vi day. Chac chan hoc vien se danh gia cao viec thu hoi duoc no.\"",
+        "\"Tot. Vay hoc vien se tra tien cho toi vi da thu hoi no.\"",
+        "\"Neu khong biet thi toi tha nghe cau noi thang.\""
+      ]
+    },
+    "gaIntro2paid": {
+      "en": "It doesn't matter what's on this data core, corrupted or not, so long as the Galatia Academy pays the credits promised for its return.",
+      "vi_old": "Trong loi du lieu nay co gi, hong hay khong, chang quan trong - mien la Galatia Academy tra du so Credits da hua khi ban mang ve."
+    },
+    "gaIntro2sayso": {
+      "en": "\"$PlayerSirOrMadam. Yes, of course.\"\n\nIs that the hint of a blush? The reprimand is made, so you push no further. Truth is essential even when inconvenient.",
+      "vi_old": "\"$PlayerSirOrMadam. Vang, tat nhien roi.\"\n\nCo phai mot thoang do mat khong nhi? Loi khien trach da dua ra, nen ban khong truy them. Su that luon thiet yeu ngay ca khi no bat tien."
+    },
+    "gaIntro2leaveWithCore": {
+      "en": "You order the crate secured in the cargo hold until your $shipOrFleet next finds itself in the Galatia system.",
+      "vi_old": "Ban ra lenh cat giu cai thung trong khoang hang cho den khi $shipOrFleet cua ban quay lai he sao Galatia."
+    },
+    "gaIntro2returnStart": {
+      "opts_en": [
+        "Ask about returning a datacore to Provost Kallichore"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec tra loi du lieu cho Vien truong Kallichore"
+      ]
+    },
+    "gaIntro2returnStart2": {
+      "en": "At the mention of \"Kallichore\" the junior agent goes suddenly pale and touches their ear, stammering something about an urgent request as they turn and leave.\n\nWith a sigh, you check the public comms terminal nearby. No entry under the name \"Kallichore\". After your query, the display locks into a Hegemony COMSEC warning.",
+      "vi_old": "Vua nghe den cai ten \"Kallichore\", nhan vien cap thap bong tai met, dua tay len tai, lap bap gi do ve mot yeu cau khan cap roi quay lung bo di.\n\nBan tho dai, kiem tra thiet bi lien lac cong cong gan do. Khong co muc nao mang ten \"Kallichore\". Sau truy van cua ban, man hinh khoa cung lai voi mot canh bao COMSEC cua Hegemony.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaIntro2returnStart3": {
+      "en": "You open comms to your flagship and delegate the task of finding out what's going on to your comms officer.\n\nIn short order they manage to navigate the lower echelons of graduate students to finally speak with someone in a position of authority. \n\nThe active comms link is routed to your personal interface.",
+      "vi_old": "Ban mo kenh lien lac ve ky ham va giao nhiem vu tim hieu chuyen gi dang xay ra cho si quan thong tin.\n\nChi mot luc sau, ho da lan mo qua dam nghien cuu sinh cap thap de cuoi cung noi chuyen duoc voi mot nguoi co tham quyen.\n\nDuong truyen dang hoat dong duoc chuyen thang vao giao dien ca nhan cua ban.",
+      "opts_en": [
+        "Accept the comms request"
+      ],
+      "opts_vi_old": [
+        "Chap nhan yeu cau lien lac"
+      ]
+    },
+    "gaIntro2returnElek1": {
+      "en": "\"Academician Elek, at your service. Captain... ?\"\n\nThe academician draws out your presumed title like you've forgotten to serve him biscuits with his tea. You're certain your comms officer would have mentioned your name.",
+      "vi_old": "\"Hoc gia Elek, xin phuc vu. Thuyen truong...?\"\n\nVi hoc gia keo dai danh xung gia dinh cua ban nhu the ban vua quen bay banh quy kem tra cho ong ta. Ban chac chan si quan thong tin da nhac ten minh roi.",
+      "opts_en": [
+        "\"I've recovered a data core. The provost authorized a reward.\"",
+        "\"My name is $playerName. I'm returning a data core for the provost's reward.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi da thu hoi mot loi du lieu. Vien truong co phe duyet phan thuong.\"",
+        "\"Ten toi la $playerName. Toi tra lai loi du lieu de nhan thuong tu Vien truong.\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "source": "data/strings/strings.json",
+    "mode": "add_diacritics",
+    "part": "strings_001",
+    "count": 76
+  },
+  "items": {
+    "fleetInteractionDialog.initialWithStationVsLargeFleet": {
+      "en": "The $faction $fleetOrShip maneuvers to remain supported by the station, allowing your fleet to disengage. However, your forces are likely to be harried as they pull back.",
+      "vi_old": "$fleetOrShip cua phe $faction dieu dong de bam sat tam yem tro cua tram, mo co hoi cho ham doi cua ban rut lui. Tuy vay, doi hinh co the bi quay roi trong luc rut."
+    },
+    "fleetInteractionDialog.initialAggressive": {
+      "en": "The $faction $fleetOrShip maneuvers to prevent you from disengaging easily.",
+      "vi_old": "$fleetOrShip cua phe $faction dieu dong ap sat de ngan ban de dang rut lui."
+    },
+    "fleetInteractionDialog.initialDisengage": {
+      "en": "The $faction $fleetOrShip is attempting to disengage.",
+      "vi_old": "$fleetOrShip cua phe $faction dang tim cach rut lui."
+    },
+    "fleetInteractionDialog.initialCareful": {
+      "en": "The $faction $fleetOrShip carefully maintains its distance, keeping ready to disengage in the event of hostilities.",
+      "vi_old": "$fleetOrShip cua phe $faction than trong giu khoang cach, san sang rut lui neu no ra giao tranh."
+    },
+    "fleetInteractionDialog.initialNeutral": {
+      "en": "The $faction $fleetOrShip assumes a neutral posture.",
+      "vi_old": "$fleetOrShip cua phe $faction giu thai do trung lap."
+    },
+    "fleetInteractionDialog.initialHoldVsStrongerEnemy": {
+      "en": "The $faction $fleetOrShip seems ready to fight despite being faced with superior forces, but isn't likely to press the issue.",
+      "vi_old": "$fleetOrShip cua phe $faction to ra san sang nghenh chien du doi mat luc luong ap dao, nhung kho long chu dong tan cong."
+    },
+    "fleetInteractionDialog.initialAggressiveSide": {
+      "en": "The $enemyFactionAndTheirAllies maneuver to prevent you from disengaging easily.",
+      "vi_old": "$enemyFactionAndTheirAllies dieu dong ap sat de ngan ban de dang rut lui."
+    },
+    "fleetInteractionDialog.initialDisengageSide": {
+      "en": "The $enemyFactionAndTheirAllies are attempting to disengage.",
+      "vi_old": "$enemyFactionAndTheirAllies dang tim cach rut lui."
+    },
+    "fleetInteractionDialog.initialCarefulSide": {
+      "en": "The $enemyFactionAndTheirAllies carefully maintain their distance, keeping ready to disengage in the event of hostilities.",
+      "vi_old": "$enemyFactionAndTheirAllies than trong giu khoang cach, san sang rut lui neu no ra giao tranh."
+    },
+    "fleetInteractionDialog.initialNeutralSide": {
+      "en": "The $enemyFactionAndTheirAllies assume a neutral posture.",
+      "vi_old": "$enemyFactionAndTheirAllies giu thai do trung lap."
+    },
+    "fleetInteractionDialog.initialHoldVsStrongerEnemySide": {
+      "en": "The $enemyFactionAndTheirAllies seem ready to fight despite being faced with superior forces, but aren't likely to press the issue.",
+      "vi_old": "$enemyFactionAndTheirAllies to ra san sang nghenh chien du doi mat luc luong ap dao, nhung kho long chu dong tan cong."
+    },
+    "fleetInteractionDialog.initialKnows": {
+      "en": "It's aware of your identity due to your $playerFleetOrShip's transponder being turned on.",
+      "vi_old": "Ho da nhan ra danh tinh cua ban vi may phat tin hieu (Transponder) tren $playerFleetOrShip dang bat."
+    },
+    "fleetInteractionDialog.initialKnowsTOff": {
+      "en": "Indications are that it's aware of your identity, despite your $playerFleetOrShip's transponder being turned off, likely due to having seen you recently.",
+      "vi_old": "Co dau hieu cho thay ho van nhan ra danh tinh cua ban du $playerFleetOrShip da tat Transponder, co le vi vua cham mat ban gan day."
+    },
+    "fleetInteractionDialog.initialKnowsUnique": {
+      "en": "Despite your $playerFleetOrShip's transponder being turned off, it appears to be aware of your identity - likely due to the presence of notable ships in your fleet.",
+      "vi_old": "Du $playerFleetOrShip da tat Transponder, ho van co ve nhan ra danh tinh cua ban - rat co the do nhung con tau dac biet trong ham doi."
+    },
+    "fleetInteractionDialog.initialKnowsUniqueSide": {
+      "en": "Despite your $playerFleetOrShip's transponder being turned off, it appears to be aware of your identity - likely due to the presence of notable ships in your fleet.",
+      "vi_old": "Du $playerFleetOrShip da tat Transponder, ho van co ve nhan ra danh tinh cua ban - rat co the do nhung con tau dac biet trong ham doi."
+    },
+    "fleetInteractionDialog.initialDoesntKnow": {
+      "en": "It does not appear to be certain of your identity. Any hostilities will have a reduced impact on your reputation.",
+      "vi_old": "Ho duong nhu khong chac chan ve danh tinh cua ban. Moi hanh dong thu dich se it anh huong den danh tieng hon."
+    },
+    "fleetInteractionDialog.initialKnowsSide": {
+      "en": "They're aware of your identity due to your $playerFleetOrShip's transponder being turned on.",
+      "vi_old": "Ho da nhan ra danh tinh cua ban vi may phat tin hieu (Transponder) tren $playerFleetOrShip dang bat."
+    },
+    "fleetInteractionDialog.initialKnowsTOffSide": {
+      "en": "Indications are that they're aware of your identity, despite your $playerFleetOrShip's transponder being turned off, likely due to having seen you recently.",
+      "vi_old": "Co dau hieu cho thay ho van nhan ra danh tinh cua ban du $playerFleetOrShip da tat Transponder, co le vi vua cham mat ban gan day."
+    },
+    "fleetInteractionDialog.initialDoesntKnowSide": {
+      "en": "They do not appear to be certain of your identity. Any hostilities will have a reduced impact on your reputation.",
+      "vi_old": "Ho duong nhu khong chac chan ve danh tinh cua ban. Moi hanh dong thu dich se it anh huong den danh tieng hon."
+    },
+    "fleetInteractionDialog.battleDefeat": {
+      "en": "$yourForcesWereOrYourSideWas defeated in the last engagement.",
+      "vi_old": "$yourForcesWereOrYourSideWas da that bai trong tran giao tranh vua qua."
+    },
+    "fleetInteractionDialog.battleTotalDefeat": {
+      "en": "$yourForcesWereOrYourSideWas utterly defeated in the last engagement.",
+      "vi_old": "$yourForcesWereOrYourSideWas da tham bai trong tran giao tranh vua qua."
+    },
+    "fleetInteractionDialog.battleVictory": {
+      "en": "$yourForcesWereOrYourSideWas victorious in the last engagement.",
+      "vi_old": "$yourForcesWereOrYourSideWas da gianh chien thang trong tran giao tranh vua qua."
+    },
+    "fleetInteractionDialog.battleTotalVictory": {
+      "en": "$yourForcesWereOrYourSideWas able to gain a complete victory in the last engagement.",
+      "vi_old": "$yourForcesWereOrYourSideWas da gianh chien thang ap dao trong tran giao tranh vua qua."
+    },
+    "fleetInteractionDialog.battleFleetLost": {
+      "en": "All of your ships were destroyed in the last engagement.",
+      "vi_old": "Toan bo tau cua ban da bi pha huy trong tran giao tranh vua qua."
+    },
+    "fleetInteractionDialog.friendlyFireRepLoss": {
+      "en": "There were significant friendly fire incidents over the course of the encounter.",
+      "vi_old": "Da xay ra nhieu su co ban nham quan ta nghiem trong trong suot cuoc dung do."
+    },
+    "fleetInteractionDialog.pursuitAutoresolve": {
+      "en": "Your forces engage in pursuit, as ordered.",
+      "vi_old": "Luc luong cua ban tien hanh truy duoi theo menh lenh."
+    },
+    "fleetInteractionDialog.pursuitVictoryNoLosses": {
+      "en": "The retreating enemy forces were able to disengage without losing any ships.",
+      "vi_old": "Quan dich dang rut lui da thoat than ma khong mat chiec tau nao."
+    },
+    "fleetInteractionDialog.pursuitVictoryLosses": {
+      "en": "The retreating enemy forces were able to disengage, but not without taking losses.",
+      "vi_old": "Quan dich dang rut lui da thoat duoc, nhung cung phai chiu ton that."
+    },
+    "fleetInteractionDialog.pursuitTotalVictory": {
+      "en": "No enemy ships managed to escape.",
+      "vi_old": "Khong mot chiec tau dich nao thoat duoc."
+    },
+    "fleetInteractionDialog.pursuitDefeat": {
+      "en": "The enemy forces were able to turn the tables and hand your forces a defeat.",
+      "vi_old": "Quan dich bat ngo lat nguoc the co va giang cho luc luong cua ban mot tran thua."
+    },
+    "fleetInteractionDialog.pursuitTotalDefeat": {
+      "en": "In a surprising turn of events, the retreating enemy forces were able to turn the tables and obtain a crushing victory.",
+      "vi_old": "Trong mot dien bien bat ngo, quan dich dang rut lui da phan don va gianh chien thang nghien nat."
+    },
+    "fleetInteractionDialog.escapeDefeat": {
+      "en": "$yourForcesWereOrYourSideWas able to disengage from the enemy.",
+      "vi_old": "$yourForcesWereOrYourSideWas da rut lui thanh cong khoi quan dich."
+    },
+    "fleetInteractionDialog.escapeTotalDefeat": {
+      "en": "None of your side's ships managed to escape.",
+      "vi_old": "Khong mot chiec tau nao ben ban thoat duoc."
+    },
+    "fleetInteractionDialog.escapeVictory": {
+      "en": "$yourForcesWereOrYourSideWas able to turn the tables on the pursuing enemy and hand them a defeat.",
+      "vi_old": "$yourForcesWereOrYourSideWas da phan cong nguoc lai luc luong truy duoi va danh bai chung."
+    },
+    "fleetInteractionDialog.escapeTotalVictory": {
+      "en": "$yourForcesWereOrYourSideWas able to turn the tables on the pursuing enemy and crushed them utterly.",
+      "vi_old": "$yourForcesWereOrYourSideWas da lat nguoc tinh the, nghien nat hoan toan luc luong truy duoi cua dich."
+    },
+    "fleetInteractionDialog.engagementMutualDestruction": {
+      "en": "The ships on both sides have been reduced to so much scrap metal.",
+      "vi_old": "Tau cua ca hai ben deu chi con lai dong sat vun troi dat."
+    },
+    "fleetInteractionDialog.mutualDestructionRepairs": {
+      "en": "But, not all is lost. You take command of the $boardableShipName, organizing repair teams and focusing on regaining basic propulsion and life support. Your efforts are successful, and several hours later, you're able to get underway.",
+      "vi_old": "Nhung chua phai het hy vong. Ban tiep quan con $boardableShipName, to chuc doi sua chua de khoi phuc dong co va he thong duy tri su song co ban. No luc thanh cong, va vai gio sau ban da co the tiep tuc hanh trinh."
+    },
+    "fleetInteractionDialog.enemyHarass": {
+      "en": "The enemy forces harass your ships as they retreat, causing much disruption, but ultimately do not force a battle.",
+      "vi_old": "Dich quay roi cac tau cua ban trong luc rut lui, gay nhieu xao tron nhung cuoi cung khong ep duoc mot tran danh moi."
+    },
+    "fleetInteractionDialog.enemyUnableToPursue": {
+      "en": "The enemy ships are unable to offer pursuit, allowing your forces to withdraw without further incident.",
+      "vi_old": "Tau dich khong du kha nang truy duoi, giup luc luong cua ban rut lui an toan."
+    },
+    "fleetInteractionDialog.enemyDecidesNotToPursue": {
+      "en": "The enemy ships make no move to pursue, allowing your forces to withdraw without further incident.",
+      "vi_old": "Tau dich khong co dong thai truy duoi, de luc luong cua ban rut lui khong gap them rac roi."
+    },
+    "fleetInteractionDialog.enemyPursuit": {
+      "en": "The enemy fleet pursues your forces.",
+      "vi_old": "Ham doi dich lao theo truy duoi luc luong cua ban."
+    },
+    "fleetInteractionDialog.playerRecovery": {
+      "en": "$yourForcesWereOrYourSideWas able to recover some combat readiness as they control the battlespace and the engagement was limited.",
+      "vi_old": "$yourForcesWereOrYourSideWas hoi phuc duoc mot phan CR do nam quyen kiem soat chien truong sau mot tran giao tranh ngan."
+    },
+    "fleetInteractionDialog.enemyRecovery": {
+      "en": "The enemy forces are able to recover some combat readiness as they control the battlespace and the engagement was limited.",
+      "vi_old": "Quan dich hoi phuc duoc mot phan CR do nam quyen kiem soat chien truong sau mot tran giao tranh ngan."
+    },
+    "fleetInteractionDialog.bothRecovery": {
+      "en": "Both sides are able to recover some combat readiness as they stand down after a limited and chaotic engagement.",
+      "vi_old": "Ca hai ben deu hoi phuc duoc mot phan CR khi tam ngung sau mot cuoc giao tranh ngan va hon loan."
+    },
+    "fleetInteractionDialog.enemyCleanDisengage": {
+      "en": "The opposing fleet is able to disengage cleanly as your forces are unable to offer pursuit.",
+      "vi_old": "Ham doi doi phuong rut lui gon gang vi luc luong cua ban khong the truy duoi."
+    },
+    "fleetInteractionDialog.enemyCleanDisengageSide": {
+      "en": "The opposing fleet is able to disengage cleanly as the forces on your side are unable to offer pursuit.",
+      "vi_old": "Ham doi doi phuong rut lui gon gang vi phe ban khong the truy duoi."
+    },
+    "fleetInteractionDialog.playerUnableToPursue": {
+      "en": "It looks like the opposing fleet will be able disengage without your being able to force a fight.",
+      "vi_old": "Co ve ham doi doi phuong se rut lui duoc ma ban khong the ep ho giao chien."
+    },
+    "fleetInteractionDialog.playerUnableToPursueNoReadyShips": {
+      "en": "None of your ships are in any shape to offer pursuit.",
+      "vi_old": "Khong con chiec tau nao cua ban du tinh trang de truy duoi."
+    },
+    "fleetInteractionDialog.playerUnableToPursueStoodDown": {
+      "en": "Your ships are focused on regaining combat readiness and are unable to offer pursuit.",
+      "vi_old": "Cac tau cua ban dang tap trung hoi phuc CR nen khong the truy duoi."
+    },
+    "fleetInteractionDialog.playerDisruptedEnemy": {
+      "en": "Despite retreating from the last engagement, your forces have disrupted the enemy, and have a window of opportunity to recover lost ships and disengage without being pursued.",
+      "vi_old": "Du phai rut lui o hiep vua roi, luc luong cua ban da pha vo doi hinh dich, mo ra co hoi truc vot tau mat va rut lui ma khong bi truy duoi."
+    },
+    "fleetInteractionDialog.enemyDisruptedPlayer": {
+      "en": "Despite being victorious in the last engagement, your forces have suffered sufficient losses to be unable to offer pursuit as the enemy disengages.",
+      "vi_old": "Du gianh chien thang o hiep vua roi, luc luong cua ban cung ton that qua nang nen khong the truy duoi khi dich rut lui."
+    },
+    "fleetInteractionDialog.enemyDisruptedPlayerSide": {
+      "en": "Despite being victorious in the last engagement, the forces on your side have suffered sufficient losses to be unable to offer pursuit as the enemy disengages.",
+      "vi_old": "Du gianh chien thang o hiep vua roi, phe ban cung ton that qua nang nen khong the truy duoi khi dich rut lui."
+    },
+    "fleetInteractionDialog.cleanDisengageOpportunity": {
+      "en": "After a tactical victory, your forces have an opportunity to cleanly disengage from the enemy.",
+      "vi_old": "Sau mot thang loi chien thuat, luc luong cua ban co co hoi rut lui gon gang khoi quan dich."
+    },
+    "fleetInteractionDialog.playerTooLargeToDisengage": {
+      "en": "Your fleet is too large to be able to disengage easily. Engaging the enemy and destroying, disabling, or forcing enough of their ships to retreat will allow your fleet to disengage without being pursued.",
+      "vi_old": "Ham doi cua ban qua lon de co the de dang rut lui. Giao tranh voi dich va pha huy, vo hieu hoa hoac ep du so tau cua chung rut lui se giup ban rut lui ma khong bi truy duoi."
+    },
+    "fleetInteractionDialog.highlightTooLarge": {
+      "en": "too large to be able to disengage",
+      "vi_old": "qua lon de co the de dang rut lui"
+    },
+    "fleetInteractionDialog.highlightDisengage": {
+      "en": "recover lost ships and disengage without being pursued",
+      "vi_old": "truc vot tau mat va rut lui ma khong bi truy duoi"
+    },
+    "fleetInteractionDialog.highlghtDisruptedEnemy": {
+      "en": "disengage without being pursued",
+      "vi_old": "rut lui ma khong bi truy duoi"
+    },
+    "fleetInteractionDialog.highlightDisruptedPlayer": {
+      "en": "unable to offer pursuit",
+      "vi_old": "khong the truy duoi"
+    },
+    "fleetInteractionDialog.highlightCleanDisengage": {
+      "en": "cleanly disengage from the enemy",
+      "vi_old": "rut lui gon gang khoi quan dich"
+    },
+    "fleetInteractionDialog.playerLetGo": {
+      "en": "Your ships make no move to pursue, allowing the enemy forces to withdraw without further incident.",
+      "vi_old": "Tau cua ban khong truy duoi, de quan dich rut lui ma khong gap them su co nao."
+    },
+    "fleetInteractionDialog.playerHarass": {
+      "en": "Your forces harass the enemy ships as they retreat, causing much disruption, but ultimately do not force a battle.",
+      "vi_old": "Luc luong cua ban quay roi cac tau dich dang rut lui, gay nhieu xao tron nhung khong ep thanh tran danh."
+    },
+    "fleetInteractionDialog.engageForce": {
+      "en": "Your order a series of maneuvers that leave the enemy commander with progressively fewer and fewer options.",
+      "vi_old": "Ban ra lenh co dong khep goc, tung buoc khoa chat moi duong lui cua chi huy dich."
+    },
+    "fleetInteractionDialog.engagePursuit": {
+      "en": "The opposing fleet tries to disengage, but they won't be able to get away without a fight.",
+      "vi_old": "Ham doi doi phuong co rut lui, nhung khong the thoat khoi mot tran chien."
+    },
+    "fleetInteractionDialog.engageMutual": {
+      "en": "The opposing fleet moves in to join battle.",
+      "vi_old": "Ham doi doi phuong tien len nghenh chien."
+    },
+    "fleetInteractionDialog.pursue": {
+      "en": "Your forces pursue the enemy and manage to close in enough to force battle.",
+      "vi_old": "Luc luong cua ban truy duoi va ap sat du gan de ep dich phai giao chien."
+    },
+    "fleetInteractionDialog.postBattleAggressive": {
+      "en": "The $faction $fleetOrShip maneuvers for another engagement.",
+      "vi_old": "$fleetOrShip cua phe $faction dieu dong chuan bi cho mot hiep giao tranh nua."
+    },
+    "fleetInteractionDialog.postBattleDisengage": {
+      "en": "The $faction $fleetOrShip maneuvers to disengage.",
+      "vi_old": "$fleetOrShip cua phe $faction dieu dong de rut lui."
+    },
+    "fleetInteractionDialog.postBattleNeutral": {
+      "en": "The $faction $fleetOrShip assumes a neutral posture.",
+      "vi_old": "$fleetOrShip cua phe $faction giu thai do trung lap."
+    },
+    "fleetInteractionDialog.postBattleHoldVsStrongerEnemy": {
+      "en": "The $faction $fleetOrShip seems ready to fight despite being faced with superior forces, but isn't likely to press the issue.",
+      "vi_old": "$fleetOrShip cua phe $faction to ra san sang nghenh chien du doi mat luc luong ap dao, nhung kho long chu dong tan cong."
+    },
+    "fleetInteractionDialog.postBattleAggressiveSide": {
+      "en": "The $enemyFactionAndTheirAllies maneuver for another engagement.",
+      "vi_old": "$enemyFactionAndTheirAllies dieu dong chuan bi cho mot hiep giao tranh nua."
+    },
+    "fleetInteractionDialog.postBattleDisengageSide": {
+      "en": "The $enemyFactionAndTheirAllies maneuver to disengage.",
+      "vi_old": "$enemyFactionAndTheirAllies dieu dong de rut lui."
+    },
+    "fleetInteractionDialog.postBattleNeutralSide": {
+      "en": "The $enemyFactionAndTheirAllies assume a neutral posture.",
+      "vi_old": "$enemyFactionAndTheirAllies giu thai do trung lap."
+    },
+    "fleetInteractionDialog.postBattleHoldVsStrongerEnemySide": {
+      "en": "The $enemyFactionAndTheirAllies seem ready to fight despite being faced with superior forces, but aren't likely to press the issue.",
+      "vi_old": "$enemyFactionAndTheirAllies to ra san sang nghenh chien du doi mat luc luong ap dao, nhung kho long chu dong tan cong."
+    },
+    "fleetInteractionDialog.cutComm": {
+      "en": "You cut the comm link and consider the tactical options available.",
+      "vi_old": "Ban ngat lien lac va can nhac cac phuong an chien thuat hien co."
+    },
+    "fleetInteractionDialog.repairReport": {
+      "en": "The salvage crews were able to restore basic systems on $repairedShipList.",
+      "vi_old": "Cac doi truc vot da khoi phuc duoc he thong co ban tren $repairedShipList."
+    },
+    "fleetInteractionDialog.casualtyReport": {
+      "en": "Preliminary reports indicate $crewLost crew and $marinesLost marines were lost during the last engagement.",
+      "vi_old": "Bao cao so bo cho thay da mat $crewLost thuy thu va $marinesLost thuy quan trong tran vua qua."
+    }
+  }
+}

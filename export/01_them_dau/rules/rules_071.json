@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_071",
+    "count": 30
+  },
+  "items": {
+    "gaATGscanJammerOpenDialog": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYou query the status of the Gate scanning package and your sensors officer gives you a quick head-shake. Their station interface is spotted with amber warning messages.\n\n\"Captain, there's interference coming from... some kind of microsat in the middle of the Gate. The scanner can't make a lock.\"",
+      "vi_old": "Mot vong tron khong lo bang hop kim bat diet, lang le troi dat - di tich tu mot thoi dai da mat.\n\nBan truy van tinh trang bo thiet bi quet Gate, si quan cam bien lac dau ngay. Giao dien tram gac day ray canh bao mau ho phach.\n\n\"Thuyen truong, co tin hieu nhieu phat ra tu... mot loai ve tinh sieu nho nao do ngay giua long Gate. May quet khong khoa duoc muc tieu.\"",
+      "opts_en": [
+        "\"A microsat?\"",
+        "\"Looks suspicious. Abort scan."
+      ],
+      "opts_vi_old": [
+        "\"Mot ve tinh sieu nho a?\"",
+        "\"Trong dang ngo lam. Huy dot quet.\""
+      ]
+    },
+    "gaATGscanJammer1": {
+      "en": "\"An active scan picked it up once the Gate scanner, uh, told us where to look. It's very small, but somehow it's causing interference in the hyperspace manifold. Here, I can-\" your sensors office taps a few controls and the Gate takes over the bridge display. An icon blinks near the center of the Gate.\n\nYour sensors officer zooms in a subdisplay of visual EM. It's a dark, small shape, slowly rotating. Like a piece of space junk- with a power source.",
+      "vi_old": "\"Cam bien chu dong da bat duoc no sau khi may quet Gate, u, chi ra vi tri can tim. No rat nho, nhung bang cach nao do lai gay nhieu duoc ca truong Hyperspace quanh day. Day, de toi-\" si quan cam bien cham vai nut va hinh anh canh Gate tran ngap man hinh chinh. Mot bieu tuong nhap nhay ngay gan tam vong Gate.\n\nMot cua so phu hien thi hinh anh quang hoc dien tu duoc phong to. Do la mot khoi toi mau, nho xiu, dang xoay cham chap. Trong y nhu mot manh rac vu tru - nhung co gan nguon dien.",
+      "opts_en": [
+        "Blow it up",
+        "Send a team to recover the microsat"
+      ],
+      "opts_vi_old": [
+        "Ban cho no tung",
+        "Cu mot doi thu hoi ve tinh"
+      ]
+    },
+    "gaATGscanJammerDestroy1": {
+      "en": "Your order the microsat destroyed. Tactical maintains a professional face but you can almost hear the grin in their response, \"Aye, captain.\"\n\nAll stations are set to yellow alert. Weapons lock on target. ",
+      "vi_old": "Ban ra lenh pha huy ve tinh sieu nho. Si quan tac chien giu ve mat chuyen nghiep nhung ban van nghe ro su hao hung trong cau dap. \"Ro, thuyen truong.\"\n\nToan bo cac tram vao bao dong vang. Vu khi khoa chat muc tieu.",
+      "opts_en": [
+        "\"Fire.\""
+      ],
+      "opts_vi_old": [
+        "\"Ban.\""
+      ]
+    },
+    "gaATGscanJammerDestroy2": {
+      "en": "The microsat disappears into a rapidly expanding cloud of energetic particles. You could swear you felt an imperceptible tremble through the hull of your flagship, and then nothing. \n\nYour bridge officers hold their breath in anticipation of some reaction; a signal, an attack, a response. As the seconds tick away, there is nothing, and the tension eases.\n\nYour sensors officer signals for your attention, \"Captain. We've got a lock from the Gate scanner. Can proceed at your order, $playerSirOrMadam.\"",
+      "vi_old": "Ve tinh sieu nho tan bien thanh mot dam may hat nang luong gian no nhanh chong. Ban tuong nhu cam nhan thay mot con rung chan vo hinh truyen qua vo soai ham, roi tat ca lai chim vao im lang.\n\nCac si quan tren dai chi huy nin tho cho mot phan ung nao do - mot tin hieu, mot cuoc tan cong, mot loi dap tra. Nhung tung giay troi qua, chang co gi xay ra, va bau khong khi cang thang dan chung xuong.\n\nSi quan cam bien ra hieu xin bao cao. \"Thuyen truong, may quet Gate da khoa duoc muc tieu. Chung ta co the tien hanh ngay khi co lenh, $playerSirOrMadam.\""
+    },
+    "gaATGscanJammerRecover1": {
+      "en": "At your command, your ops chief starts grumbling orders to the on-duty salvage teams. You watch as a pair of drones launch, figures in hardsuits dangling from hand-rails on the trailing drone.\n\nThe occupied drone halts at one Gate diameter from the microsat, leaving the other to recover the microsat via a remote operation.\n\nAt final approach, a manipulator arm is extended, and the clamps squeeze together in perfect time with the microsat's own slow rotation.\n\nA burst of light fuzzes the display feed.",
+      "vi_old": "Theo menh lenh cua ban, truong ban tac nghiep bat dau lau bau ra lenh cho cac doi truc vot truc chien. Ban quan sat mot cap drone roi khoang, vai bong nguoi mac bo giap vu tru bam vao tay vin tren chiec di sau.\n\nChiec drone co nguoi dung lai cach ve tinh mot doan bang duong kinh Gate, nhuong chiec con lai tiep can thu hoi bang dieu khien tu xa.\n\nO cu ly ap sat cuoi cung, canh tay robot vuon ra, bo kep siet lai khop hoan hao voi toc do xoay cham rai cua ve tinh.\n\nMot luong sang chot loe lam nhieu nat hinh anh tren man hinh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaATGscanJammerRecover2": {
+      "en": "The display stutters and reforms. Your ops chief never even flinched. \"Self-destruct charge,\" they report.\n\nIt's a standard operation from there. The salvage team manages to collect most of the pieces of microsat, and you view the assembled collection laid out in a small workspace off the primary cargo bay. \n\n\"Generic parts, more or less. Could be anyone who built it,\" your ops chief explains. \"Unusual design to do what it does though. Y'know, to jam the Gate scanning what's-it,\" their eyes flicker to your tech officer, daring them to try to explain Coureuse's latest iteration on unified hyperfield theory again.",
+      "vi_old": "Man hinh giat manh roi on dinh tro lai. Truong ban tac nghiep tham chi khong them chop mat. \"Khoi no tu huy,\" ong bao cao.\n\nPhan con lai dien ra dung quy trinh. Doi truc vot thu gom duoc gan nhu het manh vo cua ve tinh, roi bay ra truoc mat ban tren mot ban lam viec nho ngay canh khoang hang chinh.\n\n\"Linh kien pho thong ca thoi. Ai che tao cung duoc,\" truong ban tac nghiep giai thich. \"Co dieu thiet ke lam ra cong dung nay thi khong binh thuong dau. Y toi la cai thu gay nhieu may quet Gate ay,\" anh mat ong liec xet sang si quan ky thuat, nhu thach nguoi nay thu giai thich lai cai phien ban moi nhat ve ly thuyet sieu truong thong nhat cua Coureuse mot lan nua xem.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaATGscanJammerRecover3": {
+      "en": "You're left only to speculate. At least the device itself is no longer blocking your scan.\n\nYour sensors officer signals for your attention, \"Captain. We've got a lock from the Gate scanner. Can proceed at your order, $playerSirOrMadam.\"",
+      "vi_old": "Ban chi con biet tu suy doan. It nhat thi thiet bi do khong con can tro qua trinh quet nua.\n\nSi quan cam bien ra hieu xin bao cao. \"Thuyen truong, may quet Gate da khoa duoc muc tieu. Chung ta co the tien hanh ngay khi co lenh, $playerSirOrMadam.\""
+    },
+    "gaATGscanTripwireAlarm": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nThere's a chime. \"Wait,\" your sensors officer says, \"There's a hypercomm pulse, uh, source near the Gate, some kind of microsat.\"\n\nYour bridge crew quickly identifies a bogey hidden on the opposite side of the Gate and center it in the primary display. Before you can give a follow-up order there's a small flash of light, leaving only a rapidly expanding cloud of debris.\n\nYour comms officer reports, \"That was a coded pulse, very short. Probably a tactical scan of this $shipOrFleet. Then it self-destructed. Whoever left that microsat knows exactly who we are.\"",
+      "vi_old": "Mot vong tron khong lo bang hop kim bat diet, lang le troi dat - di tich tu mot thoi dai da mat.\n\nMot tieng chuong bao vang len. \"Khoan da,\" si quan cam bien len tieng, \"Co mot nguon phat xung... lien lac sieu khong gian gan Gate, hinh nhu la mot ve tinh sieu nho.\"\n\nThuy thu doan nhanh chong xac dinh mot muc tieu la an khuat phia ben kia Gate va dua no vao giua man hinh chinh. Ban chua kip ra lenh tiep theo thi mot tia sang nho da loe len, chi de lai mot dam may manh vo gian no nhanh chong.\n\nSi quan thong tin bao cao. \"Do la mot xung ma hoa, cuc ngan. Co the la mot luot quet tac chien nham vao $shipOrFleet nay. Sau do no tu huy ngay. Ke nao dat ve tinh do gio da biet ro chung ta la ai roi.\""
+    },
+    "gaATGscavScanEncounter": {
+      "en": "Your sensors officer speaks, \"Captain, you should know that they've been hitting us with some esoteric scanner sweeps ever since we entered proximity of the Gate. They probably don't think we know about it, but,\" they say with a hint of pride, \"I caught some funny-looking background radiation.\"",
+      "vi_old": "Si quan cam bien len tieng. \"Thuyen truong, ngai nen biet la bon ho cu chieu may luot quet quai di vao ta ngay tu khi ta vua tien vao gan Gate. Chac ho tuong ta khong biet, nhung ma,\" nguoi do noi voi chut tu hao, \"toi da bat duoc may dai buc xa nen trong rat la.\""
+    },
+    "gaATGscavScanDialog": {
+      "en": "The scavenger fleet's captain smiles unconvincingly as the comm image resolves.\n\n\"Greetings starfarer!\" $heOrShe says, thick with bonhomie. \"Seen any good pickings around here? It's been a bit sparse for us, ha-ha, maybe we could use a tip or two.\"",
+      "vi_old": "Thuyen truong ham doi nhat phe lieu no mot nu cuoi guong gao khi hinh anh lien lac hien ro.\n\n\"Chao nguoi anh em vu tru!\" nguoi do don da mot cach gia tao. \"Co kiem chac duoc mon gi ngon quanh day khong? Dao nay bon toi hoi eo uot, ha-ha, chac cung can xin vai loi mach nuoc day.\""
+    },
+    "gaATGscavScanHub1": {
+      "opts_en": [
+        "\"Sorry, no.\""
+      ],
+      "opts_vi_old": [
+        "\"Xin loi, khong co gi dau.\""
+      ]
+    },
+    "gaATGscavScanHub2": {
+      "opts_en": [
+        "\"There's a big cache on the other side of the system. My hold's full, so it's all yours.\""
+      ],
+      "opts_vi_old": [
+        "\"Ben kia he sao co mot kho hang lon lam. Khoang tau toi day roi, de ca cho anh day.\""
+      ]
+    },
+    "gaATGscavScanHub21": {
+      "opts_en": [
+        "\"There's nothing here. Why stay?\""
+      ],
+      "opts_vi_old": [
+        "\"O day chang co gi dau. Vay con nan lai lam gi?\""
+      ]
+    },
+    "gaATGscavScanHub22": {
+      "opts_en": [
+        "\"I think it's time for you to go. I insist.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi nghi den luc anh phai di roi day. Toi khong de nghi dau, toi ep buoc day.\""
+      ]
+    },
+    "gaATGscavScanHub3": {
+      "opts_en": [
+        "\"Why are you lingering near the Gate?\""
+      ],
+      "opts_vi_old": [
+        "\"Sao anh cu loanh quanh gan cai Gate nay the?\""
+      ]
+    },
+    "gaATGscavScanHub31": {
+      "opts_en": [
+        "\"It sure looks like you're watching the Gate. Expect something to come out?\""
+      ],
+      "opts_vi_old": [
+        "\"Trong anh dung kieu dang canh chung cai Gate nay. Cho thu gi chui ra a?\""
+      ]
+    },
+    "gaATGscavScanHub32": {
+      "opts_en": [
+        "\"I don't recall giving you my name.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi khong nho minh da cho anh biet ten.\""
+      ]
+    },
+    "gaATGscavScanHub4": {
+      "opts_en": [
+        "\"Who are you working for?\""
+      ],
+      "opts_vi_old": [
+        "\"Anh dang lam viec cho ai?\""
+      ]
+    },
+    "gaATGscavScanHub11": {
+      "opts_en": [
+        "\"I'm going to need you to move away from the Gate.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi can anh lui xa khoi cai Gate nay.\""
+      ]
+    },
+    "gaATGscavScanHubCut": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "gaATGscavScanDialog1": {
+      "en": "\"Too bad, too bad,\" $heOrShe says. A moments awkward pause, $heOrShe licks $hisOrHer lips, then says, \"So, um. Is there anything I can do for you, captain?\"",
+      "vi_old": "\"Tiec that, tiec that,\" nguoi kia noi. Im lang mot nhip day nguong ngung, doi phuong liem moi roi bao, \"Vay thi, um. Co viec gi toi giup duoc khong, thuyen truong?\""
+    },
+    "gaATGscavScanDialog11": {
+      "en": "A long pause. Reluctantly the 'scavenger' concedes.\n\n\"Of course, of course. Captain. Guess you found something my scanners didn't 'eh? Well, that's the luck of the draw, like they say, and maybe it just isn't my day.\"\n\n\"Burn bright, my friend,\" $heOrShe concludes, and reaches for $hisOrHer comm cut-off.",
+      "vi_old": "Mot khoang lang dai. Cuoi cung, ke tu xung la 'tho nhat rac' cung mien cuong nhuong bo.\n\n\"Duoc thoi, duoc thoi. Thuyen truong. Chac ngai vua phat hien thu gi do ma cam bien cua toi bo sot ha? Thoi thi, do la van may cua moi nguoi ma, biet dau hom nay khong phai ngay cua toi.\"\n\n\"Burn that sang nhe, ban toi,\" nguoi kia ket lai, roi dua tay ve phia nut ngat kenh lien lac.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "gaATGscavScanDialog2": {
+      "en": "\"Oh, how wonderful! We'll have to burn on over there just as soon as I'm done my sweep here.\" $heOrShe smiles nervously, \"You're too kind, captain. I'm sorry that I can't offer any good finds in return.\"",
+      "vi_old": "\"O, tuyet qua di chu! Ngay khi quet xong khu nay toi se Burn qua ben do ngay.\" Nguoi kia mim cuoi guong gao, \"Ngai tot bung qua, thuyen truong. Tiec la toi chang co phat hien ngon an nao de dap lai ca.\""
+    },
+    "gaATGscavScanDialog21": {
+      "en": "\"Just, ah. Being sure, right? Might have missed something on the first sweep. And don't think I don't appreciate your help, captain. Just, um.\" \n\n$HeOrShe takes a second to think of an excuse, then finds it. \"Ah, among us scavengers, see, it's so much better to find your own score than someone elses' leavings, no offense meant captain. Isn't that right?\"",
+      "vi_old": "\"Chi la, a. Cho chac an thoi, phai khong? Biet dau luot quet dau lai bo sot thu gi. Va dung nghi toi khong tran trong long tot cua ngai, thuyen truong. Chi la, um.\"\n\nNguoi kia mat mot giay de nghi ra cai co, roi cung tim thay. \"A, trong gioi nhat rac chung toi, ngai thay day, tu tay vo duoc mon hoi van suong hon la an do thua cua nguoi khac, khong co y xuc pham dau thuyen truong. Chang phai the sao?\""
+    },
+    "gaATGscavScanDialog22": {
+      "en": "\"Ha-ha,\" that fake laugh again. A drop of sweat wobbles on the scavenger's forehead. \n\n\"I suppose, um. If you insist, captain, I'll be on your way. I should count myself lucky that I have you looking out for my good fortune, eh?\"\n\n\"Burn bright, my friend,\" $heOrShe concludes shakily, and reaches for $hisOrHer comm cut-off.",
+      "vi_old": "\"Ha-ha,\" lai cai dieu cuoi gia tao do. Mot giot mo hoi run ray tren tran tay nhat rac.\n\n\"Toi doan la, um. Neu ngai cu ep the, thuyen truong, thi toi se di ngay. Toi nen thay minh may man vi co ngai lo cho van may cua toi chu, ha?\"\n\n\"Burn that sang nhe, ban toi,\" nguoi kia ket lai bang giong run ray, roi dua tay ve phia nut ngat kenh lien lac.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "gaATGscavScanDialog3": {
+      "en": "\"What, that old thing? Ha-ha.\" $HisOrHer strained fake laugh is somewhat grating upon repeat, you discover. \n\n\"Well you know it is. We're all old hands at scavenging here, aren't we, fellow spacer? Sometimes you find lots of little wrecks around these Gates back from, y'know.\" $HeOrShe trails off. \n\nThen begins to speak again as you fail to fill $hisOrHer silence. \"Need to double and triple check to be sure, isn't that right? Maybe someone missed something out here and that'll be my lucky day,\" $heOrShe says. \"So um. Did you need anything?\"",
+      "vi_old": "\"Cai gi, thu cu ky do a? Ha-ha.\" Nghe lap lai, ban phat hien ra dieu cuoi guong gao do that su choi tai.\n\n\"Thuyen truong cung biet roi day. O day ai chang la tay lao luyen nghe nhat rac, phai khong, ban du hanh? Thinh thoang nguoi ta van tim thay hang dong manh vo nho quanh may cai Gate nay tu thoi, ngai biet day.\" Nguoi kia bo lung cau noi.\n\nRoi lai voi va mo loi khi ban khong chiu lap vao khoang lang do. \"Phai kiem tra hai ba lan cho chac an, dung khong nao? Biet dau ai do bo sot thu gi ngoai nay va hom nay lai la ngay may man cua toi,\" doi phuong noi. \"Vay um. Ngai co can gi khong?\""
+    },
+    "gaATGscavScanDialog31": {
+      "en": "\"The Gate? Ha-ha ha-ha, oh Captain $playerName, you're a treasure.\" $HisOrHer fake laughter settles down quite quickly, and you see a drop of sweat wobble on $hisOrHer brow.\n\n\"Well, you know us spacers. Always telling stories about the Gates, isn't that right. Watch your back around an empty Gate, they say. Maybe it's just my, my what'sit, unconscious mind.\"",
+      "vi_old": "\"Cai Gate a? Ha-ha ha-ha, oi Thuyen truong $playerName, ngai dung la bau vat.\" Dieu cuoi gia tao tat ngom rat nhanh, va ban thay mot giot mo hoi run ray tren tran nguoi kia.\n\n\"Thi ngai biet dan vu tru chung toi roi day. Luc nao chang co hang ta chuyen ma ve may cai Gate, phai khong. Coi chung sau lung khi dung gan mot cai Gate bo khong, nguoi ta hay bao the. Chac tai cai, cai gi nhi, tiem thuc cua toi thoi.\""
+    },
+    "gaATGscavScanDialog32": {
+      "en": "\"I uh- of course, captain. It's in the comm link metadata of course. No offense intended, just being polite. We're all friends here, isn't that right, looking out for one another. Spacers got to stick together, that's what I always say.\"",
+      "vi_old": "\"Toi uh- di nhien roi, thuyen truong. Ten ngai nam trong sieu du lieu cua kenh lien lac ma. Khong co y gi dau, chi la phep lich su thoi. O day chung ta deu la ban ca, phai khong, de mat giup nhau thoi. Dan vu tru thi phai dum boc nhau, toi luc nao chang noi the.\""
+    },
+    "gaATGscavScanDialog4": {
+      "en": "\"Ha-ha. Oh, captain. Myself, naturally. Well and uh, I've got an investor or two back on...\" $heOrShe is visibly reaching for an answer, \"Back on...\" \n\nIt comes to $himOrHer. \"Nomios, of course. Partners, right. Equal shares and whatnot. All on the up-and-up. Um, how about you?\"",
+      "vi_old": "\"Ha-ha. O, thuyen truong. Tu lam cho minh thoi, du nhien roi. A ma uh, toi cung co mot hai nha dau tu o...\" nguoi kia ro rang dang vat oc nghi ra mot cau tra loi, \"O...\"\n\nRoi cai ten bat ra. \"Nomios, phai roi. Doi tac ma. Chia deu co phan, du thu linh tinh. Hoan toan minh bach hop phap ca. Um, con ngai thi sao?\""
+    },
+    "gaATGreturnSomeScansToCoureuse": {
+      "en": "\"The automated transmitter returns worked perfectly. It's-,\" a series of expressions crosses Coureuse's face, and she begins to speak in half-starts at least three times before giving up. Instead, she laughs. \"It's amazing, captain,\" she says, her eyes tracking back to the holo display, focusing back on the data.\n\n\"I have... so much to do,\" she says, distracted.",
+      "vi_old": "\"Tin hieu tu may phat tu dong tra ve hoat dong hoan hao. No-,\" mot loat bieu cam luot qua khuon mat Coureuse, co mo loi roi lai ngung it nhat ba lan truoc khi bo cuoc. Thay vao do, co bat cuoi. \"Ky dieu lam, thuyen truong,\" co noi, anh mat lap tuc quay lai man hinh holo, dam duoi vao dong du lieu.\n\n\"Toi con... nhieu viec phai lam lam,\" co noi, dau oc da troi di dau mat."
+    }
+  }
+}

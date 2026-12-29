@@ -1,0 +1,393 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_015",
+    "count": 73
+  },
+  "items": {
+    "SD7SqarasVisitAgentStart": {
+      "en": "* * *\n\nWith a gentle 'thump' the breaching charge creates an unexpected ingress through what was once a wall.\n\nYour marines stream through the new gap, the remains of a door, and the (now) empty windowframe of the prefab module. Dust and smoke occlude normal vision, but milliradar and sonics build a more than adequate tactical visualization.\n\nThrough the view assembled by helmet-cams and battle-drones - the dust slowly clears as atmo systems detect the unhealthy excess particulate - it looks like this place has been evacuated recently, and quickly. Clothing and food containers are strewn about. A half-empty luggage case idles by the sleep-pod.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitAgentComms0": {
+      "en": "The squad engineer's suit mounts a particularly clever electronic warfare module, a sort of up-gunned remote interfacer that trawls every datacache its whisperers can locate within a limited range. Unshielded civilian tech is particularly vulnerable to automated interrogation.\n\nYour technology officer had a team assembled for the operation on your $shipOrFleet and, eager to show their abilities after the slim pickings of the gang compound, they dive into the task of sorting useful intel from the domestic chaff of an entire Qaras apartment agglomeration.\n\n\"$PlayerSirOrMadam,\" your tech officer says, suppressing a triumphant look. \"We got a comms record of interest.\"",
+      "opts": [
+        "Start playback"
+      ]
+    },
+    "SD7SqarasVisitAgentComms1": {
+      "en": "* * *\n\nThe Askonian is obvious by their demeanor, a face which threatens to break into a look of disgust at any moment. The other is K-O Jove, looking as pleased with himself as ever.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitAgentComms2": {
+      "en": "* * *",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitAgentComms3": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitAgentComms4": {
+      "en": "The timestamp indicates that this conversation was recent - after your own conversation with Jove.\n\nIt appears he went digging for further information. And-"
+    },
+    "SD7SqarasVisitAgentComms4c": {
+      "en": "The timestamp indicates that this conversation was recent. Very recent.\n\nThe agent has fled. Or is fleeing, right now.",
+      "opts": [
+        "\"Navigation. Any recent departures from the surface, or orbit?\""
+      ]
+    },
+    "SD7SqarasVisitAgentComms5": {
+      "en": "\"$PlayerSirOrMadam. An unauthorized ship, transponder off, just cut through the parking orbits. Traffic control - well, that's what they claim to be - they've very unhappy, demanding a 'fine'-\" ",
+      "opts": [
+        "\"Understood. Prep the $shipOrFleet.\""
+      ]
+    },
+    "SD7SqarasVisitAgentComms5raid": {
+      "en": "\"$PlayerSirOrMadam. An unauthorized ship, transponder off, just cut through the parking orbits. Traffic control - well, er, that's what they claim to be - they think it's part of the raid and are calling for it to be shot down. Looking like they're leaving in a hurry.\"",
+      "opts": [
+        "\"Understood. Prep the $shipOrFleet.\""
+      ]
+    },
+    "SD7SqarasVisitAgentComms6": {
+      "en": "Jason Korin, heir to Andrada, is dead. Shot and killed, if the criminal is to be believed. And not by a Diktat agent. Not this Diktat agent, anyway.\n\nYou have no doubt that Macario is capable of arranging countless layers of betrayal and deception.\n\nIf you leave now, you might catch the fleeing ship."
+    },
+    "SD7SqarasVisitAgentComms6b": {
+      "en": "This Diktat agent is fleeing with proof - thanks to new discoveries by K-O Jove - that the heir to Andrada is dead.\n\nWas it truly an accident? An agent of the Diktat didn't do it. At least, this agent of the Diktat didn't do it.\n\nIf you leave now, you might catch the fleeing ship."
+    },
+    "SD7SqarasAgentComms": {
+      "en": "The comms connect and the holo flickers begrudgingly to life.\n\n\"Rogue $shipOrFleet - break away from intercept immediately! You have no business with me.\""
+    },
+    "SD7SqarasAgentCommsOpts": {
+      "opts": [
+        "\"I need to ask you some questions.\"",
+        "\"Are you working for Dolos Macario?\"",
+        "\"How did you know about Jason Korin?\"",
+        "\"Halt or I will open fire!\""
+      ]
+    },
+    "SD7SqarasAgentCommsOptsSD": {
+      "opts": [
+        "\"Greetings, I bear a commission of the Sindrian Diktat.\" (transmit ID)",
+        "\"I need to ask you some questions.\"",
+        "\"Are you working for Dolos Macario?\"",
+        "\"How did you know about Jason Korin?\"",
+        "\"Halt or I will open fire!\""
+      ]
+    },
+    "SD7SqarasAgentCommsSD1": {
+      "en": "\"I- confirming...\" $HeOrShe looks conflicted, then something gives. \"Received and acknowledged.\"\n\n\"If this is legitimate, then I order you to break off pursuit immediately. I am bound to secrecy and I invoke, by your oath and commission, your own pledge of unquestioning loyalty. This is not your business, captain.\"\n\n\"Glory to the Sindrian Diktat!\" $heOrShe shouts.",
+      "opts": [
+        "\"I must ask clarification. I, too, serve an essential mission...\"",
+        "\"Glory to the Sindrian Diktat!\""
+      ]
+    },
+    "SD7SqarasAgentComms1a": {
+      "en": "\"Negative. Cutting comms.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasAgentComms1b": {
+      "en": "$HeOrShe ignores your question.\n\n\"I repeat, change course immediately or this will be considered a hostile act in violation of interfactional law! Cutting comms.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasAgentComms1c": {
+      "en": "$HeOrShe ignores your question.\n\n\"I repeat, change course immediately or this will be considered a hostile act in violation of interfactional law! Cutting comms.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasAgentComms1d": {
+      "en": "\"Negative. Cutting comms.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasAgentComms2": {
+      "en": "The link snaps off."
+    },
+    "SD7SQarasAgentDefeated": {
+      "en": "Your crew pulls an escape pod from the debris-field.",
+      "opts": [
+        "Interrogate the Diktat agent"
+      ]
+    },
+    "SD7SqarasAgentTalk": {
+      "en": "* * *\n\nYou enter the brig, flanked by bodyguards."
+    },
+    "SD7SqarasAgentTalk1": {
+      "en": "The $post stares up at you defiantly.\n\n\"$Rank $personName. 49863475.\"\n\n$HeOrShe shuts up and glares at you.",
+      "opts": [
+        "\"Do you work for Dolos Macario?\"",
+        "\"Would you care for some water?\"",
+        "\"That's not quite how this is going to work.\" (draw your sidearm)"
+      ]
+    },
+    "SD7SqarasAgentTalk1sd": {
+      "en": "The $post stares up at you hatefully.\n\n\"You're a degenerate traitor. An infiltrator, terrorist, and liar.\"\n\n$HeOrShe seems to consider more insults to hurl, but instead shuts up and glares at you.",
+      "opts": [
+        "\"I am no traitor! How am I to know you are not a traitor yourself?\"",
+        "\"Do you work for Dolos Macario?\"",
+        "\"Would you care for some water?\"",
+        "\"That's not quite how this is going to work.\" (draw your sidearm)"
+      ]
+    },
+    "SD7SqarasAgentTalk2sd": {
+      "en": "A look of contempt grows upon $hisOrHer face.\n\n\"You proved yourself faithless by attacking me after I ordered you to cease. I serve the Supreme Executor, Philip Andrada, Lion of Sindria, Conqueror of Askonia! He lives undefeated, his blood immortal!\"\n\nA look of triumph crosses $hisOrHer face.\n\nThen a flinch. $HisOrHer eyes go glassy. Blood starts to drip from the side of $hisOrHer mouth as $heOrShe slumps in $hisOrHer restraints.",
+      "opts": [
+        "\"Medic!\"",
+        "\"...Someone clean this up.\""
+      ]
+    },
+    "SD7SqarasAgentTalk2a": {
+      "en": "A look of... understanding, perhaps, grows upon $hisOrHer face.\n\n\"I serve the Supreme Executor, Philip Andrada, Lion of Sindria, Conqueror of Askonia! He lives undefeated, his blood immortal!\"\n\nA look of triumph crosses $hisOrHer face.\n\nThen a flinch. $HisOrHer eyes go glassy. Blood starts to drip from the side of $hisOrHer mouth as $heOrShe slumps in $hisOrHer restraints.",
+      "opts": [
+        "\"Medic!\"",
+        "\"...Someone clean this up.\""
+      ]
+    },
+    "SD7SqarasAgentTalk2b": {
+      "en": "\"I won't pollute my essence with your mixture,\" $heOrShe spits.",
+      "opts": [
+        "\"Look, you're going to need to drink sooner or later. Let's make this easy.\"",
+        "\"Do you work for Dolos Macario?\"",
+        "\"If that's how you're going to be...\" (draw your sidearm)"
+      ]
+    },
+    "SD7SqarasAgentTalk2b2": {
+      "en": "\"Never. I choose hardship - and purity.\"\n\n\"I choose the Lion of Sindria! Long live Supreme Executor Philip Andrada, Conqueror of Askonia! He lives forever undefeated, his blood immortal!\"\n\nA look of triumph, ecstatic, crosses $hisOrHer face. Then a flinch. $HisOrHer eyes go glassy. Blood starts to drip from the side of $hisOrHer mouth as $heOrShe slumps in $hisOrHer restraints.",
+      "opts": [
+        "\"Medic!\"",
+        "\"...Someone clean this up.\""
+      ]
+    },
+    "SD7SqarasAgentTalk2c": {
+      "en": "A look of triumph crosses $hisOrHer face.\n\n\"I die for Supreme Executor Philip Andrada, the Lion of Sindria, Conqueror of Askonia! He lives undefeated, his blood immortal!\"\n\nA flinch. $HisOrHer eyes go glassy. Blood starts to drip from the side of $hisOrHer mouth as $heOrShe slumps in $hisOrHer restraints.",
+      "opts": [
+        "\"Medic!\"",
+        "\"...Someone clean this up.\""
+      ]
+    },
+    "SD7SqarasAgentTalkOutA": {
+      "en": "There's nothing to be done.\n\nThe poison was quite potent and immediate. It was held in a small bladder of flesh integrated into the agent's cheek. It would appear on scans as a benign cyst, perhaps, or a small blister."
+    },
+    "SD7SqarasAgentTalkOutB": {
+      "en": "There was nothing to be done.\n\nThe poison was quite potent and immediate. It was held in a small bladder of flesh integrated into the Diktat agent's cheek. It'd appear on scans as a benign cyst, perhaps, or a small blister."
+    },
+    "SD7SqarasAgentData1": {
+      "en": "Your tech officer hovers meekly behind you, TriPad held in both hands.",
+      "opts": [
+        "\"What did you find?\""
+      ]
+    },
+    "SD7SqarasAgentData2mercy": {
+      "en": "Tech looks almost apologetic."
+    },
+    "SD7SqarasAgentData2ruthless": {
+      "en": "Tech doesn't quite flinch at your voice."
+    },
+    "SD7SqarasAgentData2": {
+      "en": "\"The Diktat...\" a glance in the direction of the medbay. Or its mortuary. \"-ran a wipe before they were intercepted.\"\n\nTech lifts the TriPad, looks at it, then thinks better of it.\n\n\"It was thorough. There's no useful data. Main systems scrubbed, same for personal devices. Can't say whether the data was transmitted or handed off in some form before fleeing Qaras.\"\n\nThey nervously wait a moment, then speak, \"Material analysis, however...\"",
+      "opts": [
+        "\"Material analysis of what?\""
+      ]
+    },
+    "SD7SqarasAgentData3": {
+      "en": "\"Um. Personal effects. And the ship. It can tell us about where they're from, where they've been, where repairs were made...\"",
+      "opts": [
+        "\"And does that tell us anything useful?\""
+      ]
+    },
+    "SD7SqarasAgentData4": {
+      "en": "\"Crew were a handful of mercs, freelancers, pirates recruited from across the Sector. The ship was refurbished and purchased on Cethlenn.\"\n\nNothing useful.\n\nTech clears their throat, quite aware of this. \"What's interesting is the... former prisoner's uniform. It's not custom-fitted.\"\n\n\"For any officer of the Sindrian Diktat, the uniform is extremely important. It's not fake, but it is standard-issue. Unmodified, barely worn. The identity, the name, the rank? I believe they're all false. Clearly this agent was loyal to... the death, but...\""
+    },
+    "SD7SqarasAgentData4opts": {
+      "opts": [
+        "\"So no clear answers.\""
+      ]
+    },
+    "SD7SqarasAgentData4optsSD": {
+      "opts": [
+        "\"Loyal to who? We have no clear answers.\""
+      ]
+    },
+    "SD7SqarasAgentData5": {
+      "en": "\"No,\" Tech admits. \"But it tells you they were trying to hide and had access to official supplies. It could be stolen, but from all indications...\"\n\nThis time they don't glance down the corridor.\n\n\"It was an inside job. From inside the Sindrian Diktat.\"\n\n\"$PlayerSirOrMadam,\" your tech officer concludes, then scurries off clutching their TriPad.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SD7SqarasAgentData5sd": {
+      "en": "\"No,\" Tech admits. \"But it tells you they were trying to hide and had access to official supplies. It could be stolen, but from all indications...\"\n\nThis time they don't glance down the corridor. \"It was an inside job. From inside the Sindrian Diktat.\"\n\n\"$PlayerSirOrMadam,\" your tech officer concludes, then scurries off clutching their TriPad.\n\nA disturbing notion. But not unexpected in light of your experience which began with Yannick Ram.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SD7SgaDevMenuOption": {
+      "opts": [
+        ">> (dev) SD7S Hercules test options"
+      ]
+    },
+    "SD7SgaDevMenuOptionSel": {
+      "opts": [
+        "SD7S start initial Baird convo",
+        "jump to ending conv w Herc",
+        "jump to ending conv w Herc (told dont talk to him)",
+        "set player said they trust Baird (to Daud)",
+        "set player said they DONT trust Baird (to Daud)",
+        "give me a bunch of SP please",
+        "Back"
+      ]
+    },
+    "SD7SgaDevOptTrustBaird": {
+      "en": "player.saidTrustBaird++"
+    },
+    "SD7SgaDevOptDistrustBaird": {
+      "en": "player.saidDistrustBaird++"
+    },
+    "SD7SgaDevOptSelBaird": {
+      "en": "DEV starting Baird convo\n(also setting player.metBaird to true)",
+      "opts": [
+        "\"I need to speak with you about an academician.\""
+      ]
+    },
+    "SD7SgaTalkToBairdOption": {
+      "opts": [
+        "\"I need to speak with you about an academician.\""
+      ]
+    },
+    "SD7SgaOptionBairdPre": {
+      "en": "\"'An academician'.\" She looks at you over her spectacles.\n\n\"I regret to suppose this is not about one involved in the essential, time-sensitive work I've tasked you with facilitating.\"\n\n\"Speak.\" She doesn't take the time to sigh, but she'd like to. \"I have little time for distractions.\"",
+      "opts": [
+        "\"His name is Hercules Cyrino.\"",
+        "\"He's a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SgaOptionBairdNope": {
+      "en": "\"If there is a personnel matter you wish to discuss, take it to the relevant department head.\" Her tone is cold, very cold.\n\n\"Speak now if there is a matter of my tasks for you to discuss. Otherwise.\" She leaves it unsaid. "
+    },
+    "SD7SgaOptionBaird2a": {
+      "en": "Now she sighs. Her fingers give a twitch prompting a twinkle across her spectacles.\n\n\"Assistant Academician Hercules Cyrino. Post-Collapse History.\"\n\nHer eyes focus back on you. \"The problem is what, exactly?\"",
+      "opts": [
+        "\"He's a clone of Philip Andrada.\"",
+        "\"You know what, never mind.\""
+      ]
+    },
+    "SD7SgaOptionBaird2b": {
+      "en": "Now she sighs.\n\n\"If you were to waste my time with some theory, captain, I'd be terribly disappointed. I'm comforted by the knowledge that you would not be so stupid as that.\"\n\nShe pauses, leaving a merciless void in the conversation for you to fill with answers.\n\nAnd good ones.\n\nQuickly."
+    },
+    "SD7SgaOptionBaird2c": {
+      "en": "You catch just the beginning of an eye-roll as the comms shut off without ceremony."
+    },
+    "SD7SgaOptionBaird2bOptsA": {
+      "opts": [
+        "\"His name is Hercules Cyrino. I acquired intel meant for Dolos Macario.\"",
+        "\"I'm not here to pass some test for you. Is my word not enough?\""
+      ]
+    },
+    "SD7SgaOptionBaird2bOptsB": {
+      "opts": [
+        "\"I acquired an intel archive intended for Dolos Macario.\"",
+        "\"I'm not here to pass some test for you. Is my word not enough?\""
+      ]
+    },
+    "SD7SgaOptionBaird3a": {
+      "en": "\"I see,\" she says, tone neutral. \"May I examine this 'intel'?\"",
+      "opts": [
+        "Transmit the ANDRADA-HERCULES archive",
+        "\"Giving you the files would put you in danger, provost.\"",
+        "\"I'm not here to pass some test for you. Is my word not enough?\""
+      ]
+    },
+    "SD7SgaOptionBaird3b": {
+      "en": "\"Good-bye, captain,\" she says.\n\nThe comms cut."
+    },
+    "SD7SgaOptionBaird3d": {
+      "en": "\"Concern noted,\" she says."
+    },
+    "SD7SgaOptionBaird3c": {
+      "en": "* * *\n\nIt isn't long before she resumes the comms-link. Baird never looks especially happy, and now is no exception.\n\n\"You have not spoken with Assistant Academician Cyrino.\" A statement, not a question. She'd have queried the comms and visitor logs. \"Good.\"\n\n\"I wish to avoid any idealistic excesses that may lead to an Incident,\" she says, empathically enunciating the last word. \"Regrettably, your possession of this information suggests that outside parties may involve themselves in our affairs.\"\n\nShe has a distant look for a moment.\n\n\"I'd prefer the Sindrian Diktat not involve itself in my academy.\""
+    },
+    "SD7SgaBairdOptA": {
+      "opts": [
+        "\"Are you able to protect Hercules?\""
+      ]
+    },
+    "SD7SgaBairdOptB": {
+      "opts": [
+        "\"I can protect Hercules.\""
+      ]
+    },
+    "SD7SgaBairdOptC": {
+      "opts": [
+        "\"You probably decided what to do already, didn't you.\""
+      ]
+    },
+    "SD7SgaBairdOptD": {
+      "opts": [
+        "\"I'll shuttle over and speak with Hercules.\""
+      ]
+    },
+    "SD7SgaBairdOptE": {
+      "en": " ",
+      "opts": [
+        "\"He's Andrada. You need to get rid of him.\""
+      ]
+    },
+    "SD7SgaBairdOptAsel": {
+      "en": "\"I've already given the word to my chief of security,\" she says, as if the matter is closed. \"Steps are being taken.\"\n\n\"Now you've involved yourself quite enough, captain. Focus on the great work, I'll handle the politics.\""
+    },
+    "SD7SgaBairdOptBsel": {
+      "en": "\"That won't be necessary,\" she says. \"You've involved yourself quite enough.\"\n\n\"I've already spoken with my chief of security,\" she says, as if the matter is closed. \"Measures are being taken.\""
+    },
+    "SD7SgaBairdOptCsel": {
+      "en": "A hint of a smile."
+    },
+    "SD7SgaBairdOptDsel": {
+      "en": "\"That won't be necessary.\" She adjusts her spectacles."
+    },
+    "SD7SgaBairdOptEsel": {
+      "en": "She looks thoughtful for a moment, then speaks.\n\n\"His name is Hercules Cyrino, and he is an assistant academician at my academy. Remember that,\" she says.\n\n\"Now you've involved yourself quite enough. My chief of security will handle the matter.\" She lowers her spectacles. \"Focus on the great work, I'll handle the politics of this... distraction.\""
+    },
+    "SD7SgaBairdOut": {
+      "en": "She looks content with herself as she hits the comms cut-off.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SgaBairdOut2": {
+      "en": "You stare into the void of the inactive comms-link."
+    },
+    "SD7SgaBairdOut3a": {
+      "en": "You can't help but think over Provost Baird's reaction to the situation. At the end, she seemed pleased.\n\nWas she putting a brave face on solving a bad situation, a politician's response? Or will Hercules be made an asset, a pawn to be traded?\n\nWhatever you intend, whatever Hercules himself knows or wants, you've given his fate over to Baird.\n\nThere may still be time to speak with him yourself...",
+      "opts": [
+        "Shuttle over and find Hercules Cyrino",
+        "No, Baird will handle the situation"
+      ]
+    },
+    "SD7SgaBairdOut3trust": {
+      "en": "You've expressed your trust in Baird before. She has a vision, and while she can be ruthless in executing it, there's no arguing with results.\n\nPerhaps Hercules has some part to play in that. His intel file said his speciality was Post-Collapse History, did it not? He of all people is in a position to appreciate Baird's abilities.\n\nWhat that means for Hercules, however, is unclear.",
+      "opts": [
+        "Provost Baird knows what she's doing",
+        "Shuttle to the station to find Hercules Cyrino"
+      ]
+    },
+    "SD7SgaBairdOut3distrust": {
+      "en": "You've expressed your distrust of Baird before. She has a way of manipulating people using blackmail, and has no qualms about using force with you as her agent.\n\nHercules is a matter of concern with all the major factions of the Persean Sector. Not for who he is, but for what we represent. He could be Baird's latest pawn.\n\nAnd you've just given him to her.\n\nThere may still be time to speak with him yourself...",
+      "opts": [
+        "Shuttle to the station to find Hercules Cyrino",
+        "No, he's Baird's problem now"
+      ]
+    }
+  }
+}

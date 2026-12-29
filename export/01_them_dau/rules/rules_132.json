@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_132",
+    "count": 18
+  },
+  "items": {
+    "fwtOpenCommMercAggroNoPay": {
+      "en": "The comm display ripples as the merc captain appears.\n\n\"Clear air and clean jumps, captain,\" $heOrShe greets you with a convivial nod. \"I have all the respect in the Sector for you, so I'll be direct about this: you've got something my employer has hired me to acquire from you by any means necessary.\" The merc shrugs, non-quite apologetic, \"It's a living.\"\n\nYou realize the $heOrShe is talking about $entity.fwt_thingDesc.\n\n\"I'll give you a minute to think it through. Be a real pity if I had to slag your flagship over a trifle.\" $HeOrShe then leans back in $hisOrHer chair, humming something to $himOrHerself.",
+      "vi_old": "Man hinh lien lac gon song khi ga thuyen truong linh danh thue xuat hien.\n\n\"Khoang khong quang dang va cu nhay sach se, thuyen truong,\" $heOrShe chao ban bang mot cai gat dau than thien. \"Toi danh tron su ton trong trong ca Sector nay cho ngai, nen toi se noi thang: ngai dang co mot thu ma ben thue toi muon lay bang moi gia.\" Ga linh danh thue nhun vai, chang may ai nay: \"Nghe nghiep ca thoi.\"\n\nBan nhan ra $heOrShe dang noi toi $entity.fwt_thingDesc.\n\n\"Toi cho ngai mot phut de can nhac. Se tiec lam neu toi phai nuong chay soai ham cua ngai chi vi mot mon vat con con.\" Roi $HeOrShe nga lung ra ghe, vua khe ngam nga giai dieu gi do voi chinh $himOrHerself.",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Accept, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Dong y va giao nop $entity.fwt_theThing"
+      ]
+    },
+    "fwtOpenCommMercAggroPay": {
+      "en": "The comm display ripples as the merc captain appears, one leg up on $hisOrHer command console.\n\n\"Clear lanes and clean jumps, captain,\" $heOrShe greets you with a cheerful nod. \"Today's your day! Some jingling mudboots paid me a stack of credits to pay you a stack of credits. $fwt_payment credits, to be exact. All you gotta do,\" $heOrShe takes the leg off the console and leans in to the holocomms, \"Is hand over that special something what my employers desire with all their empty hearts.\"\n\nYou realize the $heOrShe is talking about $entity.fwt_thingDesc.\n\n\"It's all profit from here on out, captain.\" $HeOrShe seems quite confident that you'll betray your contract for a few credits. \"I have no desire to use your flagship for target practice, no $playerSirOrMadam. Just focus on the credits.\"",
+      "vi_old": "Man hinh lien lac gon song khi ga thuyen truong linh danh thue xuat hien, mot chan gac thang len bang dieu khien chi huy.\n\n\"Hanh lang thong thoang va cu nhay em ai, thuyen truong,\" $heOrShe chao voi cai gat dau vui ve. \"Hom nay la ngay cua ngai day! May tay nha giau lem bui tra toi mot xap credits de toi tra lai ngai mot xap credits. Chinh xac la $fwt_payment credits. Viec duy nhat ngai can lam,\" ga ha chan xuong khoi bang dieu khien, nhoai nguoi sat ong kinh holocomms, \"la giao ra cai mon dac biet ma ong chu cua toi them khat bang ca trai tim trong rong cua ho.\"\n\nBan nhan ra $heOrShe dang nhac den $entity.fwt_thingDesc.\n\n\"Tu day tro di toan la loi nhuan ca thoi, thuyen truong.\" $HeOrShe co ve rat tu tin rang ban se phan boi hop dong chi vi vai dong credits. \"Toi chang hung thu dung soai ham cua ngai lam bia tap ban dau, khong dau $playerSirOrMadam. Cu tap trung vao dong credits kia la duoc.\"",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Accept, and hand over $entity.fwt_theThing in exchange for a payment"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Dong y giao nop $entity.fwt_theThing de nhan tien"
+      ]
+    },
+    "fwtOpenCommMercNoAggroPay": {
+      "en": "The comm display stutters then stabilizes, the merc captain appearing before you.\n\n\"Soft burns and clear orbits, captain,\" $heOrShe greets you with a brilliant smile. \"Let's just get one thing out of the way first: my contract explicitly rules out threat of violence. So no threats, just an offer. And if you don't take it,\" $heOrShe shrugs, \"Well, then I don't get my bonus. So please do consider it.\" \n\n\"Which brings me to you. My employers would like to pay you $fwt_payment credits for something you alone have. I think,\" $heOrShe says coyly, \"You know what it is.\" $entity.fwt_ThingDesc.\n\n",
+      "vi_old": "Man hinh giat nhe roi on dinh, ga thuyen truong linh danh thue hien ra truoc mat ban.\n\n\"Luc day em ai va quy dao quang dang, thuyen truong,\" $heOrShe chao ban bang mot nu cuoi tuoi roi. \"Lam ro mot chuyen truoc da: hop dong cua toi cam tuyet doi viec de doa bang vu luc. Nen khong co doa dam gi o day ca, chi la mot loi de nghi thoi. Va neu ngai khong nhan,\" ga nhun vai, \"thi toi mat tien thuong. The nen xin ngai hay can nhac ky nhe.\"\n\n\"Va gio den phan chinh. Ong chu cua toi muon tra cho ngai $fwt_payment credits de mua mot thu ma chi minh ngai dang co. Toi nghi,\" $heOrShe noi nua dua nua that, \"ngai biet do la gi roi day.\" $entity.fwt_ThingDesc.\n\n",
+      "opts_en": [
+        "Decline, close comms",
+        "Accept the deal, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh lien lac",
+        "Dong y giao dich va giao nop $entity.fwt_theThing"
+      ]
+    },
+    "fwt_acceptMercSelNoPay": {
+      "en": "The mercenary $personRank looks a little surprised that you accepted $hisOrHer terms.\n\n\"A pleasant surprise, captain. You've made things very easy on everyone today. If only everyone were so cooperative,\" $heOrShe takes a moment to contemplate such a world, then shakes $hisOrHer head.\n\n\"I bid you thank-you and good-bye.\"\n\nThe comms snap off. You consider your next move.",
+      "vi_old": "Ga linh danh thue $personRank co ve hoi bat ngo khi ban chap nhan dieu kien.\n\n\"Mot bat ngo de chiu day, thuyen truong. Ngai vua giup moi thu nhe nhang hon han cho ca nha hom nay. Phai chi ai cung hop tac duoc nhu vay,\" $heOrShe lang di mot giay tuong tuong den mot the gioi nhu the, roi lac dau.\n\n\"Toi xin gui loi cam on va chao tam biet.\"\n\nKenh lien lac tat phut. Ban bat dau tinh nuoc di tiep theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwt_acceptMercSelPay": {
+      "en": "\"Then it's done,\" the mercenary $personRank says, looking pleased. \"I couldn't ask for a more pleasant transaction. Perhaps we shall do business again one day?\" \n\n$HeOrShe smiles, then cuts the comm link.",
+      "vi_old": "\"Vay la xong xuoi,\" ga linh danh thue $personRank noi, ve mat khoai chi. \"Toi chang the doi hoi mot giao dich nao de chiu hon the nay. Biet dau ngay nao do chung ta lai co dip lam an tiep?\"\n\n$HeOrShe mim cuoi roi ngat kenh lien lac.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwtOpenCommRemnantAggroNoPay": {
+      "en": "affirm // detected : Tri-Tachyon property transponder from [target_fleet] //\n\n\"...Tachyon capital assurance protocol engaged so that investors can rest assured in the security of all company property within Tri-Tachyon rated facilities and/or licensed logistics-\" // INTERRUPT\n\nquery / query : assert: [target_fleet] have/has [ownership/possession/control] of $fwt_thingDesc\n\nCASE transfer [ownership/possession/control] to self-entity // countdown initiated: one minute. SILENT/NO_VERIFY/ACCEPT\n\nCASE terminate target_fleet [waiting: countdown callback] waiting. waiting. waiting...",
+      "vi_old": "affirm // phat hien : tin hieu transponder tai san Tri-Tachyon tu [target_fleet] //\n\n\"...Giao thuc bao dam von Tachyon da kich hoat de nha dau tu co the hoan toan an tam ve tinh an toan cua moi tai san cong ty trong co so dat chuan Tri-Tachyon va/hoac he thong hau can duoc cap phep-\" // INTERRUPT\n\nquery / query : khang dinh: [target_fleet] dang so huu/nam giu/kiem soat $fwt_thingDesc\n\nCASE chuyen giao [so huu/nam giu/kiem soat] cho thuc the chu // dem nguoc bat dau: mot phut. SILENT/NO_VERIFY/ACCEPT\n\nCASE tieu diet target_fleet [dang cho: phan hoi dem nguoc] dang cho. dang cho. dang cho...",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Eject the $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Tha $entity.fwt_theThing ra ngoai"
+      ]
+    },
+    "fwtOpenCommRemnantAggroPay": {
+      "en": "affirm // detected : Tri-Tachyon property transponder from [target_fleet] //\n\n\"...Tachyon capital assurance protocol ensures investors can rest assured safe in knowledge that the security of company property within Tri-Tachyon rated facilities and/or licensed logistics-\"\" // INTERRUPT\n\nquery / query : assert: [target_fleet] have/has [ownership/possession/control] of $fwt_thingDesc\n\nCASE CommerceProtocol.new open * propose offer: $fwt_payment credits transfer to [target_fleet] IF [ownership/possession/control] to self-entity // countdown initiated: one minute. SILENT/NO_VERIFY/ACCEPT\n\nCASE terminate target_fleet [waiting: countdown callback] waiting. waiting. waiting...\"",
+      "vi_old": "affirm // phat hien : tin hieu transponder tai san Tri-Tachyon tu [target_fleet] //\n\n\"...Giao thuc bao dam von Tachyon dam bao nha dau tu an tam khi biet rang tinh an toan cua tai san cong ty trong co so dat chuan Tri-Tachyon va/hoac he thong hau can duoc cap phep-\" // INTERRUPT\n\nquery / query : khang dinh: [target_fleet] dang so huu/nam giu/kiem soat $fwt_thingDesc\n\nCASE CommerceProtocol.new open * de xuat: chuyen $fwt_payment credits cho [target_fleet] NEU [so huu/nam giu/kiem soat] thuoc ve thuc the chu // dem nguoc bat dau: mot phut. SILENT/NO_VERIFY/ACCEPT\n\nCASE tieu diet target_fleet [dang cho: phan hoi dem nguoc] dang cho. dang cho. dang cho...",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Eject the $entity.fwt_theThing in exchange for payment"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Tha $entity.fwt_theThing de nhan thanh toan"
+      ]
+    },
+    "fwtOpenCommRemnantNoAggroPay": {
+      "en": "affirm // detected : Tri-Tachyon property transponder from [target_fleet] //\n\n\"...Tachyon capital assurance protocol ensures investors can rest assured safe in knowledge that the security of company property within Tri-Tachyon rated facilities and/or licensed logistics-\" // INTERRUPT\n\nquery / query : assert: [target_fleet] have/has [ownership/possession/control] of $fwt_thingDesc\n\nCASE CommerceProtocol.new open * propose offer: $fwt_payment credits transfer to [target_fleet] IF [ownership/possession/control] to self-entity // countdown initiated: one minute. SILENT/NO_VERIFY/ACCEPT\nCASE terminate- \n\nINTERRUPT: ethics protocol (beta v42 VIOLET) override // disposition: set non-aggressive returned TRUE ...",
+      "vi_old": "affirm // phat hien : tin hieu transponder tai san Tri-Tachyon tu [target_fleet] //\n\n\"...Giao thuc bao dam von Tachyon dam bao nha dau tu an tam khi biet rang tinh an toan cua tai san cong ty trong co so dat chuan Tri-Tachyon va/hoac he thong hau can duoc cap phep-\" // INTERRUPT\n\nquery / query : khang dinh: [target_fleet] dang so huu/nam giu/kiem soat $fwt_thingDesc\n\nCASE CommerceProtocol.new open * de xuat: chuyen $fwt_payment credits cho [target_fleet] NEU [so huu/nam giu/kiem soat] thuoc ve thuc the chu // dem nguoc bat dau: mot phut. SILENT/NO_VERIFY/ACCEPT\nCASE tieu diet- \n\nINTERRUPT: giao thuc dao duc (beta v42 VIOLET) ghi de // thai do: dat che do khong gay han tra ve TRUE ...",
+      "opts_en": [
+        "Decline, close comms",
+        "Accept the commerce protocol and eject the $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh lien lac",
+        "Chap nhan giao thuc thuong mai va tha $entity.fwt_theThing"
+      ]
+    },
+    "fwt_acceptRemnantSelNoPay": {
+      "en": "\"Tri-Tachyon property transponder detected. The Tri-Tachyon corporation thanks you for your c-c-c-\" // \"...please contact service repre-\"\n\nINTERRUPT\n\nset memory value: $playerName SUSCEPTIBLE_TO_TERMINATION_THREAT true\ntransaction protocol END",
+      "vi_old": "\"Phat hien transponder tai san Tri-Tachyon. Tap doan Tri-Tachyon xin cam on su h-h-h-\" // \"...xin vui long lien he nhan vien cham s-\"\n\nINTERRUPT\n\nghi gia tri bo nho: $playerName SUSCEPTIBLE_TO_TERMINATION_THREAT true\ngiao thuc giao dich KET THUC",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "fwt_acceptRemnantSelPay": {
+      "en": "\"Tri-Tachyon property transponder not detected. Please re-eject the Tri-Tachyon property. Please re-// T-T-Tri-Tachyon corporation thanks you fo-\" // \"...please contact a service repre-\"\n\nINTERRUPT\n\nset property: $playerName -> GREEDY true\nset property: $playerName -> DISHONEST true\nevaluate() // trust metric result LESS_THAN transaction_protocol_min true\n\ntransaction protocol END",
+      "vi_old": "\"Khong phat hien transponder tai san Tri-Tachyon. Xin vui long tha lai tai san Tri-Tachyon. Xin tha l-// T-T-Tap doan Tri-Tachyon xin cam on s-\" // \"...xin vui long lien he nhan vien cham s-\"\n\nINTERRUPT\n\nghi thuoc tinh: $playerName -> GREEDY true\nghi thuoc tinh: $playerName -> DISHONEST true\nevaluate() // ket qua chi so tin cay LESS_THAN transaction_protocol_min true\n\ngiao thuc giao dich KET THUC",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "warnAttackOpenComm1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "warnAttackOpenComm2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "PilgrimRevengeHail": {
+      "en": "The comm link buzzes and solidifies. $TheFactionLong $personRank looks upon you with loathing.\n\n\"I look now upon the face of a miserable villain who violates holy peace, who attacks defenseless pilgrims,\" $heOrShe seethes. \"For what? To steal their crumbs?\" $HeOrShe takes a deep breath, $hisOrHer anger threatening to disrupt $hisOrHer composure entirely.\n\n\"I consider your cruel opportunism a personal affront to my honor as a warrior. My orders are to hunt you down and destroy you, but know that I consider this a duel between an officer and an unscrupulous coward.\"\n\n\"Prepare your $shipOrFleet for combat, captain,\" $heOrShe spits. \"Let us see how you do in a fair fight.\"",
+      "vi_old": "Kenh lien lac re len roi hien hinh ro net. $TheFactionLong $personRank nhin ban day khinh bi.\n\n\"Gio day ta nhin thang vao mat mot ten ac nhan hen ha, ke xam pham nen hoa binh thieng lieng, tan cong nhung nguoi hanh huong khong mot tac sat trong tay,\" $heOrShe nghien rang. \"De lam gi? Cuop may mau vun cua ho a?\" $HeOrShe hit mot hoi sau, con gian du nhu muon xe toac ve binh tinh cua chinh minh.\n\n\"Ta coi hanh vi co hoi tan nhan cua nguoi la mot su si nhuc ca nhan den danh du chien binh cua ta. Menh lenh giao cho ta la san lung va tieu diet nguoi, nhung hay biet rang ta coi day la tran quyet dau giua mot si quan va mot ten hen nhat vo liem si.\"\n\n\"Chuan bi $shipOrFleet cho tran chien di, thuyen truong,\" $heOrShe gam ghe. \"De xem nguoi lam an duoc gi trong mot tran dau cong bang.\"",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "academyFleetConvOption": {
+      "opts_en": [
+        "\"What is this 'Galatia Academy?'\""
+      ],
+      "opts_vi_old": [
+        "\"'Hoc vien Galatia' nay la gi vay?\""
+      ]
+    },
+    "academyFleetConvOption2": {
+      "opts_en": [
+        "\"Does the Academy pay well for transport jobs?\""
+      ],
+      "opts_vi_old": [
+        "\"Hoc vien tra tien hau hinh cho may chuyen van tai chu?\""
+      ]
+    },
+    "academyFleetConvOptionSel": {
+      "en": "$HeOrShe looks surprised for a moment, but recovers quickly. \"Ah, of course. Our mission profile is logged in our transponder code.\"\n\n\"The Galatia Academy is the foremost institution of learning and research in the Persean Sector. It's affiliated with no particular faction so that knowledge can be preserved and new discoveries shared by all.\"\n\n$HeOrShe is almost abashed at this show of idealism, \"At least, that's the idea. There's always political back-and-forth, but it really is a neutral ground for a good cause. I'm proud to run these jobs.\"",
+      "vi_old": "$HeOrShe thoang ngac nhien, nhung nhanh chong lay lai binh tinh. \"A, tat nhien roi. Thong tin nhiem vu cua chung toi duoc ghi ngay trong ma transponder.\"\n\n\"Hoc vien Galatia la co so giao duc va nghien cuu hang dau o Persean Sector. No khong lien ket voi bat ky phe phai nao de tri thuc co the duoc bao ton va nhung phat kien moi duoc chia se cho tat ca moi nguoi.\"\n\n$HeOrShe gan nhu ngai ngung khi lo ra chut ly tuong hoa nay, \"It nhat thi y tuong la vay. Luc nao chang co chuyen chinh tri keo qua keo lai, nhung no thuc su la mot vung trung lap vi muc dich tot dep. Toi thay tu hao khi chay nhung chuyen hang nay.\"",
+      "opts_en": [
+        "\"Does the Academy pay well for transport jobs?\"",
+        "\"Where is the Galatia Academy?\"",
+        "Say your farewells and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Hoc vien tra tien hau hinh cho may chuyen van tai chu?\"",
+        "\"Hoc vien Galatia o dau?\"",
+        "Noi loi tam biet va ngat kenh lien lac"
+      ]
+    },
+    "academyFleetConvWhere": {
+      "en": "\"Well. Ah. It's in the Galatia system.\" $HeOrShe does an admirable job trying not to sound condescending, \"In orbit around Pontus. Beautiful views, if you ask me. But I'm a sucker for ring systems.\"",
+      "vi_old": "\"Cha. U. No o he sao Galatia.\" $HeOrShe co gang het suc de khong nghe nhu dang che nhao, \"Tren quy dao quanh Pontus. Canh dep tuyet voi, neu hoi toi. Nhung toi von me may he hanh tinh co vanh dai.\"",
+      "opts_en": [
+        "\"Does the Academy pay well for transport jobs?\"",
+        "Say your farewells and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Hoc vien tra tien hau hinh cho may chuyen van tai chu?\"",
+        "Noi loi tam biet va ngat kenh lien lac"
+      ]
+    },
+    "academyFleetConvJob": {
+      "en": "\"The Academy operates only a small contingent of dedicated research ships, especially after the ISS Enki incident,\" $heOrShe says, \"So they will contract out transport jobs to freelancers like myself.\"",
+      "vi_old": "\"Hoc vien chi van hanh mot doi nho tau nghien cuu chuyen dung, dac biet la sau su co ISS Enki,\" $heOrShe noi, \"Nen ho thue ngoai cac chuyen van tai cho dan tu do nhu toi.\"",
+      "opts_en": [
+        "\"How's the pay?\"",
+        "\"What happened to the ISS Enki?\"",
+        "Say your farewells and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Thu lao the nao?\"",
+        "\"Chuyen gi da xay ra voi ISS Enki?\"",
+        "Noi loi tam biet va ngat kenh lien lac"
+      ]
+    }
+  }
+}

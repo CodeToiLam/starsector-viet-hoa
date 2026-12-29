@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_019",
+    "count": 70
+  },
+  "items": {
+    "lkeMazBarAgentRespSiyavong4": {
+      "en": "Before long, you have the munisec officer silent and near-tears across from you in a booth while you browse local security reports on their datapad using their own login.\n\nYou find exactly what you need - Nile Virens, local Pather strongman. Operates compounds in all the major Luddic population centers.\n\nAfter transferring the information to your own TriPad you toss the officer's datapad across the table. He is too slow to catch it, and it clatters to the ground.",
+      "opts": [
+        "Leave without a word",
+        "\"Your cooperation will be noted.\""
+      ]
+    },
+    "LKEaskMazalotBarEndC": {
+      "en": "The agent's eyes light up at this, and their mouth opens to speak more - but you've already turned away."
+    },
+    "LKEmazalotFreebieAdvance0": {
+      "en": "Your comms officer pings you unexpectedly.\n\n\"$PlayerSirOrMadam. I received an unusual communication which- I thought it should be brought to your attention.\"",
+      "opts": [
+        "\"What is it?\""
+      ]
+    },
+    "LKEmazalotFreebieAdvance1": {
+      "en": "\"$PlayerSirOrMadam. Someone who claims to work for a man named 'Virens' commed to invite you to a meeting. I did not... at first think to bring it to your attention until the details could be verified.\"\n\n\"Well, ah,\" they twitch nervously. \"We verified the details.\"",
+      "opts": [
+        "\"And?\""
+      ]
+    },
+    "LKEmazalotFreebieAdvance2": {
+      "en": "And indeed, as your comms officer explains, it turns out that one Nile Virens figures prominently in Mazalot as the leader (alleged) of the local branch of the Luddic Path, though none of the mainstream media or data outlets state this apparently unspoken-by-agreement fact. Virens legally runs a number of charities; Pather fronts (allegedly), and owns properties in most of the significant Luddic-majority settlements on Mazalot.\n\nIt's not difficult to read between the lines. Just dangerous.\n\nUnless you are someone who employs top-credit bodyguards and operates a private battlefleet.",
+      "opts": [
+        "Someone like me"
+      ]
+    },
+    "LKEmazalotFreebieAdvance3": {
+      "en": "It's almost shocking that Virens hasn't been arrested already, but his status is a political minefield for the Mazalot Unification Authority. To crack down might instigate another uprising. To not crack down allows Pather influence to simmer just under the boiling point.\n\nAnd now, Nile Virens has invited you for tea.\n\nYour officers, of course, have rapidly assembled a tactical report on Virens' holdings for your review."
+    },
+    "lkeVirensCommGreeting": {
+      "en": "You execute the command to open comms for Nile Virens. Your interface links to the MUA network, its motto blinking for a moment - something about \"diversity of belief and good order\" - then forwards through a series of ancient off-the-forge low-power relays displaying embedded logos of the long-dead megacorp that once claimed ownership of the hardware.\n\nYour request hangs in the limbo, request bouncing between nodes on the Mazalot network.\n\nNile Virens isn't answering.",
+      "opts": [
+        "Have your comms officer babysit the link request",
+        "Cut the comm link"
+      ]
+    },
+    "lkeVirensCommsFirstWait": {
+      "en": "Your comms officer replies with an appropriately professional level of enthusiasm to the tedious task. In the meantime, you turn to certain routine obligations of running a $shipOrFleet.",
+      "opts": [
+        "Close the comms interface"
+      ]
+    },
+    "lkeVirensComms2": {
+      "en": "Mere minutes later, your comms officer pings you with an update.\n\nNile Virens never activated the comms; it seems that he \"doesn't use comms\". But someone who claimed to be an associate did respond, finally, and has relayed an invitation...",
+      "opts": [
+        "\"He's invited me for tea, hasn't he.\""
+      ]
+    },
+    "lkeVirensComms3": {
+      "en": "\"Um,\" your comms officer is caught off guard. \"Yes, $playerSirOrMadam, he has. For tea.\"\n\nYou consider your options."
+    },
+    "lkeVirensCommsSedgeAside": {
+      "en": "It is possible that word of your killing of Sedge has made its way to Virens, whether he uses comms or not. You imagine that he may take a dim view of your action on Chalcedon."
+    },
+    "LKEshuttleToVirens": {
+      "opts": [
+        "Take a shuttle down to meet with Nile Virens"
+      ]
+    },
+    "LKEshuttleToVirens1": {
+      "en": "From the shuttle you admire the atmospheric display resulting from Mazalot's strong magnetic field; spectra flare and break like ocean waves.\n\nYour shuttle is unaffected aside from extra cleanup processing required by the comms and nav systems. \n\nYou land on the outskirts of some Luddic-majority town in what passes for a spaceport: a field of baked gray dust. A long row of sheds might be traffic control, warehouses, or a barn for all you know.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEshuttleToVirens2": {
+      "en": "A pair of militants wearing dust masks meet you. They're armed, but not conspicuously so.\n\nThey lead you through a town of sun-baked brick and slowly corroding salvage. Bright paint and lush gardens manage, just, to stave off a sense of apocalyptic decay.\n\nSoon, you find yourself before a large compound with doors of etched metal. The militants are met by another pair, similarly armed. The most senior among them lowers his mask."
+    },
+    "LKEshuttleToVirens2b": {
+      "en": "\"$PlayerName. Blessed peace this day. Please, $playerSirOrMadam, follow me.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEshuttleToVirens2a": {
+      "en": "\"$PlayerName. Blessed peace,\" he says, and hesitates. \n\n\"Please. Your weapon.\" He indicates your sidearm.",
+      "opts": [
+        "Hand over your sidearm",
+        "\"Don't worry, I'm not here to shoot anyone.\"",
+        "\"I will not surrender my sidearm.\"",
+        "\"You'll have to take it from my cold, dead hands.\"",
+        "Return to your shuttle"
+      ]
+    },
+    "LKEvirensGunCheckA": {
+      "en": "The lead guard accepts it with both hands, giving a little bow, then tucks it into a holster on the front of his webbing. \n\nA place of honor? Or at least a visible demonstration that he's going to keep a close eye on your gun.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEvirensGunCheckB": {
+      "en": "The guards glance nervously at one another. Someone mutters something at the edge of your hearing.\n\nThe leader gives a hiss and they shut up.\n\n\"Please, if you would,\" he says. \"You are a guest of Brother Virens. He guarantees your safety on this world.\""
+    },
+    "LKEvirensGunCheckC": {
+      "en": "The guards glance nervously at one another, muttering. The leader gives a hiss and they shut up.\n\n\"Please, if you would,\" he says. \"You are a guest of Brother Virens. You will not be touched on this world.\""
+    },
+    "LKEvirensGunCheckD": {
+      "en": "The leader almost looks sad for a moment, then something shifts in his eyes and his expression is left dull but alert.\n\n\"Then you will not meet with Brother Virens,\" he says. \"We shall return to your shuttle.\"\n\nThe other guards are tense.",
+      "opts": [
+        "Return to your shuttle"
+      ]
+    },
+    "LKEvirensGunCheckE": {
+      "en": "Virens' militants escort you back through town. You see clearly now how the population avoids your route, and how you haven't, in fact, seen any MUA personnel. Anywhere.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "LKEvirensEarlyExit1": {
+      "en": "You return to your $shipOrFleet without having met Virens.\n\nIt seems that he will only meet you if you are totally defanged. Perhaps he does not believe that your marines could 'invite' him to meet you."
+    },
+    "LKEshuttleToVirens3": {
+      "en": "The lead guard does a quick one-two knock on the doors and they swing open. \n\nThe air is cool, the walls hung with cloth woven in bright patterns; wooden furniture prevails. A clean, earthy scent hangs in the air. You are overcome by a sense of ancient wealth - entirely underwhelming compared to the palaces of Eventide or a Tri-Tachyon executive's chateau, but here, you can tell that every object, every surface, has been transformed by the hand and muscle of human beings alone.\n\nYou are led up stairs - wooden, creaking unsettlingly - to a room overlooking an interior courtyard garden. The silhouette of a man stirs at your presence.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEvirensStart": {
+      "en": "\"Blessed peace upon you,\" the man says, turning toward you. \"I am Nile Virens. I invite you to sit with me.\"\n\nA finely-carved table is set with a tea set, simple in form and painted with delicate natural motifs."
+    },
+    "LKEvirensStart0a": {
+      "en": "You are gaining a sense for the quality of tea by the scent hanging in the air after boiling water is freshly poured.\n\nThis is a fine blend.",
+      "opts": [
+        "Sit and drink",
+        "Remain standing"
+      ]
+    },
+    "LKEvirensStart0b": {
+      "en": "With all this dealing with Luddics, you realize that you're starting to develop a sense for the quality of tea by the scent hanging in the air after boiling water is freshly poured.\n\nThis is the good stuff.",
+      "opts": [
+        "Sit and drink",
+        "Remain standing"
+      ]
+    },
+    "LKEvirensStartA": {
+      "en": "You sit, and Virens pours two cups, then motions for you to choose your pick of the two.\n\nAfter you do, he holds the cup up for a moment and inhales the steam."
+    },
+    "LKEvirensStartB": {
+      "en": "A frown begins in his brow but fails to materialize on his mouth.\n\n\"I respect that you shall do as you wish, $playerSirOrMadam,\" he says, and pours a cup for himself. \"My invitation stands, and you have my hospitality regardless.\""
+    },
+    "LKEvirensConvOptB": {
+      "opts": [
+        "\"Why did you invite me here?\""
+      ]
+    },
+    "LKEvirensConvOptA": {
+      "opts": [
+        "\"I'm looking for a man called Jethro Bornanew.\""
+      ]
+    },
+    "LKEvirensConvOptC": {
+      "opts": [
+        "\"Why did you take my sidearm?\""
+      ]
+    },
+    "LKEvirensConvOptD": {
+      "opts": [
+        "\"You're a lot more polite than Sedge.\""
+      ]
+    },
+    "LKEvirensConvOptE": {
+      "opts": [
+        "\"How does a man like you ally yourself with a man like Sedge?\""
+      ]
+    },
+    "LKEvirensConvOptF": {
+      "opts": [
+        "Sit and take a cup of tea"
+      ]
+    },
+    "LKEvirensSitForTea": {
+      "en": "Virens acknowledges your act with a nod, and raises his cup to you before sipping some tea."
+    },
+    "LKEvirensWhyInvite": {
+      "en": "\"If I didn't bring you in now, it seems you'd ask everyone in the system about Jethro Bornanew, about the Luddic Path, and ultimately, about me.\" \n\n\"You are blessedly persistent,\" he smiles indulgently. \"Dangerously persistent, if left to your devices, I suspect. Others would ask why you're asking. The MUA would ask why you're asking. Too much of this asking, asking, asking. It upsets delicate things.\"\n\nAs he speaks, he reaches out and almost, but not quite, touches the fine teapot. He seems to realize what he is doing and pulls back."
+    },
+    "LKEvirensAskSidearm": {
+      "en": "He gives you a funny look.\n\n\"Sedge. On Chalcedon.\" He raises his eyebrows, \"In the back? Surely you will not begrudge my caution.\""
+    },
+    "LKEvirensPoliteSedge": {
+      "en": "Virens' mouth draws a thin line. \"He is... was... not a polite man, nor pleasant. Driven, however. Quite driven.\"\n\nVirens looks thoughtfully at his tea like something is wrong with it, something ineffable."
+    },
+    "LKEvirensPoliteSedgeDidntShoot": {
+      "en": "He nods, and says \"He is not a polite man, nor pleasant. Driven, however. Quite driven.\""
+    },
+    "LKEvirensPoliteSedgeMoreA": {
+      "en": "\"Sedge shot the man who set up the meeting in front of you.\""
+    },
+    "LKEvirensPoliteSedgeMoreB": {
+      "en": "\"I am told that Sedge became... agitated. He was quick to anger, and quick to demonstrate that anger.\""
+    },
+    "LKEvirensPoliteSedgeMoreC": {
+      "en": "\"I knew Sedge to be crude, and to be cruel.\""
+    },
+    "LKEvirensPoliteSedgeMoreD": {
+      "en": "Virens looks thoughtfully at his tea like something is wrong with it, something ineffable."
+    },
+    "LKEvirensWhyKillSedge": {
+      "en": "Virens meets your eyes, \"Though you are my guest here, and perhaps because you are my guest, I feel that I must demand an answer from you.\" \n\n\"So I ask you this, $playerName. Why did you kill him?\""
+    },
+    "LKEvirensAskWhyKillSedgeTruOpts": {
+      "opts": [
+        "\"He would have killed me without hesitation, given the chance.\"",
+        "\"I didn't like him. That's why.\"",
+        "\"He drank my tea. It was my. Tea.\"",
+        "\"His anti-technological terrorism is a threat to the future of the Persean Sector.\"",
+        "\"He was a brute who ruled through terror.\"",
+        "\"Because he's a Pather. It's what all Pathers deserve.\"",
+        "\"His manner and actions pollute the purity of the Path.\"",
+        "Consider a lie to answer with..."
+      ]
+    },
+    "LKEvirensWhyKillSedgeTruths": {
+      "en": "Virens is a perceptive and cultured man. The truth will serve."
+    },
+    "LKEvirensAskWhyKillSedgeLieOpts": {
+      "opts": [
+        "\"He would have killed me without hesitation, given the chance.\" (lie)",
+        "\"I didn't like him. That's why.\" (lie)",
+        "\"His anti-technological terrorism is a threat to the future of the Persean Sector.\" (lie)",
+        "\"He was a brute who ruled through terror.\" (lie)",
+        "\"Because he's a Pather. It's what all Pathers deserve.\" (lie)",
+        "\"His manner and actions pollute the purity of the Path.\" (lie)",
+        "Consider telling the truth, instead..."
+      ]
+    },
+    "LKEvirensWhyKillSedgeLies": {
+      "en": "You need Virens to cooperate. Perhaps a lie will help..."
+    },
+    "LKEvirensKillSedgeKilledMe": {
+      "en": "\"I concede that he has, to my knowledge, killed many,\" Virens says. \"And with little hesitation. By the other hand, he did speak with you; he seemed to me not a man to waste his time with talk when intent upon killing.\" \n\n\"To that point,\" he picks up his teacup. \"The deed is done. Sedge is not mine to avenge, so put any worry of that from your mind.\"\n\n\"You see, I am a man who does hesitate. Thoughtless action,\" he shakes his head. \"But there are times for killing. And, after hesitation - and thought - I see that it be done.\"\n\nVirens smiles unreassuringly.",
+      "opts": [
+        "\"So are you thinking about killing me?\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgeKilledMe2b": {
+      "en": "He stares straight at you. \"You did not steal my tea.\"\n\n\"So,\" he trails off, giving a one-shoulder shrug, tea steady in his other hand. \"No.\"\n\nJust the hint of an unexpected smile lingers.",
+      "opts": [
+        "\"I'm glad we cleared that up.\""
+      ]
+    },
+    "LKEvirensKillSedgeKilledMe2": {
+      "en": "\"The thought had crossed my mind,\" he admits. \"But I think it would bring much trouble. And... I want to see what happens.\"",
+      "opts": [
+        "\"I'm glad we cleared that up.\""
+      ]
+    },
+    "LKEvirensKillSedgeKilledMe3": {
+      "en": "\"I as well,\" he says."
+    },
+    "LKEvirensKillSedgeTea": {
+      "en": "\"You killed a man over a cup of tea?\" Virens' composure cracks for a moment in sheer disbelief.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEvirensKillSedgeTea2": {
+      "en": "\"I understand that Sedge could be rude, yes, and even offensive. But,\" he shakes his head. \"Death is not a thing to administer lightly.\"\n\nYou are certain he has made such administrations himself.",
+      "opts": [
+        "\"So are you thinking about killing me?\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgeDidntLike": {
+      "en": "\"It is easy to dislike a great many people in a great many circumstances,\" Virens says. \"Sedge, perhaps, easier to dislike than most, I must admit.\"\n\n\"Still. Death is not a thing to administer lightly.\"\n\nYou are certain he has made such administrations himself.",
+      "opts": [
+        "\"So are you thinking about killing me?\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgeAntiAntiTech": {
+      "en": "\"I see,\" Virens says coldly. \"It would be consistent to level the same charge against myself, yes?\"\n\nHe looks at you with expectant challenge.",
+      "opts": [
+        "\"I'm not sure yet.\"",
+        "\"In due time.\"",
+        "\"No. You seem different.\""
+      ]
+    },
+    "LKEvirensKillSedgeAntiAntiTechA": {
+      "en": "\"Then I shall await your judgment in good spirit,\" he says. \"Though you must understand, it is only God whose judgment for which I truly fear and hope.\""
+    },
+    "LKEvirensKillSedgeAntiAntiTechB": {
+      "en": "\"Then I shall await your wrath in good spirit,\" he says calmly. \"Though you must understand, it is only God whose judgment for which I truly fear and hope.\""
+    },
+    "LKEvirensKillSedgeAntiAntiTechC": {
+      "en": "\"Do I?\" He looks away, brow wrinkling. \"Then I feel perhaps I am failing at something.\" \n\nHe turns back to you, \"Nonetheless, it is only God whose judgment for which I truly fear and hope.\""
+    },
+    "LKEvirensKillSedgeBrute": {
+      "en": "\"You are not wrong in that,\" Virens says. \n\n\"And he died as he lived: through a seemingly random act of wanton violence.\"\n\nYou detect more than a hint of criticism in these words.",
+      "opts": [
+        "\"He was a murderer. The world is better off without him.\"",
+        "\"How can you criticize me while Pathers raid and kill?\"",
+        "\"That's rich coming from a Pather. Remember Mairaath?\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgeBrute2A": {
+      "en": "\"Yes. But think of what you've created, back on Chalcedon.\"\n\nVirens leans forward, \"A hero, blessed martyr,\" he whispers. \"Shot in the back by a spacer coward. Sedge now walks beside Ludd, and the children of Chalcedon will walk in his footsteps.\"\n\nHe leans back again. \"You've made what was once an inconvenience an immortal, captain.\""
+    },
+    "LKEvirensKillSedgeBrute2B": {
+      "en": "\"Think of what you've created, back on Chalcedon.\"\n\nVirens leans forward, \"A hero, blessed martyr,\" he whispers. \"Shot in the back by a spacer coward. Sedge now walks beside Ludd, and the children of Chalcedon will walk in his footsteps.\"\n\nHe leans back again. \"It may be that you've made a whole new generation of raiders and killers, captain.\"",
+      "opts": [
+        "\"I am not responsible for what others choose.\"",
+        "\"And they will die too, if they choose murder and terrorism.\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgeBrute2B-A": {
+      "en": "\"No. But they choose,\" Virens says."
+    },
+    "LKEvirensKillSedgeBrute2B-B": {
+      "en": "\"So they shall,\" Virens agrees."
+    },
+    "LKEvirensKillSedgeBrute2C": {
+      "en": "He sighs. \"Mairaath, yes. We're told many things of Mairaath. But think of what you've created, back on Chalcedon.\"\n\nVirens leans forward, \"A hero, blessed martyr,\" he whispers. \"Shot in the back by a spacer coward. Sedge now walks beside Ludd, and the children of Chalcedon will walk in his footsteps.\"\n\nHe leans back again. \"It may be that you've made a whole new generation of raiders and killers, captain.\"",
+      "opts": [
+        "\"You can't simply dismiss Mairaath, and what the Path did there.\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgeBrute2C2": {
+      "en": "\"No,\" he says, \"I cannot.\"\n\n\"But I will not rehash this old argument now. Remember, it is you who came to me, in my home, to ask me for a favor.\""
+    },
+    "LKEvirensKillSedgePather": {
+      "en": "\"Ah.\" Virens leans back, examining you coolly. \"Am I next?\"",
+      "opts": [
+        "\"I'm not sure yet.\"",
+        "\"In due time.\"",
+        "\"No. You seem different.\""
+      ]
+    },
+    "LKEvirensKillSedgePurity": {
+      "en": "\"Ah,\" Virens leans back, examining you coolly.\n\n\"It will take a great deal of blood indeed to wash all that is impure from the Path, and indeed from the Sector entirely.\"",
+      "opts": [
+        "\"So be it.\"",
+        "\"Not so much once a few are made example of.\"",
+        "Speak of other things"
+      ]
+    },
+    "LKEvirensKillSedgePurity2bL": {
+      "en": "\"Your faith burns bright. Perhaps too bright for me, a simple man, to face unblinking.\" Virens adjusts his posture, uncomfortable perhaps.\n\n\"Let us speak of other things.\""
+    },
+    "LKEvirensKillSedgePurity2b": {
+      "en": "\"Your faith burns bright. Perhaps too bright for me, a simple man, to face unblinking.\" Virens adjusts his posture, uncomfortable perhaps.\n\n\"Let us speak of other things.\""
+    }
+  }
+}

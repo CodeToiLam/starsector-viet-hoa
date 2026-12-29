@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_128",
+    "count": 23
+  },
+  "items": {
+    "dspOfferTextBar": {
+      "en": "As you approach, one of the cybermodded thugs steps in your way, a big metal smile at finally having a challenger to beat down. One of your bodyguards, subtly shadowing you just for such an occasion, steps up. \n\nYours has better augs and training. Theirs, the brash scars of black-market mod infections and a fatal desire to prove that they can't be faced down. \n\nFrom the booth, a soft clapping begins. \"A good show, very well done. Though I adore bloodsport, I've only barely touched my first drink.\" Then, to the thug, \"You! Stand down- and you, captain. Join me.\"",
+      "vi_old": "Khi nguoi tien lai gan, mot ten con do do co khi buoc ra chan duong, no mot nu cuoi sat thep khoai tra vi cuoi cung cung co ke de danh dap. Mot ve si cua nguoi, von am tham di kem de phong tinh huong nay, lap tuc tien len.\n\nVe si cua nguoi co do cay ghep tot hon va duoc huan luyen bai ban. Con ten kia mang day seo nhiem trung do cay cho den cung khat vong dien cuong muon chung to han khong chiu khuat phuc truoc ai.\n\nTu trong buong, tieng vo tay khe vang len. \"Man trinh dien tot, lam hay lam. Du ta me tro do mau that, ta moi chi nhap moi mot ngum dau tien.\" Roi han quay sang ten con do, \"May! Lui ra - con nguoi, thuyen truong. Ngoi voi ta.\"",
+      "opts_en": [
+        "Continue",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc",
+        "Tu choi"
+      ]
+    },
+    "dspOfferTextBar2": {
+      "en": "$personName loves talking about $himOrHerself, and is quite content to do so without input from another party, be they one of the attendant thugs or yourself.\n\nThe conversation, such as it is, eventually comes around to the stand-off between your respective bodyguards. \"I see you run a tight operation, captain,\" $heOrShe says, barely sipping $hisOrHer potent drink. \n\nA second glass of it sits before you, politely sipped and otherwise ignored. \"Good guards, admirably professional. Well paid?\" $HeOrShe lifts an eyebrow, and proceeds before you can respond. \"I could use some of that. You see- most freebooters, brigands, pirates if you like; they're sloppy. They make a mess of things, it's all bang and noise and no follow-through.\"\n\n\"Now you,\" $heOrShe says, \"Could do something for me.\"",
+      "vi_old": "$personName rat thich noi ve $himOrHerself, va hoan toan thoa man lam viec do ma chang can ai khac xen vao, du la dam con do di hau hay chinh nguoi.\n\nCuoc tro chuyen, neu co the goi nhu vay, cuoi cung cung xoay sang man doi dau giua hai ben ve si. \"Ta thay nguoi dieu hanh moi thu rat gon gang, thuyen truong,\" $heOrShe noi, gan nhu chi nhap moi ly ruou nang cua minh.\n\nMot ly thu hai dat truoc mat nguoi, chi nhap mot ngum lich su roi de yen. \"Ve si tot, chuyen nghiep dang nguong mo. Tra luong cao chu?\" $HeOrShe nhuong may, roi noi tiep truoc khi nguoi kip dap. \"Ta cung can kieu nguoi nhu the. Nguoi thay day - hau het dam linh danh thue, cuop boc, hay hai tac deu au ta ca. Chung bay ra mot dong hon don, toan no lon am i nhung chang dau vao dau.\"\n\n\"Con nguoi,\" $heOrShe noi, \"Co the lam giup ta mot chuyen.\"",
+      "opts_en": [
+        "Continue",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc",
+        "Tu choi"
+      ]
+    },
+    "dspOfferTextBar3": {
+      "en": "\"I could use your ground game. Bring the $dsp_industry $dsp_marketOnOrAt $dsp_marketName offline for at least $dsp_disruptDays days. That's $dsp_dist light-years away - you know the one. No massacres, no terror bombing, just business. Keep it clean. More profit had when the target sees the wisdom of peaceable cooperation, right?\"\n\n$HeOrShe makes a face, as if deeply considering $hisOrHer offer. \"$dsp_reward credits for the job.\"\n\nYou estimate that you'd need around $dsp_marines marines to carry off this operation.",
+      "vi_old": "\"Ta can luc luong mat dat cua nguoi. Danh sap $dsp_industry $dsp_marketOnOrAt $dsp_marketName it nhat $dsp_disruptDays ngay. Cho do cach day $dsp_dist nam anh sang - nguoi biet ma. Khong tham sat, khong nem bom khung bo, thuan tuy lam an thoi. Lam cho sach se. Loi nhuan cao hon khi muc tieu thay duoc su khon ngoan cua viec hop tac hoa binh, dung khong?\"\n\n$HeOrShe nhan mat, nhu the dang can nhac ky cang loi de nghi cua minh. \"$dsp_reward credits cho phi vu nay.\"\n\nNguoi uoc tinh se can khoang $dsp_marines thuy quan luc chien de thuc hien chien dich.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "dspOfferTextContact": {
+      "en": "\"Like I said,\" $heOrShe says, \"I require operation of the $dsp_industry $dsp_marketOnOrAt $dsp_marketName, $dsp_dist light-years away, disrupted for at least-\" $heOrShe furrows $hisOrHer brow, considering. Then, with cold indifference, says \"$dsp_disruptDays days. That should do it. If you carry out this task for me, I would reward you with $dsp_reward credits.\"\n\n\"So you can make an informed decision, here's tac-intel.\" $HeOrShe taps $hisOrHer datapad and soon you have a very competent recon overview on $dsp_marketName. You estimate that you'd need around $dsp_marines marines to carry off this raid.",
+      "vi_old": "\"Nhu ta da noi,\" $heOrShe noi, \"ta can hoat dong cua $dsp_industry $dsp_marketOnOrAt $dsp_marketName, cach day $dsp_dist nam anh sang, bi lam gian doan it nhat-\" $heOrShe nhiu may suy nghi. Roi, bang ve lanh lung tho o, noi \"$dsp_disruptDays ngay. The la du. Neu nguoi thuc hien nhiem vu nay cho ta, ta se tra $dsp_reward credits.\"\n\n\"De nguoi dua ra quyet dinh co co so, day la tinh bao chien thuat.\" $HeOrShe cham vao datapad va chang may choc nguoi co trong tay ban trinh sat kha chi tiet ve $dsp_marketName. Nguoi uoc tinh can khoang $dsp_marines thuy quan luc chien de thuc hien cuoc dot kich nay.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "dspRaidFinished": {
+      "en": "The task is done to $dsp_personName's specifications, and whatever blackmail or intimidation it was intended to underline is surely moving forward.",
+      "vi_old": "Cong viec da hoan tat dung theo yeu cau cua $dsp_personName, va bat ky vu tong tien hay de doa nao nam sau no chac chan dang duoc day manh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "taboBlurb": {
+      "en": "\"STRATCOM needs an irregular force to perform a tactical bombardment of $tabo_marketName; I thought you might make a good candidate to run this op.\"",
+      "vi_old": "\"STRATCOM can mot luc luong khong chinh quy thuc hien dot oanh tac chien thuat vao $tabo_marketName; toi nghi ban la ung vien phu hop de cam dau phi vu nay.\""
+    },
+    "taboOfferOption": {
+      "opts_en": [
+        "Ask about the tactical bombardment mission"
+      ],
+      "opts_vi_old": [
+        "Hoi ve nhiem vu oanh tac chien thuat"
+      ]
+    },
+    "taboBlurbBar": {
+      "en": "A high-ranking officer in crisp uniform meets your eyes from a private booth. Their adjutant approaches you, \"My superior would consult with you on a matter of some discretion. $PlayerSirOrMadam. At your leisure.\"",
+      "vi_old": "Mot si quan cap cao trong bo quan phuc phang phiu nhin thang vao ban tu mot buong rieng. Vi tuy tung tien lai gan: \"Cap tren cua toi muon trao doi kin voi ngai mot viec. $PlayerSirOrMadam. Khi nao ngai tien.\""
+    },
+    "taboOfferOptionBar": {
+      "opts_en": [
+        "Join the crisply uniformed officer who wishes to 'consult' with you"
+      ],
+      "opts_vi_old": [
+        "Den gap vi si quan quan phuc phang phiu muon 'trao doi kin' voi ban"
+      ]
+    },
+    "taboOfferTextBar": {
+      "en": "\"Captain $playerName,\" $heOrShe says with a cool nod as you approach. \"Your reputation precedes you.\"\n\n$HeOrShe sips something transparent from a small crystal glass then taps $hisOrHer datapad; a privacy field blurs and muffles the surroundings.\n\n\"I require a well-led but irregular force willing to perform a tactical bombardment of $tabo_marketName, $tabo_dist light-years away. If this operation were performed to mission parameters, $tabo_reward credits could be routed to your account.\"\n\nGlass in one hand, the $faction $rank taps $hisOrHer datapad again and slides it toward you. The display shows garrison numbers, defense parameters, and detailed intelligence. You politely survey the report and estimate that you'd need around $tabo_fuel fuel to carry out the proposed bombardment. The $rank is watching you, and as you look up raises an eyebrow. \"Are you in?\"",
+      "vi_old": "\"Thuyen truong $playerName,\" doi phuong khe gat dau lanh lung khi ban tien lai. \"Danh tieng cua ban da di truoc mot buoc roi.\"\n\nNguoi do nhap mot ngum chat long trong suot tu chiec ly pha le nho roi cham vao datapad; mot truong chan rieng tu lap tuc bat len, lam mo va ngan am xung quanh.\n\n\"Toi can mot luc luong tinh nhue nhung khong chinh quy, san sang thuc hien dot oanh tac chien thuat vao $tabo_marketName, cach day $tabo_dist nam anh sang. Neu phi vu dat dung cac thong so nhiem vu, $tabo_reward Credits se duoc chuyen thang vao tai khoan cua ban.\"\n\nMot tay cam ly, vi $rank cua $faction cham vao datapad lan nua roi day ve phia ban. Man hinh hien thi quan so don tru, he thong phong thu va ho so tinh bao chi tiet. Ban diem tinh luot qua ban bao cao va uoc tinh can khoang $tabo_fuel nhien lieu de thuc hien dot oanh tac theo ke hoach. Vi $rank van cham chu quan sat, roi nhe nhang nhuong may khi ban ngang len. \"Ban tham gia chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "taboOfferTextContact": {
+      "en": "\"I've been ordered to contract an irregular fleet to perform a tactical bombardment of $tabo_marketName, $tabo_dist light-years away. I've seen your work captain, and I believe you could perform this mission admirably,\" $heOrShe says, \"And we've allocated $tabo_reward credits to cover your expenses.\" \n\n$HeOrShe taps $hisOrHer datapad and a shared intel briefing appears in your display. You briefly review maps and intel together and come to estimate that you would need around $tabo_fuel fuel to carry out the bombardment according to mission parameters.\n\n$rank $personLastName swipes away the last of the tactical breakdowns and looks to you, \"So, what do you say?\"",
+      "vi_old": "\"Toi duoc lenh thue mot ham doi khong chinh quy de thuc hien dot oanh tac chien thuat vao $tabo_marketName, cach day $tabo_dist nam anh sang. Toi da thay cach ban lam viec, thuyen truong a, va toi tin ban du suc hoan thanh xuat sac phi vu nay,\" nguoi do noi. \"Chung toi da chi ra $tabo_reward Credits de trang trai chi phi cho ban.\"\n\nDoi phuong cham vao datapad va mot ban giao ban tinh bao chia se hien len tren man hinh cua ban. Ca hai nhanh chong diem qua ban do cung so lieu trinh sat; ban uoc tinh can khoang $tabo_fuel nhien lieu de oanh tac dung thong so nhiem vu.\n\n$rank $personLastName gat bo trang phan tich chien thuat cuoi cung roi nhin thang vao ban. \"Sao nao, y ban the nao?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "taboBombardmentFinished": {
+      "en": "$name fills your bridge tactical display, a spatter of hollowed icons representing dead targets. The last one blinks out, and with that your mission parameters are fulfilled.\n\nWith a simple wave of your hand the tactical display collapses and winks out. The holomatrix snows and reforms a navigational overview, your $shipOrFleet holding station in the very center.",
+      "vi_old": "Hinh anh $name phu kin man hinh chien thuat tren cau tau, loang lo nhung bieu tuong rong tuong trung cho cac muc tieu da bi xoa so. Cham do cuoi cung tat lim, xac nhan moi thong so nhiem vu da hoan tat.\n\nChi voi mot cai phat tay, man hinh chien thuat thu gon roi tat han. Mang holomatrix loe nhieu trang roi tai tao lai ban do dieu huong, voi $shipOrFleet cua ban van giu nguyen vi tri ngay chinh tam.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "TABOPatrolHail1": {
+      "en": "\"Your bombardment of $entity.tabo_marketName will not go unanswered,\" the $rank says boldly. \"Now prepare yourself for battle!\"",
+      "vi_old": "\"Viec nguoi oanh tac $entity.tabo_marketName se khong the bo qua de dang dau,\" vi $rank tuyen bo danh thep. \"Gio thi chuan bi giao chien di!\"",
+      "opts_en": [
+        "\"Understandable, if inconvenient.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Cung de hieu thoi, du hoi phien.\"",
+        "Im lang"
+      ]
+    },
+    "TABOPatrolHailLuddic": {
+      "en": "\"You will be judged in the next life for unleashing such destruction on $entity.tabo_marketName,\" the $rank says, hands clasped together in furious piety. \"Now may Providence guide my hand as I bring you justice in this life!\"",
+      "vi_old": "\"Nguoi se phai chiu phan xet o kiep sau vi da gieo rac tan pha len $entity.tabo_marketName,\" vi $rank noi, hai tay chap chat trong con gian du day ngoan dao. \"Con bay gio, cau mong Y Troi dan loi de ta thuc thi cong ly ngay trong kiep nay!\"",
+      "opts_en": [
+        "\"Understandable, if inconvenient.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Cung de hieu thoi, du hoi phien.\"",
+        "Im lang"
+      ]
+    },
+    "TABOPatrolHailLuddicPath": {
+      "en": "\"Foul servant of Moloch!\" the Pather shouts, \"Providence smiles upon me for my Path brings me to you, and I wield Ludd's righteous hammer to smash and scatter your fleet!\"",
+      "vi_old": "\"Ten tay sai do ban cua Moloch!\" ten Pather gao len. \"Y Troi da mim cuoi voi ta khi dua Con Duong dan ta den truoc mat nguoi, va ta se vung chiec bua cong chinh cua Ludd de nghien nat va xe xac ham doi nguoi!\"",
+      "opts_en": [
+        "\"Have you actually read any of Ludd's sermons?\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Nguoi da thuc su doc qua bai thuyet giang nao cua Ludd chua day?\"",
+        "Im lang"
+      ]
+    },
+    "TABOPatrolHailTriTachyon": {
+      "en": "The Tri-Tachyon $rank looks like $heOrShe has smelled something foul. \"This... this wanton destruction of Company property is a direct attack on our bottom line. I assure you, you pirate, you brigand, you will be repaid twice over in kind!\"",
+      "vi_old": "Vi $rank cua Tri-Tachyon nhan mat nhu vua ngui thay thu gi do thoi tha. \"Hanh dong... pha hoai tai san Cong ty mot cach vo loi nay la mot don danh thang vao loi nhuan cua chung toi. Toi cam doan voi nguoi, do hai tac, do cuop can, nguoi se phai tra gia gap doi!\"",
+      "opts_en": [
+        "\"That'd make it the best deal I ever got from Tri-Tachyon.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"The thi do se la mon hoi nhat toi tung co voi Tri-Tachyon day.\"",
+        "Im lang"
+      ]
+    },
+    "TABOPatrolHailPirates": {
+      "en": "\"You crossed the boss,\" the pirate snarls. \"You blew up stuff that belongs to the boss. Did you think you could get away with it? No one crosses the boss and lives.\"",
+      "vi_old": "\"May dam qua mat dai ca,\" ten hai tac gam gu. \"May thoi bay do cua dai ca. May nghi may tron thoat duoc a? Khong dua nao qua mat dai ca ma con song sot dau.\"",
+      "opts_en": [
+        "\"I must admit, I still think I'll get away with it.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Phai thua nhan la toi van nghi minh se tron thoat duoc day.\"",
+        "Im lang"
+      ]
+    },
+    "secoBlurb": {
+      "en": "\"I've acquired the latest $seco_faction facility defense security codes. They could provide a significant edge in a ground operation.\"",
+      "vi_old": "\"Toi vua kiem duoc bo ma bao mat phong thu moi nhat cua cac co so $seco_faction. Chung co the tao ra loi the lon trong mot chien dich do bo mat dat.\""
+    },
+    "secoOfferOption": {
+      "opts_en": [
+        "Ask about the $seco_faction security codes"
+      ],
+      "opts_vi_old": [
+        "Hoi ve bo ma bao mat cua $seco_faction"
+      ]
+    },
+    "secoBlurbBar": {
+      "en": "At the bar, a shifty $seco_manOrWoman fiddling with a cybermod jack gives you a grim but significant look before turning away.",
+      "vi_old": "O quay bar, mot $seco_manOrWoman co ve gian xao dang loay hoay voi chiec giac cybermod; nguoi nay liec ban mot cai nhin u am nhung day an y roi quay mat di."
+    },
+    "secoOfferOptionBar": {
+      "opts_en": [
+        "Strike up a conversation with the shifty $seco_manOrWoman fiddling with a cybermod jack"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $seco_manOrWoman dang nghi dang loay hoay voi giac cybermod"
+      ]
+    },
+    "secoOfferTextBar": {
+      "en": "You pretend to read the menu as the $seco_manOrWoman puts the jack down and explains that $seco_heOrShe saw your $shipOrFleet come in. \"You look like someone who might find a use for the latest $seco_faction facility security codes,\" $seco_heOrShe says with a wink.\n\n\"They'd change all the codes once you pulled this trick, of course but breaching the security system at the right moment... \" $HeOrShe trails off, leaving you to complete the thought: it would give you a significant one-time advantage in a ground operation. \"And you'd have to use them soon,\" $heOrShe says with a shrug, \"These codes get rotated, oh, maybe once a month. Depending.\"\n\nThe $seco_manOrWoman explains that the price is $seco_price credits, significantly more than the drink you were eying.",
+      "vi_old": "Ban gia vo doc thuc don trong luc $seco_manOrWoman dat chiec giac xuong va khe noi rang $seco_heOrShe da thay $shipOrFleet cua ban tien vao. \"Trong ban nhu kieu nguoi se biet cach tan dung bo ma bao mat co so moi nhat cua $seco_faction day,\" $seco_heOrShe noi kem mot cai nhay mat.\n\n\"Tat nhien, chung se doi het ma ngay sau khi ban choi tro nay, nhung choc thung he thong an ninh dung thoi diem thi...\" Nguoi do bo lung cau noi, de ban tu hieu phan con lai: mot loi the cuc lon, du chi dung duoc mot lan, cho mot chien dich do bo mat dat. \"Ma ban cung phai dung som day,\" nguoi do nhun vai, \"May cai ma nay bi xoay vong, o, khoang moi thang mot lan. Tuy luc.\"\n\n$seco_manOrWoman ra gia $seco_price Credits - dat hon han ly ruou ban dang dinh goi.",
+      "opts_en": [
+        "Buy the security codes",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua bo ma bao mat",
+        "Tu choi"
+      ]
+    },
+    "secoOfferTextContact": {
+      "en": "$HeOrShe nods $hisOrHer head conspiratorially, \"You see, a 'friend' acquired some $seco_faction security codes that'll give you the upper hand in any one ground operation - obviously they'll change the codes once they're used. I could let them go for $seco_price credits. Have to cover my 'friend's risks and of course include a reasonable resellers fee.\" The codes will be good for $seco_days days.",
+      "vi_old": "Doi phuong gat dau ra ve bi mat. \"Ban biet day, mot 'nguoi ban' cua toi vua kiem duoc it ma bao mat cua $seco_faction. Chung se giup ban chiem the thuong phong trong bat ky chien dich do bo mat dat nao - di nhien sau khi dung xong la chung doi ma ngay. Toi co the nhuong lai voi gia $seco_price Credits. Phai bu chi phi rui ro cho 'nguoi ban' do, va tat nhien la them chut phi moi gioi hop ly.\" Bo ma nay se co hieu luc trong $seco_days ngay.",
+      "opts_en": [
+        "Buy the security codes",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua bo ma bao mat",
+        "Tu choi"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3137 @@
+{
+  "project": "starsector-viet-hoa",
+  "game_version": "0.98.5a-RC10",
+  "encoding": "UTF-8 (no BOM), Unicode NFC",
+  "chunk_limits": {
+    "max_items": 100,
+    "max_chars_approx": 19000
+  },
+  "total_files": 382,
+  "total_items_by_mode": {
+    "add_diacritics": 8065,
+    "translate_new": 10630
+  },
+  "sections": {
+    "export/01_them_dau/ui_vi": {
+      "files": 11,
+      "items": 952,
+      "chars": 84697
+    },
+    "export/01_them_dau/java_text_vi": {
+      "files": 16,
+      "items": 906,
+      "chars": 310979
+    },
+    "export/01_them_dau/json_data": {
+      "files": 9,
+      "items": 358,
+      "chars": 100494
+    },
+    "export/01_them_dau/codex": {
+      "files": 1,
+      "items": 58,
+      "chars": 19552
+    },
+    "export/01_them_dau/csv_data": {
+      "files": 16,
+      "items": 918,
+      "chars": 229569
+    },
+    "export/01_them_dau/descriptions": {
+      "files": 26,
+      "items": 756,
+      "chars": 495864
+    },
+    "export/01_them_dau/rules": {
+      "files": 151,
+      "items": 4117,
+      "chars": 3014950
+    },
+    "export/02_dich_moi/3b_colony_crises": {
+      "files": 24,
+      "items": 1704,
+      "chars": 499905
+    },
+    "export/02_dich_moi/3c_luddic_endgame_misc": {
+      "files": 41,
+      "items": 2651,
+      "chars": 851778
+    },
+    "export/02_dich_moi/3d_diktat_askonia": {
+      "files": 79,
+      "items": 5823,
+      "chars": 1637290
+    },
+    "export/02_dich_moi/4_descriptions_lore": {
+      "files": 8,
+      "items": 452,
+      "chars": 146904
+    }
+  },
+  "notes": {
+    "codex_skipped": {
+      "data/codex/game_mechanics.txt": "Commented out (unused example) in vanilla text_codex_entries.csv",
+      "data/codex/spacers_manual_campaign.txt": "Empty (0 bytes) in Starsector 0.98.5a-RC10",
+      "data/codex/text_codex_entries.csv": "Filename index only, no translatable prose"
+    },
+    "local_v250_status": "Mod VietHoa local v2.5.0 da hoan tat 100% them dau cho Goi 1, 2 va 3A (4,117 rule). export/01_them_dau/ duoc trich tu ban goc v2.4.0 khong dau de Cloud AI co the doi chieu / danh bong lai neu muon; trong tam dich moi la export/02_dich_moi/."
+  },
+  "files": [
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_001.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_001.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 9093
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_002.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_002.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 9891
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_003.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_003.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 7642
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_004.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_004.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 8474
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_005.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_005.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 8470
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_006.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_006.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 8586
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_007.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_007.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 8366
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_008.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_008.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 8704
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_009.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_009.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 9546
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_exact_010.json",
+      "import": "import/01_them_dau/ui_vi/ui_exact_010.json",
+      "source": "ui_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 2007
+    },
+    {
+      "export": "export/01_them_dau/ui_vi/ui_pat_001.json",
+      "import": "import/01_them_dau/ui_vi/ui_pat_001.json",
+      "source": "ui_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 3918
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_exact_001.json",
+      "import": "import/01_them_dau/java_text_vi/java_exact_001.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 97,
+      "chars": 21228
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_exact_002.json",
+      "import": "import/01_them_dau/java_text_vi/java_exact_002.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 58,
+      "chars": 20393
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_exact_003.json",
+      "import": "import/01_them_dau/java_text_vi/java_exact_003.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 97,
+      "chars": 21053
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_exact_004.json",
+      "import": "import/01_them_dau/java_text_vi/java_exact_004.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 21012
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_exact_005.json",
+      "import": "import/01_them_dau/java_text_vi/java_exact_005.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "add_diacritics",
+      "count": 96,
+      "chars": 20238
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_001.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_001.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 12,
+      "chars": 18812
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_002.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_002.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 13,
+      "chars": 19073
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_003.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_003.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 13,
+      "chars": 18650
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_004.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_004.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 14,
+      "chars": 19535
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_005.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_005.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 15,
+      "chars": 18739
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_006.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_006.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 17,
+      "chars": 19451
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_007.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_007.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 36,
+      "chars": 19876
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_008.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_008.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 72,
+      "chars": 20942
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_009.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_009.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 93,
+      "chars": 21741
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_010.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_010.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 100,
+      "chars": 19035
+    },
+    {
+      "export": "export/01_them_dau/java_text_vi/java_pat_011.json",
+      "import": "import/01_them_dau/java_text_vi/java_pat_011.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "add_diacritics",
+      "count": 73,
+      "chars": 11201
+    },
+    {
+      "export": "export/01_them_dau/json_data/strings_001.json",
+      "import": "import/01_them_dau/json_data/strings_001.json",
+      "source": "data/strings/strings.json",
+      "mode": "add_diacritics",
+      "count": 76,
+      "chars": 20616
+    },
+    {
+      "export": "export/01_them_dau/json_data/strings_002.json",
+      "import": "import/01_them_dau/json_data/strings_002.json",
+      "source": "data/strings/strings.json",
+      "mode": "add_diacritics",
+      "count": 58,
+      "chars": 19914
+    },
+    {
+      "export": "export/01_them_dau/json_data/strings_003.json",
+      "import": "import/01_them_dau/json_data/strings_003.json",
+      "source": "data/strings/strings.json",
+      "mode": "add_diacritics",
+      "count": 63,
+      "chars": 20118
+    },
+    {
+      "export": "export/01_them_dau/json_data/strings_004.json",
+      "import": "import/01_them_dau/json_data/strings_004.json",
+      "source": "data/strings/strings.json",
+      "mode": "add_diacritics",
+      "count": 32,
+      "chars": 11171
+    },
+    {
+      "export": "export/01_them_dau/json_data/tooltips_001.json",
+      "import": "import/01_them_dau/json_data/tooltips_001.json",
+      "source": "data/strings/tooltips.json",
+      "mode": "add_diacritics",
+      "count": 59,
+      "chars": 11596
+    },
+    {
+      "export": "export/01_them_dau/json_data/tips_001.json",
+      "import": "import/01_them_dau/json_data/tips_001.json",
+      "source": "data/strings/tips.json",
+      "mode": "add_diacritics",
+      "count": 54,
+      "chars": 15211
+    },
+    {
+      "export": "export/01_them_dau/json_data/tag_data_001.json",
+      "import": "import/01_them_dau/json_data/tag_data_001.json",
+      "source": "data/config/tag_data.json",
+      "mode": "add_diacritics",
+      "count": 9,
+      "chars": 930
+    },
+    {
+      "export": "export/01_them_dau/json_data/contact_tag_data_001.json",
+      "import": "import/01_them_dau/json_data/contact_tag_data_001.json",
+      "source": "data/config/contact_tag_data.json",
+      "mode": "add_diacritics",
+      "count": 4,
+      "chars": 494
+    },
+    {
+      "export": "export/01_them_dau/json_data/battle_objectives_001.json",
+      "import": "import/01_them_dau/json_data/battle_objectives_001.json",
+      "source": "data/config/battle_objectives.json",
+      "mode": "add_diacritics",
+      "count": 3,
+      "chars": 444
+    },
+    {
+      "export": "export/01_them_dau/codex/codex_001.json",
+      "import": "import/01_them_dau/codex/codex_001.json",
+      "source": "data/codex/*.txt",
+      "mode": "add_diacritics",
+      "count": 58,
+      "chars": 19552
+    },
+    {
+      "export": "export/01_them_dau/csv_data/abilities_001.json",
+      "import": "import/01_them_dau/csv_data/abilities_001.json",
+      "source": "data/campaign/abilities.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 4401
+    },
+    {
+      "export": "export/01_them_dau/csv_data/submarkets_001.json",
+      "import": "import/01_them_dau/csv_data/submarkets_001.json",
+      "source": "data/campaign/submarkets.csv",
+      "mode": "add_diacritics",
+      "count": 8,
+      "chars": 3119
+    },
+    {
+      "export": "export/01_them_dau/csv_data/commodities_001.json",
+      "import": "import/01_them_dau/csv_data/commodities_001.json",
+      "source": "data/campaign/commodities.csv",
+      "mode": "add_diacritics",
+      "count": 33,
+      "chars": 3728
+    },
+    {
+      "export": "export/01_them_dau/csv_data/industries_001.json",
+      "import": "import/01_them_dau/csv_data/industries_001.json",
+      "source": "data/campaign/industries.csv",
+      "mode": "add_diacritics",
+      "count": 66,
+      "chars": 20286
+    },
+    {
+      "export": "export/01_them_dau/csv_data/market_conditions_001.json",
+      "import": "import/01_them_dau/csv_data/market_conditions_001.json",
+      "source": "data/campaign/market_conditions.csv",
+      "mode": "add_diacritics",
+      "count": 84,
+      "chars": 21009
+    },
+    {
+      "export": "export/01_them_dau/csv_data/market_conditions_002.json",
+      "import": "import/01_them_dau/csv_data/market_conditions_002.json",
+      "source": "data/campaign/market_conditions.csv",
+      "mode": "add_diacritics",
+      "count": 77,
+      "chars": 20619
+    },
+    {
+      "export": "export/01_them_dau/csv_data/market_conditions_003.json",
+      "import": "import/01_them_dau/csv_data/market_conditions_003.json",
+      "source": "data/campaign/market_conditions.csv",
+      "mode": "add_diacritics",
+      "count": 45,
+      "chars": 10441
+    },
+    {
+      "export": "export/01_them_dau/csv_data/special_items_001.json",
+      "import": "import/01_them_dau/csv_data/special_items_001.json",
+      "source": "data/campaign/special_items.csv",
+      "mode": "add_diacritics",
+      "count": 61,
+      "chars": 20457
+    },
+    {
+      "export": "export/01_them_dau/csv_data/special_items_002.json",
+      "import": "import/01_them_dau/csv_data/special_items_002.json",
+      "source": "data/campaign/special_items.csv",
+      "mode": "add_diacritics",
+      "count": 14,
+      "chars": 7063
+    },
+    {
+      "export": "export/01_them_dau/csv_data/skill_data_001.json",
+      "import": "import/01_them_dau/csv_data/skill_data_001.json",
+      "source": "data/characters/skills/skill_data.csv",
+      "mode": "add_diacritics",
+      "count": 91,
+      "chars": 21092
+    },
+    {
+      "export": "export/01_them_dau/csv_data/skill_data_002.json",
+      "import": "import/01_them_dau/csv_data/skill_data_002.json",
+      "source": "data/characters/skills/skill_data.csv",
+      "mode": "add_diacritics",
+      "count": 15,
+      "chars": 3582
+    },
+    {
+      "export": "export/01_them_dau/csv_data/hull_mods_001.json",
+      "import": "import/01_them_dau/csv_data/hull_mods_001.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "add_diacritics",
+      "count": 97,
+      "chars": 21180
+    },
+    {
+      "export": "export/01_them_dau/csv_data/hull_mods_002.json",
+      "import": "import/01_them_dau/csv_data/hull_mods_002.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "add_diacritics",
+      "count": 78,
+      "chars": 20799
+    },
+    {
+      "export": "export/01_them_dau/csv_data/hull_mods_003.json",
+      "import": "import/01_them_dau/csv_data/hull_mods_003.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "add_diacritics",
+      "count": 96,
+      "chars": 21182
+    },
+    {
+      "export": "export/01_them_dau/csv_data/hull_mods_004.json",
+      "import": "import/01_them_dau/csv_data/hull_mods_004.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "add_diacritics",
+      "count": 89,
+      "chars": 21011
+    },
+    {
+      "export": "export/01_them_dau/csv_data/hull_mods_005.json",
+      "import": "import/01_them_dau/csv_data/hull_mods_005.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "add_diacritics",
+      "count": 38,
+      "chars": 9600
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_001.json",
+      "import": "import/01_them_dau/descriptions/descriptions_001.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19024
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_002.json",
+      "import": "import/01_them_dau/descriptions/descriptions_002.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 19435
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_003.json",
+      "import": "import/01_them_dau/descriptions/descriptions_003.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 19402
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_004.json",
+      "import": "import/01_them_dau/descriptions/descriptions_004.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 27,
+      "chars": 19202
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_005.json",
+      "import": "import/01_them_dau/descriptions/descriptions_005.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 19708
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_006.json",
+      "import": "import/01_them_dau/descriptions/descriptions_006.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 10,
+      "chars": 18866
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_007.json",
+      "import": "import/01_them_dau/descriptions/descriptions_007.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 12,
+      "chars": 19284
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_008.json",
+      "import": "import/01_them_dau/descriptions/descriptions_008.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 13,
+      "chars": 19332
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_009.json",
+      "import": "import/01_them_dau/descriptions/descriptions_009.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 19455
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_010.json",
+      "import": "import/01_them_dau/descriptions/descriptions_010.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 19042
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_011.json",
+      "import": "import/01_them_dau/descriptions/descriptions_011.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 19578
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_012.json",
+      "import": "import/01_them_dau/descriptions/descriptions_012.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 73,
+      "chars": 20190
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_013.json",
+      "import": "import/01_them_dau/descriptions/descriptions_013.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 19407
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_014.json",
+      "import": "import/01_them_dau/descriptions/descriptions_014.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 87,
+      "chars": 20965
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_015.json",
+      "import": "import/01_them_dau/descriptions/descriptions_015.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 79,
+      "chars": 20819
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_016.json",
+      "import": "import/01_them_dau/descriptions/descriptions_016.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 33,
+      "chars": 19677
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_017.json",
+      "import": "import/01_them_dau/descriptions/descriptions_017.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 19163
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_018.json",
+      "import": "import/01_them_dau/descriptions/descriptions_018.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 17,
+      "chars": 17147
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_019.json",
+      "import": "import/01_them_dau/descriptions/descriptions_019.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19445
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_020.json",
+      "import": "import/01_them_dau/descriptions/descriptions_020.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 13,
+      "chars": 18429
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_021.json",
+      "import": "import/01_them_dau/descriptions/descriptions_021.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 19126
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_022.json",
+      "import": "import/01_them_dau/descriptions/descriptions_022.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 56,
+      "chars": 20282
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_023.json",
+      "import": "import/01_them_dau/descriptions/descriptions_023.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 17,
+      "chars": 19158
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_024.json",
+      "import": "import/01_them_dau/descriptions/descriptions_024.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 15,
+      "chars": 18973
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_025.json",
+      "import": "import/01_them_dau/descriptions/descriptions_025.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 19474
+    },
+    {
+      "export": "export/01_them_dau/descriptions/descriptions_026.json",
+      "import": "import/01_them_dau/descriptions/descriptions_026.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "add_diacritics",
+      "count": 19,
+      "chars": 11281
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_001.json",
+      "import": "import/01_them_dau/rules/rules_001.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 45,
+      "chars": 20327
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_002.json",
+      "import": "import/01_them_dau/rules/rules_002.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 53,
+      "chars": 20913
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_003.json",
+      "import": "import/01_them_dau/rules/rules_003.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 20423
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_004.json",
+      "import": "import/01_them_dau/rules/rules_004.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 31,
+      "chars": 20331
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_005.json",
+      "import": "import/01_them_dau/rules/rules_005.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 20314
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_006.json",
+      "import": "import/01_them_dau/rules/rules_006.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 33,
+      "chars": 20109
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_007.json",
+      "import": "import/01_them_dau/rules/rules_007.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 25,
+      "chars": 19932
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_008.json",
+      "import": "import/01_them_dau/rules/rules_008.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 46,
+      "chars": 20050
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_009.json",
+      "import": "import/01_them_dau/rules/rules_009.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 40,
+      "chars": 19727
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_010.json",
+      "import": "import/01_them_dau/rules/rules_010.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 60,
+      "chars": 21249
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_011.json",
+      "import": "import/01_them_dau/rules/rules_011.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 52,
+      "chars": 21006
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_012.json",
+      "import": "import/01_them_dau/rules/rules_012.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 48,
+      "chars": 21407
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_013.json",
+      "import": "import/01_them_dau/rules/rules_013.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 45,
+      "chars": 21123
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_014.json",
+      "import": "import/01_them_dau/rules/rules_014.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 32,
+      "chars": 20899
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_015.json",
+      "import": "import/01_them_dau/rules/rules_015.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 20561
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_016.json",
+      "import": "import/01_them_dau/rules/rules_016.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 55,
+      "chars": 20815
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_017.json",
+      "import": "import/01_them_dau/rules/rules_017.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 33,
+      "chars": 20247
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_018.json",
+      "import": "import/01_them_dau/rules/rules_018.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 16,
+      "chars": 19670
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_019.json",
+      "import": "import/01_them_dau/rules/rules_019.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 33,
+      "chars": 20847
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_020.json",
+      "import": "import/01_them_dau/rules/rules_020.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 17,
+      "chars": 18595
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_021.json",
+      "import": "import/01_them_dau/rules/rules_021.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 14,
+      "chars": 18789
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_022.json",
+      "import": "import/01_them_dau/rules/rules_022.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19813
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_023.json",
+      "import": "import/01_them_dau/rules/rules_023.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19642
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_024.json",
+      "import": "import/01_them_dau/rules/rules_024.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 20313
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_025.json",
+      "import": "import/01_them_dau/rules/rules_025.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 20494
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_026.json",
+      "import": "import/01_them_dau/rules/rules_026.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19154
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_027.json",
+      "import": "import/01_them_dau/rules/rules_027.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 18,
+      "chars": 19187
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_028.json",
+      "import": "import/01_them_dau/rules/rules_028.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19909
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_029.json",
+      "import": "import/01_them_dau/rules/rules_029.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 19844
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_030.json",
+      "import": "import/01_them_dau/rules/rules_030.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 20417
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_031.json",
+      "import": "import/01_them_dau/rules/rules_031.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 25,
+      "chars": 20110
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_032.json",
+      "import": "import/01_them_dau/rules/rules_032.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 20604
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_033.json",
+      "import": "import/01_them_dau/rules/rules_033.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 42,
+      "chars": 20889
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_034.json",
+      "import": "import/01_them_dau/rules/rules_034.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 13,
+      "chars": 19050
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_035.json",
+      "import": "import/01_them_dau/rules/rules_035.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 32,
+      "chars": 20679
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_036.json",
+      "import": "import/01_them_dau/rules/rules_036.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 32,
+      "chars": 19891
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_037.json",
+      "import": "import/01_them_dau/rules/rules_037.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 19976
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_038.json",
+      "import": "import/01_them_dau/rules/rules_038.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 31,
+      "chars": 20487
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_039.json",
+      "import": "import/01_them_dau/rules/rules_039.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 27,
+      "chars": 20294
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_040.json",
+      "import": "import/01_them_dau/rules/rules_040.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19698
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_041.json",
+      "import": "import/01_them_dau/rules/rules_041.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 20738
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_042.json",
+      "import": "import/01_them_dau/rules/rules_042.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 25,
+      "chars": 20500
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_043.json",
+      "import": "import/01_them_dau/rules/rules_043.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 20197
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_044.json",
+      "import": "import/01_them_dau/rules/rules_044.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 46,
+      "chars": 21315
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_045.json",
+      "import": "import/01_them_dau/rules/rules_045.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 27,
+      "chars": 20048
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_046.json",
+      "import": "import/01_them_dau/rules/rules_046.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19464
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_047.json",
+      "import": "import/01_them_dau/rules/rules_047.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 27,
+      "chars": 20227
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_048.json",
+      "import": "import/01_them_dau/rules/rules_048.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 19862
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_049.json",
+      "import": "import/01_them_dau/rules/rules_049.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 20146
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_050.json",
+      "import": "import/01_them_dau/rules/rules_050.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 20303
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_051.json",
+      "import": "import/01_them_dau/rules/rules_051.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 19952
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_052.json",
+      "import": "import/01_them_dau/rules/rules_052.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 16,
+      "chars": 20245
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_053.json",
+      "import": "import/01_them_dau/rules/rules_053.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 20101
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_054.json",
+      "import": "import/01_them_dau/rules/rules_054.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 19,
+      "chars": 19573
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_055.json",
+      "import": "import/01_them_dau/rules/rules_055.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 20045
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_056.json",
+      "import": "import/01_them_dau/rules/rules_056.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 20167
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_057.json",
+      "import": "import/01_them_dau/rules/rules_057.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 19547
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_058.json",
+      "import": "import/01_them_dau/rules/rules_058.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 20046
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_059.json",
+      "import": "import/01_them_dau/rules/rules_059.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19849
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_060.json",
+      "import": "import/01_them_dau/rules/rules_060.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19912
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_061.json",
+      "import": "import/01_them_dau/rules/rules_061.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 32,
+      "chars": 20769
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_062.json",
+      "import": "import/01_them_dau/rules/rules_062.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 19740
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_063.json",
+      "import": "import/01_them_dau/rules/rules_063.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 20125
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_064.json",
+      "import": "import/01_them_dau/rules/rules_064.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 20601
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_065.json",
+      "import": "import/01_them_dau/rules/rules_065.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 25,
+      "chars": 19493
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_066.json",
+      "import": "import/01_them_dau/rules/rules_066.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 20211
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_067.json",
+      "import": "import/01_them_dau/rules/rules_067.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 34,
+      "chars": 20573
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_068.json",
+      "import": "import/01_them_dau/rules/rules_068.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 20797
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_069.json",
+      "import": "import/01_them_dau/rules/rules_069.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 36,
+      "chars": 20503
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_070.json",
+      "import": "import/01_them_dau/rules/rules_070.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 20168
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_071.json",
+      "import": "import/01_them_dau/rules/rules_071.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 19850
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_072.json",
+      "import": "import/01_them_dau/rules/rules_072.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 20500
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_073.json",
+      "import": "import/01_them_dau/rules/rules_073.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 20112
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_074.json",
+      "import": "import/01_them_dau/rules/rules_074.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 19184
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_075.json",
+      "import": "import/01_them_dau/rules/rules_075.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19999
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_076.json",
+      "import": "import/01_them_dau/rules/rules_076.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 20006
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_077.json",
+      "import": "import/01_them_dau/rules/rules_077.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 39,
+      "chars": 20461
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_078.json",
+      "import": "import/01_them_dau/rules/rules_078.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 19859
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_079.json",
+      "import": "import/01_them_dau/rules/rules_079.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 20290
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_080.json",
+      "import": "import/01_them_dau/rules/rules_080.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 34,
+      "chars": 20462
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_081.json",
+      "import": "import/01_them_dau/rules/rules_081.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 19984
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_082.json",
+      "import": "import/01_them_dau/rules/rules_082.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 32,
+      "chars": 19269
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_083.json",
+      "import": "import/01_them_dau/rules/rules_083.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 20130
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_084.json",
+      "import": "import/01_them_dau/rules/rules_084.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 15,
+      "chars": 19657
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_085.json",
+      "import": "import/01_them_dau/rules/rules_085.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 17,
+      "chars": 20267
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_086.json",
+      "import": "import/01_them_dau/rules/rules_086.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 16,
+      "chars": 19442
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_087.json",
+      "import": "import/01_them_dau/rules/rules_087.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 19,
+      "chars": 19362
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_088.json",
+      "import": "import/01_them_dau/rules/rules_088.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 16,
+      "chars": 19577
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_089.json",
+      "import": "import/01_them_dau/rules/rules_089.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19259
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_090.json",
+      "import": "import/01_them_dau/rules/rules_090.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 20643
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_091.json",
+      "import": "import/01_them_dau/rules/rules_091.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 20167
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_092.json",
+      "import": "import/01_them_dau/rules/rules_092.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 19774
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_093.json",
+      "import": "import/01_them_dau/rules/rules_093.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 19146
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_094.json",
+      "import": "import/01_them_dau/rules/rules_094.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 19,
+      "chars": 19323
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_095.json",
+      "import": "import/01_them_dau/rules/rules_095.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 16,
+      "chars": 19930
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_096.json",
+      "import": "import/01_them_dau/rules/rules_096.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 20176
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_097.json",
+      "import": "import/01_them_dau/rules/rules_097.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 19653
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_098.json",
+      "import": "import/01_them_dau/rules/rules_098.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 14,
+      "chars": 18752
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_099.json",
+      "import": "import/01_them_dau/rules/rules_099.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 25,
+      "chars": 20148
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_100.json",
+      "import": "import/01_them_dau/rules/rules_100.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 25,
+      "chars": 20131
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_101.json",
+      "import": "import/01_them_dau/rules/rules_101.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19895
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_102.json",
+      "import": "import/01_them_dau/rules/rules_102.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 20892
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_103.json",
+      "import": "import/01_them_dau/rules/rules_103.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 20033
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_104.json",
+      "import": "import/01_them_dau/rules/rules_104.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 36,
+      "chars": 21626
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_105.json",
+      "import": "import/01_them_dau/rules/rules_105.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 41,
+      "chars": 20526
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_106.json",
+      "import": "import/01_them_dau/rules/rules_106.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 20872
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_107.json",
+      "import": "import/01_them_dau/rules/rules_107.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19074
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_108.json",
+      "import": "import/01_them_dau/rules/rules_108.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 38,
+      "chars": 20312
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_109.json",
+      "import": "import/01_them_dau/rules/rules_109.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19667
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_110.json",
+      "import": "import/01_them_dau/rules/rules_110.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 27,
+      "chars": 19672
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_111.json",
+      "import": "import/01_them_dau/rules/rules_111.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 20401
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_112.json",
+      "import": "import/01_them_dau/rules/rules_112.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 20209
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_113.json",
+      "import": "import/01_them_dau/rules/rules_113.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 19771
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_114.json",
+      "import": "import/01_them_dau/rules/rules_114.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 31,
+      "chars": 19860
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_115.json",
+      "import": "import/01_them_dau/rules/rules_115.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 11,
+      "chars": 18445
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_116.json",
+      "import": "import/01_them_dau/rules/rules_116.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 38,
+      "chars": 20640
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_117.json",
+      "import": "import/01_them_dau/rules/rules_117.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 19605
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_118.json",
+      "import": "import/01_them_dau/rules/rules_118.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 20032
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_119.json",
+      "import": "import/01_them_dau/rules/rules_119.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 20016
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_120.json",
+      "import": "import/01_them_dau/rules/rules_120.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 39,
+      "chars": 19860
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_121.json",
+      "import": "import/01_them_dau/rules/rules_121.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 18951
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_122.json",
+      "import": "import/01_them_dau/rules/rules_122.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 20112
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_123.json",
+      "import": "import/01_them_dau/rules/rules_123.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 36,
+      "chars": 20538
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_124.json",
+      "import": "import/01_them_dau/rules/rules_124.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 20072
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_125.json",
+      "import": "import/01_them_dau/rules/rules_125.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 21,
+      "chars": 20488
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_126.json",
+      "import": "import/01_them_dau/rules/rules_126.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 19,
+      "chars": 19272
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_127.json",
+      "import": "import/01_them_dau/rules/rules_127.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 27,
+      "chars": 20198
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_128.json",
+      "import": "import/01_them_dau/rules/rules_128.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19941
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_129.json",
+      "import": "import/01_them_dau/rules/rules_129.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 24,
+      "chars": 20550
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_130.json",
+      "import": "import/01_them_dau/rules/rules_130.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 26,
+      "chars": 19236
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_131.json",
+      "import": "import/01_them_dau/rules/rules_131.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 17,
+      "chars": 20147
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_132.json",
+      "import": "import/01_them_dau/rules/rules_132.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 18,
+      "chars": 19299
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_133.json",
+      "import": "import/01_them_dau/rules/rules_133.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 22,
+      "chars": 19397
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_134.json",
+      "import": "import/01_them_dau/rules/rules_134.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 11,
+      "chars": 19278
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_135.json",
+      "import": "import/01_them_dau/rules/rules_135.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 9,
+      "chars": 18792
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_136.json",
+      "import": "import/01_them_dau/rules/rules_136.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 15,
+      "chars": 19353
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_137.json",
+      "import": "import/01_them_dau/rules/rules_137.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 20,
+      "chars": 20087
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_138.json",
+      "import": "import/01_them_dau/rules/rules_138.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 19,
+      "chars": 20098
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_139.json",
+      "import": "import/01_them_dau/rules/rules_139.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 16,
+      "chars": 19171
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_140.json",
+      "import": "import/01_them_dau/rules/rules_140.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 29,
+      "chars": 20637
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_141.json",
+      "import": "import/01_them_dau/rules/rules_141.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 30,
+      "chars": 19344
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_142.json",
+      "import": "import/01_them_dau/rules/rules_142.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 19892
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_143.json",
+      "import": "import/01_them_dau/rules/rules_143.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 40,
+      "chars": 20413
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_144.json",
+      "import": "import/01_them_dau/rules/rules_144.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 45,
+      "chars": 20429
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_145.json",
+      "import": "import/01_them_dau/rules/rules_145.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 23,
+      "chars": 20546
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_146.json",
+      "import": "import/01_them_dau/rules/rules_146.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 39,
+      "chars": 20983
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_147.json",
+      "import": "import/01_them_dau/rules/rules_147.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 28,
+      "chars": 20570
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_148.json",
+      "import": "import/01_them_dau/rules/rules_148.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 36,
+      "chars": 20587
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_149.json",
+      "import": "import/01_them_dau/rules/rules_149.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 35,
+      "chars": 20660
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_150.json",
+      "import": "import/01_them_dau/rules/rules_150.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 31,
+      "chars": 20586
+    },
+    {
+      "export": "export/01_them_dau/rules/rules_151.json",
+      "import": "import/01_them_dau/rules/rules_151.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "add_diacritics",
+      "count": 14,
+      "chars": 5400
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_001.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_001.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 73,
+      "chars": 20594
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_002.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_002.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 91,
+      "chars": 21557
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_003.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_003.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 79,
+      "chars": 20752
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_004.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_004.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20849
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_005.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_005.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 89,
+      "chars": 21539
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_006.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_006.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 93,
+      "chars": 21394
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_007.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_007.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 67,
+      "chars": 21053
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_008.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_008.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 70,
+      "chars": 21189
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_009.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_009.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 94,
+      "chars": 21384
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_010.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_010.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 73,
+      "chars": 21221
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_011.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_011.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 89,
+      "chars": 21544
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_012.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_012.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 21085
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_013.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_013.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 56,
+      "chars": 20740
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_014.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_014.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 54,
+      "chars": 20254
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_015.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_015.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 59,
+      "chars": 20363
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_016.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_016.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 53,
+      "chars": 20697
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_017.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_017.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 56,
+      "chars": 20782
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_018.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_018.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 62,
+      "chars": 20671
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_019.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_019.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 76,
+      "chars": 20946
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_020.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_020.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 72,
+      "chars": 21242
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_021.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_021.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 60,
+      "chars": 21235
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_022.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_022.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 64,
+      "chars": 20953
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_023.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_023.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 50,
+      "chars": 20298
+    },
+    {
+      "export": "export/02_dich_moi/3b_colony_crises/crisis_3b_024.json",
+      "import": "import/02_dich_moi/3b_colony_crises/crisis_3b_024.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 50,
+      "chars": 17563
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_001.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_001.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 52,
+      "chars": 20441
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_002.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_002.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 44,
+      "chars": 20314
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_003.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_003.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 49,
+      "chars": 20410
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_004.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_004.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 45,
+      "chars": 20245
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_005.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_005.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 20893
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_006.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_006.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 61,
+      "chars": 20747
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_007.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_007.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 67,
+      "chars": 20899
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_008.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_008.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 44,
+      "chars": 20427
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_009.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_009.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 65,
+      "chars": 20634
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_010.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_010.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 21331
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_011.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_011.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 57,
+      "chars": 20990
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_012.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_012.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 50,
+      "chars": 20873
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_013.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_013.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 65,
+      "chars": 20930
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_014.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_014.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 78,
+      "chars": 21244
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_015.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_015.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 57,
+      "chars": 20797
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_016.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_016.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 93,
+      "chars": 21387
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_017.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_017.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 21163
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_018.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_018.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 57,
+      "chars": 21114
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_019.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_019.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 70,
+      "chars": 21311
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_020.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_020.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 75,
+      "chars": 21310
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_021.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_021.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 97,
+      "chars": 21723
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_022.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_022.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 80,
+      "chars": 21541
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_023.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_023.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 76,
+      "chars": 20890
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_024.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_024.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 67,
+      "chars": 20944
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_025.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_025.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 77,
+      "chars": 21189
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_026.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_026.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 53,
+      "chars": 20399
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_027.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_027.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 20871
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_028.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_028.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 45,
+      "chars": 20668
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_029.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_029.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 61,
+      "chars": 21006
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_030.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_030.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 68,
+      "chars": 21059
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_031.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_031.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 47,
+      "chars": 20478
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_032.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_032.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 59,
+      "chars": 20601
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_033.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_033.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 20943
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_034.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_034.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 55,
+      "chars": 20688
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_035.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_035.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 46,
+      "chars": 20621
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_036.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_036.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 64,
+      "chars": 21151
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_037.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_037.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 52,
+      "chars": 20482
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_038.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_038.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 73,
+      "chars": 20298
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_039.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_039.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 16506
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_040.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_040.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 59,
+      "chars": 20579
+    },
+    {
+      "export": "export/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_041.json",
+      "import": "import/02_dich_moi/3c_luddic_endgame_misc/endgame_3c_041.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 89,
+      "chars": 21681
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_001.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_001.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 90,
+      "chars": 21787
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_002.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_002.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 89,
+      "chars": 21519
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_003.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_003.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 77,
+      "chars": 21253
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_004.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_004.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 85,
+      "chars": 21039
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_005.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_005.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 70,
+      "chars": 20953
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_006.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_006.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 85,
+      "chars": 21056
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_007.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_007.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 72,
+      "chars": 21207
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_008.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_008.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 88,
+      "chars": 21239
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_009.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_009.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 65,
+      "chars": 20862
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_010.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_010.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 59,
+      "chars": 20678
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_011.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_011.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 69,
+      "chars": 20813
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_012.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_012.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 64,
+      "chars": 21054
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/diktat_hooks_013.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/diktat_hooks_013.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "translate_new",
+      "count": 39,
+      "chars": 17876
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_001.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_001.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 19965
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_002.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_002.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 71,
+      "chars": 21458
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_003.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_003.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 96,
+      "chars": 22028
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_004.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_004.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 93,
+      "chars": 21227
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_005.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_005.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 95,
+      "chars": 21674
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_006.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_006.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 21169
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_007.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_007.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 79,
+      "chars": 21128
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_008.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_008.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 68,
+      "chars": 21055
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_009.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_009.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 21129
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_010.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_010.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20536
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_011.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_011.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 96,
+      "chars": 21547
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_012.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_012.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 84,
+      "chars": 21473
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_013.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_013.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 78,
+      "chars": 21328
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_014.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_014.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 60,
+      "chars": 20947
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_015.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_015.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 73,
+      "chars": 21403
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_016.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_016.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 21274
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_017.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_017.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 78,
+      "chars": 21396
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_018.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_018.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 67,
+      "chars": 21140
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_019.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_019.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20419
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_020.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_020.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 67,
+      "chars": 20896
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_021.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_021.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20778
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_022.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_022.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 82,
+      "chars": 21192
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_023.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_023.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20053
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_024.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_024.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 74,
+      "chars": 21232
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_025.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_025.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 73,
+      "chars": 21109
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_026.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_026.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 64,
+      "chars": 20901
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_027.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_027.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20977
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_028.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_028.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 51,
+      "chars": 20622
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_029.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_029.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 76,
+      "chars": 20800
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_030.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_030.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 16174
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_031.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_031.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 63,
+      "chars": 20891
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_032.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_032.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 58,
+      "chars": 21318
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_033.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_033.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 85,
+      "chars": 21230
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_034.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_034.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 59,
+      "chars": 21224
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_035.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_035.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 21403
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_036.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_036.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 59,
+      "chars": 21140
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_037.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_037.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 81,
+      "chars": 21313
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_038.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_038.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 81,
+      "chars": 21465
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_039.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_039.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 72,
+      "chars": 21133
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_040.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_040.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 82,
+      "chars": 21593
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_041.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_041.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 60,
+      "chars": 21243
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_042.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_042.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 21359
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_043.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_043.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 96,
+      "chars": 21840
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_044.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_044.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 63,
+      "chars": 20788
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_045.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_045.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 68,
+      "chars": 21185
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_046.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_046.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 91,
+      "chars": 21382
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_047.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_047.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 51,
+      "chars": 20057
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_048.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_048.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 70,
+      "chars": 21056
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_049.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_049.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 86,
+      "chars": 21361
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_050.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_050.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 77,
+      "chars": 20977
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_051.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_051.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 76,
+      "chars": 21373
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_052.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_052.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 76,
+      "chars": 21120
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_053.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_053.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 75,
+      "chars": 21345
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_054.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_054.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 33,
+      "chars": 20253
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_055.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_055.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 35,
+      "chars": 19950
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_056.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_056.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 54,
+      "chars": 20947
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_057.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_057.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 21000
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_058.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_058.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 75,
+      "chars": 21393
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_059.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_059.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 62,
+      "chars": 21023
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_060.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_060.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 20731
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_061.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_061.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 68,
+      "chars": 21151
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_062.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_062.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 66,
+      "chars": 20797
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_063.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_063.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 80,
+      "chars": 20937
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_064.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_064.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 62,
+      "chars": 20751
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_065.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_065.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 67,
+      "chars": 21347
+    },
+    {
+      "export": "export/02_dich_moi/3d_diktat_askonia/askonia_066.json",
+      "import": "import/02_dich_moi/3d_diktat_askonia/askonia_066.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "translate_new",
+      "count": 3,
+      "chars": 848
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_001.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_001.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 35,
+      "chars": 19117
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_002.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_002.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 44,
+      "chars": 19848
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_003.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_003.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 49,
+      "chars": 19873
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_004.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_004.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 47,
+      "chars": 19371
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_005.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_005.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 49,
+      "chars": 19893
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_006.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_006.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 19729
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_007.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_007.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 20000
+    },
+    {
+      "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_008.json",
+      "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_008.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "translate_new",
+      "count": 28,
+      "chars": 9073
+    }
+  ]
+}

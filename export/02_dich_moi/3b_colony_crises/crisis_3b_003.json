@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_003",
+    "count": 79
+  },
+  "items": {
+    "kdLandingFirstTime": {
+      "en": "You leave four guards and the pilot at your shuttle. Two more guards follow you, and the pirate lieutenant sent to meet you nods that this is correct.\n\nYou're led through a primary access corridor toward the center of the station. You adjust quickly to disjointed agrav fields, an effect you suspect is intentional as ranks of pirates of all shapes and ages eye you for weakness, murmuring crude comments and jostling for prestige.",
+      "opts": [
+        "Keep on walking"
+      ]
+    },
+    "kdKantaFirstIntro1": {
+      "en": "You can almost pick out a pattern of relations in their faces - this is a family business - and in their anarchic uniforms.\n\nThey're bedecked in prizes, modified combat armor plated with gold and gems, stolen high-end vacsuits redone in off-brand colors, Tri-Tachyon neck-scarves crudely knotted; ostentatious luxury wear.\n\nThe pirates wear their wealth on the outside, the more garish the better.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaFirstIntro2": {
+      "en": "Past pitted blast doors hung with crimson skull-banners, a large bay opens. The lingering acrid scent of energy weapon discharge hangs in the air, almost but not quite concealing the odor of rotting meat.\n\nYou're brought before what can only be described as a throne, tastelessly backlit in blood-red for maximum effect. The caps, badges, and insignia of various naval officers are impaled on fused blossoms of trophy weapons. You recognize kit from all of the polities of the Persean Sector.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaFirstIntro3": {
+      "en": "Above all is the hissing, thrumming figure of Warlord Jorien Kanta, more machine now than human. Her face is a mask. What skin you can see is leathery like the rad scarring of old spacers.\n\nA synthesized voice booms from the throne, \"Submit before Kanta!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaFirstIntro4": {
+      "en": "Before her a strange, small man hunches. He wears some parody of a doctor's surgical garb.\n\n\"You had best kneel,\" the doctor hisses.",
+      "opts": [
+        "Kneel",
+        "Stand"
+      ]
+    },
+    "kdKantaFirstIntro4kneel": {
+      "en": "If a broken atmo scrubber could laugh, it might sound like the noise that comes from Kanta. \n\n\"A kneeler!\" she shouts. Her guards remain relaxed. \"We see you know who is strong here. Know your place. Kanta will watch over you.\"\n\nThe doctor grimaces bloodlessly.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaFirstIntro4stand": {
+      "en": "If a broken atmo scrubber could laugh, it might sound like the noise that comes from Kanta. \n\n\"A stander!\" she shouts.\n\nYou note that her guards remain relaxed. \"We like you. A heggie would kneel in the mud because all they know is following and groveling. You stand like a spacer.\"\n\nHer head tracks you. \"Kanta will hear you.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaFirstIntro5": {
+      "en": "The small doctor steps forward and clears his throat, and says \"I am Doctor Cydonia, personal assistant to the warlord.\" "
+    },
+    "kdLandingRevisit": {
+      "en": "Two guards accompany you onto the station while the rest wait with the shuttle. This is how it is done here.\n\nYou're led by one of Kanta's lieutenants toward the center of the station, adjusting to the disjointed agrav fields. Pirates of all shapes and ages eye you for weakness; they're bedecked in prizes, modified combat armor plated with gold and gems, stolen high-end vacsuits, knotted neck-scarves, ostentatious luxury wear.\n\nThey wear their spoils, the more garish the better.",
+      "opts": [
+        "Keep on walking"
+      ]
+    },
+    "kdLandingRevisit2": {
+      "en": "Past pitted blast doors hung with crimson skull-banners, a large bay opens. The lingering acrid scent of energy weapon discharge hangs in the air, almost but not quite concealing the odor of rotting meat.\n\nYou're brought before Kanta's throne, tastelessly backlit in blood-red. The caps, badges, and insignia of various naval officers are impaled on fused blossoms of trophy weapons. Above all is the hissing, thrumming figure of Warlord Jorien Kanta, more machine now than human. Her face is a mask. What skin you can see is space-cured leather.\n\nThe maybe-doctor, Cydonia, lurks near the base of her throne. He steps forward, \"Behold!\" he shrieks, \"The court of Warlord Kanta, queen by blood-conquest, is in session!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaAudienceInGAATG": {
+      "en": "Cydonia nods stiff-necked, the tiniest hint of a bow, then addresses you before the entire court: \"You bear a token of Kanta's kin, Nashyan, who is of the outer family! But Nashyan never gave you this token- I checked.\"\n\nNow the guards react, leveling their weapons. Not training them on you yet.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaAudienceIn": {
+      "en": "Cydonia nods stiff-necked, the tiniest hint of a bow, then addresses you before the entire court.\n\n\"You've come crawling to her worshipfulness,\" he turns, projecting a piercing voice to all corners. \"The mighty Warlord Kanta; the predator of the Persean Sector; the font of violence from which we quench our thirst for glory,\" then spins back toward you with surprising agility.\n\n\"Why are YOU here? Too feeble to protect your own $shipOrFleet? Perhaps,\" his voice drops to almost a whisper, \"it is something else?\""
+    },
+    "kdKantaAudienceInColNoProt": {
+      "en": "Cydonia nods stiff-necked, the tiniest hint of a bow, then addresses you before the entire court.\n\n\"You've come crawling to her worshipfulness,\" he turns, projecting a piercing voice to all corners. \"The mighty Warlord Kanta; the predator of the Persean Sector; the font of violence from which we quench our thirst for glory,\" then spins back toward you with surprising agility.\n\n\"Why are YOU here? Could you not protect your own outposts? Perhaps,\" his voice drops to almost a whisper, \"it is something else?\""
+    },
+    "kdKantaAudienceInProt": {
+      "en": "Cydonia nods stiff-necked, the tiniest insinuation of a bow, then addresses you.\n\n\"See now how Captain $playerName crawls before her worshipfulness!\" He turns slowly, projecting his piercing voice to all corners. \"Safe under the protection of the merciless Warlord Kanta; safe like a little fetus in a birthing tank. See how those prosper who appease her desires!\"\n\nHe spins back toward you. \"Besides supplicating yourself before our queen of blood,\" he hisses, \"Why have you come?\""
+    },
+    "kdKantaAudienceInProtLost": {
+      "en": "Cydonia shakes his head slowly, arms crossed, looking down at you with showy disapproval.\n\nHe gives a shrill shout, \"See this wretched worm before you!\" Turning slowly to address all the court, he berates you. \"This blind simpleton, this ungrateful fool. What madness compelled $playerName to throw off Kanta's gift of protection, given so dearly?\"\n\nThe crowd boos and jeers, calling for your blood to spill on the agrav plates, or to boil away in the vacuum as merciless as their queen. Cydonia looks pleased with himself. Kanta sits, impassive, respirators hissing like serpents coiled to strike."
+    },
+    "kpAudience1StoleZal": {
+      "en": "\"You dare return here $playerName!\" shouts the Doctor Cydonia, spittle flying. \"You stole Zal from us! Her clever little tinkerer, her asset, her prize.\" \n\nHe seethes, nearly hyperventilating, \"H-how dare you!\""
+    },
+    "kpAudience1StoleZalRaid": {
+      "en": "\"You dare return here $playerName!\" shouts Doctor Cydonia. \"After daring to attack the citadel of our dear warlord! Her home, her family! You stole Zal from us! Her clever little tinkerer, her asset, her prize.\" \n\nHe seethes, nearly hyperventilating, \"H-how dare you!\""
+    },
+    "kdKantaAudience1Bluffs": {
+      "en": "\"Captain $playerName!\" He turns, projecting a piercing voice to all corners. \"It has been heard by the many ears of our Queen that you believe your every act, from one end of the Sector to the other, is done in Kanta's name already!\"\n\n\"Did you not claim to be 'working for' our dear warlord?\" The small man strains and sweats as he accuses you. \"Did not her fear-inspiring name cross your lips... without her permission? Do you presume, captain, to know the will of our mighty-\"\n\nWith the sound of grating metal, Cydonia's tirade is cut off. The Warlord Kanta stands up on armored mechanical legs. There's a thrashing, banging sound.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaAudience1Bluffs2": {
+      "en": "Laughter. That's what it is. Kanta's laughter like autocannon shell-cases dropping from an ejection port. Metal on metal, industrialized murder.\n\n\"Your presumption amuses us,\" Kanta's amplified voice booms out over the court, drowning out all else. \"So eager to serve us, are you? Then tell us, how shall you serve?\"\n\nCydonia's mouth is a flat, twitching line."
+    },
+    "kpAudience1StoleZal2": {
+      "en": "The court murmurs, heavy boots shuffle; you hear the distinct click-clank of a heavy kinetic round being chambered; it is inadvisable weapons handling practice within a sealed environment at the best of times.\n\nThere is hatred among the pirates, you see, and Cydonia is stirring it against you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaAudienceHubFromKPpres": {
+      "en": "There is dark murmuring from the crowd of pirates as they jostle, metallic clinks and scrapes coming from their brazenly displayed weapons and combat armor.\n\nKanta's metal body hisses on her throne, patient as a landmine. Cydonia glares at you then leans over to whisper something to some pirate sergeant. The pirate makes a face as he catches himself pulling away from Cydonia."
+    },
+    "kdKantaAudienceHubFromKP": {
+      "en": "There is murmuring from the crowd of pirates as they jostle, metallic clinks and scrapes coming from their brazenly displayed weapons and combat armor."
+    },
+    "kdKantaAudienceHubNashA": {
+      "opts": [
+        "\"I am no thief. I come openly, having taken this prize from your kin.\""
+      ]
+    },
+    "kdKantaAudienceHubNashB": {
+      "opts": [
+        "\"My services. In exchange for Elissa Zal.\" "
+      ]
+    },
+    "kdKantaAudienceHubNashC": {
+      "opts": [
+        "\"What does the warlord desire?\""
+      ]
+    },
+    "kdKantaAudienceHubNashD": {
+      "opts": [
+        "\"I'll waste no time. I'm here for Elissa Zal.\""
+      ]
+    },
+    "kdKantaAudienceHubNashE": {
+      "opts": [
+        "\"I'm here for Elissa Zal.\""
+      ]
+    },
+    "kdKantaAudienceHubA": {
+      "opts": [
+        "\"I seek the Warlord Kanta's protection.\""
+      ]
+    },
+    "kdKantaAudienceHubLeave": {
+      "opts": [
+        "Say something impressive yet meaningless, then leave"
+      ]
+    },
+    "FortunaKatoDefaultGreeting": {
+      "en": "The comm-link connects to the office of Fortuna Kato.\n\nA liveried secretary politely takes your request for audience, then thanks you for your patience.",
+      "opts": [
+        "Wait",
+        "Wait patiently"
+      ]
+    },
+    "FortunaKatoDefaultGreetingDefault": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, appearing at the instant you hear her voice."
+    },
+    "FortunaKatoDefaultGreetingHorus": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, appearing at the instant you hear her voice.\n\n\"I trust Horus Yaribay is well?\""
+    },
+    "FortunaKatoDefaultGreetingNeutral": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, appearing at the instant you hear her voice. \"I trust you are attending to your own business, as I am to mine.\""
+    },
+    "FortunaKatoDefaultGreetingReynard": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, appearing at the instant you hear her voice.\n\n\"I trust Reynard Hannan is well?\"\n\nIt does not sound like an earnest inquiry, somehow."
+    },
+    "FortunaKatoDefaultGreetToReynardA": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, an edge already in her voice.\n\n\"I trust your newfound patron, Reynard Hannan, is well?\"\n\nShe smirks, then adds \"You will learn soon enough how well you deserve one another.\""
+    },
+    "FortunaKatoDefaultGreetToReynardB": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, an edge already in her voice.\n\n\"I trust your newfound patron, Reynard Hannan, is paying you well?\"\n\nShe smirks, then adds \"You will learn soon enough just how you deserve one another.\""
+    },
+    "FortunaKatoDefaultGreetToHorusA": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, a distinct edge in her voice.\n\n\"I was disappointed to hear of your support for Horus Yaribay's nearly treasonous scheme - in direct contradiction to the agreement you and I came to on Yesod.\"\n\nShe raises an eyebrow. \"Oh yes - I know about it. Horus should count himself lucky that I am so fond of him, and so patient. I shudder to think how it would look if the All-League Council were to hear of his... pursuits.\"\n\n\"Watch yourself, captain,\" she says."
+    },
+    "FortunaKatoDefaultGreetToHorusB": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, a distinct edge in her voice.\n\n\"I was disappointed to hear of your support for Horus Yaribay's nearly treasonous scheme - in direct contradiction to the agreement you and I came to on Yesod, however purely mercenary it was.\"\n\nShe raises an eyebrow. \"Oh yes - I know about it. Horus should count himself lucky that I am so fond of him, and so patient. I shudder to think how it would look if the All-League Council were to hear of his... pursuits.\"\n\n\"Watch yourself, captain,\" she says."
+    },
+    "FortunaKatoDefaultGreetingReynardB": {
+      "en": "\"If it isn't Captain $PlayerName,\" Fortuna says, appearing at the instant you hear her voice. Her tone contains more than a touch of acid.\n\n\"I trust Reynard Hannan is more than pleased with your conspiracy of self-serving fools.\""
+    },
+    "DardanKatoDefaultGreeting": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Yes, what? Is it important?\" Kato barely looks up from his datapad."
+    },
+    "DardanKatoDefaultGreeting2": {
+      "en": "\"You're quite finished? I'm a very busy man.\" Kato frowns as his datapad chimes."
+    },
+    "DardanKatoAskImoinu": {
+      "opts": [
+        "\"I believe I met your sister on Umbra.\""
+      ]
+    },
+    "DardanKatoAskImoinu2": {
+      "en": "Dardan lets out a sigh.\n\n\"I already know about her little crusade. I'd thank you not to mention her- unless she's finally decided to do the right thing and return to the Gens?\"\n\nHe barely waits before he says \"Didn't think so.\""
+    },
+    "DardanKatoAskImoinuOptsA": {
+      "opts": [
+        "\"My impression was that she wishes to stay where she is.\""
+      ]
+    },
+    "DardanKatoAskImoinuOptsB": {
+      "opts": [
+        "\"I gave her material support for the ARC. She seems capable of looking after herself.\""
+      ]
+    },
+    "DardanKatoAskImoinuOptsC": {
+      "opts": [
+        "\"Let's talk about something else.\""
+      ]
+    },
+    "DardanKatoAskImoinuOptA": {
+      "en": "\"Like I said,\" he says, his tone of voice making it clear he is quite finished with this conversation."
+    },
+    "DardanKatoAskImoinuOptB": {
+      "en": "He gives you a wretched look. \"Tell me you didn't.\"\n\n\"No,\" he holds up a hand. \"Don't tell me at all. I don't want to know. Drop it. We're not talking about this.\""
+    },
+    "DardanKatoAskImoinuOptC": {
+      "en": "\"By the bloody stars, please and thank-you,\" he mutters under his breath,"
+    },
+    "HorusGreetingDefault": {
+      "en": "\"Yes, do I know you?\" Horus Yaribay asks impatiently, his attention clearly elsewhere.\n\n\"Have we business?\""
+    },
+    "HorusGreetingDefaultAgain": {
+      "en": "\"Yes, a good day to you.\"\n\nHorus Yaribay glances over you.\n\n\"I believe we just spoke, did we not? Have we further business?\""
+    },
+    "HorusGreetingKnown": {
+      "en": "\"Why $titlePL, it is you, isn't it.\"\n\nHorus Yaribay gives you a glance through the comms without quite his full attention.\nOR\nHorus Yaribay gives you a glance through the comms without quite his full attention.\n\n\"Ah, $titlePL. Have we some business?\""
+    },
+    "HorusGreetingContact": {
+      "en": "\"$TitlePL, of course. Welcome back to Kazeron.\"\n\nHorus Yaribay looks over you through the comms.\nOR\n\"Greetings of Kazeron, $titlePL,\" Horus Yaribay says. \"Have we matters of import to discuss?\""
+    },
+    "HorusGreetingContactAgain": {
+      "en": "\"Good day $titlePL, you have returned.\"\n\nHorus Yaribay looks over you through the comms.\n\n\"Do we have further matters to discuss?\""
+    },
+    "HorusPostGAATGnoDealNag": {
+      "en": "He hesitates, then says, \"I have not yet heard from High Hegemon Daud. I presume you are still to make contact using the credentials I have provided, as per our agreement.\" \n\nHorus gives you another look, one that could be interpreted somewhat uncharitably. \"I shall wait with the greatest patience.\""
+    },
+    "YaribayDaudFollowup": {
+      "opts": [
+        "\"Heard from our mutual friend yet?\""
+      ]
+    },
+    "DEVYaribayOptions": {
+      "opts": [
+        "DEV Horus Yaribay test options"
+      ]
+    },
+    "DEVhorusUnhideOpt": {
+      "opts": [
+        "set Horus Yaribay to unhidden"
+      ]
+    },
+    "DEVYaribayDaudCryptokeyOpt": {
+      "opts": [
+        "Set PC gave Daud the cryptokey for Horus"
+      ]
+    },
+    "DEVyaribayAbusedTrust": {
+      "opts": [
+        "Set PC abused Yaribay diplomatic credentials"
+      ]
+    },
+    "DEVhorusTestPostSDRtalkOpt": {
+      "opts": [
+        "Start post-SDR Horus convo"
+      ]
+    },
+    "DEVhorusSupportReynardOpt": {
+      "opts": [
+        "SDR make Horus supported Reynard"
+      ]
+    },
+    "DEVhorusSupportFortunaOpt": {
+      "opts": [
+        "SDR make Horus supported Fortuna"
+      ]
+    },
+    "DEVhorusSupportHegemonyOpt": {
+      "opts": [
+        "SDR make Horus supported Hegemony"
+      ]
+    },
+    "DEVYaribayBackOpt": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "DEVhorusSetUnhidden": {
+      "en": "Done."
+    },
+    "DEVhorusSupportReynardSel": {
+      "en": "Made horus support Reynard and unset others"
+    },
+    "DEVhorusSupportFortunaSel": {
+      "en": "Made horus support Fortuna and unset others"
+    },
+    "DEVhorusSupportHegemonySel": {
+      "en": "Made horus support Hegemony and unset others"
+    },
+    "DEVYaribayDaudCryptokey": {
+      "en": "DONE"
+    },
+    "DEVyaribayAbusedTrustSel": {
+      "en": "Set player abused Yaribay diplomatic credentials!"
+    },
+    "YaribayFollowup1": {
+      "en": "\"I am pleased to say that I have been in contact with our mutual friend,\" Horus says with a wink. \"As with all good things, it will take time for this effort to bear fruit.\"\n\n\"It appears I was right to trust you. Perhaps we shall have future dealings? Ah, and did I mention that despite the eroded morals of our youth, the name of Gens Yaribay is proving its academic prowess in this latest generation? Well, let me tell you...\"\n\nYou manage to extricate yourself fairly quickly from hearing too many tales of the Yaribay offspring's latest success at the Galatia Academy."
+    },
+    "YaribayFollowup2": {
+      "en": "\"Unfortunately I have not yet received word from... our mutual friend,\" Horus says, his brow creased. \"Perhaps it is simply a matter of time. Like all good things, one must suppose.\""
+    },
+    "HorusTalkAboutFortunaOption": {
+      "opts": [
+        "\"I'd like to talk about Fortuna Kato.\""
+      ]
+    },
+    "HorusAskFortunaHub": {
+      "en": "\"The matriarch of Gens Kato,\" he says, a slight crease appearing between his eyebrows. \"Of course.\""
+    },
+    "HorusAskFortunaSDSEsupport": {
+      "opts": [
+        "\"On Fortuna's behalf, I ask that you support her bid to back Achilles.\""
+      ]
+    },
+    "HorusAskFortunaVisionLeagueOpt": {
+      "opts": [
+        "\"What do you think of Fortuna's vision for the Persean League?\""
+      ]
+    },
+    "HorusAskFortunaLuddicDardanOpt": {
+      "opts": [
+        "\"Gens Kato seems... unenthusiastic about the Luddic Faith.\""
+      ]
+    },
+    "HorusAskFortunaHubBack": {
+      "opts": [
+        "\"Let's talk about something else.\""
+      ]
+    }
+  }
+}

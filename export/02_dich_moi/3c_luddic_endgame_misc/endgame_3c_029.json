@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_029",
+    "count": 61
+  },
+  "items": {
+    "BFFIapRaidOutro7": {
+      "en": "Your comms officer intercepts you on the way to the medbay looking determined but apologetic.\n\n\"$PlayerSirOrMadam. The local security authority has issued a blanket order for all fleets to stay in orbit pending an investigation into an, ah, attack against the demarchon of Olinadu.\"",
+      "opts": [
+        "\"We're not registered with traffic control, correct?\""
+      ]
+    },
+    "BFFIapRaidOutro8": {
+      "en": "\"Affirmative, $playerSirOrMadam,\" they reply. \"However we can assume that the present higher state of alert will detect the $shipOrFleet's de-orbit burn.\"",
+      "opts": [
+        "\"Then we'd better go fast when we go.\""
+      ]
+    },
+    "BFFIapRaidOutro9": {
+      "en": "\"$PlayerSirOrMadam.\" They salute and step back so the med tech can finish waving a scanner - the high-pitched hum just inside your hearing - in search of broken bones. $global.jethroName undergoes a similar procedure in the next bay.\n\nBefore the hour you are discharged with a smart stimpack strapped to your side, under your uniform jacket, to control the pain and keep you alert.\n\nYou're not out yet. You can easily see that the local authorities don't discover Menes' trinket if your $shipOrFleet is searched, but that search would waste valuable time and disrupt operations.",
+      "opts": [
+        "Break orbit"
+      ]
+    },
+    "BFFImenesPostPartyBought": {
+      "en": "It takes longer than before to open the link. Menes' image flickers into being.\n\n\"Oh, Captain $playerName.\" He sets down a glass. \"Have you quite completed your assessment of the... item?\""
+    },
+    "BFFImenesPostPartyBoughtAgain": {
+      "en": "It takes longer than before to open the link. Menes' image flickers into being.\n\n\"Captain $playerName,\" he pauses, looking down. \"Don't let me delay your... assessment. I've entrusted you with quite a treasure.\""
+    },
+    "BFFImenesPostPartyBoughtOpt": {
+      "opts": [
+        "\"I'm still consulting with experts. Top experts.\""
+      ]
+    },
+    "BFFImenesPostPartyBoughtOpt2": {
+      "en": "\"Indeed? I suppose an object of such quality and... value,\" he emphasizes the word, \"requires very careful examination.\" \n\nHe pauses, glancing down for a moment.\n\n\"I... I should hate to delay you. Though I am in no rush for the full payment of course, ha-ha.\" He laugh is unconvincing."
+    },
+    "BFFImenesPostPartyTalk": {
+      "en": "It takes longer than before to open the link.\n\nMenes' image flickers into pseudoreality and is still but for the occasional wave of algorithmic correction.\n\n\"Captain, oh captain,\" he says finally, his voice more brittle than before. There are dark circles under his eyes. \"Things have not been well.\""
+    },
+    "BFFImenesPPtalkOptA": {
+      "opts": [
+        "\"I was nearly killed at your 'party', Menes. We were both there.\""
+      ]
+    },
+    "BFFImenesPPtalkOptB": {
+      "opts": [
+        "\"I'm truly sorry to hear that. I wanted to check in...\""
+      ]
+    },
+    "BFFImenesPPtalkOptC": {
+      "opts": [
+        "\"Is this about losing the... relic?\""
+      ]
+    },
+    "BFFImenesPPtalkOptD": {
+      "opts": [
+        "\"Perhaps I should comms another time...\""
+      ]
+    },
+    "BFFImenesPPtalkOptE": {
+      "opts": [
+        "\"You wouldn't happen to know where I could find Ulmus Pond, would you?\""
+      ]
+    },
+    "BFFImenesPPraidA1": {
+      "en": "A joyless smirk flits over his face. \n\n\"But you were not. The raiders were careful, very careful. Careful.\" He stares at you for a long moment, breathing heavily. Into his drink, perhaps? "
+    },
+    "BFFImenesPPgenericB1": {
+      "en": "A troubled look crosses his face. \n\n\"Your concern is...\" he looks away, and the moment draws longer. He's breathing heavily. Into his drink, perhaps? "
+    },
+    "BFFImenesPPraidC1": {
+      "en": "\"So you heard,\" his eyebrows raise. A spark of suspicion. \n\n\"The glove is not the point, my dear captain.\" He frowns. \"My sanctuary was violated. My things stolen. My... friends assaulted.\" He stares at you for a long moment, breathing heavily. Into his drink, perhaps? "
+    },
+    "BFFImenesPPgenericC1": {
+      "en": "\"So you heard,\" his eyebrows raise. A spark of suspicion. \n\n\"The glove is not the point, my dear captain.\" He frowns. \"My sanctuary was violated. My things stolen.\" He stares at you for a long moment, breathing heavily. Into his drink, perhaps? "
+    },
+    "BFFImenesPPgenericD1": {
+      "en": "\"No!\" he says too-loudly, and upon realizing it, corrects himself, \"No. Now is good. We must speak, you and I.\"\n\nMenes is breathing heavily. Into his drink, perhaps."
+    },
+    "BFFImenesPPinsideJob": {
+      "en": "\"My security chief suspects an inside job. Betrayal, captain, is what that means.\"",
+      "opts": [
+        "(gasp and look shocked)",
+        "\"Your chief could be covering for their own massive security failure.\"",
+        "\"Now that you mention it, that Ulmus Pond seemed a little off...\""
+      ]
+    },
+    "BFFImenesPPinsideJob2a": {
+      "en": "He watches you, looking more sad than anything. Then shakes his head."
+    },
+    "BFFImenesPPinsideJob2b": {
+      "en": "\"Ha, yes. So it could be.\" He doesn't sound convinced, but carries on. \"Betrayal in another form, perhaps?\""
+    },
+    "BFFImenesPPinsideJob2c": {
+      "en": "His eyes go wide, and his arm grabs at the side of his desk, pulling him to a more formal sitting position."
+    },
+    "BFFImenesPPaskUlmus": {
+      "en": "\"What do you know of Ulmus Pond?\" he asks fiercely."
+    },
+    "BFFImenesPPinsideJob3": {
+      "en": "\"What do you know of Ulmus Pond?\" he asks fiercely."
+    },
+    "BFFImenesPPinsideJob3b": {
+      "en": "A long pause. \"Have you heard from Ulmus?\" he asks. \"Ulmus Pond. You recall him, surely.\""
+    },
+    "BFFImenesPPpondOptA": {
+      "opts": [
+        "\"I haven't seen him since your party.\""
+      ]
+    },
+    "BFFImenesPPpondOptAlie": {
+      "opts": [
+        "\"I haven't seen him since your party.\" (lie)"
+      ]
+    },
+    "BFFImenesPPpondOptB": {
+      "opts": [
+        "\"He's dead. On Chalcedon. A Pather called Sedge shot him.\" "
+      ]
+    },
+    "BFFImenesPPpondOptC": {
+      "opts": [
+        "\"I caught him. He promised to confess everything to you.\""
+      ]
+    },
+    "BFFImenesPPpondOptD": {
+      "opts": [
+        "\"I caught him on Chalcedon. He sold you a fake relic. The Knights hold him now.\""
+      ]
+    },
+    "BFFImenesPPpondOptE": {
+      "opts": [
+        "\"I caught him on Chalcedon. He sold you a fake relic. The Path has him now.\""
+      ]
+    },
+    "BFFImcHubResponseA1": {
+      "en": "Menes is uncharacteristically quiet for a long moment.\n\n\"I see,\" he says, looking away. \"Tell me if you find him. I have... questions.\"\n\nHis face is blank, his eyes watery. The silence stretches long.",
+      "opts": [
+        "\"Of course. I'll, um, let you go now.\" (Cut the link)"
+      ]
+    },
+    "BFFImcHubResponseA2": {
+      "en": "Menes is uncharacteristically quiet for a long moment.\n\n\"I see,\" he says, looking away. \"Tell me if you find him. I have... questions.\"\n\nHis face is blank, his eyes watery. The silence stretches long.",
+      "opts": [
+        "\"I'll do that. And I'll, um, let you go now.\" (Cut the link)"
+      ]
+    },
+    "BFFImcHubResponseC": {
+      "en": "Menes says nothing for a long moment. It is unsettlingly uncharacteristic of him.\n\nFinally, he sighs, and looks away. \"And he did. I suppose you've confirmed his story.\""
+    },
+    "BFFImcHubResponseFate": {
+      "en": "You explain the crimes of Ulmus Pond, and his fate.\n\nMenes is uncharacteristically quiet when you finish.\n\n\"I see,\" he says, looking away. His face is blank, his eyes watery.\n\nThe silence stretches long.",
+      "opts": [
+        "\"I'll... let you go now.\" (Cut the comm link)"
+      ]
+    },
+    "BFFIpartyOutro1": {
+      "en": "Bornanew places the glove carefully into a clear-sided containment vessel, the kind used by salvors to take biological samples. Illuminated by the vessel's interior glowstrips, the glove seems to be held in a reliquary shining with holy light.\n\n\"Mere evidence,\" Bornanew says, seeing your look. \"Now the question is, where did this come from?\"",
+      "opts": [
+        "\"What did you make of that Ulmus Pond?\"",
+        "\"I don't suppose we could ask Menes.\""
+      ]
+    },
+    "BFFIpartyOutro1buyer": {
+      "en": "At last you find yourself back in your shuttle.\n\nBornanew sets a drinking bulb of cold water in your hand, then places a clear-sided containment vessel, the kind used by salvors to take biological samples, in the seat next to you. Illuminated by the vessel's interior embedded glowstrips, the glove seems to be held in a reliquary shining with holy light.\n\n\"Physical evidence,\" Bornanew says, seeing your look. \"Nothing more.\"",
+      "opts": [
+        "\"Thanks. What did you make of that Ulmus Pond?\"",
+        "Continue"
+      ]
+    },
+    "BFFIpartyOutro1horus": {
+      "en": "You place the glove into a clear-sided containment vessel, the kind used by salvors to take biological samples. Illuminated by the vessel's interior embedded glowstrips, the glove seems to be held in a reliquary shining with holy light.\n\n\"Mere evidence,\" Bornanew says, seeing your look. \"Now the question is, where did this come from?\"",
+      "opts": [
+        "\"What did you make of that Ulmus Pond?\"",
+        "\"I don't suppose we could ask Menes.\""
+      ]
+    },
+    "BFFIpartyOutro1horus2": {
+      "en": "Bornanew places the glove carefully into a clear-sided containment vessel, the kind used by salvors to take biological samples. Illuminated by the vessel's interior embedded glowstrips, the glove seems to be held in a reliquary shining with holy light.\n\n\"Mere evidence,\" Bornanew says, seeing your look. \"Now the question is, where did this come from?\"",
+      "opts": [
+        "\"What did you make of that Ulmus Pond?\"",
+        "\"I don't suppose we could ask Menes.\""
+      ]
+    },
+    "BFFIpartyOutro2a": {
+      "en": "Bornanew raises an eyebrow at you. \"I wouldn't suppose, no.\"\n\nHe looks back to the glove in its containment vessel. \"The glove might answer our questions, however.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpartyOutro2b": {
+      "en": "\"He's a Pather agent,\" Bornanew says as if it were the most obvious thing in the world. He meets your look.\n\n\"We spoke briefly,\" he explains. \"The circumstantial evidence is convincing enough, but it was his heretical understanding of theology which I found truly damning.\"\n\n\"He may be connected, but first we should ask the glove.\" He looks back down at the glove in its containment vessel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpartyOutro2c": {
+      "en": "\"He's a Pather agent,\" Bornanew says as if it were the most obvious thing in the world. He meets your look.\n\n\"We spoke briefly,\" he explains. \"The circumstantial evidence is convincing enough, but it was his heretical understanding of theology which I found truly damning.\"\n\n\"He's also a liar. So.\" He looks down at the glove once more.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIpartyOutro3horus": {
+      "en": "\"A nanoforge engineer could tell us where this came from,\" he says. \"Who made it. When, and where. By that truth, we can judge the answers we receive from those we... interview.\" His last word is muted by the shuttle's maneuverings.\n\n\"The Church operates a nanoforge on the planet Asher, in the Canaan system. The engineers there will cooperate with the authority I bear, and despite mostly being nonbelievers, their discretion is already paid for by the Church. Our inquiry will be safe.\"\n\nHe pauses, and looks away. \"So far as anything is, in the Church.\"",
+      "opts": [
+        "\"I feel like we've worn out our welcome here anyway.\""
+      ]
+    },
+    "BFFIpartyOutro3steal": {
+      "en": "\"A nanoforge engineer could tell us where this came from,\" he says. \"Who made it. When, and where. By that truth, we can judge the answers we receive from those we... interview.\" His last word is muted by the shuttle's maneuverings.\n\n\"The Church operates a nanoforge on the planet Asher, in the Canaan system. The engineers there will cooperate with the authority I bear, and despite mostly being nonbelievers, their discretion is already paid for by the Church. Our inquiry will be safe.\"\n\nHe pauses, and looks away. \"So far as anything is, in the Church.\"",
+      "opts": [
+        "\"I feel like we've worn out our welcome here anyway.\""
+      ]
+    },
+    "BFFIpartyOutro3buyer": {
+      "en": "\"A nanoforge engineer could tell us where this came from,\" he says. \"Who made it. When, and where. By that truth, we can judge the answers we receive from those we... interview.\" His last word is muted by the shuttle's maneuverings.\n\n\"The Church operates a nanoforge on the planet Asher, in the Canaan system. The engineers there will cooperate with the authority I bear, and despite mostly being nonbelievers, their discretion is already paid for by the Church. Our inquiry will be safe.\"\n\nHe pauses, and looks away. \"So far as anything is, in the Church.\"",
+      "opts": [
+        "\"We should confirm our hard evidence before Menes starts asking questions.\""
+      ]
+    },
+    "BFFIpartyOutro4": {
+      "en": "Bornanew nods agreement.\n\nThe shuttle approaches your flagship and prepares to dock."
+    },
+    "BFFItalkToEngineerOpt": {
+      "opts": [
+        "Use Bornanew's authority to meet with a nanoforge engineer "
+      ]
+    },
+    "BFFItalkToEngineer0": {
+      "en": "Bornanew assists your comms officer in navigating through various levels of Church bureaucracy.\n\nBefore long, you have the senior nanoforge engineer of Asher on a comms-link.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItalkToEngineer1": {
+      "en": "\"Yes, hello? Uh, good day? I was told there was an investigation.\" \n\nShe seems to examine you through the link. \"You don't look much like a Knight of Ludd.\"",
+      "opts": [
+        "\"I need an object analyzed. Very closely.\""
+      ]
+    },
+    "BFFItalkToEngineer2": {
+      "en": "\"I see.\" $PersonName takes a moment more to examine you, humming to herself.\n\n\"Forensic material analysis. Skilled work.\" $HeOrShe frowns. \"It won't be cheap.\"\n\nShe looks at some other display and starts tapping at an input. \"You'll have to bring the sample down, of course.\"",
+      "opts": [
+        "Shuttle to the engineer's laboratory"
+      ]
+    },
+    "BFFItalkToEngShuttle": {
+      "en": "Bornanew's authority - that of the Archcurate Sophronia Jaspis, in truth - is as good with the local traffic authority as it is with the Manufactoria Guild bureaucrats.\n\nYour shuttle descends into the atmosphere of Asher. The view shades toward a warm, murky gray as you descend through the stratospheric fines perpetually refreshed by towering dust storms. The display blots out entirely and switches to a false-rendering as you enter the lower atmosphere.\n\nThere is no hazard; the storms are impressive in scale but low in mass due to the deathly thin atmosphere.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItalkToEngineer4": {
+      "en": "Senior Engineer Tanaica places the glove and its containment vessel onto a shelf which retracts into the towering white casing of the analysis suite. Transparent panes, probably diamond-matrix, reveal arcane inner workings.\n\nShe hits a command to evacuate the atmo from the sample slot, and sets a manipulator to extract the glove and place it on the scanning bed. All of this she performs with a casual ease born of practice. She speaks as she taps away at the control interface.\n\n\"If it came from a high-quality nanoforge like what the Heggies or League's got, this might not tell us much.\" \n\nSome kind of protective barrier shunts down, hiding the glove from view. A holo of the glove emerges from a display unit, gaining resolution until a doppelganger rotates in the air before you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItalkToEngineer5": {
+      "en": "\"Hm. Good output, this. But I'm thinking not good-perfect. Ludd...ics,\" her eyes dart at Bornanew, \"No offense, but they don't go in for training much native talent. S'why you lot pay me.\"\n\n\"Anyway, when you get into really delicate products, your forge quality starts to matter. A work-rated vac-glove though?\" She rolls her eyes. \"This better be good.\"\n\nThe analysis suite is making some kind of humming sound, and there's a clunk. The engineer doesn't react, so neither do you. Her display erupts with numbers and icons, then something she does pulls a cutaway from the holo-glove, which scales as the rest of it disappears. \n\nAnother segmentation of scale iterates, then another.",
+      "opts": [
+        "Watch closely"
+      ]
+    },
+    "BFFItalkToEngineer6": {
+      "en": "\"We can see signs of what we call 'drift' here,\" she says. A colored indicator ring flashes around an orderly pattern of small-scale structures deep within the glove, the representation of individual atoms, perhaps, just visible like the grain of sandstone.\n\n\"These defects are unique to the faults in an individual nanoforge. More or less.\" \n\n\"Like a fingerprint,\" Bornanew says.\n\n\"No.\" The engineer shrugs. \"But sure, if you like.\"",
+      "opts": [
+        "\"What's this tell us?\""
+      ]
+    },
+    "BFFItalkToEngineer7": {
+      "en": "\"Someone's been naughty,\" she says, sounding more delighted than upset. \"The glove is new, but the model is old. A closed-source pre-Collapse template. There are fabrication-rights codes embedded in its structure.\"\n\nWith a tap, another colored indicator ring flashes on a sheared-square section of material containing a complex pattern. \"Tells the forge not to make unauthorized copies.\"\n\n\"Closed products from the Domain-era tend to be far higher quality than forges running post-Collapse hacks.\" She smiles, \"This isn't that, but it's close. Tells us two things.\"",
+      "opts": [
+        "\"Which are?\""
+      ]
+    },
+    "BFFItalkToEngineer8": {
+      "en": "\"One, this was made by an industrial-grade Domain-era forge. Heavy industry stuff. Bit of a waste to use it to make a glove,\" she glances at you, \"If you ask me.\"\n\n\"Two, either this forge is loaded with valid fabrication rights and it's damaged, or it's been hacked to bypass the embedded copy protections. And it's damaged. I mean, stars and ruin, look at this mess,\" she zooms in on the 'drift' patterns while making a disgusted look.\n\n$global.jethroName speaks up now, \"Three, we're dealing with a sophisticated forgery operation.\"\n\nThe engineer shoots a look back at him, \"Neat.\"",
+      "opts": [
+        "\"What forge made this? Where's it from?\""
+      ]
+    },
+    "BFFItalkToEngineer9": {
+      "en": "\"Right,\" she manipulates the interface again.\n\nThe drift-pattern from the glove remains locked, and she brings up similar - but distinct - examples of patterns in an expanding grid. Small labels show a string of glyphs, most of which contain the names of industrial combines, shipyards, and polities known to you. Some you recognize as dating to the Collapse. Others are unfamiliar.\n\n\"This is the drift library we've got here on Asher. Useful stuff, but other factions got better.\"",
+      "opts": [
+        "\"So you can match the 'drift' to the forge.\""
+      ]
+    },
+    "BFFItalkToEngineer10": {
+      "en": "\"Exactly,\" she's pleased that you put it together. \"Got bad news though, cap. Your glove doesn't match anything in this library.\"",
+      "opts": [
+        "\"Can drift be obscured, faked?\"",
+        "\"So it's not a known forge.\""
+      ]
+    },
+    "BFFItalkToEngineer11a": {
+      "en": "\"Could be,\" she admits. \"Takes a clever setup and a talented operator though. If this is fake drift, then it goes real high up. Don't know who'd be capable of it that'd waste that kind of effort on a glove.\""
+    },
+    "BFFItalkToEngineer11b": {
+      "en": "\"Maybe, maybe not,\" she says.\n\n\"The Church doesn't put much into material analysis. What you'd do, ideally, is collect statistically significant samples, run scans on every new product that shows up, put anything interesting through a detailed scan like this, build a library. It's not cheap,\" she says wistfully.\n\n\"But here they're mostly interested in making sure their hyperdrives work to min-spec. The Church of No-fun.\" She looks at Bornanew, \"Sorry.\"\n\nHe nods, untroubled."
+    },
+    "BFFItalkToEngineer11c": {
+      "opts": [
+        "\"Can drift be obscured, faked?\""
+      ]
+    }
+  }
+}

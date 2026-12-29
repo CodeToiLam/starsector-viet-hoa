@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_008",
+    "count": 68
+  },
+  "items": {
+    "SD7SinesisFindLeonidasSel": {
+      "en": "\"Fascinating,\" Inesis says as you lay out the situation.\n\n\"And I must, of course, express our disapproval of the unregulated use of AI cores in such a manner. It is, of course, official Tri-Tachyon policy to coordinate with the Hegemony authorities to investigate all potential breaches of AI core regulation as set out by the Treaty of Crom Cruach.\"\n\nHe puts on a look of sufficient but not overwhelming concern."
+    },
+    "SD7SinesisHelpingSDsel": {
+      "en": "\"'Helping' is an interesting word,\" he says thoughtfully. \"It implies a... a charity which is not present. Are elements of the Sindrian Diktat a customer to subsidiaries and initiatives in which Tri-Tachyon holds a stake? Absolutely. Tri-Tachyon is committed to market principles.\"\n\nHe shrugs. \"Business is business.\"",
+      "opts": [
+        "\"I guess that's your business.\"",
+        "\"It's all about the credits, that's what I say.\"",
+        "\"But their business is operating an oppressive dictatorship!\""
+      ]
+    },
+    "SD7SinesisHelpingSDsel2a": {
+      "en": "\"It's a tumultuous market, captain,\" he says. \"In part thanks to your work. You might consider moving some commodities futures around - this is a great time to do some speculation!\" "
+    },
+    "SD7SinesisHelpingSDsel2b": {
+      "en": "\"I couldn't agree more, captain. And the work you're doing shows all signs of provoking a dynamic restructuring of elements of the Askonian economy with ripple effects across all the core worlds.\"\n\nHe leans in, a little. \"It's very exciting. You might consider moving some commodities futures around - this is a great time to do some speculation.\""
+    },
+    "SD7SinesisHelpingSDsel2c": {
+      "en": "\"It's a difficult situation,\" he says, nodding.\n\n\"However Tri-Tachyon has enjoyed a great deal of success in working with the Sindrian Diktat to promote market-based partnerships - they have a great deal of underutilized capital and labor, you see! It's small steps, but every one made is progress, captain. More than the Hegemony's hardline policies have yielded; our analysis is very clear on that point.\"\n\nHe beams, genuinely proud."
+    },
+    "SD7SelysiumDevOpt": {
+      "opts": [
+        "SD7S dev set found Hector"
+      ]
+    },
+    "SD7SelysiumDevOpt2": {
+      "opts": [
+        "SD7S dev spawn merc fleet"
+      ]
+    },
+    "SD7SelysiumDevOpt2Sel": {
+      "en": "Spawned merc. Have fun!"
+    },
+    "SD7SelysiumOpenDialog": {
+      "en": "You $shipOrFleet matches orbit with the asteroid $name.\n\nThe primary display pings as your $shipOrFleet receives a nav-radar pulse from an asteroid-side telemetry relay. It's followed by a brush of low-power nav-tel lasers which establish your course and swap (brief) transponder tags. Nothing out of the ordinary."
+    },
+    "SD7SelysiumOpenDialogB": {
+      "en": "You $shipOrFleet matches orbit with the asteroid $name.\n\nThere is no automated nav-telemetry ping from the base - external comms, sensors, and weapons emplacements have been reduced to slowly cooling craters and a far-flung cloud of debris."
+    },
+    "SD7SelysiumOpenDialogC": {
+      "en": "You $shipOrFleet matches orbit with what's left of asteroid $name.\n\nIt is little more than a clump of rubble which is, post-bombardment, unusually warm in terms both thermal and radioactive."
+    },
+    "SD7SelysiumOpenDialogD": {
+      "en": "You $shipOrFleet matches orbit with what's left of asteroid $name.\n\nIt is little more than a clump of rubble which is, post-collapse, unusually warm in terms both thermal and radioactive."
+    },
+    "SD7SelysiumOptStart": {
+      "opts": [
+        "\"Sensors, report.\""
+      ]
+    },
+    "SD7SelysiumOptLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SD7SelyStartSensors1": {
+      "en": "\"$PlayerSirOrMadam,\" your sensors officer takes control of the display.\n\nAn enhanced view of 58966 Elysium grows, a false color rendering more revealing than the dim smudge your human eyes would perceive. Bright overlays grow at your sensors officer's prompting - here, radiator grids, there off-gassing, a tracery of waste heat and the hard geometry of comms arrays, sensor rigs, maintenance hatches, and a docking bay.\n\nTactical adds a spread of icons - showy armaments meant to discourage casual looters alongside a standard array of impactor defense. A moment later, these are joined by an additional matrix of heavier armament set in camouflaged hideaways.\n\nSensors raises an eyebrow.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyStartSensors2": {
+      "en": "It appears to be an unusually well-equipped civilian habitat tucked inside an asteroid. It was probably first mined a couple hundred cycles ago then improved upon in stages by various owners.\n\nSuch arrangements are particularly common in the Hybrasil system, where eccentric executives enjoy the privilege of their own tiny legal regimes within the nav-volumes of wholly-owned sub-planetary bodies.\n\nComms speaks up, \"Captain, we're receiving a signal. Automated response. Asserting private ownership rights... standard interfactional terms of emergency protocols, will respond with deadly force to threat to habitatal volumes or life support systems.\""
+    },
+    "SD7SelyStartSensorsAgain": {
+      "en": "Your sensors officer acknowledges, and 58966 Elysium grows in the primary bridge display. Bright overlays showing radiator grids, off-gassing, waste heat, and the hard geometry of comms arrays, sensor rigs, maintenance hatches, and a docking bay.\n\nTactical adds a spread of icons suggesting armaments both light and heavy, both openly displayed and hidden."
+    },
+    "SD7SelyStartSensorsAgainB": {
+      "en": "Your sensors officer acknowledges, and 58966 Elysium grows in the primary bridge display."
+    },
+    "SD7SelyHubReturn": {
+      "en": "58966 Elysium spins slowly, sullen under your examinations."
+    },
+    "SD7SelyStartOptA": {
+      "opts": [
+        "\"I want to talk to a human. Comms, get someone on the line.\""
+      ]
+    },
+    "SD7SelyStartOptB": {
+      "opts": [
+        "\"Tactical. What's an opposed access scenario look like?\""
+      ]
+    },
+    "SD7SelyStartOptB2": {
+      "opts": [
+        "\"Tactical. What do you recommend?\""
+      ]
+    },
+    "SD7SelyStartOptTacFleet": {
+      "opts": [
+        "\"Tactical, is the $shipOrFleet able to take our their defenses without losses?\""
+      ]
+    },
+    "SD7SelyStartOptC": {
+      "opts": [
+        "Order your $shipOrFleet to attack Elysium's space defense"
+      ]
+    },
+    "SD7SelyStartOptRaidText": {
+      "en": "The local nav volume around Elysium has been cleared by your $shipOrFleet, leaving fresh craters, cooling slag, and a halo of debris.\n\nThe asteroid base could be destroyed by relatively modest bombardment, but if you wish to gain valuable intel or prisoners, the interior must be infiltrated by space marines."
+    },
+    "SD7SelyStartOptRaidB": {
+      "opts": [
+        "Prepare a platoon of marines to secure the entire asteroid base"
+      ],
+      "highlights": [
+        "48"
+      ]
+    },
+    "SD7SelyStartOptRaidA": {
+      "opts": [
+        "Ready a section of marines to secure just the docking bay"
+      ],
+      "highlights": [
+        "12"
+      ]
+    },
+    "SD7SelyStartTextPostActionA": {
+      "en": "The local nav volume around Elysium has been cleared by your $shipOrFleet, leaving fresh craters, cooling slag, and a halo of debris.\n\nYour marines have secured the docking bay.\n\nThe asteroid base could be destroyed by relatively modest bombardment."
+    },
+    "SD7SelyStartTextPostActionB": {
+      "en": "The local nav volume around Elysium has been cleared by your $shipOrFleet, leaving fresh craters, cooling slag, and a halo of debris.\n\nYour marines have secured the docking bay and infiltrated the base, deactivating internal security and taking control of key systems.\n\nThe asteroid base could be destroyed by relatively modest bombardment."
+    },
+    "SD7SelyStartOptShuttleA": {
+      "opts": [
+        "Shuttle to Elysium with a squad of techs"
+      ]
+    },
+    "SD7SelyHubOptBombard": {
+      "opts": [
+        "Order a complete bombardment of the Elysium base facility"
+      ]
+    },
+    "SD7SelyStartOptZ": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SD7SelyStartOptTryComms": {
+      "en": "Elysium slowly turns in the display, access points and instrument clusters entering and breaking direct LOS over the asteroid's irregular surface.\n\nYour comms officer runs through every standard ship-to-station hail protocol. Then the backups to those protocols, everything from tightbeam to radio, from q-pulse to graviton carrier.\n\n\"$PlayerSirOrMadam,\" comms says, their professional tone undeterred by failure. \"Still only receiving the automated message loop. They're ignoring us or no one's home.\""
+    },
+    "SD7SelyTacticalRep": {
+      "en": "Tactical nods, and the primary display erupts with the gold and red of an assault plan they had already prepared.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyTacticalRepShipsA": {
+      "en": "\"My projections estimate that the $shipOrFleet could rapidly overwhelm the rock's defenses. Negligible damage, no casualties.\"",
+      "highlights": [
+        "Negligible damage"
+      ]
+    },
+    "SD7SelyTacticalRepShipsB": {
+      "en": "\"Estimate minor damage to the $shipOrFleet before overwhelming defenses.\" Tactical meets your look. \"An easy win at a small cost, $playerSirOrMadam.\"",
+      "highlights": [
+        "minor damage"
+      ]
+    },
+    "SD7SelyTacticalRepShipsC": {
+      "en": "\"The $shipOrFleet would have difficulty overcoming the rock's anti-space spread. Estimate moderate damage.\" Tactical meets your look. \"A win, but it'll cost.\"",
+      "highlights": [
+        "moderate damage"
+      ]
+    },
+    "SD7SelyTacticalRepMarinesA": {
+      "en": "\"There are insufficient marines to secure the docking bay. Micro-g infiltration training and armor are absolutely required to avoid casuaulties. Even against a civie base. And this is... something more.\"\n\nTactical puts on a stoic expression. Working within limits is the job, and demanding more resources in deep-space is uncomfortably close to complaining; they wouldn't caution you without meaning it.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyTacticalRepMarinesB": {
+      "en": "\"Once close-nav volume is cleared, I recommend deploying marines. A section, a dozen or so, could secure the primary hangar and entry. More would be ideal, but.\" Tactical doesn't finish the thought. Working within limits is the job, and demanding more resources in deep-space is uncomfortably close to whinging.",
+      "highlights": [
+        "a dozen"
+      ]
+    },
+    "SD7SelyTacticalRepMarinesC": {
+      "en": "\"Once close-nav volume is cleared, I recommend deploying a platoon of marines, 48 suits. A section to secure the primary hangar and entry, others to secure and breach secondary access points, another in reserves. Shock infiltration and envelopment.\"",
+      "highlights": [
+        "48"
+      ]
+    },
+    "SD7SelyTacticalRepB": {
+      "en": "Tactical stands up quite straight to report.\n\n\"A critical mass of fleet assets can overwhelm their hardened defenses and ensure total control of near-surface volume with zero losses.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyTacticalRepBMar12": {
+      "en": "\"We'll need marines. At least 48 suits will allow us to secure the docking bay and simultaneously infiltrate surrounding volumes to cripple the oppo defenses.\" A pause. \"A lightning raid with 12 marines would be riskier, but possible.\"\n\n\"Going in without marines is asking for an ambush. High casualties.\" Tactical is steady. \"$PlayerSirOrMadam.\"",
+      "highlights": [
+        "48",
+        "12"
+      ]
+    },
+    "SD7SelyTacticalRepBMar48": {
+      "en": "\"More marines. At least 48 suits will allow us to secure the docking bay and simultaneously infiltrate surrounding volumes to cripple the oppo defenses.\"\n\nA pause. \"A lightning raid with 12 marines could secure the docking bay, though it would not be without risk.\"",
+      "highlights": [
+        "48",
+        "12"
+      ]
+    },
+    "SD7SelyTacticalRepBMarGood": {
+      "en": "\"The available marine complement is sufficient to storm the asteroid with minimal risk.\""
+    },
+    "SD7SelyTacticalRepFleetA": {
+      "en": "\"Yes, $playerSirOrMadam.\" Tactical doesn't smile, but there's a sense of pride in the answer. \"We can do it at your order.\""
+    },
+    "SD7SelyTacticalRepFleetB": {
+      "en": "Tactical considers this for a moment.\n\n\"An additional 25% fleet strength would ensure victory without losses. Another non-civilian destroyer or a couple frigates would do it.\"",
+      "highlights": [
+        "25%"
+      ]
+    },
+    "SD7SelyTacticalRepFleetC": {
+      "en": "Tactical considers this for a moment.\n\n\"A destroyer-class hull or two, military of course, and a few frigates could do it. We'd need to double the current fleet strength, to be clear.\""
+    },
+    "SD7SelyTacticalRepFleetD": {
+      "en": "\"$PlayerSirOrMadam.\" Tactical remains expressionless. \"A couple more destroyers, military, and a handful of frigates would give us something to work with. Or a cruiser with screening elements. We'd need to triple the current fleet strength.\""
+    },
+    "SD7SelyTacticalRepFleetE": {
+      "en": "\"$PlayerSirOrMadam.\" Tactical almost makes a face. Almost. \"This $shipOrFleet is not... an especially credible combat force. A cruiser and a couple destroyers, a few frigates to screen. That we could work with.\""
+    },
+    "SD7SelyStartOptTryApproach": {
+      "en": "Your $shipOrFleet approaches the local volume of Elysium.\n\nThe tactical display lights up, the estimated targeting envelopes of emplaced weapons flashing as they are entered, and adjusted as telemetry comes in. Points of light, arcs of beams, flashes of ordinance. ",
+      "opts": [
+        "Open the link"
+      ]
+    },
+    "SD7SelyApproachResultsA": {
+      "en": "Your $shipOrFleet completely overwhelms the asteroid's defenses in short order. Electronic warfare and counter-fire reduce the opposition to nothing more than a lightshow."
+    },
+    "SD7SelyApproachResultsB": {
+      "en": "Your $shipOrFleet takes minor damage as it overwhelms the asteroid's defense matrix."
+    },
+    "SD7SelyApproachResultsC": {
+      "en": "Your $shipOrFleet takes significant damage during the fight to overwhelm the asteroid's defense matrix."
+    },
+    "SD7SelyApproachTauntStart": {
+      "en": "A face appears. A familiar face. It smiles, cockily confident.\n\n\"Captain $playerLastName, at last,\" it says.\n\n\"So opportunistic, so unable to resist the prize. I've read the reports, the intel. I know all about you.\" ",
+      "opts": [
+        "\"Hector Palatin. Or should I say Andrada.\"",
+        "\"Hector Andrada. Son of the Supreme Executor.\""
+      ]
+    },
+    "SD7SelyApproachTauntStart2": {
+      "en": "He shrugs, mockingly apologetic.\n\n\"But you'll have to do a lot better than,\" a handwave, \"that, to steal my birthright. I could almost respect your ambition...\"\n\nHe interrupts himself with a questioning look.\n\n\"You think you can take it from me, don't you.\"",
+      "opts": [
+        "\"I came to find out what Macario is doing. Why are you firing on me?\"",
+        "\"I came to warn you. Cease fire, let us talk!\"",
+        "\"Take what from you? What are you talking about?\"",
+        "\"Your defenses are destroyed. Surrender now!\"",
+        "\"Actually yes, I can. The Diktat will be mine!\""
+      ]
+    },
+    "SD7ShecApproachTauntEnd": {
+      "en": "He smirks at your words, shaking his head just slightly. \n\nThe comms cut.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyRaidOptionA": {
+      "en": "A few squads are briefed, suited up, and armed for a microgravity assault. If they go in quick, the element of surprise may foil prepared defenses."
+    },
+    "SD7SelyRaidOptionB": {
+      "en": "The marines are briefed, suited up, and armed for a microgravity assault to fully envelope and infiltrate the Elysium base."
+    },
+    "SD7SelyRaidFinishedRaidA": {
+      "en": "The marines deploy from a cloud of chaff and open-vacuum support shuttles. They're a cluster of glowing points in your tactical display that spreads in a coordinated pattern, almost floral.\n\nOr perhaps it is a web, a net thrown through space, a constellation of chattering nodes allocating firepower, coordinating smart munitions and drone swarms, to envelop and infiltrate the docking bay and its surrounds."
+    },
+    "SD7SelyRaidFinishedRaidB": {
+      "en": "You watch the tactical display as the marines deploy into formation, like the glowing outspread fingers of some fire-god, emerging as squads from a cloud of chaff and open-vacuum support shuttles.\n\nThe points on the display spread in seeming chaos, their movements practiced to suggest patternlessness.\n\nPerhaps they are webs, entangling nets thrown through space, a constellation of chattering nodes allocating firepower, coordinating smart munitions and drone swarms to envelop and infiltrate the asteroid base through the docking bay, access ports, and no small number of new breaches created by shaped charge and plasma cutter."
+    },
+    "SD7SelyRaidDidRaidOutroA": {
+      "en": "Objective icons flip from urgent ambers to cool greens. It is done, and done quickly. The way is open."
+    },
+    "SD7SelyRaidDidRaidOutroB": {
+      "en": "Objective icons flip from urgent ambers to cool greens all across the facility embedded in the rock of 58966 Elysium. It is done, and done quickly. The way is open."
+    },
+    "SD7SleyBombardOpt": {
+      "en": "The lightshow is spectacular as a matter of course.\n\nSmall sharp flashes of impacts grow into brilliant sparkling clouds as more dust, gas, and debris are kicked up and accelerated quite readily away from the natural microgravity of 58966 Elysium.\n\nOne particularly large flare, per your sensors officer's report, is the station's fusion plant going up.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SleyBombardOpt2": {
+      "en": "Elysium is reduced to a pile of radioactive debris. In some aeons it may re-accrete back into something resembling its natural state. No human could have survived the bombardment, not without truly esoteric stealth and shielding technology.\n\nSensors reports traces of organic remains detected in the slowly expanding cloud of debris, likely human.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SleyBombardOpt3": {
+      "en": "A DNA test would be an uncertain proposition considering the heat and radiation involved; you're not operating an exobiology research suite for the Galatia Academy, after all, so this will have to be good enough."
+    },
+    "SD7SelyEnter0": {
+      "en": "Your shuttle docks under the protective firing arcs of your $shipOrFleet and the hair-trigger watch of your marines.\n\nIt soon becomes clear that no expense was spared in outfitting this facility. Perhaps the inlaid marble - true pressed marble, or some nanoforge product? - was carved by the frantic arms of insectile work-drones to the whim of a previous owner.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyEnter1": {
+      "en": "A perfect approximation of natural sunlight is cast from airshafts and recessed portals, the implied sky always just out of line-of-sight. The warm patches of sun amidst the cool weight of the halls and columns produces the feeling of the palace of some emperor of Old Earth despite the damage from your marines' incursion.\n\nHidden autoturrets have been blown, or simply overloaded remotely. Doors cut or blasted where they did not give in to electronic persuasion. The smoking bodies of maintenance drones that might have formed a makeshift anti-intrusion swarm are strewn recklessly.\n\nNo humans.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyEnterb": {
+      "en": "A perfect approximation of natural sunlight is cast from airshafts and recessed portals, the implied sky always just out of view. The warm patches of sun amidst the cool weight of the halls and columns produces the feeling of the palace of some emperor of Old Earth, despite the damage from your marines' incursion. It is a far cry from the comparatively spartan facilities of 17054 Irkalla.\n\nHidden autoturrets have been blown, or simply overloaded remotely. Doors cut or blasted where they did not give in to electronic persuasion. The smoking bodies of maintenance drones that might have formed a makeshift anti-intrusion swarm are strewn recklessly.\n\nNo humans.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

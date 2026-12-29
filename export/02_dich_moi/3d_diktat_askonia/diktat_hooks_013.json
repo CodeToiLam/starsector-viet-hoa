@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "diktat_hooks_013",
+    "count": 39
+  },
+  "items": {
+    "sdPunExCommsB": {
+      "en": "\"Even now you squirm and lie, like all you worldless spacers. I, however, am armed and armored by the unconquerable ideology of the Andradan Movement, the wisdom of the Supreme Executor himself! I see through you; I see my enemy and I know where to direct my righteous hatred.\" $HeOrShe tips $hisOrHer slowly toward you as $heOrShe speaks."
+    },
+    "sdPunExCommsC": {
+      "en": "\"Then you deny nothing. Look at you, spacer; you have no people, you have no homeland; your blood thins and weakens in the vacuum. You subsist on lies and deception. Your ideology is poison.\""
+    },
+    "sdPunExComms2": {
+      "en": "\"You employ cowardly, indirect tactics in a feeble attempt to undermine the power of the Sindrian Diktat! You're waging a secret economic war on the beating heart of the Sindrian economy by undercutting the fuel market. Don't think we can't see your aims.\"\n\n\"Now.\" $HeOrShe stands up more stiffly, \"I have been tasked by the authority of the Supreme Executor to put your meddling to an end.\" ",
+      "opts": [
+        "\"Wait, so this is just about fuel profits?\"",
+        "\"How do you propose to stop me?\"",
+        "\"I think you'll find my methods quite direct. Tactical, arm weapons.\"",
+        "\"Let's talk about this, maybe work out some kind of deal.\"",
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExSayProfits": {
+      "en": "\"Of course not,\" $heOrShe says with a look of disgust. \"And of course that is what you'd think - spacers like you have no notion of the honor and glory of the Andradan Movement that gives meaning to history itself!\"\n\n\"Your scheming attempt to undermine the true expression of Philip Andrada's transcendent vision will be met by the military might of the Sindrian Diktat.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExSayStopMe": {
+      "en": "\"I shall bomb your pitiable fuel production operation to dust. I shall bomb your population of vagabonds and criminals to dust. I shall destroy everything that stands against the glory of the Sindrian Diktat!\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExSayDeal": {
+      "en": "The Diktat $Post looks appalled, and spits $hisOrHer words. \"There will be no... deal.\"\n\n\"I shall follow my orders or find glorious death in the service of Supreme Executor Philip Andrada.\" $HeOrShe raises $hisOrHer chin, \"And my orders are to bomb your pitiful fuel production operation into dust. Only the authority of the Supreme Executor can countermand these orders. Your destruction is as good as inevitable.\"\n\n$HeOrShe gives some signal to $hisOrHer bridge crew, and the comms cut out.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExCommsHostile": {
+      "en": "After a crackle of static the comms come to shuddering stability. The Sindrian Diktat $Post looks upon you imperiously. \n\n\"Hailing the fleet of $PlayerName. I come with the authority of the Supreme Executor to put an end to your cowardly economic warfare upon the Sindrian Diktat!\"",
+      "opts": [
+        "\"Wait, what 'economic warfare'?\"",
+        "\"Let's talk about this, maybe work out some kind of deal.\"",
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExSayEconWar": {
+      "en": "\"Of course you feign ignorance of your acts - spacers like you have no notion of honor and glory, or of the Andradan Movement which propels the living spirit of history.\" A look of disgust grows on $hisOrHer face. \"Your scheming attempt to undermine the true expression of Philip Andrada's transcendent vision will be met by the military might of the Sindrian Diktat.\"\n\n\"I shall bomb your pitiable fuel production operation to dust. I shall bomb your population of vagabonds and criminals to dust. I shall destroy everything that stands against the authority of the Supreme Executor!\""
+    },
+    "sdPunExCommsSDcom": {
+      "en": "After a crackle, the comms stabilize. The Sindrian Diktat $Post looks upon you imperiously. \n\n\"Hailing independent fleet! We-\" $HeOrShe is interrupted by a subordinate leaning into view and whispering.\n\n$HeOrShe puts on a knowing look. \"Of course. Captain $PlayerName. Your loyalty to the vision of the Supreme Executor shall now be tested - stand aside as we carry out our orders.\"",
+      "opts": [
+        "\"Why, what are these orders?\"",
+        "\"My loyalty is unquestionable! I demand an apology for the implication.\"",
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExCommsSDcomWhatOrders": {
+      "en": "\"I am to remove your pitiable fuel production operation. I am to remove the population of vagabonds, criminals, and degenerates you've gathered,\" $heOrShe says, voice flat. \"Why you've been allowed to retain your commission after carrying out meddlesome economic warfare - consciously or not - against the heart of Sindrian industry is not for me to question.\"\n\n\"This situation offers you a glorious opportunity - consign your 'colony' and its slipshod fuel operation to the flames I shall deliver. Burn away your degenerate spacer profiteering! Leave in its place nothing but austere commitment to the Lion of Sindria and his transcendent  Movement!\""
+    },
+    "sdPunExCommsSDcomApology": {
+      "en": "\"I shall be more than glad to provide an apology once my orders have been executed,\" $heOrShe says, unperturbed. \"Why you've been allowed to retain your commission after carrying out meddlesome economic warfare - consciously or not - against the heart of Sindrian industry is not for me to question.\"\n\n\"This situation offers you a glorious opportunity - consign your 'colony' and its slipshod fuel operation to the flames I shall deliver. Burn away your degenerate spacer profiteering! Leave in its place nothing but austere commitment to the Lion of Sindria and his transcendent  Movement!\""
+    },
+    "sdPunExCommsSDcomReplies": {
+      "opts": [
+        "\"You're going to bomb my colony to quash competition with Sindria's fuel industry?\"",
+        "\"If the Supreme Executor demands it, I shall submit to his will.\"",
+        "\"If the Supreme Executor demands it, I shall submit to his will.\" (lie)"
+      ]
+    },
+    "sdPunExCommsSDcomCompete": {
+      "en": "$HisOrHer eyes narrow. \"You understand nothing, spacer. If it were up to me, you would be stripped of your commission and sent to Cruor.\"\n\n\"Lucky for you,\" says the $post, \"It is not. In the meantime, I shall proceed with the cleansing operation.\"\n\n\"Glory to the Sindrian Diktat!\" $heOrShe cries, making a salute.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExCommsSDcomSubmit": {
+      "en": "\"Good,\" says the $post. \"I shall proceed with the cleansing operation.\"\n\n\"Glory to the Sindrian Diktat!\" $heOrShe cries, making a salute.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdPunExCommsSDcomSubmitLie": {
+      "en": "\"Good,\" says the $post. \"I shall proceed with the cleansing operation.\"\n\n\"Glory to the Sindrian Diktat!\" $heOrShe calls, making a salute.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDMakeDealOptDev": {
+      "opts": [
+        "\"The Sindrian Diktat keeps sending attack fleets. Perhaps we could work out a deal?\" DEV"
+      ]
+    },
+    "SDMakeDealOpt": {
+      "opts": [
+        "\"The Diktat is sending attack fleets against me. Perhaps we could work out a deal?\""
+      ]
+    },
+    "SDMakeDealOptCom": {
+      "opts": [
+        "\"The Diktat sends attack fleets against me despite my commission. This oversight must be corrected!\""
+      ]
+    },
+    "SDMakeDealHostile": {
+      "en": "\"You're an open enemy of the Sindrian Diktat, and an itinerant spacer degenerate besides.\" $HeOrShe leans back, looking disgusted. \"Plead as you might, there will be no merciful outcome for... elements... carrying out open, terroristic war against the Andradan movement.\"\n\n\"I trust that system patrols have already reported your position to High Command and, as we speak, the mighty warfleets of the Supreme Executor are making their approach,\" $heOrShe says, examining a fingernail. \"I have time to wait. Do you?\""
+    },
+    "SDMakeDealUntrustworthy": {
+      "en": "\"I see truly what you are: spacer trash. You'll lie to me, you'll lie to anyone and say anything to save your own skin. You'll sell anyone for your ill-gained profiteering off Andradan greatness. I despise your kind, $playerName.\"\n\n\"However.\" $HeOrShe smiles cruelly. \"There is a place for you in the glorious future forged by the Sindrian Diktat.\" \n\n\"You will become a justly vanquished enemy; a bit of vermin, stomped out. You will be extinguished by the might of Supreme Executor Philip Andrada's perfect vision for our future.\"\n\n\"Make the most of your remaining time, spacer. Inevitability approaches.\""
+    },
+    "SDMakeDealSel": {
+      "en": "\"Ah,\" the $post puts on a cruel smile. \"So you begin to understand the power of the Andradan Movement.\"\n\n\"It is my opinion that the greater Sector would be provided with a point of instruction were you to be squashed like an insect. However the Supreme Executor has ordered that you be shown mercy - his wisdom and vision far surpass my own, of course, and I bow to his authority: You will submit half of the profit from your fuel sales to the Sindrian Diktat in exchange for the right to exist.\"\n\n\"You won't get a better deal than that, captain,\" $heOrShe says indifferently. $HeOrShe picks up a stylus and begins to twirl it around as you consider the extortionate terms of the agreement.",
+      "opts": [
+        "Confirm the agreement",
+        "\"Perhaps we can adjust the details of the agreement, just a little.\"",
+        "Cut the comm link"
+      ]
+    },
+    "SDMakeDealSelCom": {
+      "en": "\"Of course, of course,\" the $post forms the pretense of a smile while tapping some input. \"I'm familiar with your situation, let's see... yes, a most inconvenient situation.\"\n\n$HisOrHer eyes dart up from $hisOrHer console. As $heOrShe speaks, $heOrShe shakes $hisOrHer head. \"You really messed up, captain. You should know better than to put yourself in the path of the Supreme Executor's vision.\"\n\nMore tapping.\n\n\"I'm surprised you weren't already brought in by the Chief High Inspector-General over this matter. Though I hear he's been busy with... well, anyway, let's get you sorted out.\"",
+      "opts": [
+        "Continue",
+        "\"The Chief High what?\"",
+        "\"Macario? What's he busy with?\"",
+        "\"Yes, I have an... understanding, of sorts, with the Spider of Sindria.\""
+      ]
+    },
+    "SDMakeDealSelCom2spiderWho": {
+      "en": "$Rank $personLastName looses a single strange bark of a laugh. Then pauses.\n\n\"You're serious? Oh my, oh captain.\" $HeOrShe retrieves a perfect white kerchief from a pocket and wipes at $hisOrHer right eye.\n\n\"I refer of course to Chief High Inspector-General Dolos Macario. He roots out traitors, terrorists... all sorts of degenerate scum who oppose the glorious vision of Supreme Executor Philip Andrada. No one escapes his web, captain.\" $HeOrShe blinks rapidly, then dabs $hisOrHer eye again.\n\n\"No one.\"\n\nBack to tapping on the interface.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDMakeDealSelCom2spider": {
+      "en": "The $post looses a single strange bark of a laugh. Then pauses.\n\n\"Why, rooting out traitors, I imagine. And terrorists like Pathers and Antis... all sorts of degenerate scum who oppose the glorious vision of Supreme Executor Philip Andrada.\" $HeOrShe blinks rapidly, then dabs $hisOrHer eye with a white kerchief.\n\n\"Pardon me. Something in the atmo. I'll have to have a word with Life Support.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDMakeDealSelCom2spiderSDTU": {
+      "en": "The $post freezes, eyes fixed on you. For a long moment.\n\n\"Of course,\" $heOrShe says, finally, then gives an awkward little cough. \"Where were we? Oh yes, your little problem.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDMakeDealSelCom2": {
+      "en": "\"Good news, captain. It appears as though the Supreme Executor - or one of his appointed Executor-Justices, I'm sure - was in a generous mood when your case came up.\" $HeOrShe taps $hisOrHer interface.\n\n\"You haven't been personally flagged for execution,\" $heOrShe looks up. \"That's good!\" $HeOrShe looks back down.\n\n\"You will submit half of the profit from your fuel sales to the Sindrian Diktat in exchange for the right to exist.\"\n\n$HeOrShe sits back, satisfied. \"If you'll just send over your cryptokey, I'll go ahead and signal your agreement immediately.\""
+    },
+    "SDMakeDealSelComOptA": {
+      "opts": [
+        "Confirm the agreement"
+      ]
+    },
+    "SDMakeDealSelComOptB": {
+      "opts": [
+        "\"Perhaps we can adjust the details of the agreement, just a little.\""
+      ]
+    },
+    "SDMakeDealSelComOptC": {
+      "opts": [
+        "\"I'm not so sure about this.\""
+      ]
+    },
+    "SDMakeDealSelComOptD": {
+      "opts": [
+        "\"I reject that deal. I will offer my own terms...\""
+      ]
+    },
+    "SDMakeDealSelComNegotiate": {
+      "en": "$HeOrShe gives a charitable little laugh, as if you made an embarrassing joke. Then pauses.\n\n\"You're serious? Oh, captain.\" $HeOrShe shakes $hisOrHer head. \"You... understand that this order is stamped with the ID of the office of the Supreme Executor of the Sindrian Diktat?\" \n\n$HeOrShe begins to look a little concerned.\n\n\"You must comply.\""
+    },
+    "SDMakeDealSelComMaybeNo": {
+      "en": "$HeOrShe looks confused.\n\n\"I'm not sure I understand, captain. You bear a commission of the Sindrian Diktat. You MUST submit to the authority of the Supreme Executor. There's no question here.\""
+    },
+    "SDHAmakeDealSelComReject": {
+      "en": "$HeOrShe holds up a hand, looking alarmed now.\n\n\"No. You cannot reject the deal. Do you understand your words? Do you understand the significance of this? To contradict the will of the Supreme Executor is the definition of treason.\"\n\nThe $post takes a deep breath.\n\n\"Captain. I was trying to be kind. But you appear not to understand, so I shall speak plainly: You WILL accept the deal as ordered. You will make no more outbursts. You will utter no more degradations against the authority of the Supreme Executor of the Sindrian Diktat.\"\n\n\"You will signal your acceptance of the deal, as ordered. Now.\"",
+      "opts": [
+        "Confirm the agreement",
+        "\"It is you who doesn't understand. I have my fleet, I have the power!\""
+      ]
+    },
+    "SDHAmakeDealSelComReject2": {
+      "en": "The $post's voice goes ice-cold. \"Your words are treason. I hereby rescind your commission, effective immediately.\"\n\n\"Flee from this place now, traitor. Flee before your precious $shipOrFleet is shot from the sky. The iron will of the Lion of Sindria, his immortal supremacy, will never be cowed by meddlesome spacer trash like you!\"\n\nThe comms are cut without further ceremony.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDAttemptNegotiation": {
+      "en": "The stylus stops spinning, the $post's eyes turn to you. $HeOrShe looks almost confused.\n\n\"There is no negotiation with the will of the Supreme Executor.\"\n\n$HeOrShe puts the stylus down. \"The Lion has shown such restraint with upstarts like you. Of course, in my heart, I know his long-term vision will produce the best possible world for all of us - those who have a part in his vision, that is - but... there's nothing I desire more than to turn degenerate scum like you into ash.\" $HeOrShe stares at you for a long moment, unblinking."
+    },
+    "SDMakeDealSelConfirm": {
+      "en": "The $post sighs, disappointed.\n\n\"Very well. If you insist, I will submit your agreement to High Command. Your people will be provided with account IDs for the payments and so forth.\" $HeOrShe gives a dismissive wave, \"Good day, captain.\"\n\nThis may cut deeply into your profit margins, but the full saturation bombing the Diktat fleets promise to unleash would be even less profitable.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDBreakDealOpt": {
+      "opts": [
+        "\"I'm here to inform you that I will be ending the fuel accord.\""
+      ]
+    },
+    "SDBreakDealSel": {
+      "en": "\"You- you can't do that!\" The Diktat $Post looks quickly around for a moment, as if there might be some information that would make sense of your statement.\n\nFinding none, $heOrShe settles back to look at you with a look of shock, edging toward anger. \"Don't be a fool, you'll be made to regret this. You cannot cross the will of the Supreme Executor, not without grave punishment. You'll never be forgiven. He'll make an example of you. If you don't die in space, he'll send you to Cruor. If you try to hide, the Spider will find you. That's how it works.\"\n\n\"There's still time,\" $heOrShe says in a low voice. \"I'll pretend you never said anything.\"",
+      "opts": [
+        "\"You heard me. The deal is off.\"",
+        "\"Sorry, I must have misspoke.\" (back)"
+      ]
+    },
+    "SDBreakDealConfirmSel": {
+      "en": "\"You're mad!\" $HeOrShe says, nearly shouting. \"Our mighty fleets, the, the Sindrian Diktat will stomp out your colonies and burn your memory from history! We'll-\"\n\nYou watch as a drop of spittle flies through the air, a testament to the good quality of the holo's resolution. The $post is working up quite a lather and appears to have nothing else useful to say.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    }
+  }
+}

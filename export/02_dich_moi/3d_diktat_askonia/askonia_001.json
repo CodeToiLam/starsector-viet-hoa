@@ -1,0 +1,438 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_001",
+    "count": 100
+  },
+  "items": {
+    "preSD7SstartSiyavong": {
+      "opts": [
+        "Could Siyavong decrypt Macario's files?"
+      ]
+    },
+    "preSD7SstartInesis": {
+      "opts": [
+        "Inesis is Tri-Tachyon - could he decrypt Macario's files?"
+      ]
+    },
+    "preSD7SstartOrcus": {
+      "opts": [
+        "Could Orcus Rao decrypt Macario's files?"
+      ]
+    },
+    "preSD7SstartOrcusContact": {
+      "opts": [
+        "Could Orcus Rao decrypt Macario's files?"
+      ]
+    },
+    "preSD7SstartArroyo": {
+      "opts": [
+        "Arroyo is Tri-Tachyon - could he decrypt Macario's files?"
+      ]
+    },
+    "SD7SdevTestingOpt7S": {
+      "opts": [
+        ">> (dev) SD7S Seven Sons test options"
+      ]
+    },
+    "SD7SdevTestingOpt7Sumbra": {
+      "opts": [
+        ">> (dev) SD7S  Seven Sons test options"
+      ]
+    },
+    "SD7SdevTestingOpt7Snortia": {
+      "opts": [
+        ">> (dev) SD7S  Seven Sons test options"
+      ]
+    },
+    "SD7SdevFindSonsParentOpt": {
+      "opts": [
+        "open list of sons to find individually"
+      ]
+    },
+    "SD7SstartDevOpt": {
+      "opts": [
+        "begin SD7S Seven Sons mission"
+      ]
+    },
+    "SD7SstartDevOptLeague": {
+      "opts": [
+        "be Persean League member for 3 days"
+      ]
+    },
+    "SD7SstartDevOptMetReynard": {
+      "opts": [
+        "set metReynardHannan for 3 days"
+      ]
+    },
+    "SD7SstartDevOptYaribayTrust": {
+      "opts": [
+        "set global.earnedYaribayTrust for 3 days"
+      ]
+    },
+    "SD7SstartDevOptRaoAccept": {
+      "opts": [
+        "set global.orcusRaoAcceptPitch for 3 days"
+      ]
+    },
+    "SD7SstartDevOptArroyo": {
+      "opts": [
+        "set met Arroyo and Gargoyle and unhide them"
+      ]
+    },
+    "SD7SstartDevOptFindSons": {
+      "opts": [
+        "set found all sons ONLY"
+      ]
+    },
+    "SD7SstartDevOptGotLeonidas": {
+      "opts": [
+        "set found and took Leonidas"
+      ]
+    },
+    "SD7SstartDevOptDecrypted": {
+      "opts": [
+        "set global.sd7s_decryptedAndradaFiles"
+      ]
+    },
+    "DEVsd7sGotLeonidas": {
+      "en": "Done. Found Leonidas (and unset resolved, so tests can be repeateD)"
+    },
+    "SD7SstartDevOptSetFoundAllSons": {
+      "en": "Done."
+    },
+    "SD7SstartDevOptDecryptedSel": {
+      "en": "Done."
+    },
+    "SD7SstartDevOptLeagueSel": {
+      "en": "Set player.isLeagueMember to true, but just for 3 days"
+    },
+    "SD7SstartDevOptMetReynardSel": {
+      "en": "Set player.metReynardHannan to true, but just for 3 days"
+    },
+    "SD7SstartDevOptYaribayTrustSel": {
+      "en": "Set global.earnedYaribayTrust to true, but just for 3 days"
+    },
+    "SD7SstartDevOptRaoAcceptSel": {
+      "en": "Set global.orcusRaoAcceptPitch to true, but just for 3 days"
+    },
+    "SD7SstartDevOptArroyoSel": {
+      "en": "Set metArroyo and metGargoyle and also made them both not hidden"
+    },
+    "SD7SdevFindSonsParent": {
+      "opts": [
+        "find Perseus (Nomios)",
+        "find Hercules (Galatia Academy)",
+        "find Jason (Qaras)",
+        "find Hector (Elysium)",
+        "find Pericles (Orthrus)",
+        "find Leonidas (Irkalla)",
+        "find Achilles (Yesod)",
+        "back"
+      ]
+    },
+    "SD7SdevFindSonPerseus": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that."
+    },
+    "SD7SdevFindSonHercules": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that."
+    },
+    "SD7SdevFindSonJason": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that."
+    },
+    "SD7SdevFindSonHector": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that."
+    },
+    "SD7SdevFindSonAchilles": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that.\n\nAlso set that Player heard Fortuna's various plans."
+    },
+    "SD7SdevFindSonPericles": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that."
+    },
+    "SD7SdevFindSonLeonidas": {
+      "en": "Done. Note: this doesn't trigger end of mission, use another option to fire that."
+    },
+    "SD7SdevFindSons": {
+      "opts": [
+        "set player visited all entities and found all sons (requires decrypted files)"
+      ]
+    },
+    "SD7SdevTestEnding": {
+      "opts": [
+        "run the Seven Sons ending check call"
+      ]
+    },
+    "SD7SdevBack": {
+      "opts": [
+        "back"
+      ]
+    },
+    "SD7SdevTestDateSaveSel": {
+      "en": "Saving the date...\n\n(Hope you started SD7S to do this.)"
+    },
+    "SD7SdevTestDateOutputSel": {
+      "en": "1 $global.sd7s_cydoniaDate\n2 $global.sd7s_cydoniaDate2\n3 $sd7s_cydoniaDate\n4 $sd7s_cydoniaDate2"
+    },
+    "SDSEdevOptA": {
+      "opts": [
+        "DEV begin Supreme Executor TODO"
+      ]
+    },
+    "SDSEdevBack": {
+      "opts": [
+        "back"
+      ]
+    },
+    "SD7Sstart": {
+      "en": "Your eyes wander to meet the hard gaze of The Lion of Sindria glowering darkly from a suspiciously upscaled full-body holo-portrait projected to overlook the trader's concourse.\n\nYou think to yourself..."
+    },
+    "SD7SstartUmbra": {
+      "en": "Your eyes wander over a crudely disfigured image of the Lion of Sindria glowering darkly from a peeling agit-print, mass-fabricated and postered to keep the ARC's hate pure.\n\nHis portrait is inverted, his face X'd out with jagged red lightning bolts, the skulls of his victims piled around his head.\n\nYou think to yourself..."
+    },
+    "SD7SstartNortia": {
+      "en": "Your eyes wander to a flickering holoprojector casting a news channel over the trader's concourse. The latest crimes of the Sindrian regime are being iterated over an image of The Lion of Sindria caught glowering darkly during some military inspection.\n\nYou think to yourself..."
+    },
+    "SD7SstartInesis2": {
+      "en": "Perhaps he could. But the real question is if he would. And given that Tri-Tachyon is in constant and fierce competition with itself... perhaps."
+    },
+    "SD7SstartOrcus2": {
+      "en": "Perhaps he could. Certainly Orcus Rao seems dedicated to the destruction of Philip Andrada, and if Macario's files are the opening he needs..."
+    },
+    "SD7SstartArroyo2": {
+      "en": "Perhaps he could. But the real question is if he would. And given that Tri-Tachyon is in constant and fierce competition with itself... perhaps."
+    },
+    "SD7SstartSiyavong2": {
+      "en": "Perhaps he could. But the real question is if he would. And given that Tri-Tachyon is in constant and fierce competition with itself... perhaps."
+    },
+    "SD7SstartFromComms": {
+      "en": "Your mind wanders from the open comms channel, to what you did - and what you found - brewing, rotting, in the Askonia System.\n\nYou think of Philip Andrada, the Lion of Sindria. The proud conqueror - the fading villain of the Hegemony's pride, and soon, perhaps, a wasting corpse.\n\nYou think to yourself..."
+    },
+    "SD7SstartHubA": {
+      "opts": [
+        "Who, or what, are the seven Andradas on Macario's list?"
+      ]
+    },
+    "SD7SstartHubAheirs": {
+      "opts": [
+        "Are the seven Andradas on Macario's list truly Philip's heirs?"
+      ]
+    },
+    "SD7SstartHubAandradas": {
+      "opts": [
+        "Are the seven Andradas on Macario's list... Andrada?"
+      ]
+    },
+    "SD7SstartHubB": {
+      "opts": [
+        "What game is Macario playing by revealing the list to me?"
+      ]
+    },
+    "SD7SstartHubC": {
+      "opts": [
+        "Andrada's dictatorship could be felled with one push... in the right place"
+      ]
+    },
+    "SD7SstartHubCsd": {
+      "opts": [
+        "Philip Andrada's grand experiment might be felled with one push... in the wrong place"
+      ]
+    },
+    "SD7SstartHubSDloyalist": {
+      "opts": [
+        "The Sindrian Diktat must be protected from Macario's scheming"
+      ]
+    },
+    "SD7SstartHubBack": {
+      "opts": [
+        "I don't have time for this right now"
+      ]
+    },
+    "SD7SstartOptWho": {
+      "en": "Seven names, seven Andradas. One file's updates halted.\n\nDeceased perhaps? Escaped from Macario's machinations, anyway. And Andrada's, perhaps.\n\nThere are too many unknowns. Too many \"perhaps\". You need to learn more to know how to react to Macario's next manipulation."
+    },
+    "SD7SstartOptWhoSD": {
+      "en": "Seven names, seven Andradas. One file's updates halted.\n\nDeceased, perhaps. Escaped from Macario's machinations, anyway. What was Supreme Executor Philip Andrada's plan for these files, these names?\n\nThere are too many unknowns. Too many \"perhaps\". You need to learn more to know how to react to Macario's next move."
+    },
+    "SD7SstartOptGame": {
+      "en": "It appears to be too important a piece of intel to simply allow into your hands - and more dangerously, your databanks. Macario of all people should know that post-Collapse encryption is not a sure science.\n\nThe best hackers, perhaps the least AI core, or a team made up of the two working together for any given major intelligence service might be able to crack it, given time. Any are capable of it but the Luddic Church (and Path, for that matter, unless some truly heretical sect has invited a rogue AI to its flock.)\n\nYou set aside that disturbing thought.\n\nWhat is clear is you need to learn more to know how to react to Macario's next manipulation."
+    },
+    "SD7SstartOptDownfall": {
+      "en": "Macario is playing a complicated game, and he will be at his weakest during the moment of crisis he so clearly wishes to engineer. It will be his opportunity to push Caden into the office of Supreme Executor - bound by a puppet-master's strings. That will be your chance.\n\nYou need to learn more to know how to react to Macario's next move."
+    },
+    "SD7SstartOptDownfallSD": {
+      "en": "Macario is playing a complicated game, and he will be at his weakest during the moment of crisis he so clearly wishes to engineer. Does he mean to push Caden into the office of Supreme Executor while bound by a puppet-master's strings? \n\nIs this the bold future that Philip Andrada decreed? It is difficult to imagine it is so.\n\nYou need to learn more to know how to react to Macario's next move."
+    },
+    "SD7SstartSDloyal": {
+      "en": "Philip Andrada carved a stellar empire from the heart of the Persean Sector and then, it seems, his body - though not his immortal will - faltered, allowing parasites and traitors to bring corruption and ruin to his vision.\n\nForemost among them: Dolos Macario.\n\nYou don't know exactly what these files represent but they can't be the product of Macario. He builds nothing of his own, only manipulating what others created. He is nothing like Philip Andrada, who conceived a perfect polity from force and will alone.\n\nIt may be that only you can save the Sindrian Diktat."
+    },
+    "SD7SstartOptA": {
+      "en": "And why not?\n\nAndrada carved a stellar empire from the heart of the Persean Sector, then was foolish enough to let it and himself fall to ruin.\n\nYou are no fool. You won't repeat his mistakes. You need to know what you're working with - and exactly what Macario is up to."
+    },
+    "SD7SstartOptAsd": {
+      "en": "And why not?\n\nPhilip Andrada carved a stellar empire out of the heart of the Persean Sector and then, it seems, when his body - though not his immortal will - faltered, it allowed parasites and traitors to bring corruption and ruin to his vision.\n\nYou are no fool. You know who your enemies are, and you know that victory is simply a matter of transcendent will. You need to know what you're working with - and exactly what Macario is up to.\n\nThen you shall strike."
+    },
+    "SD7SstartOptAtoldHyder": {
+      "en": "And why not? You told Hyder as much, that it could be you leading the Sindrian Diktat.\n\nAndrada carved a stellar empire out of the heart of the Persean Sector, then was foolish enough to let it and himself fall to ruin.\n\nYou are no fool. You won't repeat his mistakes. You need to know what you're working with - and exactly what Macario is up to.\n\nThen you shall strike."
+    },
+    "SD7SstartOptAtoldHyderSD": {
+      "en": "And why not? You told Hyder as much, that it could be you leading the Persean Diktat.\n\nPhilip Andrada carved a stellar empire out of the heart of the Persean Sector and then, it seems, when his body - though not his immortal will - faltered, it allowed parasites and traitors to bring corruption and ruin to his vision.\n\nYou are no fool. You know who your enemies are, and you know that victory is simply a matter of transcendent will. You need to know what you're working with - and exactly what Macario is up to.\n\nThen you shall strike."
+    },
+    "SD7SstartNeedToKnow0": {
+      "opts": [
+        "I need to find out what's in the ANDRADA files"
+      ]
+    },
+    "SD7SstartNeedToKnow1": {
+      "en": "You can visualize the list without checking your TriPad. Seven names lead by the surname of the Lion of Sindria, the Supreme Executor.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartNeedToKnow2b": {
+      "en": "The best hackers or perhaps the least AI core - or a team made of the two working together - could crack the files, given time.\n\nAny major faction's intelligence service must have this capacity.\n\nExcept the Luddic Church. (Nor the Path, for that matter... unless some truly heretical sect has invited a rogue AI to its flock. You set aside that disturbing thought.)",
+      "opts": [
+        "Return to the practical question"
+      ]
+    },
+    "SD7SstartHackFromRao": {
+      "en": "You return to your initial thought: could Orcus Rao decrypt the files?"
+    },
+    "SD7SstartHackFromRao2a": {
+      "en": "You've heard implications that one Admiral Orcus Rao is involved in the Hegemony's response to the Sindrian Diktat. Perhaps it's time to pay a visit to Ragnar Station and see if it's true.",
+      "opts": [
+        "Take the files to Orcus Rao",
+        "Consider other options"
+      ]
+    },
+    "SD7SstartHackFromRao2b": {
+      "en": "Orcus Rao is ideally placed to act upon this intel. He has the authority to circumvent regulations - and you know if his desire to strike at the heart of the Sindrian Diktat.",
+      "opts": [
+        "Take the files to Orcus Rao",
+        "Consider other options"
+      ]
+    },
+    "SD7SstartHackFromRao2c": {
+      "en": "Besides, you bear a commission of the Hegemony. It is only correct that you take intel of strategic importance to an appropriate senior officer, and Orcus Rao is ideally placed to put such intel to appropriate use.",
+      "opts": [
+        "Take the files to Orcus Rao",
+        "Consider other options"
+      ]
+    },
+    "SD7SstartHackHubBegin": {
+      "en": "Who could you approach for assistance?\nWho would crack the encryption for you?"
+    },
+    "SD7SstartHackHubReconsider": {
+      "en": "Who could you approach for assistance?\nWho would crack the encryption for you?"
+    },
+    "SD7SstartHackHubGargoyle": {
+      "opts": [
+        "Gargoyle could do it"
+      ]
+    },
+    "SD7SstartHackHubGargoyleNo": {
+      "en": "It would take some kind of super-hacker. If only you knew one..."
+    },
+    "SD7SstartHackHubOwnAI": {
+      "opts": [
+        "You could use the alpha-level core installed as administrator of $sd7s_aiColonyName"
+      ]
+    },
+    "SD7SstartHackHubOwnAIno": {
+      "en": "If you had your own colonial infrastructure with an alpha-level AI core at its head, it might be possible to keep the job entirely internal."
+    },
+    "SD7SstartHackHubSD": {
+      "opts": [
+        "Surely someone in the Sindrian Diktat is loyal to Andrada?"
+      ]
+    },
+    "SD7SstartHackHubHeg": {
+      "opts": [
+        "The Hegemony could, if it so chose"
+      ]
+    },
+    "SD7SstartHackHubPL": {
+      "opts": [
+        "If the Persean League could be persuaded of its utility..."
+      ]
+    },
+    "SD7SstartHackHubTT": {
+      "opts": [
+        "Tri-Tachyon expertise could crack it... for a price"
+      ]
+    },
+    "SD7SstartHackHubAdev": {
+      "opts": [
+        "DEV Gargoyle could do it"
+      ]
+    },
+    "SD7SstartHackBack": {
+      "opts": [
+        "Perhaps you need more time to develop allies and contacts"
+      ]
+    },
+    "SD7ShackHubBack": {
+      "en": "You tag a new workspace in your TriPad and fill it with the relevant files and notes.\n\nWhen you feel prepared you can open it to review your options.",
+      "opts": [
+        "Close the workspace "
+      ]
+    },
+    "SD7ShackHubBackIntel": {
+      "en": "When you feel prepared you can simply open the workspace to review your options.",
+      "opts": [
+        "Close the workspace "
+      ]
+    },
+    "SD7ShackHubSDsel": {
+      "en": "You bear a commission of the Sindrian Diktat and are pledged to uphold the vision of Philip Andrada, the Lion of Sindria, the Supreme Executor from which all legitimate authority flows!\n\nBut, clearly, not all is well in the Sindrian Diktat.\n\nDolos Macario schemes, Hyder scrapes for supplies, Caden rants and parades his fleet in circles. Underlings plot treason, loyal officers are purged without reason.\n",
+      "opts": [
+        "I must find an outsider to decrypt the files"
+      ]
+    },
+    "SD7ShackHubSDoutsider": {
+      "en": "So it must be.\n\nThe corruption and confusion runs deep, and only an outsider can help you - yourself an outsider - save the Sindrian Diktat."
+    },
+    "SD7SstartHackHubPLmember": {
+      "en": "You are a demarchon of the Persean League in good standing. You have the right to bring matters essential to League security directly to the top executive and you can expect to be taken seriously. Reynard Hannan may be arrogant, but he did not get to his position by being stupid."
+    },
+    "SD7SstartHackHubPLcom": {
+      "en": "You bear a commission for the Persean League. Despite your dedication, some will consider you little more than an opportunistic mercenary. The only possible way you can be taken - and treated - seriously is through the influence of a leader of one of the Kazeronian gens.\n\n...Or a trusted contact who could, presumably, leverage such a relationship."
+    },
+    "SD7SstartHackHubPLno": {
+      "en": "You are not a member of the Persean League, nor do you bear their commission. The only way you would be treated seriously is through the influence of an important contact... or the leader of a major Gens. Even then, you will not be trusted with such sensitive information without proving yourself."
+    },
+    "SD7SstartHackHubPLreynard1": {
+      "opts": [
+        "Take the files to Reynard Hannan"
+      ]
+    },
+    "SD7SstartHackHubPLreynard2": {
+      "en": "You are a Demarchon of the Persean League and can expect to hold audience with Reynard Hannan. He must have the resources required to crack the ANDRADA files."
+    },
+    "SD7SstartHackHubPLreynard3": {
+      "en": "As a Demarchon of the League with an expensive 'arrangement', you can expect to hold audience with Reynard Hannan to discuss what you've found. And he must have the resources to crack the ANDRADA files."
+    },
+    "SD7SstartHackHubPLhorus": {
+      "en": "You have earned the trust of Horus Yaribay. Surely he has access to the resources to crack the ANDRADA files.",
+      "opts": [
+        "Take the files to Horus Yaribay"
+      ]
+    },
+    "SD7SstartHackHubPLsiyavong": {
+      "opts": [
+        "Take the files to Finlay Siyavong"
+      ]
+    },
+    "SD7SstartHackHubPLcontact": {
+      "en": "You do have a contact in the League that could provide a means to engage with Fleet Intelligence.",
+      "opts": [
+        "Take the files to your contact"
+      ]
+    },
+    "SD7SstartHackHubPLback": {
+      "opts": [
+        "Consider your other options"
+      ]
+    }
+  }
+}

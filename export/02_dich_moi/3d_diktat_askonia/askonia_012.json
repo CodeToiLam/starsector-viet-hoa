@@ -1,0 +1,413 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_012",
+    "count": 84
+  },
+  "items": {
+    "SD7SqarasKOaskLokeC": {
+      "en": "He puts his hands together and appears to nod respectfully toward you. It's an uncomfortable but seemingly heartfelt concession."
+    },
+    "SD7SqarasKOaskLokeD": {
+      "en": "\"Oh.\" He seems taken a little aback. \"I see.\"\n\n\"I give praise to your inspired act.\" He puts his hands together in an impression of piety and appears to nod respectfully toward you. "
+    },
+    "SD7SqarasKOaskLokeOut": {
+      "opts": [
+        "\"We were speaking of Jason Korin. Do you know where I can find him?\""
+      ]
+    },
+    "SD7SqarasKOask2": {
+      "en": "\"I may,\" he says, savoring the words.",
+      "opts": [
+        "\"So are you going to tell me?\"",
+        "\"Would 10,000 credits hurry this along?\""
+      ]
+    },
+    "SD7SqarasKOask2b": {
+      "en": "\"I may,\" he says, savoring the words.\n\n\"You've been asking around. And not just here,\" he gives a small wave, taking in this spacer bar.",
+      "opts": [
+        "\"So are you going to tell me about Jason?\"",
+        "\"Would 10,000 credits hurry this along?\""
+      ]
+    },
+    "SD7SqarasKOask2c": {
+      "en": "\"I may,\" he says, savoring the words.\n\n\"You've been asking around. And not just here,\" he gives a small wave, taking in the celestial sphere upon which you stand, and its orbits.\n\n\"Practically anyone of importance you can bother, it seems. Hardly discreet.\"",
+      "opts": [
+        "\"So are you going to tell me Jason?\"",
+        "\"Would 10,000 credits hurry this along?\""
+      ]
+    },
+    "SD7SqarasKOask3": {
+      "en": "$HeOrShe smiles, slowly.\n\n\"I could be persuaded.\""
+    },
+    "SD7SqarasKOhubConsider": {
+      "opts": [
+        "\"Consider me... a fellow corsair, in need of a favor.\""
+      ]
+    },
+    "SD7SqarasKOhubBribe10": {
+      "opts": [
+        "\"Would 10,000 credits hurry this along?\""
+      ]
+    },
+    "SD7SqarasKOhubBribe10no": {
+      "opts": [
+        "\"Would 10,000 credits hurry this along?\""
+      ],
+      "highlights": [
+        "10,000"
+      ]
+    },
+    "SD7SqarasKOhubBribe125": {
+      "opts": [
+        "\"Let's compromise. How about 12,500?\""
+      ]
+    },
+    "SD7SqarasKOhubBribe125no": {
+      "opts": [
+        "\"Let's compromise. How about 12,500?\""
+      ],
+      "highlights": [
+        "12,500"
+      ]
+    },
+    "SD7SqarasKOhubBribe15": {
+      "opts": [
+        "Pay 15,000 credits."
+      ]
+    },
+    "SD7SqarasKOhubBribe15no": {
+      "opts": [
+        "Pay 15,000 credits."
+      ],
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasKOhubTedious": {
+      "opts": [
+        "\"This is tedious. Just tell me or don't.\""
+      ]
+    },
+    "SD7SqarasKOhubLeave": {
+      "opts": [
+        "\"This is tiresome. I'm leaving.\""
+      ]
+    },
+    "SD7SqarasKOhubCutComms": {
+      "opts": [
+        "\"This is tiresome. Cutting the link now.\" (cut comms)"
+      ]
+    },
+    "SD7SqarasKOask3favorA": {
+      "en": "He holds up a hand, the very image of grace.\n\n\"No credits. I will help you because of my admiration for your bold deed.\""
+    },
+    "SD7SqarasKOask3favorB": {
+      "en": "He holds up a hand, the very image of grace.\n\n\"I will help you. Because of my admiration for your bold deed.\""
+    },
+    "SD7SqarasKObribeOffer10": {
+      "en": "He leans toward you.\n\n\"No.\"\n\nThe hint of a smile flares for a moment.\n\n\"15,000 credits, however, would demonstrate your commitment to my thorough and thoughtful response.\"",
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasKObribeOffer10heg": {
+      "en": "He leans toward you.\n\n\"No.\"\n\nThe hint of a smile flares for a moment.\n\n\"15,000 credits, however, would demonstrate your commitment to my thorough and thoughtful response. I'm sure the Hegemony can afford it.\"",
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasKObribeOffer10pl": {
+      "en": "He leans toward you.\n\n\"No.\"\n\nThe hint of a smile flares for a moment.\n\n\"15,000 credits, however, would demonstrate your commitment to my thorough and thoughtful response. I'm sure the Persean League can afford it.\"",
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasKObribeOffer125": {
+      "en": "\"Let's not,\" he says, an edge in his voice."
+    },
+    "SD7SqarasKObribeOffer15": {
+      "en": "Jove nods, touching a hand to a data interface device, something on his wrist, without looking."
+    },
+    "SD7SqarasKOaskTedious": {
+      "en": "The smile hardens.\n\n\"You need to learn to take pleasure in this business, captain. You'll find precious little happiness in the dead of space.\"\n\nHe pauses.\n\n\"Make it worth my time to give you the man you seek.\""
+    },
+    "SD7SqarasKOleave": {
+      "en": "The pirate drops $hisOrHer attention from you as if you were a piece of furniture and returns $hisOrHer attention to a quiet holo of what looks to be some sort of bloodsport.\n\nThe augmented goon emerges from the shadows to escort you back to the bar.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOcutComms": {
+      "en": "Jove gives you a look somewhere between disappointed and bored."
+    },
+    "SD7SqarasKOaskCorsair": {
+      "en": "\"What a delicious notion,\" he says."
+    },
+    "SD7SqarasKOaskCorsairFail": {
+      "en": "\"Pity I find in you such a sad morsel.\"\n\nHe turns away, as if in disgust. \"A 'fellow corsair'. You bore me. Good-bye, captain.\"\n\nThe comms cut."
+    },
+    "SD7SqarasKOaskCorsairFailBar": {
+      "en": "\"Pity I find in you a sad morsel.\" $HeOrShe turns away, as if in disgust.\n\n\"A 'fellow corsair'. Don't bore me. Above all, not that.\""
+    },
+    "SD7SqarasKOaskCorsairFailBarHeg": {
+      "en": "\"Pity I find in you a sad morsel.\" $HeOrShe turns away, as if in disgust.\n\n\"A 'fellow corsair'. Don't bore me, $titleHeg. Above all, not that.\""
+    },
+    "SD7SqarasKOaskCorsairFailBarPL": {
+      "en": "\"Pity I find in you a sad morsel.\" $HeOrShe turns away, as if in disgust.\n\n\"A 'fellow corsair'. Don't bore me, $titlePL. Above all, not that.\""
+    },
+    "SD7SqarasKOaskCorsairSuccessA": {
+      "en": "\"I suppose. For a,\" he raises a skeptical eyebrow, \"fellow corsair.\"\n\nA finger is held up. \"I'll allow your use of this esteemed badge of dishonor only provisionally, mind.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOaskCorsairSuccessB": {
+      "en": "\"I should say no... I mean,\" $heOrShe gives a delicate wave, \"-look at you. But.\"\n\nA sigh, then, \"What Kanta wants, Kanta gets. And you,\" he looks at you significantly, \"get special treatment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOaskCorsairSuccessC": {
+      "en": "\"I should say no... I mean,\" $heOrShe gives a delicate wave, \"-look at you. But.\"\n\nA sigh, then, \"What Kanta wants, Kanta gets. And you,\" he looks at you significantly, \"get special treatment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOaskCorsairSuccessD": {
+      "en": "\"I should say no... I mean,\" $heOrShe gives a delicate wave, \"-look at you. But.\"\n\nA sigh, then, \"What Kanta wants, Kanta gets. And you,\" $heOrShe looks at you significantly, \"get special treatment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOaccept1": {
+      "en": "\"Right.\" His hands come together softly.\n\n\"I'll have my people have a little look for you. We keep an eye on everything exciting around here - it's as I said. This won't take terribly long.\"",
+      "opts": [
+        "\"Hold on, you don't even know who Jason Korin is?\"",
+        "\"I'll wait, then.\""
+      ]
+    },
+    "SD7SqarasKOaccept3": {
+      "en": "\"Why should I?\" $heOrShe says with a laugh. \"Do you have any idea how many people step off their transport into the dark heart of Qaras each day looking for something, running from something, hiding, using?\" \n\n\"It's only your interest that's convinced me there's something interesting here, if not amusing. If your 'Jason' matters, my people will find him.\""
+    },
+    "SD7SqarasKOaccept3Opts": {
+      "opts": [
+        "\"Well you're in for quite a surprise.\"",
+        "\"I'll wait, then.\""
+      ]
+    },
+    "SD7SqarasKOaccept3OptsSD": {
+      "opts": [
+        "\"Well you're in for quite a surprise.\"",
+        "\"He is the blood of Philip Andrada, Supreme Executor of the Sindrian Diktat.\"",
+        "\"I'll wait, then.\""
+      ]
+    },
+    "SD7SqarasKOacceptSurprise": {
+      "en": "\"Oh?\" He looks attentive. \"Do tell.\""
+    },
+    "SD7SqarasKOacceptSurpriseOpts": {
+      "opts": [
+        "\"No. You seem like a man who appreciates anticipation.\"",
+        "\"He's a clone of Philip Andrada that's gone a bit rogue.\""
+      ]
+    },
+    "SD7SqarasKOacceptSurpriseOptsSD": {
+      "opts": [
+        "\"No. You seem like a man who appreciates anticipation.\"",
+        "\"He is the blood of Philip Andrada, Supreme Executor of the Sindrian Diktat.\"",
+        "\"He's a clone of Philip Andrada that's gone rogue.\""
+      ]
+    },
+    "SD7SqarasKOacceptSurprise2a": {
+      "en": "\"Ha!\" $HeOrShe claps. \"I applaud a reversal! I shall wait.\"\n\nWith an ironic shake of his head, $heOrShe fingers fly over a TriPad interface.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOacceptSurprise2aBar": {
+      "en": "\"Ha!\" $HeOrShe claps. \"I applaud a reversal! I shall wait.\"\n\nWith an ironic shake of his head, $heOrShe whispers into a comms unit, eyes still watching you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOacceptSurprise2bSD": {
+      "en": "For a moment, Jove appears to be at a loss for words, his look perplexed.\n\nNot for long, of course.\n\n\"Andrada.\" He does a double-glance at you, seeing how you react to hear him say the name. And he says it carefully, like holding an armed grenade.\n\n\"Fascinating. Gone a bit rogue, it seems?\"\n\nAn unsteady grin, then he whispers something into his wrist-comms.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOacceptSurprise2b": {
+      "en": "For a moment, Jove appears to be at an uncharacteristic loss for words.\n\nNot for long, of course.\n\n\"Andrada.\" He says the name carefully, like holding an armed grenade. \"Fascinating. Gone a bit rogue, you say?\"\n\nAn unsteady grin, then he whispers something into his wrist-comms.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasKOacceptWait": {
+      "en": "* * *\n\nWithin the hour, a comms link from $personName is forwarded by your communications officer.",
+      "opts": [
+        "Accept the incoming comms"
+      ]
+    },
+    "SD7SqarasKOacceptWaitBar": {
+      "en": "* * *\n\nYou're left alone, mercifully, to run up Jove's tab and catch up on your senior officers' status reports.\n\nWell before the turn of an hour, he reappears, affecting his self-satisfied wisp of smile.",
+      "opts": [
+        "\"May I assume you found Jason?\""
+      ]
+    },
+    "SD7SqarasKOinfoDump": {
+      "en": "Jove watches you for a moment, holding a TriPad. He doesn't look at it.\n\n\"He's dead.\"\n\nHe releases the TriPad so it drops with a clatter."
+    },
+    "SD7SqarasKOinfoDump2a": {
+      "en": "\"A common enough problem, isn't it?\"",
+      "opts": [
+        "\"How, why? Was it a targeted killing?\"",
+        "\"I'm going to need more information than that.\""
+      ]
+    },
+    "SD7SqarasKOinfoDump2b": {
+      "en": "\"And I'm forced to admit this comes as something of a relief. More Andradas causing trouble?\"\n\n$HeOrShe frowns. \"You must understand, there is a scale of imagination - no, let us call it 'ambition' - which produces inconvenient outcomes for... innovators and free-thinkers.\"",
+      "opts": [
+        "\"Did someone figure out who Jason really is?\"",
+        "\"So you're an 'innovator' now?\""
+      ]
+    },
+    "SD7SqarasKOinfoDump2bSD": {
+      "en": "\"And I'm forced to admit this comes as something of a relief. More Andradas causing trouble?\"\n\n$HeOrShe frowns. \"You must understand, there is a scale of imagination - no, let us call it 'ambition' - which produces inconvenient outcomes for... innovators and free-thinkers.\"",
+      "opts": [
+        "\"I shall not have you speak ill of Andrada's transcendent philosophy!\"",
+        "\"Did someone figure out who Jason really is?\"",
+        "\"So you're an 'innovator' now?\""
+      ]
+    },
+    "SD7SqarasKOinfoDump3i": {
+      "en": "Instead of an answer, $heOrShe gives you a brief, insincere smile."
+    },
+    "SD7SqarasKOinfoDump3a": {
+      "en": "\"It does not appear as such.\" Jove produces a brief, coy smile. "
+    },
+    "SD7SqarasKOinfoDump3b": {
+      "en": "\"Apparently not. Assuming you're not lying to me, of course.\" $HeOrShe produces a coy smile. "
+    },
+    "SD7SqarasKOinfoDump3c": {
+      "en": "\"Patience, my dear, patience,\" he says."
+    },
+    "SD7SqarasKOinfoDump3sd": {
+      "en": "Jove raises an eyebrow, then produces a coy smile. \"Please accept my most sincere apologies.\""
+    },
+    "SD7SqarasKOinfoDump4": {
+      "en": "\"See, it's funny. Your Jason was a fractious specimen.\" $HeOrShe eyes the TriPad but does not yet retrieve it.\n\n\"In his time on Qaras he scuffled with low-level distributors, contacted aspiring revolutionaries, exploded - figuratively, mind - a prospective 'romantic' encounter, and had to be reminded of 'local custom' by a section enforcer...\" \n\n\"And yet, I do not detect in any of these frictive events the seed of a killing grudge. Perhaps he encountered the wrong place, the wrong time, the wrong gang. And that's why he caught a stray shot. An accident of circumstance, a quirk of fate.\" \n\n$HeOrShe shrugs mildly. \"He's attrition, in the end. A statistic.\"",
+      "opts": [
+        "\"You're saying he was shot?\"",
+        "\"Are you incapable of giving a straight answer?\"\""
+      ]
+    },
+    "SD7SqarasJoveInfoDump5b": {
+      "en": "\"Yes.\" \n\n$HeOrShe flashes a genuine smile. An alien look."
+    },
+    "SD7SqarasJoveInfoDump5a": {
+      "en": "\"It so appears. The shooter was engaged in a legitimate albeit mishandled hit - sloppy work, shameful incompetence - on a target unrelated to your baby Andrada. A routine matter of emphasizing dutiful repayment of debts, the foundation of civilization itself.\"\n\nHe puts on a look of shallow concern.\n\n\"You appear dissatisfied with my information, captain?\""
+    },
+    "SD7SqarasJoveInfoDump5": {
+      "en": "\"So it appears. The shooter was engaged in a legitimate albeit mishandled, attack - sloppy work, shameful incompetence - on a target unrelated to your Jason Korin. A routine matter of emphasizing dutiful repayment of debts; the foundation of civilization itself.\"\n\nHe puts on a look of shallow concern.\n\n\"You appear dissatisfied with my information, captain?\""
+    },
+    "SD7SqarasKOinfoDumpOptB": {
+      "opts": [
+        "\"Someone that important to so many doesn't just die.\""
+      ]
+    },
+    "SD7SqarasKOinfoDumpOptA": {
+      "opts": [
+        "\"Jason Korin is a clone of Philip Andrada. His death can't be an accident.\""
+      ]
+    },
+    "SD7SqarasKOinfoDumpOptC": {
+      "opts": [
+        "\"I believe you. Accidents happen all the time.\""
+      ]
+    },
+    "SD7SqarasKOinfoDumpOptD": {
+      "opts": [
+        "\"I believe you. Accidents happen all the time.\" (lie)"
+      ]
+    },
+    "SD7SqarasKOinfoDump6a": {
+      "en": "$HeOrShe is finally left at a loss for words.\n\nNot for long, of course.\n\n\"Andrada.\" $HeOrShe seems unsettled, despite his affect. \"Fascinating.\"\n\n\"I daresay, for an Andrada such a quick death was a mercy. I don't say this out of personal hatred, mind. Just a realist.\"\n\n$PersonName leans back, as if bored.\n\n\"Now I believe we're finished here.\" That smile again. \"For now.\""
+    },
+    "SD7SqarasKOinfoDump6aBar": {
+      "en": "$HeOrShe is finally at a loss for words. Not for long, of course.\n\n\"Andrada.\" $HeOrShe seems unsettled, despite his unflappable affect. \"Fascinating.\"\n\n\"For an Andrada that death was a mercy. I don't say this out of personal hatred, mind. Jut a realist.\"\n\n$PersonName leans back, as if bored. \n\n\"Now I believe we're finished.\" That smile again. \"For now.\""
+    },
+    "SD7SqarasKOinfoDump6b": {
+      "en": "\"One grows to accept the mercurial hand of fate. All else is madness.\"\n\nHis tone darkens. \"And for an Andrada? That death was a mercy.\" Jove leans back, as if bored. \n\n\"If you're unsatisfied with what I could provide with what I was given, then the loss is on you. Now I believe we're finished here.\" The smile again. \"For now.\""
+    },
+    "SD7SqarasKOinfoDump6bz": {
+      "en": "\"That's another funny thing. Your Jason doesn't seem important at all.\"\n\n$HeOrShe narrows $hisOrHer eyes. \"I believe you're holding back, captain.\"\n\n\"If you're unsatisfied with what I could provide with what I was given, then that disappointment is on you.\"\n\nJove leans back, as if bored. \"I believe we're finished here. You'll have my comms ID.\""
+    },
+    "SD7SqarasKOinfoDump6outBar": {
+      "en": "Silver-eyes appears, apparently unbidden.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SD7SqarasKOinfoDump6c": {
+      "en": "He frowns very reasonably. \"One grows to accept the mercurial hand of fate. All else is madness.\"\n\nThen leans back, as if bored. \"I believe we're finished here. You'll have my comms ID.\""
+    },
+    "SD7SqarasKOinfoDump6cTold": {
+      "en": "He nods, frowning reasonably. \"Tragic,\" $heOrShe says. His tone darkens, \"But for an Andrada, that death was a mercy.\"\n\nHe leans back, as if bored. \"I believe we're finished here. You'll have my comms ID.\""
+    },
+    "SD7SqarasKOinfoDump6d": {
+      "en": "$HeOrShe frowns very reasonably. \"One grows to accept the mercurial hand of fate. All else is madness.\"\n\nThen leans back, as if bored. \"I believe we're finished here. You'll have my comms ID.\""
+    },
+    "SD7SqarasKOinfoDump6dTold": {
+      "en": "$HeOrShe nods, frowning reasonably. \"Tragic,\" $heOrShe says. Then $hisOrHer tone darkens, \"But for an Andrada, that death was a mercy.\"\n\nThen leans back, as if bored. \"I believe we're finished here. You'll have my comms ID.\""
+    },
+    "SD7SqarasKOinfoDumpOut1": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SqarasKOinfoDumpOut1bar": {
+      "en": "You step from the hidden lounge into the echelon of dark curtains, a velvety black like deep space. The air is close and warm, like a vacsuit with a bad atmo regulator.\n\nJason Korin, heir to Andrada, is dead. It was a senseless death on a violent world, if the criminal is to be believed.",
+      "opts": [
+        "Return to the bar"
+      ]
+    },
+    "SD7SqarasKOinfoDumpOut": {
+      "en": "Jason Korin, heir to Andrada, is dead. It was a senseless death on a violent world, if the criminal is to be believed."
+    },
+    "SD7SaskQarasBar1": {
+      "en": "You ask around about someone named 'Jason Korin', lubricating the conversation freely with purchased drinks. Most are pleased to accept your generosity - such token gifts in exchange for a bit of goodwill and a rumor are a fixture of spaceport bars\n\nNo one has heard of a 'Jason Korin', however, nor seen the young man whose image you extracted from the intel file.\n\nAlternatives are suggested for whatever presumed service you are seeking or offering but, with clarification, you receive nothing more than an apologetic shrug or a raised glass and the expressed hope that you'll find yourself under a luckier star soon enough.",
+      "opts": [
+        "Consider your options"
+      ]
+    },
+    "SD7SaskQarasBar2a": {
+      "en": "You turn to make a casual scan of the bar to find your view blocked by a heavily augmented woman in a dark coat. Her eyes are silver.\n\n\"'Pologies, $playerSirOrMadam.\" She clears her throat. \"The boss... wishes for me to do the favor of extending to you an invitation to partake in the back room and share a word on your, uh, pressing query.\"\n\nShe hides a look of relief at making it through what are clearly someone else's words.",
+      "opts": [
+        "\"I accept.\"",
+        "\"Sounds shady, no thanks.\""
+      ]
+    },
+    "SD7SaskQarasBarMeetBossNo1": {
+      "en": "You move to step away, and she steps into your path. From the corner of your eye you see a couple of your bodyguards tense up, ready to act.\n\n\"Please,\" she says, expressionless. \"That's my ask. Boss don't like to hear no. Gets in a mood.\"",
+      "opts": [
+        "\"Fine. Lead on.\"",
+        "\"Still no. Good luck with your boss.\"",
+        "\"You got an answer. Now clear off.\""
+      ]
+    },
+    "SD7SaskQarasBarMeetBossNo2a": {
+      "en": "She half-bows apologetically and removes herself from your path.\n\nYour bodyguards relax."
+    },
+    "SD7SaskQarasBarMeetBossNo2b": {
+      "en": "She half-bows apologetically and removes herself from your path.\n\nYour bodyguards relax."
+    },
+    "SD7SaskQarasBarMeetBoss": {
+      "en": "She nods, then turns to lead you into the shadows at the back of the bar.\n\nBehind a clever echelon of black curtains is a door, and behind that door a small, luxurious lounge slouches moodily.",
+      "opts": [
+        "Enter"
+      ]
+    }
+  }
+}

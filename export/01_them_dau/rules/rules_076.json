@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_076",
+    "count": 23
+  },
+  "items": {
+    "gaATGcottonRaidStart": {
+      "en": "You convene your senior officers to discuss the option of seizing the Loke clone from Brother Cotton's forces. SIGINT is spotty due to Pathers' low-tech operations and HUMINT nearly impossible due to their fanaticism. Nonetheless, your officers have identified several possible fortified compounds connected with Cotton's sect. \n\nAny attack on Cotton will be viewed by Pathers as an attack on all. Once the shooting starts you anticipate security forces to activate planet-wide, so this has to be a quick operation. Hitting Cotton's strongholds all at once in a surprise raid will require many marine squads, but it will ensure the greatest odds of finding the Loke clone.",
+      "vi_old": "Ban trieu tap cac si quan cap cao de ban phuong an doat lai ban sao Loke tu tay luc luong cua Su huynh Cotton. Tinh bao tin hieu (SIGINT) rat chap chon do cach hoat dong cong nghe thap cua dam Pather, con tinh bao con nguoi (HUMINT) gan nhu bat kha thi vi su cuong tin cua chung. Tuy nhien, cac si quan da xac dinh duoc mot so khu phuc hop kien co kha nghi co lien quan den giao phai cua Cotton.\n\nBat ky cuoc tan cong nao vao Cotton deu se bi Pather coi la tan cong vao toan bo giao doan. Mot khi tieng sung no ra, luc luong an ninh toan hanh tinh se duoc kich hoat, nen day phai la mot chien dich chop nhoang. Danh up dong loat tat ca cac cu diem cua Cotton se doi hoi rat nhieu tieu doi linh thuy danh bo, nhung do la cach dam bao ty le cao nhat tim thay ban sao Loke.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaATGcottonRaidFinishedA": {
+      "en": "The main bridge is a hive of activity, with additional officers brought in to coordinate the assaults by tactical teams on the strongholds of Cotton's Pathers. A volley of quick orbital strikes from your $shipOrFleet disrupt power and communications, leaving planetside comms-chatter a confused staticky buzz of automated alerts and hand-equipment operators speaking in code.\n\nYour part is simple now: let the marines do their work while you provide orbital cover for the extraction shuttles.\n\nDisplays flicker with vidfeed, a live order-of-battle chart ticks off nodes as casualties tick up. You watch, and wait for your raiders to return.",
+      "vi_old": "Cau tau chinh nhu mot to ong vo, voi cac si quan duoc tang cuong de dieu phoi cac doi tac chien dot kich vao cu diem Pather cua Cotton. Mot loat hoa luc oanh kich quy dao nhanh tu $shipOrFleet cua ban lam te liet mang dien va thong tin lien lac, bien mang comms duoi mat dat thanh mot mo am thanh re nhieu cua canh bao tu dong va dam lien lac vien dung may cam tay noi chuyen bang mat ma.\n\nVai tro cua ban bay gio rat don gian: de linh thuy danh bo lam phan viec cua ho, trong khi ban yem tro tren quy dao cho cac tau con thoi rut lui.\n\nMan hinh nhap nhay hinh anh truc tiep, so do chien tran lan luot gach bo tung muc tieu khi con so thuong vong nhich dan len. Ban quan sat, va cho doi quan dot kich tro ve."
+    },
+    "gaATGcottonRaidFinishedB": {
+      "en": "You meet the successful extraction team in the shuttle bay. The smell of vacuum and combat fills your nose: burnt, acrid, and metallic.",
+      "vi_old": "Ban don doi rut trich thanh cong tai khoang tau con thoi. Mui chan khong va chien tran xoc thang vao mui: khet, hang, va tanh mui kim loai.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaATGcottonRaidFinishedContinue": {
+      "en": "A couple marines in power armor undersuits escort Clone Loke into your custody. He looks around curiously. Seeing you, he stops, makes a bland, lopsided smile, and says \"Ludd blesses you, friend.\"\n\nYou have him escorted to the brig for safekeeping.\n\nYour personal comms starts buzzing; scattered planetary defenses are starting to activate. Tactical reports a tentative radar sweep from some kind of ground battery.",
+      "vi_old": "Vai nguoi linh mac bo do lot giap tro luc ap giai Ban sao Loke den giao cho ban. Ga nhin quanh to mo. Thay ban, ga dung lai, no mot nu cuoi nhat nheo lech lac, roi noi, \"Ludd ban phuoc cho nguoi, ban hien.\"\n\nBan cho ap giai ga xuong phong giam de giu an toan.\n\nThiet bi comms ca nhan cua ban bat dau reo; he thong phong thu hanh tinh rai rac dang bat dau kich hoat. Bo phan Chien thuat bao cao mot dot quet radar do xet tu mot loai phao dai mat dat nao do.",
+      "opts_en": [
+        "\"Nav, get us out of here.\""
+      ],
+      "opts_vi_old": [
+        "\"Hoa tieu, dua chung ta roi khoi day ngay.\""
+      ]
+    },
+    "gaATGEpiphanySearch1": {
+      "opts_en": [
+        "\"I need to find someone kidnapped by Brother Cotton.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi can tim mot nguoi bi Su huynh Cotton bat coc.\""
+      ]
+    },
+    "gaATGEpiphanySearch1b": {
+      "opts_en": [
+        "\"I'm looking for someone who is a... guest of Brother Cotton.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi dang tim mot nguoi la... khach cua Su huynh Cotton.\""
+      ]
+    },
+    "gaATGEpiphanySearch2": {
+      "opts_en": [
+        "\"I'll pay you good credits to know where to find Brother Cotton.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi se tra hau hinh Credits de biet noi tim Su huynh Cotton.\""
+      ]
+    },
+    "gaATGEpiphanySearch3": {
+      "opts_en": [
+        "\"I wish to speak with Brother Cotton. Can you help?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi muon noi chuyen voi Su huynh Cotton. Ong giup duoc chu?\""
+      ]
+    },
+    "gaATGEpiphanyAskLoke": {
+      "en": "$HeOrShe gives you a hard look.\n\n\"The Luddic Path, you say. 'May be involved'? Look, I can see where you're going and I don't believe it is a good idea.\"\n\n$personLastName sighs. \"The security forces are occupied with hunting the most extreme militants already and, say what you will, but they have a... sense of professionalism about it. They know to respect most of us Faithful. Usually.\"",
+      "vi_old": "Doi phuong nhin ban day canh giac.\n\n\"Luddic Path ha? 'Co the co dinh liu'? Nghe nay, toi thua hieu y anh dang dinh lam gi, va toi khong nghi do la mot y hay dau.\"\n\n$personLastName tho dai. \"Luc luong an ninh von da qua ban ron truy lung dam phan tu cuc doan nhat roi, va du muon noi gi thi noi, ho van giu duoc... tinh than chuyen nghiep nhat dinh. Ho biet ton trong da so nguoi Dao cua chung toi. Thuong la vay.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat lien lac"
+      ]
+    },
+    "gaATGEpiphanyAskGuest": {
+      "en": "$personLastName raises an eyebrow. \"Begging sweet Ludd's forgiveness, spacer, but if I did know such a good man, I would be wary of letting his name escape my lips too easily.\"\n\n\"Condemn not the ignorant for they know not their error, as the book says, but Grace of the Path, protect me - and you - from inquiries best not made lest a terrible swift hammer full upon us.\" $HeOrShe smiles nervously.\n\n\"Let us speak of other things,\" $heOrShe says. \"The weather! Unpleasant lately, no?\"",
+      "vi_old": "$personLastName nhiu may. \"Cau xin Ludd nhan tu thu toi, khach la, nhung ke ca toi co biet mot nguoi tot dep nhu the, toi cung chang dam de ten ong ta de dang thot ra khoi mieng minh dau.\"\n\n\"Cho len an ke ngu muoi vi ho khong biet loi lam cua minh, kinh sach co day the, nhung cau xin An dien cua Path che cho cho toi - va ca anh - khoi nhung cau hoi tot nhat khong nen hoi, keo mot chiec bua kinh hoang va chop nhoang lai giang xuong dau chung ta.\" Doi phuong mim cuoi day lo au.\n\n\"Hay noi sang chuyen khac di,\" doi phuong noi tiep. \"Thoi tiet! Dao nay kho chiu that, phai khong?\""
+    },
+    "gaATGEpiphanyAskGuestFaith": {
+      "en": "$personLastName raises an eyebrow. \"Begging sweet Ludd's forgiveness, my fellow $playerBrotherOrSister, but if I did know such a good man, I would be wary of letting his name escape my lips too easily.\"\n\n\"But we're all pilgrims of the faith here, are we not?\" $HeOrShe lets the hint of a smile appear, enjoying the chance to tease at hidden knowledge. \"A pilgrim like you should visit a more worldly shrine. Come down port-side. There is a teahouse where the outworlders and Mammonites gather. There you will find your answer.\"\n\nThe spacer bar, in other words. As much as a teahouse-speakeasy can pass for a decent bar in this place.",
+      "vi_old": "$personLastName nhiu may. \"Cau xin Ludd nhan tu thu toi, $playerBrotherOrSister dong dao cua toi, nhung ke ca toi co biet mot nguoi tot dep nhu the, toi cung chang dam de ten ong ta de dang thot ra khoi mieng minh dau.\"\n\n\"Nhung tat ca chung ta deu la nhung nguoi hanh huong cua duc tin o day, phai khong nao?\" Mot nu cuoi thoang hien tren moi, day thich thu khi duoc he lo chut bi mat. \"Mot nguoi hanh huong nhu anh nen ghe tham mot ngoi den tran tuc hon. Hay xuong phia cang. Co mot quan tra noi dan ngoai hanh tinh va bon tho Mammon hay tu tap. Den do anh se tim thay cau tra loi.\"\n\nNoi cach khac, la mot quan bar danh cho dan phi hanh. Chung nao mot quan tra ban ruou lau con co the duoc coi la quan bar tu te o cai xu nay.",
+      "opts_en": [
+        "\"Let him know that I'll meet... him... there.\"",
+        "\"Perhaps our paths should not cross just yet.\""
+      ],
+      "opts_vi_old": [
+        "\"Nhan voi ong ta la toi se gap... ong ta... o do.\"",
+        "\"Co le con duong cua chung ta chua nen giao nhau luc nay.\""
+      ]
+    },
+    "gaATGEpiphanyAskCredits": {
+      "en": "\"Ah ha-ha,\" $heOrShe laughs nervously. \"Would that I could help you, friend, would that I could help you. Alas, I have no notion of such a thing and besides, what need have I for credits when devotion to the Creator nourishes my soul and keeps me tight to the Path?\"\n\n\"I shall surely pray for you, captain, that the hammer, when it comes, falls softly,\" $heOrShe says. \"Would you look at the hour? I must adjourn to see to my prayers. Until our paths cross again, blessings upon you.\"\n\n$HeOrShe cuts the comm link on you somewhat abruptly, leaving you with a staticky holding pattern.",
+      "vi_old": "\"A ha-ha,\" doi phuong cuoi guong gao. \"Uoc gi toi co the giup anh, ban hien, uoc gi toi giup duoc. Nhung khon noi toi chang he biet chut gi ve chuyen do, ma ngoai ra, toi can gi den Credits khi long sung kinh Dang Sang Tao da nuoi duong linh hon va giu toi vung buoc tren Path?\"\n\n\"Toi se thanh tam cau nguyen cho anh, thuyen truong, cau mong khi chiec bua giang xuong, no se nhe tay voi anh,\" doi phuong noi. \"Xem may gio roi nay? Toi phai di lam le cau nguyen day. Hen khi nao duyen lanh dua ta gap lai, cau phuc an lanh den voi anh.\"\n\nDoi phuong dot ngot cat kenh comms, bo mac ban voi tieng re re vo vong.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat lien lac"
+      ]
+    },
+    "gaATGEpiphanyAskCotton": {
+      "en": "$Post $personLastName looks at you carefully before responding.\n\n\"I might recall hearing of a man by this name once. I would not know where he would be, or what he has done of late. And if I did, I would not tell. But if I were to leave a message with a friend who may have a friend who might be that man...\"\n\n$HeOrShe looks up to the stars and sighs. \"It is not my Path to judge what business you might have, begging all the forgiveness of Providence.\"",
+      "vi_old": "$Post $personLastName cham chu nhin ban roi moi dap.\n\n\"Toi co the nho mang mang tung nghe qua cai ten do mot lan. Toi khong biet ong ta dang o dau, hay dao nay da lam gi. Ma du co biet, toi cung chang noi. Nhung neu toi gui mot loi nhan qua mot nguoi ban, nguoi nay co the quen mot nguoi ban khac von chinh la nguoi dan ong do...\"\n\nDoi phuong nguoc nhin len cac vi sao roi tho dai. \"Danh gia chuyen rieng cua anh khong phai la Path cua toi, cau xin Thuong De bao dung thu toi.\"",
+      "opts_en": [
+        "\"Are you offering to arrange a meeting?\""
+      ],
+      "opts_vi_old": [
+        "\"Ong dang de nghi sap xep mot cuoc gap sao?\""
+      ]
+    },
+    "gaATGEpiphanyAskCotton2": {
+      "en": "\"Might be,\" $heOrShe says nervously. \"Come down port-side. There's a teahouse where the outworlders gather, where the guardians of virtue watch vigilantly for the influence of Moloch and Mammon.\"\n\nThe spacer bar, in other words. As much as a teahouse-speakeasy can pass for a decent bar in this place.",
+      "vi_old": "\"Co the day,\" doi phuong noi day lo lang. \"Xuong phia cang di. Co mot quan tra noi dan ngoai hanh tinh hay lui toi, noi nhung nguoi gin giu duc hanh luon canh giac cao do truoc anh huong cua Moloch va Mammon.\"\n\nNoi cach khac, la mot quan bar danh cho dan phi hanh. Chung nao mot quan tra ban ruou lau con co the duoc coi la quan bar tu te o cai xu nay.",
+      "opts_en": [
+        "\"Tell Cotton I'll meet him there.\"",
+        "\"Perhaps our paths should not cross just yet.\""
+      ],
+      "opts_vi_old": [
+        "\"Nhan voi Cotton toi se gap ong ta o do.\"",
+        "\"Co le con duong cua chung ta chua nen giao nhau luc nay.\""
+      ]
+    },
+    "gaATGEpiphanyAskCottonAccept": {
+      "en": "$HeOrShe nods, not meeting your eye. \"Then it shall be. Blessings upon you captain.\"",
+      "vi_old": "Nguoi do gat dau, khong dam nhin thang vao mat ban. \"Vay thi cu the di. Nguyen phuoc lanh den voi ngai, thuyen truong.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "gaATGEpiphanyAskCottonAcceptB": {
+      "en": "$HeOrShe nods, meeting your eyes. \"Then it shall be. Blessings upon you, $playerBrotherOrSister.\"",
+      "vi_old": "Nguoi do gat dau, nhin thang vao mat ban. \"Vay thi cu the di. Nguyen phuoc lanh den voi $playerBrotherOrSister.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "gaATGEpiphanyAskCottonDecline": {
+      "en": "$HeOrShe nods, not meeting your eye. \"Perhaps your path will take you far from here. Captain.\"",
+      "vi_old": "Nguoi do gat dau, ne tranh anh mat ban. \"Co le con duong cua ngai se dua ngai di xa khoi noi nay. Thuyen truong.\""
+    },
+    "gaATGEpiphanyAskCottonDeclineB": {
+      "en": "$HeOrShe nods, meeting your eyes. \"Perhaps, $playerBrotherOrSister, your Path does not yet meet with that of the good man.\"",
+      "vi_old": "Nguoi do gat dau, nhin thang vao mat ban. \"Co le, $playerBrotherOrSister, con duong cua ngai chua den luc giao nhau voi con nguoi thien luong ay.\""
+    },
+    "gaATGAskEpiphanyBarStart": {
+      "en": "You begin with the time-honored conversation-starter of buying strangers a round 'to celebrate a good haul'. \n\nIt is a hard sell here; off-worlders drink their vices furtively to maintain a thin veneer of Luddic deniability. You focus instead on the unbelieving Epiphany natives who regularly work with starfarers. Casually inquiring about import-export business opportunities, understood by all to be a roundabout pitch for a smuggling job, you ask, by the way, have you heard of a 'Brother Cotton'?\n\nInvoking this name kills conversations like an EMP. One table mumbles excuses and leaves their untouched drinks, fearful that you're an informer, an enormous fool, or both.",
+      "vi_old": "Ban mo man theo cach bat chuyen kinh dien tu bao doi nay - moi ca quan mot chau ruou 'mung chuyen hang thang lon'.\n\nO day chieu do khong de an. Dan ngoai tinh uong len lut nhu lam viec xau, cot giu lay lop vo mong manh cua mot nguoi ngoan dao Luddic. Ban chuyen huong sang dam dan ban dia Epiphany vo than thuong xuyen lam an voi dan phi hanh. Vua to ra tinh co hoi han chuyen buon ban xuat nhap khau - ai cung ngam hieu la loi danh tieng tim phi vu buon lau - ban vua buong quo hoi tham xem ho co nghe qua cai ten 'Brother Cotton' bao gio chua.\n\nCai ten ay vua thot ra, ca quan lap tuc im bat nhu bi mot xung EMP quet qua. Mot ban khach li nhi vien co roi bo lai ly ruou con nguyen, kinh hai rang ban la chi diem, mot ke dien het thuoc chua, hoac ca hai.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaATGAskEpiphanyBar1": {
+      "en": "\"Watch yourself, speaking that name,\" one old ore-pusher tells you, taking a long draw from your gifted drink. \"I know folk who crossed him and they ended up dead. He's got eyes and ears everywhere. Clever enough to bend the tech-bans to his advantage, ya'know. Most true believers? Cowards pulling a con or got their brains adrift - not him though, no; he's made the Path his own and knows how to use it.\"\n\n\"Welp,\" he finishes the drink with one long gulp, \"This'll be you then,\" and scuttles off just as a trio of burly thugs in mining guild uniforms approach.",
+      "vi_old": "\"Lieu hon ma goi cai ten do,\" mot lao tho mo gia vua rit mot hoi dai ly ruou ban moi vua canh bao. \"Toi biet may nguoi dung cham den han va deu phai bo mang. Tai mat han phu khap noi. Du khon ngoan de lach cac lenh cam cong nghe theo cach co loi nhat cho minh, biet khong? Dam tin do that su ay a? Mot lu hen nhat lua bip hay dau oc tren may thoi - rieng han thi khong, khong he; han da bien Path thanh cong cu cua rieng minh va biet ro cach su dung no.\"\n\n\"Thoi xong,\" lao uc not phan ruou con lai trong mot hoi, \"Den luot anh day,\" roi lon ton chuon thang ngay khi ba ga do con bam tron trong dong phuc nghiep doan tho mo buoc toi.",
+      "opts_en": [
+        "\"Evening, friends. Next round on me?\"",
+        "\"Any of you happen to know Brother Cotton?\"",
+        "\"Looks like I was just leaving...\""
+      ],
+      "opts_vi_old": [
+        "\"Chao buoi toi, may anh ban. Chau tiep theo toi moi nhe?\"",
+        "\"Trong may anh co ai tinh co biet Brother Cotton khong?\"",
+        "\"Coi bo toi sap phai ve roi...\""
+      ]
+    },
+    "gaATGAskEpiphanyBarA1": {
+      "en": "\"We reject the gilt bribery of Mammon,\" says one of the heavies, spitting at your feet. The others look similarly uninterested in your offer. \n\n\"What's our brother's good name doing in the mouth of this heretic?\" the first one says to the others, \"Might be we have to remove it ourselves.\"",
+      "vi_old": "\"Chung tao khinh bi dong tien hoi lo ma vang cua Mammon,\" mot ten cao to len tieng, nho toet xuong chan ban. Hai ten con lai cung to ve khong may man ma voi loi de nghi cua ban.\n\n\"Ten thanh thien cua huynh de chung tao sao lai lot vao mieng ten di giao nay?\" ga dau tien hoi hai ten kia, \"Chac phai tu tay chung tao moc no ra mat.\"",
+      "opts_en": [
+        "\"I'm here to talk. Cotton will know me.\"",
+        "\"And here I thought Ludd taught a religion of peace.\"",
+        "Simply nod to your guards"
+      ],
+      "opts_vi_old": [
+        "\"Toi den de noi chuyen. Cotton se biet toi la ai.\"",
+        "\"The ma toi cu tuong Ludd day mot ton giao hoa binh chu.\"",
+        "Chi khe gat dau ra hieu cho ve si"
+      ]
+    },
+    "gaATGAskEpiphanyBarB1": {
+      "en": "\"What's Brother Cotton's good name doing in the mouth of this heretic?\" the biggest one says to the others, \"Might be we have to remove it ourselves.\"",
+      "vi_old": "\"Ten thanh thien cua Brother Cotton sao lai lot vao mieng ten di giao nay?\" ga to xac nhat noi voi dong bon, \"Chac phai tu tay chung tao moc no ra mat.\"",
+      "opts_en": [
+        "\"Just tell Cotton I'm here. I'll wait.\"",
+        "Simply nod to your guards"
+      ],
+      "opts_vi_old": [
+        "\"Cu bao Cotton toi da den. Toi se cho.\"",
+        "Chi khe gat dau ra hieu cho ve si"
+      ]
+    },
+    "gaATGepiphanyBarPeace1": {
+      "en": "\"Speak not the prophet's name, unbeliever,\" the thug on the right hisses.",
+      "vi_old": "\"Cam duoc nhac den ten vi tien tri, do ngoai dao,\" ga con do ben phai rit len."
+    }
+  }
+}

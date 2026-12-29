@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_033",
+    "count": 74
+  },
+  "items": {
+    "BFFIstationMedConOutro2a": {
+      "en": "Your med chief's face is crossed by a network of fine wrinkles, evidence of many cycles of service. They say nothing, but turn their head at a small and precise angle.\n\nBornanew's breathing is slow, regular. His eyes closed. Unconscious.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIstationMedConOutro2b": {
+      "en": "The expression on your med chief's face doesn't change, but the network of fine wrinkles tells of sufficient cycles of service such that they will stand firm against your overstep of authority.\n\n\"Nonetheless,\" your chief medical officer says, turning their head a small and precise angle.\n\nBornanew's breathing is slow, regular. His eyes closed. Unconscious.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIstationMedConsultOut": {
+      "en": "You leave Bornanew to the stern care of your chief medical officer."
+    },
+    "BFFIpatherStationTalkBuyer": {
+      "opts": [
+        "\"I've come a long way looking to purchase something... unique.\" (lie)"
+      ]
+    },
+    "BFFIpatherStationTalkConfront": {
+      "opts": [
+        "\"Your nanoforge assembled a very interesting item. I have questions.\""
+      ]
+    },
+    "BFFIpatherStationTalkFaithful": {
+      "opts": [
+        "\"I come as fellow-walker of the Faith... I have grave concerns.\""
+      ]
+    },
+    "BFFIpatherStationTalkIgnore": {
+      "en": "Your comms request is denied with a burst of obsolete EW malware."
+    },
+    "BFFIstationBuyer1": {
+      "en": "\"A Mammonite's lie, I expect.\" $HisOrHer faces twists with contempt. \"Look at you, spacer, so far from the light of the Path.\""
+    },
+    "BFFIstationConfront1": {
+      "en": "\"Questions?\" $HeOrShe smirks, eyes scanning some intel report. \"What questions might a Molochian have? How to more completely suborn the human soul? How to extract ever increasing lucre from sin?\""
+    },
+    "BFFIstationConcerns1": {
+      "en": "\"A walker, so you claim. Aye, you are known to us. A minion of the so-called 'Church' which is naught but a shadow of the domain wearing a mask of twisted piety.\"\n\n$HeOrShe almost looks pitying. \"Are you so far gone, so blind to the light, that you cannot see it?\""
+    },
+    "BFFIstationTalkHubBuyer": {
+      "opts": [
+        "\"Light or no, I am honest. You sow false relics to cause war among the Faithful.\""
+      ]
+    },
+    "BFFIstationTalkHubConfront": {
+      "opts": [
+        "\"You speak of sin while you sow false relics to cause war among the Faithful?\""
+      ]
+    },
+    "BFFIstationTalkHubConcerns": {
+      "opts": [
+        "\"Blind am I, and faithless? I see you sow false relics to cause war among the Faithful.\""
+      ]
+    },
+    "BFFIstationTalkHubObjection2": {
+      "opts": [
+        "\"If it is an honest fight you want, then why the false relics scheme?\""
+      ]
+    },
+    "BFFIstationTalkHubObjection3": {
+      "opts": [
+        "\"Why are you so willing to violate the tenets of your faith for Wrestling Sedge?\""
+      ]
+    },
+    "BFFIstationTalkHubObjection1": {
+      "opts": [
+        "\"Your 'skulduggery' is undone anyway. I found your relic and tracked it to here.\""
+      ]
+    },
+    "BFFIstationTalkSPsetupA": {
+      "opts": [
+        "\"We seek not your death, but to stop a scheme that will itself kill countless Faithful.\" (explain)"
+      ]
+    },
+    "BFFIstationTalkSPsetupB": {
+      "opts": [
+        "\"I can destroy you. Choose to lose all - or make a deal, and lose little.\" (explain)"
+      ]
+    },
+    "BFFIstationTalkHubOutA": {
+      "opts": [
+        "\"You're a hopeless fanatic. There is no reasoning with you.\""
+      ]
+    },
+    "BFFIstationTalkHubOutB": {
+      "opts": [
+        "\"Your heresy has twisted your faith. There is no reasoning with you.\" (cut the comms)"
+      ]
+    },
+    "BFFIstationTalkOutA": {
+      "en": "The Pather's face twists with anger. \"Then burn with the rest, Molochian!\" $HeOrShe disappears in a haze of compression artifacts.\n\nThe link plays a crackling buzz of a suppressed electronic warfare signal for a moment before your comms officer, considerately, shuts it off for you."
+    },
+    "BFFIstationTalkOutB": {
+      "en": "The Pather's face twists with anger.  \"Then burn with the rest, Molochian!\" $heOrShe says, then disappears in a haze of compression artifacts.\n\nThe link plays a crackling buzz of a suppressed electronic warfare signal for a moment before your comms officer, considerately, shuts it off for you."
+    },
+    "BFFIstationTalk1honesty": {
+      "en": "\"Question me not!\" True anger flashes across $hisOrHer eyes. \"What know you of verity? You are blind to God, blind to the Word, you worship only credits and power. This I see full well!\" \n\n\"Would you have me submit to the creeping decay of the Church's heresy? Submit to the Knight-Inquisitors that I might be tortured into false confession?\"\n\n$HeOrShe pauses, breathing heavily for a moment, then more quietly says, \"I was not made for such skulduggery. It is a Mammonite's trade.\" The words come more softly now. \"Will you now fight or no? Better to die a martyr than a hypocrite.\""
+    },
+    "BFFIstationTalk1sin": {
+      "en": "\"So you accuse me of sin, Molochian?\" Anger flashes across $hisOrHer eyes. \"What choice have I? Submit to the creeping decay of the Church's heresy? Submit to the Knight-Inquisitors that I be tortured into false confession?\"\n\n\"Question not my piety, nor devotion. Give me arms, or none, and I shall face you or your brutes of the so-called Knights of Ludd to the end of my blood!\"\n\n$HeOrShe pauses a moment, almost overcome, to breathe heavily.\n\n\"I was not made for such skulduggery.\" The words come softly now. \"It is a Mammonite's trade. But what choice is given?\" $HeOrShe glares at you. \"Will you make me a martyr now, or no?\""
+    },
+    "BFFIstationTalk1blind": {
+      "en": "True anger flashes through  $hisOrHer eyes. \"What choice have I? Shall I submit to the creeping decay of the Church's heresy? Submit to the Knight-Inquisitors that I might be tortured into false confession? It is they who slowly tear apart the Faith, not I! It is they who scorn the Word, not I!\"\n\n\"Question not my piety, nor my devotion! Give me arms, or none, and I shall face you and your brutes of the so-called Knights of Ludd to the end of my blood!\" $HeOrShe pauses a moment, almost overcome, to breathe heavily. \"I was not made for such skulduggery.\" The words come more softly now. \"It is a Mammonite's trade. But what choice is given? Will you make me a martyr now, or no?\""
+    },
+    "BFFIstationTalk2tracked": {
+      "en": "\"So you have,\" $heOrShe admits. \"I had thought that not possible - and assured it was not by Brother Sedge.\"\n\nThe Pather looks away. \"That man would have told me anything to get his way, I think. And if somehow I didn't agree... I give thanks that it did not come to that.\""
+    },
+    "BFFIstationTalk2fight": {
+      "en": "\"We're all given our place,\" $heOrShe says, both annoyed and discouraged. \"The Path is not easy, nor does it provide comfort. For that, we were given the Word.\"\n\n$HisOrHer eyes are searching, $hisOrHer devotion to this aspect of the cause obviously wavering. \"Sedge was strong, and many followed him. Besides, he was backed by-\" $HeOrShe catches $himOrHerself. \"Backed by a better Walker by far, blessed be his Path.\"\n\n\"Well, it's done now, isn't it? That scheme is dead, and you bring here the technology of death.\""
+    },
+    "BFFIstationTalk2sedge": {
+      "en": "$HisOrHer eyes narrow. \"It doesn't matter now; I hear he was murdered, shot in the back by some spacer mercenary who is more machine than flesh.\"\n\n\"Merciful Providence forgive me,\" $hisOrHer tone softens slightly, \"for to speak ill of the dead, and a martyr to our cause at that, but. The man was a beast and I am better pleased to find him on the other side of the infinite.\" ",
+      "opts": [
+        "\"Then praise the Path! You're free of the beast and his schemes.\"",
+        "\"It is I who shot Sedge. Though I'm less machine than you'd hope.\""
+      ]
+    },
+    "BFFIstationTalk2sedgeZ": {
+      "en": "$HisOrHer eyes narrow. \"It doesn't matter now; I hear he was murdered, shot in the back by some spacer mercenary who is more machine than flesh.\"\n\n\"Merciful Providence forgive me,\" $hisOrHer tone softens slightly, \"for to speak ill of the dead, and a martyr to our cause at that, but. The man was a beast and I am better pleased to find him on the other side of the infinite.\" ",
+      "opts": [
+        "\"Then praise the Path! You're free of the beast and his schemes.\"",
+        "\"It is I who killed Sedge. After he murdered the man I was speaking to.\""
+      ]
+    },
+    "BFFIstationTalk2sedgeA": {
+      "en": "\"Mind, do hide your forked tongue.\" The Pather has a mean smile. \"I see your obvious ploy, to turn me from the Path. But as is said by teachers wiser than I, 'the devil will lie by the truth itself'.\" $HeOrShe makes a show of looking you over through the comms.\n\n\"Nonetheless. I do find myself free of his... customs of leadership.\""
+    },
+    "BFFIstationTalk2sedgeB": {
+      "en": "\"Hah!\" The Pather has a mean smile. \"An obvious boast, typical of a Molochian.\" $HeOrShe makes a show of looking at you through the comms, \"You couldn't have taken Sedge. He was a greater warrior than you or I, by far.\"\n\n\"Nonetheless, I weep not to be free of his... leadership.\""
+    },
+    "BFFIstationTalk2sedgeBZ": {
+      "en": "\"Hah!\" The Pather has a mean smile. \"An obvious boast, typical of a Molochian.\" $HeOrShe makes a show of looking at you through the comms, \"You couldn't have taken Sedge... except by cowardly ambush, or some other deception. He was a greater warrior than you or I, by far.\"\n\n\"Nonetheless, I weep not to be free of his... leadership.\""
+    },
+    "BFFIpsRuseNiceSetup": {
+      "en": "You explain that no devotion or zealotry, however righteous, can overcome the power of your $shipOrFleet, or the others that would follow if you failed to win the day.\n\nIs $heOrShe so loyal to Sedge's plan that $heOrShe is willing to die for it - even after it's fallen apart? Besides, a schism across the whole of the ecumene of the Luddic faith would lead to a sectarian war which could see millions of Faithful dead. And not even for the cause of the Path, but for a falsehood!\n\n$HeOrShe has a choice, you explain. Call it a Molochian bargain. Either this is a major loss of personnel, materiel, and the station, or it can be a minor loss of certain assets - for a failed barbaric scheme $heOrShe doesn't even really believe in.",
+      "opts": [
+        "Propose terms"
+      ]
+    },
+    "BFFIpsRuseMeanSetup": {
+      "en": "You explain that there's one way that this is going to go, no devotion or zealotry can overcome the truth of the power of your $shipOrFleet - all ends result in $hisOrHer annihilation, and that of $hisOrHer followers, and of the station.\n\n$HeOrShe has a choice, you explain. Call it a Molochian bargain, if it makes them feel better. Either this is a major loss of personnel, materiel, and the station, or it can be a minor loss of certain assets for a scheme $heOrShe doesn't even really believe in.\n\nIs $heOrShe so loyal to Sedge's sect that $heOrShe is willing to die for it - even after it's already falling apart?",
+      "opts": [
+        "Propose terms"
+      ]
+    },
+    "BFFIpsTalkFailStart": {
+      "en": "\"Well,\" Bornanew says from beside you. \"Let it not be said that you did not attempt diplomacy.\"",
+      "opts": [
+        "Say nothing",
+        "\"I truly hoped that would have gone better.\"",
+        "\"Good. Now we can do this my way.\""
+      ]
+    },
+    "BFFIpsTalkFail1c": {
+      "en": "He nods, awaiting your next decision."
+    },
+    "BFFIpsRuseOpenNice": {
+      "en": "You explain that you will require comms buffers and datastores pertaining to Sedge's scheme. You will need the datastores of the nanoforge, and must be given access in order to destroy it.\n\nNo one need be hurt; it can be done quickly, without bloodshed, and without compromising $hisOrHer leadership status if $heOrShe secretly gives you their primary security codes. Blame it on the injection of a semi-sentient computer virus, a 'daemon' of the sort Molochians conjure in their AI-labs.",
+      "opts": [
+        "\"Accept my terms. It is the Path of least harm for all.\""
+      ]
+    },
+    "BFFIpsRuseOpenNice2": {
+      "en": "\"Why should I trust you to keep your word?\" $HeOrShe is clearly unhappy with your terms. \"You're no servant of Providence following the holy Word passed to us by Ludd. How can there be light in your heart?\""
+    },
+    "BFFIpsRuseOpenNiceAlmost": {
+      "en": "$HeOrShe looks upon you, face now more open than before, as if almost convinced..."
+    },
+    "BFFIpsRuseOpenNiceDone": {
+      "en": "\"Cease, I beg you.\" $HeOrShe puts $hisOrHer head in $hisOrHer hands. \"I pray this is the correct Path, that you are not the monster you appear.\"\n\n\"I must accept your terms,\" $heOrShe says, \"I shall pray for forgiveness. And may any hellfire of this world or the next fall upon myself first and not those I seek to protect.\""
+    },
+    "BFFIpsRuseNiceOption": {
+      "opts": [
+        "Carry out the ruse to seize datastores and destroy the nanoforge"
+      ]
+    },
+    "BFFIpsRuseNiceFopt": {
+      "opts": [
+        "\"I have given the Path a great gift, and that deal has held.\""
+      ]
+    },
+    "BFFIpsRuseNiceF": {
+      "en": "\"I admit, I have heard word of the one with whom this deal was struck.\" $HisOrHer brow furrows. \"I cannot say I fully understand it, but we are... requested not to harm you, if it is so possible.\"\n\nThe Pather looks up and away for a moment. \"This is a strange Path I find myself walking,\" $heOrShe says, as if to some greater power. \"I pray that its truth may be revealed before long...\""
+    },
+    "BFFIpsRuseNiceAopt": {
+      "opts": [
+        "\"Let's make it easy. I'll give you 50,000 credits to assist your relocation.\""
+      ]
+    },
+    "BFFIpsRuseNiceA": {
+      "en": "\"Your lucre...\" A troubled look crosses $hisOrHer face, as if $hisOrHer heart isn't in this condemnation.\n\n\"You cannot simply buy your path away from perdition. Many a Mammonite has tried before, and they- they are still judged.\""
+    },
+    "BFFIpsRuseNiceBopt": {
+      "opts": [
+        "\"I have walked the Pilgrim's Path. We may not see eye-to-eye, but I am a fellow walker.\""
+      ]
+    },
+    "BFFIpsRuseNiceB": {
+      "en": "$HeOrShe nods, frowning. \"Be that as it may, the corrupt seed of heresy lies in your heart. It is no simple matter to remove such a thing. Your path will take you through blood and pain before it can be pure.\""
+    },
+    "BFFIpsRuseNiceCopt": {
+      "opts": [
+        "\"I have walked the Path. I support your cause, in the end, even if you don't believe it.\""
+      ]
+    },
+    "BFFIpsRuseNiceC": {
+      "en": "\"So it is known,\" $heOrShe says with a sigh. \"You... confound me. Your cooperation with a goon of the Knights, a bully and torturer of a false light... I try to see some greater Plan in it, but I cannot.\""
+    },
+    "BFFIpsRuseNiceDopt": {
+      "opts": [
+        "\"I have been merciful in my actions, whatever you think of my beliefs.\""
+      ]
+    },
+    "BFFIpsRuseNiceD": {
+      "en": "\"Yours is a path of blood, but there are those who say your soul is not lost to Perdition.\"\n\n$HeOrShe glares at you sullenly.\n\n\"I did not say I was amongst them.\""
+    },
+    "BFFIpsRuseNiceEopt": {
+      "opts": [
+        "\"Surely my humanitarian reputation precedes me.\""
+      ]
+    },
+    "BFFIpsRuseNiceE": {
+      "en": "\"How lost you are, and how far from the light.\" $HeOrShe shakes $hisOrHer head, \"If the rumors are true, then perhaps some part of you hears a whisper of the Word. That can be the only explanation.\""
+    },
+    "BFFIpsRuseNiceOutA": {
+      "opts": [
+        "\"My patience is spent. There can be no deal, and that's on you.\" (cut comms)"
+      ]
+    },
+    "BFFIpsRuseNiceOutB": {
+      "opts": [
+        "\"Your heresy has corrupted you too far. I pray the infinite accepts you.\" (cut comms)"
+      ]
+    },
+    "BFFIpsRuseOpenMean": {
+      "en": "You explain that you will require comms buffers and datastores pertaining to Sedge's scheme. You will need the datastores of the nanoforge as well, and must be given access in order to destroy it.\n\nFew need be hurt, if they cooperate; it can be done quickly and without compromising $hisOrHer leadership status if $heOrShe secretly gives you their primary security codes. Blame it on the injection of a semi-sentient computer virus, a 'daemon' of the sort Molochians conjure in their AI-labs.",
+      "opts": [
+        "\"Those are the terms. My wrath is great and won't be long contained.\""
+      ]
+    },
+    "BFFIpsRuseOpenMean2": {
+      "en": "\"Why should I trust you - you, who threaten me so?\"\n\n$HeOrShe is clearly unhappy with your terms. \"You're a slave of not only Mammon and Moloch, but Wrath itself. Suffering is your daily bread.\""
+    },
+    "BFFIpsRuseOpenMeanAlmost": {
+      "en": "$HisOrHer eyes are watering, $hisOrHer hands wringing. Just one more push should convince $himOrHer..."
+    },
+    "BFFIpsRuseOpenMeanDone": {
+      "en": "\"Cease your threats!\" $HeOrShe puts $hisOrHer head in $hisOrHer hands. \"You are a monster out of Hell, and surely that is where I shall find myself for making this deal... but this has gone on long enough. I must protect my people.\"\n\n\"I must accept your terms,\" $heOrShe says, defeated. \"I pray this is the Path.\""
+    },
+    "BFFIpsRuseMeanOption": {
+      "opts": [
+        "Carry out the ruse to seize datastores and destroy the nanoforge"
+      ]
+    },
+    "BFFIpsRuseMeanAopt": {
+      "opts": [
+        "\"My capital ships will break your station apart. You have no chance of victory.\""
+      ]
+    },
+    "BFFIpsRuseMeanA": {
+      "en": "\"Your brutality will only prove how far you are from the Word! Our... our deaths will be as martyrs.\"\n\nYou feel as though $hisOrHer heart isn't quite in it, somehow."
+    },
+    "BFFIpsRuseMeanBopt": {
+      "opts": [
+        "\"I killed Wrestling Sedge, and I would kill you without remorse. The choice is yours.\""
+      ]
+    },
+    "BFFIpsRuseMeanBsaidKilled": {
+      "en": "\"You persist with that, with that lie,\" $heOrShe examines you uncertainly.\n\n\"Of course, they do say he was shot in the back by a spacer. Maybe the low cunning of your kind makes you capable of such cold-blooded murder.\""
+    },
+    "BFFIpsRuseMeanB": {
+      "en": "The Pather frowns. \"An obvious boast, typical of a Molochian.\" $HeOrShe makes a show of looking at you through the comms, \"You couldn't have taken Sedge. He was a greater warrior than you or I, by far.\"\n\n\"They do say he was shot in the back by a spacer. The low cunning of you people does suggest your capacity for cold-blooded murder.\""
+    },
+    "BFFIpsRuseMeanCopt": {
+      "opts": [
+        "\"You know of me. My reputation for ruthlessness precedes me.\""
+      ]
+    },
+    "BFFIpsRuseMeanC": {
+      "en": "\"It is true,\" $heOrShe says ruefully. \"Your name is a curse upon the sector. A harbinger of suffering.\""
+    },
+    "BFFIpsRuseMeanDopt": {
+      "opts": [
+        "\"I am a great enemy known to all Pathers. How could you doubt my threat?\""
+      ]
+    },
+    "BFFIpsRuseMeanD": {
+      "en": "\"So it is you,\" $heOrShe says, brow furrowed. \"I had thought... surely not... why, pray, would Providence set such evil upon my Path?\" \n\nIf anything, $heOrShe looks sad rather than defiant."
+    },
+    "BFFIpsRuseMeanEopt": {
+      "opts": [
+        "\"Trust that I am mercenary. I'm avoiding a fight to save credits.\""
+      ]
+    },
+    "BFFIpsRuseMeanE": {
+      "en": "And despite your fearsome reputation, you'll let them in on a little secret: it's cheaper, you explain, to accomplish your mission parameters without a fight. Thus the credits you gain, that Mammonite lucre, is ever greater than before.\n\n\"I knew it,\" $heOrShe smirks righteously. \"It's always credits in the end with your kind, isn't it.\""
+    },
+    "BFFIpsRuseMeanOutA": {
+      "opts": [
+        "\"My patience with you is spent.\" (cut comms)"
+      ]
+    },
+    "BFFIpsRuseMeanOutB": {
+      "opts": [
+        "\"I cannot deal with a mad heretic. Pray now for a quick death.\" (cut comms)"
+      ]
+    },
+    "BFFIpsRuseNiceGo": {
+      "en": "Cowed by your promises of mercy, the Pather leader provides you with security codes and your ops team mounts what appears to be a lightning-raid which catches the defenders completely by surprise."
+    }
+  }
+}

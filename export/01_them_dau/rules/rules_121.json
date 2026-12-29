@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_121",
+    "count": 29
+  },
+  "items": {
+    "LOCRLFbringNews1": {
+      "en": "\"For that, ah, we would be most blessed and thankful to you. We shall pray for forgiveness,\" $heOrShe says solemnly, \"And await the judgment of the Church.\"\n\n$PersonName looks like $heOrShe badly wants to ask you something, and is considering if $heOrShe should.",
+      "vi_old": "\"Vi dieu do, a, chung toi se vo cung mang on va biet on ngai. Chung toi se cau nguyen xin tha thu,\" nguoi do trang trong noi, \"Va cho doi su phan xet cua Giao hoi.\"\n\n$PersonName trong nhu rat muon hoi ban dieu gi do, va dang can nhac xem co nen mo loi khong.",
+      "opts_en": [
+        "\"Know that I follow the Path. It may well lead not where the Church preaches.\"",
+        "\"You have a question?\"",
+        "\"The Church will tend to its flock.\"",
+        "\"I don't know what the Church intends, if that is what you wanted to ask.\""
+      ],
+      "opts_vi_old": [
+        "\"Hay biet rang toi di theo Con Duong. Co khi no chang dan den noi Giao hoi rao giang dau.\"",
+        "\"Nguoi co cau hoi gi sao?\"",
+        "\"Giao hoi se cham lo cho dan chien cua minh.\"",
+        "\"Toi khong biet Giao hoi dinh lam gi, neu do la dieu nguoi muon hoi.\""
+      ]
+    },
+    "LOCRLFbringNews1path": {
+      "en": "\"The Church! Yes for that, ah, we would be most blessed and thankful to you. We shall pray for forgiveness,\" $heOrShe says solemnly, \"And await the mercy of the Church.\"\n\n$PersonName looks like $heOrShe badly wants to ask you something, and is considering if $heOrShe should.",
+      "vi_old": "\"Giao hoi! Vang, vi dieu do, a, chung toi se vo cung mang on va biet on ngai. Chung toi se cau nguyen xin tha thu,\" nguoi do trang trong noi, \"Va cho doi long thuong xot cua Giao hoi.\"\n\n$PersonName trong nhu rat muon hoi ban dieu gi do, va dang can nhac xem co nen mo loi khong.",
+      "opts_en": [
+        "\"Know that I follow the Path. It may well lead not where the Church preaches.\"",
+        "\"You have a question?\"",
+        "\"The Church will tend to its flock.\"",
+        "\"I don't know what the Church intends, if that is what you wish to ask.\""
+      ],
+      "opts_vi_old": [
+        "\"Hay biet rang toi di theo Con Duong. Co khi no chang dan den noi Giao hoi rao giang dau.\"",
+        "\"Nguoi co cau hoi gi sao?\"",
+        "\"Giao hoi se cham lo cho dan chien cua minh.\"",
+        "\"Toi khong biet Giao hoi dinh lam gi, neu do la dieu nguoi dinh hoi.\""
+      ]
+    },
+    "LOCRLFbringNews1respA": {
+      "en": "\"Do you know what is intended for us?\" $HeOrShe looks at you fearfully, \"Will the Knight Inquisitors be sent?\"",
+      "vi_old": "\"Ngai co biet ho dinh lam gi voi chung toi khong?\" Doi phuong nhin ban day so hai, \"Lieu cac Knight Inquisitors co bi cu den khong?\"",
+      "opts_en": [
+        "\"Know that I follow the Path. It may well lead not where the Church preaches.\"",
+        "\"Truly, I don't know what the Church intends.\"",
+        "\"The Church will tend to its flock.\"",
+        "\"I could only assume so. Heresy is a serious crime.\""
+      ],
+      "opts_vi_old": [
+        "\"Hay biet rang toi di theo Con Duong. Co khi no chang dan den noi Giao hoi rao giang dau.\"",
+        "\"Thuc long, toi khong biet Giao hoi dinh lam gi.\"",
+        "\"Giao hoi se cham lo cho dan chien cua minh.\"",
+        "\"Toi chi co the doan la vay. Di giao la mot trong toi.\""
+      ]
+    },
+    "LOCRLFbringNewsRespPather": {
+      "en": "\"I... I see, $playerSirOrMadam.\"",
+      "vi_old": "\"Toi... toi hieu roi, $playerSirOrMadam.\""
+    },
+    "LOCRLFbringNews1respA-A": {
+      "en": "$HeOrShe bows with uneasy acceptance, hands held together.",
+      "vi_old": "Doi phuong cui dau chap nhan mot cach bat an, hai tay chap lai truoc nguc."
+    },
+    "LOCRLFbringNews1respA-C": {
+      "en": "$HeOrShe bows with fearful acceptance, hands held together. Not quite shaking.",
+      "vi_old": "Doi phuong cui dau chap nhan trong noi so hai, hai tay chap lai. Gan nhu run ray."
+    },
+    "LOCRLFbringNews1respB": {
+      "en": "$HeOrShe bows in acceptance, hands held together.",
+      "vi_old": "Doi phuong cui dau chap nhan, hai tay chap lai."
+    },
+    "LOCRLFbringNews1respC": {
+      "en": "$HeOrShe bows in acceptance, embarrassed that you saw $hisOrHer intent so easily.",
+      "vi_old": "Doi phuong cui dau chap nhan, ngai ngung vi ban nhin thau y dinh qua de dang."
+    },
+    "LOCRLsayPather": {
+      "en": "\"The...\" $HeOrShe hesitates before saying the words. \"The Path.\"\n\n\"You represent the Luddic Path?\" $HeOrShe blinks, rubbing $hisOrHer eyes. \"They have a... strong reputation. Despite what the Church says, it seems the Path is everywhere.\"\n\n\"Um,\" $PersonRank $personLastName looks to you nervously. \"Do I understand correctly your... offer?\"",
+      "vi_old": "\"Con...\" Doi phuong ngap ngung truoc khi thot ra. \"Con Duong.\"\n\n\"Ngai dai dien cho Luddic Path sao?\" Nguoi do chop mat, dua tay dui mat. \"Ho co... tieng tam rat du doi. Bat chap nhung gi Giao hoi noi, duong nhu Con Duong o khap moi noi.\"\n\n\"Um,\" $PersonRank $personLastName nhin ban day lo au. \"Toi co hieu dung... loi de nghi cua ngai khong?\"",
+      "opts_en": [
+        "\"Yes, I will take you to the Path. There you will discover true faith.\"",
+        "\"No, we're just discussing faith. Just words.\""
+      ],
+      "opts_vi_old": [
+        "\"Phai, toi se dua cac nguoi den voi Con Duong. O do cac nguoi se tim thay duc tin chan chinh.\"",
+        "\"Khong, chung ta chi ban chuyen duc tin thoi. Loi noi suong ay ma.\""
+      ]
+    },
+    "LOCRLsayPatherYes": {
+      "en": "Grim-faced, $heOrShe clasps $hisOrHer hands and bows in submission.\n\n\"Anything to free us of this false paradise.\"",
+      "vi_old": "Khuon mat cang thang, doi phuong chap tay roi cui dau khuat phuc.\n\n\"Bat cu dieu gi de thoat khoi thien duong gia tao nay.\""
+    },
+    "LOCRLsayPatherNo": {
+      "en": "$HeOrShe sputters, \"Of course. Just words. I didn't mean to imply...\"\n\n$HeOrShe clears $hisOrHer throat nervously, letting $hisOrHer words trail off.",
+      "vi_old": "Nguoi do lap bap, \"Tat nhien roi. Chi la loi noi thoi. Toi khong co y am chi...\"\n\nDoi phuong dang hang mot cach lo au, de cau noi tat dan."
+    },
+    "LOCRLsayChurch": {
+      "en": "You explain that although you have no spiritual or secular power within the Church of Galactic Redemption, you could perhaps provide transport to a place where they could atone for their heresy. \n\n\"Yes,\" $heOrShe looks hopefully at you. \"We seek to repent, and keep to the true faith.\"",
+      "vi_old": "Ban giai thich rang du ban khong co quyen luc tam linh hay the tuc nao trong Church of Galactic Redemption, co le ban van co the cho ho den noi ho co the chuoc lai toi di giao.\n\n\"Vang,\" doi phuong nhin ban day hy vong. \"Chung toi chi mong duoc sam hoi va giu vung duc tin chan chinh.\""
+    },
+    "LOCRLsayChurchCom": {
+      "en": "You explain that you are commissioned by the Church of Galactic Redemption, and although the powers you are granted are worldly in nature, perhaps - provided the former heretics act in good faith - you could ensure a righteous outcome. \n\nYes,\" $heOrShe looks hopefully at you. \"We seek to repent, and keep to the true faith.\"",
+      "vi_old": "Ban giai thich rang ban duoc Church of Galactic Redemption uy nhiem, va du quyen han duoc trao chi mang tinh the tuc, nhung co le - mien la nhung ke tung di giao nay hanh dong thien chi - ban co the dam bao mot ket cuc chinh nghia.\n\n\"Vang,\" doi phuong nhin ban day hy vong. \"Chung toi chi mong duoc sam hoi va giu vung duc tin chan chinh.\""
+    },
+    "LOCRLaskHowMany": {
+      "en": "\"There are 198 of us remaining, captain.\"",
+      "vi_old": "\"Chung toi con lai 198 nguoi, thua thuyen truong.\""
+    },
+    "LOCRLaskHowManyB": {
+      "en": "\"There are 198 of us remaining, captain.\"\n\nThe $manOrWoman looks up, hopefully. \"Some of us have spacefaring experience and, and other useful trades. We could work as crew during the journey back to the core worlds. If it helps.\"",
+      "vi_old": "\"Chung toi con lai 198 nguoi, thua thuyen truong.\"\n\nNguoi $manOrWoman nguoc len day hy vong. \"Mot so chung toi co kinh nghiem di vu tru va, va nhung nghe huu ich khac. Chung toi co the lam thuy thu trong chuyen ve cac the gioi loi. Neu dieu do giup ich duoc.\""
+    },
+    "LOCRLaskHowManyCa": {
+      "en": "Your $shipOrFleet has $player.crewRoomStr spare crew berths. This would be sufficient to transport this lost sect.",
+      "vi_old": "$shipOrFleet cua ban con $player.crewRoomStr giuong trong cho thuy thu. Nhu vay la du de cho giao phai bi that lac nay."
+    },
+    "LOCRLaskHowManyCb": {
+      "en": "Your $shipOrFleet has $player.crewRoomStr spare crew berths. There is not enough room to transport the lost sect.\n\nSeeing your hesitation, $heOrShe adds, \"The ship that brought us to this place, it's... we stripped it for supplies, but we've seen the hull in orbit. Or so we believe.\"",
+      "vi_old": "$shipOrFleet cua ban con $player.crewRoomStr giuong trong cho thuy thu. Khong du cho de cho giao phai bi that lac nay.\n\nThay ban ngap ngung, doi phuong noi them, \"Con tau dua chung toi den noi nay, no... chung toi da thao do no lay vat tu, nhung chung toi van thay than tau tren quy dao. Hoac it nhat chung toi tin la vay.\""
+    },
+    "LOCRLaskPaymentA": {
+      "en": "\"We, um. Our former... the false prophet, he said we must be rid of the sin of Mammon before our exodus.\" $HeOrShe looks down, abashed, \"Perhaps we acted with unreasonable haste when we gave up all of our credits.\"\n\nThe $manOrWoman looks up, hopefully. \"Some of us have spacefaring experience and useful trades. We could work as crew during the journey back to the core worlds. If it helps.\"",
+      "vi_old": "\"Chung toi, um. Nguoi cu... ten tien tri gia, han bao chung toi phai ru bo toi loi cua Mammon truoc cuoc di cu.\" Doi phuong cui mat xau ho, \"Co le chung toi da hanh dong qua nong voi khi tu bo toan bo so credits cua minh.\"\n\nNguoi $manOrWoman nguoc len day hy vong. \"Mot so chung toi co kinh nghiem di vu tru va nhung nghe huu ich. Chung toi co the lam thuy thu trong chuyen ve cac the gioi loi. Neu dieu do giup ich duoc.\""
+    },
+    "LOCRLaskPaymentB": {
+      "en": "\"We, um. Our former... the false prophet, he said we must be rid of the sin of Mammon before our exodus.\" $HeOrShe looks down, abashed, \"Perhaps we acted with unreasonable haste when we gave up all of our credits.\"\n\nThe $manOrWoman looks up, hopefully. \"Some of us have spacefaring experience and useful trades. We could work as crew during the journey back to the core worlds. If it helps.\"",
+      "vi_old": "\"Chung toi, um. Nguoi cu... ten tien tri gia, han bao chung toi phai ru bo toi loi cua Mammon truoc cuoc di cu.\" Doi phuong cui mat xau ho, \"Co le chung toi da hanh dong qua nong voi khi tu bo toan bo so credits cua minh.\"\n\nNguoi $manOrWoman nguoc len day hy vong. \"Mot so chung toi co kinh nghiem di vu tru va nhung nghe huu ich. Chung toi co the lam thuy thu trong chuyen ve cac the gioi loi. Neu dieu do giup ich duoc.\""
+    },
+    "LOCRLofferTransport": {
+      "en": "\"Blessings of Ludd upon you, $playerSirOrMadam!\" the Luddic $personRank says, effusing about redemption and the like. You manage to offload $himOrHer to an adjutant 'to make arrangements'.\n\nOps gruffly coordinates shuttles with the planetside heretics. They are a thin and subdued group, nearly starving despite the lush landscape of $entity.name due to their former prophet's lack of preparation.\n\nIf nothing else, perhaps the Church will appreciate the return of a lost flock.",
+      "vi_old": "\"Phuoc lanh cua Ludd o ben ngai, $playerSirOrMadam!\" vi $personRank phai Luddic noi, khong ngung tuon ra nhung loi ve su cuu chuoc va dai loai the. Ban kheo leo day doi phuong sang cho mot si quan tuy tung 'de thu xep'.\n\nPhong tac chien cau nhau dieu phoi cac tau con thoi voi dam di giao tren hanh tinh. Ho la mot nhom nguoi gay go va khep nep, gan nhu chet doi du canh quan $entity.name tuoi tot, chi vi su thieu chuan bi cua ten tien tri cu.\n\nNeu khong duoc gi khac, co le Giao hoi se cam kich vi tim lai duoc mot dan chien lac loi."
+    },
+    "LOCRLofferTransportChurch": {
+      "en": "\"Blessings of Ludd upon you, $playerSirOrMadam!\" the Luddic $personRank cries out, and wipes away tears of relief.\n\nYou have your officers make the arrangements, coordinating with the planetside heretics. They are a thin and subdued group, nearly starving despite the lush landscape of $entity.name due to their former prophet's lack of preparation.\n\nThe Church will surely take in these refugees, with mercy and love, provided they repent.",
+      "vi_old": "\"Phuoc lanh cua Ludd o ben ngai, $playerSirOrMadam!\" vi $personRank phai Luddic reo len, quet di nhung giot nuoc mat nhe nhom.\n\nBan cho cac si quan thu xep, dieu phoi voi dam di giao tren hanh tinh. Ho la mot nhom nguoi gay go va khep nep, gan nhu chet doi du canh quan $entity.name tuoi tot, chi vi su thieu chuan bi cua ten tien tri cu.\n\nGiao hoi chac chan se don nhan nhung nguoi ty nan nay bang long thuong xot va tinh yeu thuong, mien la ho biet sam hoi."
+    },
+    "LOCRLofferTransportPath": {
+      "en": "\"Blessings of Ludd upon you, $playerSirOrMadam,\" the Luddic $personRank says grimly, perhaps anticipating the new path upon which $heOrShe has set $hisOrHer very first step.\n\nYou have your officers make the arrangements, coordinating with the planetside heretics. They are a thin and subdued group, nearly starving despite the lush landscape of $entity.name due to their former prophet's lack of preparation.\n\nThe Path will take them. The Path knows well of faith betrayed.",
+      "vi_old": "\"Phuoc lanh cua Ludd o ben ngai, $playerSirOrMadam,\" vi $personRank phai Luddic tram giong noi, co le da hinh dung truoc con duong moi ma minh vua dat buoc chan dau tien len do.\n\nBan cho cac si quan thu xep, dieu phoi voi dam di giao tren hanh tinh. Ho la mot nhom nguoi gay go va khep nep, gan nhu chet doi du canh quan $entity.name tuoi tot, chi vi su thieu chuan bi cua ten tien tri cu.\n\nCon Duong se don nhan ho. Con Duong hieu qua ro the nao la duc tin bi phan boi."
+    },
+    "LOCRLoffloadToChurch": {
+      "en": "You've arrived at a colony controlled by the Church of Galactic Redemption suitable for offloading the Luddic heretics you rescued from the fringe.",
+      "vi_old": "Ban da den mot thuoc dia do Church of Galactic Redemption kiem soat, phu hop de dua nhung ke di giao Luddic ma ban da giai cuu tu vung vien bien len bo.",
+      "opts_en": [
+        "Shuttle the rescued heretics to $name",
+        "Not yet"
+      ],
+      "opts_vi_old": [
+        "Dung tau con thoi dua nhung ke di giao duoc giai cuu den $name",
+        "Chua phai luc"
+      ]
+    },
+    "LOCRLoffloadToChurch2": {
+      "en": "As promised, you allow the heretics to disembark. Their shuttles are met by a serene curate backed by a pair of frowning Knights of Ludd.\n\nThe curate welcomes the refugees with prayer and blessings as they bow, hands clasped, and fall to their knees in repentance.\n\nWhat was lost is now found, as if returned from death and born again to be embraced by the merciful Faith.",
+      "vi_old": "Nhu da hua, ban cho phep nhung ke di giao roi tau. Tau con thoi cua ho duoc don tiep boi mot vi giao si diem tinh, phia sau la hai hiep si Knights of Ludd ve mat nghiem nghi.\n\nVi giao si chao don nhung nguoi ti nan bang nhung loi cau nguyen va chuc phuc khi ho chap tay cui dau, roi quy sup xuong sam hoi.\n\nCai da mat nay da tim lai duoc, nhu the tro ve tu coi chet va tai sinh trong vong tay bao dung cua Duc Tin."
+    },
+    "LOCRLoffloadToChurchSecular": {
+      "en": "You've arrived at a colony controlled by the Church of Galactic Redemption suitable for offloading the Luddic heretics you rescued from the fringe.",
+      "vi_old": "Ban da den mot thuoc dia do Church of Galactic Redemption kiem soat, phu hop de dua nhung ke di giao Luddic ma ban da giai cuu tu vung vien bien len bo.",
+      "opts_en": [
+        "Shuttle the rescued Luddics to $name",
+        "Not yet"
+      ],
+      "opts_vi_old": [
+        "Dung tau con thoi dua nhung tin do Luddic duoc giai cuu den $name",
+        "Chua phai luc"
+      ]
+    },
+    "LOCRLoffloadToChurchSecular2": {
+      "en": "As promised, you allow the lost heretics to disembark. Their shuttles are met by a serene curate backed by a pair of frowning Knights of Ludd. The curate welcomes the refugees as they bow, hands clasped, or fall to their knees in repentance.\n\nThough the Church now shows a face of reconciliation, the Knight-Inquisitors will surely come later for a full accounting of their sins.",
+      "vi_old": "Nhu da hua, ban cho phep nhung ke di giao lac loi roi tau. Tau con thoi cua ho duoc don tiep boi mot vi giao si diem tinh, phia sau la hai hiep si Knights of Ludd ve mat nghiem nghi. Vi giao si chao don nhung nguoi ti nan khi ho chap tay cui dau hay quy sup xuong sam hoi.\n\nDu hien tai Nha tho dang bay to bo mat hoa giai, cac Hiep si Tham tra (Knight-Inquisitors) chac chan se som tim den de tinh so day du ve toi loi cua ho."
+    },
+    "LOCRLoffloadToPathMarket": {
+      "en": "You've arrived at a colony controlled by the Luddic Path suitable for offloading the heretics you rescued from the fringe.",
+      "vi_old": "Ban da den mot thuoc dia do Luddic Path kiem soat, phu hop de dua nhung ke di giao ma ban da giai cuu tu vung vien bien len bo.",
+      "opts_en": [
+        "Shuttle the rescued heretics to $name",
+        "Not yet"
+      ],
+      "opts_vi_old": [
+        "Dung tau con thoi dua nhung ke di giao duoc giai cuu den $name",
+        "Chua phai luc"
+      ]
+    },
+    "LOCRLoffloadToPathMarket2": {
+      "en": "The somewhat unconventional body that passes for the port authority has pointed questions as you arrange to offload nearly two hundred heretics from the far fringe.\n\nYou iterate rapidly up the chain of authority and find yourself speaking to the equivalent of the top civilian administrator.",
+      "vi_old": "Co quan co ve hoi khac nguoi dang dam nhan vai tro cang vu lien tuc dat ra nhung cau hoi sac ben khi ban thu xep dua gan hai tram ke di giao tu vung vien bien xa xoi len bo.\n\nBan nhanh chong duoc chuyen len cac cap tham quyen cao hon, va chang may choc da thay minh dang noi chuyen voi nguoi tuong duong voi quan tri vien dan su cao nhat o day.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRLoffloadToPath": {
+      "opts_en": [
+        "Inquire about offloading a community of Luddic heretics"
+      ],
+      "opts_vi_old": [
+        "Hoi tham ve viec ban giao mot cong dong di giao Luddic"
+      ]
+    }
+  }
+}

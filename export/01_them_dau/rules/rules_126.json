@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_126",
+    "count": 19
+  },
+  "items": {
+    "RSOMofferTextContact": {
+      "en": "\"You've earned a degree of my trust,\" $heOrShe says. \"I would ask you to help me send a,\" $heOrShe chuckles, \"very important message.\"\n\n\"One of my rivals has established a staging point, a secret outpost, on the planet $rsom_planetName in the $rsom_systemName, which is $rsom_dist light-years away. They've stashed a lot of $rsom_product there, awaiting transport. I'm not sure where they got it all, maybe an old cache, or it's a transit point from some other supplier. What I do know,\" $heOrShe growls, \"is that they're severely undercutting the prices we've all worked so hard to keep at sustainable levels.\"\n\n\"Raid the outpost. Plunder the $rsom_product. Sell the loot at whatever black market you like - at market rate. It will be your payment.\"\n\n\"My source suggests that the outpost will be lightly defended. $rsom_marinesReq marines should be sufficient to neutralize the protection.\"",
+      "vi_old": "\"Nguoi da gianh duoc chut tin nhiem tu ta,\" $heOrShe noi. \"Ta muon nho nguoi giup gui di mot,\" $heOrShe cuoi khu khich, \"thong diep vo cung quan trong.\"\n\n\"Mot ten doi thu cua ta da lap mot diem tap ket, mot tien don bi mat, tren hanh tinh $rsom_planetName thuoc he $rsom_systemName, cach day $rsom_dist nam anh sang. Chung da giau ca mot dong $rsom_product o do, cho tau den van chuyen. Ta khong chac chung kiem dau ra nhieu vay, co the tu mot kho giau cu, hoac do la tram trung chuyen tu nha cung cap khac. Dieu ta biet chac,\" $heOrShe gam gu, \"la chung dang pha gia tham hai nhung mat hang ma ca bon ta da vat va giu o muc ben vung.\"\n\n\"Dot kich tien don do. Cuop sach so $rsom_product. Mang chien loi pham ban o bat ky cho den nao nguoi thich - theo gia thi truong. Do chinh la tien cong cua nguoi.\"\n\n\"Nguon tin cua ta cho biet tien don nay phong thu kha mong. Khoang $rsom_marinesReq thuy quan luc chien la du de vo hieu hoa luc luong bao ve.\"",
+      "opts_en": [
+        "\"Any hostile fleets to look out for? Ground batteries?\"",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Co ham doi dich nao phai de chung khong? Phao dai mat dat thi sao?\"",
+        "Tu choi"
+      ]
+    },
+    "RSOMofferTextContact2": {
+      "en": "\"My rival only dabbles in starships, so little to worry about there. But, yes, there are concealed batteries. They may not stop a proper warfleet, but they're an inconvenience.\" \n\n\"My, ah, source on this intel was 'convinced' to provide codes you will use to bypass their IFF.\" A slow, toothy smile builds on $hisOrHer face. \"Use their codes. They'll think you're doing a pickup as you drop the shuttle cargo doors and marines pour fire into the unsuspecting fools.\"\n\n$HeOrShe gets a distant, pleased look as $heOrShe imagines the slaughter. ",
+      "vi_old": "\"Doi thu cua ta chi choi nho voi tau vu tru thoi, nen khoan do chang co gi dang lo. Nhung dung, co phao dai nguy trang. Chung chang chan noi mot ham doi chien tranh thuc thu, nhung du de gay phien toai day.\"\n\n\"Nguon tin cua ta, a, da duoc 'thuyet phuc' cung cap ma vuot he thong IFF cua chung.\" Mot nu cuoi cham rai, nhe rang dan no tren khuon mat $hisOrHer. \"Dung ma cua chung ma vao. Chung se tuong nguoi den nhan hang cho toi khi cua khoang tau con thoi ha xuong va linh thuy quan luc chien na dan thang vao lu ngu khong he de phong.\"\n\nAnh mat $heOrShe xa xam va man nguyen khi tuong tuong ra canh tam mau do.",
+      "opts_en": [
+        "\"And you trust this, ah, source?\"",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Va nguoi tin tuong cai, a, 'nguon tin' nay chu?\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "RSOMofferAsk1": {
+      "en": "$HisOrHer expression cools. \"I trust my methods, captain,\" $heOrShe says.\n\n\"You can trust me, as you have in the past. You will be rewarded. Just as you have in the past.\"",
+      "vi_old": "Ve mat doi phuong lanh di. \"Ta tin vao phuong phap cua minh, thuyen truong,\" $heOrShe noi.\n\n\"Nguoi co the tin ta, nhu truoc gio van vay. Nguoi se duoc thuong xung dang. Y nhu truoc gio van vay.\"",
+      "opts_en": [
+        "\"It's not about trust, it's about the lies a 'source' might provide. It could be a trap.\"",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Day khong phai chuyen tin hay khong, ma la loi doi tra mot 'nguon tin' co the tung ra. Do co the la bay.\"",
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "RSOMofferAsk2": {
+      "en": "\"Then decline my generous offer,\" the $post says testily.\n\n\"If you're afraid of a little risk, I'll find someone who is up for the job.\"",
+      "vi_old": "\"Vay thi cu viec tu choi de nghi hao phong cua ta,\" vi $post dap bang giong cay cu.\n\n\"Neu nguoi so chut rui ro, ta se tim nguoi khac du ban linh de lam.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "rsomStandardPlanetInteraction": {
+      "en": "The planet below appears to lack any settlements or open comms transmissions. You have your comms officer do a broad transmission of the IFF codes, and a simple ping of approval is returned.\n\nThe source of the ping is an outcrop overlooking a plausibly natural-looking plateau. You couldn't ask for a more perfect site to land a shuttle, nor one more exposed to weapon emplacements which would be concealed in the surrounding bluffs.",
+      "vi_old": "Hanh tinh ben duoi duong nhu khong co khu dinh cu nao hay tin hieu lien lac mo nao. Nguoi ra lenh cho si quan lien lac phat rong ma IFF, va mot tin hieu ping xac nhan don gian duoc gui tra.\n\nNguon phat ping nam tai mot mom da nho ra, nhin xuong mot cao nguy trong kha tu nhien. Kho co bai dap nao hoan hao hon cho mot tau con thoi, nhung cung chang cho nao phoi bay truoc cac o hoa luc nguy trang tren nhung vach da quanh do hon the."
+    },
+    "rsomRaidOptions": {
+      "opts_en": [
+        "Make preparations for a raid",
+        "Talk your way in, and out, of the secret outpost",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Chuan bi cho mot cuoc dot kich",
+        "Dung mieng luoi de lach vao, roi thoat ra khoi tien don bi mat",
+        "Roi di"
+      ]
+    },
+    "rsomPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, making a ground operation impossible.",
+      "vi_old": "Mot ham doi dich gan do dang bam theo moi di chuyen cua nguoi, khien chien dich do bo tro nen bat kha thi."
+    },
+    "rsomFinishedRaid": {
+      "en": "A flight of shuttles is deployed, armed lightly enough to show respect to the smugglers but without being outwardly conspicuous. What appears to be a motley logistics crew with token guards approach the armored doors of the hidden base, hauling their basic cargo-moving tools: robotic lifts and agrav-fitted pallets, the usual.\n\nUpon entrance, at the signal, weapons-fire erupts from the entire party. False air tanks conceal light arms and single-shot anti-armor tubes; utility panniers are stuffed with grenades and miniature assault drones. All are loosed in a few seconds of blinding violence which catch the smugglers completely off-guard.\n\nAfter the initial shock comes the grind, and your marines pay for lack of heavy armor as they face recessed auto-turrets and not more than a few heavily armed criminals hiding in the worm-tunnels which loop through and around the rotten stone.",
+      "vi_old": "Mot top tau con thoi duoc trien khai, trang bi nhe nhang du de to ra ton trong dam buon lau nhung khong gay chu y. Nhin ben ngoai, do giong nhu mot doi hau can lon xon cung vai ten bao ve cho co, tien ve phia canh cua boc thep cua can cu ngam cung cac thiet bi boc xep co ban: xe nang robot va pallet phan trong luc nhu thuong le.\n\nNgay khi lot vao trong, dung luc hieu lenh vang len, ca doi dong loat khai hoa. Nhung binh khi gia che giau vu khi nhe va ong phong chong giap ban mot lan; tui do nghe nhoi day luu dan va drone tan cong co nho. Tat ca bung no trong vai giay bao luc loa mat khien dam buon lau tro tay khong kip.\n\nSau cu soc ban dau la man giang co dam mau, va thuy quan luc chien cua nguoi phai tra gia vi thieu giap nang khi doi mat voi thap phao tu dong am tuong cung mot nhom toi pham trang bi tan rang co thu trong cac duong ham ngoan ngoeo xuyen quanh khoi da muc."
+    },
+    "rsomDidRaidOutro": {
+      "en": "It was the bloody job your contact $rsom_contactName had in mind. Such a shocking display of incompetence is sure to cause a shake-up in whichever criminal enterprise this lot is - was, rather - involved with.\n\nAnd now you've got a hold full of hot $rsom_product to unload.",
+      "vi_old": "Dung la phi vu dam mau ma dau moi $rsom_contactName cua nguoi mong muon. Mot man the hien su bat tai gay soc den the chac chan se khien bat ky to chuc toi pham nao dung sau dam nay - hay dung hon la tung dung sau - phai chao dao du doi.\n\nVa gio khoang hang cua nguoi dang chat day lo $rsom_product nong bong tay can xa hang."
+    },
+    "rsomAvoidCombat": {
+      "en": "To ensure everything goes smoothly, you take personal command of the lead transport shuttle.\n\nThere's a mere flicker of targeting lasers and a sweep or two of radar. Nothing to worry about, you calmly assure your pilot, who looks to be breaking out in sweat.\n\nYour landing is met by little more than a large, armored cargo-hatch opening from under an overhang; an invitation.",
+      "vi_old": "De dam bao moi thu tron tru, nguoi dich than chi huy chiec tau con thoi van tai dan dau.\n\nChi co mot thoang tia laser ngam ban loe len cung vai luot quet radar. Khong co gi phai lo, nguoi binh tinh tran an phi cong dang bat dau toat mo hoi hot.\n\nKhi dap xuong, don chao nguoi chi la mot cua ham hang boc thep co lon mo ra tu ben duoi mot mai da; mot loi moi.",
+      "opts_en": [
+        "Boldly enter"
+      ],
+      "opts_vi_old": [
+        "Manh dan tien vao"
+      ]
+    },
+    "rsomAvoidCombat2": {
+      "en": "Your party is armed and armored, but respectfully - these are underworld criminals who wish to be considered dangerous - but not indecently. Over-icing the cake, as it were, would appear suspicious; there's a delicate balance to navigate when it comes to these things, you explain to your nervous crew. You take care not to mention the recessed autoturrets that have been tracking your shuttle.\n\nConfidence is the word.",
+      "vi_old": "Toan doi cua nguoi co vu trang va ao giap, nhung o muc vua phai - day la dan giang ho muon duoc coi la nguy hiem, chu khong phai ke lao toet. Pho truong qua muc se gay nghi ngo; phai giu duoc su can bang mong manh trong may chuyen nay, nguoi giai thich cho nhom thuy thu dang cang thang. Nguoi co tinh khong nhac den dan thap phao tu dong am tuong van dang bam theo tau con thoi.\n\nTu tin la chia khoa.",
+      "opts_en": [
+        "Show them how it's done"
+      ],
+      "opts_vi_old": [
+        "Cho ho thay cach lam chuyen"
+      ]
+    },
+    "rsomAvoidCombat3": {
+      "en": "The local boss left in charge of this depressing cave has the pale, antsy look of an underling who has been cooped up for too long with little to do but gamble and use.\n\nHe wipes a greasy lock of hair from his forehead and looks at you suspiciously. His stinking underlings finger their short, brutish guns.\n\n\"You're not Skinny Diego,\" he says.\n\n\"I was told Diego was doing the pickup. Where's Diego?\"",
+      "vi_old": "Ga trum dia phuong duoc giao coi cai hang toi tan nay mang bo dang nhot nhat, bon chon cua mot ten dan em bi nhot qua lau chang biet lam gi ngoai co bac va choi thuoc.\n\nHan vuot mot lon toc bet dau khoi tran roi nhin nguoi day nghi hoac. Dam thu ha hoi ham ben canh han man me nhung khau sung ngan, tho kech.\n\n\"May khong phai Diego Gay,\" han noi.\n\n\"Tao duoc bao la Diego se den nhan hang. Diego dau roi?\"",
+      "opts_en": [
+        "\"Diego couldn't make it, friend. He told me to give you his regards.\" (lie)",
+        "\"I'm afraid Diego had a little accident. Boss is getting me to fill in.\" (lie)",
+        "\"Diego and the boss had a disagreement, so now I'm your Diego.\" (lie)"
+      ],
+      "opts_vi_old": [
+        "\"Diego khong toi duoc, ong ban a. Han bao toi gui loi hoi tham anh.\" (noi doi)",
+        "\"Toi e la Diego vua gap mot tai nan nho. Ong trum bao toi den lam thay.\" (noi doi)",
+        "\"Diego voi ong trum vua bat dong, nen gio toi la Diego cua anh day.\" (noi doi)"
+      ]
+    },
+    "rsomAvoidCombat4a": {
+      "en": "\"Diego said that?\" His beady little eyes scrunch up, his hands tense. \"Diego hates my guts. He'd never say that.\"",
+      "vi_old": "\"Diego noi the a?\" Cap mat ti hi cua han nheo lai, hai tay siet chat. \"Diego ghet tao cay dang. Doi nao han lai noi cau do.\"",
+      "opts_en": [
+        "\"Between you and me, I think he meant it ironically, like.\""
+      ],
+      "opts_vi_old": [
+        "\"Noi nho giua toi voi anh, toi nghi han co y mia mai day.\""
+      ]
+    },
+    "rsomAvoidCombat5a": {
+      "en": "\"Yeah?\" He licks his lips, taking a moment to revel in a growing anger.\n\n\"Diego can eat rads and burn in vacuum, for all I care. Think's he's too fancy to come out here and do a bit of grunt work? Just like Diego.\"\n\nHe jabs a finger at you, \"You can tell him I said that, too. I don't even care.\"",
+      "vi_old": "\"Vay a?\" Han liem moi, tan huong mot giay khi con tuc gian dang trao len.\n\n\"Diego co di an buc xa roi chet chay ngoai chan khong tao cung chang quan tam. Tuong minh sang chanh lam nen khong them lo mat ra day lam viec tay chan a? Dung ban chat thang Diego.\"\n\nHan chi thang ngon tay vao mat nguoi, \"May cu ve noi lai dung cau tao vua noi cung duoc. Tao chang them so.\"",
+      "opts_en": [
+        "\"Gladly! It's about time someone told Diego how it is.\""
+      ],
+      "opts_vi_old": [
+        "\"San long thoi! Cung den luc co nguoi phai noi thang vao mat Diego roi.\""
+      ]
+    },
+    "rsomAvoidCombat6a": {
+      "en": "\"It is, isn't it,\" the man says slowly.\n\nHe looks at you with a new sense of self-confidence.\n\n\"You're not afraid to get your hands dirty, are you cap,\" he says with a gleam in his eye. Or maybe it's a pre-hangover glaze, judging from his shaky posture. \"I had a good feeling about you as soon as I saw you weren't Diego.\"",
+      "vi_old": "\"Dung the chu gi,\" ga dan ong noi cham rai.\n\nHan nhin nguoi voi mot ve tu tin moi me.\n\n\"May khong ngai lam ban tay dau nhi, thuyen truong,\" han noi, mat loe len - hay co khi la ve lo do truoc con say nguoi, xet theo dang dung run ray cua han. \"Ngay khi thay may khong phai Diego la tao da co cam tinh roi.\"",
+      "opts_en": [
+        "\"Me, uh, too. Now then! There's work to do...\""
+      ],
+      "opts_vi_old": [
+        "\"Toi, a, cung vay. Gio thi! Co viec phai lam roi...\""
+      ]
+    },
+    "rsomAvoidCombat4b": {
+      "en": "\"An accident? How? Where?\" The man's hands tense. \"Diego never has accidents. He's careful.\"\n\nA thought congeals, slowly but surely.\n\n\"Well. I suppose he's not that careful. But he's lucky, always lucky. What happened?\"",
+      "vi_old": "\"Tai nan a? Nhu the nao? O dau?\" Hai tay ga dan ong siet lai. \"Diego khong bao gio gap tai nan. Han can than lam.\"\n\nMot suy nghi chot loe len, cham nhung chac chan.\n\n\"Thoi duoc. Chac han cung chang can than den the. Nhung han may lam, luc nao cung gap may. Chuyen gi da xay ra?\"",
+      "opts_en": [
+        "\"Ever seen a cheap agrav plate overload? Should fail-safe. Unless...\""
+      ],
+      "opts_vi_old": [
+        "\"Anh tung thay tam phan trong luc re tien bi qua tai chua? Dang le phai tu ngat an toan. Tru khi...\""
+      ]
+    },
+    "rsomAvoidCombat5b": {
+      "en": "\"Unless...\" the man looks at you, strung along on your words. He takes a few moments to pick up on your implication.\n\nTo help him understand, you give a concerned look and dart your eyes around. Then, in low words, you explain that perhaps it should be discussed later. 'Accidents' like that don't just happen without someone wanting them to happen, and who knows if there aren't more snakes in the organization? Someone must be making a move - but we can't let them know that we know, much less let them know we know they know we know.\n\nThe boss nods along, now looking at even his own crew suspiciously.",
+      "vi_old": "\"Tru khi...\" ga dan ong nhin nguoi cham cham, bi cuon theo tung loi noi. Han mat vai giay moi hieu ra an y.\n\nDe giup han thong nao, nguoi to ve lo lang roi liec mat ngong quanh. Sau do, bang giong thi tham, nguoi bao rang chuyen nay nen de ban sau thi hon. Nhung vu 'tai nan' kieu do khong tu dung ma xay ra neu chang co ke nao muon no xay ra, va ai biet trong to chuc con bao nhieu con ran nua? Co ke dang ra tay - nhung ta khong the de chung biet rang ta da biet, cang khong the de chung biet la ta biet chung da biet ta biet.\n\nGa trum gat gu theo, gio quay sang nhin chinh dam thu ha cua minh bang anh mat day nghi ky.",
+      "opts_en": [
+        "\"Let's get the cargo loading. I'll fill you in.\""
+      ],
+      "opts_vi_old": [
+        "\"Cho anh em boc hang truoc da. Toi se ke dau duoi cho anh nghe.\""
+      ]
+    },
+    "rsomAvoidCombat6b": {
+      "en": "He takes you to a grubby office, a utility nook really, overlooking the main bay as your crews get to work loading the $rsom_product.\n\nA bottle of something strong and cheap appears, and you do your part in pretending to drink it as you fill his head with paranoid half-truths built on details he reveals. ",
+      "vi_old": "Han dan nguoi vao mot van phong nhech nhac, dung hon la mot goc ki thuat nhin xuong khoang chinh noi thuy thu doan cua nguoi dang bat tay vao boc lo $rsom_product.\n\nMot chai ruou manh re tien xuat hien, va nguoi dien tron vai gia vo uong trong khi nhoi vao dau han hang loat nua su that day hoang tuong duoc xau chuoi tu chinh nhung chi tiet han buot mieng tiet lo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "rsomAvoidCombat4c": {
+      "en": "\"A disagreement?\" The man looks more than shocked; appalled. \"But Diego's his own brother, his blood. He'd never cut Diego out of a job. Never! Never ever.\"\n\nHe looks unsteady, physically unwell, as if what was solid hullplate turned out to be little more than ration-wrappings.\n\n\"What could be so terrible? Diego, Diego...\" He shakes his head, almost in tears.",
+      "vi_old": "\"Bat dong a?\" Ga dan ong khong chi soc, ma con kinh hai. \"Nhung Diego la em ruot cua ong ay, mau mu ruot thit day. Ong ay doi nao lai gat Diego khoi mot phi vu. Khong bao gio! Khong bao gio co chuyen do.\"\n\nTrong han lao dao, kho o ra mat, nhu the lop giap than tau chac nich bong hoa ra chi la giay goi luong kho.\n\n\"Co chuyen gi ma te hai den the? Diego oi la Diego...\" Han lac dau, suyt nua thi khoc.",
+      "opts_en": [
+        "\"It's bad. Couldn't tell it... not without a drink.\""
+      ],
+      "opts_vi_old": [
+        "\"Te lam. Khong ke noi dau... it nhat la khi chua co ly ruou.\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_013",
+    "count": 78
+  },
+  "items": {
+    "SD7SreturnFromBarInterrupt": {
+      "en": "As you step out of the bar, you find yourself shoved roughly against the corridor wall. The augmented brute holds an ugly little palm-cannon in your face.\n\n\"What's yer interest in Jason Korin, spacey?\"\n\nHis breath is foul.\n\n\"Start spillin' or your head'll return to orbit minus yer hull.\"",
+      "opts": [
+        "Let your bodyguards do their work",
+        "\"You cannot begin to comprehend the depths of your error, friend.\"",
+        "\"I'd like to talk to him. Do you know where I can find him?\""
+      ]
+    },
+    "SD7SqarasBarGoon1a": {
+      "en": "\"Well?\" Another shove, for emphasis. \"You'd b-\""
+    },
+    "SD7SqarasBarGoon1b": {
+      "en": "\"What's that suppo-\""
+    },
+    "SD7SqarasBarGoon1c": {
+      "en": "\"Shut yer hatch, I'm askin' th-\""
+    },
+    "SD7SqarasBarGoon2": {
+      "en": "The goon's eyes roll up as the stun-pulse hits him. The shock crumples his powerful body like the foil of a cheap stellar shade struck by an asteroid.\n\nThe proximity of the effect leaves your teeth itching. Two of your bodyguards cover firing angles as the third bags the goon for interrogation.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasBarGoon2b": {
+      "en": "Someone watching the exchange made a break for it, your guards report in clipped tactical jargon. Ducked around a corner, unclear if involved.\n\nIt wouldn't do to start assaulting bystanders, so you must let them go. But It's good odds that someone smarter than this unconscious brute knows he failed.",
+      "opts": [
+        "Return to your shuttle"
+      ]
+    },
+    "SD7SqarasBarGoon3": {
+      "en": "You flip a fractional credit to the underboss watching the port concourse as your guards haul the goon into your shuttle.\n\nThey give a nod, and pointedly turn their back and make a casual remark to their underlings. The semiofficial brutes get the message: nothing to see here.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasBarGoon4": {
+      "en": "* * *\n\nThe goon cracks instantly. He may not be smart, but he's smart enough to realize he's eyes-deep in a plot well above his paygrade.\n\nFor all the good it does. He's just a heavy in a dirt-side gang who received orders for a job from his boss. The boss, in turns, was hired by 'some fancy off-worlder'.\n\nA spacer?\n\nNo. Different world, different system. Some 'Askie' - an Askonian - by the accent.",
+      "opts": [
+        "So who's his boss?"
+      ]
+    },
+    "SD7SqarasBarGoon5": {
+      "en": "You get the name of his boss, a location - the gang's compound - and plenty of irrelevant detail.\n\nIt might be informative to visit this gang boss down on Qaras with a half-dozen marines. It might also be polite to get permission from what passes for the local authorities so this can be done quietly, and without causing such offense as would start a firefight between, well, everyone.\n\nYou've still got the goon in custody, though.",
+      "opts": [
+        "Have him dumped on the Qaras concourse",
+        "Offer him a job as crew",
+        "Throw him out the airlock"
+      ],
+      "highlights": [
+        "get permission"
+      ]
+    },
+    "SD7SqarasBarGoon5a": {
+      "en": "It is done."
+    },
+    "SD7SqarasBarGoon5b": {
+      "en": "It is done."
+    },
+    "SD7SqarasBarGoon5c": {
+      "en": "It is done."
+    },
+    "SD7SqarasBarGoon6a": {
+      "en": "You have enough marines to carry out an assertive 'visit' to a local gang leader."
+    },
+    "SD7SqarasBarGoon6b": {
+      "en": "You don't have enough marines to carry out an assertive 'visit' to a local gang leader. But there are always unemployed mercs hanging around worlds like Qaras. A dozen or so should do it."
+    },
+    "SD7SqarasBarGoon7EndCheck": {
+      "en": "You finally have a moment to consider your next move.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasBarGoon7EndCheck2": {
+      "en": "Jason Korin - Jason Andrada - is dead. You could simply be done with Qaras. Let this go, just walk away.\n\nOn the other hand, someone else is on the same trail. The intel must have got out somehow. Or Macario is making a play. Or both.\n\nYou consider your options."
+    },
+    "SD7SqarasBarGoon7b": {
+      "en": "You're considering your next move when your comms officer interrupts.\n\n\"$PlayerSirOrMadam. Comms request from Qaras. I...\" They hesitate for a moment. \"With apologies, I think you'll want to hear this one.\"",
+      "opts": [
+        "Pull up the comms link"
+      ]
+    },
+    "SD7SqarasBarGoon7c": {
+      "en": "You're considering your next move when your comms officer interrupts.\n\n\"$PlayerSirOrMadam. Comms request from Qaras. I...\" They hesitate for a moment. \"With apologies, I think you'll want to hear this one.\"",
+      "opts": [
+        "Pull up the comms link"
+      ]
+    },
+    "SD7SqarasPostBarJoveStart": {
+      "en": "The image stabilizes.\n\n\"Intriguing,\" he says quietly, examining you like he is contemplating a purchase.\n\n\"I am called K-O Jove. Qaras is my interest. When interesting things happen here, they become my business.\"",
+      "opts": [
+        "\"Was that your goon who pulled a weapon on me?\"",
+        "\"Was it you in the bar who sent silver-eyes?\"",
+        "\"Well I've certainly had an interesting time on Qaras.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveStartB": {
+      "en": "The image stabilizes.\n\n\"Perhaps in light of recent events,\" K-O Jove says quietly, \"You'll reconsider my offer.\"",
+      "opts": [
+        "\"Was that your goon who pulled a weapon on me?\"",
+        "\"Well I've certainly had an interesting time on Qaras.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveDidYouA": {
+      "en": "\"That botch-job?,\" he answers with a look of mild disgust. \"No. Not my style.\""
+    },
+    "SD7SqarasPostBarJoveDidYouB": {
+      "en": "\"It was. And you disappointed me,\" an edge enters $hisOrHer voice. \"And found a rougher example of local hospitality, I'm afraid.\"\n\nHe leans back, casual as a predator.\n\n\"You need to learn to accept a friendly offer, captain. You need someone to watch your back. Or just as well,\" a wave, \"Your front.\""
+    },
+    "SD7SqarasPBarJoveDidYouBoptA": {
+      "opts": [
+        "\"We've got off to a poor start. Let call this a new orbit.\""
+      ]
+    },
+    "SD7SqarasPBarJoveDidYouBoptB": {
+      "opts": [
+        "\"My guards handled it. Why are you calling?\""
+      ]
+    },
+    "SD7SqarasPBarJoveDidYouBoptC": {
+      "opts": [
+        "\"And the goon? Was he your doing?\""
+      ]
+    },
+    "SD7SqarasPostBarJoveDidYouBa": {
+      "en": "\"I admire a constructive attitude, captain.\"\n\nThe quirk of his lip, loitering like a dumbfire munition drone, grows into something toothy and smile-like for a moment.\n\n\"Perhaps we can make the best of an awkward situation.\""
+    },
+    "SD7SqarasPBarJoveDidYouBa2a": {
+      "opts": [
+        "\"And how are we going to do that?\""
+      ]
+    },
+    "SD7SqarasPBarJoveDidYouBa2b": {
+      "en": "A pause.\n\n\"The fool with the gun wasn't mine, I'll have you know. That was...\" the pirate rubs $hisOrHer fingers together in one hand, \"artless.\"",
+      "opts": [
+        "\"So what is this? What are you selling?\""
+      ]
+    },
+    "SD7SqarasPostBarJoveDidYouBb": {
+      "en": "\"You must make time for pleasantries, captain. There's precious little pleasure in the cold of space; we must make our own where it is to be found.\""
+    },
+    "SD7SqarasPostBarJoveDidYouBc": {
+      "en": "\"Hardly,\" $heOrShe answers with a look of the mildest disgust. \"I'm hurt that you would suggest my methods were so unsophisticated.\""
+    },
+    "SD7SqarasPostBarJoveDidYouC": {
+      "en": "The hint of a smile haunts his lips.\n\n\"You certainly have.\"",
+      "opts": [
+        "\"In the bar. It was you who sent silver-eyes.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveDidYouC2b": {
+      "en": "$HeOrShe looks aside. \"He wasn't mine, by the way. The one who showed you the gun.\""
+    },
+    "SD7SqarasPostBarJoveLokeBack": {
+      "en": "He closes his eyes for a moment. \"But that's not why you're here.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasPostBarJoveOffer": {
+      "en": "He places his hands together.\n\n\"You came to Qaras looking for Jason Korin.\" $HisOrHer tone suggests a shift in the conversation.\n\n\"And it looks like you're not the only one. I have a proposal: tell me why he's important to you and I'll tell you where he is.\"\n\n$HeOrShe holds up a finger. \"No fibbing.\" A wink. \"I'll know.\""
+    },
+    "SD7SqarasPostBarJoveOfferFavor": {
+      "en": "He places his hands together.\n\n\"You came to Qaras looking for Jason Korin.\" $HisOrHer tone suggests a shift in the conversation.\n\n\"And it looks like you're not the only one. I want to help you, and I will. And I have a request: I'd like to know why he's important to you.\"\n\n$HeOrShe holds up a finger. \"I'll respect your wishes if you don't want to tell. It will leave me ever so curious, so hungry, but,\" he winks. \"I'm sure I'll discover the truth soon enough.\""
+    },
+    "SD7SqarasPostBarJoveOfferA": {
+      "opts": [
+        "\"He's a clone of Philip Andrada. He fled from... his minders.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferAno": {
+      "opts": [
+        "\"I don't wish to reveal that information.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferB": {
+      "opts": [
+        "\"I've already got a lead. You're negotiating from weakness.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferC": {
+      "opts": [
+        "\"I'll pay you 10,000 credits to just tell me.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferCa": {
+      "opts": [
+        "\"Fine. 15,000 credits for information on Jason Korin.\""
+      ],
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferCb": {
+      "opts": [
+        "\"Fine. 15,000 credits for information on Jason Korin.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferD": {
+      "opts": [
+        "\"I don't make deals with criminals.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferDb": {
+      "opts": [
+        "\"I don't deal with criminals. Nor can I trust them.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferE": {
+      "opts": [
+        "\"As a fellow corsair, haven't I earned a bit of goodwill?\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferG": {
+      "opts": [
+        "\"No thanks.\" (cut the comms)"
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferAsel": {
+      "en": "Jove is at a loss for words. Not for long, of course.\n\n\"Andrada.\" $HeOrShe looks unsettled, despite $hisOrHer affect. \"I see it now. Fascinating.\"\n\n\"For an Andrada, that death was a mercy. I don't say this out of personal hatred, mind; I'm a realist.\" He raises $hisOrHer eyebrows. \"You heard correctly: Jason is dead. Allow me to elaborate.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferBsel": {
+      "en": "\"You think that corridor-gang knew what they were asking?\" $HeOrShe leans close, a feral look growing. \"They're rubes. Muscle for bullying civilians. Meat for the slaughter.\"\n\n\"I offer you a glittering gift. Don't reject me again.\""
+    },
+    "SD7SqarasPostBarJoveOfferCsel": {
+      "en": "\"Boring. But I do have my duty to turn a profit.\" $HeOrShe sighs. \"Let's make it 15,000.\"",
+      "opts": [
+        "Transfer 15,000 credits",
+        "\"Let's split the difference. 12,500 credits.\"",
+        "\"Let's discuss alternatives.\""
+      ],
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferCselA": {
+      "en": "Jove nods with a tiny smile that seems a little more satisfied than proper based on his apparent disdain for your credits."
+    },
+    "SD7SqarasPostBarJoveOfferCselB": {
+      "en": "\"No.\" He crosses his arms."
+    },
+    "SD7SqarasPostBarJoveOfferCselC": {
+      "en": "His eyes go up as he gives a little shrug."
+    },
+    "SD7SqarasPostBarJoveOfferDsel": {
+      "en": "He tilts his head. \"How can I be a criminal if there is no law?\"\n\n\"Come now, captain. Don't hide behind abstractions.\""
+    },
+    "SD7SqarasPBarJoveCorsairFail": {
+      "en": "\"Pity I find in you a sad morsel.\" He turns his head away, as if in disgust. \"A 'fellow corsair'. Don't bore me. Above all, not that.\""
+    },
+    "SD7SqarasPBarJoveCorsairSuccessA": {
+      "en": "\"I suppose. For a,\" he raises a skeptical eyebrow, \"fellow corsair.\"\n\nA finger is held up. \"I'll allow your use of this esteemed badge of dishonor only provisionally, mind.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasPBarJoveCorsairSuccessB": {
+      "en": "\"I should say no... I mean,\" $heOrShe gives a delicate wave. \"Look at you. But.\"\n\nA sigh, then, \"What Kanta wants, Kanta gets. And you,\" $heOrShe looks at you significantly, \"get special treatment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasPostBarJoveOfferNope": {
+      "en": "Jove gives you a sad look, and lets out a breath. \"I respect your decision.\""
+    },
+    "SD7SqarasPostBarJoveAccept": {
+      "en": "He claps his hands together softly. Then speaks, either from memory or reading off a subtle implant."
+    },
+    "SD7SqarasPostBarJoveOffer1": {
+      "en": "\"Our Jason was a fractious specimen. In his time on Qaras he scuffled with low-level distributors, contacted aspiring revolutionaries, exploded - figuratively, mind - a prospective 'romantic' encounter, and had to be reminded of 'local custom' by a section enforcer.\" \n\n\"And yet, I do not detect in any of these frictive events the seed of a killing grudge. He was in the wrong place at the wrong time with the wrong gang. And that's why he caught a stray shot. An accident of circumstance, a quirk of fate.\""
+    },
+    "SD7SqarasPostBarJoveOffer1a": {
+      "en": "$HeOrShe shrugs. \"He's attrition, in the end. A statistic.\"",
+      "opts": [
+        "\"You're telling me he was the victim of a random shooting?\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOffer2": {
+      "en": "\"So it appears.\" $HeOrShe shrugs. \"The shooter was engaged in a legitimate albeit mishandled hit - sloppy work; shameful incompetence - on a target unrelated to your Jason Korin. A routine matter of emphasizing dutiful repayment of debts, the foundation of civilization itself.\"\n\n\"Are you dissatisfied with my information? I assure you, my people were thorough.\" Jove examines you through the link. \"You know something I do not, of course. I can only help you as much as you let me.\"",
+      "opts": [
+        "\"I'm satisfied. Accidents happen all the time.\"",
+        "\"I'm satisfied. And I have pressing business to deal with.\"",
+        "\"He was a clone of Philip Andrada. He was on the run.\""
+      ]
+    },
+    "SD7SqarasPostBarJoveOffer2told": {
+      "en": "\"So it appears.\" $HeOrShe shrugs. \"The shooter was engaged in a legitimate albeit mishandled hit - sloppy work; shameful incompetence - on a target unrelated to your baby Andrada. A routine matter of emphasizing dutiful repayment of debts, the foundation of civilization itself.\"\n\n\"Are you dissatisfied?\" Jove puts on a look of concern. \"I assure you, my people were thorough. I must concede, however, the feeling that such a portentous death - Andrada's heir! - ought to have meant more to the world.\"",
+      "opts": [
+        "\"Accidents happen all the time.\"",
+        "\"The death of Philip Andrada's heir can't be an accident.\"",
+        "\"Don't get too comfortable. There are more of them.\""
+      ]
+    },
+    "SD7SqarasPBarJoveOffer3a": {
+      "en": "\"One grows to accept the mercurial hand of fate.\" $HeOrShe watches you very carefully. \"You accept this very easily.\""
+    },
+    "SD7SqarasPBarJoveOffer3aTold": {
+      "en": "\"One grows to accept the mercurial hand of fate.\" $HeOrShe frowns, looking off somewhere. \"Although sometimes it is... assisted.\"\n\nHe sits up, \"I have no evidence of this, however. But this is the most interesting thing that's happened on Qaras for some time. There's... work to do.\""
+    },
+    "SD7SqarasPostBarJoveOffer3b": {
+      "en": "\"One grows to accept the mercurial hand of fate.\" $HeOrShe frowns, looking off somewhere. \"Although sometimes it is... assisted.\"\n\nHe sits up, \"I have no evidence of this, however. But this is the most interesting thing that's happened on Qaras for some time. There's... work to do.\""
+    },
+    "SD7SqarasPBarJoveEndTell": {
+      "en": "He nods slowly, eyes on you. Not quite a bow.\n\n\"I appreciate your candor, captain. Those are not cheap words from me.\"\n\nThoughts appear to race across Jove's face. \"Such a portentous death - Andrada's heir! - here on Qaras. Such a person is not made without many knowing of it. And such a person is not killed without many searching for his killer.\"\n\nHe looks back at you.\n\n\"A quick death - a merciful fate for a clone of Andrada. I speak not out of hatred, I'm simply a realist. Few will accept this, of course. Things are going to get interesting around here.\"",
+      "opts": [
+        "\"Good luck. Now I've got a pressing matter to attend to.\"",
+        "\"The death of Philip Andrada's heir can't be an accident.\"",
+        "\"Don't get comfortable. There are more clones. Or were.\""
+      ]
+    },
+    "SD7SqarasPBarJoveEndTellMore": {
+      "en": "\"More...\"\n\nHis expression freezes in a half-amused mask, a shield of detachment not quite fully raised.\n\nJove looks away, eyes moving rapidly. \"Stars and blood, but of course - Andrada would be a fool not to. What does a clone cost to the Supreme Executor? This-\"\n\nHe looks back at you, evidently deciding not to share his further thoughts on the subject.\n\n\"Your generosity is much appreciated,\" he says after a moment.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasPostBarJoveOffer4": {
+      "en": "\"Now,\" he smirks. \"I suppose you've got that hired gun's boss to track down and beat some information out of.\"\n\n\"Don't worry a bit about deploying a few marines down here,\" $heOrShe gives a little wave, a mockery of Luddic sacrament. \"I give you my blessing in light of the attack on your person. The 'authorities' will turn a blind eye.\""
+    },
+    "SD7SqarasPostBarJoveOffer4b": {
+      "en": "He smirks. \"I suppose you've got that hired gun's boss to track down and beat some information out of.\"\n\n\"Don't worry a bit about deploying a few marines down here,\" he gives a little wave, a mockery of Luddic sacrament. \"I give you my blessing in light of the attack on your person. The 'authorities' will turn a blind eye.\""
+    },
+    "SD7SqarasPBarJoveEnd": {
+      "en": "\"Burn bright, as they say.\"\n\nJove turns away. \"But not too bright,\" he adds quietly.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SqarasPostBJoveFakeCut": {
+      "en": "You stare at the blackness of the blank comms interface. Jason Korin, heir to Andrada, is dead. It was a senseless death on a violent world, if the pirate is to be believed.",
+      "opts": [
+        "Shut down the comm interface"
+      ]
+    },
+    "SD7SqarasPostBarJoveTellNo": {
+      "en": "Jove looks, if anything, both surprised and offended. His mouth hangs slightly open as you cut the comms.\n\nHe's clearly working some self-interested angle.\n\nAnd you've got a lead to follow: the goon's boss, the gang leader who was paid by an Askonian to rough you up."
+    },
+    "SD7SqarasAskVIPpermOption": {
+      "opts": [
+        "\"I was assaulted on Qaras; I wish to... investigate.\"",
+        "\"I was assaulted on Qaras; I require revenge.\""
+      ]
+    },
+    "SD7SqarasAskVIPpermA": {
+      "en": "\"Investigate?\" $HeOrShe gives you a skeptical look. \"You won a fight or you lost. What's to investigate?\""
+    },
+    "SD7SqarasAskVIPpermB": {
+      "en": "\"Revenge?\" $HeOrShe looks you over. \"You look alive enough. Can't have been that bad.\""
+    },
+    "SD7SqarasAskVIPpermQM": {
+      "en": "\"Anyway, I'm just the $post. If this was a matter of a bad batch of chem, maybe I could help you out. We produce a good, clean supply here on Qaras,\" $heOrShe says proudly. \"Got a reputation to maintain.\"\n\nSensing your lack of immediate interest in the finer points of the recreational drug industry, $heOrShe adds, \"Might try with one of the big bosses. Should have open comms IDs. Good luck with your problem, captain.\""
+    },
+    "SD7SqarasAskVIPperm2": {
+      "en": "Sensing you won't give up so easily, $heOrShe sighs, then speaks.\n\n\"So what would this entail? We have a system here on Qaras that keeps things so that we may conduct our business... freely. Why should I stick my neck out for you?\""
+    },
+    "SD7SqarasAskPermAgain": {
+      "en": "\"This again.\" $HeOrshe frowns. \"Qaras is satisfied to deal with its own problems. Why should I support your meddling?\""
+    },
+    "SD7SqarasAskPermAgainSpa": {
+      "en": "\"Again with this?\" $HeOrshe frowns. \"Qaras deals with its own problems and it's worked out so far. Why should I back outsider meddling?\""
+    }
+  }
+}

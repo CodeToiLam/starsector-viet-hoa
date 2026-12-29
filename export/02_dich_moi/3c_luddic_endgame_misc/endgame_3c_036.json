@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_036",
+    "count": 64
+  },
+  "items": {
+    "BFFIarrestOutro3": {
+      "en": "\"We must take her to Hesperus,\" he says. \"To the Knight Inquisitors and their justice.\"\n\nHe stares out at a display of starry space, subdued.\n\n\"I shall submit my evidence, then the Inquisitors will question her before a quorum of authority determined by the severity of her crime. I suspect more than one archcurate shall be required.\"",
+      "opts": [
+        "\"Are you not pleased? Won't your penance be complete?\"",
+        "Leave him to his thoughts"
+      ]
+    },
+    "BFFIarrestOutroAskPenance": {
+      "en": "He turns to you.\n\n\"Pleased? That is difficult. What we have uncovered is deeply concerning. As for my penance,\" he grimaces. \"You have not met the Excubitor Orbis of Hesperus.\"\n\nHe turns back to the stars.",
+      "opts": [
+        "Leave him to his thoughts"
+      ]
+    },
+    "BFFIarrestOutroAskPenanceBB": {
+      "en": "He turns to you.\n\n\"Pleased? That is difficult. What we have uncovered is deeply concerning. As for my penance,\" he grimaces. \"The Excubitor Orbis of Hesperus would have me punished for the sins he imagines of the Reverend Archcurate Jaspis, and others who do not fully agree with him besides, I am sure. There will be little wordly relief within his domain. But to there I must return.\"\n\nHe turns back to the stars.",
+      "opts": [
+        "Leave him to his thoughts"
+      ]
+    },
+    "BFFIarrestOutroAskPenanceB": {
+      "en": "He turns to you.\n\n\"Pleased? That is difficult. What we have uncovered is deeply concerning. As for my penance,\" he grimaces. \"You have met Excubitor Orbis Oak, yes?\"",
+      "opts": [
+        "\"Yes. I understand your concern.\"",
+        "\"Maybe he'll be in a forgiving mood after you deliver a traitor and the false relic.\""
+      ]
+    },
+    "BFFIarrestOutroAskPenUnderstand": {
+      "en": "He nods, then turns back to the stars.",
+      "opts": [
+        "Leave $global.jethroName to his thoughts"
+      ]
+    },
+    "BFFIarrestOutroAskPenForgive": {
+      "en": "\"Maybe,\" he says. He is quiet for a moment, nods, then turns back to the stars.",
+      "opts": [
+        "Leave $global.jethroName to his thoughts"
+      ]
+    },
+    "BFFIarrestCurateEndGotShot": {
+      "en": "You dream of stars, but they flit and dance in the tapestry of the night to music you can't quite hear."
+    },
+    "BFFIarrestOutroPCshot": {
+      "en": "* * *\n\nYou awake to the familiar hum of your flagship, in orbit.\n\nFor a moment, your mind drifts without context. A machine chirps helpfully somewhere.\n\nYour vision is a blur, slowly resolving like a bad comm-link signal running poorly-adjusted inference algorithms.\n\nThere's a human-shaped blob. The details come rushing back.",
+      "opts": [
+        "\"$global.jethroName?\"",
+        "\"I feel like I've been shot.\"",
+        "\"...did you catch her?\"",
+        "\"...Arroyo?\""
+      ]
+    },
+    "BFFIarrestOutroPCshotA": {
+      "en": "The shape leans forward and turns into Bornanew.\n\n\"Yes, captain,\" he says. \"And you are alive, thank Providence. And your medical team, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroPCshotB": {
+      "en": "At least, that's what you try to say. What leaves your mouth is an indeterminate mush of phonemes.\n\nThe shape leans forward and turns into Bornanew.\n\n\"You've been shot,\" he says. \"Try not to move.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroPCshotC": {
+      "en": "At least, that's what you try to say. What leaves your mouth is an indetermine mush of phonemes.\n\nThe shape leans forward and turns into Bornanew.\n\n\"Good morning, captain,\" he says. \"By local reference, anyway.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroPCshotArroyoA": {
+      "en": "The shape leans forward and turns into Bornanew.\n\n\"It's just me. Jethro,\" he says. \"Good morning captain. By ah, local reference, anyway.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroPCshotArroyoAj": {
+      "en": "The shape leans forward and turns into Bornanew.\n\n\"It's just me. Jeth... um, Jeff,\" he says. \"Good morning captain. By ah, local reference, anyway.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroPCshot2": {
+      "en": "\"Knight-Captain Larix applied first aid to you.\" Bornanew speaks softly. \"I do think he saved your life.\" \n\nHe leans back. \"And I, I managed to catch Keepfaith before she could flee. She's in the brig, now. And no longer a subcurate. The Reverend Archcurate of the Cathedral of Holy Exodus - Bywater, his name is - was quite distraught about the shooting. He revoked her curateship.\"\n\nHe pauses a moment to let everything sink in.",
+      "opts": [
+        "Attempt to speak"
+      ]
+    },
+    "BFFIarrestOutroPCshot3": {
+      "en": "\"Please, not yet,\" he says. \"Be at ease.\"\n\n\"Keepfaith should be given over to the Knight-Inquisitors, on Hesperus. She still must be investigated for her crimes and put before a quorum of appropriate authority for judgement.\" He pauses. \"Her other crimes, I mean. We have a score of witnesses for the shooting, and...\"\n\nHe trails off, knowing little need be said of that just now. Another voice speaks, from outside the room - the medical recovery bay.",
+      "opts": [
+        "Do not attempt to speak"
+      ]
+    },
+    "BFFIarrestOutroPCshot4": {
+      "en": "Bornanew nods at some instruction then, standing up, looks back to you.\n\n\"Thank you, captain. For my life, again.\"",
+      "opts": [
+        "Sleep for a while"
+      ]
+    },
+    "BFFIarrestOutroEscape": {
+      "en": "You are of little use in the search, being unfamiliar with the cathedral. The Knight-Captain whose name you almost forgot to ask - \"Larix,\" he said, \"Knight-Captain Dejan Larix\" before shouting orders to a hastily assembled squad of Knight-Novices, all obviously far younger than Bornanew.\n\nBornanew, for one, is stabilized in the infirmary, part of the sprawling church infrastructure spilling from the cathedral. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroCaught": {
+      "en": "* * *\n\nYou are nearly forgotten in the chaos. Before long, a meek apprentice directs you to the offices of the Luddic Knights where you make a statement and discuss the incident with the Knight-Captain. You only just remember to ask him his name. \n\n\"Larix,\" he says, \"Knight-Captain Dejan Larix\" before shouting orders to a hastily assembled squad of Knight-novices, all obviously far younger than Bornanew.\n\nWho, for one, is stabilized in the infirmary, part of the sprawling church infrastructure spilling from the cathedral. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroInjured": {
+      "en": "The resident physician is more practical than traditional, and sees fit to consult with your own chief medical officer. A patient transfer is arranged, and even a special dispensation (granted by the embarrassed archcurate) to land a shuttle on a field near to the Cathedral of Holy Exodus.\n\nThe implicit use of technologies which would be awkward to employ on Church grounds to save Bornanew's life is left unsaid.",
+      "opts": [
+        "Return to your $shipOrFleet in orbit"
+      ]
+    },
+    "BFFIarrestOutroInjured2": {
+      "en": "The cadre of Luddic Knights guarding the Cathedral of Holy Exodus defer to Bornanew's authority, despite his unconsciousness.\n\nKeepfaith, just Cedra now that her subcurateship has been summarily revoked by order of the archcurate, is delivered to you flagship. She is restrained, and now - away from her small kingdom - timid, though still glowering.\n\n\"I will be absolved,\" she says hoarsely. \"You shall witness my righteousness before the end.\"\n\nOne of your guards closes the brig door, its weight silent.",
+      "opts": [
+        "Check on Bornanew"
+      ]
+    },
+    "BFFIarrestOutroInjured2escape": {
+      "en": "The cadre of Luddic Knights guarding the Cathedral of Holy Exodus defer to Bornanew's authority, despite his unconsciousness.\n\nKeepfaith, just Cedra now that her subcurateship has been summarily revoked by order of the archcurate, is nowhere to be found. You can only speculate that she called upon her Pather contacts for assistance.",
+      "opts": [
+        "Check on Bornanew"
+      ]
+    },
+    "BFFIarrestOutroInjured3": {
+      "en": "It is some time before Bornanew regains consciousness.\n\nYour chief medical officer hovers nearby, giving you a stern look. You know you will not be allowed to overtrouble their patient.",
+      "opts": [
+        "\"What now?\""
+      ]
+    },
+    "BFFIarrestOutroInjured3escape": {
+      "en": "It is some time before Bornanew regains consciousness.\n\nYour chief medical officer hovers nearby, giving you a stern look. You know you will not be allowed to overtrouble their patient.",
+      "opts": [
+        "\"What now?\""
+      ]
+    },
+    "BFFIarrestOutroInjured4": {
+      "en": "Bornanew is pale, his breathing shallow. \"To Hesperus,\" he says. \"To the Knights of Ludd.\"\n\n\"Inquisitors,\" he whispers, then carefully turns his head toward a display of starry space and the orb of Tartessus. \"Justice.\" \n\nHe closes his eyes. Mouth open, still breathing.\n\nYou feel a movement in the air. Your chief medical officer hovers meaningfully, waiting for you to choose to leave, now.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "BFFIarrestOutroInjured4escape": {
+      "en": "Bornanew is pale, his breathing shallow. \"To Hesperus,\" he says. \"To the Knights of Ludd.\"\n\n\"Excubitor Orbis,\" he whispers, then carefully turns his head toward a display of starry space and the orb of Tartessus. \"Penance.\" \n\nHe closes his eyes. Mouth open, still breathing.\n\nYou feel a movement in the air. Your chief medical officer hovers meaningfully, waiting for you to choose to leave, now.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "BFFIarrestOutroDead": {
+      "en": "Later, back on your flagship in orbit, you find instructions on Bornanew's cheap datapad.\n\n\"If you hear these words, then I am returned to the arms of Providence,\" it begins.\n\nYou are to take his mortal remains to Hesperus, to the Knights of Ludd, so that it may rest with the fellow-walkers he knew for only a short time.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroDead2caught": {
+      "en": "* * *\n\nYou are nearly forgotten in the chaos. Before long, a meek apprentice directs you to the offices of the Luddic Knights where you make a statement and discuss the incident with the Knight-Captain. You only just remember to ask him his name. \n\n\"Larix,\" he says, \"Knight-Captain Dejan Larix\" before shouting orders to a hastily assembled squad of Knight-novices, all obviously far younger than Bornanew is.\n\nThan Bornanew was.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroDead2": {
+      "en": "The Knight-Captain helped organize a search for Keepfaith.\n\nYou had almost forgotten to ask his name - \"Larix,\" he said, drained of emotion. \"Dejan Larix.\"\n\n\"For the small moment I knew him, I knew he was a good man. A good Knight. Damned but that it had to be my hand...\" he trailed off then, hiding his eyes.\n\nYou left him to return to your shuttle.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIarrestOutroDead3": {
+      "en": "The Pather plot is foiled, perhaps, for now.\n\nCedra Keepfaith, a murderer before a score of witnesses, was stripped of her rank before the set of the sun by Archcurate Bywater of the Cathedral of Holy Exodus.\n\nThe Knight-Inquisitors will pursue their brand of justice against her, you are assured.\n\nBornanew's quest is over.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "BFFIdeliverOakOption": {
+      "opts": [
+        "\"I have Subcurate Cedra Keepfaith aboard my $shipOrFleet.\""
+      ]
+    },
+    "BFFIoakDestroyedEarly": {
+      "opts": [
+        "\"I have returned with Novice Bornanew to complete his penance.\""
+      ]
+    },
+    "BFFIoakKeepfaithEscape": {
+      "opts": [
+        "\"I have returned with Novice Bornanew to complete his penance.\""
+      ]
+    },
+    "BFFIoakBornanewDead": {
+      "opts": [
+        "\"Novice Bornanew is dead. I have his body. And his murderer.\""
+      ]
+    },
+    "BFFIoakBornanewDeadEscaped": {
+      "opts": [
+        "\"Novice Bornanew is dead. I have returned with his body.\""
+      ]
+    },
+    "BFFIoakBornanewDeadEscapedB": {
+      "opts": [
+        "\"Novice Bornanew is dead. I have returned with his body.\""
+      ]
+    },
+    "BFFIdeliverOakResp": {
+      "en": "The expression of the Excubitor Orbis does not change. Nonetheless, a coldness seems to have come over him, as if transformed into a statue.\n\nThe moment draws out and you think he might not respond, then he speaks. \"She is expected.\"\n\nHe remains stone-faced.",
+      "opts": [
+        "Deliver Cedra Keepfaith into custody of the Knights of Ludd."
+      ]
+    },
+    "BFFIdeliverOakRespNoKF": {
+      "en": "The expression of the Excubitor Orbis does not change. Nonetheless, a coldness seems to have come over him, as if transformed into a statue.\n\nThe moment draws out and you think he might not respond, then he speaks. \"He is expected.\"\n\nHe remains stone-faced.",
+      "opts": [
+        "Take Bornanew down to the Knights of Ludd."
+      ]
+    },
+    "BFFIdeliverOakRespJustJethro": {
+      "en": "The expression of the Excubitor Orbis does not change. Nonetheless, a coldness seems to have come over him, as if transformed into a statue.\n\nThe moment draws out and you think he might not respond, then he speaks. \"He is expected.\"\n\nHe remains stone-faced.",
+      "opts": [
+        "Take Bornanew down to the Knights of Ludd."
+      ]
+    },
+    "BFFIdeliverOakRespBornDead": {
+      "en": "The expression of the Excubitor Orbis does not change. Nonetheless, a coldness seems to have come over him, as if transformed into a statue.\n\nThe moment draws out and you think he might not respond, then he speaks. \"Bring him.\"\n\nHe remains stone-faced.",
+      "opts": [
+        "Deliver Bornanew's body into custody of the Knights of Ludd."
+      ]
+    },
+    "BFFIdeliverOakRespBornDeadB": {
+      "en": "The expression of the Excubitor Orbis does not change. Nonetheless, a coldness seems to have come over him, as if transformed into a statue.\n\nThe moment draws out and you think he might not respond, then he speaks. \"Bring them both.\"\n\nHe remains stone-faced.",
+      "opts": [
+        "Deliver Bornanew and Keepfaith into custody of the Knights of Ludd."
+      ]
+    },
+    "BFFIdeliverOakResp2": {
+      "en": "The Excubitor Orbis seems uninclined to make further conversation, so you close the link and order your comms officer to handle the details while a shuttle is prepared.",
+      "opts": [
+        "Board a shuttle"
+      ]
+    },
+    "BFFIdeliverOptionKeepfaith": {
+      "opts": [
+        "Deliver Cedra Keepfaith into custody of the Knights of Ludd"
+      ]
+    },
+    "BFFIdeliverOptionReturnEarly": {
+      "opts": [
+        "Shuttle down to deliver Bornanew to the Knights of Ludd"
+      ]
+    },
+    "BFFIdeliverOptionBornAliveEscaped": {
+      "opts": [
+        "Shuttle down to deliver Bornanew back to the Knights of Ludd"
+      ]
+    },
+    "BFFIdeliverOptionBornDeadEscaped": {
+      "opts": [
+        "Shuttle down to deliver Bornanew's body to the Knights of Ludd"
+      ]
+    },
+    "BFFIdeliverOptionBornDeadCaptured": {
+      "opts": [
+        "Shuttle down to deliver Bornanew's body and the prisoner to the Knights"
+      ]
+    },
+    "BFFIdeliverOptionBornDeadNoPris": {
+      "opts": [
+        "Shuttle down to deliver Bornanew's body to the Knights of Ludd"
+      ]
+    },
+    "BFFIdeliverToOakStart": {
+      "en": "Your officers make arrangements with the local authorities, requesting permission and receiving a flight path to shuttle down to one of the Knights' facilities on the surface of Hesperus.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIdeliverToOakJustBorn": {
+      "en": "Bornanew joins you on the shuttle, his expression closed."
+    },
+    "BFFIdeliverToOakBornAndKeep": {
+      "en": "Bornanew joins you on the shuttle. A muted and restrained Cedra Keepfaith is brought, as well."
+    },
+    "BFFIdeliverToOakJustBody": {
+      "en": "The simple spacer's coffin holding Bornanew's body is loaded onto the shuttle. One of the spacers briefly puts their hands together, head bowed, after setting it down. A small sign of Luddic devotion."
+    },
+    "BFFIdeliverToOakBodyAndKeep": {
+      "en": "A muted Cedra Keepfaith is led aboard by your guards. She does not look at the simple spacer coffin which holds Bornanew's body."
+    },
+    "BFFIdeliverToOakBodyOnly": {
+      "en": "The simple spacer's coffin holding Bornanew's body is loaded onto the shuttle. One of the spacers briefly puts their hands together, head bowed, after setting it down. A small sign of Luddic devotion."
+    },
+    "BFFIdeliverToOak2": {
+      "en": "Your shuttle approaches an almost floral arrangement of pads set in the midst of a former mine pit.\n\nHeavy doors open from the rockface inviting your landing party into the dimly lit hangar beyond.\n\nA score of armored Knights march forth - like small, segmented dolls compared with the scale of the door, but as you approach you note their height. They must be the tallest farm-fed children of Gilead and Tartessus, all aclad in polished white armor, half-capes slack in the near-vacuum.\n\nThey turn precisely aside, weapons held vertical. ",
+      "opts": [
+        "Enter the hangar"
+      ]
+    },
+    "BFFIdeliverToOak3": {
+      "en": "You enter, the guards reverse their process, and the hangar is pressurized. \n\nA far door cracks open, casting a long wedge of light. Spots snap on, converted shuttles and fightercraft loom in all corners.\n\nThe Excubitor Orbis enters. \n\nGideon Oak is a brick of a man, squat but powerful. Perhaps the product of a forgotten high-G world. He is accompanied by a weedy clerk."
+    },
+    "BFFIdeliverToOak3bornLives": {
+      "opts": [
+        "Simply nod",
+        "\"Excubitor Orbis.\""
+      ]
+    },
+    "BFFIdeliverToOak3bornDead": {
+      "opts": [
+        "Simply nod",
+        "\"Excubitor Orbis.\""
+      ]
+    },
+    "BFFIdeliverToOakBodyCheckA": {
+      "en": "\"Captain $playerName,\" the Excubitor Orbis nods, his voice gravelly.\n\nHis dark eyes take in the spacer's coffin carried by your entourage. You turn to give them a nod, and they set the coffin on the floor of the hangar.  \n\n\"Novice Bornanew,\" he says.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIdeliverToOakBodyCheckB": {
+      "en": "\"Captain $playerName,\" the Excubitor Orbis nods, his voice gravelly.\n\nHis dark eyes take in the spacer's coffin carried by your entourage. You turn to give them a nod, and they set the coffin on the floor of the hangar.  \n\n\"Novice Bornanew,\" he says.\n\nHe seems to be ignoring Keepfaith entirely. For now.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIdeliverToOakBodyCheckC": {
+      "en": "\"Captain $playerName,\" the Excubitor Orbis nods, his voice gravelly.\n\nHis dark eyes take in Knight-Novice Bornanew beside you. He wears a light vac suit and bears his small satchel of possessions in one hand and the sample case with the false relic glove in the other. He insisted that he needed no help with it.\n\n\"Novice Bornanew,\" Oak says.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIdeliverToOakBodyCheckD": {
+      "en": "\"Captain $playerName,\" the Excubitor Orbis nods, his voice gravelly.\n\nHis dark eyes take in the spacer's coffin carried by your entourage. You turn to give them a nod, and they set the coffin on the floor of the hangar.  \n\n\"Novice Bornanew,\" he says.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIdeliverToOakBody1": {
+      "en": "Gideon Oak shifts his stony gaze to you.\n\n\"Tell me how,\" he says.",
+      "opts": [
+        "\"He died bravely. Confronting the traitor in the cathedral.\"",
+        "\"One of your Knight-Captains lost control of his weapon.\"",
+        "\"If we'd done it my way, he'd still be alive.\""
+      ]
+    },
+    "BFFIdeliverToOakBody1howAkeep": {
+      "en": "Keepfaith inhales as if she might speak, some righteous outburst, but falters. Her eyes fall back toward the ground.\n\nThe Excubitor Orbis takes in your comment, his face impassive as the stone this hangar was blasted from. His clerk's eyes are downcast."
+    },
+    "BFFIdeliverToOakBody1howBkeep": {
+      "en": "Is that a twitch of impatience on the impassive face of the Excubitor Orbis? But truly, the read is in his clerk; she almost cringes at the insufficiency of your answer.\n\nOak lets out a slow breath.\n\n\"So be it,\" he says, looking away as if you're no longer worth his time."
+    }
+  }
+}

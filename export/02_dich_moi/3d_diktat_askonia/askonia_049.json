@@ -1,0 +1,399 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_049",
+    "count": 86
+  },
+  "items": {
+    "IscareNotHereB": {
+      "en": "The comms connect and show the charming smile of Arnaud Iscare. A message begins, though the image does not move.\n\n\"I'm sorry, friend, but duty calls. I'm currently travelling the Persean Sector looking for the best and brightest for the Galatia Academy and will return in-\" His voice takes on the buzz of an algorithmically generated insert, \"four days.\" \n\n\"If you'd like to leave a message...\"",
+      "opts": [
+        "Cut the link"
+      ],
+      "highlights": [
+        "four"
+      ]
+    },
+    "IscareNotHereC": {
+      "en": "The comms connect and show the charming smile of Arnaud Iscare. A message begins, though the image does not move.\n\n\"I'm sorry, friend, but duty calls. I'm currently travelling the Persean Sector looking for the best and brightest for the Galatia Academy and will return in-\" His voice takes on the buzz of an algorithmically generated insert, \"one week.\" \n\n\"If you'd like to leave a message...\"",
+      "opts": [
+        "Cut the link"
+      ],
+      "highlights": [
+        "one week"
+      ]
+    },
+    "DEVIscareFulfillAllACAoffers": {
+      "opts": [
+        "DEV fulfill all ACA offers"
+      ]
+    },
+    "DEVIscareFulfillAllACAoffers2": {
+      "en": "DONE"
+    },
+    "IscareOfferSupport": {
+      "opts": [
+        "\"I'd like to help out the Charterists.\""
+      ]
+    },
+    "IscareOfferSupportDone": {
+      "opts": [
+        "\"I'd like to help out the Charterists.\""
+      ]
+    },
+    "IscareOfferSupportAgain": {
+      "opts": [
+        "\"I'd like to contribute more to your cause.\""
+      ]
+    },
+    "IscareOfferSupportAgainDone": {
+      "opts": [
+        "\"I'd like to contribute more to your cause.\""
+      ]
+    },
+    "IscareACAofferHelp": {
+      "en": "\"I'd like nothing more,\" he says."
+    },
+    "IscareACAacknowledgeFuel": {
+      "en": "\"The fuel you provided is already supporting increased covert fleet operations. Smuggling and... well, it wouldn't be covert if I told you, would it?\" He laughs at himself."
+    },
+    "IscareACAacknowledgeCredits": {
+      "en": "\"The credits you've given have already been put to work - I've seen to it personally.\""
+    },
+    "IscareACAacknowledgeSupplies": {
+      "en": "\"Your contribution of supplies has already been distributed to our gathering of marines and warships among several independent polities. Thanks to you, they'll be well-equipped for the uprising.\""
+    },
+    "IscareACAneeds": {
+      "en": "\"It's quite a list,\" he picks up his TriPad, but does not consult it. Perhaps just holding it helps him remember.\n\n\"We need fuel for covert fleet operations. And credits would do much to support our recruitment, fundraising, and expenses. Supplies, of course. We could train our fighters and operatives while building stockpiles of equipment for the uprising.\"\n\n\"The Charterists can operate openly in most of the Persean Sector so there will be no problems storing and shipping any contributions you choose to make.\"",
+      "highlights": [
+        "fuel",
+        "credits",
+        "Supplies"
+      ]
+    },
+    "IscareACAofferCredits": {
+      "opts": [
+        "Give 100,000 credits"
+      ]
+    },
+    "IscareACAofferSupplies": {
+      "opts": [
+        "Give 250 units of supplies"
+      ]
+    },
+    "IscareACAofferFuel": {
+      "opts": [
+        "Give 300 units of fuel"
+      ]
+    },
+    "IscareACAofferBack": {
+      "opts": [
+        "\"Maybe another time.\""
+      ]
+    },
+    "IscareACAofferBackBar": {
+      "opts": [
+        "\"Maybe not just now.\""
+      ]
+    },
+    "IscareACAofferBackBar2": {
+      "en": "\"Of course,\" he says. \"Caution is the word.\""
+    },
+    "IscareACAofferHelpCredits": {
+      "en": "\"Fantastic,\" he says, eyes wide at his TriPad. \"You have my thanks, now and forever, captain.\"\n\n\"I'll turn each credit you give me into three - that's the multiplicative power of recruitment and fundraising! And then to say nothing of bribing the right officials...\"\n\nHe smiles, then winks. \n\n\"But I should actually say nothing about that. Let me simply thank you once more.\""
+    },
+    "IscareACAOfferHelpSupplies": {
+      "en": "\"These supplies are a welcome gift,\" he says.\n\n\"We're training fighters on Nortia and in several friendly independent polities in nearby systems - both ground combatants and the core of what will become the Navy of the Reformed Chartery of Askonia.\"\n\n\"Soon, my friend, they will fight for our freedom.\""
+    },
+    "IscareACAOfferHelpFuel2": {
+      "en": "\"Excellent! With fuel reserves we can run additional covert fleet ops - and I can add a few additional stops to my rounds of the Core worlds drumming up support and recruits!\"\n\n\"And once the uprising begins, we'll bring troops and combat ships in from where we've gathered them among a few friendly independent polities.\" He grins. \"We seem to have friends everywhere.\""
+    },
+    "IscareACAOfferHelpFuel2b": {
+      "en": "\"Excellent! With these fuel reserves we can run additional covert fleet ops - and I can add a few additional stops to my rounds of the Core worlds drumming up support and recruits.\"\n\n\"We're bringing troops and combat ships in from a few friendly independent polities.\" He grins. \"We seem to have friends everywhere.\""
+    },
+    "IscareACAOfferDoneB": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IscareACAOfferDone2": {
+      "en": "\"I cannot thank you enough,\" he says graciously.\n\n\"On the day that we liberate Sindria, Volturn, and the rest of the Askonia system the Charterists will not forget-\"\n\nHe pauses, unable to speak for a moment. He rubs his eyes, then clears his throat.\n\n\"I apologize. We will never forget what you've done for us, captain.\""
+    },
+    "IscareACAOfferDone2bar": {
+      "en": "\"I cannot thank you enough,\" he says graciously.\n\n\"On the day that we liberate Sindria, Volturn, and the rest of the Askonia system the Charterists will not forget-\" He pauses, unable to speak for a moment, then clears his throat.\n\n\"I apologize. We will never forget what you've done for us, captain.\"\n\n\"Now I... I have a lot of work to do. Look me up on Nortia if you pass through. I'm around... sometimes.\" An apologetic look. \"Duty keeps me afar too often.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "IscareACAOfferDone3bar": {
+      "en": "He gives you a friendly pat on the shoulder, then leaves with uncharacteristic determination - a few officers scattered around the bar wave to him, but he walks by, TriPad clutched tightly."
+    },
+    "SDRorcusAskoniaOpt": {
+      "opts": [
+        "\"Let's talk about Askonia.\""
+      ]
+    },
+    "SDRorcusAskoniaOptSel": {
+      "en": "\"What about it?\" He crosses his arms.\n\n\"Should be simple. I want to see uprisings across the system and anything those Andrada-clones think they're building going down in flames.\""
+    },
+    "SDRorcusAskoniaOptsA": {
+      "opts": [
+        "\"Do you want me to attack the heirs' fleets directly?\""
+      ]
+    },
+    "SDRorcusAskoniaOptsBack": {
+      "opts": [
+        "\"Let's talk about something else.\" (back)"
+      ]
+    },
+    "SDRorcusAskoniaOptsAsel": {
+      "en": "\"If you can,\" he says.\n\n\"Raid their outposts and infrastructure. Put the spaceports and industries out of commission. If you can pick off patrols, merchant fleets - anything - that's what I want to see.\"\n\nRao smirks.\n\n\"I'm not allowed to order Hegemony-flagged fleets to directly do what has to be done, so it's up to you.\""
+    },
+    "SDRorcusNothingToACA": {
+      "en": "He pauses a moment.\n\n\"I'm not hearing anything from Nortia,\" he says, voice containing a note of disapproval. \"I expected the ACA would be receiving fuel and supplies from a mysterious spacer who developed a sudden enthusiasm for the cause of a Free Askonia.\"\n\n\"So.\" Rao looks you over. \"Get on it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRorcusAcknowledgeACA": {
+      "en": "\"Got a report.\" His eyes flick down to his datapad, then back up. \"Our friends on Nortia, the ACA, have received everything they asked for.\"\n\n\"Good work.\" Rao doesn't smile.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRorcusAcknowledgeARC": {
+      "en": "\"An informant on Umbra had an interesting story, by the way,\" Rao says. \"Some spacer came through making big donations to the Gens girl, Imoinu, for her 'revolution'.\"\n\n\"Good.\" Rao nods at you. \"But that's the end of it, captain. We don't want some band of pirates with big ideas ruining the post-crisis settlement.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRorcusAcknowledgeARCtooMuch": {
+      "en": "\"I received a report from an informant on Umbra,\" Rao says coldly. \"Sounds like some spacer captain with space-dust for brains got excited for the revolution run by that Kazeronian princess and armed a bunch of ANTIs to the teeth.\"\n\n\"That was stupid,\" Rao says with a sighs, rubbing his eyes. \"But it's done. Remember that I'm the one who is going to have to explain this to the Strategic Council if it burns us.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRorcusAcknowledgeVSDC": {
+      "en": "\"I'm hearing things from Volturn, captain,\" Rao says. \"Luddics are acting up. Say a spacer made a 'charitable donation' that's helped them out of a rough spot.\"\n\n\"That's enough for the VSDC, I think,\" he says with a nod, not smiling. \"We just want them causing trouble - not taking over.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRorcusAcknowledgeVSDCtooMuch": {
+      "en": "\"I'm hearing things from Volturn, captain,\" Rao says, an edge to his voice. \"It's a miracle, apparently. Some spacer decided to personally arm the entire Volturnian Self Defense Covenant with enough materiel for a proper, blessed-bedamned uprising.\"\n\n\"That,\" he says coldly, \"was a mistake. And against my explicit ord-\" He pauses, conceding the slip. \"Against my instructions.\"\n\n\"I'm not happy, captain. But there's no undoing it now. We'll see if it bites us.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRraoRewardRebelSupplyDone": {
+      "en": "\"Moving along,\" Rao says gruffly."
+    },
+    "SDRraoDiscussHyderOfferOptA": {
+      "opts": [
+        "\"Heard anything from Hyder about the offer?\""
+      ]
+    },
+    "SDRraoDiscussHyderOfferA1": {
+      "en": "\"Nothing yet from my agents on Nortia, no.\"\n\nHis look is distant."
+    },
+    "SDRraoDiscussHyderOfferOptB": {
+      "opts": [
+        "\"Have you heard back from Daud about the Hyder offer?\""
+      ]
+    },
+    "SDRraoDiscussHyderOfferB1": {
+      "en": "\"No, not yet.\"\n\nHe lets out a deep breath."
+    },
+    "SDRraoDiscussHyderOfferB1b": {
+      "en": "\"No, not yet.\"\n\nHe lets out a deep breath.",
+      "opts": [
+        "\"Well. Hyder switched sides. To Achilles.\""
+      ]
+    },
+    "SDRraoDiscussHyderOfferB2": {
+      "en": "Rao looks at you for a long moment.\n\n\"Yes. I've had reports. Guess that means her answer was 'no'.\" He relaxes, not pleased, but not willing to take this as a defeat.\n\n\"So was Daud's, for what it's worth. He put it in official words, but what he didn't say was that he can't look soft on traitors. Not in the current political environment.\"\n\nOrcus snorts. \"Best not to get into all that.\""
+    },
+    "SDRraoHyderArrestedA": {
+      "en": "\"Not from Hyder,\" he says flatly. \"She was arrested by Macario's goons.\""
+    },
+    "SDRraoHyderArrestedB": {
+      "en": "\"No,\" he says flatly. \"And it doesn't matter anymore. Hyder was arrested by Macario's goons.\""
+    },
+    "SDRraoHyderArrested2": {
+      "en": "\"That means she's done. Gone. Out of the picture.\" He takes a deep breath. \"Don't know what the Spider is going to have done to her, but it's not the justice she deserved.\"",
+      "opts": [
+        "\"What did she deserve?\"",
+        "\"She deserved a second chance.\""
+      ]
+    },
+    "SDRraoHyderArrested3a": {
+      "en": "\"Execution,\" he says. \"Clean and earned.\""
+    },
+    "SDRraoHyderArrested3b": {
+      "en": "\"A soft and easy sentiment for one who wasn't involved.\" He gives you a hard look. \"Who wasn't betrayed. Whose comrades weren't murdered by cold-blooded treachery.\"\n\n\"I'll let those fool's words pass,\" Rao says. \"Because you weren't there.\""
+    },
+    "SDRraoHyderArrested4": {
+      "en": "He looks away.\n\n\"The matter is concluded. Doesn't matter what either of us wants now.\""
+    },
+    "SDRfortunaMessageEarly": {
+      "en": "As your $shipOrFleet trades pings with local traffic control, your comms officer calls for your attention. \"$PlayerSirOrMadam, there's a message for you. It was cached in the local comm network until our transponder code was registered to orbital traffic control.\"",
+      "opts": [
+        "\"Patch it through to my TriPad.\""
+      ]
+    },
+    "SDRfortunaMessageEarlyMerc": {
+      "en": "As your $shipOrFleet trades pings with local traffic control, your comms officer calls for your attention. \"$PlayerSirOrMadam, there's a message for you. It was cached in the local comm network until our transponder code was registered to orbital traffic control.\"",
+      "opts": [
+        "\"Patch it through to my TriPad.\""
+      ]
+    },
+    "SDRfortunaMessageEarly2": {
+      "en": "Fortuna Kato appears. A good holo; it appears that she's willing to pay the premium transmission and caching fees.\n\n\"We must speak on the future of Askonia per our... point of agreement,\" she says. \"Come to Kazeron.\"\n\nShe lets the holo run for a moment, regal and perfectly relaxed as she runs up the bill. Then her eyes shift to focus off-feed. That's the signal, and the recording cuts out. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaMessageEarly2merc": {
+      "en": "Fortuna Kato appears. A good holo; it appears that she's willing to pay the premium transmission and caching fees.\n\n\"We must speak,\" she says. \"Come to Kazeron. Richly rewarded opportunity awaits you.\"\n\nShe lets the holo run for a moment, regal and perfectly relaxed as she runs up the bill. Then her eyes shift to focus off-feed. That's the signal, and the recording cuts out. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaMessageEarly3": {
+      "en": "There is no attached data. You close the playback."
+    },
+    "SDRfortunaMessage": {
+      "en": "As your $shipOrFleet trades pings with local traffic control, your comms officer calls for your attention. \"$PlayerSirOrMadam, there's a message for you. It was stored in the comm network until our transponder code was registered to the local authorities.\"",
+      "opts": [
+        "\"Patch it through to my TriPad.\""
+      ]
+    },
+    "SDRfortunaMessage2": {
+      "en": "Fortuna Kato appears. A good holo; it appears that she's willing to pay the premium transmission and caching fees.\n\n\"We must speak on matters of great import,\" she says. \"Come to Kazeron.\"\n\nShe lets the holo run for a moment, regal and perfectly relaxed as she runs up the bill. Then her eyes shift to focus off-feed. That's the signal, and the recording cuts out. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaMessage3": {
+      "en": "There is no attached data. You close the playback."
+    },
+    "SDRfortunaAskTalkHorus": {
+      "en": "\"A matter comes to mind,\" she says suddenly."
+    },
+    "SDRfortunaHorusAgreementOpt": {
+      "opts": [
+        "\"Horus Yaribay has agreed to back you against Reynard.\""
+      ]
+    },
+    "SDRfortunaAskTalkHorus2": {
+      "en": "\"Horus Yaribay,\" she says, watching you. \"It is known that you've worked closely with him on matters essential to his interests. There is trust.\"\n\nA pause.\n\n\"I would like you to ask him to back Gens Kato in the All-League Council.\"\n\n\"The obstruction of Prime Demarchon can be overridden with a majority vote, and if Horus delivered me, us, that majority... we would not have to resort to bureaucratic trickery and outright smuggling to support Achilles' fleets.\"",
+      "opts": [
+        "\"I will ask Horus to back you, on your behalf.\"",
+        "\"I could ask Horus. The trust I've earned from him is not cheap, however...\"",
+        "\"I apologize, but I cannot instrumentalize the trust Horus has placed in me.\"",
+        "\"I apologize, but I cannot instrumentalize the trust Horus has placed in me.\" (lie)"
+      ]
+    },
+    "SDRfortunaAskTalkHorus3a": {
+      "en": "\"You have my thanks, $titlePL,\" she says graciously."
+    },
+    "SDRfortunaAskTalkHorus3bMerc": {
+      "en": "A cynical smile appears for a moment.\n\n\"Of course. That is our arrangement.\"\n\nFortuna taps her TriPad.\n\n\"Speak to Horus.\""
+    },
+    "SDRfortunaAskTalkHorus3b": {
+      "en": "She sniffs, suppressing an expression.\n\n\"A rather directly mercenary request, but I ought to have anticipated it.\"\n\nFortuna taps her TriPad.\n\n\"Speak to Horus.\""
+    },
+    "SDRfortunaAskTalkHorus3c": {
+      "en": "She sniffs, suppressing an expression.\n\n\"Of course, $titlePL. I could not demand you infringe upon personal trust. It is sacred, and I accept your answer with the utmost respect.\""
+    },
+    "SDRfortunaAskTalkHorus3cLie": {
+      "en": "She sniffs, suppressing an expression.\n\n\"Of course, $titlePL. I could not demand you infringe upon personal trust. It is sacred, and I accept your answer with the utmost respect.\""
+    },
+    "SDRfortunaHorusAgreement": {
+      "en": "Fortuna cannot quite contain her delight.\n\n\"Thank you, $titlePL,\" she says breathlessly."
+    },
+    "SDRfortunaHorusAgreeRewardCheck": {
+      "en": "She taps something on her TriPad, then nods graciously."
+    },
+    "SDRfortunaTalkAskoniaOpt": {
+      "opts": [
+        "\"We need to discuss the situation in Askonia...\""
+      ]
+    },
+    "SDRfortunaTalkAskoniaDefault": {
+      "en": "\"Yes, much is afoot.\" She nods slowly."
+    },
+    "SDRfortunaTalkAskoniaB": {
+      "en": "\"Yes, much is afoot,\" she says with a nod.\n\n\"The Prime Demarchon is using his position to sabotage my efforts through official sanctions. It is most vexing. Would that Horus Yaribay had the spine to stand against Reynard Hannan.\""
+    },
+    "SDRfortunaTalkAskoniaC": {
+      "en": "\"Yes, much is afoot,\" she says with a nod.\n\n\"Gens Yaribay's backing is proving essential to thwarting the Prime Demarchon's sabotage of our support for Achilles. You have my thanks for securing his cooperation.\""
+    },
+    "SDRfortunaTalkImoinu": {
+      "en": "Her eyes go distant. \"Someone has supplied Imoinu and her rebels. When I discover who... Rao probably. He always was a scoundrel.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaTalkTT": {
+      "en": "\"Achilles' fleets could use diversified logistical support. It could prove efficacious to bribe a certain Tri-Tachyon executive,\" she says coyly.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaAskoniaTakeVolturnA": {
+      "en": "\"Achilles' fleets are moving on Volturn. We expect to take the planet rapidly, and from there, gather strength for a final confrontation with Hector's forces.\"\n\n\"He shall require your own fleet when that moment arrives.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaAskoniaTakeVolturnB": {
+      "en": "\"Achilles' fleets are in orbit of Volturn. That shall be his base to prepare for the final confrontation with Hector's forces.\"\n\n\"He shall require your own fleet when that moment arrives.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDRfortunaTalkAskoniaHubStart": {
+      "en": "\"What is your concern?\""
+    },
+    "SDRfortunaTalkAskoniaHubStartB": {
+      "en": "\"I would suggest engaging Hector's forces directly, if given an opportunity with good odds,\" she says. \"Otherwise you might attack patrols, raid merchant convoys... this will sap the strength of his dying 'Diktat'.\"\n\n\"But then, of course,\" Fortuna smiles coldly, \"you know full well how to conduct space warfare, captain. That's why I met with you on Yesod.\""
+    },
+    "SDRfortunaAskoniaInesisHelpAopt": {
+      "opts": [
+        "\"I've secured support from a Tri-Tachyon agent, Faro Inesis.\" (explain)"
+      ]
+    },
+    "SDRfortunaAskoniaInesisHelpBopt": {
+      "opts": [
+        "\"I've secured a Tri-Tachyon agent, Faro Inesis, to help counter Macario.\" (explain)"
+      ]
+    },
+    "SDRfortunaAskoniaArroyoHelpOpt": {
+      "opts": [
+        "\"I've secured support from a Tri-Tachyon executive, Rayan Arroyo.\" (explain)"
+      ]
+    },
+    "SDRfortunaAskoniaAskImoinu": {
+      "opts": [
+        "\"I've heard Imoinu Kato is part of a rebel group on Umbra...\""
+      ]
+    },
+    "SDRfortunaAskoniaAskVSDC": {
+      "opts": [
+        "\"Making concessions to the Luddics on Volturn might help Achilles' cause.\""
+      ]
+    },
+    "SDRfortunaAskoniaMore": {
+      "opts": [
+        "\"I could use more fuel and supplies.\""
+      ]
+    },
+    "SDRfortunaAskoniaBackOpt": {
+      "opts": [
+        "\"Let's talk about something else.\" (back)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_023",
+    "count": 50
+  },
+  "items": {
+    "PKSentinelGiveDatapads2": {
+      "en": "You and a handful of senior officers take in their quiet discussion and reactions to the current state of affairs; their linguistic drift is no worse than any cryo-case you've met before.\n\n\"We thank you for this intel, captain,\" Skiron says, handing a datapad back to you. \"Much has changed, but it brings me great satisfaction to know that Command awaits us.\"\n\n(\"Command is Salvation,\" they say together, behind her.)"
+    },
+    "PKSentinelAskWhereFromNotTrust": {
+      "en": "Commander Skiron considers her answer before speaking.\n\n\"We are descended from the crews of a Hegemony flotilla active during the Great AI War. None of the original crew survive for it has been over a hundred cycles since planetfall. We have maintained continuity of command,\" she touches the crest attached to her 'uniform', \"As per Hegemony cut-off protocols. The Protocols are survival.\"\n\n(\"The Protocols are Life,\" they intone behind Skiron.)",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelAskWhereFromNotTrust2": {
+      "en": "Moving delicately away from the subject of Protocols, you inquire about the details of the lost crews' survival.\n\nSkiron speaks in general terms about building infrastructure to survive the elements, the hardships they faced - long winters, shortfalls of food, and maintaining discipline. Though she expands on few of the details citing \"tactical concerns\", it is clear this is the sort of story which is the grist of countless genre holodramas.\n\nYou definitely get the feeling that Skiron is holding something back."
+    },
+    "PKSentinelAskWhereFromTrust": {
+      "en": "Thankful for your own openness, Commander Skiron seems pleased to share the story of her settlement.\n\n\"We are descended from the crews of a Hegemony flotilla active during the Great AI War. The ah, the First AI War, as you call it,\" Skiron explains. \"None of the original crew survive, for it has been over 100 cycles since planetfall. We have maintained continuity of command,\" she touches the crest attached to her 'uniform', \"As per Hegemony cut-off protocols. The Protocols are survival.\"\n\n(\"The Protocols are Life,\" they say together behind her.)",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelAskWhereFromTrust2": {
+      "en": "Moving delicately away from the subject of Protocols, you inquire about the details of the lost crews' survival.\n\nSkiron tells of building infrastructure to survive the elements, of assembling a crude industrial and bioproductive base using survival manuals, scrapped materials, and the simple nanoforges they could adapt from the remains of their fleet. Their story is one of remarkable endurance and adaptability, the grist of countless genre holodramas.\n\nYou get the feeling, however, that Skiron is holding something back."
+    },
+    "PKSentinelAskProtocols": {
+      "en": "\"Yes, of course,\" she nods. \"They are the regulations which we adhere to. They ensure continuity of the mission. We have followed the Protocols for many-\" she looks back at her retinue, who have started mumbling something prayer-like, and gives a brief wave of admonition. They go quiet, and Skiron turns back to you.\n\n\"-For over one hundred cycles. We have followed the manuals and re-taught the training of our ancestors. We follow the orders left for us to carry out. Until we receive orders otherwise, this is as it must be.\"\n\n(Behind her, you hear a chorus of reverent \"Ayes\" in affirmation.)"
+    },
+    "PKSentinelAskAboutStarships": {
+      "en": "Skiron's face goes into a blank just-following-orders expression you know very well.\n\n\"Protocol forbids me from discussing strategic matters in a time of war. I would need authorization. We must re-establish contact with Command.\"\n\n(\"Command is Salvation,\" they say together, behind her.)"
+    },
+    "PKSentinelAskAboutStarshipsTrust": {
+      "en": "Skiron's face goes into a blank just-following-orders expression you know very well.\n\n\"Protocol forbids me from discussing strategic matters in a time of war. I would need authorization from Command.\"\n\n(\"Command is salvation,\" they say together, behind her.)\n\n\"But,\" she pauses, looking troubled. \"I will say this much: we faced great danger. You should be watchful.\" "
+    },
+    "PKSentinelAskAboutStarshipsHeg": {
+      "en": "Skiron's face automatically moves toward a blank expression of denial, but relaxes as she catches herself. \n\n\"The Protocols forbid me from discussing strategic matters without authorization from Command,\" she says, \"But as a commissioned auxiliary, I should give you the sitrep.\"\n\nShe takes a deep breath, then begins. \"Our orders were to destroy a staging point for the Tri-Tachyon AI warfleets, a vast automated station. The last intel said it was under construction, but...\"",
+      "opts": [
+        "\"It was fully armed and operational.\""
+      ]
+    },
+    "PKSentinelAskAboutStarshipsHeg2": {
+      "en": "\"Yes. And accompanied by an armada of AI warships. Our ancestors disengaged, but most of their logistical ships were lost.\"\n\n\"Their fleet could not return to the Core Worlds, so one small detachment was sent back with the remaining fuel and news of the defeat. It appears that they were intercepted.\"\n\n\"Our ancestors found the closest habitable world, called Sentinel in the old surveys. We settled here, with what salvage could be spared.\"",
+      "opts": [
+        "\"Your settlement is smaller than what could be built from an entire fleet of salvage.\""
+      ]
+    },
+    "PKSentinelAskAboutStarshipsHeg3": {
+      "en": "\"You observe well,\" Skiron admits.\n\n\"I should say no more until I receive orders from Command, as I'm sure you understand, $playerSirOrMadam.\""
+    },
+    "PKSentinelStayHere": {
+      "en": "Skiron exchanges a quick look of incomprehension with her lieutenants. \"It is our duty to stand by our post until we receive new orders from Command.\"\n\n(\"Duty is Life,\" they mutter behind her.)"
+    },
+    "PKSentinelStayHereTrust": {
+      "en": "\"It is our duty,\" the Skiron exchanges a glance with her lieutenants. \"Until we receive orders otherwise. Although...\"\n\nShe deliberates for a moment with her advisors, then turns back to you. \"Assuming medical technology is available in the Core Worlds, we would send some of our number with, um, advanced conditions for treatment. Command will make arrangements for their well-being, I am certain.\"\n\n\"And,\" after an awkward pause, \"appropriate payment will be made to you as well, I am sure.\""
+    },
+    "PKSentinelTakeMedicalCases": {
+      "en": "You send off a quick order to your purser to coordinate intake of certain medical cases from the colony of Sentinel.\n\nTheir suffering due to gaps in technological access and the harsh environment is, upon review, appalling. Like something out of a grim historical holo about Old Earth - or a scene of the underclass on one of the poorer Core worlds."
+    },
+    "PKSentinelConfrontGantry": {
+      "en": "\"A staging point for the salvage required to construct our settlement,\" Skiron says with a blank-faced orders-following look. \n\nYou're familiar with the expression. When a subordinate wishes to conceal information without technically lying, they might answer with only and exactly what was asked."
+    },
+    "PKSentinelConfrontGantryTrust": {
+      "en": "\"Yes. Our ancestors constructed a temporary dockyard to perform the salvage and staging required to construct our settlement,\" Skiron says, her face and tone the image of just-following-orders. \n\nYou're familiar with the expression. When a subordinate wishes to conceal information without technically lying, they might answer with only and exactly what was asked."
+    },
+    "PKSentinelConfrontGantryHegCom": {
+      "en": "\"Yes. Our ancestors constructed a temporary dockyard to perform the salvage and staging required to construct our settlement,\" Skiron says, then pauses. \"And adapting the remaining war-fighting elements of the fleet.\""
+    },
+    "PKSentinelConfrontGantryOutA": {
+      "en": "No word about the rest of the fleet, however."
+    },
+    "PKSentinelConfrontGantryOutB": {
+      "en": "No word about adapting the fleet into an autonomous fighting force loyal to the Hegemony."
+    },
+    "PKSentinelConfrontGantryOutB2": {
+      "en": "No word about adapting the fleet into an autonomous fighting force loyal to the Hegemony, using AI cores to command warships- just like Tri-Tachyon."
+    },
+    "PKSentinelConfrontPK": {
+      "en": "\"I have nothing to say on the subject, $playerSirOrMadam,\" she says, face stiff with denial."
+    },
+    "PKSentinelConfrontPKTrust": {
+      "en": "Her eyes go wide, but Skiron manages to control her voice. \"I cannot speak to that, $playerSirOrMadam,\" she says, face stiff."
+    },
+    "PKSentinelConfrontPKHegCom": {
+      "en": "Skiron's eyes go wide, though she manages to control her voice. \"Ah,\" she says. \"I truly cannot speak more of... that. The Protocols.\"\n\n\"But if,\" she looks almost pleading, attempting to divert her mind around the demands of the all-important Protocols, \"-If a loyal citizen of the Hegemony, commissioned or otherwise, recovered a weapon of mass destruction, then they should return it to Hegemony authorities for safekeeping with all haste and secrecy.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontPKHegCom2": {
+      "en": "A long sigh, then she adds feebly, \"I speak hypothetically, of course.\"\n\nHer lieutenants are tense behind her, pretending they don't know what they now know."
+    },
+    "PKSentinelConfrontAIFleet": {
+      "en": "\"I will not confirm or deny any fact or inference you may suggest, $playerSirOrMadam,\" Skiron says. \"I suggest we speak of other matters.\""
+    },
+    "PKSentinelConfrontAIFleetTrust": {
+      "en": "\"I can not confirm or deny any fact or inference you may suggest, $playerSirOrMadam,\" Skiron says. \"As you can see, we do not have spacefaring capabilities here, and I am forbidden from discussing even historical operations until such a time as they have been declassified by Command.\"\n\nShe crosses her arms. \"I suggest we speak of other matters.\""
+    },
+    "PKSentinelConfrontAIFleetHegCom": {
+      "en": "\"Captain,\" Skiron says, leaning forward, adopting a low, comradely tone. \"You are a leader, and an auxiliary of the Hegemony Navy. You understand the necessities of command. Of initiative. I do not know the Core worlds, but I do know of living here, on the Far Fringe.\"\n\nShe takes a breath, holds it, and lets it go. \"Whatever was done by those that came before, I trust that they were dutiful and served their mission. If they, if we, if I have anything to answer for, it is my duty to stand before Command and answer for it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIFleetHegCom2": {
+      "en": "She raises her voice, addressing everyone present. \"And so I shall. As commander, I take full responsibility for the execution of our Mission, and shall proceed until Command says otherwise - or I die in the line of duty.\"\n\n(\"Command is Salvation!\" they say behind her, forcefully, affirming their loyalty to Skiron and to the mission. Whatever it is.)"
+    },
+    "PKSentinelConfrontFoundFleetAI": {
+      "en": "Skiron looks at you for a long time, motionless. Her guards' tense, and shuffle uneasily, though keep their weapons slung. Her lieutenants maintain carefully neutral expressions.\n\nShe closes her eyes and takes a deep breath, apparently coming to a decision.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontFoundFleetAI2": {
+      "en": "Skiron stands, and her lieutenants rush to follow her lead, forming an unsteady echelon behind her.\n\n\"Our time for conversation is at an end, captain. We thank you for your visit.\"\n\nHer guards step forward.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontFoundFleetAIB": {
+      "en": "Skiron stands, and her lieutenants rush to follow her lead, forming an unsteady echelon behind her.\n\nHer guards step forward.\n\n\"Clear the room,\" she says. \"The captain and I shall remain.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontFoundFleetAIB2": {
+      "en": "Everyone files out without a word. A few of Skiron's people give you odd looks.\n\nWhen the heavy door is shut softly behind you, Skiron lets out a sigh and sits. Then looks at you, chin in hand.\n\n\"I am uncertain of what you hope to gain. You of all people must understand the need to maintain discipline.\""
+    },
+    "PKSentinelConfrontAIRespA": {
+      "opts": [
+        "\"I was attacked by that fleet. Your ancestors left a deadly trap.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespB": {
+      "opts": [
+        "\"The truth must be told, no matter how uncomfortable.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespC": {
+      "opts": [
+        "\"I'm willing to keep it quiet. For the greater good.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespD": {
+      "opts": [
+        "\"I'm willing to keep it quiet. For adequate compensation.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespE": {
+      "opts": [
+        "\"The use of AIs in war is a crime under Hegemony's law.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespF": {
+      "opts": [
+        "\"Forcing AIs to fight your war is unconscionable.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespG": {
+      "opts": [
+        "\"AI is an abomination unto God.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespH": {
+      "opts": [
+        "\"It was the right thing to do. AIs are a powerful tool.\""
+      ]
+    },
+    "PKSentinelConfrontAIRespA2": {
+      "en": "\"War sows a deadly crop,\" Skiron says, turning her eyes to one of the Hegemony crests etched into a battered hull-plate. \"And conscripts the innocent to die, and makes unfeeling machines of humanity.\"\n\n\"Whatever was done in the past, you are alive, and so are we.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespB2": {
+      "en": "\"An admirable principle in the abstract, captain,\" she says. \"I wonder if you grant it to your crew as eagerly as to yourself.\"\n\n\"But enough hypotheticals,\" Skiron gives you a hard look. \"I shall respect your principles so long as you respect our need to maintain discipline. This is not a soft world. We prioritize survival over your fine ideals because the alternative was death.\"\n\nShe turns her eyes to the largest Hegemony crest, etched into a hull plate removed from some XIV Battlegroup hull. \"Take your truth to the Core worlds and let Command be our judge.\"\n\n\"I believe our conversation is concluded.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespC2": {
+      "en": "\"I am glad to hear it,\" Skiron says. \"Though you certainly chose an awkward opportunity to exclaim such devotion, captain.\"\n\n\"Regardless, it is Command that will judge us - and our ancestors - for what we have accomplished and for what we have failed.\"\n\nShe looks at one of the huge XIV Battlegroup crests etched into scarred hullplate. \"I believe we each know where we stand. I thank you for coming here.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespD2": {
+      "en": "\"I must admit, captain, I expected you to be more devoted to a higher cause. Perhaps the standards for auxiliaries have dropped in the past hundred cycles.\"\n\n\"Nonetheless. Weapons are tools, and by extension, so are those that wield them. Would the Persean Hegemony turn from a useful tool? No.\" She gives you a meaningful look, as if to admit that she isn't speaking only of mercenaries.\n\n\"We have no credits here, if that is what you are asking,\" she continues. \"Command will see to your bill after you report our position. And now that we know where we each stand, I believe that our conversation is concluded.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespE2": {
+      "en": "She looks at you. \"I should think you would be unsurprised to find that military concerns of the Persean Hegemony dictate a higher law than that of civilians. Concern for abstract hypocrisies? Such worries are for soft worlds.\"\n\n\"To your point, it is Command that shall judge us - and our ancestors - for what we have accomplished and for what we have failed.\"\n\nShe looks at one of the huge XIV Battlegroup crests etched into a scarred hullplate. \"I believe we each know where we stand. I thank you for coming here.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespF2": {
+      "en": "\"I have not yet learned of a war won on conscience, captain. You must find that we have little time for that on the Far Fringe.\"\n\n\"Regardless,\" Skiron says, sweeping a hand as if to clear away such talk, \"It is done. Weapons are tools, and by extension, so are those that wield them. The Persean Hegemony has taken both conscript and volunteer. Would any military seeking victory turn from a useful tool?\" She leaves the question hanging and potent.\n\n\"It is Command that shall judge us - and our ancestors - for what we have accomplished and for what we have failed.\"\n\nShe looks to one of the huge XIV Battlegroup crests etched into a scarred hullplate. \"I believe we each know where we stand. I thank you for coming here.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespG2": {
+      "en": "\"There are still Luddics among us who agree with you,\" she says. \"And they understand full well that toleration is a contingent state of affairs. Has that been forgotten in the Core?\"\n\n\"Regardless,\" Skiron says, sweeping a hand as if to clear away such talk, \"It is done. Weapons are tools, and by extension, so are those that wield them. The Persean Hegemony has taken both conscript and volunteer. Would any who truly seek victory turn from a useful tool?\" She leaves the question hanging.\n\n\"It is Command that shall judge us - and our ancestors - for what we have accomplished and for what we have failed.\"\n\nShe looks to one of the huge XIV Battlegroup crests etched into a scarred hullplate. \"I believe we each know where we stand. I thank you for coming here.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelConfrontAIRespH2": {
+      "en": "\"Then you agree with the decision my ancestors made.\" Skiron seems no more pleased at this revelation than anything you've said.\n\n\"And that decision was not made without dissent,\" she adds. \"Even mutiny.\" Her eyes go hard and cold as the barren landscape of Sentinel. \n\n\"War sows a deadly crop,\" Skiron says after a time, turning her gaze to a crest of the XIV Battlegroup etched into a battered hull-plate. \"And bears bitter fruit to those who survive.\"\n\n\"I believe we each know where we stand. I thank you for coming here.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelAskDangerVague": {
+      "en": "Skiron gives you another of her blank looks; wrestling with the demands of Protocols. After a moment's consideration, compassion eases her expression.\n\n\"Protocol forbids me to reveal intel,\" Skiron says, \"But it is known fact that our ancestors came here to fight Tri-Tachyon's AI warfleets. They are not... limited, as we are, by the human lifespan.\"\n\nHer gaze goes upward for a moment, toward the fearful skies.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKSentinelAskDangerVague2": {
+      "en": "One of her lieutenants uses the lull to speaks up, \"A cycle ago, the lights in the sky-\"\n\n\"We don't know what those were!\" Skiron shouts to silence the lieutenant, and rewards them with a look that promises disciplinary action. \n\nShe turns back to you, composed. \"There may be someone, or something, still out there and operational. Our sensors are not sophisticated,\" she taps next to her eye.\n\n\"That is all we can say.\""
+    }
+  }
+}

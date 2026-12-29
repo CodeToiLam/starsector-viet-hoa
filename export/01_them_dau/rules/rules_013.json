@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_013",
+    "count": 45
+  },
+  "items": {
+    "cargoScanContraband": {
+      "en": "\"Well, well. Just as I suspected, we've got a smuggler here. Per standard $faction procedure, you're required to eject the contraband into space, for pickup or incineration at the discretion of the patrol commander.\"\n\n$PersonRank $personLastName looks rather pleased, and you suspect that \"pickup\" rather than \"incineration\" might be the order of the day.",
+      "vi_old": "\"Cha, cha. Dung nhu toi nghi, mot tay buon lau chinh hieu. Theo quy dinh cua $faction, anh phai xa het hang cam ra ngoai de chi huy tuan tra tu quyet dinh thu gom hay tieu huy.\"\n\n$PersonRank $personLastName trong khoai chi ra mat - ban doan 'thu gom' chac se duoc uu tien hon 'tieu huy'.",
+      "opts_en": [
+        "Surrender the contraband and cut the comm link",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Giao nop hang cam va ngat lien lac",
+        "Tu choi va ngat lien lac"
+      ]
+    },
+    "ise_greetingTOn": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you suspiciously.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation, and have no time for idle chatter.\"\n\nYou get the feeling that you might get further if you came into port without broadcasting your identity by turning off your transponder.",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n$personName nhin ban day nghi ky.\n\n\"Chac anh cung biet toi dang dieu tra mot vu cuc ky nhay cam, khong ranh buon chuyen dau.\"\n\nBan co cam giac moi chuyen se de tho hon neu tat transponder truoc khi vao cang.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "ise_greetingTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you for a moment or two before speaking.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation.\"",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n$personName nhin ban mot thoang roi moi len tieng.\n\n\"Chac anh cung biet toi dang tien hanh mot cuoc dieu tra cuc ky nhay cam.\""
+    },
+    "ise_greetingPaid": {
+      "en": "After a short wait, your connection request is rejected.",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi bi tu choi."
+    },
+    "ise_offerBribe": {
+      "opts_en": [
+        "\"I understand running a thorough investigation can be expensive...\"",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Toi hieu dieu tra ky cang thi rat ton kem...\"",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "ise_offerBribeSel": {
+      "en": "\"I'm so glad to meet someone who understands the issues.\n\nHaving proper funding - say, an extra $ise_bribeAmountDGS credits - would ensure that this investigation could reach a speedy and satisfactory conclusion.\"",
+      "vi_old": "\"Mung la gap duoc nguoi hieu chuyen.\n\nCo nguon kinh phi xung dang - chang han them $ise_bribeAmountDGS Credits - se dam bao cuoc dieu tra som dat ket luan nhanh gon va my man.\"",
+      "opts_en": [
+        "Offer a \"donation\" of $ise_bribeAmountDGS credits",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Ung ho\" $ise_bribeAmountDGS Credits",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "ise_offerBribeSelNotEnough": {
+      "en": "\"Your interest in the matter is duly noted, but it doesn't sound like you're really ready to help me resolve this misunderstanding. Something more like, oh, $ise_bribeAmountDGS credits? That could facilitate a proper investigation.\"\n\n\"Now I have fascinating reports about you to read over, so come back when you're serious.\"",
+      "vi_old": "\"Toi ghi nhan su quan tam cua anh, nhung nghe chua giong anh thuc su muon giup giai quyet hieu lam nay lam. Con so kieu, a, $ise_bribeAmountDGS Credits thi moi thuc su thuan loi cho dieu tra.\"\n\n\"Gio toi con ca xap bao cao thu vi ve anh phai doc, khi nao nghiem tuc thi quay lai nhe.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ],
+      "highlights": [
+        "ESCAPE"
+      ]
+    },
+    "ise_offerBribeAmountSel": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_greetingTOn": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you suspiciously.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation, and have no time for idle chatter. Certainly not with someone that's known to be a person of interest.\"\n\nThe slight emphasis on \"known\" gives you the feeling that you might get further if you came into port without broadcasting your identity by turning off your transponder.",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n$personName nhin ban day nghi ky.\n\n\"Chac anh cung biet toi dang dieu tra mot vu cuc ky nhay cam, khong ranh buon chuyen - nhat la voi mot nguoi dang 'co ten trong so'.\"\n\nCach nhan manh nhe vao cum 'co ten trong so' khien ban hieu minh nen quay lai khi da tat transponder.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_greetingTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you for a moment or two before speaking.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation.\"",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n$personName nhin ban mot thoang roi moi noi.\n\n\"Chac anh cung biet toi dang tien hanh mot cuoc dieu tra cuc ky nhay cam.\"",
+      "opts_en": [
+        "\"I just want to make sure you have the resources for a thorough investigation...\"",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Toi chi muon dam bao ong co du nguon luc de dieu tra ky cang...\"",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_greetingPaid": {
+      "en": "After a short wait, your connection request is rejected.",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi bi tu choi."
+    },
+    "igr_greetingReject": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you for a moment or two before speaking.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation.\"",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n$personName nhin ban mot thoang roi moi noi.\n\n\"Chac anh cung biet toi dang tien hanh mot cuoc dieu tra cuc ky nhay cam.\"",
+      "opts_en": [
+        "\"I just want to make sure you have the resources for a thorough investigation...\"",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Toi chi muon dam bao ong co du nguon luc de dieu tra ky cang...\"",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_offerBribeSel": {
+      "en": "\"I'm so glad to meet someone who understands the difficulties involved.\n\nHaving proper funding - say, an extra $igr_bribeAmountDGS credits - would ensure that this investigation could reach a speedy and satisfactory conclusion.\"",
+      "vi_old": "\"Mung la gap duoc nguoi hieu kho khan.\n\nCo nguon kinh phi xung dang - chang han them $igr_bribeAmountDGS Credits - se dam bao cuoc dieu tra som dat ket luan nhanh gon va my man.\"",
+      "opts_en": [
+        "Offer a \"donation\" of $igr_bribeAmountDGS credits",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Ung ho\" $igr_bribeAmountDGS Credits",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_offerBribeRejectedSel": {
+      "en": "\"Your concern is noted, citizen, but $thePersonFaction is providing me with all the resources I need.\"",
+      "vi_old": "\"Ghi nhan thien chi cua cong dan, nhung $thePersonFaction da cap du moi nguon luc toi can roi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_offerBribeSelNotEnough": {
+      "en": "\"Your interest in the matter is duly noted, but it doesn't sound like you're really ready to help me resolve this misunderstanding. Something more like, oh, $ise_bribeAmountDGS credits? That could facilitate a proper investigation.\" \n\n\"Now I have some fascinating reports about you to review, so come back when you're serious.\"",
+      "vi_old": "\"Toi ghi nhan su quan tam cua anh, nhung nghe chua giong anh thuc su muon giup giai quyet hieu lam nay lam. Con so kieu, a, $ise_bribeAmountDGS Credits thi moi thuc su thuan loi cho dieu tra.\"\n\n\"Gio toi con ca xap bao cao thu vi ve anh phai doc, khi nao nghiem tuc thi quay lai nhe.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_offerBribeAccepedEndWarning": {
+      "en": "$personName hesitates and switches to a more secure channel before speaking.\n\n\"I'm telling you this because I don't want you to think that I haven't been looking out for you. There's considerable pressure from the top for this investigation to reach certain conclusions.\n\nShould there be another $personFaction investigation into your ties with any other factions, I don't think you'll be able to influence the outcome.\"",
+      "vi_old": "$personName do du roi chuyen sang kenh bao mat hon truoc khi noi.\n\n\"Toi noi dieu nay de anh dung nghi toi khong de y giup anh. Dang co ap luc rat lon tu cap tren muon cuoc dieu tra nay di den mot so ket luan nhat dinh.\n\nNeu con them mot cuoc dieu tra nao nua tu $personFaction ve moi quan he cua anh voi phe khac, e rang toi khong giup anh be lai duoc nua dau.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "igr_offerBribeAccepedEndNormal": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "remnantStationFleetOpenDefault": {
+      "en": "The grim expanse of the remnant battlestation fills your viewscreen. A bridge officer re-scales the tactical target display so that its entire mass can be seen at once. \n\nA relic from the First AI War, the station nonetheless appears to be fully armed and operational.\n\nThe combat analysis system churns for a few seconds and then beeps angrily instead of producing the usual range of tactical recommendations.",
+      "vi_old": "Khoi than u am cua tram chien dau Remnant phu kin man hinh. Mot si quan phai thu nho ban do chien thuat moi nhin het duoc kich thuoc do so cua no.\n\nDi tich tu Cuoc chien AI Lan thu nhat nay van vu trang day du va san sang tac chien.\n\nHe thong phan tich chien dau quay tit vai giay roi keu tit tuc gian thay vi dua ra loi khuyen nhu thuong le."
+    },
+    "remnantStationFleetOpenDamaged": {
+      "en": "The grim expanse of the Remnant battlestation fills your viewscreen. A bridge officer re-scales the tactical target display so that its entire mass can be seen at once. \n\nA relic from the First AI War, the station's long arc gapes with empty sockets where weapons platforms and citadels were once present. Despite the obvious damage, the station is armed and operational.\n\nThe combat analysis system churns for a few seconds and then beeps angrily instead of producing the usual range of tactical recommendations.",
+      "vi_old": "Khoi than u am cua tram chien dau Remnant phu kin man hinh. Mot si quan phai thu nho ban do chien thuat moi nhin het duoc kich thuoc do so cua no.\n\nDi tich tu Cuoc chien AI Lan thu nhat nay lo nhung lo trong toac noi tung dat phao dai va ben vu khi. Du bi hu hai ro ret, tram van vu trang va san sang no sung.\n\nHe thong phan tich chien dau quay tit vai giay roi keu tit tuc gian thay vi dua ra loi khuyen nhu thuong le."
+    },
+    "sal_tutorial_storyPointUse1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ],
+      "highlights": [
+        "appropriate option"
+      ]
+    },
+    "sal_default": {
+      "en": "Your $shipOrFleet approaches $aOrAn $nameInText.",
+      "vi_old": "$shipOrFleet cua ban tiep can $nameInText."
+    },
+    "sal_derelictDefault": {
+      "en": "Your $shipOrFleet approaches $aOrAn $nameInText left from the initial Domain exploration of the Sector.",
+      "vi_old": "$shipOrFleet cua ban tiep can $nameInText con sot lai tu dot tham hiem Sector dau tien cua Domain."
+    },
+    "sal_scavengeDebris": {
+      "en": "Your $shipOrFleet assumes a stable orbit relative to the debris field.",
+      "vi_old": "$shipOrFleet cua ban vao quy dao on dinh quanh bai manh vo."
+    },
+    "sal_hostileNearby": {
+      "en": "A nearby hostile fleet is tracking your movements, making exploration impossible.",
+      "vi_old": "Mot ham doi dich gan do dang bam sat moi chuyen dong cua ban, khong the tham hiem luc nay.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "sal_probeDetails": {
+      "en": "Pitted by small impacts, the probe's hull displays iridescence typical of fearsome radiation scarring. Though this probe's manufacture could well date to a thousand cycles ago, some systems are still nominally active.",
+      "vi_old": "Chi chit vet va cham nho, vo tau tham do ong anh sac cau vong - dau vet dac trung cua nhung tran mua buc xa khung khiep. Du duoc che tao cach day co the toi hang nghin chu ky, mot vai he thong ben trong van dang hoat dong."
+    },
+    "sal_surveyShipDetails": {
+      "en": "The ancient Domain-era automated survey ship has been ravaged by centuries of exposure to charged particles and high velocity impacts of interstellar dust. Some systems still appear to be nominally active.",
+      "vi_old": "Con tau khao sat tu dong thoi Domain nay da bi bao mon qua hang the ky boi hat mang dien va bui lien sao toc do cao. Vai he thong van co ve hoat dong."
+    },
+    "sal_mothershipDetails": {
+      "en": "The vast bulk of the automated exploration mothership is burned and battered by centuries of service to the Domain, a drifting forgotten hulk, though sensors indicate that some systems are still nominally active.",
+      "vi_old": "Khoi than do so cua tau me khao sat tu dong chay xem va tan ta sau hang the ky phuc vu Domain, troi dat nhu mot xac tau bi lang quen - nhung cam bien bao mot so he thong van dang chay."
+    },
+    "sal_limboMiningStation": {
+      "en": "The form matches the general pattern of Domain-era mining station designs, but with absolutely no provisions made for human occupation. No hab ring, no life support module, no shuttle receiving bays.\n\nInstead, inactive drone rigs cluster around the ring-trusses. Ore receiving bays lay dark; an agglomeration of zero-G fabricators sprouts from the central spire over the tiers of darkened hangars and warehouses.\n\nDespite the darkened exterior, sensors reports a mix of minor energy readings and the gentle ticking of particles which suggest a stock of concentrated transplutonics.",
+      "vi_old": "Hinh dang giong thiet ke tram khai khoang thoi Domain, nhung hoan toan khong co khu vuc nao danh cho con nguoi. Khong vong sinh hoat, khong module duong khi, khong khoang don tau con.\n\nThay vao do, cac gian drone tat may bu kin quanh khung vong. Khoang nhan quang toi den; mot dam may duc zero-G moc tua tua tu thap trung tam phia tren nhung tang hangar va nha kho chim trong bong toi.\n\nDu ben ngoai lanh ngat, cam bien bat duoc vai chi so nang luong nho va tieng lach tach cua hat phong xa goi y mot kho kim loai sieu nang dam dac."
+    },
+    "sal_derelictDefConstructionInfo": {
+      "en": "Sensor returns indicate unusually short-lived charged particles near the derelict. Density distribution in the internal structure has also changed from patterns extrapolated from your previous encounters with Domain-era exploration vessels, as if internal masses have been removed or intentionally redistributed.",
+      "vi_old": "Cam bien phat hien cac hat mang dien ton tai cuc ngan bat thuong quanh xac tau. Phan bo mat do ben trong cung khac han nhung tau tham hiem Domain ban tung gap, nhu the cac khoi cau truc ben trong da bi go bo hoac sap xep lai co chu dich."
+    },
+    "sal_defaultLeave1": {
+      "opts_en": [
+        "$salvageLeaveText"
+      ],
+      "opts_vi_old": [
+        "$salvageLeaveText"
+      ]
+    },
+    "sal_explore": {
+      "opts_en": [
+        "Explore"
+      ],
+      "opts_vi_old": [
+        "Tham hiem"
+      ]
+    },
+    "sal_assess": {
+      "opts_en": [
+        "Assess"
+      ],
+      "opts_vi_old": [
+        "Danh gia"
+      ]
+    },
+    "sal_printDefaultDefenders": {
+      "en": "As your $shipOrFleet moves in closer, new energy signatures are detected near the $shortName.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, cam bien phat hien tin hieu nang luong moi gan $shortName."
+    },
+    "sal_printDebrisDefenders": {
+      "en": "As your $shipOrFleet moves in closer, new energy signatures are detected near a larger piece of debris.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, cam bien phat hien tin hieu nang luong moi canh mot manh vo lon."
+    },
+    "sal_triggerProbeDefenders": {
+      "en": "As your $shipOrFleet moves in closer, several energy signatures are detected coming online inside the probe's hold.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, vai tin hieu nang luong bong bat sang ben trong khoang tau tham do."
+    },
+    "sal_triggerSurveyShipDefenders": {
+      "en": "As your $shipOrFleet moves in closer, multiple energy signatures are detected coming online from various points on and within the flayed hull of the survey ship.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, hang loat tin hieu nang luong bat day tu nhieu vi tri tren va trong lop vo rach nat cua tau khao sat."
+    },
+    "sal_triggerMothershipDefendersBoth": {
+      "en": "As your $shipOrFleet moves in closer, numerous strong energy signatures are detected coming online inside the darkened work-bays of the mothership's vast hulk. Your sensors also detect several weapon emplacements powering up on the mothership itself.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, vo so tin hieu nang luong manh bung len trong nhung khoang lam viec toi tam cua tau me. Cam bien cung bat duoc nhieu o phao tren than tau me dang khoi dong."
+    },
+    "sal_triggerMothershipDefendersOnlyDrones": {
+      "en": "As your $shipOrFleet moves in closer, numerous strong energy signatures are detected coming online inside the darkened work-bays of the mothership's vast hulk.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, vo so tin hieu nang luong manh bung len trong nhung khoang lam viec toi tam cua tau me."
+    },
+    "sal_triggerMothershipDefendersOnlyItself": {
+      "en": "As your $shipOrFleet moves in closer, your sensors detect several weapon emplacements powering up in darkened crevasses on the mothership's vast hulk.",
+      "vi_old": "Khi $shipOrFleet cua ban tien lai gan hon, cam bien phat hien nhieu o phao trong cac khe toi tren than tau me dang khoi dong."
+    },
+    "sal_continuePostDefenders": {
+      "en": "Your $shipOrFleet finishes its approach to the $nameInText without further incident.",
+      "vi_old": "$shipOrFleet cua ban hoan tat tiep can $nameInText ma khong gap them su co nao.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "sal_continuePostDefendersDerelict": {
+      "en": "As your $shipOrFleet finishes mopping up the automated defenses, a weak hyperwave ping is detected coming from the $shortName. It's unclear if this is random noise from a dying subsystem or some kind of encrypted signal.\n\nYour $shipOrFleet finishes its approach to the $nameInText without further incident.",
+      "vi_old": "Khi $shipOrFleet cua ban vua don xong he thong phong thu tu dong, mot xung sieu song yeu ot phat ra tu $shortName. Khong ro day chi la nhieu tu bo phan sap chet hay mot tin hieu ma hoa nao do.\n\n$shipOrFleet cua ban tiep can $nameInText ma khong gap them tro ngai.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "sal_specialFinished": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "sal_showRatingAndCostUnable": {
+      "opts_en": [
+        "$salvageLeaveText"
+      ],
+      "opts_vi_old": [
+        "$salvageLeaveText"
+      ]
+    },
+    "sal_optionLeave": {
+      "opts_en": [
+        "$salvageLeaveText"
+      ],
+      "opts_vi_old": [
+        "$salvageLeaveText"
+      ]
+    },
+    "sal_optionSalvageEnabled": {
+      "opts_en": [
+        "Begin salvage operations"
+      ],
+      "opts_vi_old": [
+        "Bat dau truc vot"
+      ]
+    }
+  }
+}

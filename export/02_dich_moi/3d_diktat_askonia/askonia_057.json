@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_057",
+    "count": 66
+  },
+  "items": {
+    "sdswJoveMacarioDuringOpt": {
+      "opts": [
+        "\"How goes the search for Macario?\""
+      ]
+    },
+    "SDSWjoveGreetingOverride": {
+      "en": "The link hangs, no response.\n\nIt is more than likely that Jove is not presently on Qaras.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdswJoveDuringStage1Opt": {
+      "opts": [
+        "\"Why did you send me to Salamanca if you knew Macario would be gone?\""
+      ]
+    },
+    "sdswJoveDuringStage2Opt": {
+      "opts": [
+        "\"About Eventide.\""
+      ]
+    },
+    "SDSWjoveAskEventide": {
+      "en": "\"Yes, Eventide!\" Jove says, growing animated.\n\n\"A successful operation. You played your part,\" he catches himself, lowers his expression a valence. \"Sufficiently.\""
+    },
+    "SDSWjoveAskEventideTruth": {
+      "en": "\"Yes, Eventide!\" Jove says, growing animated. \"I'll never understand what compels you to tell inconvenient truths in situations that call for, for,\" he rubs his fingers together, his expression pained.\n\n\"Perhaps you would appreciate if I described it as 'tactical flexibility'? You don't transmit your battle plans to your enemy, do you?\"\n\nA look of concern grows. \"Do you?\"",
+      "opts": [
+        "\"It felt like the right thing to do. I don't overthink things.\"",
+        "\"I don't lie to traffic control. It's dangerous.\"",
+        "\"It is immoral to knowingly tell a lie.\"",
+        "\"Let's focus on catching Macario, shall we?\""
+      ]
+    },
+    "SDSWjoveAskEventideTruth1a": {
+      "en": "He frowns.\n\n\"A gentle suggestion, $playerSirOrMadam, if I may. Figure out what you want then act accordingly.\""
+    },
+    "SDSWjoveAskEventideTruth1b": {
+      "en": "He bows his head. You hear a sigh.\n\n\"Alright.\" He lifts his head, expression re-set."
+    },
+    "SDSWjoveAskEventideTruth1c": {
+      "en": "He frowns.\n\n\"Sometimes you concern me, $playerLastName.\""
+    },
+    "SDSWjoveAskEventideTruth1d": {
+      "en": "He nods with a concessionary expression."
+    },
+    "SDSWjoveAskEventideTruth2": {
+      "en": "\"Let us focus on results. That's what you're here for, after all.\""
+    },
+    "SDSWjoveAskEventideOptA": {
+      "opts": [
+        "\"You keep finding then losing Macario. Why not use overwhelming force?\""
+      ]
+    },
+    "SDSWjoveAskEventideOptB": {
+      "opts": [
+        "\"You keep throwing me at random planets. Don't you have your own agents?\""
+      ]
+    },
+    "SDSWjoveAskEventideOptC": {
+      "opts": [
+        "\"When are you going to deliver Macario?\""
+      ]
+    },
+    "SDSWjoveAskEventideOptD": {
+      "opts": [
+        "\"I'll let you get back to work.\""
+      ]
+    },
+    "SDSWjoveAskEventideA": {
+      "en": "He quickly rattles off his counterpoints, \"This is cheaper, more elegant, less conspicuous.\n\n\"And,\" he pauses for emphasis, \"It's more fun.\"\n\n\"Let me work my way, captain, and I'll let you work yours. If you prefer to satbomb half the Persean Sector in the hopes of accidentally knocking off Macario along with millions of bystanders, that's your prerogative.\"\n\nA pause.\n\n\"But please don't, come to think of it. I do prefer the comforts of civilization.\""
+    },
+    "SDSWjoveAskEventideB": {
+      "en": "\"Of course! Why do you think it keeps going so well?\"\n\nHe leans closer, \"You are one piece of many. Your role is to be loud, unsubtle. A blundering...\" he pauses, and smiles. \"An... underestimated force.\"\n\nJove seems satisfied with his tact.\n\n\"Patience, dear captain. You'll have your prize.\""
+    },
+    "SDSWjoveAskEventideC": {
+      "en": "\"Soon,\" he says in a tone that seems to suggest he feels he's given you the answer your question deserves."
+    },
+    "SDSWjoveAskEventideD": {
+      "en": "\"About time,\" he says, leaning back and putting his hands behind his head. \"There's so much to do.\""
+    },
+    "SDSWjoveAskSalamanca1": {
+      "en": "\"That.\" He puts his hands together. \"Yes, well done.\"\n\n\"Evidently Macario had high-value commodities stashed on Salamanca which he was attempting to liquidate, and quickly, when your appearance in-system triggered his early alert system.\"",
+      "opts": [
+        "\"If you knew where he was, couldn't you just... tell the authorities?\"",
+        "\"Did it really have to be me that went there?\""
+      ]
+    },
+    "SDSWjoveAskSalamanca2a": {
+      "en": "\"The 'authorities' were paid off by 'Maximo'. Besides, I'm to deliver Macario to you, not to 'the authorities'.\"\n\n\"And before you suggest it, no, they would not have believed some random tip-off that this 'Maximo' was Dolos Macario anyway.\"\n\nHe shrugs. \"This was simpler.\"",
+      "opts": [
+        "\"You've got a reputation. Wouldn't they believe a tip-off from K-O Jove?\"",
+        "\"Did it really have to be me that went there?\""
+      ]
+    },
+    "SDSWjoveAskSalamanca2b": {
+      "en": "\"Possibly not,\" he says with a shrug. \"But I guessed that he would react more decisively to your presence. The response confirms certain of my speculations regarding his tactics, his character, and of the means he employs.\"\n\n\"Furthemore, he was forced to abandon a significant source of credits, and this restricts his operational flexibility.\"\n\n\"All in all,\" Jove puts his hands behind his head, \"It's been a very productive first step.\"",
+      "opts": [
+        "\"Fine. What's next?\"",
+        "\"I'd like to be fully informed the next time you pull a stunt like this.\""
+      ]
+    },
+    "SDSWjoveAskSalamanca3a": {
+      "en": "\"Ah,\" his eyes shift. \"No.\"\n\n\"The authorities of Salamanca hold an unhappy prejudice against my abilities. It's, it's...\" he waves away the line of inquiry, \"Old news. And of no great import to matters at hand.\"\n\n\"What's important is that Macario's response confirms certain elements of my evaluation of his character, tactics, and resources. And to that last point,\" now Jove looks very pleased with himself, \"He was forced to abandon a significant stockpile of high-value commodities without making a sale, and this restricts his future operational flexibility.\"\n\n\"All in all,\" he puts his hands behind his head, \"It's been a very productive first step.\"",
+      "opts": [
+        "\"Fine. What's next?\"",
+        "\"I'd like to be fully informed the next time you pull a stunt like this.\""
+      ]
+    },
+    "SDSWjoveAskSalamanca4a": {
+      "en": "\"I'll contact you when a new opportunity presents itself.\"\n\nJove picks up a TriPad and starts poking at it. He looks up, \"Until then?\""
+    },
+    "SDSWjoveAskSalamanca4b": {
+      "en": "\"Okay,\" he concedes, raising his hands. \"You'll be informed. I'll contact you when a new opportunity presents itself.\"\n\nJove picks up a TriPad and starts poking at it. He looks up, \"Until then?\""
+    },
+    "SDSWjoveMacarioHowGoes1b": {
+      "en": "\"It goes, captain,\" he says easily. \"The more you bother me with your own impatience, the longer it will take.\"\nOR\nJove sits up and looks around.\n\n\"He isn't here, so... I must not be done yet.\" \n\nHis tone is ironic, and more than a bit acidic. \"Recall that I told you I'd tell you when I found him?\"\nOR\nJove leans back. Further. He takes a deep, slow breath, the very image of relaxation.\n\n\"Still looking. Hard at work.\""
+    },
+    "SDSWjoveMacarioHowGoes1": {
+      "en": "\"It goes, captain. It goes,\" he says languidly.\n\n\"Though I must, unfortunately, admit the truth. And that is that I think of little else in what time I may call 'spare'.\"\n\n\"It's a good little problem, you see... it's,\" he licks his lips. \"Deliciously obtuse. I find myself meeting the mind of an old master - he's had many cycles more than I to build networks, lay traps and safehouses.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSWjoveMacarioHowGoes2": {
+      "en": "\"But I think, captain, after so many cycles he grew lazy and soft in his vast web. More satisfied with his cleverness than respectful of fresh, young minds - and change. Old methods proved true, and proved true again. They signify patterns of thought, of methodology, which may be divined through careful examination of the trails Macario has left through his long career of spycraft...\"\n\nJove is looking up and away, as if lost in conversation with his own imagined ghost of Macario.",
+      "opts": [
+        "\"So... you've made progress?\"",
+        "Leave him to his pondering (cut comms)"
+      ]
+    },
+    "SDSWjoveMacarioHowGoes3": {
+      "en": "His gaze snaps back to you, through the link.\n\n\"Yes, of course. As I said before, I shall contact you when I may provide an actionable scenario.\"\n\nHis half-smile grows less thoughtful. \"Mind that your credits are ready when it's time. 80,000.\"",
+      "highlights": [
+        "80,000"
+      ]
+    },
+    "SDSWjoveMacarioHowGoes3rey": {
+      "en": "His gaze snaps back to you, through the link.\n\n\"Yes, of course. As I said before, I shall contact you when I may provide an actionable scenario.\"\n\nHis half-smile grows less thoughtful. \"Worry not, the thought of Reynard Hannan's credits is fresh in my mind.\""
+    },
+    "SDSWjoveContact1Start": {
+      "en": "As your $shipOrFleet trades pings with traffic control, your comms officer calls for your attention. \"$PlayerSirOrMadam, the local comms network has a message for you.\"",
+      "opts": [
+        "\"Patch it through to my TriPad.\""
+      ]
+    },
+    "SDSWjoveContact1-1": {
+      "en": "A holo of K-O Jove appears. He doesn't waste time with niceties.\n\n\"Go to Salamanca. Spacer bar called Slow Burn Bianka's.\"\n\n\"Ask for Maximo.\"\n\nThe image freezes, message presumably complete.",
+      "opts": [
+        "Dismiss the message"
+      ]
+    },
+    "SDSWjoveContact1Done": {
+      "en": "A spacer bar is as good as anywhere, though Jove's message was frustratingly abrupt.\n\nBut you'll be armed. And well assured that your bodyguards know their craft."
+    },
+    "SDSWbarSalamanca1": {
+      "en": "You make eye contact with the bartender and, knowing how to spot the type of customer with credits to throw around, he approaches almost instantly.\n\n\"What'll it be?\"",
+      "opts": [
+        "\"Is... Maximo around?\""
+      ]
+    },
+    "SDSWbarSalamanca2": {
+      "en": "\"Maximo.\" The bartender almost sneers. \"You another of his 'customers'? Is that it? Look - I know you people do business here, and I support your trade. You make your deals and I provide a comfortable establishment and relaxing substances for a reasonable fee.\"\n\n\"But.\" out comes the accusing finger, not quite pointed at you. At Maximo?\n\n\"That doesn't mean I'll allow an employee to move 'product' through my business! There's rules and... and lines!\" The finger draws a line, showing what must not be crossed.",
+      "opts": [
+        "\"I'm not a customer of Maximo. I'm just looking for him.\""
+      ]
+    },
+    "SDSWbarSalamanca3": {
+      "en": "\"Looking for him. Ah,\" the bartender's attitude changes, a knowing smile appears. \"I see, I see.\"\n\n\"Not surprised one bit,\" he says philosophically. \"The man was nothing but trouble, and brought trouble. Not surprised trouble's now come a-looking for him.\"\n\n\"Not,\" he clears his throat, \"saying you're trouble to anyone that doesn't deserve it.\"",
+      "opts": [
+        "\"I, uh, appreciate that.\""
+      ]
+    },
+    "SDSWbarSalamanca4": {
+      "en": "He nods, magnanimous.\n\n\"And I'm not asking who you work for, not my business. I'm not one to make custom of informing upon anyone, no $playerSirOrMadam. I respect the privacy of my customers.\"\n\nHe waves a hand, taking in all the spacers and mercenaries and ne'er-do-wells... and poorly disguised corpo agents, slumming aristocrats, stiff-backed navy officers, part-time pirates, unlucky smugglers. The accreted scum of the Persean Sector. \n\n\"But an employee who sells his own product in my establishment? That's over the line.\"\n\nThe bartender nods to himself.",
+      "opts": [
+        "\"Couldn't agree more. So where is 'Maximo'?\"",
+        "\"Perhaps. So where is 'Maximo'?\""
+      ]
+    },
+    "SDSWbarSalamanca5": {
+      "en": "\"No idea,\" he says, giving the counter a wipe.\n\n\"Fired him, oh, just five shifts or so ago. Horrible old man, anyway. Always acting like he knew better than you and talkin' weird. Upset the customers. Coughed in the drinks too, I'm pretty sure. Unacceptable.\"",
+      "opts": [
+        "\"What exactly was this 'product' he was selling?\"",
+        "\"Well... thanks, I guess.\""
+      ]
+    },
+    "SDSWbarSalamanca6": {
+      "en": "The bartender leans in.\n\n\"Chems. Fancy drugs and the like that the League takes a dim view of transiting inter-system. Here on Salamanca we're more enlightened on matters of individual choice, you see, but the big boss around here, he knows we gotta play the part of controlling things for the benefit of our less open-minded friends in the League.\"\n\n\"Like I said, I don't care who sells what as a general principle. But an employee of my business needs to provide a cut for making use of my establishment! Fair's only fair, and I've worked hard to build a friendly reputation.\""
+    },
+    "SDSWbarSalamanca7": {
+      "en": "\"It was nothing,\" the bartender says. \"This one's on me.\"\n\nYou're left with a small vessel of some eye-watering spirit.\n\nAnd no sign of where 'Maximo' disappeared to."
+    },
+    "SDSWbarSalamancaExit1": {
+      "en": "As you step out of the bar a young spacer, suit, rig and all, steps forward.\n\n\"Captain $PlayerLastName? Uh...\"\n\nThe movements of your bodyguards, though subtle, makes it clear they have weapons trained on the kid. She doesn't even notice.",
+      "opts": [
+        "\"Yes?\"",
+        "\"Did Jove send you?\"",
+        "\"If you want a job, the answer is no.\"",
+        "\"If you want a job, the answer is yes.\""
+      ]
+    },
+    "SDSWbarSalamancaExit2a": {
+      "en": "She closes her eyes, takes a breath, and begins.\n\n\"I got paid to give you a message, and that's, um, that 'he' had a microsat at the jump-point that tagged your fleet, which is why 'he' isn't here.\"\n\nEyes open now.\n\n\"I was told to say 'Jove says it'll take more time', and this is a uh, something about fainting? So that 'he' can't find more credits?\"",
+      "opts": [
+        "\"A 'feint', yes. I suppose that makes sense.\" ",
+        "\"Thanks, I guess.\"",
+        "\"So he's wasting my time?\""
+      ]
+    },
+    "SDSWbarSalamancaExit2b": {
+      "en": "\"No? I mean, maybe? I didn't get a name, they just-\""
+    },
+    "SDSWbarSalamancaExit2c": {
+      "en": "\"Oh! No, I mean, that isn't why... I'll just-\""
+    },
+    "SDSWbarSalamancaExit2d": {
+      "en": "\"Oh! Fantastic, thank you $playerSirOrMadam! But, that isn't why... I'll just-\""
+    },
+    "SDSWbarSalamancaExit3b": {
+      "en": "\"That's all I was told,\" she says nervously.\n"
+    },
+    "SDSWbarSalamancaExit3job": {
+      "en": "\"That's all I was told,\" she says, looking nervous.\n\n\"$PlayerSirOrMadam. Are you... do I still have that job?\"",
+      "opts": [
+        "\"Yes, of course.\"",
+        "\"No. Get lost.\""
+      ]
+    },
+    "SDSWbarSalamancaExit3c": {
+      "en": "\"I... sorry, I don't know. That's all I was told.\""
+    },
+    "SDSWbarSalamancaExit3d": {
+      "en": "\"I... sorry, I don't know. That's all I was told,\" she says, distressed.\n\n\"$PlayerSirOrMadam. Are you... do I still have that job?\"",
+      "opts": [
+        "\"Yes, of course.\"",
+        "\"No. Get lost.\""
+      ]
+    },
+    "SDSWbarSalamancaExit4a": {
+      "en": "The young spacer looks relieved, though still scared. One of your bodyguards forwards her to your purser."
+    },
+    "SDSWbarSalamancaExit4b": {
+      "en": "The young spacer does just as you say, doing her best to hide a look of disappointment."
+    },
+    "SDSWbarSalamancaExit5": {
+      "en": "The young spacer performs a passable salute, then scurries off before anything she says displeases you any more."
+    },
+    "SDSWjoveContact2Start": {
+      "en": "As your $shipOrFleet trades pings with traffic control, your comms officer calls for your attention. \"$PlayerSirOrMadam, the local comms network has a message for you.\"",
+      "opts": [
+        "\"Patch it through to my TriPad.\""
+      ]
+    },
+    "SDSWjoveContact2-1": {
+      "en": "The image of K-O Jove appears again. Again, he does not waste time with a greeting. And although this message is clearly sent at the premium rate, he keeps his speech mercifully efficient.\n\n\"Eventide this time. Jensulte estate. You're a cousin of Balaram Rahu, come for a social call from Tartessus. Try to act Luddic.\"\n\n\"Balaram Rahu. Remember that.\" A smirk grows. \"Blessed day.\"\n\nThe message freezes, the interface prompting you for input.",
+      "opts": [
+        "Dismiss the message"
+      ]
+    },
+    "SDSWjoveContact2-1b": {
+      "en": "The image of K-O Jove appears again. Again, he does not waste time with a greeting. And although this message is clearly sent at the premium rate, he keeps his speech mercifully efficient.\n\n\"Eventide. Jensulte estate. You're a cousin of Balaram Rahu, come for a social call from Tartessus. Try to act Luddic.\"\n\n\"Balaram Rahu. Remember that.\" A smirk, \"And so you're fully informed: I think he'll disappear, but this time I'll be watching even more carefully.\"\n\n\"Blessed day, captain,\" he says.\n\nThe message freezes on the final frame. The interface prompts you for input.",
+      "opts": [
+        "Dismiss the message"
+      ]
+    },
+    "SDSWjoveContact2Done": {
+      "en": "Eventide, Samarra system. Jensulte estate. Balaram Rahu.\n\nAct Luddic.\n\nJove seems unable, or unwilling, to keep things simple."
+    },
+    "SDSWjoveEventideVisitOpt": {
+      "opts": [
+        "Take a shuttle to the Jensulte estate"
+      ]
+    },
+    "SDSWjoveEventideVisitSel": {
+      "en": "Your shuttle performs a standard insertion into a low parking orbit. Standard procedure usually only involves a small wait as your pilot requests approach permission. The Jensulte estate, of course, has somewhat stricter requirements.\n\n\"$PlayerSirOrMadam.\" Your pilot, via the shuttle intercom. \"Traffic control, ah, would like to confirm certain matters.\"",
+      "opts": [
+        "\"Put them through.\""
+      ]
+    },
+    "SDSWjoveEventideVisit1": {
+      "en": "The comms crackle, then a professionally bored voice.\n\n\"This is Jensulte complex control. Please confirm your identity as $PlayerFirstName Rahu.\"",
+      "opts": [
+        "\"Uh. Yes, that's me. And a blessed day to you.\" (lie)",
+        "\"I am $PlayerFirstName, here to see 'Balaram Rahu'.\"",
+        "\"No, I am $PlayerName. I'm here to find Dolos Macario.\" (truth)"
+      ]
+    },
+    "SDSWjoveEventideVisit2a": {
+      "en": "\"Confirmed and thank-you. Transmitting approach.\""
+    },
+    "SDSWjoveEventideVisit2b": {
+      "en": "\"Confirmed and thank-you, $PlayerFirstName Rahu. Transmitting approach.\""
+    },
+    "SDSWjoveEventideVisit2c": {
+      "en": "\"Confirmed and thank-you, $PlayerFirstName Rahu. Transmitting approach.\"\n\nThere is no acknowledgement in the voice that suggests you said anything amiss.\n\nJove's work? Surely. And is he being careful or is he showing a lack of faith in your ability, or willingness, to lie for his schemes?"
+    },
+    "SDSWjoveEventideVisit3": {
+      "en": "* * * \n\nIn high-atmo now, the shuttle barely thrumming in the thin air, you can see the pillars of the Jensulte Estate rising on the horizon.\n\nThe radiant diamond-matrix columns shine in the mirrorlight, standing watch over a lush, sunny plateau above a vast dark plain dotted with marching spotlights that trace transport lines, warehouses, and low blocks of res-habs.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSWjoveEventideVisit4": {
+      "en": "At the shuttle port an understeward meets you. He is accompanied by house guards in ceremonial dress, though their ready and relaxed pose suggests actual combat training.\n\n\"Ah, $PlayerSirOrMadam Rahu. Welcome to Jensulte Estate,\" the understeward says. He eyes your own bodyguards.\n\n\"I had no idea the cousin - by marriage, I must assume - of our new chief gardener was so... distinguished.\"\n\nHe bows.\n\n\"You are, of course, expected. Please, follow me. And, ah, I wish a blessed day for you,\" he adds with nearly condescending charity.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "SDSWjoveEventideVisitWep1a": {
+      "en": "The understeward makes no comment upon your standard sidearm. As a starship officer on Eventide, it is expected."
+    },
+    "SDSWjoveEventideVisitWep1b": {
+      "en": "You bear no hidden weapon - you know that your body, directed by a mind clear of purpose, is the deadliest weapon of all."
+    }
+  }
+}

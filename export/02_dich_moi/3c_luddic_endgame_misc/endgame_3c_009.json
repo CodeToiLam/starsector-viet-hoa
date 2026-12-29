@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_009",
+    "count": 65
+  },
+  "items": {
+    "lppShrineRazedFirstTime5do": {
+      "en": "You follow Simon's lead, clearing the seawater out of a likely-looking candle, then clicking the igniter to give it flame; a tenuous flicker of life renewed.\n\nSimon takes the igniter back.\n\nHe watches the flames for a moment. and his eyes are brighter than before. He rubs at his face with one scarred hand. Fingers missing.",
+      "opts": [
+        "\"It is not just a candle.\"",
+        "\"It is just a candle.\""
+      ]
+    },
+    "lppShrineRazedFirstTime5dont": {
+      "en": "\"It is, though,\" he says. \"For those of us who lived.\"",
+      "opts": [
+        "Light a candle",
+        "Do not light a candle"
+      ]
+    },
+    "lppShrineRazedFirstTime5dontB": {
+      "en": "Simon makes the igniter disappear and watches the flame for a moment. His eyes are brighter than before, and he rubs at his face with one scarred hand.",
+      "opts": [
+        "\"It is just a candle.\"",
+        "\"It is not just a candle.\""
+      ]
+    },
+    "lppShrineRazedDone1a": {
+      "en": "\"The Pneuma lives in these words,\" he says quietly.\n\nThen, almost embarassed, he signs a spacer's fare-well (\"all-secure, acceleration imminent\") and steps back toward the ruined antechamber of the shrine, leaving you to your contemplation.\n\nYou feel the muted thrum of the shifting platform through your feet, the barest roll as distant waves make their futile assault against the ruin."
+    },
+    "lppShrineRazedDone1b": {
+      "en": "He does not answer.\n\nHe stares sadly at the lonely, flickering flame.\n\nThen, almost embarassed, he signs a spacer's fare-well (\"all-secure, acceleration imminent\") and steps back toward the ruined antechamber of the shrine, leaving you to your contemplation."
+    },
+    "lppShrineRazedFirstDone": {
+      "opts": [
+        "Leave this place"
+      ]
+    },
+    "lppShrineRazedFirstDoneLit": {
+      "opts": [
+        "Leave this place"
+      ]
+    },
+    "lppShrineRazedFirstAlready": {
+      "opts": [
+        "Leave this place"
+      ]
+    },
+    "lppVolturnVisitUsedCommission": {
+      "en": "The shifty official meets your shuttle on the landing pad. Behind him, you spot temporary weapon emplacements and shield modules stamped with the crest of the Sindrian Diktat. Pale conscripts in battered armor eye you warily while they suck down narcotic smoke.\n\n\"At attention!\" the official screams to the conscripts as he comes to greet you, \"This is an officer of the Supreme Executor's space auxiliary!\"\n\nYou endure obsequious smalltalk as he escorts you through the checkpoint and to the heavy doors leading toward the shrine.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnRevisitLied": {
+      "en": "The shifty official meets your shuttle on the landing pad. Behind him, you spot temporary weapon emplacements and shield modules stamped with the crest of the Sindrian Diktat. Pale conscripts in battered armor eye you warily while they suck down narcotic smoke.\n\n\"At attention!\" the official screams to the conscripts as he comes to greet you. \"I haven't told,\" he whispers, drawing too close. \"And if you need anything, anything, to root out these Luddie terrorists....\" he leaves it unsaid, looking for approval in your eyes. \n\nYou endure obsequious smalltalk as he escorts you through the checkpoint and to the heavy doors leading toward the shrine.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnFirstVisit2Diktat": {
+      "en": "A shifty official meets your shuttle on the landing pad. Behind him, you spot temporary weapon emplacements and shield modules stamped with the crest of the Sindrian Diktat. Pale conscripts in battered armor eye you warily while they suck down narcotic smoke.\n\nThe official produces a trembling facsimile of a smile and looks you up and down. \n\n\"A, a pilgrim are you?\" he asks unconvincingly. \"I'm afraid the shrine is closed today. And tomorrow. Security concerns. The situation has been... unstable.\""
+    },
+    "lppVolturnVisitDidBribe": {
+      "en": "The shifty official meets your shuttle on the landing pad. Behind him, you spot temporary weapon emplacements and shield modules stamped with the crest of the Sindrian Diktat. Pale conscripts in battered armor eye you warily while they suck down narcotic smoke.\n\n\"At attention!\" the official screams to the conscripts as he comes to greet you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnVisitDidBribe2": {
+      "en": "You note, as you endure obsequious smalltalk, that the conscripts' equipment is as shabby and ill-maintained as your first visit. The official, however, appears to be wearing a stylish new suit not quite close enough to the official Lion's Guard uniform to attract official reprimand.\n\nPast the checkpoint, you step through the heavy doors to the receiving hall of the shrine. Its emptiness is a welcome change of company.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRvolturnShrineRevisit": {
+      "en": "Your shuttle drops to the primary landing pad of the Shrine of Volturn, a humble thing that cycled work crews and deliveries in cycles past.\n\nThe structure is not unscarred by the rough transition of this world from under the boot of the Sindrian Diktat. New repairs are few.\n\nA squad of Knights of Ludd now guard this place, and their leader steps forward, examining you somberly. His expression is severe, yet ready - a battle-hardened warrior, clearly.\n\nHe is gruffly polite and you are allowed past.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRvolturnShrineRevisitStillSD": {
+      "en": "Your shuttle drops to the primary landing pad of the Shrine of Volturn, a humble thing that cycled work crews and deliveries in cycles past.\n\nThe structure is not unscarred by the rough transition of this world between competing branches of the immortal Sindrian Diktat.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRvolturnShrineRevisitSDhec": {
+      "en": "Your shuttle drops to the primary landing pad of the Shrine of Volturn, a humble thing that cycled work crews and deliveries in cycles past.\n\nThe structure is not unscarred by the rough transition of this world between competing branches of the immortal Sindrian Diktat.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRvolturnShrineRevisit2": {
+      "en": "The antechamber is lined with patchwork repairs, the walls a hand-built mosaic of corroded metal, ceramic, and plastic.\n\nAfter a moment you recognize that it is a mural executed in a palette of rust and ruin, a crudely rendered scene of nature - and there, Ludd, an ambigious figure suggested by a ragged silhouette. \n\nIt smells still of salt and smoke, but handweave carpeting softens the receiving hall. \n\nA minor subcurate greets you with an offer of the briny tea of Volturn.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRvolturnShrineRevisit3": {
+      "en": "You are led through the shrine, humbly rebuilt in much the same form - and there, the enormous, ragged hole still opens to the dark sea below. You can hear the waves slap against exterior bulkheads.\n\nSwarms and schools of small candles gather and flicker along the ragged portal. Prayers and memories of the lost.",
+      "opts": [
+        "Leave this place"
+      ]
+    },
+    "lppVolturnOfficialResponseVisit": {
+      "opts": [
+        "\"I would like to visit the shrine.\""
+      ]
+    },
+    "lppVolturnOfficialResponseDevout": {
+      "opts": [
+        "\"I must visit the shrine. I'm quite devout.\""
+      ]
+    },
+    "lppVolturnOfficialResponseBribe": {
+      "opts": [
+        "\"Perhaps a donation to local security forces will help?\""
+      ]
+    },
+    "lppVolturnOfficialResponseCommission": {
+      "opts": [
+        "Explain that you are commissioned by the Sindrian Diktat"
+      ]
+    },
+    "lppVolturnOfficialResponseLie": {
+      "opts": [
+        "Explain that you are on a secret mission from the Supreme Executor (lie)"
+      ]
+    },
+    "lppVolturnOfficialResponseLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppVolturnOfficialEarlyLeave": {
+      "en": "You return to your shuttle, taking a final breath of sea-air, the stink of rotten material that's encrusted itself on these platforms still in your nostrils.\n\nThe flight in your return shuttle is uneventful."
+    },
+    "lppVolturnOfficialVisit": {
+      "en": "\"I see,\" the official says, arms crossed. \"It pains me to inform you that a visit is... quite impossible.\"\n\nYou reflect that he doesn't sound particularly pained, and it appears to be quite possible if he just let you walk through the doors."
+    },
+    "lppVolturnOfficialDevout1": {
+      "en": "\"Hrm,\" the official rubs his hands together, \"Your devotion to that quaint religion is not in doubt. It is simply that, ah, the Supreme Executor must be... reassured of the loyalty of the more, more... Luddic members of his empire before he allows them to return here.\"\n\nThe official's eyes are moist, but not from any compassion you can sense, \"He yearns to allow free worship, but each time the Lion allows his compassion to guide his judgment it is, is abused.\" The official opens his hands apologetically.",
+      "opts": [
+        "\"That's heavy-handed oppression.\"",
+        "\"If only these people would respect law and order.\"",
+        "\"So it's collective punishment.\"",
+        "\"Yes, that makes sense.\""
+      ]
+    },
+    "lppVolturnOfficialDevout1respect": {
+      "en": "\"Indeed,\" the official says, shaking his head with something unlike sadness."
+    },
+    "lppVolturnOfficialDevout1collective0": {
+      "en": "\"Precisely!\" the official says, nodding agreement for you."
+    },
+    "lppVolturnOfficialDevout1agree": {
+      "en": "\"Yes, of course!\" the official says, nodding."
+    },
+    "lppVolturnOfficialDevout1disagree": {
+      "en": "\"Perhaps it may seem that way,\" the official says, appearing to examine you for subversive elements. \"But it's for the best.\""
+    },
+    "lppVolturnOfficialDevout1collective": {
+      "en": "\"A community must learn, learn together to respect the vision of the Supreme Executor. And once they do, they can rest assured that his glorious plan may proceed- to the benefit of all!\""
+    },
+    "lppVolturnOfficialLie1": {
+      "en": "You lean in closer, hardening your expression. The official, confused but intrigued, follows your cue and leans in.\n\nYou demand, on his life, to know if he is a true follower of Admiral Philip Andrada, Supreme Executor; The Lion of Sindria; the leader of a great movement to purge degeneration from the system while constructing a new, proud Persean people to populate the Sector.\n\n\"Y-yes, of course,\" he says, trembling.\n\nThen he must let you, a secret agent of the Lion's Guard, perform your mission.\n\n\"I'll have to... to confirm...\" He starts fumbling for his datapad.",
+      "opts": [
+        "\"That would be a terrible error.\""
+      ]
+    },
+    "lppVolturnOfficialLie1b": {
+      "en": "You put a hand out and firmly lower his datapad while maintaining eye contact.\n\n\"That would inform the traitors who have infiltrated,\" you spit at his feet, \"-what passes for local security. I should have you shot.\"",
+      "opts": [
+        "Loosen your sidearm"
+      ]
+    },
+    "lppVolturnOfficialLie1c": {
+      "en": "\"I am loyal, I am loyal!\" he shouts, sweat rolling down his face, \"I swear it!\"\n\nHe nearly sobs, suppresses the response, then asks in a small voice, \"Is this... a test? Who sent...\" ",
+      "opts": [
+        "\"From the top. The very top. Essential mission. Need-to-know.\""
+      ]
+    },
+    "lppVolturnOfficialLie2": {
+      "en": "The official pales, then whispers \"The Supreme-\" \n\nYou cut him off by raising a finger.\n\nHe nods vigorously, flinging sweat. Blind loyalty fills his eyes.\n\n\"Yes. Yes, of course. You need to access... but of course. Taking care of the Luddic problem, the terrorists and- I knew it, I knew there was a plan! I'll tell no one. You can count on me.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnOfficialLie3": {
+      "en": "The official nods, smooths out his uniform, then turns to the conscripts. \"At attention!\" he screams, sending them into a flurry of activity, dropping narcotic-sticks and grabbing for firearms.\n\nHe then marches proudly toward the shrine entrance, halts with a clack of boot-heel, and pivots - all in passable parade form."
+    },
+    "lppVolturnOfficialCommission1": {
+      "en": "A datapad appears in the official's hand and he looks, squinting, between you and it several times.\n\n\"M-my humblest apologies, $playerSirOrMadam,\" the official stutters, \"I should have been notified, made preparations,\" he looks around scattershot until his gaze catches on the conscripts.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnOfficialCommission2": {
+      "en": "\"At attention!\" he screams, setting off a flurry of activity, dropping narco-sticks and firearms raised at salute.\n\n\"Please, please,\" the official says, leading you past the now at-attention conscripts and through the checkpoint. As you pass, the official speaks loudly about the respect due to an officer, whether merely in the municipal guard or fighting in the auxiliary fleets."
+    },
+    "lppVolturnOfficialBribe1": {
+      "en": "A datapad appears in the official's hand and he looks, squinting to get a read on you. Are you a plant from internal security, a terrorist infiltrator? The options weigh on his face against his greed.\n\nIt's no contest.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnOfficialBribe2": {
+      "en": "\"Oh, oh oh, it is so difficult. The terrorists strike without warning, at women and children and... oh, I am thankful for the Lion. A lesser man would simply bombard this planet into submission, but the Supreme Executor? These are his children, and he is like a father. But even a father only has s-so many resources at his disposal... why, if we had the credits to purchase better armor for our brave young soldiers,\" he indicates the smoking conscripts, now having a spitting contest off the side of the landing platform.\n\n\"Imagine how their mothers would feel if they were hurt by a terrorist bomb...\"",
+      "opts": [
+        "\"Would 1,000 credits be enough?\"",
+        "\"Heartbroken, I'm sure. I'll be leaving now.\""
+      ]
+    },
+    "lppVolturnOfficialBribe2offer1k": {
+      "en": "\"5,000 credits,\" the official shoots back.",
+      "opts": [
+        "\"5k, Done.\"",
+        "\"I can do 2,000, no more.\"",
+        "\"What are you feeding those kids, Volturnian lobster?\""
+      ]
+    },
+    "lppVolturnOfficialBribe2offer5k": {
+      "en": "\"It's a deal,\" the official says, excreting a wet smile, offering his datapad for your payment confirmation.",
+      "opts": [
+        "Confirm the bribe"
+      ]
+    },
+    "lppVolturnOfficialBribe2offer2k": {
+      "en": "\"It's a deal,\" the official says, excreting a wet smile, offering his datapad for your payment confirmation.",
+      "opts": [
+        "Confirm the bribe"
+      ]
+    },
+    "lppVolturnOfficialBribe2naw": {
+      "en": "His datapad disappears into his coat. \"Responding to such c-comments is beneath my dignity,\" the official says with little enthusiasm."
+    },
+    "lppVolturnOfficialBribe3": {
+      "en": "With the bribe transferred, the official nods and leads you through the security checkpoint while making obsequious smalltalk.\n\n\"At attention!\" he screams, setting the conscripts into a flurry of activity, dropping narcotic-sticks and grabbing firearms."
+    },
+    "lppVolturnShrineFirstVisit1": {
+      "en": "Satisfied, the official gives a wave and the thrum of heavy motors winding up preludes the doors of the shrine cracking open just enough to allow your entrance.",
+      "opts": [
+        "Walk through the doors"
+      ]
+    },
+    "lppVolturnShrineFirstVisit2": {
+      "en": "The receiving hall is empty of pilgrims, and mostly dark. Hand-sewn banners hang limply, their bright colors muted in the gloom. Benches and tables lay empty.\n\nYou spot a light through a small doorway. The humble office of the curate sacraria, and within, an old woman asleep behind a pot of tea, still steaming, set out on the desk.",
+      "opts": [
+        "Cough, scuff your boot; wake her up unobtrusively",
+        "\"Hello! I'd like the see the shrine!\"",
+        "Pour yourself some tea",
+        "\"If the tea is that hot, you can't really be asleep.\""
+      ]
+    },
+    "lppVolturnShrineFirstVisit3a": {
+      "en": "As you step in, she opens her eyes and after getting a good look, withdraws a pistol from where she held it under her mantle of hand-weave and places it in a holster.\n\n\"I could hardly shoot someone trying to be so polite about sneaking up on an old woman,\" she says, examining your uniform."
+    },
+    "lppVolturnShrineFirstVisit3b": {
+      "en": "She sighs at your outburst and opens her eyes - she seems too composed to have been truly sleeping - then withdraws the pistol which was held under her hand-weave and places it in a holster.\n\n\"I can hardly shoot you for interrupting the nap I wasn't having, now can I,\" she says."
+    },
+    "lppVolturnShrineFirstVisit3c": {
+      "en": "As you step to the desk and pour a cup, she lets her eyes open and withdraws a pistol from her hand-weave. \n\nThis she places in a holster.\n\n\"I'll hardly shoot you for being presumptuous over a cup of tea. So yes, do help yourself.\""
+    },
+    "lppVolturnShrineFirstVisit3d": {
+      "en": "She smiles as she withdraws the pistol she was holding beneath her hand-weave, opens her eyes, then places the pistol in a holster.\n\n\"Observant. If you're a goon, then I must say you're a higher grade than the usual. How may I serve?\""
+    },
+    "lppVolturnCurateResponses1a": {
+      "opts": [
+        "\"You seem heavily armed for a curate.\""
+      ]
+    },
+    "lppVolturnCurateResponses1b": {
+      "opts": [
+        "\"I mean, are you part of the Volturn insurgency?\""
+      ]
+    },
+    "lppVolturnCurateResponses1b2": {
+      "opts": [
+        "\"Are you a member of the Volturn insurgency?\""
+      ]
+    },
+    "lppVolturnCurateResponses1c": {
+      "opts": [
+        "\"Shouldn't you be talking about blessings?\""
+      ]
+    },
+    "lppVolturnCurateResponses1d": {
+      "opts": [
+        "Drink the tea"
+      ]
+    },
+    "lppVolturnCurateResponses1e": {
+      "opts": [
+        "\"I'm here to see the shrine.\""
+      ]
+    },
+    "lppVolturnCurateResponses1f": {
+      "opts": [
+        "\"I am a pilgrim come for the shrine.\""
+      ]
+    },
+    "lppVolturnCurateResponses1g": {
+      "opts": [
+        "\"I could report you for threatening a commissioned officer of the Sindrian Diktat.\""
+      ]
+    },
+    "lppVolturnCurateAskArmed": {
+      "en": "\"It's just a pistol,\" she says. \"It's not that heavy.\""
+    },
+    "lppVolturnCurateSDReport": {
+      "en": "\"You could,\" she admits, holding your gaze. \"Do it or don't, I'm too old to dance around implied threats.\"\n\nFor the first time, she sips her tea. \"I could be having that nap.\""
+    },
+    "lppVolturnCurateAskInsurgencySD": {
+      "en": "She looks at you for a long moment.\n\n\"No, officer. I am armed only to protect the shrine from looters and terrorists. You know how times are. The authority of the Supreme Executor is... stretched thin.\"\n\nYou detect more than a hint of disapproval in her eyes, but she knows when not to speak her mind."
+    },
+    "lppVolturnCurateAskInsurgency": {
+      "en": "She looks at you for a long moment.\n\n\"A long time ago, before... many things, the-one-who-would-be Ludd was hunted by the authorities of the Domain. They had electronic eyes everywhere, and hidden ears. But their multitude of small demons did not find the-one-who-would-be, who was hidden among friends and fellow travelers.\"\n\n\"And do you know why?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnCurateAskInsurgency2": {
+      "en": "\"OPSEC,\" she says, kicking a table-leg, setting the tea-set clattering. \"Ludd got betrayed in the end, of course, but what can you do? All good things and so on.\"\n\nLetting out a sigh, she continues in a voice of spirited obedience: \"No, officer, I've never heard of this insurgency. Sounds awful.\""
+    }
+  }
+}

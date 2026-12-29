@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_018",
+    "count": 57
+  },
+  "items": {
+    "LKEmazAdminTryYaribay": {
+      "en": "His eyebrows go up. \"Horus Yaribay sent you? Here?\"\n\n\"Gens Kato is looking after Mazalot. Trying to build something here in spite of interfactional meddling. The Yaribays should know that, and you should know better than to interfere.\"\n\nHe snorts, \"At least, you should have been quiet about it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEmazAdminYariBye": {
+      "en": "\"I'm very busy. Have a bright burn away from here.\"\n\nThe comms snap off."
+    },
+    "LKEmazAdminAskBornanew1b": {
+      "en": "\"Bornanew, huh,\" $personName says. \"Sounds like a Luddie. I'd say check the public directory, but I guess he'd be one of those that thinks it's 'the book of Moloch', right?\"\n\n\"Look... Captain $playerLastName? I can see you're signed up with the League, so I want to help you. But I have enough problems keeping the Luddics under control as it is.\"",
+      "opts": [
+        "\"So help me. Who runs the Path around here?\""
+      ]
+    },
+    "LKEmazAdminAskBornanewPL1": {
+      "en": "\"You really want to go there?\" $HeOrShe looks at you for a moment, then shakes $hisOrHer head when you fail to desist.\n\n\"Well. Fine. There's a man, Nile Virens. He's some kind of strong-man in the Path. I swear he's behind half the bombings in the systems, but I can't peg anything on him. You know, legally. So if I touch him, it'll set off the Luddies and we all know what happened last time.\"\n\nYou note, now, that $personName looks seriously stressed out. $HeOrShe could probably use more sleep. And fewer stimulants.",
+      "opts": [
+        "\"Where can I find Nile Virens?\""
+      ]
+    },
+    "LKEmazAdminAskBornanewPL2": {
+      "en": "\"He's got... a stronghold, I guess I'd call it. Fortified bunker on the surface. Well, a network of them hidden in the Luddic communities and quarters. I'll send you what I've got on him.\"\n\n\"There's also a comms ID, though,\" $heOrShe makes a little snort, \"He doesn't pick up when 'Servants of Moloch' come calling.\"\n\n\"Captain.\" $HeOrShe fixes you with $hisOrHer bloodshot eyes. \"Please. Don't do anything stupid. Like I said, the Luddies are touchy, and there are more of them than there are us.\"",
+      "opts": [
+        "\"You can count on me.\"",
+        "\"...We'll see. Thank you for you cooperation.\""
+      ]
+    },
+    "LKEmazAdminAskBornanewDKend1": {
+      "en": "\"Good, ... good,\" he says, uncertainly.\n\nIt looks like he's considering telling you more dire warnings, but he says nothing as he cuts the comms."
+    },
+    "LKEmazAdminAskBornanewDKend2": {
+      "en": "What looks like an expression of terrible regret, poorly hidden, crosses Dardan Kato's face. \n\nBut he says nothing as he cuts the comms."
+    },
+    "LKEmazAdminAskBornanew3": {
+      "en": "\"And,\" $heOrShe spares a glance back at the comms, \"Don't stir up any trouble. $personLastName out.\"\n\nThe comms cut."
+    },
+    "LKEmazAdminAskPath1": {
+      "en": "$PersonName looks at you incredulously, then lets out a bitter laugh.\n\n\"Are you, now. Great,\" $heOrShe rolls $hisOrHer eyes, \"just what I need: a vigilante. Or a merc?\"\n\n\"Look, either way about it, I am telling you - ordering you - to not go stirring up trouble with the Luddies. The last thing I need on my watch is another 'incident' to give them an excuse to cause more trouble.\"\n\n$HeOrShe gives you a look of immense skepticism. \"We done?\""
+    },
+    "LKEmazalotAskAdminBugged": {
+      "en": "$HeOrShe glances down at a datapad, then back at you. \"Oh. You're the one who's been asking around about the Luddie, aren't you.\"",
+      "opts": [
+        "\"That's right. Know anything about Jethro Bornanew?\"",
+        "\"Isn't 'Luddie' a bit derogatory?\"",
+        "\"We prefer the word 'Faithful' or 'Walker'. 'Follower of Ludd' can work, if you like.\""
+      ]
+    },
+    "LKEmazAdminAskBugA": {
+      "en": "$HeOrShe sighs heavily, and drops $hisOrHer TriPad onto $hisOrHer desk. \n\n\"No. And if you insist on poking around for your lost Luddie, just don't cause any trouble. That's an order, a command.\" $HeOrShe picks the TriPad back up, \"Whatever it is I'm supposed to be doing around here for the glory of the Mazalot Unificiation Authority.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEmazAdminAskBugB": {
+      "en": "$HeOrShe rolls $hisOrHer eyes. \"No? It's what they are.\"\n\n\"Anyway, I don't know where your Luddie is, so don't bother asking. Those people give me enough trouble as it is, and the last thing I need is another 'incident' to stir up the mob\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEmazAdminAskBugC": {
+      "en": "$HeOrShe rolls $hisOrHer eyes. \"Wonderful. I will definitely make an effort to remember your preferred form of address.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEmazAdminAskBugBye": {
+      "en": "\"Speaking of- I'm very busy. Have a bright burn away from here, spacer.\"\n\nThe comms snap off."
+    },
+    "LKEmazAdminWontTalk": {
+      "en": "The line blinks a standby message for several minutes. There is no acknowledgement of your comms request."
+    },
+    "LKEmazAdminWontTalk2": {
+      "en": "The line blinks a standby message for several minutes. There is no acknowledgement of your comms request."
+    },
+    "LKEmazAdminTellChurch": {
+      "en": "You watch Dardan Kato's face stiffen; emotions - anger, annoyance, fear - erupt and crystalize.\n\n\"The Church.\" The words escape from his mouth like an inconvenient prisoner he'd rather everyone forgot. \"Here.\"",
+      "opts": [
+        "\"Yes, I am searching for an agent of the Church. He came here.\""
+      ]
+    },
+    "LKEmazAdminTellChurch1": {
+      "en": "\"No, you're not,\" he snaps. \"You're not here. You're not welcome here. And we're not having this conversation.\"\n\nThe comms-link abruptly terminates."
+    },
+    "LKEaskMazalotBarStart": {
+      "en": "You ask around about someone who might have connections with the Path, keeping your language indirect. \n\nSpacers know that following local planetary rules and regulations is only really a game to be kept up, so you are only politely rebuffed and, in turn, politely turn down unwanted counter-offers about irrelevant opportunities.\n\nFinally, you hit upon someone who seems to give the right responses. You slide over an \"extra\" drink you were given to start the procedure off on the right foot.",
+      "opts": [
+        "\"I'm looking for someone. Having trouble finding the right path.\""
+      ]
+    },
+    "LKEaskMazalotBarStartB": {
+      "en": "You ask around about someone who might have connections with the Path, keeping your language indirect. You have developed a sense of wariness after the whole incident with the Mammonite on Chalcedon.\n\nSpacers know that following local planetary rules and regulations is only really a game to be kept up, so you are only politely rebuffed and, in turn, can politely turn down unwanted counter-offers about some irrelevant opportunity or other.\n\nFinally, you hit upon someone who exudes restrained competence. You slide over an \"extra\" drink you were given, to start the procedure off on the right foot.",
+      "opts": [
+        "\"I'm looking for someone. Having trouble finding the right... path.\""
+      ]
+    },
+    "LKEaskMazalotBar2": {
+      "en": "He nods, and deliberately lifts your drink, holds it up toward you in a subtle toast, then takes a sip.\n\n\"You may not be as lost as you think,\" he says. \"I'm in information technology. Less the tech, more the sales, you know? Distribution of... useful information.\"\n\nHe makes a show of examining the drink you gave him. \"This is nice to wet your throat. But I got a mighty thirst.\"",
+      "opts": [
+        "\"Just info? Let's call it 1,000 credits.\"",
+        "\"I'm in a hurry, how's 3,000 credits?\"",
+        "\"Sorry, friend. Tap's run dry.\" (leave)"
+      ],
+      "highlights": [
+        "3,000",
+        "1,000"
+      ]
+    },
+    "LKEaskMazalotBarOffer1k": {
+      "en": "\"1,000 credits and I will put you in contact with the Luddic Path,\" he says to confirm the substance of the deal, and pokes a datapad from under his sleeve for your transfer confirmation.",
+      "opts": [
+        "Transfer the credits",
+        "\"Sorry, friend. Tap's run dry.\" (leave)"
+      ],
+      "highlights": [
+        "1,000"
+      ]
+    },
+    "LKEaskMazalotBarOffer3k": {
+      "en": "\"3,000 credits and I will put you in contact with the Luddic Path\" he says to confirm the substance of the deal, and holds out a datapad for your transfer.",
+      "opts": [
+        "Transfer the credits",
+        "\"Sorry, friend. Tap's run dry.\" (leave)"
+      ],
+      "highlights": [
+        "3,000"
+      ]
+    },
+    "lkeMazBarAgent": {
+      "en": "You touch the datapad and its screen flashes to a badge of the Mazalot Unification Authority Municipal Security. The agent gives you a little smile.\n\n\"Captain $playerName, by the power of the Mazalot Unification Authority, you are charged with criminal conspiracy under the Interstellar Terrorism Statute of-\" \n\nHe drones on in legalese, relishing the act.\n\nYou consider your options: you suspect reprisals for dodging out of this entrapment scheme will be token at best - it feels like a credit-rustling op to scam naive spacers more than any kind of serious investigation."
+    },
+    "lkeMazBarAgentOptYaribay": {
+      "opts": [
+        "\"Before we continue, allow me to show you my diplomatic credentials from Gens Yaribay.\""
+      ]
+    },
+    "lkeMazBarAgentOptLeague": {
+      "opts": [
+        "\"Agent, you should know that I am a commissioned privateer of the Persean League Fleet.\""
+      ]
+    },
+    "lkeMazBarAgentOptArchcurate": {
+      "opts": [
+        "\"Agent, I am acting on behalf of an archcurate of the Church of Galactic Redemption.\""
+      ]
+    },
+    "lkeMazBarAgentOptSiyavong": {
+      "opts": [
+        "\"My name is Finlay Siyavong of Fleet Intelligence and I have questions for you.\""
+      ]
+    },
+    "lkeMazBarAgentOptBribe": {
+      "opts": [
+        "\"6,000 credits, then?\""
+      ],
+      "highlights": [
+        "6,000"
+      ]
+    },
+    "lkeMazBarAgentOptPunch": {
+      "opts": [
+        "Punch the MUA agent in the face and make a break for it"
+      ]
+    },
+    "lkeMazBarAgentRespYaribay": {
+      "en": "The agent freezes mid-speech, and looks at you. You've already got your TriPad out, credentials displayed. He quickly taps at a datapad, looking between it and yours. Hoping, perhaps, that these aren't what you claim they are.\n\n\"Captain.\" The datapad is tucked away, the agent standing up straight, the insincere smile off his face. \"I'm afraid there's been a misunderstanding. Gens Yaribay is a respected operator which the MUA, naturally, welcomes within the local commercial volume. If MuniSec can be of any assistance in your, ah, business...\"",
+      "opts": [
+        "\"Who runs the Path around here? I need information.\""
+      ]
+    },
+    "lkeMazBarAgentRespLeague": {
+      "en": "The agent freezes mid-speech, looks at you - yes, you mean it - then quickly taps at a datapad, looking between it and you.\n\n\"Captain.\" The datapad is tucked away, the agent standing up straight, the smile wiped off his face. \"I'm afraid there's been a misunderstanding. The MUA, naturally, fully supports the League Fleet,\" his eyes meet yours, and he makes a comradely nod, \"-and the commissioned privateers who bolster our forces.\"\n\n\"On behalf of Mazalot MuniSec, allow me to render any required assistance with, ah, Fleet operations...\"",
+      "opts": [
+        "\"Who runs the Path around here? I need information.\""
+      ]
+    },
+    "lkeMazBarAgentHelp1": {
+      "en": "Before long, you've got the dossier on one Nile Virens, local Pather strongman, transferred to your datapad. Contact info, addresses, and a patchy bio. Operates compounds in all the major Luddic population centers. Effectively runs the Path on Mazalot.\n\n\"You need to watch out for that one,\" the agent stows his datapad and stands. \"Slippery customer, he is. Can't nail him on one thing or another, always some young Luddie will come to confess in his place.\" The agent looks at you with comradely bonhomie, \"Glad they finally called in the big guns. You gonna...\" he makes a finger pistol motion, and winks.\n\n\"Not that you could tell me, I suppose.\"",
+      "opts": [
+        "Leave without a word",
+        "\"Your assistance will be noted in the after action report.\""
+      ]
+    },
+    "lkeMazBarAgentRespArchcurate": {
+      "en": "\"Yeah? Well good for Ludd.\" The agent holds up his datapad, which blinks a flash at you for a quick holo to register your 'crime'.\n\n\"Maybe you can pay your fine with all those tithes you Luddies collect from little old grannies. And it is,\" another couple taps, \"5,000 credits.\"",
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "lkeMazBarAgentFineKatoOption": {
+      "opts": [
+        "\"I'm not sure this aligns with Administrator Kato's policies. Perhaps we should comms him and ask?\""
+      ]
+    },
+    "lkeMazBarAgentFineLoudOption": {
+      "opts": [
+        "(raise your voice) \"I would think that the MUA would cooperate with a Church investigation into Pather activity.\""
+      ]
+    },
+    "lkeMazBarAgentFinePunchOption": {
+      "opts": [
+        "Punch the MUA agent in the face and make a break for it"
+      ]
+    },
+    "lkeMazBarAgentFineFineOption": {
+      "opts": [
+        "Pay the fine"
+      ]
+    },
+    "lkeMazBarAgentKatoThreat": {
+      "en": "The agent freezes, hunched over the datapad with the spurious 'fine' transaction request blinking. His eyes stare unblinking at you, expression grim. Deciding if you're serious.",
+      "opts": [
+        "Maintain eye contact",
+        "Pay the fine"
+      ]
+    },
+    "lkeMazBarAgentLoud": {
+      "en": "Heads turn. The party at a neighboring table does a double-take and decides now is a good time to pay the tab.\n\nThe agent fixes you with his eyes, and smirks coldly. \"I see what you're trying. The Church doesn't run this polity, the League does.\"\n\nHe stares unblinking at you. Assessing.",
+      "opts": [
+        "Maintain eye contact",
+        "Pay the fine"
+      ]
+    },
+    "lkeMazBarFineEyeContactEO1": {
+      "en": "You stared down the Excubitor Orbis of Hesperus. A munisec officer from Mazalot? He's nothing. A bilge-roach before the Dragon of Orion.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeMazBarFineEyeContactEO2": {
+      "en": "Your gaze sears like plasma, it tears the munisec bully apart like a graviton beam cannon flashing across the blood-and-ash flecked volume of space battle; you've seen things he wouldn't believe. Unimaginable vastnesses, vacuum most terrible and cruel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeMazBarFineEyeContactEO3": {
+      "en": "He drops his eyes to his silly parking-warden's datapad. Bashfully, he tucks it into a pocket while mumbling something about a misunderstanding, and shuffles away.\n\nYou stand alone.",
+      "opts": [
+        "Turn back to the bar"
+      ]
+    },
+    "lkeMazBarFineEyeContact": {
+      "en": "His eyes stare with the dumb authority of a machine set to an aggression routine. There is no human connection, no empathy. You can only imagine this as the look given by a gamma AI stripped of its theory of mind in some dim Tri-Tachyon blacksite.\n\n\"The fine,\" he says, \"Is 5,000 credits.\"",
+      "opts": [
+        "Punch the MUA agent in the face and make a break for it",
+        "Pay the fine"
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "lkeMazBarFine5k": {
+      "en": "You pay the fine.\n\n\"Stay safe, citizen.\" The MUA agent produces a perfunctory forge-duplicated smile, \"This place is crawling with terrorist sympathizers.\"\n\nHe leaves.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeMazBarAgentRespBribe": {
+      "en": "The official datapad disappears and a different, somewhat more battered one appears in its place. A credits transfer request awaits your confirmation.\n\n\"You may pay your, ah, fine right here. I understand that you've expressed remorse for the breach of law, so I'll make sure this incident doesn't appear on your record.\"\n\nHe winks.",
+      "opts": [
+        "Transfer the credits",
+        "Punch the MUA agent in the face and make a break for it"
+      ]
+    },
+    "lkeMazBarAgentRespBribe2": {
+      "en": "As the transfer chimes complete, the officer makes a perfectly insincere smile.\n\n\"Stay safe, citizen,\" he says.",
+      "opts": [
+        "\"Hold on. I paid for information - I expect to get it.\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe3": {
+      "en": "Confusion, then a sneer grows on his face.\n\n\"Don't get smart with me, spacer - you don't want to catch me in a bad mood.\" "
+    },
+    "lkeMazBarAgentRespBribe3a": {
+      "opts": [
+        "\"Shall we call up Dardan Kato and explain the bribe I just paid?\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe3b": {
+      "opts": [
+        "\"Shall we call up the administrator and explain the bribe I just paid?\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe3c": {
+      "opts": [
+        "\"Of course. Good day, officer.\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe4": {
+      "en": "His sneer fades. You wouldn't be so stupid, his look says, would you? You give a little nod; yes, you would. You've done far stupider and walked away intact.\n\nBefore long, you've got the dossier on one Nile Virens, local Pather strongman, transferred to your datapad. Contact info, addresses, and a patchy bio. Operates compounds in all the major Luddic population centers. Runs the Path, such as it is, on Mazalot.\n\n\"You deserve each other,\" the officer grumbles as he makes his exit.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lkeMazBarAgentRespPunch": {
+      "en": "A solid blow sends the security officer toppling back into a table which obediently flips, spilling glassware and tipsy spacers across the bar.\n\nThe MuniSec undercovers that were watching you the whole time from the bar leap to their feet, drawing stun prods. \n\nYou manage to avoid them thanks to the shouting, chaos, and your bodyguards' admirable job of running interference without appearing to be associated with you.",
+      "opts": [
+        "Slip out the back door"
+      ]
+    },
+    "lkeMazBarAgentRespPunch2": {
+      "en": "As you slip out of the bar, leaving the sound of breaking glass and shouting behind, you reflect that the MuniSec goons were definitely running holo-rec, so it's not a clean getaway. \n\nBut it's also probably not worth the real authorities making too much a fuss about, either. You wouldn't be the first spacer to run from a brawl, not on Mazalot, not anywhere, and allowances must be made for the commerce your type brings to these worlds.\n\nSomeone will remember, however.",
+      "opts": [
+        "Get back to your $shipOrFleet"
+      ]
+    },
+    "lkeMazBarAgentRespSiyavong": {
+      "en": "This cop is local munisec, and a corrupt bottom-feeder at that. You know that such a bully is easily bullied if they believe you're higher-ranking. And the Persean League Fleet Intelligence Service is an elite among the League, filled with Gens-heirs.\n\n\"Officer.\" You affect the aristocratic accent of Kazeron and its self-assured authority, \"Think very carefully before you respond.\"",
+      "opts": [
+        "Berate the officer"
+      ]
+    },
+    "lkeMazBarAgentRespSiyavong2": {
+      "en": "\"I didn't want to come to this Luddie-infested backwater of a failed terraforming experiment to hunt Pathers, but Intel smelled rot. Do you know what that means? - Don't answer. We have heard reports - disturbing reports - about the accounts of the Mazalot Unification Authority Municipal Security branch.\"\n\nThe officer is on his back heel, sweating. Nearby tables are carefully pretending not to listen to your tirade.\n\n\"'Riddled with Pather credits' is what I've heard. And as you well know per the League's Interstellar Terrorism Statute - which you so helpfully quoted for me - that means that central oversight is empowered to intervene in local affairs.\"",
+      "opts": [
+        "Keep berating"
+      ]
+    },
+    "lkeMazBarAgentRespSiyavong3": {
+      "en": "\"Do you know what that means? Do not respond, officer, I am not finished.\"\n\nYou continue the dress-down, describing the various powers that the central League executive can hammer down upon members found to be involved in abetting terrorism - Mairaath's millions dead were fresh in the minds of the composers of the League's constitution, and the powers enumerated to stop a repeat of the event are far-reaching indeed.\n\nIt is, you reflect, a good thing you paid attention to League history.",
+      "opts": [
+        "Continue berating"
+      ]
+    }
+  }
+}

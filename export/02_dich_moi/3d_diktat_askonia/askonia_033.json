@@ -1,0 +1,415 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_033",
+    "count": 85
+  },
+  "items": {
+    "SDSEintroMacEndHyderFactsD": {
+      "en": "You recall telling Caden that Macario backs Hyder, surely leading to some resentment on Caden's part..."
+    },
+    "SDSEintroMacEndHyderFactsE": {
+      "en": "You recall telling Macario contradictory 'facts' about Hyder's intentions, which did not endear you to him. but will he act against Hyder nonetheless based on any of it?"
+    },
+    "SDHAintroMacarioEndHyder2": {
+      "en": "There is a comms relay in the Askonia system. A nimble and stealthy fleet could sneak in, hack into the relay, and establish a comms-link directly with the Sindrian Diktat military network.\n\nThen you could talk to Hyder and explain the situation.",
+      "opts": [
+        "It'll have to do"
+      ]
+    },
+    "SDHAintroMacarioEnd": {
+      "en": "You take a deep breath.\n\nAnd open your eyes."
+    },
+    "SDSEtalkArroyo": {
+      "en": "The comms connect.\n\n\"You.\" Arroyo doesn't look happy.\n\n\"Your first impulse after that disastrous propaganda cast - yes, I saw it - was to come here?\"\n\nHe makes an exasperated sound. \"Unbelievable.\""
+    },
+    "SDSEtalkArroyoContinueCheckA": {
+      "opts": [
+        "\"Help me Arroyo. You're my only hope.\"",
+        "\"I need your help. You could profit from this.\"",
+        "\"I suppose I can just figure this out on my own.\""
+      ]
+    },
+    "SDSEtalkArroyoContinueCheckB": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkArroyoDidSDdecryptAsk": {
+      "en": "\"I told you I didn't want to get involved,\" he says. \"Remember when you came to me waving around some top-level secret files you stole from the... who was it - oh, right, the leader of the Sindrian Diktat's secret police with a reputation for torture and assassination? Remember that?\"\n\nHe looks away, shaking his head.\n\n\"I make it a policy never to get involved with someone named after an animal. Never ends well.\"",
+      "opts": [
+        "\"I need your help. You could profit from this.\"",
+        "\"Help me Arroyo. You're my only hope.\"",
+        "\"I suppose I can just figure this out on my own.\""
+      ]
+    },
+    "SDSEtalkArroyoOptA": {
+      "en": "He sighs deeply.\n\n\"Unlikely,\" he says, putting his elbows on his desk and his head in his hands. \"But tell me why you think I should have anything to do with... you.\""
+    },
+    "SDSEtalkArroyoOptB": {
+      "en": "\"Unbelievable,\" he says again, disgusted.\n\nHe sighs, deeply, then puts his elbows on his desk and his head in his hands.\n\n\"But fine. Fine. Tell me why you think I should have anything to do with... you.\""
+    },
+    "SDSEtalkArroyoOptC": {
+      "en": "\"No,\" he says, and sighs. \"You can't.\"\n\n\"Look at what a mess you've already made of yourself! I mean- just-\"\n\nWith a consternated expression, he moves his hands, but seems unable to express how to describe the depth of your blundering.\n\nThen he sighs, deeply, then puts his elbows on his desk and his head in his hands. \"Fine. Tell me why you think I should have anything to do with... you.\""
+    },
+    "SDSEtalkArroyoOptsA": {
+      "opts": [
+        "\"I must destroy Macario so Hector Andrada can reign as Supreme Executor.\""
+      ]
+    },
+    "SDSEtalkArroyoOptsB": {
+      "opts": [
+        "\"I want to take down Dolos Macario.\""
+      ]
+    },
+    "SDSEtalkArroyoOptsC": {
+      "opts": [
+        "\"I want to take down Dolos Macario - and the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEtalkArroyoOptsD": {
+      "opts": [
+        "\"I just want to make this whole situation go away.\""
+      ]
+    },
+    "SDSEtalkArroyoOptsE": {
+      "opts": [
+        "\"I need to prove myself to Dolos Macario. Show that he made a mistake.\""
+      ]
+    },
+    "SDSEtalkArroyoOptProHector": {
+      "en": "Arroyo sighs. Then, slowly, he raises his head.\n\nHe adjusts his suit, though it is tailored to effortless perfection, then looks at you directly, expression well past skeptical and nearly within the realm of dismissive.\n\n\"Is that what will make you happy? Fine. Hypothetically, then, let's talk about how you - yourself - get out of this.\"\n\n\"First, forget about 'destroying' Macario.\""
+    },
+    "SDSEtalkArroyoOptTakeMac": {
+      "en": "Arroyo raises his head and straightens his suit, looking at you directly once more. His expression is skeptical, bordering on dismissive.\n\n\"Is that it? Fine. Hypothetically, then, let's talk about how you get out of this. First, forget about 'taking down' Macario.\""
+    },
+    "SDSEtalkArroyoOptTakeMacSD": {
+      "en": "Arroyo raises his head and straightens his suit, looking at you directly once more. His expression is skeptical, bordering on dismissive.\n\n\"Is that it? Fine. Hypothetically, let's talk about how you get out of this. First, forget about all of that.\""
+    },
+    "SDSEtalkArroyoOptGoAway": {
+      "en": "Arroyo raises his head and straightens his suit, looking at you directly once more. His expression is skeptical, bordering on dismissive.\n\n\"Is that it? Fine. That's not... not quite so unrealistic as I expected.\""
+    },
+    "SDSEtalkArroyoOptProMac": {
+      "en": "Arroyo raises his head, looking at you directly. His expression is grotesque.\n\n\"Prove yourself.\"\n\nHe takes a deep breath, bordering on a sigh.\n\n\"To Dolos Macario.\"\n\nHe raises both hands - is that a tremor - to his temples and rubs them, as if to ritualistically fend off an expected headache.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkArroyoOptProMac2": {
+      "en": "\"You understand that he just flushed your reputation into the recycling tank? And, besides, HE has a reputation for torture, kidnapping, assassination, and so on and on and on?\"\n\nHe puts his hands together carefully, as if restraining himself.\n\n\"You don't think he's made his intentions for you clear? You want to... prove yourself.\"",
+      "opts": [
+        "\"Yes. That's what I just said.\"",
+        "\"Perhaps you don't understand the full context here.\"",
+        "\"I don't feel like you have an appreciation for Transcendent Andradan Ideology.\"",
+        "\"He has power. I have power, and I want more. Isn't this obvious?\""
+      ]
+    },
+    "SDSEtalkArroyoOptProMac3a": {
+      "en": "He just stares at you."
+    },
+    "SDSEtalkArroyoOptProMac3b": {
+      "en": "\"Yes!\" He slams his hands down. \"I do!\" "
+    },
+    "SDSEtalkArroyoOptProMac3c": {
+      "en": "\"The,\" he speaks haltingly, bewildered, \"transcendent... what? No! No one cares about any of that. Least of all me!\""
+    },
+    "SDSEtalkArroyoOptProMac3d": {
+      "en": "\"I... guess,\" he says, his expression at trying to wrap his mind around your statements somehow grotesque."
+    },
+    "SDSEtalkArroyoOptProMac4": {
+      "en": "He lets the air out of his lungs, a sound of existential pain. After a moment, he seems to recover.\n\n\"No! Forget all of that. Clear your head. You want to live to enjoy riches and power? Smarten up!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkArroyoOptSolution": {
+      "en": "\"What you have, captain,\" he slaps one hand in the other. \"Is a PR problem. A big one. But we've got tools for that. Does anyone still talk about Daedaleon? Nope!\""
+    },
+    "SDSEtalkArroyoSolutionOptsA": {
+      "opts": [
+        "\"I fail to see what this has to do with Transcendent Andradan Ideology.\""
+      ]
+    },
+    "SDSEtalkArroyoSolutionOptsB": {
+      "opts": [
+        "\"Daedaleon?\""
+      ]
+    },
+    "SDSEtalkArroyoSolutionOptsC": {
+      "opts": [
+        "\"What does this have to do with showing Macario his error?\""
+      ]
+    },
+    "SDSEtalkArroyoSolutionOptsD": {
+      "opts": [
+        "\"You mean that moon Tri-Tachyon turned into an exotic radiation-spewing death-trap?\""
+      ]
+    },
+    "SDSEtalkArroyoOptGoAway2a": {
+      "en": "\"Exactly!\" \n\nHe's starting to look a bit more cheerful.\n\n\"We're going to fix your reputation. Some of it, anyway.\""
+    },
+    "SDSEtalkArroyoOptGoAway2b": {
+      "en": "\"Let's keep focused on the problem we're trying to solve here, captain.\" He points, \"Your reputation.\"\n\nHe's starting to look a bit more cheerful."
+    },
+    "SDSEtalkArroyoOptGoAway2c": {
+      "en": "Arroyo gapes for a moment, then says - perhaps not quite shouts - \"No! Stop that, stop trying to tell me - anyone - about his transparent ideology!\"\n\n\"Stars above,\" he says, palm to his face. \"You sound like a malfunctioning sub-gamma assistant.\"",
+      "opts": [
+        "\"If you can't respect the transcendent ideology of Philip Andrada, then we have nothing to talk about.\"",
+        "\"I apologize. You were saying?\""
+      ]
+    },
+    "SDSEtalkArroyoOptGoAway2d": {
+      "en": "\"Focus on the problem we're trying to solve here.\" He points. \"Your reputation!\"\n\nHe's starting to look a bit more cheerful."
+    },
+    "SDSEtalkArroyoOptRep1a": {
+      "opts": [
+        "\"I can handle my own reputation, thanks.\"",
+        "\"Is this going to be expensive?\"",
+        "\"What do you propose?\""
+      ]
+    },
+    "SDSEtalkArroyoOptRep1b": {
+      "opts": [
+        "\"I can handle my own reputation, thanks.\"",
+        "\"Is this going to be expensive?\"",
+        "\"What do you propose?\"",
+        "\"I don't care about that. I want to take down Macario.\"",
+        "\"I don't care about that. I want to destroy the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRep2a": {
+      "en": "\"No, you can't,\" he says. \"That's why you're here.\""
+    },
+    "SDSEtalkArroyoOptRep2b": {
+      "en": "\"Not in the long run,\" he says."
+    },
+    "SDSEtalkArroyoOptRep2e": {
+      "en": "\"With half the Sector's meat-head bounty hunters trying to kill the number one terrorist on Macario's list and the other half merely suspecting you're a baby-killer?\"\n\n\"You need to get your act together. Fix your reputation, gather allies, then you can even begin to consider hitting back. I've got a contact in a PR firm that can clean things up for 50,000 credits.\"",
+      "opts": [
+        "Accept",
+        "\"No, I can handle it.\"",
+        "\"I'd like to, but I can't afford it.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRep3Deny": {
+      "en": "\"You sure? That'd be letting Dolos Macario tell the story.\"",
+      "opts": [
+        "\"I'm sure.\"",
+        "\"I'd like to, but I can't afford it.\"",
+        "\"Fine, I accept.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRep3Deny2": {
+      "en": "He shrugs."
+    },
+    "SDSEtalkArroyoOptRep3afford": {
+      "en": "\"You can't afford...\" Arroyo rubs his eyes. \"Okay. Too bad, I guess.\""
+    },
+    "SDSEtalkArroyoOptRep3Accept": {
+      "en": "\"Good,\" he says, though clearly isn't allowing himself to sound pleased. \"The first rational decision you've made since...\"\n\nHe considers.\n\nThen waves a hand. \"Whenever. Anyway, they'll get it done. You'll see.\""
+    },
+    "SDSEtalkArroyoOptRep3Outro": {
+      "en": "\"Now all you need to do,\" he leans back, hands behind his head. \"Is lay low. Stay out of trouble. Let things calm down, let your investments mature. Collect the interest, re-invest.\"",
+      "opts": [
+        "\"The situation in the Sindrian Diktat must be addressed.\"",
+        "\"I'm not sure that's a realistic outcome, Rayan.\"",
+        "\"Sit it out? Not my style, Rayan.\"",
+        "\"Good plan. I'll do it.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRep4": {
+      "en": "Arroyo sighs, and closes his eyes. \"Somehow I thought you'd say that.\""
+    },
+    "SDSEtalkArroyoOptRep4a": {
+      "en": "\"Don't call me Rayan,\" he snaps."
+    },
+    "SDSEtalkArroyoOptRep4b": {
+      "en": "\"Don't call me Rayan,\" he snaps."
+    },
+    "SDSEtalkArroyoOptRep4c": {
+      "en": "He sits up, giving you a suspicious look.",
+      "opts": [
+        "\"I was kidding. I still need to deal with the situation in Askonia.\" ",
+        "\"I'm serious. I'm going to try to lay low.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRep4cAlt": {
+      "en": "He sits up, giving you a suspicious look.",
+      "opts": [
+        "\"I was kidding. I still need to deal with the situation in Askonia.\" ",
+        "\"I'm serious. I'm going to try to lay low.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRepLow1": {
+      "en": "\"Good.\" He nods. \"Smart.\"\n\n\"I also should tell you. I've heard... grumbling. About you meddling in Askonia.\" His hand comes up. \"I don't care if you meant to or not, it's immaterial. Point is, a couple fellow Company executives got the idea that their profits would be better off if your operations were closed.\"\n\n\"Permanently.\"",
+      "opts": [
+        "\"Someone's trying to kill me?\""
+      ]
+    },
+    "SDSEtalkArroyoOptRepLow2": {
+      "en": "\"Yeah.\"\n\nHe leans back. \"So be careful.\"",
+      "opts": [
+        "\"Who is it? How? I'd like some information.\""
+      ]
+    },
+    "SDSEtalkArroyoOptRepLow3": {
+      "en": "Arroyo's expression doesn't change.\n\n\"That's all I've got. Like I said, rumors. And I'm not about to go digging around in the dirt of these trigger-happy ladder-climbers. It's called 'self preservation' and you should consider learning about it. Don't get killed. I'd be...\"\n\nHe trails off, considering his words. None seem to come to him.\n\n\"Got work to do,\" he says quickly. \"Arroyo out.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkArroyoOptRepLow4": {
+      "en": "You'll just have to watch your back and react as other parties make their moves.\n\nWhether a murderous Tri-Tachyon executive or would-be Supreme Executor."
+    },
+    "SDSEtalkArroyoOptAndradaOut": {
+      "en": "\"I guess not,\" he says. \"You're unbelievable.\"\n\nHe turns away, one hand reaching for what you assume is the comms cut-off.\n\n\"By the way, a 'fellow' Company executive got it in their head that you were interfering with their profits. Watch your back, because I'm not going to do it anymore.\"\n\nHe turns to look over his shoulder. \"This? It's over. Have a nice life.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkArroyoOptAndradaOut2": {
+      "en": "Arroyo has made his position clear.\n\nYou'll just have to watch your back and react as other parties make their moves - or contact stronger, more willing allies.\n\nWhether by some murderous Tri-Tachyon executive or some pretender Supreme Executor, you will be stopped by no one."
+    },
+    "SDSEtalkInesis": {
+      "en": "The comms snap into focus.\n\n\"Captain $PlayerLastName.\" He makes a thin smile. \"I've seen a holo-cast that's been very unkind to your public image.\"\n\n\"Don't worry,\" he says, looking magnanimous. \"I don't believe a word of it.\""
+    },
+    "SDSEtalkInesisNotFirst": {
+      "opts": [
+        "\"Inesis. I want to discuss a problem in Askonia...\""
+      ]
+    },
+    "SDRtalkInesisTalkHelpLaterSDR": {
+      "opts": [
+        "\"Inesis. I want to discuss Askonia...\""
+      ]
+    },
+    "SDSEinesisProHector": {
+      "opts": [
+        "\"I intend to ensure Hector becomes Supreme Executor. All other considerations are secondary.\""
+      ]
+    },
+    "SDSEinesisProSD": {
+      "opts": [
+        "\"I want to remove Macario's corrupting influence from the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEinesisMacPersonal": {
+      "opts": [
+        "\"I'm more worried about taking out Dolos Macario.\""
+      ]
+    },
+    "SDSEinesisMacIdealistic2": {
+      "opts": [
+        "\"I'm more worried about what Macario is doing to the Sector.\""
+      ]
+    },
+    "SDSEinesisMacNeutral": {
+      "opts": [
+        "\"Honestly, I'm trying to avoid getting entangled in any of this. Can you help?\""
+      ]
+    },
+    "SDSEinesisMacDefaultOpt": {
+      "opts": [
+        "\"Consider me reassured.\""
+      ]
+    },
+    "SDSEinesisMacDefault": {
+      "en": "\"Consider me pleased to have provided such comfort,\" Inesis says, installing a pleasant response on his face.\n\n\"Nonetheless, I can only expect you've come to me because you are interested in organizing a response to Macario's provocative act of defamation.\"",
+      "opts": [
+        "\"Yes, I believe your skillset could prove useful to those ends.\"",
+        "\"You're smarter than you look, Faro.\"",
+        "\"No, I really am just trying to avoid getting entangled in this. Can you help?\""
+      ]
+    },
+    "SDSEinesisWorriedMacarioA": {
+      "en": "\"'Taking out',\" he says, giving you a look, smile fixed.\n\n\"An emotional response is logical, for among spacers you must maintain a certain aura of 'danger' to disincentivize hostile action against your property, particularly when operating in low-trust, high-violence interfactional volumes.\" He pauses. \"The far fringe of civilized space.\"\n\n\"If I may be so bold as to infer your purpose: you wish to ask for MY help in 'taking out' Dolos Macario.\"\n\nHe watches you, a pleasant expression installed on his face.",
+      "opts": [
+        "\"I suspect your skillset would be useful for accomplishing my objective.\"",
+        "\"You're smarter than you look, Faro.\""
+      ]
+    },
+    "SDSEinesisJustHector": {
+      "en": "\"Do not be so quick to discard your self-interest, captain,\" he says, smile fixed. \"I know the 'transcendent philosophy' makes much of self-sacrifice, but in my reading Philip Andrada always considered it a quality best found in... others.\"\n\n\"I cannot help but recognize the genius of Philip Andrada.\"",
+      "opts": [
+        "\"We were speaking of Hector Andrada.\""
+      ]
+    },
+    "SDSEinesisWorriedMacarioD": {
+      "en": "\"'Remove',\" he says, giving you a look, smile fixed.\n\n\"I admit that I share something of your sentiment concerning Mr. Macario; while his ministry is an excellent customer of certain Tri-Tachyon data gathering and processing services, our strategic predictors estimate that his leadership shows a negative impact on market confidence... even outside of Askonia.\"\n\nWith these last words, Inesis shakes his head with moderate disappointment.",
+      "opts": [
+        "\"We must remove Macario and support Hector.\"",
+        "\"Perhaps we can just support Hector. He's an Andrada - he will handle Macario.\"",
+        "\"Let's discuss some other possibilities first...\""
+      ]
+    },
+    "SDSEinesisMacarioA1a": {
+      "en": "\"Doubtless.\" His smile is automatic."
+    },
+    "SDSEinesisMacarioA1b": {
+      "en": "\"I will accept that as a compliment, captain.\"\n\nHis smile is automatic."
+    },
+    "SDSEinesisMacarioB": {
+      "en": "\"Destruction?\" He gives you a look."
+    },
+    "SDSEinesisMacario4": {
+      "en": "\"Given that violent conflict is projected with near-certainty - our strategic predictors are quite clear on this point - we are well-positioned to secure long-term profits from new growth opportunities.\"\n\n\"As such, it is in our interests - Tri-Tachyon, Director Glamor-Rotanev's division, and of course my own portfolio - to minimize devastation to Askonian economic infrastructure.\"\n\n\"So,\" he folds his hands neatly. \"Tell me how we make your vendetta against Dolos Macario align with our interests.\""
+    },
+    "InesisSDSEalignOptReconsider": {
+      "en": "He raises his eyebrows, ever optimistic."
+    },
+    "InesisSDSEalignOptJustMac": {
+      "opts": [
+        "\"I just want to see that Macario is destroyed.\""
+      ]
+    },
+    "InesisSDSEalignOptAchilles": {
+      "opts": [
+        "\"Simple - support Achilles' bid to become Supreme Executor.\""
+      ]
+    },
+    "InesisSDSEalignOptHectorNoMac": {
+      "opts": [
+        "\"Help me put Hector in charge - without Macario. Then he can truly reign.\""
+      ]
+    },
+    "InesisSDSEalignOptHector": {
+      "opts": [
+        "\"Support Hector's claim. He's an Andrada - he will handle Macario.\""
+      ]
+    },
+    "InesisSDSEalignOptRebels": {
+      "opts": [
+        "\"Help me destroy the Sindrian Diktat by supporting the rebel United Front.\""
+      ]
+    },
+    "InesisSDSEalignOptWait": {
+      "opts": [
+        "\"I've changed my mind. I'm just going to wait and see what happens.\""
+      ]
+    },
+    "InesisSDSEalignOptImpasse": {
+      "opts": [
+        "\"It looks like we can't come to an agreement.\""
+      ]
+    },
+    "InesisSDSEalignOptSelf": {
+      "en": "\"You?\"\n\nInesis' face ripples strangely.\n\nThe silence extends uncomfortably.",
+      "opts": [
+        "\"Yes, me. If Philip Andrada could conquer Askonia, so can I.\""
+      ]
+    },
+    "InesisSDSEalignOptSelf2": {
+      "en": "He blinks, once.\n\n\"Fascinating.\"",
+      "opts": [
+        "\"I'm asking how you will assist me. I will reward my supporters.\""
+      ]
+    },
+    "InesisSDSEalignOptSelf3": {
+      "en": "\"No doubt,\" he says.\n\n\"Well. What a... bold proposal, captain. Quite exceptional. Thank you for sharing your intentions with me.\"\n\nHe refolds his hand neatly, and politely.\n\n\"Well,\" he says, putting a smile on his face. \"Two items do come to mind, if I may review them with you. It'll take but a moment.\"",
+      "opts": [
+        "\"Proceed.\""
+      ]
+    }
+  }
+}

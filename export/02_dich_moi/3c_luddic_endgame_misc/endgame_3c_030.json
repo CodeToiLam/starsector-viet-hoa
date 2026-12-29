@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_030",
+    "count": 68
+  },
+  "items": {
+    "BFFItalkToEngineer11d": {
+      "opts": [
+        "\"So it's not a known forge.\""
+      ]
+    },
+    "BFFItalkToEngineer11e": {
+      "opts": [
+        "\"Anything else?\""
+      ]
+    },
+    "BFFItalkToEngineer12": {
+      "en": "\"That's all I got, captain,\" she says, reversing the specimen insertion procedure and returning your containment vessel. \"Good mystery. Hope it doesn't get you shot.\"\n\nShe hands the vessel to Bornanew, then claps her hands together. \"That'll be 10,000 credits.\""
+    },
+    "BFFItalkToEngineer12optDev1": {
+      "opts": [
+        "DEV set player.ethosCynical to 2"
+      ]
+    },
+    "BFFItalkToEngineer12optDev2": {
+      "opts": [
+        "DEV set player.ethosMercenary to 2"
+      ]
+    },
+    "BFFItalkToEngineer12optC": {
+      "opts": [
+        "\"$global.jethroName?\""
+      ]
+    },
+    "BFFItalkToEngineer12optA": {
+      "opts": [
+        "\"Uh...\""
+      ]
+    },
+    "BFFItalkToEngineer12optB": {
+      "opts": [
+        "\"Of course.\" (pay)"
+      ]
+    },
+    "BFFItalkToEngineer12optD": {
+      "opts": [
+        "\"You serve the Church. Is this not corruption, $jethroName?\""
+      ]
+    },
+    "BFFItalkToEngineer13a": {
+      "en": "She looks between you and Bornanew.\n\n\"Didn't you tell your captain about the fee?\" She asks.\n\nYou'd swear, Bornanew is almost blushing."
+    },
+    "BFFItalkToEngineer13b": {
+      "en": "You transfer the credits to Senior Engineer Tanaica's accounts while $global.jethroName holds the vessel.\n\nPresumably she'll forward payment for lab expenses to the Church-approved Manufactoria Guild.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItalkToEngineer13bMerc": {
+      "en": "You transfer the credits to Senior Engineer Tanaica's accounts while $global.jethroName holds the vessel.\n\nPresumably she'll forward payment for lab expenses to the Church-approved Manufactoria Guild. Or not.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItalkToEngineer13corruption": {
+      "en": "His neutral expression flickers.\n\n\"I... yes, the captain is correct. You are paid to serve the Church, and this,\" he hefts the ersatz reliquary, \"is business of the Church.\"\n\n\"Right you are,\" says Senior Engineer Tanaica through a tight smile. \"Good day, captain.\"\n\nHer eyes flick at Bornanew. \"Novice.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItalkToEngineer13corruption2": {
+      "en": "Bornanew's tone was righteous, but without heart. You suspect he was not going to make an issue of the 'payment' until you brought it up.\n\nAs you return to your shuttle he gives you a look- guilt?\n\n\"Such things are not uncommon even in the shadow of the Church,\" he says. \"And elsewhere. I'm sure you well know.\"\n\nBornanew returns his attention to his datapad. He's making his 'thinking face'.\"",
+      "opts": [
+        "\"Out with it, $global.jethroName.\""
+      ]
+    },
+    "BFFItalkToEngineer13c": {
+      "en": "He recovers quickly. \"I, of course,\" he awkwardly hands the ersatz reliquary to you then draws an off-brand datapad from his robes. Engineer $personLastName blinks at it.\n\n\"I can pay from the, uh, accounts of The Reverend Archcurate Sophronia Jaspis... here.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFItpostEngJethroTalk1": {
+      "en": "You return to your shuttle. \n\nBornanew's attention is uncharacteristically focused on his datapad. He's making his 'thinking face'.",
+      "opts": [
+        "\"Out with it, $global.jethroName.\""
+      ]
+    },
+    "BFFItpostEngJethroTalk2": {
+      "en": "\"Ulmus Pond,\" he says. Then looks up at you.\n\n\"That strange little man from Menes Yaribay's party. Obviously an agent for the Luddic Path. That the Path would have eyes and influence on Menes is no surprise. But if he's the one that supplied the glove...\"\n\n\"We need to get to him,\" he says. \"Confront him. Compel him to talk.\"",
+      "opts": [
+        "\"Guess we're going back to Olinadu.\""
+      ]
+    },
+    "BFFItpostEngJethroTalk2know": {
+      "en": "\"Ulmus Pond,\" he says. Then looks up at you. \"He's a Pather agent,\" Bornanew says as if it were the most obvious thing in the world.\n\n\"We spoke briefly at Menes' party,\" he explains. \"The circumstantial evidence is convincing enough, but it was his heretical understanding of theology which I found truly damning.\"\n\n\"We need to get to him,\" he says. \"Confront him. Compel him to talk.\"",
+      "opts": [
+        "\"Guess we're going back to Olinadu.\""
+      ]
+    },
+    "BFFItpostEngJethroTalk3": {
+      "en": "\"Guess so,\" he replies. \"We may not wish to draw any attention from Menes, of course...\"\n\nThe shuttle docks with your flagship.",
+      "opts": [
+        "\"I'll handle it. I can be very discreet.\""
+      ]
+    },
+    "BFFItpostEngJethroTalk3didRaid": {
+      "en": "\"Guess so,\" he replies. \"But perhaps... Menes' might not be pleased to see us show up.\"\n\nThe shuttle docks with your flagship.",
+      "opts": [
+        "\"I'll handle it. I can be very persuasive.\""
+      ]
+    },
+    "BFFItpostEngJethroTalk4": {
+      "en": "You step off the shuttle."
+    },
+    "BFFIulmusPondGreeting": {
+      "en": "The comms signal hits a holding signal and waits. And waits. You have your comms officer take over to watch the link and make a few inquiries.\n\nWithin minutes, a comms request alert appears. It's Bornanew on an internal link.",
+      "opts": [
+        "Open the comm link"
+      ]
+    },
+    "BFFIulmusPondNotHere": {
+      "en": "\"Captain,\" he says. \"I apologize for the interruption.\"\n\n\"Ulmus Pond is not on Olinadu.\"",
+      "opts": [
+        "\"You're sure. How do you know this?\""
+      ]
+    },
+    "BFFIulmusPondNotHere2": {
+      "en": "\"The Knights have... sources,\" he says carefully. \"I am sworn not to reveal them.\"",
+      "opts": [
+        "\"Your oath. Of course.\""
+      ]
+    },
+    "BFFIulmusPondNotHere3": {
+      "en": "\"Yes.\" Bornanew clears his throat.\n\n\"The word is that he has fled to Chalcedon on a tramp freighter, a smuggler, known to move materiel for the Luddic Path.\"",
+      "opts": [
+        "\"Does an innocent man run?\"",
+        "\"Then we follow.\""
+      ]
+    },
+    "BFFIulmusPondNotHere4a": {
+      "en": "He turns his head. \"He might, if he had to. But I suspect that Ulmus is not an innocent man.\""
+    },
+    "BFFIulmusPondNotHere4b": {
+      "en": "\"I pray that if we move quickly, we can find him on Chalcedon.\""
+    },
+    "BFFIupNotHereConvOptA": {
+      "opts": [
+        "\"Nav, set a course.\""
+      ]
+    },
+    "BFFIupNotHereConvOptB": {
+      "opts": [
+        "\"What's Ulmus Pond's role? What does finding him do for us?\""
+      ]
+    },
+    "BFFIupNotHereConvOptC": {
+      "opts": [
+        "\"What if these are pirates, or a major faction misleading us?\""
+      ]
+    },
+    "BFFIupNotHereConvOptD": {
+      "opts": [
+        "\"Before we act, let us speak of your Knights' 'sources'.\""
+      ]
+    },
+    "BFFIupNotHereConvOptE": {
+      "opts": [
+        "\"Could your queries have revealed our intentions?\""
+      ]
+    },
+    "BFFIupNotHereWhatRole": {
+      "en": "\"He would be - have been - well placed as a bridge for some element of the Luddic Path to influence Menes Yaribay. He would be the source of the relic.\""
+    },
+    "BFFIupNotHereSourcesA": {
+      "en": "\"I cannot,\" he says. \"But I assure you they are as reliable as any heretic, guilty soul, or criminal.\" His look softens, \"Do trust that I am not simply asking around a spacer bar for a lead.\"\n\nA moment, then he gives a nod, almost a bow. \"Um. I do not condemn your methods. Your directness has oft proven effectual.\""
+    },
+    "BFFIupNotHereSourcesB": {
+      "en": "\"It could be either.\" Bornanew folds his hands together. \"But we must look first where the light of truth shines brightest, dim though it may be, or known only by distinction against the shadow of deceit.\""
+    },
+    "BFFIupNotHereIntentions": {
+      "en": "\"It is always possible.\" Bornanew meets your eyes, steady. \"The Knights pursue heretics and criminals as routine, and my inquiries were worded to imply my interest lay not upon Ulmus Pond himself, nor the Menes situation. Though, of course, you and I are already known to be associated with both.\"\n\n\"Expediency anticipates risk. I beg you trust my judgment in this matter.\""
+    },
+    "BFFIulmusPondNotHereOut": {
+      "en": "Nav responds instantly to your orders.\n\nBornanew's image flickers with compression-grain from his cheap datapad.\n\n\"I pray that Ulmus Pond's hasty flight has not unwittingly forewarned heretic militants...\"",
+      "opts": [
+        "\"If we're quick, we won't need to pray.\" (cut the link)"
+      ]
+    },
+    "BFFIulmusStartOption": {
+      "opts": [
+        "Find where Ulmus Pond is hiding"
+      ]
+    },
+    "BFFIulmusPrestart1": {
+      "en": "Chalcedon rotates in the primary display before you.\n\nBornanew is at your side, tapping at his off-brand datapad, looking for all the worlds like a toy in his large hands.\n\n\"My sources indicate that a man matching the description of Ulmus Pond is almost certainly in a safehouse... here.\"\n\nA highlighted point appears on the globe, some logistical center in the scablands trailing like a stain from the primary spaceport.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIulmusPrestart2": {
+      "en": "Bornanew watches the point as the globe obligingly comes to a gentle stop. The highlighted section detaches from the globe, which collapses away, and spreads into a tactical overview.\n\n\"He acts like a man drowning, grasping for help without concern for his rescuers.\" He turns from the globe toward you, \"In OPSEC terms, of course. He could have easily disappeared.\"\n\nA bitter smile appears, \"As once I did.\"",
+      "opts": [
+        "\"Tactical, prep a shuttle. Let's have a chat with Ulmus Pond.\""
+      ]
+    },
+    "BFFIulmusPrestart3": {
+      "en": "Bornanew has his notebook and cheap old datapad packed in a satchel made of what looks like leather. You've heard of the primitive process the Luddics are said to use to produce the material; the skin of an animal is stripped then stewed, somehow, with its own waste products. It sounded unbearably primitive when described. Anti-Luddic misinformation, perhaps, because you don't detect the smell of feces at all.\n\n\"How shall we approach this?\" Bornanew asks. \"Like in MuniSec dramas- one of us is friendly to the subject, the other hostile?\"",
+      "opts": [
+        "\"I'll be the bad guy.\"",
+        "\"You be the bad guy.\""
+      ]
+    },
+    "BFFIulmusPrestartBornGood": {
+      "en": "Bornanew nods. Perhaps you're imagining it, but is that relief in the set of his eyes?"
+    },
+    "BFFIulmusPrestartBornBad": {
+      "en": "Bornanew nods. Perhaps you're imagining it, but you feel like a coldness comes into the set of his eyes."
+    },
+    "BFFIulmusPrestartLoadout1": {
+      "en": "Your personal security team has been briefed, and are dressed as a mix of common spacers, local techs, and Luddic laborers. Their arsenal is multitude and well-concealed."
+    },
+    "BFFIulmusPrestartLoadout2a": {
+      "en": "Your own hand finds your trusty sidearm, a matte polycarbonate pistol. An ideal firearm for use in tight spaces, its mass rests securely in your holster."
+    },
+    "BFFIulmusPrestartLoadout2b": {
+      "en": "You, of course, have your clutch of devilish little grenades built to resist milliradar detection. Fearful and unexpected, they trigger with a practiced twitch from your hand."
+    },
+    "BFFIulmusPrestartLoadout2c": {
+      "en": "And you have hidden a vicious ceramic vibroknife on your person. It is not a tool to be underestimated, for when deployed by surprise it can even disable light power-armored opponents."
+    },
+    "BFFIulmusPrestartLoadout2d": {
+      "en": "You are protected by a subtler weapon, a tiny capsule of spray-poison within your cuff. Hold your breath as it is deployed with a casual wave, and the target next to you will simply die as if of a massive, unexpected heart-attack."
+    },
+    "BFFIulmusPrestartLoadout2e": {
+      "en": "You, of course, have a monomolecular wire hidden in a false fingertip, ready to deploy into an invisible cutting edge with but a short, sharp twist. It is a venerable weapon favored by assassins of a certain class."
+    },
+    "BFFIulmusPrestartLoadout2f": {
+      "en": "You, of course, need trust nothing more than your limbs. Starship combat is mass and energy applied at scale; absurdly reduced to the scale of the human body, the mechanics applied are not completely dissimilar."
+    },
+    "BFFIulmusPrestartLoadout2g": {
+      "en": "Your hand finds the hilt of your officers' sword at your side, the mass of a steel blade a comfort shared with warriors dating to the primitive conflicts of Old Earth."
+    },
+    "BFFIulmusPrestartLoadout2done": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIulmusStart": {
+      "en": "You stand with Bornanew in an uncomfortably narrow alley. The sky above sends nasty rivulets of fluid down the conduits and moldy canopies that diffuse the light into a flattening murk.\n\nYour security team is invisible, discreet in nearby alcoves and rooftops.\n\n$global.jethroName runs his hands over a door, as if feeling under it's moisture-warped surface for a clue."
+    },
+    "BFFIulmusStart2a": {
+      "en": "\"Ready, captain?\" he asks. \"Remember, you're the good guy.\"",
+      "opts": [
+        "\"I'm ready.\"",
+        "\"You're sure he's here?\""
+      ]
+    },
+    "BFFIulmusStart2b": {
+      "en": "\"Ready, captain?\" he asks. \"Remember, you're the bad guy.\"",
+      "opts": [
+        "\"Don't you forget it.\"",
+        "\"You're sure he's here?\""
+      ]
+    },
+    "BFFIulmusStart3a": {
+      "en": "\"I am,\" he says."
+    },
+    "BFFIulmusStart3": {
+      "en": "Bornanew takes a step back then slams a powerful leg into a worn spot, about waist-high. With a sharp crack, the entire door falls inward, crumbling hinges and locking mechanism still attached.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "BFFIulmusStart4": {
+      "en": "Bornanew charges inside. You follow his steps through an entryway, plastic rain cloaks mildewing, through a prefab kitchen and wash unit stained the yellow of old teeth. A sitting area, chair toppled. There's a muffled thump from above.\n\nBornanew glances at you, his eyes giving a bounce upwards. Ulmus Pond.",
+      "opts": [
+        "Find a way upstairs"
+      ]
+    },
+    "BFFIulmusStart5": {
+      "en": "A moment of frantic search reveals the narrow stairwell behind a loose wall-panel.\n\nBornanew pounds up the stairs, and you follow.\n\nIn his half-second lead, Bornanew has caught Ulmus Pond in a bearhug, Pond's skinny arms still grabbing at the loosened attachment-points of a sheet of translucent plastic which lies between him and the lightwell; escape. Pond loses his grip with a cry of despair as Bornanew pulls him away.\n\nThe window panel snaps back into place.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIulmusTalkPcBad": {
+      "en": "\"Ulmus Pond,\" Bornanew roars with overbearing gusto, \"This is no season to be opening a window!\"\n\n\"Sit, I insist, before you hurt yourself! We are doubly blessed to find you so well. You must understand our fear- no answer to comms, rumors of kidnappings... Menes has been worried sick about his very good friend.\"\n\nThe bear-hug has turned into something like a side-grab as Bornanew sets Pond bodily onto the cot beside him. You're not sure if the creaking is from the cheap furniture or Pond' ribs.",
+      "opts": [
+        "\"More than worried. He suspects you, Pond. We're going to get answers.\"",
+        "\"Easy $global.jethroName. Ulmus only had good intentions I'm sure.\""
+      ]
+    },
+    "BFFIulmusTalkPcBad1a": {
+      "en": "\"A- answers?\" Pond's eyes go wider still as he gasps for breath. \"I, um, appreciate your concern but I'm fine, here. Nothing is the matter, truly!\"\n\n\"Look at him, captain,\" Bornanew says. \"He's an innocent. He'd tell us straightaway if some ill-intentioned party were taking advantage of his good nature.\"",
+      "opts": [
+        "\"No, I think Ulmus is behind it. We should do an active scan on his brain.\"",
+        "\"Perhaps you're right, he does look pretty innocent.\""
+      ]
+    },
+    "BFFIulmusTalkPcBad2a": {
+      "en": "\"Ulmus?\" Bornanew looks at you, shocked at the idea. \n\n\"...'active' scan?\" Ulmus manages to squeak.\n\n\"The captain would never,\" insists Bornanew. \"You're a merchant, a middleman. You just wanted to help your friend Menes find a unique object for his collection. Isn't that right?\" He gives Ulmus another squeeze.\n\n\"Y-yes, that's right,\" Ulmus says, looking between you and Bornanew. \"I, uh, I set up connections. Deals. I help people!\"",
+      "opts": [
+        "\"So you admit you 'helped' Menes buy a fake relic from the Pathers!\""
+      ]
+    },
+    "BFFIulmusTalkPcBad1b": {
+      "en": "Bornanew tips his head, giving you a confused look. \n\n\"The good captain here thought someone,\" he pauses to give you a consternated expression, \"-might be taking advantage of Menes. $PlayerHeOrShe wants to eliminate all suspects.\"\n\n\"I, for one, insisted to Menes that you must be the victim of some terrible scheme, and that I would pray for you, and, better yet, as a Knight of Ludd carry out my sworn duty to protect the faithful and innocent alike.\"\n\nBornanew gives Pond a squeeze to emphasize how safe he is, now.",
+      "opts": [
+        "\"Ulmus is behind it. We should perform an active scan on his brain.\"",
+        "\"On second thought, I don't think Ulmus had anything to do with it.\""
+      ]
+    },
+    "BFFIulmusTalkPcBad2b": {
+      "en": "Bornanew tips his head, giving you a confused look.\n\n\"The captain here told me,\" he pauses to give you a consternated expression, \"-he thought you were working for Pathers, to sell Menes a fake relic to cause discord and make off with his credits. The captain told me $playerHeOrShe wanted to test an invasive brain-interfacer $playerHeOrShe found in some ruin on the fringe to discover the truth inside your head.\"\n\nPond's eyes go wide at the mention of 'brain-interface'.\n\n\"I, for one,\" Bornanew says reassuringly, \"insisted that the plan was crude and unnecessary. Surely you're the victim of a terrible scheme...\"",
+      "opts": [
+        "\"Ah... yes, that's right. We really should try the brain-interfacer.\"",
+        "\"'Brain-interfacer'? What is this nonsense $global.jethroName?\""
+      ]
+    },
+    "BFFIulmusTalkPcBad3a": {
+      "en": "\"I didn't know they were Pathers!\" Pond shouts.\n\nBornanew pretends shock at the notion, looking at Ulmus and shaking his head.\n\n\"Or that it was a fake! I swear, I'm a legitimate entrepreneur! I've been set up. I have enemies, Menes has enemies, they- they must have set me up!\"",
+      "opts": [
+        "\"Yet you ran. Right back to your Pather masters on Chalcedon.\""
+      ]
+    },
+    "BFFIulmusTalkPcBad3b": {
+      "en": "Bornanew tips his head, giving you a confused look.\n\n\"Now's not the time to play coy, captain. Your illegal brain-interfacer,\" he stresses the words, \"which you proposed could 'scientifically prove' Pond's connection to a Pather network with only 'minimal damage'.\"\n\nPond looks rapidly between you and Bornanew, both scared and confused. \"Minimal da-\" he begins, then shifts course to avoid the subject entirely. \"I didn't know they were Pathers!\" he pleads.\n\n\"Or that it was a fake! I swear, I'm a legitimate entrepreneur. There's no need for brain-scans or, or- I've been set up! I have enemies, Menes has enemies, they- they must have set me up!\"",
+      "opts": [
+        "\"But you ran, Ulmus. Right back to your Pather masters here on Chalcedon.\""
+      ]
+    },
+    "BFFIulmusTalkPcBad4a": {
+      "en": "\"I-I had no... you don't understand,\" Ulmus squirms.\n\nBornanew jumps in to direct Ulmus' narrative. \"He must have been threatened,\" he says. \"Blackmail! Of course. You help us find out who's really behind this! We'll make sure you're safe.\"",
+      "opts": [
+        "\"If, and only if, $global.jethroName, he helps us. Otherwise he goes to the Inquisitors.\""
+      ]
+    },
+    "BFFIulmusTalkPcBad5a": {
+      "en": "\"Surely there is no need to bring them in it,\" Bornanew puts on a look of saintly compassion.\n\n\"I know in my heart that Ulmus wants to confess and be absolved of his sins, of his crimes. He wants to leave this terrible time behind him and live a good life.\"\n\nPond's eyes go teary. \"Y-yes, yes. I'll confess! I'll do penance, I'll pray! I'll tell you whatever you need. By Ludd, I beg forgiveness!\"",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_004",
+    "count": 100
+  },
+  "items": {
+    "HorusAskFortunaVisionLeague": {
+      "en": "\"Fortuna Kato is a patriot of the League, I will be the first to acknowledge that,\" he says carefully.\n\n\"Though her... precise interpretation of all which is implied by that statement varies somewhat with my own views.\"\n\n\"Nonetheless, she holds ideals higher than Reynard Hannan's crude power-seeking, I think. She is not so cynical, but she is proud - and takes more than enough pride in her Gens.\""
+    },
+    "HorusAskFortunaLuddicDardan": {
+      "en": "\"Ah, so you've met Dardan Kato,\" he says. \"Demarchon of Mazalot.\"\n\n\"The Church of Galactic Redemption... yes, well, relations are complex. Particularly for Gens Kato. There's something of a family history going back to Mayasura...\"\n\nHe pauses uncomfortably. \n\n\"It is not my story to tell, so I shan't. Nonetheless, I do believe it is a weakness that certain of the Gens allow old hatreds to kindle new. Beyond a personal ugliness of manners, it produces... friction within the League, which ought accept all peoples provided they respect our common rights of polity and person.\""
+    },
+    "HorusTalkAboutReynardOption": {
+      "opts": [
+        "\"I'd like to talk about Reynard Hannan.\""
+      ]
+    },
+    "HYaribayAskReynardHub": {
+      "en": "\"Our Prime Demarchon.\" He slowly exhales, expression kept quite politic. \"You've met him? I suppose congratulations are in order.\""
+    },
+    "HYaribayAskReynardHubAgain": {
+      "en": "\"Our Prime Demarchon.\" He exhales, expression kept quite politic."
+    },
+    "HYaribayAskReynardA": {
+      "opts": [
+        "\"I can see why he's the man who leads the Persean League.\""
+      ]
+    },
+    "HYaribayAskReynardB": {
+      "opts": [
+        "\"He's an insufferable egotist.\""
+      ]
+    },
+    "HYaribayAskReynardC": {
+      "opts": [
+        "\"What do you think of Reynard Hannan?\""
+      ]
+    },
+    "HYaribayAskReynardD": {
+      "opts": [
+        "\"How can you let that man run the League like it's his own fiefdom?\""
+      ]
+    },
+    "HYaribayAskReynardAskonia": {
+      "opts": [
+        "\"You mentioned Reynard is backing the Sindrian Diktat. And you're opposed.\""
+      ]
+    },
+    "HYaribayAskReynardBack": {
+      "opts": [
+        "\"Let's talk about something else.\""
+      ]
+    },
+    "HYaribayAskReynardBackOpt": {
+      "en": "Horus nods, his hands held relaxed together in front of him."
+    },
+    "YaribayAskReynardAskonia": {
+      "en": "\"The Persean League has a rather permissive official relationship with the Sindrian Diktat, yes,\" he says. \"At Reynard's command as Prime Demarchon.\"\n\n\"It is purely cynical. And that I might at least respect if it truly did forward League interests! But to make such allowance for brutish Andradaism demonstrates a cruel hypocrisy on behalf of the ideals the Persean League and its Prime Demarchon are supposed to embody.\"\n\nHe shakes his head, irritated.",
+      "opts": [
+        "\"But... with Reynard, the gens. Isn't this what the League is?\"",
+        "\"And I don't imagine the Hegemony approves.\"",
+        "\"I understand your position.\" (back)"
+      ]
+    },
+    "YaribayAskReynardAskoniaA": {
+      "en": "\"No- yes, but.\"\n\nHorus catches himself and gives you a consternated look.\n\n\"Do we simply give in to base motives or do we aim to uphold an ideal? That is the question. The former bears profit and power for some, but it is a... a disease, a parasite, that will eventually kill the host. Without the League, without some common cause, what are we but pirates?\""
+    },
+    "YaribayAskReynardAskoniaB": {
+      "en": "\"No, of course not.\"\n\nHorus crosses his arms.\n\n\"And I well understand the point you are getting at. I am no hypocrite for believing that support for the Diktat is foolish for its own sake as well as a barrier to my desire to approach a reconciliation with the Hegemony.\""
+    },
+    "HYaribayAskReynardRespA": {
+      "en": "\"His ability, and the success that follows from great ability, are not difficult to perceive,\" he says.\n\n\"Gens Hannan PR sees to that, of course,\" Horus adds with an ironic smile. \"Every victory of the League is Reynard's; every setback, another's mistake... which he is gracious enough to forgive, of course, in public.\""
+    },
+    "HYaribayAskReynardRespB": {
+      "en": "\"True though that may be, his accomplishments are notable and do much to justify much,\" he pauses on the word, \"of his presumption.\""
+    },
+    "HYaribayAskReynardRespC": {
+      "en": "\"Gens Hannan is powerful,\" he says, \"and Reynard a man who knows well how to wield power.\"\n\n\"I respect his station and ability, though he and I agree on few matters of politics.\""
+    },
+    "HYaribayAskReynardRespD": {
+      "en": "\"It is not as if he must ask my permission,\" Horus says.\n\nHe smiles quickly, as if to disarm what might be perceived as the slip of a politic facade."
+    },
+    "DEVkazeronOpts": {
+      "opts": [
+        ">> (dev) Kazeron / PL options"
+      ]
+    },
+    "DEVkazeronOptsB": {
+      "opts": [
+        ">> (dev) PL gens vs SDR options"
+      ]
+    },
+    "DEVkazeronOptsMet": {
+      "opts": [
+        "set player has met all PL gens leads and unhide them"
+      ]
+    },
+    "DEVkazeronOptsA": {
+      "opts": [
+        "DEV set global.earnedYaribayTrust to true"
+      ]
+    },
+    "DEVkazeronOptsC": {
+      "opts": [
+        "DEV - toggle met Finlay Siyavong",
+        "DEV - place Finlay Siyavong on Kazeron and visible",
+        "DEV - set player.atrocities to 2"
+      ]
+    },
+    "DEVkazeronOptsD": {
+      "opts": [
+        "DEV set player.metReynardHannan true for 3 days"
+      ]
+    },
+    "DEVkazeronOptsE": {
+      "opts": [
+        "DEV set player.payingHouseHannan true for 3 days"
+      ]
+    },
+    "DEVkazeronOptsF": {
+      "opts": [
+        "DEV set EVERY special Reynard/PL flag to true"
+      ]
+    },
+    "DEVkazeronOptsG": {
+      "opts": [
+        "set flag for Reynard promise to capture Macario"
+      ]
+    },
+    "DEVkazeronOptsHorus": {
+      "opts": [
+        "Horus Yaribay test options"
+      ]
+    },
+    "DEVkazeronOptsMoveKato": {
+      "opts": [
+        "move Fortuna Kato to Kazero and unhide her"
+      ]
+    },
+    "DEVkazeronAtrocity": {
+      "en": "Done. You're a bad person now."
+    },
+    "DEVkazeronOptsMetEveryone": {
+      "en": "Done. Set PC met:\n- Horus Yaribay\n- Reynard Hannan\n- Fortuna Kato"
+    },
+    "DEVkazeronOptsMoveKatoSel": {
+      "en": "Done."
+    },
+    "DEVkazeronReynardPromiseSel": {
+      "en": "Done. This should show up at the end of the Second Askonia Crisis when Macario is discussed.\n\n(But you have to be global.sdr_proReynard as well, don't forget!) It is: $global.sdr_proReynard"
+    },
+    "DEVkazeronOptsBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "DEVkazeronOptsYaribayTrust": {
+      "en": "Done. global.earnedYaribayTrust = true"
+    },
+    "DEVkazeronSetMetSiyavongA": {
+      "en": "UNSET player.metSiyavong (effectively FALSE)"
+    },
+    "DEVkazeronSetMetSiyavongB": {
+      "en": "set player.metSiyavong to TRUE"
+    },
+    "DEVkazeronPlaceSiyavong": {
+      "en": "Done."
+    },
+    "DEVkazeronSetMetReynard": {
+      "en": "set player.metReynardHannan = true 3"
+    },
+    "DEVkazeronSetPayingHannan": {
+      "en": "set player.payingHouseHannan = true 3"
+    },
+    "DevKazeronOptsHubB-A": {
+      "opts": [
+        "set global.sd7s_decryptViaPL to true",
+        "set player.sdse_yaribayToHannan to true",
+        "set global.sd7s_decryptViaHannan to true",
+        "set player.isLeagueMember to true",
+        "back"
+      ]
+    },
+    "dev_KazeronOptsHubBa": {
+      "en": "set player.sdse_yaribayToHannan to true\nunset global.sd7s_decryptViaHannan"
+    },
+    "dev_KazeronOptsHubBb": {
+      "en": "set global.sd7s_decryptViaHannan to true\nunset player.sdse_yaribayToHannan"
+    },
+    "dev_KazeronOptsHubBc": {
+      "en": "Done"
+    },
+    "dev_KazeronOptsHubBd": {
+      "en": "Done"
+    },
+    "MenesYaribayIgnoresYouBecause": {
+      "en": "The comms connect to a holding pattern, the crest of Gens Yaribay. And wait.\n\nIt soon becomes clear that Menes Yaribay is ignoring your request.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "MenesYaribayIgnoresYouTemp": {
+      "en": "The comms connect to a holding pattern, the crest of Gens Yaribay. And wait.\n\nMenes Yaribay is not acknowledging your request at this time.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "MenesPettyRevenge": {
+      "en": "\"$PlayerSirOrMadam,\" your comms officer calls your attention. \"Port authority is... they were acting strangely. Contact's mood shifted after the $shipOrFleet was identified.\"\n\nComms look up from their console. \"I think we've been quietly flagged by the authorities for some reason.\""
+    },
+    "RHannanGreeting": {
+      "en": "The comms connects instantly, forwarding your link to a holding pattern. After a minute, an excruciatingly perfect-looking secretary answers.\n\n\"Office of Gens Hannan. How may I assist you?\"",
+      "opts": [
+        "\"I have business with Reynard Hannan.\"",
+        "Cut the comm link"
+      ]
+    },
+    "RHannanRejected": {
+      "en": "A polite, but ever-so-slightly condescending smile appears on the secretary's face.\n\n\"I'm sorry, but the Prime Demarchon is busy right now. Would you like to leave a message?\""
+    },
+    "RHannanGreetingReal": {
+      "en": "\"Of course, $playerName. One moment please.\"\n\nThe secretary switches your link back to a holding pattern, the crest of the office of Prime Demarchon entwined with that of Gens Hannan.",
+      "opts": [
+        "Wait"
+      ]
+    },
+    "RHannanGreetingRealFavor": {
+      "en": "\"Of course, the Prime Demarchon will be right with you.\"\n\nThe secretary taps at an interface and the image flickers; Reynard Hannan appears before you, effortlessly regal. He looks up and through the link.\n\n\"$TitlePL $playerLastName,\" he says, giving a small nod."
+    },
+    "RHannanGreetingRealGAFCnope": {
+      "en": "After a few minutes the secretary reappears.\n\n\"I'm sorry,\" they say, smiling. \"But the Prime Demarchon is unavailable. Would you like to leave a message?\""
+    },
+    "RHannanGreetingReal2dislike": {
+      "en": "After a few minutes, Reynard Hannan himself appears before you, effortlessly regal.\n\n\"$PlayerName,\" he says. The contempt in his voice is unmistakable."
+    },
+    "RHannanGreetingReal2": {
+      "en": "After a few minutes, Reynard Hannan himself appears before you, effortlessly regal.\n\n\"$PlayerName,\" he says. "
+    },
+    "RHannanGreetingReal2first": {
+      "en": "After a few minutes, Reynard Hannan himself appears before you. He regards you with casual regality.\n\n\"$playerName,\" he says. \"Welcome to Kazeron.\""
+    },
+    "RHannanGreetingReal2firstDEV": {
+      "en": "After a few minutes, Reynard Hannan himself appears before you. He regards you with casual regality.\n\n\"$playerName,\" he says. \"Welcome to Kazeron.\""
+    },
+    "RHannanMessageHubDEV": {
+      "opts": [
+        "\">> dev No, really, I must insist.\""
+      ]
+    },
+    "RHannanMsgGAFC": {
+      "opts": [
+        "\"I'm looking for Scylla Coureuse. I believe she is on Laicaille Habitat.\""
+      ]
+    },
+    "RHannanMsgJoinLeagueOpt": {
+      "opts": [
+        "\"I would like to speak with the Prime Demarchon about joining the Persean League.\""
+      ]
+    },
+    "RHannanMsgOfferServicesOpt": {
+      "opts": [
+        "\"I would like to offer my services to Reynard Hannan. My reputation should speak for itself.\""
+      ]
+    },
+    "RHannanMsgDiscussFutureOptA": {
+      "opts": [
+        "\"I have important information concerning the Gates to discuss with the Prime Demarchon.\""
+      ]
+    },
+    "RHannanMsgDiscussFutureOptB": {
+      "opts": [
+        "\"I have important information concerning the Gates to discuss with the Prime Demarchon.\""
+      ]
+    },
+    "RHannanMsgHorusYaribayOpt": {
+      "opts": [
+        "\"I wish to discuss a delicate matter concerning Horus Yaribay.\""
+      ]
+    },
+    "RHannanMessageHubOut": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "RHannanSecretaryMessageResp1": {
+      "en": "The secretary nods attentively, hands unmoving. Accessing some kind of implant?\n\n\"Wonderful. I'll let the Prime Demarchon know as soon as he's available.\""
+    },
+    "RHannanSecretaryMessageResp2": {
+      "en": "The secretary nods attentively, again.\n\n\"Fantastic. I'll inform the Prime Demarchon as soon as he's free.\""
+    },
+    "RHannanSecretaryMessageResp3": {
+      "en": "Ever pleasant and responsive, the secretary nods with that hint of a smile.\n\n\"Of course, thank you $playerSirOrMadam. I'm sure the Prime Demarchon will contact you as soon as he's able.\""
+    },
+    "RHannanSecretaryMessageResp5": {
+      "en": "The secretary nods pleasantly, as usual, repeating assurances that the Prime Demarchon will respond as soon as he can.\n\nYou have a growing feeling that you are not being taken seriously."
+    },
+    "RHannanSecretaryMessageResp4": {
+      "en": "The secretary nods pleasantly, as usual, repeating assurances that the Prime Demarchon will respond as soon as he can."
+    },
+    "RHannanWhyHarassingOpt": {
+      "opts": [
+        "\"Why are League fleets harassing my colonies?\""
+      ]
+    },
+    "RHannanWhyHarassing1": {
+      "en": "\"The League has an obligation to protect all free peoples of the Persean Sector, captain.\" Reynard speaks with the bland moral superiority of a consummate politician. \"It is our very purpose to secure universal freedom.\"\n\nThen, he allows that persona fall away.\n\n\"Of course you don't believe that, do you.\"",
+      "opts": [
+        "\"Of course not, I'm no fool. What's your game, Hannan?\"",
+        "\"I would rather like to believe that the ideals of the League meant something.\"",
+        "\"I absolutely believe in freedom. What you're doing is not it.\""
+      ]
+    },
+    "RHannanWhyHarassingReact1a": {
+      "en": "\"We might just be able to work together, captain.\" He smiles indulgently, then adds softly \"And yet I do believe. If I tell you only one truth, it is that I do believe.\""
+    },
+    "RHannanWhyHarassingReact1b": {
+      "en": "\"You and I both, captain,\" he says coldly. \"It is simply your convenience to judge to unpracticed ideals from the outside.\"\n\n\"The League, captain, is everything! It is everything to me, to Gens Hannan. Our excellence blossoms within the freedom of the League. I have earned the fruit and I have built them to towering heights - look upon proud Kazeron. No mere backwater, it is a barycenter of power!\" \n\nReynard pauses, looking away for a moment. \"What have you built, captain? Do not speak to me of ideals; show me.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RHannanWhyHarassingReact1c": {
+      "en": "\"And what is freedom to you?\" he says, suddenly intense. \"You. An outsider, a barbarian at the gates, at the head of a warfleet threatening this precious thing we have built. Who are you to speak of freedom?\"\n\n\"My freedom,\" he hits the table with two fingers, \"I have given it for my world and for my Gens; look upon proud Kazeron! I have earned everything you see before you. The League gave me that freedom, and the League has prospered for it!\"\n\nReynard pauses, taking a breath and allowing a brittle calm to re-settle. \"Do not speak of ideals. Show me.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RHannanWhyHarassing2": {
+      "en": "\"The Persean Sector is precariously balanced. If your part in it fell to the wrong side of that balance...\"\n\nHe closes his eyes for a moment, shaking his head delicately.\n\nThe Prime Demarchon looks to you. \"Consider this an assertive recommendation to join the League.\"",
+      "opts": [
+        "\"Consider it noted.\"",
+        "\"I'll join - to vote you out of office.\"",
+        "\"The waste of human life is unbelievably cynical.\""
+      ]
+    },
+    "RHannanWhyHarassingReact2a": {
+      "en": "\"Duly,\" he says with a smirk."
+    },
+    "RHannanWhyHarassingReact2b": {
+      "en": "A glimmer of mirth enters his eyes.\n\n\"I would savor your attempt.\""
+    },
+    "RHannanWhyHarassingReact2c": {
+      "en": "\"Pure hearts are for martyrs and poets, I'm afraid. Considering your pocket empire,\" he says with a smirk, \"I don't take you for either.\""
+    },
+    "RHannanMsgFollowup": {
+      "opts": [
+        "\"I left a message with your secretary. Have you given it thought?\""
+      ]
+    },
+    "RHannanMsgFollowupMany": {
+      "opts": [
+        "\"I left some messages with your secretary. Have you given them thought?\""
+      ]
+    },
+    "RHannanMsgFollowupHub": {
+      "en": "Reynard puts a finger to his lips, his face tilting downward in thought for a moment.\n\n\"I'm afraid I don't recall any messages,\" he says with an appropriately generous air of apology... tempered by the merest hint of dismissal.\n\n\"What did you wish to discuss?\""
+    },
+    "RHannanMsgFollowupDoYouEven": {
+      "opts": [
+        "\"Do you even read your messages?\""
+      ]
+    },
+    "RHannanMsgFollowupJoinLeague": {
+      "opts": [
+        "\"I inquired about joining the Persean League.\""
+      ]
+    },
+    "RHannanMsgFollowupOfferServices": {
+      "opts": [
+        "\"I said I would offer my services to Gens Hannan.\""
+      ]
+    },
+    "RHannanMsgFollowupDiscussFuture": {
+      "opts": [
+        "\"I have important information to discuss concerning the future of the Persean Sector itself!\""
+      ]
+    },
+    "RHannanMsgFollowupDiscussFuture2": {
+      "opts": [
+        "\"This information is very important, it concerns the Gate system and the Galatia Academy.\" (explain)"
+      ]
+    },
+    "RHannanMsgFollowupHorusYaribay": {
+      "opts": [
+        "\"I wish to discuss... a delicate matter involving Horus Yaribay's activities.\""
+      ]
+    },
+    "RHannanMsgFollowupNeverMind": {
+      "opts": [
+        "\"Never mind.\" (back)"
+      ]
+    },
+    "RHannanMsgDoYouEven": {
+      "en": "\"Captain.\" Reynard gives you a pitying look.\n\nHis message is clear: You should know better than to ask. And in asking, you've wasted both his time and your own.\n\nBut more importantly, his."
+    },
+    "RHannanMsgFollowJoinLeague": {
+      "en": "\"Did you,\" he says rather than asks, making it clear that he did not receive any message. And if he did, he wouldn't have troubled to remember it."
+    },
+    "RHannanMsgFollowOfferServices": {
+      "en": "\"If you are looking for a job, then I suggest you go find a spacer bar and 'ask around'.\"\n\nHe dances his fingers at these last words, like he's discussing something far, far beneath his interest."
+    },
+    "RHannanMsgFollowDiscussFuture": {
+      "en": "\"I-\" he begins, then manages to just suppress a yawn.\n\n\"You must forgive me, captain. The League Council sessions can run late.\" He resettles himself, adjusting his overcoat back into carelessly perfect disarray.\n\n\"Pardon my forgetfulness, did you have a matter of pressing concern to discuss?\""
+    },
+    "RHannanMsgFollowDiscussFuture2": {
+      "en": "Reynard begins to yawn loudly again, interrupting your explanation.\n\nHe halts suddenly in the middle of the act - for it is an act - to give you an impatient look.\n\n\"As I've explained, captain,\" that lowly title used as reprimand, \"I don't wish to discuss such matters with you.\""
+    },
+    "RHannanMsgFollowHorusYaribay": {
+      "en": "\"Are you going to tell me that Horus Yaribay is attempting to conspire with High Hegemon Baikal Daud?\"",
+      "opts": [
+        "\"...Yes.\"",
+        "\"Um. No?\"",
+        "\"It's more complex than that.\""
+      ]
+    },
+    "RHannanMsgFollowHorusYaribayA": {
+      "en": "\"I am touched by your concern, captain,\" Reynard says with too-practiced warmth. \"But trust that I have a handle on the intrigues of my good friend Horus.\""
+    },
+    "RHannanMsgFollowHorusYaribayB": {
+      "en": "\"I am touched by your concern, captain,\" Reynard says, as if indulging a bright student. \"But you may trust that I have a handle on the intrigues of my good friend Horus.\""
+    },
+    "RHannanMsgFollowHorusYaribayC": {
+      "en": "\"I'm sure it is,\" Reynard says easily, as if indulging a bright student. \"Which is why I have several intelligence networks keeping an eye on the intrigues of my good friend Horus.\""
+    },
+    "RHannanMsgFollowHorusYaribayD": {
+      "en": "He spreads his hands, ever-generous of spirit. \"You need not give me his cryptokey or anything so gauche as that. Besides, it would hurt Horus to be so betrayed.\""
+    }
+  }
+}

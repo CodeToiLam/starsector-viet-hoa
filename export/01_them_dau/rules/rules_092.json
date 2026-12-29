@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_092",
+    "count": 24
+  },
+  "items": {
+    "gaVIPRevengeTrick3a": {
+      "en": "\"But that's me, isn't it?\" $HeOrShe grins, and it's not a pleasant thing to see as this ruse takes an unexpected turn. \"I am curious about what this mission is, but I suppose that'll have to wait until after you're dead.\"\n\nYou find yourself staring at static as the comm link is abruptly terminated. Your comms officer gives you a sympathetic shrug.",
+      "vi_old": "\"Ma ke do chinh la toi, dung khong?\" Ga nhe rang cuoi, va do chang phai mot canh tuong de chiu khi man lua dao nay re sang huong ngoai du kien. \"Toi cung to mo ve nhiem vu nay lam, nhung chac phai doi den khi anh chet roi moi biet vay.\"\n\nBan ngan ngo nhin man hinh nhieu song khi kenh lien lac bi ngat dot ngot. Si quan lien lac nhun vai day thong cam.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaVIPRevengeTrick3b": {
+      "en": "\"And between us, it's just in doubt enough that neither of us wants to chance it, eh?\" $HeOrShe grins with unexpected camaraderie. \n\n\"Scum like us gotta stick together, right? I'll transfer the supplies and lay low for a while if you can keep quiet. You go on, and next time we meet you can buy me and mine a few rounds to make up for today.\"",
+      "vi_old": "\"Ma noi that nhe, chuyen nay mo ho den muc chang ai trong hai ta muon lieu mang ca, dung khong?\" Ga cuoi day hao sang voi tinh dong hoi khong ngo.\n\n\"Rac ruoi nhu anh em minh phai biet nuong tua nhau chu, phai khong? Toi se chuyen hang tiep te qua roi an minh mot thoi gian, neu anh giu kin mieng. Anh cu di di, lan sau gap lai nho bao toi va anh em vai chau de bu cho hom nay nhe.\"",
+      "opts_en": [
+        "\"Kanta won't hear a word. Burn bright.\""
+      ],
+      "opts_vi_old": [
+        "\"Kanta se chang nghe thay mot loi nao dau. Burn ruc ro nhe.\""
+      ]
+    },
+    "gaOpBlurb": {
+      "en": "\"The $gaOp_department Department needs a small team of scientists transported to a research outpost in the $gaOp_systemName system.\"",
+      "vi_old": "\"Khoa $gaOp_department can chuyen mot nhom nho cac nha khoa hoc den mot tien don nghien cuu tai he sao $gaOp_systemName.\""
+    },
+    "gaOpOfferOption": {
+      "opts_en": [
+        "Ask about transporting scientists to the research outpost in $gaOp_systemName"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec cho cac nha khoa hoc den tien don nghien cuu tai $gaOp_systemName"
+      ]
+    },
+    "gaOpMissionText": {
+      "en": "Sebestyen quickly skims his datapad. \"This one is pretty standard, it's just... well, the research outpost on $gaOp_planetName is pretty remote I guess? That's why the $gaOp_department Department wants a, uh, an expert like you to handle transport.\"\n\n\"Yes, so $gaOp_planetName is in the $gaOp_systemName system, about $gaOp_dist light-years away.\" The academician pauses for a moment, thinking about just how far away this is.\n\n\"Um. Right, you just need to drop off the half dozen or so researchers. They have budget for, oh, $gaOp_reward credits as payment. What do you think?\"",
+      "vi_old": "Sebestyen luot nhanh tren chiec datapad. \"Viec nay kha binh thuong thoi, chi la... cha, cai tien don nghien cuu tren $gaOp_planetName hoi bi xa xoi mot chut? The nen Khoa $gaOp_department moi can mot, um, mot chuyen gia nhu anh lo chuyen van chuyen.\"\n\n\"Vang, vay $gaOp_planetName nam trong he sao $gaOp_systemName, cach day khoang $gaOp_dist nam anh sang.\" Vi hoc gia dung lai mot lat, tu ngam nghi ve khoang cach xa xoi do.\n\n\"Um. Dung roi, anh chi can tha khoang nua ta nha nghien cuu xuong do. Ho co ngan sach, o, $gaOp_reward Credits lam thu lao. Anh nghi sao?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaOpPlanetInteraction": {
+      "en": "Your $shipOrFleet approaches $entityName.",
+      "vi_old": "$shipOrFleet cua ban tien gan den $entityName."
+    },
+    "gaOpPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, making a ground operation impossible.",
+      "vi_old": "Mot ham doi thu dich o gan dang bam theo tung di chuyen cua ban, khien moi hoat dong do bo deu bat kha thi."
+    },
+    "gaOpStandardPlanetInteraction": {
+      "opts_en": [
+        "Scan the surface for the Galatia Academy research outpost",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Quet be mat de tim tien don nghien cuu cua Galatia Academy",
+        "Roi di"
+      ]
+    },
+    "gaOpPlanetBasic": {
+      "en": "You order a scan of the coordinates provided by Academician Sebestyen and a faint power source is detected. Your comms officer transmits a coded greeting to the position, receiving confirmation from a friendly transponder, and you open contact with the small, hidden research outpost operated by the Galatia Academy.\n\nThe research team you've brought to this lonely planet is quickly transported to the surface by shuttle. The leader of the outpost thanks you and says, \"Please give our regards to Provost Baird. We, ah, appreciate this opportunity she's given us to-\", $gaOp_leaderHeOrShe licks $gaOp_leaderHisOrHer lips, considering $gaOp_leaderHisOrHer words. \"- We just, ah, appreciate it very much and look forward to the completion of our research. Thank you.\"\n\nThe comms signal terminates.",
+      "vi_old": "Ban ra lenh quet theo toa do do Hoc gia Sebestyen cung cap va phat hien mot nguon nang luong yeu ot. Si quan lien lac phat di mot tin hieu chao ma hoa ve vi tri do, nhan lai xac nhan tu mot Transponder dong minh, roi ban ket noi voi tien don nghien cuu nho be, an dat do Galatia Academy van hanh.\n\nNhom nghien cuu ban cho toi hanh tinh co quanh nay nhanh chong duoc tau con dua xuong be mat. Truong tram cam on ban va noi, \"Cho chung toi gui loi chao den Provost Baird nhe. Chung toi, a, rat tran trong co hoi ma ba ay da trao de chung toi-\", nguoi do liem moi, can nhac tung tu ngu. \"- Chung toi, a, rat tran trong dieu do va nong long cho ngay hoan tat nghien cuu. Xin cam on.\"\n\nTin hieu lien lac tat han.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetDestroyed": {
+      "en": "You order a scan of the coordinates provided by Academician Sebestyen.\n\nNo stable power source is detected. Comms attempts to transmit the coded greeting provided in Academician Sebestyen's mission package, but there is no transponder response. You order an active-sweep of the surface; this is a less subtle approach which can reveal search targets to nearby ships, but you deem this an acceptable risk. \n\nIn moments, your sensors officer reports, \"Located the outpost. It doesn't look good, captain.\"",
+      "vi_old": "Ban ra lenh quet theo toa do do Hoc gia Sebestyen cung cap.\n\nKhong phat hien nguon nang luong on dinh nao. Bo phan lien lac co phat di tin hieu chao ma hoa trong ho so nhiem vu cua Hoc gia Sebestyen, nhung chang he co tin hieu Transponder nao dap lai. Ban ra lenh quet chu dong toan bo be mat; cach nay kem kin dao hon va co the lam lo vi tri voi cac con tau gan do, nhung ban danh gia rui ro nay la chap nhan duoc.\n\nChi vai khoanh khac sau, si quan cam bien bao cao, \"Da xac dinh duoc vi tri tien don. Tinh hinh khong on lam dau, thuyen truong.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetDestroyedContPirates": {
+      "en": "A pirate raid destroyed this outpost. An observation drone reveals specimens and material scattered between the main airlock and landing pad. It looks like everything of value was looted and the hab bulkheads breached and vandalized. Members of the research team are nowhere to be found; the lack of bodies is hopeful, at least. You order the complete site survey attached to the encrypted mission file.",
+      "vi_old": "Mot dot tan cong cua hai tac da pha huy tien don nay. Mot chiec drone quan sat cho thay cac mau vat va thiet bi bi nem vai khap khoang giua cua xa ap chinh va bai dap. Co ve moi thu dang gia deu da bi cuop sach, cac vach khoang sinh hoat bi pha vo va tan pha. Khong thay bong dang cac thanh vien nhom nghien cuu dau ca; it nhat thi viec khong co thi the van con dem lai chut hy vong. Ban ra lenh dinh kem toan bo bao cao kham nghiem hien truong vao ho so nhiem vu da ma hoa."
+    },
+    "gaOpPlanetDestroyedContPathers": {
+      "en": "Pathers hit this outpost, and not too long ago from the looks of it. An observation drone reveals that research equipment was piled outside the base and slagged by a combination of explosives and hand-weapons. Any useful supplies have been looted. One poor soul- the research lead, judging by the nearby ID fob- is found executed in the central annex amid scrawled Pather slogans. You shut off the grim display once the relevant site survey is complete.",
+      "vi_old": "Luddic Path da tan cong tien don nay, va trong nhu moi xay ra khong lau. Mot chiec drone quan sat cho thay trang thiet bi nghien cuu bi chat dong ngoai can cu roi bi thieu rui, danh sap bang thuoc no va vu khi cam tay. Moi vat tu huu ich deu da bi cuop di. Mot linh hon xau so - co le la truong nhom nghien cuu, can cu theo the dinh danh roi ben canh - duoc tim thay bi hanh quyet ngay trong gian phu trung tam giua nhung dong khau hieu Pather viet nguach ngoac. Ban tat man hinh am anh do ngay khi qua trinh kham nghiem hien truong hoan tat."
+    },
+    "gaOpPlanetDestroyedContOther1": {
+      "en": "A massive energy discharge seems to have destroyed the primary laboratory space from the inside. Drifts of hot radioactive debris are spewed outward like the fingers of a malevolent hand. There are no survivors. With readings like this, you reflect that even if you did find any of the bodies they would have to be collected by drones and placed in lead-lined caskets.",
+      "vi_old": "Mot vu xa nang luong khong lo duong nhu da pha huy khu phong thi nghiem chinh tu ben trong. Nhung mang manh vo phong xa nong ruc ban tung ra ngoai nhu nhung ngon tay cua mot ban tay doc ac. Khong co nguoi song sot. Truoc nhung chi so nhu the nay, ban tham nghi du co tim thay thi the nao di nua thi cung phai dung drone thu gom va dat vao quan tai lot chi."
+    },
+    "gaOpPlanetDestroyedContOther2": {
+      "en": "The outpost was hit by an orbital strike by someone with access to fairly heavy weapons, judging by the still-cooling lava at the bottom of the crater. A single stray telemetry repeater from some piece of equipment thrown by the blast remains operational, ticking away a null data set into the night. You order detailed scans of the site attached to the mission file, though you can't see what value they might have.",
+      "vi_old": "Tien don da bi mot don oanh tac tu quy dao bang vu khi kha hang nang, cu nhin lop nham thach van con dang nguoi duoi day ho va cham thi biet. Chi con sot lai mot bo phat tiep song do luong tu thiet bi nao do bi vu no vang ra la van hoat dong, cu deu dan gui nhung du lieu rong vao dem den. Ban ra lenh dinh kem ket qua quet chi tiet vao ho so nhiem vu, du chang thay chung con gia tri gi nua."
+    },
+    "gaOpPlanetDestroyedContOther3": {
+      "en": "The outpost is completely abandoned for no reason you can ascertain. You send an observation drone to do a first sweep, then a hazardous ops salvage team. All find the outpost is pristine, eerily silent. All data cores have been triple-wiped. A meal remains uneaten on the common mess table. The research team you've transported refuses to shuttle down, and after some consternation, they agree to take full responsibility for their decision. You order the salvage team quarantined until your techs give them the all-clear.",
+      "vi_old": "Tien don bi bo hoang hoan toan ma ban khong sao ly giai duoc. Ban cu mot chiec drone quan sat vao quet luot dau, sau do la mot doi truc vot nguy hiem. Tat ca deu thay tien don van nguyen ven tinh tuom, yen tinh den ron nguoi. Moi loi du lieu deu da bi xoa trang ba lan. Mot bua an van con nam nguyen tren ban nha an chung. Nhom nghien cuu ban cho theo kien quyet tu choi xuong tau con, va sau mot hoi ban khoan, ho chap nhan tu chiu moi trach nhiem cho quyet dinh nay. Ban ra lenh cach ly doi truc vot cho den khi cac ky thuat vien xac nhan moi thu an toan."
+    },
+    "gaOpPlanetDestroyedContOther4": {
+      "en": "Investigation by observation drone reveals a reasonably intact research outpost, though unresponsive to comms. It turns out to be totally powered down. One suited but helmetless corpse outside the airlock appears to have been the lead researcher. Investigation by your hazardous ops salvage team - armed on this occasion - reveals that a series of bizarre murders took place here, with no survivors remaining. Your salvage teams enact strict quarantine procedures despite finding no anomalous chemical or biological agents. The research team you've transported refuses to shuttle down and their leader demands to be returned to the Galatia Academy.",
+      "vi_old": "Drone trinh sat ghi nhan mot tien don nghien cuu con tuong doi nguyen ven, nhung hoan toan khong phan hoi lien lac. He thong dien tai day da tat ngum. Mot xac chet mac bo do vu tru nhung khong doi mu nam ngay ben ngoai khoang giam ap, xem ra la truong nhom nghien cuu. Doi truc vot nguy hiem cua ban - lan nay co mang theo vu khi - tien hanh kiem tra va phat hien mot loat vu sat hai ky di da xay ra tai day, khong con ai song sot. Cac doi truc vot lap tuc kich hoat quy trinh cach ly nghiem ngat du khong tim thay hoa chat hay tac nhan sinh hoc bat thuong nao. Nhom nha nghien cuu ban cho theo kien quyet tu choi xuong be mat, va truong nhom cua ho doi quay tro ve Galatia Academy."
+    },
+    "gaOpPlanetDestroyedContLastBit": {
+      "en": "There is nothing to do but return the disheartened researchers to the Galatia Academy along with the data you've collected on the outpost site.",
+      "vi_old": "Khong con cach nao khac ngoai viec dua nhom nha nghien cuu chan nan nay quay ve Galatia Academy cung voi toan bo du lieu ban thu thap duoc tai khu tien don."
+    },
+    "gaOpPlanetRogueAI": {
+      "en": "Your comms officer transmits a coded signal to the coordinates provided by the Galatia Academy and you receive transponder pingback.\n\nA comms-link is established, allowing you to exchange greetings with the leader of the outpost. They seem eager to become your friend, and an invitation is extended to share a meal with the research team leads. It all feels rather false to you but experience with the Galatia Academy has taught you that these academics' careers depend upon fostering networks of influence.\n\nAfter confirming the details of the shuttle flight down, you exchange pleasantries and close the channel.",
+      "vi_old": "Si quan lien lac cua ban phat tin hieu ma hoa toi toa do do Galatia Academy cung cap va nhan duoc tin hieu phan hoi tu Transponder.\n\nKenh lien lac duoc thiet lap, cho phep ban trao doi loi chao voi nguoi dung dau tien don. Ho to ve rat nhiet tinh muon ket than voi ban, tham chi con ngo loi moi dung bua cung cac truong nhom nghien cuu. Moi thu nghe co ve hoi gia tao, nhung kinh nghiem lam viec voi Galatia Academy day ban rang su nghiep cua dam hoc gia nay deu song dua vao viec xay dung mang luoi quan he.\n\nSau khi xac nhan chi tiet chuyen tau con thoi ha canh, hai ben trao doi vai cau xa giao roi ngat kenh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAICont": {
+      "en": "\"$PlayerSirOrMadam, there's something you should see,\" your comms officer says. \"We've received a transmission from what looks like a modified telemetry repeater in low orbit.\"\n\nIt is a cry for help.",
+      "vi_old": "\"$PlayerSirOrMadam, co thu nay ngai nen xem qua,\" si quan lien lac cua ban bao cao. \"Chung ta vua nhan duoc mot ban tin phat ra tu thu giong nhu mot tram tiep song vien do da bi chinh sua tren quy dao thap.\"\n\nDo la mot tieng keu cuu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAICont2": {
+      "en": "A hastily-recorded holo from the outpost leader you just spoke to - here, disheveled, sweating, and fearful- reveals that the research outpost has been taken over by some kind of beta-level AI core. It is forcing the researchers to work on $gaOp_bizarreProjectStr.\n\nAttached surveillance records and systems logs seem to bear out this bizarre claim.",
+      "vi_old": "Mot doan holo ghi voi cua chinh nguoi dung dau tien don ma ban vua noi chuyen - nhung trong ban ghi nay, ho toc tai roi boi, mo hoi nhe nhai va day so hai - tiet lo rang tien don nghien cuu da bi mot loai AI Core cap beta chiem quyen kiem soat. No dang cuong ep cac nha nghien cuu phai thuc hien $gaOp_bizarreProjectStr.\n\nCac ban ghi giam sat va nhat ky he thong dinh kem duong nhu deu chung thuc cho loi ke ky quai nay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAICont3": {
+      "en": "\"Help us. Please,\" pleads the outpost leader through thickening holo-static snow. \"You're our only-\" \n\nThe signal degenerates to pure noise.\n\nYou consider your options. Rogue AIs are considered extremely dangerous. They are also extremely illegal throughout most of the Sector.",
+      "vi_old": "\"Cuu chung toi voi. Lam on,\" nguoi dung dau tien don van xin giua dam nhieu tuyet holo ngay cang day dac. \"Cac nguoi la hy vong duy nhat-\"\n\nTin hieu sup do hoan toan thanh tieng on trang.\n\nBan can nhac cac phuong an cua minh. AI noi loan cuc ky nguy hiem, va cung la thu bi cam tuyet doi o hau het moi noi trong Sector."
+    },
+    "gaOpPlanetRogueAIMainMenu": {
+      "opts_en": [
+        "Confront the AI via comms (negotiate)",
+        "Perform an orbital strike to destroy the AI despite any human cost",
+        "Load the arranged shuttle with marines to verify the situation, then capture or destroy the AI",
+        "Leave. This wasn't in your contract."
+      ],
+      "opts_vi_old": [
+        "Doi chat voi AI qua lien lac (dam phan)",
+        "Oanh kich tu quy dao de tieu diet AI bat chap thuong vong",
+        "Chat day linh thuy danh bo len tau con thoi da sap xep de xac minh tinh hinh, roi bat giu hoac pha huy AI",
+        "Roi di. Chuyen nay khong nam trong hop dong."
+      ]
+    },
+    "gaOpPlanetRogueAILeave": {
+      "en": "The terms of your mission were to transport researchers to this outpost, and failing that, return them to the Galatia Academy unharmed. You can fulfill your contract without becoming any more involved with this rogue AI.",
+      "vi_old": "Dieu khoan nhiem vu cua ban la cho cac nha nghien cuu den tien don nay, va neu khong thanh thi dua ho tro ve Galatia Academy binh an vo su. Ban hoan toan co the hoan tat hop dong ma khong can dinh liu sau hon voi con AI noi loan kia."
+    },
+    "gaOpPlanetRogueAIBackToMenu": {
+      "en": "You order the comms link terminated, and consider your options.\n\nThe terms of your mission were to transport researchers to this outpost, and failing that, return them to the Galatia Academy unharmed. You could fulfill your contract without becoming any more involved with this rogue AI.",
+      "vi_old": "Ban ra lenh ngat kenh lien lac roi can nhac lai cac lua chon.\n\nDieu khoan nhiem vu cua ban la cho cac nha nghien cuu den tien don nay, va neu khong thanh thi dua ho tro ve Galatia Academy binh an vo su. Ban co the hoan tat hop dong ma khong can dinh liu sau hon voi con AI noi loan kia."
+    }
+  }
+}

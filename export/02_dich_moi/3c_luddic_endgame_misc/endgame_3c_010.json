@@ -1,0 +1,368 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_010",
+    "count": 74
+  },
+  "items": {
+    "lppVolturnCurateAskBlessing": {
+      "en": "She raises an eyebrow. \"I could arrange a blessing if that's what you want.\"\n\nShe dips two fingers in a cup of tea and flings the droplets at you. \"Blessed be this pilgrim before me, may they find grace on Ludd's path. May Providence be merciful in hardship, and if not, let them bow their head in humble prayer to their Creator, who made the stars all around, begging forgiveness for their sins, and for guidance on their path.\"\n\n\"There,\" she drops a hand on the table. \"You're blessed.\"",
+      "opts": [
+        "\"Thanks, I think.\""
+      ]
+    },
+    "lppVolturnCurateAskBlessingSD": {
+      "en": "\"I suppose I could arrange a blessing,\" she says slowly. \n\n\"But the shrine is closed, didn't you hear? It would feel,\" she pretends to search for the words, \"Disloyal.\"\n\nThe woman shrugs, open handed."
+    },
+    "lppVolturnCurateDrinkTea": {
+      "en": "The tea is rich with umami. Less vegetal, more briny.\n\n\"A humble local variety,\" the woman says. \"Tartessian Brown is hard to come by, what with the occupation.\""
+    },
+    "lppVolturnCurateAskSeeShrine": {
+      "en": "\"Then,\" she says, \"I am here to show you to it.\" \n\n\"Simon?\" she says to someone behind you, \"You may also put your gun away.\"\n\nYou turn to look and Simon does as she asks, giving you an apologetic little half-salute. The curate smiles, and with open hands shows you the way to the inner shrine.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnCurateAskPilgrim": {
+      "en": "\"Then,\" she says, \"I am here to show you to it.\" \n\n\"Simon?\" she says to someone behind you, \"You may also stow your weapon.\"\n\nYou turn to look and Simon does as she asks, giving you an apologetic little half-salute. The curate smiles, and with open hands shows you the way to the inner shrine.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnCurateAskPilgrimSD": {
+      "en": "\"A pilgrim? You?\" She looks perplexed.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnCurateAskSeeShrineSD": {
+      "en": "\"It is my understanding,\" she says, \"That the musings of your Supreme Executor broadly contradict the precepts of the Church of Galactic Redemption - and the teachings of Ludd in particular.\"  ",
+      "opts": [
+        "\"Just show me the shrine.\"",
+        "\"There is common ground. An emphasis on tradition and family.\"",
+        "\"I'm not here for a lecture on theology.\""
+      ]
+    },
+    "lppVolturnCurateSeeShrineSDlecture": {
+      "en": "\"Of course not,\" she says. \"Not my job.\""
+    },
+    "lppVolturnCurateSeeShrineSDlearn": {
+      "en": "\"Interesting,\" she lies. \"You'll have to tell me more after appreciating the shrine.\""
+    },
+    "lppVolturnCurateSeeShrineSDjustDoIt": {
+      "en": "The curate smiles superficially, then with open hands shows you the way to the inner shrine.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnShrineFirstVisit4SD": {
+      "en": "The curate leads you to the back of an entry hall and pulls back a heavy curtain. The metal rings attaching it to a rail above clatter, dropping flakes of rust.\n\nPerhaps this is a shrine of humility?\n\nIt is a small thing set in the back of a back room, rows of candles are arrayed around the wooden centerpiece carved with images of Ludd's travails. The candles are all dead, but the place is illuminated by dim shafts of light let in by grimy portholes.\n\n\"We do not have many visitors, you see,\" the curate says."
+    },
+    "lppVolturnCurateResponses2SDa": {
+      "opts": [
+        "\"This is a bit disappointing.\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDa2": {
+      "opts": [
+        "\"It's... nice. Humble.\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDb": {
+      "opts": [
+        "\"I sense a note of criticism in your tone.\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDc": {
+      "opts": [
+        "\"Why do you insist on being so stubborn and backward? I'm trying to help.\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDd": {
+      "opts": [
+        "\"If you accepted the Supreme Executor, it wouldn't have to be like this.\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDd2": {
+      "opts": [
+        "\"If the Church has abandoned you, why stay?\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDe": {
+      "opts": [
+        "\"A compromise, then. Private prayer, public support for the Executor.\""
+      ]
+    },
+    "lppVolturnCurateResponses2SDg": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppVolturnCurateSDhumble": {
+      "en": "She looks around, as if for the first time. \"It is, isn't it.\"\n\n\"Appropriate, though. Reminds us of our place on this world.\""
+    },
+    "lppVolturnCurateSDcriticism": {
+      "en": "\"Oh?\" She raises an eyebrow at you. \"Oh, alright. Lying is a sin, and redemption must begin somewhere.\"\n\nShe raises her chin and looks at you. \"The shrine has been all but stomped out by your Sindrian Diktat. Soldiers and MuniSec harass pilgrims and arrest the faithful, then steal our tithes.\"\n\n\"As long as they leave the shrine untouched, however, the Church is willing to turn the other cheek.\""
+    },
+    "lppVolturnCurateSDcriticism2": {
+      "en": "\"My faith is not the Church,\" she says fiercely. \"And they can defrock and excommunicate me for that if they like, it would change nothing here.\""
+    },
+    "lppVolturnCurateSDcompromise": {
+      "en": "\"This,\" she indicates the decrepit shrine around her, \"Is the compromise. As dictated by your Executor.\"\n\n\"Any further, then we shall have left the path of Ludd's teachings entirely. So here I remain.\""
+    },
+    "lppVolturnCurateSDaccepted": {
+      "en": "\"There's a suggestion,\" she says with false cheer. \"We could put one of those holo portraits of Andrada right... here,\" she waves a hand at the center of the shrine. \"Really focus our prayers, do some good.\""
+    },
+    "lppVolturnCurateSDstubborn": {
+      "en": "\"I will consider your position once I can put that same question to those of my flock that were sent to Cruor,\" she says.\n\n\"Until you can give them back,\" her eyes are bright with tears, \"I will do as I do.\""
+    },
+    "lppVolturnCurateSDstubborn2": {
+      "en": "\"You... do that,\" the curate says haltingly, not looking at you.\n\n\"Now please go.\"",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppVolturnShrineFirstVisit4": {
+      "en": "Not quite an hour later, you find yourself at the bottom of the sea, in the Luddic shrine of Volturn. It is a creaking and unnervingly humid inspection module at the end of a modified extraction stack; a metal proboscis thrust into the depths of Volturn.\n\nIt is also filled with guns, explosives, grenades, cellmags. Crates and racks are piled high, making the small space more cramped. A small shrine is set in an open space under a round diamond-matrix viewport which holds back a titanic mass of water. A few candles struggle to maintain even a decent flicker among the ranks of their dead comrades.\n\nThere are pilgrims here, of a sort. Their unwashed bodies smell of sweat and smoke, they speak and pray quietly. The curate sacraria re-lights a candle from one that is burning, and offers one for you to do the same."
+    },
+    "lppVolturnCurateResponses2a": {
+      "opts": [
+        "\"This seems to confirm your part in the insurgency.\""
+      ]
+    },
+    "lppVolturnCurateResponses2b": {
+      "opts": [
+        "\"This is a... troubling arsenal.\""
+      ]
+    },
+    "lppVolturnCurateResponses2c": {
+      "opts": [
+        "\"Are you part of the Luddic Path?\""
+      ]
+    },
+    "lppVolturnCurateResponses2d": {
+      "opts": [
+        "\"What does the Church think of your part in this insurgency?\""
+      ]
+    },
+    "lppVolturnCurateResponses2e": {
+      "opts": [
+        "Light the candle"
+      ]
+    },
+    "lppVolturnCurateResponses2f": {
+      "opts": [
+        "\"It is not just a candle.\""
+      ]
+    },
+    "lppVolturnCurateResponses2fb": {
+      "opts": [
+        "\"It is just a candle.\""
+      ]
+    },
+    "lppVolturnCurateResponses2g": {
+      "opts": [
+        "Look out the window for a moment"
+      ]
+    },
+    "lppVolturnCurateResponses2i": {
+      "opts": [
+        "Leave the shrine"
+      ]
+    },
+    "lppVolturnCurateTroubling": {
+      "en": "The curate frowns. \"What troubles you about it?\"",
+      "opts": [
+        "\"The violence. Is this not a religion of peace?\"",
+        "\"This is a shrine. Is it not a sacred place?\"",
+        "\"Lack of heavy weapons. How will you fight armored targets?\""
+      ]
+    },
+    "lppVolturnCurateLuddicPath": {
+      "en": "\"No. Not at all.\" She gives you a look of some disgust. \"I am a curate of the Church of Galactic Redemption. What I do and what they do are very different. I hope, I truly hope, you can see that.\"\n\nHer gaze turns to the weapons, \"I admit, there has been... contact. Each day is a test. I pray we do not stray too far from Ludd.\""
+    },
+    "lppVolturnCurateTroublingShrine": {
+      "en": "\"The book does tell us 'Blessed are the peacemakers', yet,\" the curate looks at you with hard eyes, \"Peace does not make itself.\"\n\n\"Ludd was no war-maker, but Ludd knew when to fight. By self-sacrifice, by martyrdom, did not Ludd deliver victory?\"\n\nShe waves a hand dismissively. \"This is rhetoric to you, perhaps. But to me, it is more simple: I will not let more of my flock be taken to the mines of Cruor as sacrifice to some tin-pot Lucifer.\""
+    },
+    "lppVolturnCurateTroublingHeavier": {
+      "en": "A smile doubles the wrinkles on her face. \"I believe we understand one another.\""
+    },
+    "lppVolturnCurateConfirmed": {
+      "en": "\"I've made a believer of you,\" the curate smiles. \"Good.\""
+    },
+    "lppVolturnCurateChurchThink": {
+      "en": "\"The Church is not one mind, but the body of many brought together in council,\" she says. \"Some support our work here with zeal, and some are content merely to pray.\"\n\nA dark look comes over her, \"I, however, pray that the united face of the Church might not turn from witnessing our suffering. Ludd wept unblinking, it is said; that the Fathers and Mothers of our Church would do the same.\""
+    },
+    "lppVolturnCurateLightTheCandle": {
+      "en": "\"So the torch is passed,\" the curate says. \"Light of flame, light of faith.\"\n\nShe gives you a sly look, \"Or it's just a candle.\""
+    },
+    "lppVolturnCurateNotJustCandle": {
+      "en": "\"The Pneuma lives in these words.\"\n\nShe is staring sadly, you think, at the candles before you."
+    },
+    "lppVolturnCurateIsJustCandle": {
+      "en": "For once, she does not answer.\n\nShe is staring sadly, you think, at the candles before you."
+    },
+    "lppVolturnShrineWindow": {
+      "en": "Specks float on blue-black like stars in space in the light cast out into the crushing depths. It is an almost unsettling wrongness from a familiar image. Motes of something or other flick to and fro.\n\n\"Life prevails even here, under unthinkable oppression,\" the curate says. \"Let us be thankful, too, for the ingenuity granted to us by Providence,\" she taps the pressure hull, which resounds dully. \"See? We do not hate all technology.\""
+    },
+    "lppVolturnShrineFirstLeave1": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnShrineRevisit2": {
+      "en": "Curate Sacraria Standfast greets you with tea inside the echoing receiving hall before escorting you down to the inner shrine.\n\nYou enter the creaking, humid inspection module at the end of a modified extraction stack where the shrine is housed, against all reason. Crates and racks of weapons and ammunition are piled high, crowding the pilgrims/insurgents. Their unwashed bodies smell of sweat and smoke. They speak and pray quietly. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppVolturnShrineRevisitTalk": {
+      "en": "The small shrine's centerpiece is set in an open space under a round diamond-matrix window holding back the crushing depths of the sea. A few candles flicker among the ranks of their dead comrades.\n\nAs before, Moyra Standfast re-lights a candle from one that is burning, and offers one for you to do the same."
+    },
+    "lppVolturnShrineCandleOpt": {
+      "opts": [
+        "Light a candle"
+      ]
+    },
+    "lppVolturnShrineRevisitCandle": {
+      "en": "You light the candle from one that still burns, bringing one of its companions back to life and carrying on its flame."
+    },
+    "lppVolturnShrineRevisitSD2": {
+      "en": "Curate Sacraria Standfast coolly acknowledges your presence. She is armed with a small pistol, politely holstered but with the clasp impolitely loosed.\n\nShe is equal parts perplexed and annoyed when you request to see the shrine, but she draws back the dusty curtains for you and stands aside.\n\nThe shrine looks as abandoned as ever in this back room. Rows of unlit candles are arrayed around the wooden centerpiece carved with images of Ludd's travails. The place is illuminated only by dim shafts of light let in by grimy portholes.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "killaOverride": {
+      "en": "Your $shipOrFleet approaches $entityName."
+    },
+    "killaOverrideLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppShrineKillaVisitOption": {
+      "opts": [
+        "Take a shuttle to the Luddic Church beacon"
+      ]
+    },
+    "lppShrineKillaVisitOptionAgain": {
+      "opts": [
+        "Take a shuttle to the Luddic shrine"
+      ]
+    },
+    "lppShrineKillaVisitAgainStart": {
+      "en": "Your shuttle descends toward the surface of Killa, following the landing beacon to the site of the shrine. A careless scattering of wrecked hulls and cold transport rovers form the graveyard of a long-past slaughter..\n\nYou follow the dusty footsteps of previous pilgrims to a humble airlock set into an escarpment of crumbling regolith.",
+      "opts": [
+        "Enter the airlock"
+      ]
+    },
+    "lppKillaVisitStart": {
+      "en": "Your shuttle descends toward the surface of Killa, following the landing beacon to an ancient lava-sea peppered with craters.\n\nTactical systems log the brief ping of targeting radar but the signature suggests a handheld system too crude to pose a threat to your countermeasures.\n\nThe landing site is far from any obvious ruins or landmarks. There's just a smear of crumbling temporary habs and cold, broken transports.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppKillaVisitStart2": {
+      "en": "Your shuttle comes to a rest on the landing pad, easing softly into the microgravity. \n\nThe wreckage and debris is not so chaotic as it seemed from orbit. A swarm of dusty footprints lead toward an airlock buried in an escarpment some distance away.\n\nIt appears that others have been using this site in the cycles since the war's devastation.",
+      "opts": [
+        "Follow the footprints",
+        "Request an active scan of the area",
+        "Leave"
+      ]
+    },
+    "lppKillaVisitStart2Scan": {
+      "en": "Your sensors officer performs an active scan of the area from your $shipOrFleet as you wait on the landing pad. Your datapad barely flickers as one of the powerful beams sweeps your position.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppKillaVisitStart2Scan2": {
+      "en": "Your datapad pings as the results come in.\n\nThere are low-density voids beneath the surface; artificial density patterns. Caves or bunkers or tunnels. Ferric and non-ferric metals, some EM activity, some radioactivity. It reads about as standard as any report you've seen involving the smear and scatter of ruined human civilization across the Persean Sector.\n\nThe trail of footprints beckons you toward what looks like an airlock embedded in a nearby escarpment.",
+      "opts": [
+        "Follow the footprints",
+        "Leave"
+      ]
+    },
+    "lppKillaVisitStart2Leave": {
+      "en": "Your shuttle returns to your $shipOrFleet in orbit."
+    },
+    "lppKillaVisitStart2Follow": {
+      "en": "You follow the path laid by others to the airlock. The manual controls allow you to pull it open to reveal a yawning black hole.",
+      "opts": [
+        "Step inside"
+      ]
+    },
+    "lppKillaOssuary1": {
+      "en": "There is no interior atmosphere, at least none to speak of. Ghostly veils of dust flex and twist in the electrostatic fields of the shrine, strong enough to overcome the low gravity of this world to hang in the near-vacuum.\n\nInstructions are given by some unnamed Luddic priest who recites his words into crude repeaters awoken by your activity:\n\n\"Come only in peace. Let rest the dead. We pray now in the words revealed to Ludd... \"",
+      "opts": [
+        "Look around"
+      ]
+    },
+    "lppKillaOssuary2": {
+      "en": "The ossuary is built from buried hulls, roughly welded in a chaotic but not artless architecture. No surface is quite level, and the original - faded, crumbling - icons and lettering belie forgotten functions. \"Crew quarters\", \"attachment point\", \"purge before cycling\".\n\nIn the gloom you begin to make out empty sockets, rib-cages, countless femurs and spines. They cluster in recesses, corners, in stowage spaces with hatches removed.\n\nYou realize that the dust in the air comes from the bodies, the bones, slowly crumbling around you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppKillaOssuary3": {
+      "en": "The unknown priest's words fill the radio-channels, made warbly and tinny by the low power of the repeaters.\n\n\"...fell from orbit like burning leaves / caught by wind and wailing / lifebreath stolen from mother and child...\"\n\nA dead suit's indicators blink from gray-black to green. It steps toward you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppKillaOssuary4": {
+      "en": "You instinctively pull back, hand on your sidearm.\n\nThe figure pauses, adjusts something on its battered suit, and the helmet switches on its self-illumination. Its hands sign a channel ID, which you flick to.\n\n\"We have few visitors,\" says the same voice as the broadcast prayers, rough with age and disuse.\n\nSo this is what passes for the local Curate Sacraria.",
+      "opts": [
+        "\"I've come to see the shrine.\"",
+        "\"I walk the Pilgrim's Path.\"",
+        "\"There must be thousands of the dead here.\"",
+        "\"What's with the spooky show?\""
+      ]
+    },
+    "lppKillaOssuarySeeShrine": {
+      "en": "\"You are within it, the sacred space,\" the curate sacraria spreads his arms, \"Witness the get of wrath.\"\n\nHe turns and moves, as if expecting you to follow.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "lppKillaOssuarySpooky": {
+      "en": "For a long pause the hollow eyes in that dark suit-helmet examine you. The curate looks, if anything, tired, in his tired old suit.\n\nHe turns and moves, as if expecting you to follow.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "lppKillaOssuaryWalkPilgrim": {
+      "en": "The curate makes a sound in his throat; acknowledgement. You catch a glimpse of sad, dark eyes. \"Then you walk with me. Come. A dark path. Company is welcome.\"\n\nHe turns and walks without hesitation into the folds of ruin.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "lppKillaOssuaryThousands": {
+      "en": "The hollow eyes of the curate squint, unmoving for a moment. \"No,\" he says in a voice warmed only little over interstellar medium. \"The dead are numberless,\" the suit sags.\n\nThen. with a grunt, he turns and walks as if expecting you to follow.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "lppKillaOssuaryBridge": {
+      "en": "Moving deeper, between rooms and hulls, you witness galleries of the dead, bones and skulls carefully and artfully piled. You catch a glimpse now and then of pilgrims in ones and twos by their active vacsuit indicators. The curate leaves them to their contemplations."
+    },
+    "lppKillaOssuarySeeShrine2": {
+      "en": "\"They are forgotten,\" the curate says, his gaze passing across the bones. Taking stock, somehow. \"But I will not forget them. And all who visit here, they will help me remember that those who died may live eternal.\"\n\nHe fixes you now with a suddenly-piercing gaze, \"You will help?\"",
+      "opts": [
+        "\"I will help remember.\"",
+        "\"I will... try.\"",
+        "\"I will fight to avenge them.\""
+      ]
+    },
+    "lppKillaOssuarySpooky2": {
+      "en": "The curate sacraria stops before a pedestal, a bouquet of spines topped by fragments of skull. You see the glint of a cranial implant among the shards. The curate carefully lifts a fragment, trailing gold wire.\n\n\"Death comes for all. Every warlord, High Hegemon, CEO, spacer. Every prophet, every thief, every friend.\" \n\nHe looks at you with suddenly-piercing eyes, \"Even you star-farer, fleet-captain. Death will come.\"",
+      "opts": [
+        "\"That remains to be seen.\"",
+        "\"Not for me.\"",
+        "\"Is that some kind of threat?\""
+      ]
+    }
+  }
+}

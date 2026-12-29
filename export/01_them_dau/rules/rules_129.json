@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_129",
+    "count": 24
+  },
+  "items": {
+    "SECOPatrolHail": {
+      "en": "\"We don't know how you got our codes,\" the $theFactionLong $personRank says, seething, \"But I find such subterfuge a personal affront to my honor as a warrior. My orders are simply to hunt you down and destroy you, but know that I consider this a duel between an officer and an unscrupulous coward.\"\n\n\"Prepare your $shipOrFleet for combat, captain,\" $heOrShe spits. \"Let us see how you do in a fair fight.\"",
+      "vi_old": "\"Chung ta khong biet nguoi lay dau ra ma bao mat cua chung ta,\" $personRank cua $theFactionLong nghien rang noi, \"Nhung ta coi thu thu doan hen ha do la su si nhuc truc tiep den danh du cua mot chien binh. Lenh cua ta chi don gian la san duoi va tieu diet nguoi, nhung hay nho rang ta xem day la tran quyet dau giua mot si quan va mot ke hen nhat khong tu thu doan.\"\n\n\"Chuan bi $shipOrFleet cho tran chien di, thuyen truong,\" doi phuong nhe rang. \"De xem nguoi lam duoc gi trong mot tran danh cong bang.\"",
+      "opts_en": [
+        "Mutter something about operational infosec",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "Lam bam gi do ve bao mat thong tin tac chien",
+        "Im lang"
+      ]
+    },
+    "hijackBlurb": {
+      "en": "\"I built a foolproof plan to steal a military ship from a hangar in local orbit. The buyer fell through, so I could sell you the info you'd need to pull the job off yourself.\"",
+      "vi_old": "\"Toi da lap mot ke hoach kin ke de cuop mot con tau quan su ngay tu nha chua tren quy dao khu vuc nay. Ben mua dot ngot rut lui, nen toi co the ban lai toan bo thong tin de ban tu thuc hien phi vu.\""
+    },
+    "hijackOfferOption": {
+      "opts_en": [
+        "Ask about the plan to steal a military ship"
+      ],
+      "opts_vi_old": [
+        "Hoi ve ke hoach cuop tau quan su"
+      ]
+    },
+    "hijackBlurbBar": {
+      "en": "A tough-looking $hijack_manOrWoman in a powered armor undersuit downs acrid liquor, intimidating anyone who comes too close with a feral stare.",
+      "vi_old": "Mot $hijack_manOrWoman trong cuc ky li lom, mac bo lot giap tro luc, dang noc can loai ruou cay xec va doa dam bat ky ai dam lai gan bang anh mat hung du."
+    },
+    "hijackOfferOptionBar": {
+      "opts_en": [
+        "Chat with the tough-looking $hijack_manOrWoman wearing the powered armor undersuit"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $hijack_manOrWoman li lom mac bo lot giap tro luc"
+      ]
+    },
+    "hijackOfferTextBar": {
+      "en": "You approach, maintaining your cool despite the withering stare. The $hijack_manOrWoman laughs at your composure and welcomes you to sit with a gust of eye-watering liquor fumes. \"I like you,\" $heOrShe exclaims to the entire bar, which ignores the shout, \"You're not a scared little dirtworm!\"\n\nYour new best friend is full of boasts and brags, and you're surprised to discover that $heOrShe is sharper than $heOrShe looks as $heOrShe slips pointed questions about your background and capabilities into $hisOrHer braggadocio.\n\nAdopting a lower voice, but keeping $hisOrHer eyes scanning the room, $heOrShe says, \"I'll level, captain. You can handle your flux, I respect that. I'm wondering if you want to get in on a job with me.\" $HeOrShe smiles, showing off a full set of titanium teeth. \"Wanna know more?\"",
+      "vi_old": "Ban tien lai gan, van giu ve binh tinh truoc anh mat sac nhu dao. $hijack_manOrWoman bat cuoi truoc su dien tinh cua ban roi ngoac tay moi ngoi cung, tho ra mot luong hoi ruou cay xe mat. \"Tao thich may roi day,\" nguoi do het vang ca quan bar du chang ai them de y, \"May khong phai loai sau dat nhat gan!\"\n\nNguoi ban moi nay khoac lac khong ngung, nhung ban bat ngo nhan ra doi phuong sac sao hon ve be ngoai nhieu khi kheo leo cai cam nhung cau hoi xoay sau vao ly lich va nang luc cua ban ngay trong luc noi khoac.\n\nHa giong thap xuong nhung mat van quet quanh phong, nguoi do noi: \"Noi thang nhe, thuyen truong. May biet cach kiem soat Flux cua minh, tao ne dieu do. Tao muon hoi xem may co hung lam mot vu voi tao khong.\" Mot nu cuoi he ra, lo ca ham rang titan. \"Muon nghe them khong?\"",
+      "opts_en": [
+        "\"Do tell.\"",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Noi nghe xem.\"",
+        "Tu choi"
+      ]
+    },
+    "hijackOfferTextBar2": {
+      "en": "\"There's a $hijack_hull $hijack_designation collecting space dust in a lightly guarded orbital hangar. I made a plan to jack the ship. My original sponsor got cold feet. Dirtworm, like I said. It'd be a waste not to do the job after all that work, yeah? I just don't got any use for a starship.\"\n\n\"I've got schematics of the hangar, the security codes, the guards' schedule, everything. I'll even come along on the operation so you know it's on the up-and-up.\"\n\n\"My price is $hijack_price credits, non-negotiable. And you'll need to provide at least $hijack_marines marines for this to work cleanly. I don't expect active resistance, but all the guards gotta be covered to ensure no one tries to be a hero. You in?\"",
+      "vi_old": "\"Co mot chiec $hijack_hull $hijack_designation dang nam phu bui vu tru trong mot nha chua quy dao canh gac long leo. Tao da len san ke hoach cuop no. Ten tai tro ban dau lai chun buoc. Loai sau dat ma, tao noi roi day. Bo phi het cong suc chuan bi thi uong qua, dung khong? Chi la tao chang co viec gi de dung mot con tau vu tru ca.\"\n\n\"Tao co du ban ve nha chua, ma bao mat, lich gac cua linh, tat tan tat. Tao se di cung trong phi vu luon de may biet hang that gia that.\"\n\n\"Gia cua tao la $hijack_price Credits, khong mac ca. Va may phai gop it nhat $hijack_marines linh thuy danh bo de vu nay chay em. Tao khong nghi se co khang cu manh, nhung phai khong che het bon linh gac de khong dua nao noi mau anh hung. Choi khong?\"",
+      "opts_en": [
+        "Ask for detailed info on the target vessel",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Yeu cau thong tin chi tiet ve con tau muc tieu",
+        "Tu choi"
+      ]
+    },
+    "hijackOfferTextContact": {
+      "en": "\"This $hijack_hull $hijack_designation is just collecting space-dust in a lightly guarded orbital hangar. Probably some kind of requisitions mixup. I've got a schematic of the hangar, the security codes, the guards' schedule, and I'll even come along on the operation so you know it's on the up-and-up.\"\n\n\"My price is $hijack_price credits, non-negotiable. And you'll need to provide at least $hijack_marines marines for the plan to work. I don't expect much active resistance, but all of the guards will need to be covered to ensure that no one gets any ideas. What do you think?\"",
+      "vi_old": "\"Co mot chiec $hijack_hull $hijack_designation dang nam phu bui vu tru trong mot nha chua quy dao canh gac kha long leo. Chac la nham lan nao do trong khau cap phat. Toi co ban ve nha chua, ma bao mat, lich truc cua linh gac, va toi se truc tiep tham gia phi vu de ban yen tam moi thu deu minh bach.\"\n\n\"Gia cua toi la $hijack_price Credits, khong mac ca. Ngoai ra ban can huy dong it nhat $hijack_marines linh thuy danh bo de ke hoach trot lot. Toi khong nghi se gap nhieu su chong cu, nhung moi linh gac deu phai duoc giam sat chat de khong ai kip gio tro gi. Ban thay sao?\"",
+      "opts_en": [
+        "Ask for detailed info on the military vessel",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Yeu cau thong tin chi tiet ve con tau quan su",
+        "Tu choi"
+      ]
+    },
+    "hijackBarLookAtFreighter": {
+      "en": "The $hijack_manOrWoman taps a few buttons on $hijack_hisOrHer battered TriPad so you can see the schematics. \"A real burner, aye?\"",
+      "vi_old": "$hijack_manOrWoman bam vai nut tren chiec TriPad cu nat cua $hijack_hisOrHer de ban xem ban ve. \"Hang nong day, dung khong?\"",
+      "opts_en": [
+        "Agree",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Dong y",
+        "Tu choi"
+      ]
+    },
+    "hijackLookAtFreighter": {
+      "en": "$personName taps a few buttons to pull up a shared holodisplay of the ship schematics. \"Have a look,\" $heOrShe says.",
+      "vi_old": "$personName cham vai phim de bat holodisplay chia se ban ve con tau. \"Xem thu di,\" nguoi do noi.",
+      "opts_en": [
+        "Agree",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Dong y",
+        "Tu choi"
+      ]
+    },
+    "HijackNotEnoughMarines": {
+      "en": "You don't have sufficient marines to carry out this operation.",
+      "vi_old": "Ban khong co du linh thuy danh bo de thuc hien phi vu nay."
+    },
+    "hijackOperation1": {
+      "en": "It is simple enough to sneak two teams into the orbital hangar on shuttles disguised as civilian logistics drones. An unlucky micrometeorite impact ensures that the rudimentary comms module is out of commission, then an input error by 'someone' with full security access resets the hangar power systems, disabling internal sensors and the centuries-outdated door locks.\n\nYour team of hand-picked marines catches the guards completely by surprise.",
+      "vi_old": "Dua hai to doi len nha chua quy dao bang cac tau con thoi nguy trang thanh drone hau can dan su hoa ra de nhu an banh. Mot cu va cham thien thach vi mo 'khong may' khien cum lien lac tho so mat tin hieu, roi mot loi nhap lieu tu 'ai do' co quyen truy cap an ninh toi da da khoi dong lai he thong dien nha chua, vo hieu hoa cam bien noi bo cung loat khoa cua loi thoi tu nhieu the ky truoc.\n\nDoi linh thuy danh bo tinh nhue cua ban da ap dao dam linh gac khi chung con chua kip tro tay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "hijackOperation2": {
+      "en": "You watch on the holofeed as $personName grins through $hisOrHer faceplate and pulls the manual docking release $himOrHerself. Your new ship floats free from the hangar clamps, its new skeleton crew stowing sidearms and taking bridge consoles as main power comes online.",
+      "vi_old": "Ban theo doi qua holofeed canh $personName cuoi toe toet sau lop kinh mu bao ho roi tu tay ($himOrHerself) gat can mo khoa neo cap cang thu cong. Con tau moi cua ban troi tu do khoi bo kep nha chua, trong luc phi hanh doan khung cat sung ngan va ngoi vao cac bang dieu khien tren cau tau khi nguon dien chinh bat dau khoi dong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "hijackOperation3Bar": {
+      "en": "You return to the bar and share a glass of that noxious spirit that $personName is so fond of to celebrate. \n\n\"That was fun, captain! I'd steal another ship with you any day you like,\" $heOrShe says loud enough for everyone nearby to hear, though they're wise enough to pretend they didn't.",
+      "vi_old": "Ban quay lai quay bar va cung $personName nang ly thu ruou doc hai ma nguoi do me tit de an mung.\n\n\"Vui that day, thuyen truong! Bat cu ngay nao may muon cuop them con tau nua, cu goi tao,\" nguoi do noi du lon de moi nguoi quanh do nghe thay, du ho du khon ngoan de gia vo diec.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "hijackOperation3NotBar": {
+      "en": "After the newly-liberated ship joins your fleet, you review the after-action report with $personName.\n\n\"All according to plan.\" $HeOrShe smiles like an old pirate, \"We'll have to do this again someday.\"",
+      "vi_old": "Sau khi con tau vua 'giai phong' gia nhap ham doi, ban cung $personName xem lai bao cao hau tac chien.\n\n\"Dung nhu ke hoach.\" Nguoi do mim cuoi nhu mot lao hai tac gia doi, \"Hom nao phai lam lai mot vu nua moi duoc.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "jabrBlurb1": {
+      "en": "\"I would like to discuss the unnecessary incarceration of a certain individual and what might be done to resolve the situation.\"",
+      "vi_old": "\"Toi muon ban ve viec giam giu khong can thiet doi voi mot ca nhan nhat dinh, va cach giai quyet tinh huong do.\""
+    },
+    "jabrOfferOption1": {
+      "opts_en": [
+        "Ask about 'resolving' the incarceration"
+      ],
+      "opts_vi_old": [
+        "Hoi ve cach 'giai quyet' vu giam giu nay"
+      ]
+    },
+    "jabrBlurbBar1": {
+      "en": "From a shadowy corner, a $jabr_manOrWoman smoking a burning narcotic stick catches your eye.",
+      "vi_old": "Tu mot goc khuat toi tam, mot $jabr_manOrWoman dang rit dieu thuoc ma tuy do lua thu hut anh nhin cua ban."
+    },
+    "jabrOfferOptionBar1": {
+      "opts_en": [
+        "Approach the $jabr_manOrWoman smoking in the dark corner"
+      ],
+      "opts_vi_old": [
+        "Tien lai gan $jabr_manOrWoman dang hut thuoc trong goc toi"
+      ]
+    },
+    "jabrOfferTextBar1": {
+      "en": "The $jabr_manOrWoman looks you over as you approach. After a moment, $jabr_heOrShe seems satisfied and slides a cheap datapad across the table. It displays a personnel file and the schematics of a secure facility.\n\nIn a quiet voice $jabr_heOrShe explains, \"I need an extract of the subject from, ah, unjust confinement $jabr_marketOnOrAt $jabr_marketName, $jabr_dist light-years away. My benefactor offers a payment of $jabr_reward credits to secure the subject's liberation.\" The $jabr_manOrWoman awaits your reply, eyes visible only as two constellations of reflected light.\n\nYou skim the schematics; they're thorough. You estimate that around $jabr_marines marines would be required to carry off this operation. Assaulting $jabr_marketFactionArticle $jabr_marketFaction prison could also have an impact on your reputation; measures can be taken to reduce identifiability, but they can't completely avert official suspicion.",
+      "vi_old": "$jabr_manOrWoman quan sat ban tu dau den chan khi ban buoc toi. Sau mot khoang lang, $jabr_heOrShe co ve hai long va day mot chiec datapad re tien qua mat ban. Man hinh hien ho so nhan than va ban ve mot co so giam giu an ninh cao.\n\nBang giong tram nho, $jabr_heOrShe giai thich: \"Toi can giai cuu doi tuong nay khoi tinh trang, a, giam cam bat cong tai ($jabr_marketOnOrAt) $jabr_marketName, cach day $jabr_dist nam anh sang. Nha tai tro cua toi tra $jabr_reward Credits de dam bao doi tuong duoc tu do.\" $jabr_manOrWoman cho doi cau tra loi cua ban; doi mat chi con la hai dom sang phan chieu trong bong toi.\n\nBan luot qua ban ve; chung rat chi tiet. Ban uoc tinh can khoang $jabr_marines linh thuy danh bo de thuc hien vu nay. Tan cong nha tu cua $jabr_marketFactionArticle $jabr_marketFaction cung co the anh huong den uy tin cua ban; co the ap dung cac bien phap giau danh tinh, nhung kho long triet tieu hoan toan moi nghi ngo tu gioi chuc.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "jabrOfferTextContact1": {
+      "en": "\"I would simply like you to extract the subject from confinement on $jabr_marketOnOrAt $jabr_marketName, located $jabr_dist light-years away. Doing it quietly would be preferable, but sometimes these matters escape our control. Try not to offend the $jabr_marketFaction too much; it would draw unwanted attention. Once you liberate the subject, you will receive $jabr_reward credits to your accounts.\"\n\n\"I suspect that they're expecting a break attempt, so I acquired this.\" $HeOrShe taps at a TriPad and your corresponding system receives detailed reports on the troop deployments and infiltration defenses of $jabr_marketName. A quick review suggests that you'd need around $jabr_marines marines to carry off the operation.",
+      "vi_old": "\"Toi chi muon ban dua doi tuong ra khoi noi giam giu tai ($jabr_marketOnOrAt) $jabr_marketName, cach day $jabr_dist nam anh sang. Lam trong im lang thi van hon, nhung doi khi moi chuyen vuot ngoai tam kiem soat. Co gang dung choc tuc phe $jabr_marketFaction qua muc; dieu do se keo theo nhieu su chu y khong mong muon. Ngay khi doi tuong duoc tra tu do, ban se nhan duoc $jabr_reward Credits vao tai khoan.\"\n\n\"Toi nghi ngo bon chung dang de phong mot vu vuot nguc, nen toi da kiem duoc thu nay.\" Doi phuong cham vao TriPad va he thong cua ban lap tuc nhan duoc bao cao chi tiet ve bo tri quan so cung he thong phong thu chong xam nhap cua $jabr_marketName. Xem nhanh qua, ban uoc tinh can khoang $jabr_marines linh thuy danh bo de hoan thanh phi vu.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "jabrRaidFinished1": {
+      "en": "The target is disheveled, and looks to have gone some time without sleep. They have one of those perfectly ordinary faces; just another tech, clerk, or laborer that passes by on the transport tube. All that trouble, for this?\n\n\"Thank you captain,\" they give a wan smile as your guards lead them to a secure compartment, \"I'm expected home now, I'm sure.\"",
+      "vi_old": "Muc tieu trong xoc xech, nhu da nhieu ngay khong duoc ngu. Ho mang mot guong mat binh thuong den muc kho tin; chang khac gi bao ky thuat vien, thu ky hay cong nhan di ngang qua ong van chuyen moi ngay. Tat ca nhung rac roi do, chi vi nguoi nay sao?\n\n\"Cam on thuyen truong,\" ho khe mim cuoi nhot nhat khi linh gac cua ban dan ho ve khoang giam an toan, \"Chac o nha dang mong toi lam.\""
+    },
+    "jabrBarEventSel": {
+      "en": "You approach the smiling patron, who turns and keeps their eyes firmly locked at a menu display on the wall while a somewhat fanciful concoction appears on the bar.\n\n\"There are so many options, $playerName,\" they say deliberately. \"Not everyone wants the same thing. Some disagree quite strongly, but are too polite to say so out loud.\" Eyes flicker to the door, then to a holodisplay of some news item about the leading political cadre of $jabr_marketName.\n\n\"Perhaps you'd like what I'm having?\" They take a long sip, \"It comes at quite a price because there are others who want it very, very much as well. $jabr_storyCost credits.\"",
+      "vi_old": "Ban tien den gan vi khach dang mim cuoi; nguoi nay xoay nhe nguoi nhung van dan chat mat vao bang thuc don tren tuong trong khi mot ly do uong cau ky duoc dat len quay bar.\n\n\"Co biet bao nhieu lua chon day, $playerName,\" ho cham rai noi. \"Khong phai ai cung muon cung mot thu. Mot so nguoi phan doi rat gay gat, chi la ho qua lich su de noi thang ra thoi.\" Doi mat liec ve phia cua, roi huong len holodisplay dang dua tin ve ban lanh dao chinh tri cua $jabr_marketName.\n\n\"Co le ban cung muon thu mon toi dang uong?\" Ho nhap mot ngum dai. \"Gia cua no khong he re dau, vi con rat nhieu ke khac cung them khat no lam day. $jabr_storyCost Credits.\"",
+      "opts_en": [
+        "Bribe the smiling patron to acquire the prisoner",
+        "Go back to the bar"
+      ],
+      "opts_vi_old": [
+        "Hoi lo vi khach de lay nguoi tu nhan",
+        "Quay lai quay bar"
+      ]
+    },
+    "jabr_barStoryOptionFromBar": {
+      "en": "You hail the bartender, point, and order 'one of those'.\n\nThe patron's smile returns. \"How embarrassing for our friends up there.\" A nod to the holodisplay.\n\nYou exchange cryptokeys to facilitate secure comms, and coordinate a pick-up point. The timeline is short, delivery is promised before the next workshift begins, and you are almost as surprised as the prisoner looks as they are shoved out of a shadowy maintenance hatch toward you, hands still tied. The patron leans through and gives you a nod before resealing the hatch.\n\nYou move quickly to leave before the civic observation net flags your identities.",
+      "vi_old": "Ban goi nhan vien pha che, chi tay roi dat 'mot ly nhu the'.\n\nNu cuoi lai no tren moi vi khach. \"That dang xau ho cho may nguoi ban tren kia cua chung ta.\" Mot cai hat dau ve phia holodisplay.\n\nHai ben trao doi khoa ma hoa de lien lac an toan va chot diem don. Thoi gian gap rut, lich giao hang duoc hua truoc khi ca lam viec ke tiep bat dau; va ban con kinh ngac gan bang chinh tu nhan khi ho bi day ra khoi mot nap cua bao tri toi tam ve phia ban, hai tay van bi troi chat. Vi khach lo dau ra gat chao roi dong kin nap cua lai.\n\nBan nhanh chong roi di truoc khi mang luoi giam sat dan su kip gan co danh tinh cua minh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

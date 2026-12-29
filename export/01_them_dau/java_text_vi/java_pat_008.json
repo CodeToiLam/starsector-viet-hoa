@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:patterns",
+    "mode": "add_diacritics",
+    "part": "java_pat_008",
+    "count": 72
+  },
+  "items": {
+    "jp0121": {
+      "en": "^A Tri-Tachyon executive sits in a private booth, scrolling through\\s*(?:his|her) TriPad\\. An untouched drink sits on the immaculate table\\.$",
+      "vi_old": "Mot vi giam doc Tri-Tachyon ngoi trong khoang rieng, luot tay tren chiec TriPad. Mot ly do uong con nguyen ven dat tren mat ban sach bong.",
+      "note": "regex_replacement"
+    },
+    "jp0122": {
+      "en": "^(- )?Maximum at %s or less total (?:deployment point cost|ordnance points) for ships with Militarized Subsystems, your fleet's total is %s$",
+      "vi_old": "$1Toi da khi tong DP tau co Militarized Subsystems tu %s tro xuong (hien co %s)",
+      "note": "regex_replacement"
+    },
+    "jp0123": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% resources - but not rare items, such as blueprints - recovered from abandoned stations and other derelicts$",
+      "vi_old": "$1+$2% tai nguyen (khong tinh vat pham hiem nhu blueprint) thu duoc tu tram bo hoang va xac tau",
+      "note": "regex_replacement"
+    },
+    "jp0124": {
+      "en": "^A disheveled (?:man|woman) in academic uniform is bothering some of the\\s*better-dressed spacers with (?:his|her) glowing TriPad\\.$",
+      "vi_old": "Mot nguoi mac dong phuc hoc thuat bo pho luom thuom dang quay ray vai tho khong gian an mac banh bao bang chiec TriPad phat sang.",
+      "note": "regex_replacement"
+    },
+    "jp0125": {
+      "en": "^Activate the %s before getting closer to (.+?), both to\\s*avoid unwanted attention from patrols and to receive docking clearance\\.$",
+      "vi_old": "Hay kich hoat %s truoc khi tien gan hon toi $1, vua de tranh su chu y khong mong muon tu cac doi tuan tra, vua de duoc cap phep cap cang.",
+      "note": "regex_replacement"
+    },
+    "jp0126": {
+      "en": "^Shortly after dispatching the pirates, you receive a tight-beam communication from the system's main inhabited world,\\s*(.+?)\\.$",
+      "vi_old": "Ngay sau khi ha guc dam hai tac, ban nhan duoc mot tin hieu lien lac chum hep tu hanh tinh chinh co nguoi sinh song trong he, $1.",
+      "note": "regex_replacement"
+    },
+    "jp0127": {
+      "en": "^The (.+) not currently hostile, and you have been positively identified\\. Are you sure you want to engage one of their fleets\\?$",
+      "vi_old": "$1 hien khong thu dich voi ban, va danh tinh cua ban da bi xac dinh. Ban co chac muon tan cong ham doi cua ho khong?",
+      "note": "regex_replacement"
+    },
+    "jp0128": {
+      "en": "^(- )?At most once every (\\d+(?:\\.\\d+)?) seconds, single-hit hull damage above %s points has the portion above %s reduced by %s$",
+      "vi_old": "$1Toi da mot lan moi $2 giay, sat thuong Hull tu mot don vuot %s diem se duoc giam phan vuot %s di %s",
+      "note": "regex_replacement"
+    },
+    "jp0129": {
+      "en": "^You had accepted (?:a |an )?(.+?) contract to deliver a quantity of (.+?) from (.+?) to (.+?), which is under (.+?) control\\.$",
+      "vi_old": "Ban tung nhan mot hop dong phe $1 de giao mot lo $2 tu $3 den $4, noi dang duoi quyen kiem soat cua $5.",
+      "note": "regex_replacement"
+    },
+    "jp0130": {
+      "en": "^A weary expression passes over the (?:man|woman)'s face for just a moment before\\s*(?:he|she) resumes an energetic demeanor\\.$",
+      "vi_old": "Mot net met moi thoang qua khuon mat ho trong giay lat truoc khi ho lay lai ve nang no.",
+      "note": "regex_replacement"
+    },
+    "jp0131": {
+      "en": "^You've accepted (?:a |an )?(.+?) contract to deliver a quantity of (.+?) from (.+?) to (.+?), which is under (.+?) control\\.$",
+      "vi_old": "Ban da nhan mot hop dong phe $1 de giao mot lo $2 tu $3 den $4, noi dang duoi quyen kiem soat cua $5.",
+      "note": "regex_replacement"
+    },
+    "jp0132": {
+      "en": "^(- )?Deployment points bonus from objectives is at least (\\d+(?:\\.\\d+)?)% of the battle size, even if holding no objectives$",
+      "vi_old": "$1Diem DP thuong tu muc tieu dat it nhat $2% quy mo tran dau, ke ca khi khong giu muc tieu nao",
+      "note": "regex_replacement"
+    },
+    "jp0133": {
+      "en": "^Your fleet is getting closer to (.+?), which is controlled by the Hegemony -\\s*a major militaristic faction in the Sector\\.$",
+      "vi_old": "Ham doi cua ban dang tien gan toi $1, noi do Hegemony kiem soat - mot phe quan phiet lon trong Sector.",
+      "note": "regex_replacement"
+    },
+    "jp0134": {
+      "en": "^(- )?Maximum at %s or less total (?:deployment point cost|ordnance points) for ships with Militarized Subsystems for fleet$",
+      "vi_old": "$1Toi da khi tong DP tau co Militarized Subsystems tu %s tro xuong",
+      "note": "regex_replacement"
+    },
+    "jp0135": {
+      "en": "^(- )?Half of your fleet's excess \\(above (\\d+(?:\\.\\d+)?)%\\) ECM rating reduces the maximum range penalty due to enemy ECM$",
+      "vi_old": "$1Mot nua chi so ECM du (tren $2%) giup giam muc tru tam ban toi da do ECM dich",
+      "note": "regex_replacement"
+    },
+    "jp0136": {
+      "en": "^(- )?\\(D\\) hull deployment cost reduction also applies to maintenance cost, but maximum CR is reduced by %s per d-mod\\*$",
+      "vi_old": "$1Muc giam DP khung tau (D) cung ap dung cho bao tri, nhung CR toi da giam %s moi D-mod*",
+      "note": "regex_replacement"
+    },
+    "jp0137": {
+      "en": "^(- )?Maximum at %s or less total combat phase ship (?:deployment point cost|ordnance points), your fleet's total is %s$",
+      "vi_old": "$1Toi da khi tong DP tau Phase chien dau tu %s tro xuong (hien co %s)",
+      "note": "regex_replacement"
+    },
+    "jp0138": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% maneuverability for capital ships and cruisers, \\+(\\d+(?:\\.\\d+)?)% for destroyers and frigates$",
+      "vi_old": "$1+$2% do co dong cho Capital va Cruiser, +$3% cho Destroyer va Frigate",
+      "note": "regex_replacement"
+    },
+    "jp0139": {
+      "en": "^A (?:man|woman) with Pather tattoos is staring at you from across the bar with a desperate gleam in (?:his|her) eyes\\.$",
+      "vi_old": "Mot nguoi mang hinh xam Pather dang nhin cham cham vao ban tu ben kia quan ruou voi anh mat tuyet vong.",
+      "note": "regex_replacement"
+    },
+    "jp0140": {
+      "en": "^(?:He|She) is mistrustful at first, but that turns to surprise and gratitude when (?:he|she) realizes you're serious\\.$",
+      "vi_old": "Ban dau nguoi do con day nghi ngo, nhung khi nhan ra ban noi that thi ve mat lien chuyen sang kinh ngac va biet on.",
+      "note": "regex_replacement"
+    },
+    "jp0141": {
+      "en": "^At a corner table, a concerned-looking (?:man|woman) in (?:a |an )?(.+?) uniform glumly examines (?:his|her) TriPad\\.$",
+      "vi_old": "Tai mot chiec ban goc, mot nguoi mac dong phuc $1 voi ve mat lo au dang buon ba nhin cham cham vao chiec TriPad.",
+      "note": "regex_replacement"
+    },
+    "jp0142": {
+      "en": "^To make the delivery, either dock at (.+?) openly or approach it without attracting the attention of nearby patrols\\.$",
+      "vi_old": "De giao hang, hay cap ben $1 cong khai hoac tiep can ma khong thu hut su chu y cua cac doi tuan tra gan do.",
+      "note": "regex_replacement"
+    },
+    "jp0143": {
+      "en": "^Turning the transponder on will reveal your identity and make (.+) hostile\\.\\n\\nAre you sure you want to do this\\?$",
+      "vi_old": "Bat Transponder se de lo danh tinh cua ban va khien $1 tro nen thu dich.\n\nBan co chac chan muon lam dieu nay khong?",
+      "note": "regex_replacement"
+    },
+    "jp0144": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% maximum combat readiness for all ships, minus (\\d+(?:\\.\\d+)?)% per d-mod \\(minimum of 0%\\)$",
+      "vi_old": "$1+$2% CR toi da cho moi tau, tru $3% moi D-mod (toi thieu 0%)",
+      "note": "regex_replacement"
+    },
+    "jp0145": {
+      "en": "^The scientist that informed you of this wants the Alpha Core from this cache as payment for (?:his|her) services\\.$",
+      "vi_old": "Nha khoa hoc da bao tin cho ban muon lay chiec Alpha Core trong kho do lam thu lao.",
+      "note": "regex_replacement"
+    },
+    "jp0146": {
+      "en": "^(- )?Maximum at %s or less total combat ship (?:deployment point cost|ordnance points), your fleet's total is %s$",
+      "vi_old": "$1Toi da khi tong DP tau chien tu %s tro xuong (hien co %s)",
+      "note": "regex_replacement"
+    },
+    "jp0147": {
+      "en": "^(- )?Your fleet requires a base %s supplies per month for maintenance, which would be reduced by %s, or %s units$",
+      "vi_old": "$1Ham doi can %s tiep te co ban moi thang de bao tri, se duoc giam %s, tuc %s don vi",
+      "note": "regex_replacement"
+    },
+    "jp0148": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% missile weapon ammo regeneration rate \\(only for missile weapons that regenerate ammo\\)$",
+      "vi_old": "$1+$2% toc do tai tao dan ten lua (chi cho loai co tu hoi dan)",
+      "note": "regex_replacement"
+    },
+    "jp0149": {
+      "en": "^(- )?Chance to remove one d-mod per month from a randomly selected ship in your fleet; faster for low-DP ships$",
+      "vi_old": "$1Co ti le go 1 D-mod moi thang tu mot tau ngau nhien trong ham doi; nhanh hon voi tau it DP",
+      "note": "regex_replacement"
+    },
+    "jp0150": {
+      "en": "^(- )?At most once every second, single-hit hull damage above %s points has the portion above %s reduced by %s$",
+      "vi_old": "$1Toi da mot lan moi giay, sat thuong Hull tu mot don vuot %s diem se duoc giam phan vuot %s di %s",
+      "note": "regex_replacement"
+    },
+    "jp0151": {
+      "en": "^(- )?Up to \\+(\\d+(?:\\.\\d+)?)% armor for damage reduction calculation only, based on current hard flux level\\*$",
+      "vi_old": "$1Tang toi da +$2% Armor (chi khi tinh giam sat thuong) theo muc hard Flux hien tai*",
+      "note": "regex_replacement"
+    },
+    "jp0152": {
+      "en": "^You've taken the AI core promised to the scientist for yourself\\. Surely,\\s*(?:he|she) was no-one important\\.$",
+      "vi_old": "Ban da giu lai cho minh chiec AI Core tung hua dua cho nha khoa hoc. Chac han nguoi do chang phai nhan vat quan trong gi dau.",
+      "note": "regex_replacement"
+    },
+    "jp0153": {
+      "en": "^You've accepted a loan from (.+?) and must repay it on time,\\s*or your reputation with (.+?) will be ruined\\.$",
+      "vi_old": "Ban da nhan khoan vay tu $1 va phai tra dung han, neu khong uy tin cua ban voi $2 se bi huy hoai.",
+      "note": "regex_replacement"
+    },
+    "jp0154": {
+      "en": "^(- )?When below %s hull, repair %s per second; total repair is the higher of %s points or %s of maximum hull$",
+      "vi_old": "$1Khi Hull duoi %s, tu sua %s moi giay; tong luong sua bang muc cao hon giua %s diem va %s Hull toi da",
+      "note": "regex_replacement"
+    },
+    "jp0155": {
+      "en": "^(- )?Reduces the weapon range penalty due to superior enemy Electronic Warfare by up to %s percentage points$",
+      "vi_old": "$1Giam muc tru tam ban vu khi do dich vuot troi Tac chien dien tu toi da %s diem phan tram",
+      "note": "regex_replacement"
+    },
+    "jp0156": {
+      "en": "^(- )?%s faster command point recovery unless command was transferred to a ship originally without an officer$",
+      "vi_old": "$1Hoi diem chi huy nhanh hon %s tru khi chuyen quyen chi huy sang tau von khong co si quan",
+      "note": "regex_replacement"
+    },
+    "jp0157": {
+      "en": "^(- )?Energy weapons deal up to %s damage at close range as the firing ship's flux level increases above %s$",
+      "vi_old": "$1Vu khi nang luong gay toi da %s sat thuong o tam gan khi muc Flux cua tau vuot qua %s",
+      "note": "regex_replacement"
+    },
+    "jp0158": {
+      "en": "^(- )?Your fleet requires a base %s supplies per month for maintenance, which is reduced by %s, or %s units$",
+      "vi_old": "$1Ham doi can %s tiep te co ban moi thang de bao tri, dang duoc giam %s, tuc %s don vi",
+      "note": "regex_replacement"
+    },
+    "jp0159": {
+      "en": "^(- )?Your fleet has a base cargo capacity of %s, which would be increased by %s, or approximately %s units$",
+      "vi_old": "$1Ham doi co suc chua hang hoa co ban %s, se duoc tang %s, tuc khoang %s don vi",
+      "note": "regex_replacement"
+    },
+    "jp0160": {
+      "en": "^(- )?Increases the chance to find (.+) during post-battle salvage operations by (\\d+(?:\\.\\d+)?)([x\\u00d7])$",
+      "vi_old": "$1Tang ti le tim thay $2 khi truc vot sau tran len $3x",
+      "note": "regex_replacement"
+    },
+    "jp0161": {
+      "en": "^(- )?Recovered ships start with (\\d+-\\d+%) combat readiness; capped to pre-combat CR minus deployment cost$",
+      "vi_old": "$1Tau truc vot co san $2 CR; gioi han o CR truoc tran tru chi phi trien khai",
+      "note": "regex_replacement"
+    },
+    "jp0162": {
+      "en": "^(- )?Phase cloak time acceleration increased from (\\d+(?:\\.\\d+)?)([x\\u00d7]) to (\\d+(?:\\.\\d+)?)([x\\u00d7])$",
+      "vi_old": "$1Toc do thoi gian khi Phase Cloak tang tu $2x len $4x",
+      "note": "regex_replacement"
+    },
+    "jp0163": {
+      "en": "^(- )?Maximum at %s or less total ordnance points for ships with Militarized Subsystems, your fleet has %s$",
+      "vi_old": "$1Toi da khi tong OP tau co Militarized Subsystems tu %s tro xuong (hien co %s)",
+      "note": "regex_replacement"
+    },
+    "jp0164": {
+      "en": "^(- )?Maximum at %s or less total combat phase ship (?:deployment point cost|ordnance points) for fleet$",
+      "vi_old": "$1Toi da khi tong DP tau Phase chien dau cua ham doi tu %s tro xuong",
+      "note": "regex_replacement"
+    },
+    "jp0165": {
+      "en": "^Increases the range at which the fleet can be detected by %s and consumes %s units? of (.+) per day\\.$",
+      "vi_old": "Tang tam bi phat hien cua ham doi them %s va tieu hao %s don vi $1 moi ngay.",
+      "note": "regex_replacement"
+    },
+    "jp0166": {
+      "en": "^You keep the drinks flowing and mostly just listen, letting the spacer unburden (?:himself|herself)\\.$",
+      "vi_old": "Ban cu tiep tuc rot ruou va chu yeu lang nghe, de nguoi tho khong gian trut het noi long.",
+      "note": "regex_replacement"
+    },
+    "jp0167": {
+      "en": "^(.+?) has tasked you with delivering a report\\s*detailing the recent events to the (.+?) at Jangala\\.$",
+      "vi_old": "$1 da giao cho ban nhiem vu chuyen bao cao chi tiet ve cac su kien gan day toi $2 tai Jangala.",
+      "note": "regex_replacement"
+    },
+    "jp0168": {
+      "en": "^(- )?Maximum at %s or less total (?:deployment point cost|ordnance points), your fleet's total is %s$",
+      "vi_old": "$1Toi da khi tong DP toan ham doi tu %s tro xuong (hien co %s)",
+      "note": "regex_replacement"
+    },
+    "jp0169": {
+      "en": "^(- )?Your fleet has a base cargo capacity of %s, which is increased by %s, or approximately %s units$",
+      "vi_old": "$1Ham doi co suc chua hang hoa co ban %s, dang duoc tang %s, tuc khoang %s don vi",
+      "note": "regex_replacement"
+    },
+    "jp0170": {
+      "en": "^(- )?\\+%s to nav rating\\* of fleet for deployed frigates, \\+%s for destroyers, \\+%s for larger hulls$",
+      "vi_old": "$1+%s chi so dieu huong* ham doi cho Frigate trien khai, +%s cho Destroyer, +%s cho tau lon hon",
+      "note": "regex_replacement"
+    },
+    "jp0171": {
+      "en": "^\\*Ships without a shield or a phase cloak are treated as always having (\\d+(?:\\.\\d+)?%) hard flux\\.$",
+      "vi_old": "*Tau khong co Shield hoac Phase Cloak duoc xem nhu luon co $1 hard Flux.",
+      "note": "regex_replacement"
+    },
+    "jp0172": {
+      "en": "^(- )?Deployment point cost reduced by (\\d+(?:\\.\\d+)?%) or (\\d+(?:\\.\\d+)?) points, whichever is less$",
+      "vi_old": "$1Giam chi phi DP di $2 hoac $3 diem, tuy muc nao thap hon",
+      "note": "regex_replacement"
+    },
+    "jp0173": {
+      "en": "^(- )?Reduces monthly supply consumption for ship maintenance by %s or %s units, whichever is lower$",
+      "vi_old": "$1Giam tieu hao tiep te bao tri hang thang di %s hoac %s don vi, tuy muc nao thap hon",
+      "note": "regex_replacement"
+    },
+    "jp0174": {
+      "en": "^(- )?Maximum at %s or less total combat ship (?:deployment point cost|ordnance points) for fleet$",
+      "vi_old": "$1Toi da khi tong DP tau chien cua ham doi tu %s tro xuong",
+      "note": "regex_replacement"
+    },
+    "jp0175": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% chance to recover weapons and fighter LPCs from own ships lost in battle$",
+      "vi_old": "$1+$2% ti le thu hoi vu khi va LPC Fighter tu tau cua minh bi mat",
+      "note": "regex_replacement"
+    },
+    "jp0176": {
+      "en": "^(- )?Maximum at %s or less total combat phase ship ordnance points in fleet, your fleet has %s$",
+      "vi_old": "$1Toi da khi tong OP tau Phase chien dau tu %s tro xuong (hien co %s)",
+      "note": "regex_replacement"
+    },
+    "jp0177": {
+      "en": "^(- )?Energy weapons deal up to %s damage at close range, based on the firing ship's flux level$",
+      "vi_old": "$1Vu khi nang luong gay toi da %s sat thuong o tam gan theo muc Flux cua tau",
+      "note": "regex_replacement"
+    },
+    "jp0178": {
+      "en": "^(- )?%s of hull and armor damage taken repaired after combat ends, at no cost \\(maximum: %s\\)$",
+      "vi_old": "$1Sua mien phi %s sat thuong Hull va Armor sau khi het tran (toi da: %s)",
+      "note": "regex_replacement"
+    },
+    "jp0179": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% combat readiness degradation rate after peak performance time runs out$",
+      "vi_old": "$1-$2% toc do tut CR sau khi het thoi gian dinh cao",
+      "note": "regex_replacement"
+    },
+    "jp0180": {
+      "en": "^(- )?Your fleet has a base fuel consumption of %s, which would be reduced by %s, or %s units$",
+      "vi_old": "$1Ham doi tieu hao %s nhien lieu co ban, se duoc giam %s, tuc %s don vi",
+      "note": "regex_replacement"
+    },
+    "jp0181": {
+      "en": "^(- )?Chance to remove a d-mod from a randomly selected ship in your fleet every (\\d+) months$",
+      "vi_old": "$1Co ti le go 1 D-mod tu mot tau ngau nhien trong ham doi moi $2 thang",
+      "note": "regex_replacement"
+    },
+    "jp0182": {
+      "en": "^(- )?Increases the burn level of all non-militarized civilian-grade ships by (\\d+(?:\\.\\d+)?)$",
+      "vi_old": "$1Tang toc do Burn cua moi tau dan su khong quan su hoa them $2",
+      "note": "regex_replacement"
+    },
+    "jp0183": {
+      "en": "^\\*The base maximum number of permanent hullmods you're able to build into a ship is (\\d+)\\.$",
+      "vi_old": "*So hullmod vinh vien (S-mod) toi da co ban co the tich hop vao mot tau la $1.",
+      "note": "regex_replacement"
+    },
+    "jp0184": {
+      "en": "^(- )?\\+%s combat readiness \\(maximum: %s\\); partially offsets built-in ([+-]?\\d+%%) penalty$",
+      "vi_old": "$1+%s CR (toi da: %s); bu dap mot phan muc phat $2 co san",
+      "note": "regex_replacement"
+    },
+    "jp0185": {
+      "en": "^(- )?EMP damage taken reduced by up to (\\d+(?:\\.\\d+)?)%, based on current hard flux level\\*$",
+      "vi_old": "$1Giam sat thuong EMP nhan vao toi da $2% theo muc hard Flux hien tai*",
+      "note": "regex_replacement"
+    },
+    "jp0186": {
+      "en": "^(- )?(\\d+(?:\\.\\d+)?)% of hull and armor damage taken repaired after combat ends, at no cost$",
+      "vi_old": "$1Sua mien phi $2% sat thuong Hull va Armor sau khi het tran",
+      "note": "regex_replacement"
+    },
+    "jp0187": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) to burn level at which the fleet is considered to be moving slowly\\*$",
+      "vi_old": "$1+$2 muc Burn ma ham doi van duoc xem la di chuyen cham*",
+      "note": "regex_replacement"
+    },
+    "jp0188": {
+      "en": "^Introduce yourself to the Tri-Tachyon (?:man|woman) and try to land some investment credits$",
+      "vi_old": "Tu gioi thieu voi dai dien Tri-Tachyon va thu kiem mot khoan von dau tu",
+      "note": "regex_replacement"
+    },
+    "jp0189": {
+      "en": "^The historian,\\s*(.+?),\\s*has given you information about the location of a valuable item\\.$",
+      "vi_old": "Nha su hoc $1 da cung cap cho ban thong tin ve vi tri mot mon do quy gia.",
+      "note": "regex_replacement"
+    },
+    "jp0190": {
+      "en": "^(- )?Chance to remove a d-mod from a randomly selected ship in your fleet every two months$",
+      "vi_old": "$1Co ti le go 1 D-mod tu mot tau ngau nhien trong ham doi moi 2 thang",
+      "note": "regex_replacement"
+    },
+    "jp0191": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) to maximum number of elite skills\\* for officers under your command$",
+      "vi_old": "$1+$2 so ky nang tinh anh toi da* cho si quan duoi quyen",
+      "note": "regex_replacement"
+    },
+    "jp0192": {
+      "en": "^You estimate that doing as (?:he|she) asks will run you about %s\\. You have %s available\\.$",
+      "vi_old": "Ban uoc tinh lam theo yeu cau cua nguoi do se ton khoang %s. Ban hien co %s.",
+      "note": "regex_replacement"
+    }
+  }
+}

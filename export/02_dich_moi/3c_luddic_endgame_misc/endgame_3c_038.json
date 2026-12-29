@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_038",
+    "count": 73
+  },
+  "items": {
+    "aem_runSensorPackageOptionSel": {
+      "en": "You tap a button to execute the black-box sensor package and wait for it to finish. On completion, it provides an escrow key that authorizes the agreed-upon payment to be transferred to your account.\n\nPresumably, it will transmit the scan results on a secure channel when you're near a comm relay, and then delete itself from your systems.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "spm_planetApproach": {
+      "en": "It's the planet you've been contracted to run a full survey on."
+    },
+    "cmsn_askForCommissionOpt": {
+      "opts": [
+        "\"I'd like to be commissioned by $theFaction\""
+      ]
+    },
+    "cmsn_resignCommissionOpt": {
+      "opts": [
+        "\"I'd like to resign my $faction commission\""
+      ]
+    },
+    "cmsn_hasLeagueMembership": {
+      "en": "\"Well,\" $Rank $personLastName looks at you for a long moment. \"That might be difficult.\"\n\n\"Due to the fact that you hold primary executive authority over a polity which itself holds a form of membership status in the Persean League, you cannot resign your commission until that status is revoked. In fact,\" $heOrShe twitches subtly, apparently performing an infonet query, \"It would be illegal, barring certain extreme conditions.\""
+    },
+    "cmsn_meetsCriteria": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "cmsn_meetsCriteria2": {
+      "opts": [
+        "Accept $factionAOrAn $faction commission",
+        "\"Perhaps I'm not quite ready for this.\""
+      ]
+    },
+    "cmsn_resignShowOptions": {
+      "opts": [
+        "\"Yes, I'm sure.\"",
+        "\"Never mind, I've reconsidered.\""
+      ]
+    },
+    "CMSNTextRejectHostile_default": {
+      "en": "\"Is this some kind of joke? If you are who you say you are, you're on several $faction wanted lists.\""
+    },
+    "CMSNTextHasOther_default": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction. You'll have to resign that commission before you can be commissioned by $theFaction.\""
+    },
+    "CMSNTextUnsuited_default": {
+      "en": "\"I'm sorry, but you don't meet our criteria for receiving a commission.\""
+    },
+    "CMSNTextSuitedPart1_default": {
+      "en": "\"Hmm, yes, you're a suitable candidate.\n\nAccepting a commission is a serious matter. You will be required to fight enemies of $theFaction, wherever they may be found.\n\nYou'll be able to resign your commission at any time, though I don't imagine doing so would win you any friends.\""
+    },
+    "CMSNTextSuitedPart2_default": {
+      "en": "\"So, how about it? Still want to sign on?\""
+    },
+    "CMSNTextWelcomePart1_default": {
+      "en": "\"Excellent! Welcome to the service.\""
+    },
+    "CMSNTextWelcomePart2_default": {
+      "en": "\"Anything else I can do for you?\""
+    },
+    "CMSNTextChangeMind_default": {
+      "en": "\"Yes, not everyone has it in them to uphold the values of $theFaction to such a high standard. No shame in it.\n\nAnything else I can do for you?\""
+    },
+    "CMSNResignAskToConfirm_default": {
+      "en": "\"Are you sure? $TheFaction needs people it can rely on, and turning your back like this won't be easily forgotten.\""
+    },
+    "CMSNResignConfirmed_default": {
+      "en": "\"I can see there's no changing your mind. Well, at least you had the courtesy to tender your resignation in person.\""
+    },
+    "CMSNResignCancelled_default": {
+      "en": "\"A good decision. We can use people like you.\""
+    },
+    "CMSNTextRejectHostile_luddic": {
+      "en": "\"Is this some kind of joke? If you are truly whom you claim to be, you've been condemned in multiple writs by the Most Holy Presbyteriat.\""
+    },
+    "CMSNTextHasOther_luddic": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction. The heart holds but one faith; until you resign that commission, it would be quite unthinkable to be commissioned by the Church.\""
+    },
+    "CMSNTextUnsuited_luddic": {
+      "en": "\"I am sorry, but you are not worthy of receiving a commission from the Church.\""
+    },
+    "CMSNTextSuitedPart1_luddic": {
+      "en": "\"Hmm, yes, you have proven your faith through good works.\n\nAccepting a commission is a serious matter. You will be required to fight enemies of the Church wherever they may be found; to uphold the Eleven Virtues; to condemn and abhor vice.\n\nYour commission may be resigned at any time, though it would be a very poor sign of faith in the Church. And in terms of worldly matters, it would be considered a black mark indeed by Ludd's faithful.\""
+    },
+    "CMSNTextSuitedPart2_luddic": {
+      "en": "\"Will you accept this righteous mantle with the blessings of Ludd?\""
+    },
+    "CMSNTextWelcomePart1_luddic": {
+      "en": "\"Praise be to the spirit of the stars! I am blessed to be the first to welcome you to this righteous service.\""
+    },
+    "CMSNTextWelcomePart2_luddic": {
+      "en": "\"I shall not detain you from your holy work, but please do not hesitate to ask if there is anything I can do for you.\""
+    },
+    "CMSNTextChangeMind_luddic": {
+      "en": "\"Indeed, not everyone is called to walk this path, beset as it is by violence, temptation, and hardship. Be not shamed to find a humbler path toward the spiritual love the Blessed Ludd has brought to our unworthy souls.   \n\nLet me set aside the glorious and terrible to ask if there is anything else I can do for you?\""
+    },
+    "CMSNResignAskToConfirm_luddic": {
+      "en": "\"Are you sure, child of Earth? The Church of Galactic Redemption is the worldly expression of Ludd's holy teachings, the only path to salvation not only of your own soul, but the means by which all humanity may raise itself from the scourge of collective sin.\n\nI cannot sit in judgment of your soul; the spiritual consequence of your choice is between you and the Divine. But the faithful are but women and men of these fallen worlds, and they may see in you one who has turned their back on the path of the Blessed Ludd. You would be scorned by the Faithful.\""
+    },
+    "CMSNResignConfirmed_luddic": {
+      "en": "\"I can see there's no changing your mind. Be wary of the path you tread, but remember that Ludd loved even those who were betrayers in that final day.\""
+    },
+    "CMSNResignCancelled_luddic": {
+      "en": "\"A wise choice. Our spirits are tested in this work we do, and sometimes our faith falters. But remember always that the light of Ludd illuminates the righteous path, however dim it may seem in times of great difficulty.\""
+    },
+    "CMSNTextRejectHostile_hegemony": {
+      "en": "\"Is this some kind of joke, citizen? If you are who you are claiming to be, you'd be on several top-level Ministry wanted lists. In fact, I'm going to have to report this entire conversation to Hegemony COMSEC.\""
+    },
+    "CMSNTextHasOther_hegemony": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction. I don't know if loyalty means anything to you, citizen, but it is a core pillar of our values. You would have to resign that commission before you'd even be considered for commission as an Auxiliary by the Hegemony.\""
+    },
+    "CMSNTextUnsuited_hegemony": {
+      "en": "\"You do not meet the criteria for receiving a commission, citizen.\""
+    },
+    "CMSNTextSuitedPart1_hegemony": {
+      "en": "\"Hmm, Fleet Intelligence has been watching you for some time it seems, and it says here that you clear the checks.\"\n\n\"Accepting a commission with the Hegemony is a serious matter, citizen. You will be required to fight enemies of the Hegemony and assist in upholding law and order where the official apparatus cannot reach. Above all, you will dedicate yourself to fighting for the restoration of the Domain over human space.\"\n\n\"I must inform you that you have the right to resign your commission at any time. And while there have been honorable circumstances for resignation in the past, between us, let me add that doing so would be considered highly suspicious by Fleet Intelligence, to say nothing of what the loyal Hegemony officer corps would think.\""
+    },
+    "CMSNTextSuitedPart2_hegemony": {
+      "en": "\"By the power invested in me by the office of the High Hegemon, I offer you commission as Auxiliary to the Hegemony Navy. Do you wish to sign on?\""
+    },
+    "CMSNTextWelcomePart1_hegemony": {
+      "en": "\"Excellent! Welcome to the service.\""
+    },
+    "CMSNTextWelcomePart2_hegemony": {
+      "en": "\"Is there anything else I can do for you, citizen?\""
+    },
+    "CMSNTextChangeMind_hegemony": {
+      "en": "\"Yes, not everyone has the strength of character to uphold the values of the Hegemony to the standards that are required. The Sector has need of merchants and shuttle pilots, after all. Those are also honorable careers in their own small way.\n\nAnything else I can do for you?\""
+    },
+    "CMSNResignAskToConfirm_hegemony": {
+      "en": "\"Do you affirm to that, citizen, and agree that your recorded affirmation stand as record of your commitment? The Hegemony needs people it can rely on, and if you were to let us down it would not soon be forgotten.\""
+    },
+    "CMSNResignConfirmed_hegemony": {
+      "en": "\"I see. At least you were brave enough to tender your resignation in person.\""
+    },
+    "CMSNResignCancelled_hegemony": {
+      "en": "\"A good decision. Despite what dissident agitprop may claim, the Hegemony does not ask blind obedience. It takes courage to first question then choose to reaffirm a commitment. We can use people like you in this troubled age.\""
+    },
+    "CMSNTextRejectHostile_tritachyon": {
+      "en": "\"I'm surprised you initiated comms,\" $heOrShe says, taken aback. \"More than a handful of high-level directors have put personal bounties on a verified holo of your destruction.\"\n\n\"A bit of free advice: get your ugly face off my comm-link and e-burn away from here immediately.\""
+    },
+    "CMSNTextHasOther_tritachyon": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction,\" the $post says crisply.\n\n\"Due to the nature of the standard Tri-Tachyon non-compete agreement, you would be required to resign that commission before you could sign on with Tri-Tachyon. Please return when your outstanding obligations are dissolved.\""
+    },
+    "CMSNTextUnsuited_tritachyon": {
+      "en": "\"I'm afraid that our human capital department reports that you simply don't meet the standards we expect from commissioned contractors at this time.\""
+    },
+    "CMSNTextSuitedPart1_tritachyon": {
+      "en": "\"Hmm, yes,\" $hisOrHer eyes flick rapidly, accessing cybernetic implants. \"Your resume is impressive. Our human capital department has been watching you for some time now.\"\n\n\"Now understand that signing this commission contract with the Tri-Tachyon Corporation (and associated subsidiary incorporations) is a serious commitment. You will undertake that risk involved in fighting Company-designated belligerents be they pirates, anti-market terrorists, or polity-level entities which engage in illegitimate search and seizure of Company property.\"\n\n\"You will, of course, be able to resign your commission at any time without immediate financial penalty; generous terms indeed in my opinion. Were you to do so, that would mean you would be... how to put it, 'thrown to the sharks'? Competition in the Company is fierce, my friend, and if you withdraw from its legal protection, only you will be be responsible for what happens.\""
+    },
+    "CMSNTextSuitedPart2_tritachyon": {
+      "en": "\"So, still want to sign? A touch on the notification that has just appeared on your TriPad would be sufficient.\"\n\nWith a friendly ping, the notification appears. The security implications of this are mildly worrying."
+    },
+    "CMSNTextWelcomePart1_tritachyon": {
+      "en": "\"Excellent! Let me be the first to welcome you into contractual service to the Company.\"\n\n\"And, ah, would you mind if I added you on TriLink? I'm always looking to network with rising stars...\""
+    },
+    "CMSNTextWelcomePart2_tritachyon": {
+      "en": "\"Is there anything else I can do for you now that you're a Valued Team Member?\""
+    },
+    "CMSNTextChangeMind_tritachyon": {
+      "en": "\"Ah, you're shopping around to see who gives the best offer. Am I right? Sensible. A standard Tri-Tachyon NDA applies to the details we've discussed, naturally.\"\n\n\"Anything else I can do for you today?\""
+    },
+    "CMSNResignAskToConfirm_tritachyon": {
+      "en": "\"Are you sure? You'll be missing fantastic opportunities to advance your career; Tri-Tachyon rewards those who reward themselves, after all. And need I remind you there are those in the Company that might see this as a sign of... weakness.\""
+    },
+    "CMSNResignConfirmed_tritachyon": {
+      "en": "\"I can see there's no changing your mind. Someone gave you a better offer, didn't they. No, don't say anything. I understand completely.\n\nIf they're paying that well, don't forget me if an opening comes up. In the meantime, I'd recommend you steer clear of Tri-Tachyon space for a while.\""
+    },
+    "CMSNResignCancelled_tritachyon": {
+      "en": "\"A wise choice. Tri-Tachyon respects Valued Team Members who are willing to negotiate to maintain and, dare I say it, advance their position.\""
+    },
+    "CMSNTextRejectHostile_persean": {
+      "en": "\"Is this some kind of joke? The one thing the League worlds can agree on is that you're a menace to the Sector. I will absolutely alert Combined Fleet Intelligence about this contact.\""
+    },
+    "CMSNTextHasOther_persean": {
+      "en": "\"It seems you're already commissioned by $theOtherCommissionFaction. The League is built upon a respect for the independence of its constituents - or potential constituents - so accepting your service would be a breach of protocol. You'll have to resign that commission before signing on with the League.\""
+    },
+    "CMSNTextUnsuited_persean": {
+      "en": "\"I'm sorry, but it says here that you don't meet our criteria. We only commission those who have a proven record of upholding League interests and values.\""
+    },
+    "CMSNTextSuitedPart1_persean": {
+      "en": "\"Hmm. Yes, you are in good standing and none of the League world databases have tagged you with a veto.\"\n\n\"Accepting a commission from the Persean League is a serious matter. You must learn and uphold the Eight Imperatives of the League charter; you will be required to fight those who would try to force their hegemony upon the free worlds of the Persean Sector; you will take part in a new future for humanity in all its forms, free from central domination by any one polity yet acting in concert toward mutual betterment. It is a noble ideal, my friend, and much to live up to.\"\n\n\"For the sake of formality I shall inform you that you do have the right to resign your commission at any time. After resignation, the League would have no legal means to protect you from, shall we say, personal repercussions imposed by constituent members that may feel slighted. Just so you know.\""
+    },
+    "CMSNTextSuitedPart2_persean": {
+      "en": "\"So, how about it? The test on the Eight Imperatives is really just a formality, and although a League member can submit a commission veto for up to a cycle after signing, this only rarely happens. Do you accept?\""
+    },
+    "CMSNTextWelcomePart1_persean": {
+      "en": "\"Excellent! On behalf of the free worlds of the Sector, I welcome you to the Persean League.\""
+    },
+    "CMSNTextWelcomePart2_persean": {
+      "en": "\"Anything else I can do for you?\""
+    },
+    "CMSNTextChangeMind_persean": {
+      "en": "\"Yes, I understand. It is dangerous work, and it requires exceptional character to uphold the ideals of the League. There is no shame in turning down this commitment; after all it is for your freedom to make this decision that we fight.\"\n\n\"Is there anything else I can do for you?\""
+    },
+    "CMSNResignAskToConfirm_persean": {
+      "en": "\"Are you certain? The League needs people like you it can rely on to uphold our principles. Although within your rights, if you leave now, less magnanimous constituents of the League may be suspicious or even vindictive at such a perceived betrayal of loyalty.\""
+    },
+    "CMSNResignConfirmed_persean": {
+      "en": "\"I can see there's no changing your mind. On behalf of the League, I thank you for the service you have performed to this date and your courtesy in tendering your resignation in person.\"\n\n\"Now if you don't mind, there are a handful of forms I need to fill out to finalize this process.\""
+    },
+    "CMSNResignCancelled_persean": {
+      "en": "\"I'm glad to hear you've changed your mind. The League can use people like you.\""
+    },
+    "CMSNTextRejectHostile_sindrian_diktat": {
+      "en": "\"Is this some kind of joke? If you are the terrorist you say you are, there's an execution order for you signed by the Lion himself. I shall have to report this communication to my superior officer immediately.\""
+    },
+    "CMSNTextHasOther_sindrian_diktat": {
+      "en": "\"The Sindrian Diktat honors loyalty, and you've come here like a guileless mercenary bearing another faction's flag. You would have to resign your commission with $theOtherCommissionFaction before you could even be considered to be commissioned into our movement.\""
+    },
+    "CMSNTextUnsuited_sindrian_diktat": {
+      "en": "\"You are not fit to perform service for the Diktat. We only accept candidates that prove their strength and above all their passion for the admiral's great movement.\""
+    },
+    "CMSNTextSuitedPart1_sindrian_diktat": {
+      "en": "\"Hmm, we've had our eye on you for some time it seems. This intelligence summary makes it clear that you're a suitable candidate for commission into the Sindrian Diktat's volunteer force.\"\n\n\"Accepting a commission into our glorious movement is a serious matter. You must pledge unwavering loyalty to our leader, Supreme Executor Admiral Andrada, and the Sindrian Diktat he commands. You will fight our enemies, cleanse the Sector of the corrupt old order, and usher in a new age for our people. If you are lucky, you may even attain the glory of giving your life for the great cause.\"\n\n\"Now it is technically possible to resign the Diktat commission, but this would reveal a deep betrayal of sacred loyalty. I pledged my blood to the Lion, and I would expect the same from you."
+    },
+    "CMSNTextSuitedPart2_sindrian_diktat": {
+      "en": "\"Are you worthy? Will you pledge your life to the Sindrian Diktat?\""
+    },
+    "CMSNTextWelcomePart1_sindrian_diktat": {
+      "en": "\"Glory to the Lion of Sindria! You will be forged anew in the great conflict of this new age of Andradan supremacy!\""
+    },
+    "CMSNTextWelcomePart2_sindrian_diktat": {
+      "en": "\"Andradan Diktat party membership is required and automatic upon acceptance of commission, of course. Your dues will be waived in light of your service to the Movement. I'll have the relevant ideological holo links forwarded to your TriPad for study.\"\n\n\"Is there anything else you need?\""
+    },
+    "CMSNTextChangeMind_sindrian_diktat": {
+      "en": "\"Indeed, not all are strong enough to uphold the values of the Sindrian Diktat. We are warriors, you know, fighting for an age of renewed glory for the human race. The strong will be forged in this final conflict while the dross is swept aside, mere dust in the great river of history. \n\nIf you are fit for service, all that remains is your choice of which side you will ultimately take. Think on that.\""
+    },
+    "CMSNResignAskToConfirm_sindrian_diktat": {
+      "en": "\"I hope this is not some kind of joke. Loyalty is the highest ideal of the Sindrian Diktat, as well you know. The Lion does not tolerate those who lack an iron conviction to our great movement.\""
+    },
+    "CMSNResignConfirmed_sindrian_diktat": {
+      "en": "\"I see all too clearly now that you have not the spine for our great work.\n\nBegone from my comms, traitor. I shall report this to party intelligence immediately.\""
+    }
+  }
+}

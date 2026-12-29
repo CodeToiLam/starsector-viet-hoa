@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_019",
+    "count": 76
+  },
+  "items": {
+    "hegInevestigatorRespAIrightsSelWk": {
+      "en": "Judging by $hisOrHer expression, the $post lacks an appreciation for your philosophical position on this subject.\n\n\"I cannot believe you would choose to sympathize with genocidal machines.\" $HisOrHer words are tight; disgust mixed with self-restraint. \"I shall pretend I didn't hear those words, captain.\""
+    },
+    "hegInvestigatorComplySelWk": {
+      "en": "The inspection teams are not gentle, tearing open hatches, rummaging through carefully organized stocks, and running active scans directly through sensitive equipment clusters despite the objections of your technical crew.\n\nComplaints from your $shipOrFleet's officers are met by stony non-apologies and bureaucratic obfuscation. Your officers are told that claim forms may be submitted to seek recompense for \"regrettably unavoidable\" damage incurred during inspection, but \"one shouldn't expect a response from the investigatory body for at least a cycle\".",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "hegInvestigatorComplySel2Wk": {
+      "en": "The damage is, thankfully, mostly superficial. Your crews have a significant mess to clean up, however.\n\n\"I thank you for your cooperation despite the ah, inevitable friction of the process, captain,\" the Hegemony $Post says. \"Every citizen must endure for our collective safety.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "hegInvestigatorComplySel": {
+      "en": "The inspection teams are vandalous, seeming to act with active malice as they tear open hatches, rummage through carefully organized stocks, and run high-powered scans directly through sensitive equipment clusters despite the objections of your technical crew.\n\nComplaints from your $shipOrFleet's officers are met by stony obfuscation. The best your chief engineer gets besides the threat of indefinite incarceration is the suggestion that a claim form may be submitted to seek recompense for \"regrettably unavoidable\" damage incurred during inspection, but \"one shouldn't expect a response from the investigatory body for at least a cycle\".",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "hegInvestigatorComplySel2": {
+      "en": "Your crews are left to clean up a tremendous mess and perform what repairs they must. The damage is, thankfully, mostly superficial.\n\n\"You're free to go, spacer,\" the Hegemony $Post sniffs dismissively. \"Don't let me catch you out here again.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "hegInvestigatorRefuseSel": {
+      "en": "\"Do you have something to hide?\" $HisOrHer tone grows contemptuous, \"Citizen.\"\n\n\"Attempting to evade a legitimate technological regulation inspection per Domain law is highly suspicious and itself a crime. Even tertiary meddling with AI technology is strictly controlled for very good reason - billions of dead would speak to that, but...\" $HeOrShe gives you a look of merciless irony.\n\nThe Hegemony $Post speaks aside, \"Prepare the boarding parties. Give orders to be especially... thorough. We're dealing with prime space-scum.\""
+    },
+    "hegInvestigatorPlayerStrongerSel": {
+      "en": "The Hegemony $Post's face freezes for a moment. Then $heOrShe speaks.\n\n\"You appear to be an upstanding citizen.\" $HeOrShe nods, the very image of reasonable authority - not an outgunned bully at all. \"I'm going to let you go with a warning. There are some bad folks out here, captain, meddling in dangerous tech. Someone has to protect what's left of humanity from them.\"\n\n$HeOrShe produces a strained smile. \"You're free to go.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "heg_talkAboutInspectionsOpt": {
+      "opts": [
+        "\"I need to talk to Daud about what happened to his inspection fleets.\""
+      ]
+    },
+    "heg_talkAboutInspectionsStart": {
+      "en": "Caught off-guard for a moment, the cadet's arm twitches as they run some query. Their face then freezes solidly into its place in the chain of command.\n\n\"Affirmative, $playerSirOrMadam. Received and thank-you, $playerSirOrMadam. Please maintain link. This comms out.\"\n\nThe display flickers back to the crest of the Hegemony.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "hegTalkAboutInspectionsDaud1": {
+      "en": "The man himself appears shockingly quickly for a request that must have had to climb the chain of command.\n\nAppropriately, now that you think about it, just about as far as Daud himself did to become High Hegemon."
+    },
+    "hegTalkAboutInspectionsDaud1first": {
+      "en": "\"$playerName,\" he says.\n\nHe doesn't look like he's in a mood to appreciate your observation."
+    },
+    "hegTalkAboutInspectionsDaud1met": {
+      "en": "\"$playerName,\" he says. \"You've been busy.\"\n\nHe doesn't look happy to see you again, nor like he's in a mood to appreciate your observation."
+    },
+    "hegTalkInspectionsDaudHubOptA": {
+      "opts": [
+        "\"We need to talk about these 'inspection' fleets.\""
+      ]
+    },
+    "hegTalkInspectionsDaudHubOptB": {
+      "opts": [
+        "\"So how's the Baird deal going?\""
+      ]
+    },
+    "hegTalkInspectionsDaudHubOptC": {
+      "opts": [
+        "\"Remember that new Eagle hull you were so proud of? Well...\""
+      ]
+    },
+    "hegTalkInspectDaudBaird1": {
+      "en": "\"You're not really here to talk about that,\" he says. \"Not yet.\""
+    },
+    "hegTalkInspectDaudEagle1": {
+      "en": "The High Hegemon's expression remains fixed as he ignores your taunt.\n\n\"You're here about the fleet operations we carried out against your colonial interests.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "hegTalkInspectDaud1": {
+      "en": "\"Yes,\" he says. \"Yes we do.\"",
+      "opts": [
+        "\"So talk.\"",
+        "\"I've defeated your fleets. You're powerless to stop me.\""
+      ]
+    },
+    "hegTalkInspectDaud2": {
+      "en": "\"Congratulations are in order,\" he says with not a hint of elation. \"You've successfully adjusted the expectations of the previously dissenting members of the Strategic Assembly.\"\n\nHe puts on an officious tone, speaking as if reading from an intra-organizational memorandum.\n\n\"The Hegemony will recognize your holdings as legitimate charter colonies in accordance with the frontier development policy of the Human Domain. You will be recognized as the official executive agent given exceptional charge for the stability, well-being, and growth of these chartered colonies.\"",
+      "opts": [
+        "\"So you want to pretend the Hegemony won?\"",
+        "\"I won, Daud. I get to dictate the terms.\""
+      ]
+    },
+    "hegTalkInspectDaudPretend": {
+      "en": "\"You get victory, captain. And we get to pretend the Hegemony won,\" Daud says evenly.\n\n\"All nice and legal. The Hegemony will act as though this was all a misunderstanding. This new arrangement will have been part of the plan all along.\""
+    },
+    "hegTalkInspectDaudDictate": {
+      "en": "\"Don't be a proud fool, captain,\" Daud says icily, dropping the official act. \"I've dealt with them enough.\"\n\nHe takes a deep breath.\n\n\"Recognize when you're being offered victory, and accept it.\""
+    },
+    "hegTalkInspectDaudVictoryOptA": {
+      "opts": [
+        "\"I'm not going to cooperate with your lies and propaganda.\""
+      ]
+    },
+    "hegTalkInspectDaudVictoryOptB": {
+      "opts": [
+        "\"That's not enough. I want full recognition of my political independence.\""
+      ]
+    },
+    "hegTalkInspectDaudVictoryOptC": {
+      "opts": [
+        "\"That's not enough. I want reparations. I want credits!\""
+      ]
+    },
+    "hegTalkInspectDaudVictoryOptD": {
+      "opts": [
+        "\"No? You can't say no. I won.\""
+      ]
+    },
+    "hegTalkInspectDaudVictoryOptE": {
+      "opts": [
+        "\"I'll take this, if this is it.\""
+      ]
+    },
+    "hegTalkInspectDaudVictoryOptF": {
+      "opts": [
+        "\"I'm not agreeing to any of this.\""
+      ]
+    },
+    "hegTalkInspectDaudVictoryA": {
+      "en": "\"I didn't ask it of you,\" he says. \"We'll handle the lies and propaganda.\""
+    },
+    "hegTalkInspectDaudVictoryB": {
+      "en": "\"That, the Hegemony will not, cannot do.\"\n\n\"If it would, if it could,\" as Daud speaks, he seems to age by tens of cycles, \"I would not be the High Hegemon. This would not be the Hegemony.\""
+    },
+    "hegTalkInspectDaudVictoryC": {
+      "en": "High Hegemon Baikal Daud looks aside. He seems to actually think about it, and, after a moment, he returns his gaze to you.\n\n\"No.\""
+    },
+    "hegTalkInspectDaudVictoryD": {
+      "en": "\"You've been given your victory, captain.\" Daud gives you a judicious look. \"If you're serious about carving your own polity out of the Persean Sector, you're going to have to learn when to accept it.\""
+    },
+    "hegTalkInspectDaudVictoryD2": {
+      "en": "\"You will recall what I said about victory,\" Daud says, \"And taking it when it is given.\""
+    },
+    "hegTalkInspectDaudVictoryD3": {
+      "en": "\"Absolute conquest, total annihilation? Those are the fever-dreams of madmen, and I hope by my life that such notions are never again imposed upon the Persean Sector.\""
+    },
+    "hegTalkInspectDaudVictoryE": {
+      "en": "Daud nods, then closes his eyes looking tired."
+    },
+    "hegTalkInspectDaudVictoryF": {
+      "en": "Daud nods, then closes his eyes, looking tired.\n\n\"That doesn't matter. It's already done.\""
+    },
+    "heg_talkAboutInspectionsEnd": {
+      "en": "The High Hegemon says nothing more. He looks at you for a moment, then reaches for something.\n\nThe comm-link terminates, leaving you with the crest of the Persean Hegemony of the Fourteenth Battlegroup, declared by the Eventide Diktat in cycle 49.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pskMercGreeting": {
+      "en": "\"Comms open to captain of independent $shipOrFleet.\" The mercenary $rank looks you over in a cold assessment. \n\n\"Be advised: stay clear of our operational volume. We are in the process of fulfilling a private contract to destroy the nearby pirate station.\"\n\n\"You may now go,\" the merc flicks a hand dismissively. \"We shall see to the safety of this and nearby systems.\""
+    },
+    "PSKMercOptionsNoncommital": {
+      "opts": [
+        "\"Thanks for the warning.\""
+      ]
+    },
+    "PSKMercOptionsAttack": {
+      "opts": [
+        "Cut the comm link and power up weapons"
+      ]
+    },
+    "PSKMercOptionsThreaten": {
+      "opts": [
+        "\"That station is my concern only. It is you who shall leave. Now.\""
+      ]
+    },
+    "PSKMercOptionsStory": {
+      "opts": [
+        "\"That may not be a good idea.\" (talk them out of it)"
+      ]
+    },
+    "PSKMercOptionsCutLink": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PSKMercOptionsNoncommitalSel": {
+      "en": "\"Indeed,\" $heOrShe says. \"When necessity calls for force, matters are best left to an expert - such as myself.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PSKMercOptionsAttackSel": {
+      "en": "You dispense with the pleasantries."
+    },
+    "PSKMercOptionsThreatenSel": {
+      "en": "\"I see,\" $heOrShe says, scrolling through a display, doing some mental calculation. \"I see very well that you shall appeal to brute force of numbers to dissuade me from my contract.\"\n\n\"A crude bargaining tactic, but,\" $heOrShe slaps away a datapad, presumably containing $hisOrHer tactical officer's report. \"Effective nonetheless. Good day, $playerSirOrMadam. I will be sure to keep you in my thoughts.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PSKMercOptionsThreatenWeakerSel": {
+      "en": "\"I will do you the favor of interpreting your words as a joke,\" $heOrShe says. \"And not a very good one.\"\n\n\"I'll waste no more time with you.\" $HeOrShe nods to someone and the link freezes, the data stream cut without even a termination code.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PSKMercOptionsStorySel": {
+      "en": "\"Oh? Do tell.\" $HeOrShe looks both offended and just a little bit intrigued. As if $heOrShe wants to see what pathetic excuse you come up with so that $heOrShe may reject it.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PSKMercOptionsStory1": {
+      "en": "You explain that this particular group of pirates has had their threat deliberately under-rated by a conspiracy of mercenary companies. Black Quiver, Ilm's Orphans, Panoply Allied, Tactistar; they're all in on it, including the pirates.\n\nMercenary contracts aren't paying what they used to, you explain, as of course $heOrShe probably knows. They think they can get top-quality work - you indicate $personName's fleet - for prices that barely turn a profit once the fuel, supplies, and crew wages are paid out post-operation. You see $himOrHer nodding along.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PSKMercOptionsStory2": {
+      "en": "The problem is that all the competition is driving prices down - and this cartel of mercs decided to cut a deal with some pirates to solve the problem.\n\nIt's the perfect trap, really: a stream of under-prepared prey gets fed to the pirates, enhancing their reputation. The supply of mercs taking low-ball contracts is reduced, driving up the prices of the old guard cartel. And, best of all, it's deniable: if the pirates are destroyed, so are the cartel's partners in their conspiracy.",
+      "opts": [
+        "\"I'm not saying you're under-prepared. Quite the opposite...\""
+      ]
+    },
+    "PSKMercOptionsStory3": {
+      "en": "\"Bring only enough materiel to complete the job,\" $heOrShe finishes for you. \"Otherwise you're burning net profit to bring extra warships not needed for the fight. Yes, I'm a professional and have done the calculations.\"\n\nThe merc pauses for a moment, thinking over what you've said.\n\n\"Very clever,\" $heOrShe says, seeming to regard you more as a comrade now than an interloper. \"Naturally this cartel will deny it if confronted. Almost wish I'd thought of the scheme myself,\" a ruthless grin appears, \"But I'll settle for the higher rates resulting from their cull of the herd.\"\n\n\"Thanks for the tip, captain. There's another job on the docket that I liked better anyway.\"",
+      "opts": [
+        "\"Burn bright.\""
+      ]
+    },
+    "patherBaseCommanderGreetingDev": {
+      "opts": [
+        "Start the PK mission",
+        "Start the PK conversation"
+      ]
+    },
+    "pk_recoverMissionDevSel": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PKPatherComPKOption": {
+      "opts": [
+        "\"I need you people to stop sabotaging my industries.\""
+      ]
+    },
+    "PKPatherComPKOptionPather": {
+      "opts": [
+        "\"We are not enemies. Why do you attack my people?\""
+      ]
+    },
+    "PKPatherComPKOptionLuddic": {
+      "opts": [
+        "\"I share your Luddic faith, if not your methods. Why do you attack my people?\""
+      ]
+    },
+    "PKPatherComPKOptionChurch": {
+      "opts": [
+        "\"You attack my people. Though I serve the Church, have you not greater enemies?\""
+      ]
+    },
+    "PKPatherComStart": {
+      "en": "$HeOrShe takes your words in for a moment, thinking.\n\n\"Wide is the chasm between us,\" $heOrShe says. \"You know our aims, and our resolve. We know of the madness which drives you to construct ever larger shrines to Moloch. Alas, if but our prayers were answered! If but your heart was not deaf to Ludd's Word.\"\n\n\"At an impasse, we resort to holy war. But perhaps you and I could explore an alternative - I am not without compromise, despite the lies you've been told.\"",
+      "opts": [
+        "\"You're open to some kind of deal, then.\"",
+        "\"I don't negotiate with terrorists.\"",
+        "\"No, I'm done with you.\" (cut comms)"
+      ]
+    },
+    "PKPatherComDontNegotiate": {
+      "en": "\"Nor we with a defiler of Creation,\" $heOrShe says calmly. \"But you know that's not always true.\""
+    },
+    "PKPathRecoverMission1": {
+      "en": "A hint of a smile crosses $hisOrHer lips. \"We understand one another.\"\n\n\"There is little we want from you; not credits, not ships. However,\" $heOrShe pauses deliberately. \"There is something.\"\n\n\"It would persuade me, and others of like mind in my organization, to set aside the purification of your industries... until Armageddon, of course, when our armies will meet yours in final battle. But until that glorious day you could enjoy your trinkets and idols.\"",
+      "opts": [
+        "\"What is it you want? Speak plainly.\""
+      ]
+    },
+    "PKPathRecoverMission2": {
+      "en": "$HeOrShe gives a nod, \"One planetkiller weapon.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKPathRecoverMission3": {
+      "en": "\"I see by your face that you know of these abominations; that unholy craft of the Domain, murderer of Opis and its billions; and Hanan Pacha, and countless others.\"\n\n\"I know where one may be found. Bring it to me and our holy war against you shall end.\" $HeOrShe lowers $hisOrHer head just a little, \"Until the end of the world.\""
+    },
+    "PKPatherComOptZ": {
+      "opts": [
+        "\"What do you mean by 'End of the world'?\""
+      ]
+    },
+    "PKPatherComOptA": {
+      "opts": [
+        "\"What would you do with a PK? Is it not unholy?\""
+      ]
+    },
+    "PKPatherComOptB": {
+      "opts": [
+        "\"If you know where it is, why don't you get it yourself?\""
+      ]
+    },
+    "PKPatherComOptC": {
+      "opts": [
+        "\"How do you know this? Is your information good?\""
+      ]
+    },
+    "PKPatherComOptD": {
+      "opts": [
+        "\"I'm going to need time to think about this.\""
+      ]
+    },
+    "PKPatherComOptE": {
+      "opts": [
+        "\"No! Giving a PK to the Path is beyond reckless.\""
+      ]
+    },
+    "PKPatherComOptF": {
+      "opts": [
+        "\"A planetkiller for peace, then. Where do I need to go?\""
+      ]
+    },
+    "PKPatherAskEndOfWorld": {
+      "en": "\"That as which was foretold by Ludd,\" $heOrShe says. \"There are a number of signs which were prophesied. Some, but not all, have come to pass.\" "
+    },
+    "PKPatherAskEndOfWorldA": {
+      "en": "\"This should be an easy deal for you, captain. As an unbeliever, you do not know the rightful fear - and glorious anticipation - of Armageddon.\""
+    },
+    "PKPatherAskWhatDo": {
+      "en": "\"Revealing our stratagems is not part of the deal,\" $heOrShe says.\n\nThe Pather won't say, of course.\n\nThey could very well be trying to make you party to the Path's greatest atrocity since the destruction of the world of Mairaath. Where would they use a PK, Chicomoztoc? Culann? Kazeron?\n\nMillions would die, and the strategic keystone of a major faction reduced to ash."
+    },
+    "PKPatherAskWhyYouNot": {
+      "en": "\"Some have tried.\" $HeOrShe pauses, eyes lost for just a moment. \"They did not return.\"\n\nWherever it is, it must be very dangerous or somehow beyond the technical capacity of the Luddic Path to retrieve.\n\nSo it's probably well-guarded."
+    },
+    "PKPatherAskHowInfo": {
+      "en": "$HisOrHer lip quirks, something like amusement. \"The Persean Sector is filled with slaves of Mammon. They would sell even their family for mere lucre. A cold lead to a planetkiller, one they believe is hidden behind the claws and teeth of their own AI abominations?\"\n\n\"That is a whisper easily bought.\""
+    },
+    "PKPatherSayThink": {
+      "en": "\"Then think, and return if you find wisdom,\" $heOrShe says, and drums $hisOrHer fingers a couple times on the comms-console.\n\n\"Perhaps a braver, or greedier, heretic will accept my offer first. Perhaps not.\""
+    },
+    "PKPatherSayNo": {
+      "en": "$HeOrShe nods without surprise or consternation. \"Then the holy war shall continue.\""
+    },
+    "PKPatherRecoverMissionSel": {
+      "en": "The Pather taps something on a datapad, opening a shared dataspace. \"There's a den of abominations - what you would call a Remnant Nexus - which contains data about a Hegemony fleet that had a planetkiller. It is in the $pk_nexusSystemName.\" \n\n$HeOrShe holds up a hand in anticipation of your questions. \"We have confirmed that this Tri-Tachyon source is reliable; their details match Hegemony records concerning a strategic data breach, and a subsequent fleet lost during the first AI War.\"\n\n\"Don't look so surprised, captain,\" $heOrShe says, chidingly. \"Faith in Ludd's Word does not contradict worldly expertise.\"",
+      "opts": [
+        "\"I'll find the planetkiller and return it to you.\"",
+        "\"I'll catch this bird for you.\" (lie)",
+        "\"Actually, I've changed my mind.\""
+      ]
+    }
+  }
+}

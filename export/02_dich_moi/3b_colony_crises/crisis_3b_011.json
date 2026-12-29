@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_011",
+    "count": 89
+  },
+  "items": {
+    "ImoinuUmbraGreetingSDcom": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to Andrada,\" she says as a greeting. Her eyes narrow as she takes you in.\n\n\"Aren't you... you're $playerName!\"\n\nShe doesn't sound pleased to see you.",
+      "opts": [
+        "\"Yes, that's me.\"",
+        "\"Ah, so you've heard of me. Very good.\"",
+        "\"Perhaps you've mistaken me for someone else.\" (lie)"
+      ]
+    },
+    "ImoinuUmbraGreetingSDcomB": {
+      "en": "\"No,\" she says deadpan. \"Not good.\""
+    },
+    "ImoinuUmbraGreetingSDcomC": {
+      "en": "\"No,\" she says deadpan. \"I have not.\""
+    },
+    "ImoinuKatoSDcomConfront2": {
+      "en": "\"You're a bloody-booted minion of the Diktat and I'll have you spaced for your crimes the moment I get the chance.\"\n\nHer dismissal is backed by the arrogance of a gens-heir.\n\nAnd is made complete as she slams the comms shut-off."
+    },
+    "ImoinuKatoUmbraSupported": {
+      "opts": [
+        "\"I'd like to help your cause.\""
+      ]
+    },
+    "ImoinuKatoUmbraAnnoyedSupport": {
+      "opts": [
+        "\"We've had differences, but I wish to provision the ARC.\""
+      ]
+    },
+    "ImoinuKatoUmbraAskWhat": {
+      "opts": [
+        "\"Aren't you Gens Kato? What are you doing on Umbra?\""
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada": {
+      "opts": [
+        "\"Speaking of Andrada... I've got some good news for you.\""
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada1": {
+      "en": "\"What about him?\" She watches you carefully.",
+      "opts": [
+        "\"I'm pretty sure he's braindead. Dolos Macario as much as admitted it to me.\""
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada2": {
+      "en": "She frowns, considering your claim.\n\n\"Could be. We don't think there's been a legitimate holo-cast from him for at least a cycle.\"\n\nShe shifts the tilt of her head. \"But this raises two questions. One, why should we believe anything that comes from that ghoul Macario's mouth? Two, and this is the more pressing question to me, why in the name of Old Earth are you having personal conversations with Dolos Macario, Andrada's chief torturer and spymaster?\""
+    },
+    "ImoinuKatoUmbraSayAndrada3": {
+      "en": "You barely get half the words out before Imoinu speaks forcefully over you.\n\n\"I don't care about Macario's lies! Answer my question. How are you talking to him?\""
+    },
+    "ImoinuUmbraMacarioHubOptZ": {
+      "opts": [
+        "\"I think, given the circumstances, he was being relatively honest.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptA": {
+      "opts": [
+        "\"I'm just a merc. He was extremely assertive about giving me a job.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptB": {
+      "opts": [
+        "\"I'm on a personal mission to undermine the Sindrian Diktat.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptC": {
+      "opts": [
+        "\"I'm on a personal mission to undermine the Sindrian Diktat.\" (lie)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptD": {
+      "opts": [
+        "\"I'm a secret Hegemony agent working to undermine the Diktat.\" (lie)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptE": {
+      "opts": [
+        "\"I'm in a deep-cover ARC cell you've never heard of working as a double agent.\" (lie)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptF": {
+      "opts": [
+        "\"I am of the Luddic faith and I'm taking them down from the inside.\" (lie)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptG": {
+      "opts": [
+        "\"I am of the Luddic faith and I'm taking them down from the inside.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptH": {
+      "opts": [
+        "\"I'm Persean League fleet intelligence. My real name is 'Siyavong'.\" (lie)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelA": {
+      "en": "\"A merc.\" Imoinu crosses her arms. \"So you only believe in credits. Good for you.\"\n\n\"Did Macario hire you to spread his lies for him? Don't bother answering.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelB": {
+      "en": "\"And I suppose you're acting as a double agent to take them down from the inside, somehow.\"\n\nShe considers you, though from her face it is clear that her opinion of your methods and their chance of success is not high.\n\n\"Okay.\" She crosses her arms. \"I don't think that changes anything.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelBhelped": {
+      "en": "\"And I suppose you're acting as a double agent to take them down from the inside, somehow.\"\n\nShe considers you, though from her face it is clear that her opinion of your methods and their chance of success is not high.\n\n\"Okay.\" She crosses her arms. \"I appreciate... the ARC and the United Front appreciate your contribution to the cause.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelD": {
+      "en": "\"Sure. Okay.\" She crosses her arms and gives you an incredulous look.\n\n"
+    },
+    "ImoinuUmbraMacarioHubSelE": {
+      "en": "\"No you're not.\" Imoinu crosses her arms. \"You're as much a liar as Macario.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelEb": {
+      "en": "\"No you're not.\" Imoinu crosses her arms. \"You already used that line on us and it was a lie the first time.\"\n\n\"Did Macario hire you to spread his lies for him? Don't bother answering.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelG": {
+      "en": "\"A Luddic, huh.\" She has an odd expression, a crease in her brow. Like there's some deep-seated disgust that she's trying to hide.\n\n\"Well. Blessings to you, I guess,\" she says awkwardly. \"I don't know whether to believe you or not. You should probably connect with Standfast and the VSDC. Anyway...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraMacarioHubSelH": {
+      "en": "\"Finlay Siyavong? Ha!\"\n\nYou can hear the aristocrat in her laugh. It is bitter, and a potential for sharp cruelty hides there.\n\n\"I've met him, you fool. You're not Finlay Siyavong. You're a liar.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada4": {
+      "en": "\"If what you say is true about Andrada, then it's probably good news. Probably. But practically speaking it doesn't change the situation. Holos can be faked. It's the entire basis of the Diktat propaganda machine.\"\n\nShe shrugs. \"Besides, the Sindrian Diktat lives on, run by Andrada's underlings. The worlds of Askonia are still held under the boot of the oppressor. The fight must go on.\""
+    },
+    "ImoinuKatoUmbraSayAndrada4b": {
+      "en": "\"And even if you weren't lying about Andrada, practically speaking it doesn't change the situation. Holos can be faked. It's the entire basis of the Diktat propaganda machine.\"\n\nShe shrugs. \"The Sindrian Diktat lives on, run by Andrada's underlings in his name. The worlds of Askonia are still held under the boot of the oppressor. The fight must go on.\""
+    },
+    "ImoinuKatoUmbraAskWhat2": {
+      "en": "\"Yeah, what of it?\"\n\nShe sticks her chin up, striking what is intended to be a defiant expression.\n\n\"I'm here to fight the brutal oppressions and liberate the Askonian System!\""
+    },
+    "ImoinuKatoUmbraAskWhat2liar": {
+      "en": "\"Yeah, what of it? Got another blatant lie to sell?\"\n\nShe sticks her chin up, striking what is intended to be a defiant expression.\n\n\"I'm here to fight the brutal oppressions and liberate the Askonian System!\""
+    },
+    "ImoinuKatoUmbraOptObject": {
+      "opts": [
+        "\"Doesn't your family, your gens, object?\""
+      ]
+    },
+    "ImoinuKatoUmbraOptDardan": {
+      "opts": [
+        "\"I met Dardan. Is he your brother?\""
+      ]
+    },
+    "ImoinuKatoUmbraOptSalute": {
+      "opts": [
+        "\"I salute your dedication. It is a just cause.\""
+      ]
+    },
+    "ImoinuKatoUmbraOptDoomed": {
+      "opts": [
+        "\"It seems a doomed cause. Don't you want to go home?\""
+      ]
+    },
+    "ImoinuKatoUmbraOptNoble": {
+      "opts": [
+        "\"That's very... uh, noble of you.\""
+      ]
+    },
+    "ImoinuKatoUmbraOptRich": {
+      "opts": [
+        "\"That's rich talk coming from a Gens baby.\""
+      ]
+    },
+    "ImoinuKatoUmbraOptBackOff": {
+      "opts": [
+        "\"I mean to say you're in a difficult position, but I do support your cause.\""
+      ]
+    },
+    "ImoinuKatoUmbraOptThrowAway": {
+      "opts": [
+        "\"Look, you're gens Kato. You're throwing yourself away on Umbra.\""
+      ]
+    },
+    "ImoinuKatoUmbraOptNotMy": {
+      "opts": [
+        "\"You do what you like. Forget I brought it up, it's not my business.\""
+      ]
+    },
+    "ImoinuKatoUmbraOptBackOffSel": {
+      "en": "She looks at you suspiciously for a long moment.\n\n\"For a 'supporter', your words reek of defeatism. We need material support, not misplaced admonition.\""
+    },
+    "ImoinuKatoUmbraOptBackOffSelLiar": {
+      "en": "\"A pathetic attempt to ingratiate yourself after your previous blunder. Your ruse wouldn't work on a child.\" Her eyes narrow.\n\n\"Tell me, are you another freelancer hired by my grandmother to come admonish me? Tell her she's wasted her credits.\"",
+      "opts": [
+        "\"I truly have no idea what you're talking about.\"",
+        "\"Are you telling me I could have been paid for this?\""
+      ]
+    },
+    "ImoinuKatoUmbraOptThrowAwaySel": {
+      "en": "\"We have nothing to talk about,\" she snaps, then hits the comms cut-off."
+    },
+    "ImoinuKatoUmbraOptNotMySel": {
+      "en": "\"That's right,\" she says. \"Now did you have anything useful to say, or are we done?\""
+    },
+    "ImoinuKatoUmbraDardan1": {
+      "en": "\"He is.\" She looks taken aback, but quickly recovers her composure.\n\n\"You met him? He's still on Mazalot suppressing the Luddics for the gens, I suppose.\""
+    },
+    "ImoinuKatoUmbraDardanOptA": {
+      "opts": [
+        "\"He is. He became... rather angry at me.\""
+      ]
+    },
+    "ImoinuKatoUmbraDardanOptB": {
+      "opts": [
+        "\"He is. He was helpful.\""
+      ]
+    },
+    "ImoinuKatoUmbraDardanOptC": {
+      "opts": [
+        "\"He is. He seems unhappy in his current post.\""
+      ]
+    },
+    "ImoinuKatoUmbraDardanOptAsel": {
+      "en": "\"You don't say!\"\n\nShe laughs. You can hear the echo of long-running sibling conflict.\n\n\"Of course he's angry. He's there on behalf of the gens to hammer the Luddic faithful into compliant citizens of the League! The only tools he can imagine are force and fear because he thinks the Luddics are irrational sub-humans. Like stupid, simple animals.\"\n\nShe shakes her head, \"He can't help but fail.\""
+    },
+    "ImoinuKatoUmbraDardanOptBsel": {
+      "en": "\"Dardan, helpful?\" She scoffs. \"Doesn't sound like him.\"\n\n\"He's there on behalf of the gens to hammer the Luddic faithful into compliant citizens of the League! The only tools he can imagine are force and fear because he thinks the Luddics are irrational sub-humans. Like stupid, simple animals.\"\n\nShe shakes her head, \"He can't help but fail.\""
+    },
+    "ImoinuKatoUmbraDardanOptCsel": {
+      "en": "\"You don't say!\"\n\nShe laughs. You can hear the echo of long-running sibling conflict.\n\n\"Of course he's unhappy. He's there on behalf of the gens to hammer the Luddic faithful into compliant citizens of the League! The only tools he can imagine are force and fear because he thinks the Luddics are irrational sub-humans. Like stupid, simple animals.\"\n\nShe shakes her head, \"He can't help but fail.\""
+    },
+    "ImoinuKatoUmbraObject1": {
+      "en": "\"Of course they object,\" she says. \"They're part of an aristocratic elite whose position is predicated on the extractive exploitation of the masses.\"\n\n A hint of a smile appears. \"And I've chosen to fight everything they stand for.\""
+    },
+    "ImoinuKantoUmbraSaluteLiar": {
+      "en": "\"A pathetic attempt to ingratiate yourself after your previous blunder. Your ruse wouldn't work on a child.\" Her eyes narrow.\n\n\"Tell me, are you another freelancer hired by my grandmother to come admonish me? Tell her she's wasted her credits.\"",
+      "opts": [
+        "\"I truly have no idea what you're talking about.\"",
+        "\"Are you telling me I could have been paid for this?\""
+      ]
+    },
+    "ImoinuKantoUmbraSaluteLiarB": {
+      "en": "\"A pathetic attempt to ingratiate yourself after your previous blunder. Your ruse wouldn't work on a child.\" Her eyes narrow.\n\n\"Tell me, are you another freelancer hired by my grandmother to come admonish me? Tell her she's wasted her credits.\"",
+      "opts": [
+        "\"I truly have no idea what you're talking about.\"",
+        "\"Are you telling me I could have been paid for this?\""
+      ]
+    },
+    "ImoinuKatoUmbraSalute1": {
+      "en": "\"It is,\" she nods. \"And I'm glad you can see that, despite the... difficulties.\"",
+      "opts": [
+        "\"Difficulties?\"",
+        "\"You mean, being stuck on a pirate-infested icecube with no fleet.\""
+      ]
+    },
+    "ImoinuKatoUmbraSalute2b": {
+      "en": "She opens her mouth, then pauses, and closes it.\n\n\"Yes. That's... fair.\""
+    },
+    "ImoinuKatoUmbraSalute2a": {
+      "en": "\"The ARC navy is... it's mostly opportunistic pirates. A few have good ideology, but most...\" She sighs. \"It's not easy.\"\n\n\"The United Front is united more by bickering and infighting than solidarity. The Charterists are eternally fundraising, keeping all the credits for running their tours and parties instead of fighting. The Volturnian Self Defense Covenant puts up a real fight, but they're held back from true revolutionary consciousness by the reactionary elements of Luddic ideology. So all they can do is bleed out into that ocean of theirs...\"",
+      "opts": [
+        "\"Why not go back to Kazeron and find a way to support the fight from inside the League?\"",
+        "\"What if you go to Volturn. Help the, um, Volturn Covenant?\""
+      ]
+    },
+    "ImoinuUmbraGoKazeron": {
+      "en": "\"No...\" She shakes her head.\n\n\"On Kazeron, the gens are too dominant. The moment I stepped off the shuttle they'd have some doctor declare me insane and lock me up in an estate dome on the dark side of Draugr so I stop 'embarrassing our gens'.\""
+    },
+    "ImoinuUmbraGoVolturn": {
+      "en": "\"Yeah, maybe.\" She sounds entirely unenthusiastic.\n\n\"The Luddics get upset and preachy when you explain revolutionary consciousness to them. Don't get me wrong, they've got good people, but...\"\n\nShe shakes her head. \"I'd go crazy. Or they would.\"\n\n\"Don't get me wrong though, the ARC has a cell network on Volturn, of course. We're not as strong as the VSDC, but we're fighting too! The problem is supplies, funding...\""
+    },
+    "ImoinuKantoUmbraDoomed1": {
+      "en": "\"I see now.\" Her eyes narrow.\n\n\"Tell me, how much did my grandmother pay you to come admonish me? You can tell her she's wasted her credits. Again.\"",
+      "opts": [
+        "\"Your grandmother hired a freelancer to talk you out of... this?\"",
+        "\"Are you telling me I could have been paid for this?\""
+      ]
+    },
+    "ImoinuKantoUmbraDoomed1ARClie": {
+      "en": "Her eyes narrow.\n\n\"'A doomed cause'? And you claim to be a deep-cover agent who is part of the ARC.\"\n\n\"I think you're a liar,\" she says.\n\n\"A hired killer for execs and admirals, a profiteer selling drugs to the masses with one hand and harvesting black market organs with the other.\"",
+      "opts": [
+        "\"Hold on, now...\""
+      ]
+    },
+    "ImoinuKantoUmbraDoomed1ARClie2": {
+      "en": "\"Die in vacuum.\" She slams the cut-off."
+    },
+    "ImoinuKantoUmbraNoble1": {
+      "en": "Her eyes narrow.\n\n\"A distinctly backhanded compliment. Tell me, are you another freelancer hired by my grandmother to come admonish me? Tell her she's wasted her credits.\"",
+      "opts": [
+        "\"I truly have no idea what you're talking about.\"",
+        "\"Are you telling me I could have been paid for this?\""
+      ]
+    },
+    "ImoinuKantoUmbraMother1liar": {
+      "en": "She considers your reply.\n\n\"Huh. For once, I don't think you're lying.\" Imoinu looks away for a moment. Her resolve hardens again. \"Whatever.\"\n\n\"And what are you really? A hired killer for execs and admirals? Profiteer from the organs harvested from the desperate masses? Go suck vacuum.\"\n\nShe slams the cut-off."
+    },
+    "ImoinuKantoUmbraMother1": {
+      "en": "She considers your reply. \"Huh.\"\n\n\"So you're not working for her.\" Imoinu looks away for a moment.\n\n\"Yeah, she wants me back to be a good gens-heir. Says I'm shaming the family. And if I am? Good. They deserve it for what's been done in the name of Gens Kato.\""
+    },
+    "ImoinuKantoUmbraRich1": {
+      "en": "\"Whatever.\" She scowls. \"At least I chose to make some good from my position!\"\n\n\"What have you ever done? Acted the hired killer for execs and admirals? Profited from the organs harvested from the desperate masses?\"\n\n\"I don't need your lectures.\" She slams the cut-off."
+    },
+    "ImoinuUmbraGoOptA": {
+      "opts": [
+        "\"I know someone on Westernesse who might help you. Cavin Pharoh.\""
+      ]
+    },
+    "ImoinuUmbraGoOptC": {
+      "opts": [
+        "\"If you need safe transport to an independent world, I can arrange it.\""
+      ]
+    },
+    "ImoinuUmbraGoOptD": {
+      "opts": [
+        "\"I did transport an old man and a kid to Volturn. I think they're part of your resistance...\""
+      ]
+    },
+    "ImoinuUmbraGoOptE": {
+      "opts": [
+        "\"I did transport a kid and his robot to Volturn, I think they wanted to join your resistance...\""
+      ]
+    },
+    "ImoinuUmbraGoOptF": {
+      "opts": [
+        "\"Do you need armaments? Supplies? Credits?\""
+      ]
+    },
+    "ImoinuUmbraGoOptG": {
+      "opts": [
+        "\"That's all I can think of for now.\""
+      ]
+    },
+    "ImoinuUmbraGoOptH": {
+      "opts": [
+        "\"Then stay here and freeze! I can't solve all your problems for you.\""
+      ]
+    },
+    "imoinuUmbraGoCavin": {
+      "en": "\"I haven't heard the name.\"\n\nShe leans forward, \"Is he an organizer? An arms dealer? A mercenary, a terrorist?\"",
+      "opts": [
+        "\"I think he's maybe some kind of artist?\"",
+        "\"I'm not sure. I just visited a slum where he was probably squatting.\""
+      ]
+    },
+    "imoinuUmbraGoCavin2a": {
+      "en": "\"Um.\"\n\nImoinu gives you a look of re-assessment, the sort that seems to ask if the subject has all of their reactor plating installed correctly, so to speak.\n\n\"Thanks,\" she manages. \"I uh, I'll... look him up. If I need an artist.\""
+    },
+    "imoinuUmbraGoCavin2b": {
+      "en": "\"Um.\" Imoinu gives you a look of re-assessment, the sort that asks, 'Is this person crazy?'\n\n\"Uh. Thanks. I'll... look him up if I need somewhere to stay on Westernesse.\""
+    },
+    "imoinuUmbraGoGargoyle": {
+      "en": "\"Is that the same Gargoyle who did the hack of the Prime Demarchon's All-League Holo Address in '02?\"\n\nShe looks at you skeptically.\n\n\"There are a lot of so-called hackers out there claiming to be 'the' Gargoyle.\"",
+      "opts": [
+        "\"This one hacked a Hegemony Ministry for... it's a long story, actually.\""
+      ]
+    },
+    "imoinuUmbraGoGargoyle2": {
+      "en": "\"Huh. Let's call it a 'maybe', then. Good enough for a try- if what you say is true.\" \n\nShe reaches over and taps at an interface.\n\n\"If you get this cryptokey to your Gargoyle, we can see if they're the real deal. And if they're willing to help.\"",
+      "opts": [
+        "\"Gargoyle can be difficult, but I think they'll be a valuable asset to your cause.\"",
+        "\"You have no idea what you're in for.\"",
+        "\"I can't wait to hear how you get along.\""
+      ]
+    },
+    "imoinuUmbraGoGargoyle3a": {
+      "en": "\"We'll see.\" She nods, then pauses.\n\n\"Thank you,\" she says awkwardly."
+    },
+    "imoinuUmbraGoGargoyle3b": {
+      "en": "She gives you a funny look."
+    },
+    "imoinuUmbraGoGargoyle3c": {
+      "en": "She gives you a funny look.\n\n\"Thanks?\""
+    },
+    "imoinuUmbraGoOfferPassage": {
+      "en": "A long pause, then she speaks.\n\n\"I'll keep that in mind.\""
+    },
+    "imoinuUmbraGoVolturnBoth": {
+      "en": "\"An old man and a kid?\" She looks confused, mostly at your implied expectation that she would know what you're talking about.\n\n\"I haven't heard anything about that. I couldn't say if they were important, or...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "imoinuUmbraGoVolturnBoth2": {
+      "en": "\"Look. I'm sure the local ARC cells will take them in if they have a contact.\""
+    },
+    "imoinuUmbraGoVolturnKid": {
+      "en": "\"A kid and a robot?\" She makes a face. \"I don't see how that's helpful.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "imoinuUmbraGoVolturnKid2": {
+      "en": "\"I mean.\" Realizing her dismissiveness, she attempts a more conciliatory tone. \"I'm sure if this kid is dedicated to the cause, they'll figure out how to join the ARC.\""
+    },
+    "imoinuUmbraGoBack": {
+      "en": "She doesn't look terribly impressed."
+    },
+    "imoinuUmbraGoBackB": {
+      "en": "She nods."
+    }
+  }
+}

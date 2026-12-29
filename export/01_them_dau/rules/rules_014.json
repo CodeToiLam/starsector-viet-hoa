@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_014",
+    "count": 32
+  },
+  "items": {
+    "sal_forceRecoveryOpt": {
+      "opts_en": [
+        "Consider whether special measures might be taken to recover this ship"
+      ],
+      "opts_vi_old": [
+        "Can nhac bien phap dac biet de khoi phuc con tau nay"
+      ]
+    },
+    "sal_forceRecoveryOptNo": {
+      "opts_en": [
+        "Consider whether special measures might be taken to recover this ship"
+      ],
+      "opts_vi_old": [
+        "Can nhac bien phap dac biet de khoi phuc con tau nay"
+      ]
+    },
+    "sal_forceRecoveryOptNoSel": {
+      "en": "You request a salvage plan, giving due consideration to the likely difficulty of your request.\n\nBefore long, you hear back from your chief engineer - mumbling something about not being a miracle worker to someone offscreen before noticing you've accepted the link request.\n\n\"$PlayerSirOrMadam.\" They have the self-awareness to look appropriately embarassed but the professionalism not to let it interrupt a report. \"With apologies, no can do. It'd take days just to catalogue all the different critical-level defects. This hull is destined for the scrappers, $playerSirOrMadam.\"",
+      "vi_old": "Ban yeu cau mot phuong an truc vot du biet do kho khong he nho.\n\nChang bao lau sau, ky su truong phan hoi - con dang lam bam gi do ve viec ong ta khong phai phu thuy truoc khi nhan ra kenh da mo.\n\n\"$PlayerSirOrMadam.\" Ong ta co chut ngai ngung nhung van giu tac phong chuyen nghiep. \"Xin loi, bo tay that roi. Chi rieng liet ke het loi chi mang da mat vai ngay. Than tau nay chi con nuoc ra bai phe lieu thoi, $playerSirOrMadam.\""
+    },
+    "sal_demolishOptionSelected": {
+      "en": "Salvage crews set targeting beacons at key points in the structure.",
+      "vi_old": "Doi truc vot dat den dan duong muc tieu tai cac diem trong yeu tren cau truc.",
+      "opts_en": [
+        "Give the order to fire",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Ra lenh khai hoa",
+        "Roi di"
+      ]
+    },
+    "pods_open": {
+      "opts_en": [
+        "Examine pod contents"
+      ],
+      "opts_vi_old": [
+        "Kiem tra ben trong khoang hang"
+      ]
+    },
+    "pods_leave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "pods_stabilize": {
+      "opts_en": [
+        "Put the pods into a stable orbit"
+      ],
+      "opts_vi_old": [
+        "Dua khoang hang vao quy dao on dinh"
+      ]
+    },
+    "pods_break": {
+      "opts_en": [
+        "Blast the locks open"
+      ],
+      "opts_vi_old": [
+        "Pha khoa de mo"
+      ]
+    },
+    "pods_unlock": {
+      "opts_en": [
+        "Transmit the keycode and examine the contents"
+      ],
+      "opts_vi_old": [
+        "Truyen ma mo khoa va kiem tra ben trong"
+      ]
+    },
+    "pods_breakOption2": {
+      "en": "Unfortunately, the pods were wired to explode unless the correct authorization code was given, and the cargo is destroyed in its entirety.",
+      "vi_old": "Dang tiec thay, khoang hang duoc gai no neu khong nhap dung ma uy quyen - toan bo hang hoa da bi huy hoai sach se.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "pods_stabilizeSel": {
+      "opts_en": [
+        "Proceed",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Tien hanh",
+        "Thoi vay"
+      ],
+      "highlights": [
+        "will destabilize the orbit"
+      ]
+    },
+    "tut_mainContactBegin": {
+      "en": "Your connection request is accepted surprisingly quickly, given that a $personRank has many responsibilities.\n\n\"Ah, you've come - excellent! As you're well aware, recently... well, I suppose we can skip that part.\"",
+      "vi_old": "Yeu cau ket noi duoc chap nhan nhanh den bat ngo, nhat la voi mot $personRank thuong ngay von ban tram cong nghin viec.\n\n\"A, cau da den - tuyet lam! Nhu cau biet day, gan day... thoi, chac chung ta bo qua doan mo dau nhe.\"",
+      "opts_en": [
+        "\"I could use a refresher on recent events.\"",
+        "\"Yeah, we all know the situation is less than ideal. Now, where do I fit in?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi muon nghe tom tat lai chuyen gan day.\"",
+        "\"U, ai cung biet tinh hinh dang rat te roi. Vay toi se lam gi?\""
+      ]
+    },
+    "tut_mainBackground1": {
+      "en": "\"A team from the Galatia Academy has been running experiments on the dormant gate in this system, trying to connect it back to the Domain's gate network.\n\nPromising experiments, or so they thought - until an energy pulse we expected would get a response from the gate destabilized the jump-points leading into the system, cutting us off from the rest of the Sector.\n\nIt's rather like how the Sector is cut off from the Domain, writ small- the stars have a sense of irony, do they not?\"",
+      "vi_old": "\"Mot nhom nghien cuu tu Galatia Academy da tien hanh thi nghiem tren chiec Gate dang ngu yen trong he sao nay, co ket noi lai no voi mang luoi Gate cua Domain.\n\nKet qua ban dau rat hua hen - it nhat la ho tuong vay - cho den khi mot xung nang luong von de goi phan hoi tu Gate lai lam bat on toan bo cac diem nhay (Jump Point) dan vao he sao, cat dut chung ta khoi phan con lai cua Sector.\n\nCung giong het cach ca Sector bi cat dut khoi Domain vay, chi la thu nho lai - cac vi sao qua biet tro treu, dung khong?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_mainGetDataInfo1": {
+      "en": "\"The miners of Derinkuyu Station, which is also located in this system and was operating near a subsistence level, were hit the hardest. They turned to piracy, intercepting one of the last food shipments to come in - out of desperation, no doubt, but there were deaths, and they've put themselves well outside the law.\n\nTheir leaders know that if the jump-points are stabilized and the system is once again part of the Sector, they can look forward to a life sentence at a penal colony at absolute best.\"",
+      "vi_old": "\"Nhung nguoi tho mo tren Derinkuyu Station - cung nam trong he sao nay va von chi song cam hoi - la ben chiu don nang nhat. Ho lao vao lam hai tac, chan cuop mot trong nhung chuyen hang luong thuc cuoi cung - chac vi duong cung, nhung da co nguoi chet, va ho tu day minh ra ngoai vong phap luat.\n\nDam cam dau hieu rang neu cac diem nhay duoc on dinh va he sao ket noi lai voi Sector, ket cuc tot nhat cho ho cung la an chung than tai mot thuoc dia lao cai.\"",
+      "opts_en": [
+        "\"Alright - now, where do I fit in?\""
+      ],
+      "opts_vi_old": [
+        "\"Duoc roi - vay toi se lam gi?\""
+      ]
+    },
+    "tut_mainGetDataInfo2": {
+      "en": "\"The miners-turned-pirate are guarding the jump-points, preventing us from gathering recent readings and coming up with a way to stabilize them.\n\nWe do have a security detachment that could handle their forces, but they're tied up defending Ancyra.\n\nThe pirates are too much for you to take on, but fortunately you don't have to. We've got an agent on Derinkuyu Station who was able to gain access to recent sensor readings from the ships guarding the jump-points, but they have not been able to get to a long-range comm array to send the data to us.\n\nThat's where you come in - head to Derinkuyu and retrieve the data from our agent, then return here.\"",
+      "vi_old": "\"Dam tho mo hoa hai tac do dang canh giu cac diem nhay, khong cho chung ta thu thap so lieu moi nhat de tinh cach on dinh chung.\n\nChung ta co mot doi an ninh du suc dep gon bon ho, nhung luc nay ho phai chan giu bao ve Ancyra.\n\nLuc luong hai tac qua manh so voi cau, nhung may la cau khong can phai danh nhau voi chung. Chung ta co mot diep vien cai cam tren Derinkuyu Station da lay duoc du lieu cam bien moi nhat tu cac tau canh giu diem nhay, nhung nguoi do khong tiep can duoc tram lien lac tam xa de gui ve.\n\nDo la luc can den cau - hay den Derinkuyu, lay du lieu tu diep vien cua chung ta, roi mang ve day.\"",
+      "opts_en": [
+        "\"Why me?\"",
+        "\"What's in it for me?\""
+      ],
+      "opts_vi_old": [
+        "\"Sao lai la toi?\"",
+        "\"Toi duoc loi gi?\""
+      ]
+    },
+    "tut_mainGetDataWhyMe": {
+      "en": "\"Why not? I'm not exactly spoiled for choice, and you've shown some ability to handle ... difficulties.\n\nIt's not going to be a milk run, that's for sure.\"",
+      "vi_old": "\"Sao lai khong? Toi dau co nhieu lua chon, va cau cung da chung to kha nang xoay so truoc... nhung tinh huong kho nhan.\n\nChuyen nay chac chan khong phai cuoc dao choi nhe nhang dau.\"",
+      "opts_en": [
+        "\"What's the plan?\""
+      ],
+      "opts_vi_old": [
+        "\"Ke hoach la gi?\""
+      ]
+    },
+    "tut_mainGetDataWhatsInIt": {
+      "en": "\"Ah, a mercenary. Some credits, naturally, with more along the way - and if all goes to plan, we'll be able to reconnect with the rest of the Sector, such as it is.\"",
+      "vi_old": "\"A, dan danh thue day roi. Tat nhien la co Credits, ve sau con nhieu nua - va neu moi thu suon se, chung ta se ket noi lai duoc voi phan con lai cua Sector, du no co nat den dau.\"",
+      "opts_en": [
+        "\"What's the plan?\""
+      ],
+      "opts_vi_old": [
+        "\"Ke hoach la gi?\""
+      ]
+    },
+    "tut_mainGetDataGoDark": {
+      "en": "\"First off, make sure to turn off your transponder once you undock. I've instructed the security detachment not to give you any trouble about that.\n\nIf you're lucky, the pirates may even think you're one of their own and let you approach Derinkuyu without any trouble. Still, it makes sense to \"Go Dark\" as you get closer, to make sure they can't get too good a reading on your fleet. You can also approach along the asteroid belt - that'll give you almost perfect cover, as long as you're moving slowly.\"",
+      "vi_old": "\"Truoc het, nho tat may phat tin hieu (transponder) ngay khi roi cang. Toi da dan doi an ninh khong lam kho cau ve chuyen do.\n\nNeu may man, dam hai tac tham chi se tuong cau la nguoi cung phe va de cau tiep can Derinkuyu yen on. Du vay, tot nhat van nen bat \"Go Dark\" (An minh) khi lai gan de chung khong quet ro duoc ham doi cua cau. Cau cung co the men theo vanh dai tieu hanh tinh - noi do che chan gan nhu tuyet doi, mien la cau bay cham thoi.\"",
+      "opts_en": [
+        "\"And if they do notice me?\""
+      ],
+      "opts_vi_old": [
+        "\"Con neu chung phat hien ra toi thi sao?\""
+      ],
+      "highlights": [
+        "Go Dark"
+      ]
+    },
+    "tut_mainGetDataEBurn": {
+      "en": "\"Then you're in trouble - activate \"Emergency Burn\" to get out of there, lose them, and then come back around to try again.\n\nDon't e-burn unless you really need to, though. It's hard on the ships, and will cost you more supplies to recover from. Eats up a good chunk of fuel, too.\"",
+      "vi_old": "\"Thi luc do rac roi to day - kich hoat \"Emergency Burn\" (Tang toc khan cap) de vut khoi do, cat duoi chung, roi vong lai thu lan nua.\n\nNhung dung dung bua nhe. No bao mon tau kinh khung va se ton nhieu vat tu de hoi phuc. Ngot nhien lieu cung khong it dau.\"",
+      "opts_en": [
+        "\"Very well.\""
+      ],
+      "opts_vi_old": [
+        "\"Hieu roi.\""
+      ],
+      "highlights": [
+        "Emergency Burn"
+      ]
+    },
+    "tut_mainGetDataAccept": {
+      "en": "\"Excellent. Thank you for being willing to help - come back when you've got the data. Good luck!\"",
+      "vi_old": "\"Tuyet voi. Cam on cau da san long giup do - co du lieu roi thi quay lai day ngay. Chuc may man!\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "tut_mainComeBackNoStageMatch": {
+      "en": "Your connection request is accepted quickly.\n\n\"Yes? Did you need anything else?\"",
+      "vi_old": "Yeu cau ket noi duoc chap nhan nhanh chong.\n\n\"Co chuyen gi sao? Cau can them gi a?\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "tut_dataContactStart": {
+      "en": "You contact the agent using a special comms ID and exchange passphrases to verify each others' identities. The agent then transmits a data file with recent raw sensor readings of the unstable jump-points.",
+      "vi_old": "Ban lien lac voi diep vien bang mot ma kenh dac biet va trao doi mat khau xac nhan danh tinh. Ngay sau do, diep vien truyen sang mot tep du lieu chua so lieu cam bien tho moi nhat cua cac diem nhay dang bat on.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "tut_mainContactReturnData": {
+      "en": "\"You have the data! Well done.\"\n\nThere's a brief wait as you transmit the datafile.\n\n\"Now, while the system is running a preliminary analysis of the data - I believe you're due a reward.\"",
+      "vi_old": "\"Cau lay duoc du lieu roi! Lam tot lam.\"\n\nCo mot khoang lang ngan khi ban truyen tep du lieu sang ben kia.\n\n\"Gio trong luc he thong chay phan tich so bo - toi nghi cau xung dang nhan thu lao.\"",
+      "opts_en": [
+        "\"Is there a problem?\""
+      ],
+      "opts_vi_old": [
+        "\"Co van de gi sao?\""
+      ]
+    },
+    "tut_mainContactProbe1": {
+      "en": "\"Yes - the system estimates it'd take about a cycle to analyze the data and come up with a stabilization algorithm. Naturally, by then, the data would be out of date and any algorithm based on it, meaningless.\n\nIf we had an AI core on hand, we could analyze the data more quickly. Fortunately, there's a survey probe somewhere in this system - one left over from the initial exploration of the Sector by the Domain. It should have at least one AI core serving as its brain.\"",
+      "vi_old": "\"Co day - he thong uoc tinh phai mat khoang mot chu ky (cycle) moi phan tich xong va tao ra thuat toan on dinh. Tat nhien den luc do thi du lieu da loi thoi, thuat toan nao dua vao no cung vo nghia.\n\nNeu co san mot loi AI (AI core), chung ta co the xu ly nhanh hon nhieu. May thay, trong he sao nay co mot tau tham do (survey probe) tu dot tham hiem dau tien cua Domain. Chac chan no mang it nhat mot loi AI lam bo nao.\"",
+      "opts_en": [
+        "\"Where is it, and why hasn't it been salvaged before?\""
+      ],
+      "opts_vi_old": [
+        "\"No o dau, va sao truoc gio khong ai truc vot no?\""
+      ]
+    },
+    "tut_mainContactProbe2": {
+      "en": "\"To answer your second question, Domain artifacts are usually protected by automated defenses that still function to this day, and this probe is no exception. And the Hegemony generally forbids civilian interference with Domain artifacts. For the sake of public safety of course.\"\n\n\"Desperate times, however...\"",
+      "vi_old": "\"Tra loi cau thu hai truoc nhe: co vat cua Domain thuong co he thong phong thu tu dong van con hoat dong den tan ngay nay, con tau tham do nay cung khong ngoai le. Hon nua, Hegemony von cam dan thuong dung vao co vat Domain. Vi an toan cong cong, di nhien roi.\"\n\n\"Nhung thoi buoi duong cung thi...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_mainContactProbe3": {
+      "en": "\"As to where it is, my data indicates it's somewhere beyond the orbit of Pontus - get there, then head out beyond the asteroid belt, and use an \"Active Sensor Burst\". You should at the very least get a sensor contact with the probe.\n\nHead towards it, perform salvage, and bring back an AI core.\n\n(\"Pontus\" is a gas giant in the outer system. To see its name on the map, you might have to turn off the \"Inhabited\" option in the map filter.)",
+      "vi_old": "\"Con ve vi tri, du lieu cua toi cho thay no o dau do ngoai quy dao cua Pontus - hay bay toi do, vuot qua vanh dai tieu hanh tinh, roi kich hoat \"Active Sensor Burst\" (Quet cam bien chu dong). It nhat cau cung se bat duoc tin hieu cua no.\n\nTiep can, truc vot, va mang ve day mot loi AI.\n\n(\"Pontus\" la hanh tinh khi khong lo o ria ngoai he sao. De hien ten no tren ban do, co the cau phai tat bo loc \"Inhabited\".)\"",
+      "opts_en": [
+        "\"I'll see what I can do.\""
+      ],
+      "opts_vi_old": [
+        "\"De toi xem minh lam duoc gi.\""
+      ],
+      "highlights": [
+        "Active Sensor Burst"
+      ]
+    },
+    "tut_mainContactReturnCore": {
+      "en": "\"Solid work. I'll get my technicians working on this right away. In the meantime, this should cover your expenses, hopefully with a good amount left over.\"",
+      "vi_old": "\"Lam chac tay lam. Toi se giao ky thuat vien xu ly cai nay ngay lap tuc. Trong luc cho, khoan nay se bu chi phi cho cau, mong la con du ra mot mon kha kha.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_mainContactCore1": {
+      "en": "\"I'll send you the stabilization algorithm when the core works it up. Once you have it, it should be a simple matter of running it using your fleet's drive field as a means of interacting with the jump-point.\n\nHowever, there's still the matter of the miners guarding both jump-points out of the system.\"",
+      "vi_old": "\"Toi se gui cau thuat toan on dinh ngay khi loi AI tinh xong. Co no roi, cau chi can nap vao truong dong luc cua ham doi de tuong tac voi diem nhay la xong.\n\nNhung van con chuyen dam tho mo dang canh giu ca hai diem nhay ra khoi he sao.\"",
+      "opts_en": [
+        "\"And you've said their forces are significant?\""
+      ],
+      "opts_vi_old": [
+        "\"Va ong tung noi luc luong cua chung khong nho?\""
+      ]
+    },
+    "tut_mainContactCore2": {
+      "en": "\"Well, it's all relative. Our security detachment could handle them easily, but as I've mentioned, it's tied down defending Ancyra.\n\nYour fleet, on the other hand... you might be able to handle them with some stellar piloting and a bit of luck, but it's best not to take such chances.\n\nEspecially not when there's an alternative.\"",
+      "vi_old": "\"U thi cung tuy tuong quan. Doi an ninh cua chung ta dep chung de ot, nhung nhu da noi, ho dang bi giam chan bao ve Ancyra.\n\nCon ham doi cua cau... neu lai that kheo kem chut may man thi van thang duoc, nhung tot nhat khong nen lieu nhu vay.\n\nNhat la khi chung ta co mot giai phap khac.\"",
+      "opts_en": [
+        "\"What alternative is that?\""
+      ],
+      "opts_vi_old": [
+        "\"Giai phap gi vay?\""
+      ]
+    },
+    "tut_mainContactCore3": {
+      "en": "\"There's a ship graveyard around Tetra. Ships that were deemed not worth the effort to restore, awaiting bulk transit to one of the ship-breaking facilities elsewhere.\n\nNow, though, they'll serve our needs. Go there and recover all the ships you can - and break the ones you can't for supplies. Make sure to bring enough crew to operate the recovered ships - perhaps an extra hundred or so will do.\n\nYou'll need to transport them somehow, too - here, take this Mudskipper transport; consider it part of your reward.\"",
+      "vi_old": "\"Co mot nghia dia tau quanh Tetra. Toan nhung chiec tung bi coi la khong dang sua, nam cho chuyen lo den bai pha do o noi khac.\n\nNhung gio thi chung se cuu nguy cho chung ta. Hay den do, truc vot het nhung con tau nao con cuu duoc - con lai thi thao ra lay vat tu. Nho mang du thuy thu de van hanh tau moi - khoang mot tram nguoi nua la dep.\n\nCau cung can cho cho ho ngoi nua - day, cam lay chiec tau van tai Mudskipper nay, coi nhu mot phan thuong.\"",
+      "opts_en": [
+        "\"Thank you. I'll return with the ships.\""
+      ],
+      "opts_vi_old": [
+        "\"Cam on. Toi se quay lai cung nhung con tau.\""
+      ]
+    },
+    "tut_stationCommanderComms": {
+      "en": "Your comms officer calls for your attention.\n\n\"$PlayerSirOrMadam. There's an incoming comms request from the station commander.\"",
+      "vi_old": "Si quan lien lac goi su chu y cua ban.\n\n\"$PlayerSirOrMadam. Co tin hieu ket noi tu chi huy tram.\"",
+      "opts_en": [
+        "\"Put them through.\""
+      ],
+      "opts_vi_old": [
+        "\"Noi may di.\""
+      ]
+    },
+    "tut_mainContactReturnShips": {
+      "en": "\"Welcome back!\n\nA bunch of rust buckets, aren't they? But put some weapons on them, get a proper refit done, and with a dedicated crew, they'll do alright. It's no worse than what the pirates have got, at any rate.\"",
+      "vi_old": "\"Mung cau tro ve!\n\nToan mot lu tau gi set phai khong? Nhung cu lap vu khi, trang bi lai tu te va giao cho thuy thu vung tay, chung se danh dam ra tro day. It nhat cung khong kem gi do cua dam hai tac.\"",
+      "opts_en": [
+        "\"Speaking of weapons...\""
+      ],
+      "opts_vi_old": [
+        "\"Nhac den vu khi...\""
+      ]
+    }
+  }
+}

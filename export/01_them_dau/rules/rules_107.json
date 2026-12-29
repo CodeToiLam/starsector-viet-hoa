@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_107",
+    "count": 23
+  },
+  "items": {
+    "contactGreetingScientist": {
+      "en": "\"Salutations captain! Um, I had some notes here, one moment,\" $heOrShe says while fumbling with a datapad. \"Ah-ha, there we are.\"\nOR\n\"Greetings!\" $heOrShe says, then pauses. \"Um.\" $HeOrShe seems to examine you, \"Should I have been expecting you?\"",
+      "vi_old": "\"Kinh chao thuyen truong! Uhm, toi co de vai ghi chu o day, cho chut nhe,\" $heOrShe noi trong luc loay hoay voi chiec datapad. \"A ha, day roi.\"\nOR\n\"Chao ngai!\" $heOrShe noi, roi khang lai. \"Uhm.\" $HeOrShe nhu dang quan sat ky ban. \"Toi co nen mong doi chuyen ghe tham nay khong nhi?\""
+    },
+    "contactGreetingVillain": {
+      "en": "\"You made it back alive,\" says $personName. \"Well done.\"\nOR\n\"$playerName, ah! Back so soon? I'm sure I can find some use for you.\"\nOR\n\"I'm sure I've got opportunities that you'd simply kill for,\" $heOrShe says, then smiles at this idea.",
+      "vi_old": "\"Van song sot tro ve day a,\" $personName noi. \"Lam tot lam.\"\nOR\n\"$playerName, a! Ve som the? Toi chac van tim duoc viec de dung toi ngai.\"\nOR\n\"Toi tin la minh co vai co hoi ma nguoi ta san sang do mau de gianh lay,\" $heOrShe noi, roi mim cuoi voi y nghi do."
+    },
+    "contactGreetingPather": {
+      "en": "\"$playerName, it seems the Path has brought you to me once more,\" says $personName.\nOR\n\"Our Paths meet once more, captain.\" $HeOrShe nods reverently for a moment.",
+      "vi_old": "\"$playerName, duong nhu Con Duong lai dan loi ngai den voi toi lan nua,\" $personName noi.\nOR\n\"Con Duong cua chung ta lai giao nhau, thuyen truong.\" $HeOrShe cui dau thanh kinh trong giay lat."
+    },
+    "contactMHOpenText": {
+      "en": "$HeOrShe looks thoughtful, \"Give me just a moment...\"\nOR\n\"Let's see here,\" $heOrShe taps at $hisOrHer datapad.\nOR\n$personName nods and you see light flicker over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.",
+      "vi_old": "$HeOrShe thoang ve tram ngam, \"Cho toi mot lat...\"\nOR\n\"De xem nao,\" $heOrShe cham tay len chiec datapad.\nOR\n$personName gat dau, anh sang lap loe tren guong mat khi $heOrShe cuon qua cac muc tren man hinh ba chieu."
+    },
+    "contactMHOpenTextSR": {
+      "en": "\"Let's just see us what's in orbit then, shall we?\" $HeOrShe nods as $heOrShe speaks.\nOR\n\"Work, is it? Well I can be taking good care for you,\" $heOrShe says, tapping at $hisOrHer datapad. \"Let's us see what's on the docket.\"\nOR\n\"Aye,\" $personName says with a nod. \"I'll set you up.\"\n\nYou see light flicker over $hisOrHer face as $heOrShe scrolls through a holodisplay.\nOR\n\"Had enough ground-leave?\" $heOrShe asks with a chuckle.\nOR\n\"Ah, too much of them dirtsiders is it, looking for a job?\" $HeOrShe nods.\n\n\"Don't feel right without a steady burn under my feet, ain't that the truth- three-times locked!\"",
+      "vi_old": "\"De xem ngoai quy dao dang co gi nao, chiu khong?\" $HeOrShe gat dau khi noi.\nOR\n\"Tim viec a? Yen tam, toi lo duoc cho ngai,\" $heOrShe noi, go tay len datapad. \"Xem danh sach hom nay co gi nao.\"\nOR\n\"Ro roi,\" $personName noi kem mot cai gat dau. \"Toi thu xep cho ngai ngay.\"\n\nAnh sang lap loe tren guong mat khi $heOrShe luot qua man hinh ba chieu.\nOR\n\"Chan nghi tren mat dat roi ha?\" $heOrShe cuoi khuc khich hoi.\nOR\n\"A, ngan tan dam dan dat kia roi, nen tim viec bay ha?\" $HeOrShe gat dau.\n\n\"Khong co luong day on dinh duoi chan thi chang thay dung chat chut nao, dung khong - ba lan khoa chat!\""
+    },
+    "contactMHOpenTextSD": {
+      "en": "$HeOrShe nods. \"A mission? Wait one.\" $HeOrShe taps an interface.\nOR\n\"Copy,\" $heOrShe says, then taps at $hisOrHer datapad for a moment.\nOR\n$personName nods, \"Affirm.\" You see light flicker over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.",
+      "vi_old": "$HeOrShe gat dau. \"Nhiem vu a? Cho mot giay.\" $HeOrShe cham vao giao dien dieu khien.\nOR\n\"Ro,\" $heOrShe noi, roi thao tac nhanh tren datapad.\nOR\n$personName gat dau, \"Xac nhan.\" Anh sang lap loe tren mat khi $heOrShe luot qua du lieu tren man hinh ba chieu."
+    },
+    "contactMHOpenTextFF": {
+      "en": "\"Pray grant me a moment,\" $heOrShe says, turning $hisOrHer eyes toward $hisOrHer console.\n\nYou hear a shuffle; is that wood-pulp paper?\nOR\n\"I may well have work for you, Providence willing.\" $HeOrShe taps at an old datapad for a moment.\nOR\n\"Ah? Of course,\" $heOrShe says. \"Let us see what tasks this day brings us, blessed may it be.\"\nOR\n\"Of course,\" $heOrShe says. Then continues with a small smile, \"Industry scours the rust of idleness, so it is said.\"",
+      "vi_old": "\"Xin cho toi mot lat,\" $heOrShe noi, huong mat ve bang dieu khien.\n\nBan nghe thay tieng lat soat soat; do co phai giay bot go khong nhi?\nOR\n\"Toi co the co viec cho ngai, neu Thien Menh thuan y.\" $HeOrShe cham tay len mot chiec datapad cu ky.\nOR\n\"A? Di nhien roi,\" $heOrShe noi. \"De xem ngay hom nay mang den nhung cong viec gi, cau mong moi su duoc ban phuoc.\"\nOR\n\"Di nhien roi,\" $heOrShe noi, roi mim cuoi nhe. \"Nguoi ta van day rang lao dong mai sach gi set cua su luoi bieng.\""
+    },
+    "contactMHOpenTextAR": {
+      "en": "\"A job.\" $HeOrShe rubs $hisOrHer chin delicately. \"Now that's a notion.\"\nOR\n\"For pay?\" $HeOrShe feigns surprise, holds for a moment, then chitters. \"I jest, of course. I'm sure we have some 'work' you might enjoy...\"\nOR\n\"I'm sure someone-\" $heOrShe turns away. \"You there, there was a list! Yes, I want it up on the display without delay. Quick, quick!\"\n\n$HeOrShe gives you a can-you-believe-this look as, presumably, some underling calls up the requested data.\nOR\n\"Naturally! I'm more than delighted to provide.\"\n\n$PersonName turns to focus on manipulating $hisOrHer datapad and you see light flicker over $hisOrHer face as $heOrShe scrolls the contents.\nOR\n$HeOrShe puts on a magnanimous look. \"Oh, I'm sure I've got something for you to do around here. So useful, having people who... a moment...\"\n\n$PersonName's attention drifts as $heOrShe scrolls through a holodisplay. Its contents are obfuscated by comms privacy algorithms. ",
+      "vi_old": "\"Mot cong viec.\" $HeOrShe xoa cam day kieu cach. \"Y tuong hay day chu.\"\nOR\n\"De lay tien thu lao a?\" $HeOrShe gia vo ngac nhien, ngung mot nhip roi cuoi khuc khich. \"Dua thoi. Toi chac minh co vai 'cong viec' ngai se thich thu...\"\nOR\n\"Chac chan co ai do-\" $heOrShe quay sang ben canh. \"Nay nguoi kia, co mot danh sach day! Phai, dua no len man hinh ngay lap tuc. Nhanh len, nhanh len!\"\n\n$HeOrShe nhin ban bang anh mat kieu 'ngai thay do, khong the tin noi', trong luc mot ke duoi quyen nao do goi du lieu theo yeu cau.\nOR\n\"Tu nhien roi! Toi rat san long dap ung.\"\n\n$PersonName quay sang thao tac tren datapad, anh sang lap loe tren mat khi $heOrShe luot qua cac muc ben trong.\nOR\n$HeOrShe lam ve hao phong. \"O, toi chac co vai viec de ngai lo o quanh day. That tien khi co nhung nguoi biet... cho mot chut...\"\n\nSu chu y cua $PersonName troi di khi $heOrShe luot qua man hinh ba chieu. Noi dung tren do bi che mo boi thuat toan bao mat lien lac."
+    },
+    "contactMHOpenTextOF": {
+      "en": "\"Acknowledged. I'll pull up a summary of the docket.\" $HeOrShe taps at $hisOrHer command console and takes a moment to skim the results.\nOR\n\"Of course. Let us see what we have for you.\" $HeOrShe frowns and taps at $hisOrHer datapad.\nOR\n$personName nods. \"A moment, please.\"\n\nYou see light flicker over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.\nOR\n\"I reviewed several relevant matters upon the shift change. Let me see if your profile matches the requirements...\"\n\n$HeOrShe takes a moment to access $hisOrHer datapad.",
+      "vi_old": "\"Da tiep nhan. Toi se goi ban tom tat danh muc cong viec.\" $HeOrShe go tay len bang dieu khien chi huy va luot nhanh ket qua.\nOR\n\"Duong nhien. De xem chung ta co gi cho ngai.\" $HeOrShe cau may va cham tay len datapad.\nOR\n$personName gat dau. \"Xin cho mot lat.\"\n\nAnh sang lap loe tren guong mat khi $heOrShe cuon qua noi dung man hinh ba chieu.\nOR\n\"Toi vua xem xet vai van de lien quan luc giao ca. De xem ho so cua ngai co khop yeu cau khong...\"\n\n$HeOrShe mat mot luc truy cap vao datapad."
+    },
+    "contactMHOpenTextBS": {
+      "en": "\"Of course! There's always work to be done,\" $heOrShe says, tapping at $hisOrHer console. \"Usually, anyway...\"\nOR\n\"Excellent. I knew you were here for business. Now let's see,\" $heOrShe taps at $hisOrHer datapad.\nOR\n\"Good timing,\" $personName says with a nod. You see light flicker over $hisOrHer face. \"I was just reviewing the discretionary budget. I think I can squeeze some contract jobs in...\" \nOR\n\"There may be a profitable opportunity,\" $heOrShe looks up from $hisOrHer console to give you a quick smile. \"For both of us, I hope.\"",
+      "vi_old": "\"Tat nhien roi! Luc nao ma chang co viec phai lam,\" $heOrShe noi, go tay len bang dieu khien. \"Thuong thi la vay...\"\nOR\n\"Tuyet voi. Toi biet ngai den vi cong viec ma. De xem nao,\" $heOrShe cham vao datapad.\nOR\n\"Dung luc lam,\" $personName gat dau noi. Anh sang lap loe tren guong mat. \"Toi vua ra soat ngan sach du phong. Chac co the chen them vai hop dong nho...\"\nOR\n\"Co the dang co mot co hoi sinh loi day,\" $heOrShe nguoc khoi bang dieu khien, mim cuoi nhanh voi ban. \"Cho ca hai chung ta, toi hy vong the.\""
+    },
+    "contactMHOpenTextSC": {
+      "en": "\"Why yes, I was just considering the possibilities.\" $HeOrShe looks thoughtful. \"Allow me to consult my notes...\"\nOR\n\"Let's see here,\" $heOrShe taps at a control console and a glowing galaxy of data erupts around $hisOrHer head.\n\n\"Oops, that's... I was in the middle of integrating the telemetry database. One moment, please.\" \n\nAfter a few furious interaction-gestures and some tapping the galaxy is reduced to something more like a manageable star system.\nOR\n\"Of course,\" $personName says with a nod. \"I'm sure we can find something interesting for you to do.\" \nOR\n\"I'll access the database at once,\" $heOrShe says. You see light flicker over $hisOrHer face as $heOrShe rapidly scrolls a holodisplay.",
+      "vi_old": "\"Phai roi, toi vua tinh den may kha nang day.\" $HeOrShe co ve tram tu. \"De toi xem lai ghi chu da...\"\nOR\n\"De xem nao,\" $heOrShe cham vao bang dieu khien, va ca mot thien ha du lieu ruc sang bung no quanh dau.\n\n\"Ui chao, do la... toi dang tich hop dang do co so du lieu do luong tu xa. Cho mot lat nhe.\"\n\nSau vai cu chi tuong tac dien cuong va may nhip cham man hinh, thien ha kia thu nho lai thanh thu gi do de quan ly hon, giong mot he sao.\nOR\n\"Duong nhien,\" $personName gat dau. \"Toi chac chung ta se tim duoc gi do thu vi cho ngai lam.\"\nOR\n\"Toi truy cap co so du lieu ngay day,\" $heOrShe noi. Anh sang lap loe tren guong mat khi $heOrShe luot thoan thoat qua man hinh ba chieu."
+    },
+    "contactMHOpenTextVN": {
+      "en": "\"Some work, you say?\" $HeOrShe gives you an apparently meaningful look, which finishes on a sly grin. \"I should like nothing more.\"\nOR\n\"I am so glad you asked,\" $heOrShe says. Then pauses, raising an eyebrows. \nOR\n\"There is much you could do to advance my... my plans, shall we say.\"\n\n$HeOrShe decisively taps an interface then $hisOrHer face is illuminated from below by a deep red display.\nOR\n\"Why yes,\" $heOrShe says. \"Now understand well, I don't share these... these little schemes with you lightly.\"\n\nAn ironic smile flits across $hisOrHer face.\nOR\n\"I would love nothing more,\" $heOrShe says, \"than to provide you an opportunity to bring about the culmination of my plans.\"",
+      "vi_old": "\"Tim viec a?\" $HeOrShe nhin ban day an y, roi nhech mep cuoi ranh ma. \"Toi khong mong gi hon the.\"\nOR\n\"Toi mung vi ngai da hoi,\" $heOrShe noi, roi ngung lai, nhuon may.\nOR\n\"Co nhieu thu ngai co the lam de thuc day... cu goi la ke hoach cua toi di.\"\n\n$HeOrShe dut khoat cham vao giao dien, anh sang do sam tu man hinh ben duoi hat nguoc len guong mat.\nOR\n\"Phai roi,\" $heOrShe noi. \"Hieu ro cho, toi khong chia se nhung... nhung muu tinh nho nay mot cach tuy tien dau.\"\n\nMot nu cuoi cham biem luot qua khoe moi.\nOR\n\"Toi chang mong gi hon,\" $heOrShe noi, \"la trao cho ngai co hoi dua ke hoach cua toi den hoi ket.\""
+    },
+    "contactMHOpenTextPA": {
+      "en": "\"May Providence guide your hand,\" $heOrShe says, \"to strike our enemies with hammer and sword.\"\nOR\n\"I pray,\" $heOrShe speaks, hands together for a moment, \"that I might be blessed to facilitate our holy war in some small way.\"\n\nThat said, $heOrShe turns $hisOrHer eyes down to interface with... is that a paper book?\nOR\n\"May Providence grant you a most righteous Path,\" $heOrShe says, carefully tapping a sequence into $hisOrHer control interface.\nOR\n$PersonName gives a stern nod. \"We must be ever vigilent for righteous opportunity.\"\nOR\n\"Pray allow me but a moment,\" $heOrShe taps at $hisOrHer old datapad.\nOR\n$personName places $hisOrHer hands together and gives a small respectful bow, almost a nod before turning to tap at some interface.\n\nA soft light flickers over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.",
+      "vi_old": "\"Cau mong Thien Menh dan dat ban tay ngai,\" $heOrShe noi, \"giang xuong ke thu bang bua va kiem.\"\nOR\n\"Toi cau nguyen,\" $heOrShe noi, chap tay trong giay lat, \"mong duoc ban phuoc de gop chut suc nho cho cuoc thanh chien cua chung ta.\"\n\nNoi roi, $heOrShe cui xuong thao tac voi... do co phai mot cuon sach giay khong?\nOR\n\"Cau mong Thien Menh soi cho ngai Con Duong chinh nghia nhat,\" $heOrShe noi, than trong bam mot day phim tren bang dieu khien.\nOR\n$PersonName gat dau nghiem nghi. \"Chung ta phai luon canh giac don cho co hoi chinh nghia.\"\nOR\n\"Xin cho toi mot lat,\" $heOrShe cham vao chiec datapad cu ky.\nOR\n$personName chap tay cui chao trang trong, gan nhu chi la mot cai gat dau, truoc khi quay sang cham vao bang dieu khien.\n\nAnh sang diu nhe lap loe tren guong mat khi $heOrShe luot qua noi dung man hinh ba chieu."
+    },
+    "contactNoMissions": {
+      "en": "\"Nothing right now, I'm afraid.\"\nOR\n\"Everything is settled at present. Perhaps another time?\"\nOR\n\"No, there's nothing coming up. I should have something for you next time.\"",
+      "vi_old": "\"Hien tai thi chua co gi, tiec that.\"\nOR\n\"Moi viec hien deu da em xuoi. De dip khac nhe?\"\nOR\n\"Khong, chua co viec nao moi. Lan sau co le toi se co thu gi do cho ngai.\""
+    },
+    "contactNoMissionsSuspended": {
+      "en": "\"We haven't been in touch in a while; I don't have anything for you right now.\"\nOR\n\"It's a bit of a surprise to hear from you again. I'm sure you can understand why I don't have anything to offer.\"\nOR\n\"To be honest, I didn't think you'd be back, so I haven't reserved any opportunities for you.\"",
+      "vi_old": "\"Lau roi chung ta khong lien lac; hien toi chang co viec gi cho ngai dau.\"\nOR\n\"Hoi bat ngo khi lai thay ngai lien lac. Toi chac ngai cung hieu vi sao toi khong co gi de giao luc nay.\"\nOR\n\"Noi that la toi khong nghi ngai se quay lai, nen chang giu lai co hoi nao cho ngai ca.\""
+    },
+    "contactOneMission": {
+      "en": "\"Just this one opportunity, it's yours if you want it.\"\nOR\n\"That's it. Are you interested?\"",
+      "vi_old": "\"Chi co duy nhat co hoi nay thoi, ngai muon thi cu nhan.\"\nOR\n\"Chi co vay thoi. Ngai co hung thu khong?\""
+    },
+    "contactMultipleMissionsPost": {
+      "en": "\"So, how about it?\"\nOR\n\"Does anything catch your interest?\"\nOR\n\"That's it. What do you think?\"\nOR\n\"Interested in any of these?\"\nOR\n\"And that's the list. Let me know what you think you can handle.\"",
+      "vi_old": "\"Sao, ngai thay the nao?\"\nOR\n\"Co muc nao lot vao mat xanh cua ngai khong?\"\nOR\n\"Het roi day. Ngai nghi sao?\"\nOR\n\"Co hung thu voi muc nao trong so nay khong?\"\nOR\n\"Danh sach chi co vay thoi. Bao toi biet ngai lo duoc viec nao.\""
+    },
+    "contactAddMhubCloseOption": {
+      "opts_en": [
+        "\"Not right now.\""
+      ],
+      "opts_vi_old": [
+        "\"Luc khac di.\""
+      ]
+    },
+    "contactAddMhubCloseOptionNothing": {
+      "opts_en": [
+        "\"Maybe next time.\""
+      ],
+      "opts_vi_old": [
+        "\"De lan sau vay.\""
+      ]
+    },
+    "contactConvEnd": {
+      "en": "You cut the comm link.",
+      "vi_old": "Ban ngat kenh lien lac."
+    },
+    "contactPrintAcceptTextGeneric": {
+      "en": "\"Great! You won't regret it.\"\nOR\n$HeOrShe claps $hisOrHer hands together, \"Excellent!\"\nOR\n\"I always enjoy doing business with you.\"\nOR\n$HeOrShe smiles, \"I knew you'd say yes.\"\nOR\n\"A wise choice,\" $heOrShe says, giving a smile that you suppose is meant to be mysterious.\nOR\n\"Lovely! I'm sure you'll get the results I- ah, we are hoping for.\"\nOR\n$HeOrShe simply nods, then says \"Good, good.\"",
+      "vi_old": "\"Tuyet! Ngai se khong hoi han dau.\"\nOR\n$HeOrShe vo hai tay vao nhau, \"Xuat sac!\"\nOR\n\"Toi luon thay hung thu khi lam an voi ngai.\"\nOR\n$HeOrShe mim cuoi, \"Toi biet ngai se dong y ma.\"\nOR\n\"Lua chon khon ngoan day,\" $heOrShe noi, no mot nu cuoi ma ban doan la co ve day bi an.\nOR\n\"Tuyet voi! Toi chac ngai se dat duoc ket qua ma toi- a, chung ta dang mong doi.\"\nOR\n$HeOrShe chi khe gat dau roi noi, \"Tot, tot lam.\""
+    },
+    "contactPrintAcceptTextSpacer": {
+      "en": "\"Aye, a good dealing,\" $heOrShe says.\nOR\n$HeOrShe nods, \"That'll do.\"\nOR\n\"Green across the board,\" $heOrShe says.\nOR\n\"That's an aye,\" $heOrShe says with a nod.\nOR\n\"Good dealing,\" $heOrShe says.\nOR\n\"Burn bright,\" $heOrShe says.\nOR\n$HeOrShe looks pleased. \"Burn bright, captain.\"\nOR\n$HeOrShe nods. \"All systems go.\"",
+      "vi_old": "\"Ro, thoa thuan dep day,\" $heOrShe noi.\nOR\n$HeOrShe gat dau, \"Vay la on.\"\nOR\n\"Den xanh toan bang roi,\" $heOrShe noi.\nOR\n\"Dong y hai tay,\" $heOrShe gat dau noi.\nOR\n\"Lam an tot dep day,\" $heOrShe noi.\nOR\n\"Chay sang nhe,\" $heOrShe noi.\nOR\n$HeOrShe to ve hai long. \"Chay sang nhe, thuyen truong.\"\nOR\n$HeOrShe gat dau. \"Moi he thong san sang.\""
+    },
+    "contactPrintAcceptTextSoldier": {
+      "en": "At that, $heOrShe gives a small salute, \"Captain.\"\nOR\n\"Then that's affirmative,\" $heOrShe says.\nOR\n$HeOrShe nods, \"Then the operation is a go.\"\nOR\n\"Then the mission is a go,\" $heOrShe says with a nod.\nOR\n\"Acknowledged, captain,\" $heOrShe says with a nod. \"I'll await your confirm.\"",
+      "vi_old": "Nghe vay, $heOrShe dua tay chao dieu lenh ngan, \"Thuyen truong.\"\nOR\n\"Vay la xac nhan,\" $heOrShe noi.\nOR\n$HeOrShe gat dau, \"Chien dich chinh thuc bat dau.\"\nOR\n\"Nhiem vu khoi dong,\" $heOrShe gat dau noi.\nOR\n\"Da tiep nhan, thuyen truong,\" $heOrShe gat dau noi. \"Toi se cho tin xac nhan tu anh.\""
+    }
+  }
+}

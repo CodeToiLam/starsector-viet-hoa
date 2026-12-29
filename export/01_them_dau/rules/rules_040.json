@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_040",
+    "count": 23
+  },
+  "items": {
+    "gaFCProbe2InvestigationStart": {
+      "en": "All crews perform their job with exemplary efficiency; your salvage team reports that an interface was successfully installed, and they've handed off control to your tech team who are already investigating the probe remotely. \n\n\"Hyperwave analysis is not a merely linear process,\" your tech officer explains. \"We will need one more data set to complete the... hmm, well it isn't triangulation, but you can think of it like that if it helps. Um.\"\n\nThey clear their throat. \"Captain. $PlayerSirOrMadam.\" \n\nYou dismiss them to return to their work. Two down, one to go.",
+      "vi_old": "Toan bo thuy thu doan thuc hien nhiem vu het suc gon gang; doi truc vot bao cao da lap xong giao dien ket noi va ban giao quyen dieu khien cho nhom ky thuat, nhung nguoi dang kiem tra tau tham do tu xa.\n\n\"Phan tich hyperwave khong don thuan la qua trinh tuyen tinh,\" si quan ky thuat giai thich. \"Chung ta can them mot tap du lieu nua de hoan tat phep... hmm, no khong han la dinh vi tam giac, nhung cu hieu theo kieu do cho de hinh dung. Um.\"\n\nNguoi do hang giong. \"Thuyen truong. $PlayerSirOrMadam.\"\n\nBan cho ho quay lai cong viec. Xong hai cai, con mot.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaFCProbe3InvestigationStart": {
+      "en": "This is the third time undertaking this operation so your crews know exactly what to do, and do it quickly.\n\nThe schematics of the third probe float before you in the briefing room.\n\n\"Our tinkerer has been at work,\" your tech officer explains, highlighting the ghostly specs of a highly modified miniature hyperdrive core, \"Here we see much the same setup as previous examples, but they've made a few improvements.\"",
+      "vi_old": "Day da la lan thu ba thuc hien quy trinh nay nen thuy thu doan cua ban thuoc long tung buoc va lam rat nhanh.\n\nBan ve cua tau tham do thu ba lo lung truoc mat ban trong phong hop giao ban.\n\n\"Tay tho do may cua chung ta lai ra tay,\" si quan ky thuat giai thich, danh dau thong so mo ao cua mot loi hyperdrive thu nho duoc cai bien sau. \"O day ta thay cau hinh gan giong may cai truoc, nhung ho da nang cap them mot chut.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFCProbe3InvestigationStart2": {
+      "en": "Tangles of inscrutably annotated component icons are highlighted.\n\n\"You can see here, and here. A collection of parts from a... a variety of sources.\" Tech skims through the holo-model, rapt.\n\n\"Some of this is officially restricted Hegemony miltech. And see here? This might be a piece of Tri-Tachyon black hardware...\"",
+      "vi_old": "Nhung chum bieu tuong linh kien chi chit chu thich kho hieu duoc lam sang len.\n\n\"Nhin o day nay, va o day nua. Mot bo suu tap phu tung tu... du thu nguon.\" Si quan ky thuat luot mat qua mo hinh holo, say me.\n\n\"Mot so mon la cong nghe quan su han che chinh thuc cua Hegemony. Con day? Co khi la mot manh phan cung den cua Tri-Tachyon...\"",
+      "opts_en": [
+        "\"Fascinating. Conclusions?\""
+      ],
+      "opts_vi_old": [
+        "\"Thu vi day. Ket luan la gi?\""
+      ]
+    },
+    "gaFCProbeInvestigaitonWrapUp1": {
+      "en": "\"Um,\" the tech notices a certain time-sensitive implication in your voice. \"This is good. Very good. We got a much more accurate read for the meta-array, which, um.\" Frantic tapping at a TriPad. \n\n\"It looks like... an orbit somewhere in the Isirah system. Whoever is running these things, that's where their receiver is.\"",
+      "vi_old": "\"Um,\" si quan ky thuat nhan ra su sot ruot trong giong ban. \"Tin nay tot. Rat tot. Chung ta co duoc chi so chinh xac hon nhieu cho mang meta, ma no... um.\" Ngon tay go thoan thoat tren TriPad.\n\n\"Co ve la... mot quy dao nao do trong he Isirah. Du ai dang dieu hanh may thu nay, bo thu cua ho nam o do.\"",
+      "opts_en": [
+        "\"What would this receiver look like?\""
+      ],
+      "opts_vi_old": [
+        "\"Bo thu nay trong se nhu the nao?\""
+      ]
+    },
+    "gaFCProbeInvestigaitonWrapUp2": {
+      "en": "Your tech officer thinks for a moment.\n\n\"It wouldn't be as large as a normal comm array. There's very clever miniaturization here - fragile, yes, if stealth is the goal... Whoever built this used scavenged parts. Wild variety of sources. Maybe pirate? But more sophisticated than any pirate work I've seen.\"",
+      "vi_old": "Si quan ky thuat nghi ngoi mot lat.\n\n\"No se khong to nhu tram lien lac thuong. Ky thuat thu nho o day rat tinh xao - mong manh, phai, neu muc tieu la tang hinh... Ai dung ra cai nay da tan dung do gom nhat. Nguon goc hon tap kinh khung. Co khi la hai tac? Nhung tinh vi hon bat ky mon do hai tac nao toi tung thay.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFCProbeInvestigaitonWrapUp3": {
+      "en": "\"The receiver would show up as a neutrino source, just like any starship drive or civilian reactor. The hyperwave effects would be - well, it couldn't be placed somewhere populated, that's for sure. So this hyperwave comm relay would then tightbeam to the final receiver, whoever was listening, presumably. If we found the relay, we would know whoever is at the other end of this thing is nearby.\"\n\nStable orbit, neutrino source, uninhabited. The Isirah system.",
+      "vi_old": "\"Bo thu se lo ra nhu mot nguon neutrino, giong bat ky dong co tau vu tru hay lo phan ung dan dung nao. Tac dong hyperwave cua no - noi chung chac chan khong the dat o noi co dan cu. Nhu vay tram chuyen tiep hyperwave nay se ban tia hep den bo thu cuoi cung, cho bat ky ai dang nghe len. Neu tim duoc tram chuyen tiep, ta se biet ke dung sau thu nay o ngay gan do.\"\n\nQuy dao on dinh, nguon neutrino, khong nguoi o. He Isirah.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaFCScavengerDefeated": {
+      "en": "Your sensors officer reports that an ejected cargo pod floating in a spray of post-battle debris contains something that matches the mission target specifications.",
+      "vi_old": "Si quan cam bien bao cao mot khoang hang bi phong ra dang troi giua dam manh vo sau tran danh, ben trong co vat the khop voi thong so muc tieu nhiem vu."
+    },
+    "gaFCScavengerGreeting": {
+      "en": "The scavenger captain flickers into your comm display.\n\n\"Greetings. Pardon my presumption, but I hope all is well? It's a long way back to the core worlds my friend, and we must look after one another.\"",
+      "vi_old": "Hinh anh thuyen truong doi truc vot chap chon hien len tren man hinh lien lac.\n\n\"Xin chao. Thu loi neu toi mao muoi, hy vong moi chuyen ben do van on? Duong ve Core Worlds con xa lam, ban hien a, chung ta phai biet nuong tua nhau ma song.\"",
+      "opts_en": [
+        "\"Did you happen to find a probe belonging to the Galatia Academy?\"",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Cac nguoi co tinh co tim thay mot tau tham do cua Galatia Academy khong?\"",
+        "Ngat lien lac"
+      ]
+    },
+    "gaFCScavengerGreetingLeaving": {
+      "en": "The scavenger captain is ignoring your comm request.",
+      "vi_old": "Thuyen truong doi truc vot phot lo tin hieu lien lac cua ban."
+    },
+    "gaFCScavengerAsk": {
+      "en": "\"Ah...\" The scavenger looks aside to avoid your gaze. \"One finds all sorts of things out here and I, I couldn't really say if we did or not. I'd uh, have to have my assessor check the logs.\"\n\n$HeOrShe shrugs with one shoulder, \"Might take a while.\"",
+      "vi_old": "\"A...\" Ten truc vot dao mat tranh anh nhin cua ban. \"Ngoai nay nhat du thu linh tinh ca, toi... toi cung khong dam chac co thay hay khong. Chac phai bao tay kiem dinh ben toi ra lai nhat ky.\"\n\nHan nhun mot ben vai. \"Chac mat hoi lau day.\"",
+      "opts_en": [
+        "\"I have all the time in the world.\"",
+        "\"Perhaps a 'donation' could help speed things along.\"",
+        "\"I'm authorized to recover Academy property- by force, if necessary.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi co du thoi gian tren doi nay.\"",
+        "\"Co le mot khoan 'quyen gop' se giup moi thu nhanh hon.\"",
+        "\"Toi duoc uy quyen thu hoi tai san cua Academy - bang vu luc neu can.\""
+      ]
+    },
+    "gaFCScavengerWait": {
+      "en": "\"Very well, captain. We have to do some minor repairs anyway. I'll be sure to forward your concern to my assessor who, I assure you, is doing their utmost to find your, ah, missing property.\"\n\nThe scavenger switches the feed to a generic holding signal.\n\nYou order your navigator to maintain position relative to the scavenger fleet, and to keep an eye out for any funny business.",
+      "vi_old": "\"Duoc thoi, thuyen truong. Dang nao ben toi cung can sua vai cho hong vat. Toi se chuyen moi lo ngai cua ngai den tay kiem dinh, dam bao han dang co het suc de tim, a, mon tai san that lac do cua ngai.\"\n\nTen truc vot chuyen kenh sang tin hieu cho mac dinh.\n\nBan ra lenh hoa tieu giu nguyen vi tri so voi ham doi truc vot, va canh chung bat ky tro ma manh nao.",
+      "opts_en": [
+        "Wait"
+      ],
+      "opts_vi_old": [
+        "Cho doi"
+      ]
+    },
+    "gaFCScavengerWait2": {
+      "en": "It doesn't take long.\n\nYour comms officer interrupts your reverie. \"Captain! Something in the scavenger flagship cargo hold just emitted a short range comms pulse. Seen this before, profile fits a Pather op. Maybe pirates.\"\n\nA breath later, the comms hold signal switches to the distraught face of the scavenger captain.",
+      "vi_old": "Khong mat lau.\n\nSi quan lien lac cat ngang dong suy nghi cua ban. \"Thuyen truong! Mot thu gi do trong khoang hang ky ham doi truc vot vua phat ra xung tin hieu tam ngan. Tung thay kieu nay roi, dau vet khop voi hoat dong cua Pather. Hoac hai tac.\"\n\nMot nhip tho sau, tin hieu cho nhay sang khuon mat hoang loan cua thuyen truong doi truc vot.",
+      "opts_en": [
+        "Wait"
+      ],
+      "opts_vi_old": [
+        "Cho doi"
+      ]
+    },
+    "gaFCScavengerWait3": {
+      "en": "\"You didn't tell us it was trapped!\" $heOrShe shouts in panic, \"You should have said something, you should have- no, we need to get out of here. I'm ejecting the damn thing. Tell them I don't have it!\"\n\nThe comms snap off.\n\nYour tactical officer reports that the scavenger fleet is powering up engines.",
+      "vi_old": "\"Cac nguoi khong bao truoc no co cai bay!\" han het len hoang loan. \"Phai noi mot tieng chu, dang le phai - khong, chung toi phai chuon khoi day ngay. Toi phong cai thu chet tiet do ra day. Bao voi chung la toi khong giu no!\"\n\nLien lac tat phut.\n\nSi quan tac chien bao cao ham doi truc vot dang nap nang luong dong co.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat lien lac"
+      ]
+    },
+    "gaFCScavengerBribe1": {
+      "en": "\"Oh, well now.\" The scavenger smiles, \"Time is money, isn't it? And at faster than light speeds, my account books start doing funny things, ha-ha. I'm sure we could get some more of the crew checking cargo pods if there was some incentive... let's say $gaFC_bribeCost credits.\"",
+      "vi_old": "\"O, vay ha.\" Ten truc vot cuoi. \"Thoi gian la tien bac ma, phai khong? Ma o toc do nhanh hon anh sang, so sach cua toi cu hay nhay mua lung tung, ha-ha. Toi chac la minh co the huy dong them nguoi luc soat may khoang hang neu co chut dong luc... vi du nhu $gaFC_bribeCost credits chang han.\"",
+      "opts_en": [
+        "\"I'll transfer those credits to speed things along.\" (bribe)",
+        "\"Actually, I have all the time in the world.\" (wait)",
+        "\"Don't test me. I will use force to recover Galatia Academy property if necessary.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi se chuyen so credits do de day nhanh tien do.\" (hoi lo)",
+        "\"Thuc ra, toi co du thoi gian tren doi nay.\" (cho doi)",
+        "\"Dung thu thach toi. Toi se dung vu luc thu hoi tai san Galatia Academy neu can.\""
+      ]
+    },
+    "gaFCScavengerBribe2": {
+      "en": "You authorize the credits transfer and can pin-point the moment it arrives because a wide smile breaks over the scavenger captain's face.\n\n\"Glad we could do business, captain. I've ordered my quartermaster to eject the cargo pod in question, so it's all yours,\" the scavenger says magnanimously. \n\n\"Burn bright captain, I'm sure we'll meet again!\" $HeOrShe closes the comms before you can comment on the uncannily speedy 'discovery' of the Galatia Academy probe.",
+      "vi_old": "Ban duyet lenh chuyen credits va co the nhan ra dung tich tac tien ve tai khoan, vi mot nu cuoi toet mieng bong no bung tren mat thuyen truong truc vot.\n\n\"Rat vui duoc lam an voi ngai, thuyen truong. Toi da lenh cho si quan hau can phong khoang hang do ra, no la cua ngai ca day,\" han hao phong tuyen bo.\n\n\"Burn bright nhe thuyen truong, chac chan ta se con gap lai!\" Han ngat lien lac truoc khi ban kip binh luan ve toc do 'phat hien' nhanh den ky la doi voi tau tham do cua Galatia Academy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFCScavengerThreaten1": {
+      "en": "\"I- ah, I see.\" The scavenger taps at a console and appears to think for about a second. \n\n\"Oh, would you look at that, we did find something with Galatia Academy markings. Must have slipped my mind.\"\n\n$HeOrShe looks at you accusingly, \"Would've returned it once it was identified properly. You could have asked nicely. We gotta look out for each other out here, remember? Otherwise we're no better than pirates or the boot-licking Heggies.\"",
+      "vi_old": "\"Toi - a, hieu roi.\" Ten truc vot go phim tren bang dieu khien va ra ve suy nghi trong khoang mot giay.\n\n\"O, nhin xem nay, chung toi dung la co nhat duoc mot thu mang dau hieu Galatia Academy. Chac toi quen khuay mat.\"\n\nHan nhin ban day trach moc. \"Nhan dien dung la toi tra ngay roi. Ngai co the hoi tu te ma. Ra ngoai nay phai biet giup nhau chu, nho khong? Khong thi ta chang khac gi lu hai tac hay dam Heggies liem got.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFCScavengerThreaten2": {
+      "en": "\"I've ordered my quartermaster to eject the cargo pod, so it's all yours,\" the scavenger says testily. \"Burn bright captain... into an asteroid, for all I care.\"\n\nThe comms are abruptly disconnected.",
+      "vi_old": "\"Toi da lenh cho hau can phong khoang hang do ra roi, cua ngai ca day,\" ten truc vot gat gong. \"Burn bright nhe thuyen truong... co lao thang vao tieu hanh tinh toi cung mac ke.\"\n\nTin hieu lien lac bi ngat dot ngot.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFCStolenProbePodStart": {
+      "en": "A salvage team quickly secures the target in your hold for your technology team to investigate.",
+      "vi_old": "Doi truc vot nhanh chong thu hoi muc tieu ve khoang hang de nhom ky thuat kiem tra."
+    },
+    "gaFCStolenProbePodStartOption1": {
+      "en": "Tech works quickly, and reports that they've established a connection with the probe instrument chassis.",
+      "vi_old": "Nhom ky thuat thao tac nhanh gon va bao cao da ket noi duoc voi khung thiet bi cua tau tham do.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFCStolenProbePodStartOption2": {
+      "en": "\"Hyperwave analysis is not a merely linear process,\" your tech officer explains. \"We will need one more data set to complete the... hmm, well it isn't triangulation, but you can think of it like that if it helps. Um.\"\n\nThey clear their throat. \"Captain. $PlayerSirOrMadam.\" \n\nYou dismiss them to return to their work. Two probes down, one to go.",
+      "vi_old": "\"Phan tich hyperwave khong don thuan la qua trinh tuyen tinh,\" si quan ky thuat giai thich. \"Chung ta can them mot tap du lieu nua de hoan tat phep... hmm, no khong han la dinh vi tam giac, nhung cu hieu theo kieu do cho de hinh dung. Um.\"\n\nNguoi do hang giong. \"Thuyen truong. $PlayerSirOrMadam.\"\n\nBan cho ho quay lai cong viec. Xong hai tau tham do, con mot.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaFCStolenProbePodStartOption3": {
+      "en": "The schematics of the third probe float before you in the briefing room.\n\n\"Our tinkerer has been at work,\" your tech officer explains, highlighting the ghostly specs of a highly modified miniature hyperdrive core, \"Here we see much the same setup as previous examples, but they've made a few improvements,\" tangles of inscrutably annotated component icons are highlighted, \"Here, and here. A bizarre collection of parts from a variety of sources. Some are even officially restricted miltech.\"",
+      "vi_old": "Ban ve cua tau tham do thu ba lo lung truoc mat ban trong phong hop giao ban.\n\n\"Tay tho do may cua chung ta lai ra tay,\" si quan ky thuat giai thich, danh dau thong so mo ao cua mot loi hyperdrive thu nho duoc cai bien sau. \"O day ta thay cau hinh gan giong may cai truoc, nhung ho da nang cap them mot chut,\" nhung chum bieu tuong linh kien chi chit chu thich kho hieu sang len, \"O day, va o day nua. Mot bo suu tap phu tung ky quai tu du thu nguon. Mot so mon con la cong nghe quan su han che chinh thuc.\"",
+      "opts_en": [
+        "\"Conclusions?\""
+      ],
+      "opts_vi_old": [
+        "\"Ket luan la gi?\""
+      ]
+    },
+    "gaFCPatherAmbushGreeting": {
+      "en": "The comms crackle to life, and the Pather captain stands defiant before you.\n\n\"The desecrators return! You are a slave to Moloch, an addict to the knowledge denied you. You return here to tend your evil workings. And you dare,\" the Pather shouts in a frenzy now, \"You dare to knock at the door of the Creator! Who are you, Galatian?\"\n\n$HeOrShe does not wait for a reply, \"In the light of the dying fires of your starships- only there will we seek peace.\"",
+      "vi_old": "Kenh lien lac re len, va ten thuyen truong Pather hien ra day thach thuc.\n\n\"Lu ban tho da quay lai! Nguoi la no le cua Moloch, ke nghien thu tri thuc cam ky. Nguoi tro lai day de vun bon cho cong trinh ta ac cua minh. Va nguoi dam,\" ten Pather gao len dien cuong, \"Nguoi dam go cua Dang Tao Hoa sao? Nguoi la ai, ke den tu Galatia kia?\"\n\nHan chang them cho cau tra loi. \"Trong anh lua tan lui cua chien ham nguoi - chi o do chung ta moi tim thay binh yen.\"",
+      "opts_en": [
+        "\"Let's talk about this.\"",
+        "\"You're right, I do serve Moloch...\" (bluff)",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Hay noi chuyen ve viec nay da.\"",
+        "\"Nguoi noi dung, ta dung la phung su Moloch...\" (doa suong)",
+        "Ngat lien lac"
+      ]
+    },
+    "gaFCPatherAmbushTalk": {
+      "en": "\"The time for talk ended with Ludd's life! Show now your hollow faith, Molochian! \n\nThe comms shut off in a flurry of electronic warfare alerts.",
+      "vi_old": "\"Thoi gian de noi chuyen da cham dut cung sinh mang cua Ludd! Hay phoi bay duc tin rong tuech cua nguoi di, ke cua Moloch!\"\n\nKenh lien lac tat phut giua mot loat canh bao tac chien dien tu.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat lien lac"
+      ]
+    }
+  }
+}

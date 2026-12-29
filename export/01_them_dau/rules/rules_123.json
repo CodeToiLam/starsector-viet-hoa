@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_123",
+    "count": 36
+  },
+  "items": {
+    "locrlfOfferAcceptFirstContact": {
+      "en": "$HeOrShe gives you the nav coordinates of $locrlf_systemName and hull ID for the heretics' transport, the 'CGR Light of Exultation'.",
+      "vi_old": "Nguoi do trao cho ban toa do dan duong den $locrlf_systemName va ma dinh danh than tau cua chiec tau cho dam di giao, 'CGR Light of Exultation'."
+    },
+    "locrlfReturnContact": {
+      "opts_en": [
+        "\"I found the missing heretics.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi da tim thay nhung ke di giao mat tich.\""
+      ]
+    },
+    "locrlfReturnContactLie": {
+      "opts_en": [
+        "\"I found the missing heretics. They're all dead.\" (lie)"
+      ],
+      "opts_vi_old": [
+        "\"Toi da tim thay nhung ke di giao mat tich. Ho chet ca roi.\" (noi doi)"
+      ]
+    },
+    "locrlfReturnStartLie": {
+      "en": "$HeOrShe nods along as you explain how you found the heretics dead in their 'promised land', led astray and to their doom, if not damnation. $PersonName doesn't look particularly upset.\n\n\"Such is the fate of those who would spit on the Church of Galactic Redemption,\" $heOrShe says, then goes quiet. Perhaps pondering the fate of heretics who managed to avoid the Knight Inquisitors.",
+      "vi_old": "Nguoi do gat gu khi nghe ban ke lai chuyen tim thay dam di giao da chet tai 'mien dat hua' cua chung, bi dan du den cho diet vong, neu chua noi la sa vao dia nguc. $PersonName khong to ra buon phien lam.\n\n\"Do la so phan cua nhung ke dam phi nho vao Church of Galactic Redemption,\" nguoi do noi, roi im lang. Co le dang ngam nghi ve so phan cua nhung ke di giao dam ne tranh cac Hiep si Tham tra.",
+      "opts_en": [
+        "\"That's all there is to it.\""
+      ],
+      "opts_vi_old": [
+        "\"Tat ca chi co vay thoi.\""
+      ]
+    },
+    "locrlfReturnStart": {
+      "en": "$PersonName nods along as you explain how you found the heretics, not looking particularly interested.",
+      "vi_old": "$PersonName gat gu khi nghe ban ke chuyen tim thay dam di giao, trong khong may hung thu."
+    },
+    "locrlfReturnStart2A": {
+      "en": "\"Thank you, $playerSirOrMadam,\" $heOrShe says. \"I shall bring the archcurate your report posthaste. Please accept your reward, as promised.\"",
+      "vi_old": "\"Cam on, $playerSirOrMadam,\" nguoi do noi. \"Toi se lap tuc chuyen bao cao cua ban len vi tong giao si. Xin hay nhan lay phan thuong nhu da hua.\""
+    },
+    "locrlfReturnStart2B": {
+      "en": "\"Thank you, $playerSirOrMadam,\" $heOrShe says. \"I shall bring the archcurate your report posthaste. Please accept your generous reward.\"\n\n\"I shall tell the archcurate that your fee was higher than expected,\" $personName mumbles to $himOrHerself.",
+      "vi_old": "\"Cam on, $playerSirOrMadam,\" nguoi do noi. \"Toi se lap tuc chuyen bao cao cua ban len vi tong giao si. Xin hay nhan lay phan thuong hau hinh nay.\"\n\n\"Toi se bao voi vi tong giao si rang muc thu lao cua ban cao hon du kien,\" $personName tu lam bam mot minh ($himOrHerself)."
+    },
+    "locrlfReturnHubOptsA": {
+      "en": "Now, of course, there's the matter of the heretics.",
+      "vi_old": "Gio thi, tat nhien, van con chuyen cua dam di giao.",
+      "opts_en": [
+        "\"Also, the heretics are on board my $shipOrFleet. I intend to return them to the Church.\""
+      ],
+      "opts_vi_old": [
+        "\"Ngoai ra, dam di giao dang o tren $shipOrFleet cua toi. Toi dinh trao tra ho lai cho Church.\""
+      ]
+    },
+    "locrlfReturnHubOptsB": {
+      "en": "Now, of course, there's the matter of the heretics.",
+      "vi_old": "Gio thi, tat nhien, van con chuyen cua dam di giao.",
+      "opts_en": [
+        "\"Also, the heretics are on board my $shipOrFleet. I intend to take them to a world of the Luddic Path.\""
+      ],
+      "opts_vi_old": [
+        "\"Ngoai ra, dam di giao dang o tren $shipOrFleet cua toi. Toi dinh dua ho den mot hanh tinh cua Luddic Path.\""
+      ]
+    },
+    "locrlfReturnHubOptsC": {
+      "en": "Now, of course, there's the matter of the former heretics.",
+      "vi_old": "Gio thi, tat nhien, van con chuyen cua nhung cuu di giao.",
+      "opts_en": [
+        "\"The repentant heretics are on board my $shipOrFleet. I intend to return them to the Church.\""
+      ],
+      "opts_vi_old": [
+        "\"Nhung ke di giao da hoi cai dang o tren $shipOrFleet cua toi. Toi dinh trao tra ho lai cho Church.\""
+      ]
+    },
+    "locrlfReturnHubOptsD": {
+      "opts_en": [
+        "Cut the commlink"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "locrlfToldReturningHereticsChurch": {
+      "en": "$personName's eyes go wide.\n\n\"What!? You brought them here?\" $HeOrShe covers $hisOrHer face with $hisOrHer hands and makes a noise too pained to be a sigh.\n\n\"By Ludd's hammer, that wasn't the job! I... I didn't know anything about this. I'll specifically say I told you to report back with just confirmation of their position and status.\"",
+      "vi_old": "Mat cua $personName mo to kinh ngac.\n\n\"Cai gi co!? Ban dua ho den day u?\" Nguoi do om mat vao hai ban tay va phat ra mot am thanh qua dau kho de goi la tieng tho dai.\n\n\"Lay cay bua cua Ludd, do dau phai nhiem vu! Toi... toi khong biet gi ve chuyen nay dau. Toi se ghi ro trong bao cao la toi chi bao ban quay ve xac nhan vi tri va tinh trang cua ho thoi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "locrlfToldReturningHereticsChurch2": {
+      "en": "\"As for you- take those heretics somewhere else! Or at least wait until I've made my report to offload them. I want nothing to do with them, this isn't my fault!\"\n\nThe signal cuts, leaving you with an ancient comms software fallback-pattern.",
+      "vi_old": "\"Con ban thi - dua dam di giao do di cho khac ngay! Hoac it nhat cho den khi toi nop bao cao xong roi moi tha ho xuong. Toi khong muon dinh liu gi den ho het, day khong phai loi cua toi!\"\n\nTin hieu bi ngat dot ngot, chi con lai hoa tiet du phong co lo si cua phan mem lien lac.",
+      "opts_en": [
+        "Cut the commlink"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "locrlfToldReturningHereticsPath": {
+      "en": "$personName's eyes go wide.\n\n\"What? The... Path? And you brought them here!? What by Ludd's hammer possessed you to do such a thing?\"",
+      "vi_old": "Mat cua $personName mo to kinh ngac.\n\n\"Cai gi? Phe... Path u? Va ban dua ho den day sao!? Lay cay bua cua Ludd, cai gi da nhap vao ban ma dam lam chuyen do ha?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "locrlfToldReturningHereticsPath2": {
+      "en": "$HeOrShe waves $hisOrHer hands as if this might make the situation go away. \"No. No, you didn't tell me this. I know nothing; I'll report to the archcurate that you found the heretics, and what happens from there is your - their - business. Good-day!\"\n\nThe signal cuts, leaving you with an ancient comms software fallback-pattern.",
+      "vi_old": "Nguoi do xua tay lien hoi nhu the lam vay thi moi chuyen se tu bien mat. \"Khong. Khong, ban chua he noi chuyen nay voi toi. Toi khong biet gi het; toi se bao cao len vi tong giao si rang ban da tim thay dam di giao, con chuyen tiep theo la viec cua ban - cua ho. Chao tam biet!\"\n\nTin hieu bi ngat dot ngot, chi con lai hoa tiet du phong co lo si cua phan mem lien lac.",
+      "opts_en": [
+        "Cut the commlink"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "locrlfToldReturningHereticsImportant": {
+      "en": "$personName sighs, deeply, as if you've brought $hisOrHer rather more trouble than the signed up for. Because you have.\n\n\"I cannot imagine what, by Ludd's hammer, compelled you to bring the heretics here. So here's what we're going to do.\"\n\n\"I,\" $heOrShe pauses, giving you a stern look, \"I know nothing about them. You delivered your news to me, now I shall tell the archcurate that's all you told me. You will dispose of those faithless ingrates however you see fit, and I'll have had nothing to do with it, good-day.\"\n\nThe comms cut out.",
+      "vi_old": "$personName tho dai mot hoi sau, nhu the ban vua mang den rac roi lon hon nhieu so voi nhung gi nguoi do lieu truoc. Ma dung la vay that.\n\n\"Toi khong the hieu noi, lay cay bua cua Ludd, cai gi da xui khien ban dua dam di giao den day. Nen day la cach chung ta se xu ly.\"\n\n\"Toi,\" nguoi do ngung lai, nhin ban bang anh mat nghiem nghi, \"toi khong biet gi ve ho het. Ban da chuyen tin tuc cho toi, gio toi se bao voi vi tong giao si rang ban chi noi toi do thoi. Ban muon xu tri dam vo on mat duc tin do ra sao thi tuy ban, toi hoan toan khong dinh liu gi den chuyen nay. Chao tam biet.\"\n\nLien lac bi cat dut.",
+      "opts_en": [
+        "Cut the commlink"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "lptBlurbBar1": {
+      "en": "A $lpt_manOrWoman in finely made Luddic pilgrimage robes seems to be speaking to various ship captains.",
+      "vi_old": "Mot $lpt_manOrWoman khoac ao choang hanh huong Luddic cat may tinh xao dang bat chuyen voi vai vi thuyen truong."
+    },
+    "lptOfferOptionBar1": {
+      "opts_en": [
+        "Approach the pilgrim wearing fine Luddic robes"
+      ],
+      "opts_vi_old": [
+        "Tiep can nguoi hanh huong mac ao choang Luddic sang trong"
+      ]
+    },
+    "lptBlurbBar2": {
+      "en": "A $manOrWoman in the ragged robes of a Luddic pilgrim seems to be approaching ship captains only to be turned away.",
+      "vi_old": "Mot $manOrWoman trong bo ao choang rach ruoi cua nguoi hanh huong Luddic dang tiep can cac thuyen truong nhung cu bi xua duoi."
+    },
+    "lptOfferOptionBar2": {
+      "opts_en": [
+        "Approach the Luddic pilgrim wearing ragged robes"
+      ],
+      "opts_vi_old": [
+        "Tiep can nguoi hanh huong Luddic mac ao choang rach ruoi"
+      ]
+    },
+    "lptOfferTextBarRich": {
+      "en": "You approach the pilgrim, who smiles and puts $lpt_hisOrHer hands together. From $lpt_hisOrHer confident disposition and quality clothing it is clear that $lpt_heOrShe comes from wealth somewhat at odds with Ludd's ascetic reputation.\n\n\"Blessed day. Captain, I presume?\" $lpt_heOrShe says. \"I wish to arrange transport for myself and my party to the $lpt_visitTargetName - on $lpt_entityName, of course - in the $lpt_systemName. Naturally I shall provide payment. Would $lpt_reward credits be worth a journey of $lpt_dist light-years?\"",
+      "vi_old": "Ban tien lai gan nguoi hanh huong. Nguoi do mim cuoi, chap hai tay cua $lpt_hisOrHer lai. Tu phong thai tu tin va trang phuc dat tien cua $lpt_hisOrHer, ro rang $lpt_heOrShe xuat than tu gia the giau co, khac han voi ve kham kho von co cua giao phai Ludd.\n\n\"Chuc mot ngay phuoc lanh. Thuyen truong, phai khong?\" $lpt_heOrShe noi. \"Toi muon thue tau dua minh va doan tuy tung toi $lpt_visitTargetName - tat nhien la tren $lpt_entityName - thuoc he $lpt_systemName. Di nhien toi se tra cong day du. Lieu $lpt_reward credits co xung dang cho chuyen di dai $lpt_dist nam anh sang khong?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "lptOfferTextBarPoor": {
+      "en": "You approach the pilgrim. Finally seeing someone who looks like they want to talk, $lpt_heOrShe produces a crooked smile and puts $lpt_hisOrHer calloused hands together.\n\n\"May Ludd bless you, $playerSirOrMadam,\" $lpt_heOrShe says, bowing. \"I beg of you for passage for myself and a small party to the shrine of $lpt_entityName. We are but poor pilgrims and cannot pay, so we beg this as charity from you.\"  \n\n\"Perhaps you are already traveling to the $lpt_systemName? The $lpt_visitTargetName would be but a short detour.\" $lpt_HeOrShe looks up at you hopefully. \"We will cause no trouble, and will pray for Providence to bless you with prosperity and health.\"",
+      "vi_old": "Ban tien lai gan nguoi hanh huong. Cuoi cung cung thay co nguoi chiu lang nghe, $lpt_heOrShe no mot nu cuoi guong gao roi chap doi tay chai san cua $lpt_hisOrHer lai.\n\n\"Cau Ludd ban phuoc cho $playerSirOrMadam,\" $lpt_heOrShe noi, cui dau that thap. \"Toi cau xin mot chuyen qua giang cho minh va mot nhom nho toi den tho tren $lpt_entityName. Chung toi chi la nhung nguoi hanh huong ngheo kho, khong co tien tra, nen chi biet xin ngai thuong tinh giup do.\"\n\n\"Co le ngai cung dang tien ve he $lpt_systemName? Re ngang qua $lpt_visitTargetName chi mat mot doan ngan thoi.\" $lpt_HeOrShe nguoc nhin ban day hy vong. \"Chung toi se khong gay rac roi dau, va se cau nguyen de Providence ban cho ngai su thinh vuong va binh an.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "lptPostAccept": {
+      "en": "You have your purser make arrangements, with instructions to keep the pilgrims from interfering in $shipOrFleet operations.",
+      "vi_old": "Ban giao cho vien phu trach hau can thu xep cho o, kem chi thi giu dam nguoi hanh huong khong duoc can tro hoat dong cua $shipOrFleet."
+    },
+    "LPTcheckCompletionBeholder2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckCompletion": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckCompletionContGeneric": {
+      "en": "Your purser reports that the pilgrims you picked up on $lpt_sourceName to transport to the local Luddic shrine have been offloaded to a civilian shuttle. ",
+      "vi_old": "Vien hau can bao cao rang nhom nguoi hanh huong ban don tai $lpt_sourceName de cho toi den tho Luddic o day da duoc chuyen sang mot tau con thoi dan su.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckCompletionContRich": {
+      "en": "Your purser reports that the pilgrims you picked up from $lpt_sourceName have been offloaded to a private shuttle and are on their way to the $lpt_visitTargetName. Their payment has forwarded to your accounts.",
+      "vi_old": "Vien hau can bao cao rang nhom nguoi hanh huong ban don tu $lpt_sourceName da duoc dua len tau con thoi rieng de tien ve $lpt_visitTargetName. Tien cong da duoc chuyen vao tai khoan cua ban.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckCompletionContRichOneOff": {
+      "en": "The leader of the pilgrims you have transported from $lpt_sourceName insists on having the 'excellent captain' see $lpt_hisOrHer group off.\n\n\"You should visit the $lpt_visitTargetNameShort, captain,\" $lpt_heOrShe insists. \"I was once an unbeliever; the experience is quite transformational.\"\n\n\"Of course, I understand that this is a journey you must choose to undertake for yourself.\" $lpt_HeOrShe flashes a perfect smile and makes a pious gesture, then offloads to a private shuttle $lpt_heOrShe has hired to transport $lpt_himOrHer and $lpt_hisOrHer party to the shrine.",
+      "vi_old": "Nguoi dung dau nhom hanh huong ban cho tu $lpt_sourceName nhat quyet doi 'vi thuyen truong tuyet voi' ra tien doan cua $lpt_hisOrHer.\n\n\"Thuyen truong nen ghe tham $lpt_visitTargetNameShort di,\" $lpt_heOrShe khuyen nhu. \"Toi tung la ke vo dao; trai nghiem do thuc su lam thay doi con nguoi.\"\n\n\"Tat nhien, toi hieu day la hanh trinh ma moi nguoi phai tu minh chon lua.\" $lpt_HeOrShe no mot nu cuoi hoan hao va lam mot cu chi thanh kinh, roi buoc len chiec tau con thoi rieng ma $lpt_heOrShe da thue de cho $lpt_himOrHer va doan cua $lpt_hisOrHer ve den tho.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckCompletionContPoor": {
+      "en": "You receive report that the pilgrims you transported here from $lpt_sourceName have been offloaded to a civilian shuttle dedicated to charitable service for Faithful of humble means.\n\nWhether you like it or not, they promised to pray for you for your act of charity.",
+      "vi_old": "Ban nhan bao cao rang nhom nguoi hanh huong ban cho toi day tu $lpt_sourceName da duoc chuyen sang mot tau con thoi dan su chuyen phuc vu tu thien cho nhung tin do Faithful ngheo kho.\n\nDu ban muon hay khong, ho cung da hua se cau nguyen cho ban vi nghia cu hao hiep do.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckNonMarketContGeneric": {
+      "en": "Your purser reports that the pilgrims you picked up on $lpt_sourceName to transport to the local $lpt_visitTargetNameShort have been offloaded to a civilian shuttle. ",
+      "vi_old": "Vien hau can bao cao rang nhom nguoi hanh huong ban don tai $lpt_sourceName de cho toi $lpt_visitTargetNameShort o day da duoc chuyen sang mot tau con thoi dan su.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckNonMarketContRich": {
+      "en": "Your purser reports that the pilgrims you picked up from $lpt_sourceName have been offloaded to a private shuttle and are on their way to the $lpt_visitTargetName. Their payment has forwarded to your accounts.",
+      "vi_old": "Vien hau can bao cao rang nhom nguoi hanh huong ban don tu $lpt_sourceName da duoc dua len tau con thoi rieng de tien ve $lpt_visitTargetName. Tien cong da duoc chuyen vao tai khoan cua ban.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckNonMarketContRichOneOff": {
+      "en": "The leader of the pilgrims you have transported from $lpt_sourceName insists on having the 'excellent captain' see $lpt_hisOrHer group off. \"You should see the shrine, captain,\" $lpt_heOrShe insists. \"I was once an unbeliever; the experience is quite transformational.\"\n\n$lpt_HeOrShe flashes a perfect smile, \"Of course, I understand that this is a journey one must choose for oneself.\" $lpt_HeOrShe makes a pious gesture, then offloads to a private shuttle $lpt_heOrShe has hired to transport $lpt_himOrHer and $lpt_hisOrHer party to the shrine.",
+      "vi_old": "Nguoi dung dau nhom hanh huong ban cho tu $lpt_sourceName nhat quyet doi 'vi thuyen truong tuyet voi' ra tien doan cua $lpt_hisOrHer. \"Thuyen truong nen ghe den tho di,\" $lpt_heOrShe khuyen nhu. \"Toi tung la ke vo dao; trai nghiem do thuc su lam thay doi con nguoi.\"\n\n$lpt_HeOrShe no mot nu cuoi hoan hao: \"Tat nhien, toi hieu day la hanh trinh ma moi nguoi phai tu minh chon lua.\" $lpt_HeOrShe lam mot cu chi thanh kinh, roi buoc len chiec tau con thoi rieng ma $lpt_heOrShe da thue de cho $lpt_himOrHer va doan cua $lpt_hisOrHer ve den tho.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTcheckNonMarketContPoor": {
+      "en": "You receive report that the pilgrims you transported here from $lpt_sourceName have been offloaded to a civilian shuttle dedicated to charitable service for Faithful of humble means.\n\nWhether you like it or not, they promised to pray for you for your act of charity.",
+      "vi_old": "Ban nhan bao cao rang nhom nguoi hanh huong ban cho toi day tu $lpt_sourceName da duoc chuyen sang mot tau con thoi dan su chuyen phuc vu tu thien cho nhung tin do Faithful ngheo kho.\n\nDu ban muon hay khong, ho cung da hua se cau nguyen cho ban vi nghia cu hao hiep do.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LPTendingOut": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "AVIPTblurbBar": {
+      "en": "A very well-dressed $manOrWoman is regaling the subdued bartender with complaints about a missed transport of some kind.",
+      "vi_old": "Mot $manOrWoman an mac cuc ky sang trong dang thao thao bat tuyet ca than voi nguoi pha che ve mot chuyen tau bi lo hen nao do."
+    },
+    "AVIPToptionBar": {
+      "opts_en": [
+        "Try to calm the well-dressed $manOrWoman bothering the bartender"
+      ],
+      "opts_vi_old": [
+        "Co tran an vi khach $manOrWoman an mac sang trong dang lam phien nguoi pha che"
+      ]
+    }
+  }
+}

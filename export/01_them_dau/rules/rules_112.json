@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_112",
+    "count": 30
+  },
+  "items": {
+    "psbBlurb": {
+      "en": "\"The local pirates have been getting out of hand and it's cutting into profits. We're willing to offer special incentives if you could hunt some down.\"\nOR\n\"There's been an increase in local pirate activity and I'm unsatisfied with the official response. I've decided to offer a special bounty to trusted individuals who can assist with this problem.\"\nOR\n\"The pirates have established a base nearby and their raids are simply bad for business. I could extend special bounty terms if you help us contain them.\"",
+      "vi_old": "\"Bon Pirates quanh day dang ngay cang long hanh, an mon loi nhuan cua chung toi. Chung toi san sang chi them thu lao dac biet neu anh co the truy lung vai ham doi cua chung.\"\nOR\n\"Hoat dong cua bon Pirates tai khu vuc nay dang tang vot va toi chang hai long gi voi cach xu ly cua chinh quyen. Toi quyet dinh treo mot khoan tien thuong dac biet cho nhung ai dang tin cay co the giai quyet van de nay.\"\nOR\n\"Bon Pirates da dung can cu ngay gan day va nhung vu dot kich cua chung dang pha hong cong viec lam an. Toi co the mo ra mot hop dong truy na dac biet neu anh giup chung toi kim chan chung.\""
+    },
+    "psbOfferOption": {
+      "opts_en": [
+        "Ask about the special pirate fleet bounty"
+      ],
+      "opts_vi_old": [
+        "Hoi ve hop dong truy na ham doi Pirates dac biet"
+      ]
+    },
+    "psbBlurbBar": {
+      "en": "A $psb_manOrWoman is motioning to a news feed, haranguing an officer in the local navy patrol uniform about the increased pirate raids.",
+      "vi_old": "Mot $psb_manOrWoman dang chi tay len man hinh ban tin, lon tieng chat van mot si quan mac quan phuc tuan tra dia phuong ve nan dot kich cua Pirates ngay cang gia tang."
+    },
+    "psbOfferOptionBar": {
+      "opts_en": [
+        "Talk to the $psb_manOrWoman haranguing the official about the increased pirate raids"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $psb_manOrWoman dang trach moc vien si quan ve nan dot kich cua Pirates"
+      ]
+    },
+    "psbOfferTextContact": {
+      "en": "\"The terms are this,\" $heOrShe says, \"A bounty shall be paid for destruction of pirate fleets in or near $psb_systemName, $psb_dist light-years away. The base rate is $psb_baseBounty credits per frigate destroyed or disabled, on an increasing scale for larger hulls - please review addendum A in the terms I've forwarded. The period of the bounty shall last for $psb_days days.\"\n \n$HeOrShe pauses, some dark emotion crossing $hisOrHer face before $heOrShe re-asserts the usual professional bearing, \"I would be pleased to see you stamp them out, captain.\"",
+      "vi_old": "\"Dieu khoan la the nay,\" $heOrShe noi. \"Tien thuong se duoc chi tra cho viec tieu diet cac ham doi Pirates trong hoac gan he $psb_systemName, cach day $psb_dist nam anh sang. Muc khoi diem la $psb_baseBounty Credits cho moi chiec Frigate bi tieu diet hoac vo hieu hoa, va tang dan theo kich co than tau - vui long xem phu luc A trong ban dieu khoan toi vua gui. Thoi han truy na keo dai $psb_days ngay.\"\n\n$HeOrShe ngung lai mot nhip, net toi tam thoang qua tren guong mat truoc khi lay lai ve lanh lung chuyen nghiep thuong ngay. \"Toi se rat hai long neu thay anh quet sach chung, thuyen truong.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "psbOfferTextBar": {
+      "en": "You catch the attention of the $psb_manOrWoman so angered by pirate activity- a notable figure in intra-system commerce, a simple $personRank, $heOrShe explains, who is \"-disappointed by the lack of decisive action. It makes one think these patrols are more interested in tariff-enforcement than fighting pirates!\" \n\nYou nod and put on an appearance of shared concern as the rant winds down, the $manOrWoman's attention fully focused on you now.\n\nThe patrol officer gives you a thankful look and, taking their drink, scurries toward a quiet end of the bar.",
+      "vi_old": "Ban thu hut su chu y cua $psb_manOrWoman dang gian du vi nan cuop bien - mot nhan vat co tieng trong gioi thuong mai noi he, tu nhan chi la mot $personRank binh thuong. Nguoi nay buc xuc: \"-that vong vi thieu han dong quyet doan. Lam nguoi ta cu nghi may doi tuan tra do ham thu thue quan hon la di san Pirates!\"\n\nBan gat dau ra ve dong cam khi tran than tho dan lang xuong, luc nay toan bo su chu y cua $manOrWoman kia da don het ve phia ban.\n\nVien si quan tuan tra liec nhin ban day biet on, voi cam ly ruou roi chuon nhanh ve goc vang ben kia quan bar.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "psbOfferTextBar2": {
+      "en": "\"You're a starship captain, yes? I'll tell you what we've been thinking,\" $personName says, sitting you down.\n\n\"Along with a few concerned associates, I've put together a fund for a bounty on all pirate fleets in or near the $psb_systemName, $psb_dist light-years away. It'd start at $psb_baseBounty credits per frigate with more payout for larger hulls. Running this bounty for $psb_days days should send a strong message to these pirates, and,\" $heOrShe tries to see where the patrol officer went, speaking louder, \"-Teach those tariff-grabbers how to deal with pirates!\"\n\n\"What do you say, captain?\"",
+      "vi_old": "\"Anh la thuyen truong tau vu tru, phai khong? De toi noi cho anh nghe chung toi dang tinh chuyen gi,\" $personName noi roi keo ban ngoi xuong.\n\n\"Cung voi vai cong su chung noi lo, toi da gop mot quy tien thuong cho moi ham doi Pirates hoat dong trong hoac gan he $psb_systemName, cach day $psb_dist nam anh sang. Muc khoi diem la $psb_baseBounty Credits cho moi chiec Frigate, tau cang lon thuong cang cao. Giu lenh truy na nay trong $psb_days ngay se gui di mot thong diep ro rang toi lu cuop do, va,\" $heOrShe ngo nghieng tim xem vien si quan tuan tra vua di dau roi noi to hon, \"-day cho dam chi biet thu thue kia cach doi pho voi Pirates!\"\n\n\"Anh thay sao, thuyen truong?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "sShipBlurb": {
+      "en": "\"I have a surplus $sShip_hullSize available. Military-grade hull, good quality. Interested?\"",
+      "vi_old": "\"Toi dang du mot chiec $sShip_hullSize. Than tau chuan quan su, chat luong tot. Co hung thu khong?\""
+    },
+    "sShipOfferOption": {
+      "opts_en": [
+        "Ask about the $sShip_hullSize"
+      ],
+      "opts_vi_old": [
+        "Hoi ve chiec $sShip_hullSize"
+      ]
+    },
+    "sShipBlurbBar": {
+      "en": "A military officer wearing the insignia of $sShip_rankAOrAn $sShip_rank sits alone at a private table, frowning at a datapad displaying hull specs, drink untouched.",
+      "vi_old": "Mot si quan quan doi mang quan hieu $sShip_rankAOrAn $sShip_rank ngoi mot minh tai ban rieng, chau may nhin chiec datapad hien thong so than tau, ly ruou truoc mat van chua dung toi."
+    },
+    "sShipOfferOptionBar": {
+      "opts_en": [
+        "Talk to the $sShip_rank at the private table"
+      ],
+      "opts_vi_old": [
+        "Tro chuyen voi $sShip_rank o ban rieng"
+      ]
+    },
+    "sShipOfferTextBar": {
+      "en": "\"Please, sit. Captain I presume?\" $HeOrShe nods confidently at your assent, \"Perfect. Order something. Let's talk.\"\n\n$HeOrShe slides the datapad toward you, \"We have a surplus $sShip_hullClass $sShip_hullSize in dock. Perfectly good ship, honorable service record. It'd be a damned shame to simply scrap it.\" \n\n$HeOrShe meets your eyes with a steady gaze, officer to officer. \"I could make it yours for $sShip_price credits.\"",
+      "vi_old": "\"Moi ngoi. Thuyen truong, phai khong?\" $HeOrShe gat dau tu tin khi ban xac nhan. \"Tuyet. Goi gi di. Ta noi chuyen.\"\n\n$HeOrShe day chiec datapad ve phia ban. \"Chung toi dang co mot chiec $sShip_hullClass $sShip_hullSize du thua nam tai ben. Tau con rat tot, lich su phuc vu ve vang. Dem di ra phe lieu thi phi pham qua.\"\n\n$HeOrShe nhin thang vao mat ban, giua nhung si quan voi nhau. \"Toi co the nhuong no cho anh voi gia $sShip_price Credits.\"",
+      "opts_en": [
+        "Examine the ship's specifications on the datapad",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Xem ky thong so con tau tren datapad",
+        "Tu choi"
+      ]
+    },
+    "sShipOfferTextContact": {
+      "en": "\"It's a $sShip_hullClass $sShip_hullSize in good condition. I could find another buyer, but I wanted to make the offer to you first- $sShip_price credits for the ship.\"",
+      "vi_old": "\"Do la mot chiec $sShip_hullClass $sShip_hullSize con rat tot. Toi co the tim nguoi mua khac, nhung toi muon chao cho anh truoc - gia $sShip_price Credits cho con tau.\"",
+      "opts_en": [
+        "Ask for detailed info on the ship",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Yeu cau xem thong tin chi tiet ve con tau",
+        "Tu choi"
+      ]
+    },
+    "sShipBarLookAtFreighter": {
+      "en": "You pull the datapad closer and scroll through the specs.",
+      "vi_old": "Ban keo chiec datapad lai gan va luot doc tung dong thong so ky thuat.",
+      "opts_en": [
+        "Buy the $sShip_hullSize for $sShip_price credits",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua chiec $sShip_hullSize voi gia $sShip_price Credits",
+        "Tu choi"
+      ]
+    },
+    "sShipLookAtFreighter": {
+      "en": "$personName taps a few keys to summon the ship specifications for your examination.",
+      "vi_old": "$personName go nhanh vai phim de goi bang thong so con tau len cho ban kiem tra.",
+      "opts_en": [
+        "Buy the $sShip_hullSize for $sShip_price credits",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua chiec $sShip_hullSize voi gia $sShip_price Credits",
+        "Tu choi"
+      ]
+    },
+    "ssatBlurb": {
+      "en": "\"Fleet intel has requested discreet deployment of an observation package to $ssat_marketName orbit. You could fulfill the mission parameters.\"\nOR\n\"Strategic observation assets are imperative; we need a small observation package deployed directly to $ssat_marketName orbit.\"",
+      "vi_old": "\"Tinh bao ham doi yeu cau trien khai bi mat mot bo thiet bi quan sat len quy dao cua $ssat_marketName. Anh co the dap ung duoc nhiem vu nay.\"\nOR\n\"Tai san trinh sat chien luoc la toi quan trong; chung toi can trien khai mot goi thiet bi quan sat co nho thang len quy dao $ssat_marketName.\""
+    },
+    "ssatOfferOption": {
+      "opts_en": [
+        "Ask about deploying the observation package"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec trien khai thiet bi quan sat"
+      ]
+    },
+    "ssatBlurbUW": {
+      "en": "\"I would like a small satellite deployed to orbit around $ssat_marketName. Just to keep an eye on things.\"\nOR\n\"I am in need of watchful eyes on $ssat_marketName - deploying a small spy satellite should be sufficient.\"",
+      "vi_old": "\"Toi muon tha mot ve tinh nho len quy dao quanh $ssat_marketName. Chi de canh chung tinh hinh thoi.\"\nOR\n\"Toi dang can them tai mat theo doi $ssat_marketName - tha mot ve tinh do tham co nho la du dung.\""
+    },
+    "ssatOfferOptionUW": {
+      "opts_en": [
+        "Ask about the spysat deployment"
+      ],
+      "opts_vi_old": [
+        "Hoi ve phi vu trien khai ve tinh do tham"
+      ]
+    },
+    "ssatBlurbBar": {
+      "en": "From a shadowy booth a conspicuously nondescript $ssat_manOrWoman sitting with perfect posture catches your eye and gives what might be a small nod.",
+      "vi_old": "Tu mot goc buong toi, mot $ssat_manOrWoman trong co ve het suc binh thuong nhung lai giu tu the ngoi chuan xac bat thuong cham mat ban va khe gat dau."
+    },
+    "ssatOfferOptionBar": {
+      "opts_en": [
+        "Walk over to the shadowy booth to join the $ssat_manOrWoman with perfect posture"
+      ],
+      "opts_vi_old": [
+        "Buoc toi goc buong toi gap $ssat_manOrWoman co tu the nghiem trang"
+      ]
+    },
+    "ssatBlurbBarUW": {
+      "en": "From a shadowy booth a conspicuously nondescript $ssat_manOrWoman nursing a drink in a booth catches your eye and gives what might be a small nod.",
+      "vi_old": "Tu mot goc buong toi, mot $ssat_manOrWoman trong binh thuong den muc lo lieu dang nham nhi ly ruou, cham mat ban roi khe gat dau."
+    },
+    "ssatOfferOptionBarUW": {
+      "opts_en": [
+        "Join the nondescript $ssat_manOrWoman in the shadowy booth"
+      ],
+      "opts_vi_old": [
+        "Ngoi cung $ssat_manOrWoman kin dao trong goc buong toi"
+      ]
+    },
+    "ssatOfferTextBar": {
+      "en": "Although without insignia or uniform you instantly tag the $manOrWoman as military. It's the boots. They can never give up the mil-spec boots. \n\n\"Captain $playerName,\" $heOrShe says, \"You are known to my organization as a capable and discreet operative. I am authorized to propose a simple mission for you to carry out. Payment would consist of $ssat_reward credits upon completion.\"",
+      "vi_old": "Du khong mang quan hieu hay dong phuc, ban nhan ra ngay $manOrWoman nay xuat than quan doi. Nhan doi giay la biet. Ho chang bao gio bo duoc doi ung chuan quan su.\n\n\"Thuyen truong $playerName,\" $heOrShe noi. \"To chuc cua toi biet den anh nhu mot dac vu co nang luc va kin tieng. Toi duoc uy quyen de xuat cho anh mot nhiem vu don gian. Tien cong la $ssat_reward Credits ngay khi hoan thanh.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ssatOfferTextBar2": {
+      "en": "\"As for the operation,\" $heOrShe continues, as if briefing a cadet, \"Enter a standard orbit of $ssat_marketName, in the $ssat_systemName. Then deploy the spy satellite package; it is critical that no patrols be tracking your fleet at this stage. Once deployed, the spysat has stealth capabilities which make detection unlikely.\"\n\n\"Simple. Of course my organization could not risk carrying out this mission with flagged vessels. That is why we have come to you. Do you accept?\"",
+      "vi_old": "\"Ve chi tiet chien dich,\" $heOrShe tiep tuc bang giong nhu dang giao ban cho hoc vien si quan. \"Hay tien vao quy dao tieu chuan cua $ssat_marketName thuoc he $ssat_systemName. Sau do tha bo ve tinh do tham xuong; dieu song con la khong duoc de bat ky doi tuan tra nao bam duoi ham doi cua anh o giai doan nay. Mot khi da trien khai, ve tinh co lop tang hinh khien viec phat hien gan nhu bat kha thi.\"\n\n\"Don gian vay thoi. Tat nhien to chuc cua toi khong the lieu linh dung tau mang co hieu chinh thuc cho viec nay. Do la ly do chung toi tim den anh. Anh nhan loi chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "ssatOfferTextContact": {
+      "en": "\"The mission: enter a standard orbit of $ssat_marketName in the $ssat_systemName. Then deploy the spy satellite package while unobserved. I repeat, it is critical that no patrols be tracking your fleet at this stage. Once deployed, the spysat has stealth capabilities which make detection unlikely.\"\n\n\"Simple. Your reward for mission completion would be $ssat_reward credits. Of course my organization could not risk carrying out this mission with flagged vessels. That is why we have come to you. Do you accept?\"",
+      "vi_old": "\"Nhiem vu nhu sau: tien vao quy dao tieu chuan cua $ssat_marketName trong he $ssat_systemName. Sau do tha bo ve tinh do tham khi khong bi quan sat. Toi nhac lai, dieu song con la khong duoc de bat ky doi tuan tra nao theo dau ham doi cua anh luc do. Mot khi da trien khai, ve tinh co kha nang tang hinh khien doi phuong rat kho phat hien.\"\n\n\"Don gian. Thu lao khi hoan thanh la $ssat_reward Credits. Tat nhien to chuc cua toi khong the mao hiem thuc hien bang tau co co hieu chinh thuc. Vi vay chung toi moi nho toi anh. Anh chap nhan chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "ssatOfferTextBarUW": {
+      "en": "Despite the anonymous work-suit, you note the fine tracery of unnatural scars and insolent swagger that suggest this $manOrWoman is connected to organized crime.\n\n$HeOrShe flicks some ash from a smoldering stim-stick onto the table, then offers a seat with the same hand, the smoke tracing an arc in the air.\n\n\"I need eyes on $ssat_marketName, in the $ssat_systemName. Word is you're quiet and can get jobs done.\" A drag from the stim-stick. \"I can't afford being caught there, even in orbit. Got a bit of a record.\" You see a smile by the glint off $hisOrHer teeth.\n\n\"I'll provide the spysat package. Make sure no patrols are on your tail when you deploy it in orbit. Easy as robbing a Luddie pilgrim, yeah? Pay is $ssat_reward credits. You in?\"",
+      "vi_old": "Du khoac bo do lao dong binh dan vo danh, mang seo thanh manh bat thuong cung phong thai ngong nghenh to cao ngay $manOrWoman nay dinh liu den toi pham co to chuc.\n\n$HeOrShe gat tan tu dieu stim-stick dang chay do xuong ban, roi dung chinh ban tay do moi ban ngoi, lan khoi ve mot duong cong mo ao trong khong khi.\n\n\"Toi can tai mat nham vao $ssat_marketName trong he $ssat_systemName. Nghe don anh lam an kin dao va gon gang.\" Mot hoi keo sau tu dieu thuoc kich thich. \"Toi khong the lieu de bi tom co o do, ke ca ngoai quy dao. Co chut thanh tich bat hao ay ma.\" Ban thay ham rang cua nguoi do loe len trong nu cuoi nhat.\n\n\"Ve tinh toi lo. Luc tha xuong quy dao nho dung de doi tuan tra nao bam duoi. De nhu moc tui mot doan hanh huong Luddic ay ma, nhi? Tien cong $ssat_reward Credits. Choi khong?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "ssatOfferTextContactUW": {
+      "en": "\"Like I said, I need eyes on $ssat_marketName, in the $ssat_systemName. I'd do it myself, but it'd be inconvenient to be caught there, even in orbit. Got a bit of a record.\" \n\n$personName smiles like a predator, a little too proud. Probably best not to inquire.\n\n\"I'll provide the spysat package. Make sure no patrols are on your tail when you deploy it in orbit. Easy as robbing a Luddie pilgrimage. Pay is $ssat_reward credits. You in?\"",
+      "vi_old": "\"Nhu toi da noi, toi can tai mat canh chung $ssat_marketName trong he $ssat_systemName. Neu duoc toi tu lam roi, nhung bi bat gap o do - ke ca ngoai quy dao - thi rac roi lam. Co chut ho so bat hao.\"\n\n$personName nhech mep nhu thu san moi, hoi qua tu man. Tot nhat la dung hoi sau.\n\n\"Ve tinh toi cap san. Luc tha xuong quy dao nho dung de bon tuan tra bam theo duoi. De nhu lot do mot chuyen hanh huong Luddic thoi. Tien cong $ssat_reward Credits. Nhan chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "ssatPrintHostilesText": {
+      "en": "Your $shipOrFleet was recently detected - or is currently being tracked by - a nearby fleet, making a covert spysat deployment impossible.",
+      "vi_old": "$shipOrFleet cua ban vua bi phat hien - hoac dang bi bam theo - boi mot ham doi gan do, khien viec trien khai ve tinh do tham bi mat la bat kha thi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "ssatObjectInteraction": {
+      "en": "Your nav officer reports that your $shipOrFleet has arrived at the coordinates provided by $ssat_personName. The spysat is ready for deployment.\n\nThe go-button flashes softly on your command interface.",
+      "vi_old": "Si quan hoa tieu bao cao $shipOrFleet cua ban da den dung toa do do $ssat_personName cung cap. Ve tinh do tham da san sang trien khai.\n\nNut kich hoat nhap nhay nhe tren giao dien chi huy cua ban.",
+      "opts_en": [
+        "Deploy the spysat",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Trien khai ve tinh do tham",
+        "Roi di"
+      ]
+    }
+  }
+}

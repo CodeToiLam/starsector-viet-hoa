@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_046",
+    "count": 21
+  },
+  "items": {
+    "gaFCArchonTellIntel": {
+      "en": "You explain to Archon $personLastName that you have full documentation of the org chart, budget, and watch schedule of a League Fleet intel operation on Laicaille. There's even a line-item for a safehouse, and it all aligns suspiciously close to the cessation of a Fleet Intel search for Scylla Coureuse.\n\nYou forward the documents you received to drive the point home that you got everything on this sloppy operation by throwing a few credits around in-system. You hint at what a Pather cell could do with this information; the Persean League doesn't seem to be taking Laicaille Habitat's security very seriously.\n\nThe archon clenches $hisOrHer jaw and says under $hisOrHer breath \"They assured me there'd be no problems, they promised...\"",
+      "vi_old": "Ban giai thich voi Archon $personLastName rang ban dang nam tron bo tai lieu ve so do to chuc, ngan sach va lich truc cua mot chien dich tinh bao ham doi League tren Laicaille. Tham chi con co han mot muc chi cho nha an toan, va tat ca trung khop mot cach dang ngo voi luc Fleet Intel dung cuoc truy lung Scylla Coureuse.\n\nBan chuyen tiep so tai lieu kia de nhan manh rang ban da mua duoc toan bo thong tin ve chien dich cau tha nay chi bang vai dong Credits vung vay trong he sao. Ban bong gio ve viec mot nhom Pather co the lam gi voi nhung du lieu do; Persean League duong nhu chang he coi trong an ninh cua Laicaille Habitat.\n\nVi Archon nghien chat quai ham, lam bam trong co hong: \"Chung dam bao voi toi se khong co van de gi, chung da hua...\""
+    },
+    "gaFCArchonTellCavin": {
+      "en": "You explain that you have a communication intercept sent by Cavin Pharoh - a dangerous radical agitator on Fikenhild - to Scylla Coureuse. On Laicaille.\n\nIf Fleet Intel knows about this, then what's their game? The archon looks grim at this prospect. And if Fleet Intel doesn't know about this, then that's even worse, isn't it?\n\nAs you forward the fake intercept, the archon finally finds $hisOrHer words. \"They told me everyone would be quiet, no trouble, no games...\"",
+      "vi_old": "Ban giai thich rang ban co mot ban chan lien lac do Cavin Pharoh - mot ke kich dong cuc doan nguy hiem tren Fikenhild - gui cho Scylla Coureuse. Ngay tren Laicaille.\n\nNeu Fleet Intel biet chuyen nay, thi chung dang choi tro gi? Vi Archon sa sam mat may truoc vien canh do. Con neu Fleet Intel khong he biet, thi moi chuyen con te hon nua, phai khong?\n\nKhi ban chuyen tiep ban chan gia, vi Archon moi thot nen loi. \"Chung bao toi rang moi nguoi se im ang, khong rac roi, khong giang bay tro gi ca...\""
+    },
+    "gaFCArchonLetMeSeeHer": {
+      "en": "\"I'm under strict orders to... I mean, to keep intelligence matters of the Persean League... policy secrets...\" \n\nArchon $personLastName sounds defeated. ",
+      "vi_old": "\"Toi phai tuan theo menh lenh nghiem ngat... y toi la, de giu kin cac van de tinh bao cua Persean League... bi mat chinh sach...\"\n\nGiong cua Archon $personLastName nghe day bai tran.",
+      "opts_en": [
+        "\"Orders from Kazeron? I can see who really runs Laicaille.\"",
+        "\"She is a free citizen of the League. Does that mean nothing?\"",
+        "\"Fair enough. Sorry for prying.\""
+      ],
+      "opts_vi_old": [
+        "\"Lenh tu Kazeron sao? Toi thay ro ai moi thuc su dieu hanh Laicaille roi.\"",
+        "\"Co ta la cong dan tu do cua League. Dieu do chang co y nghia gi sao?\"",
+        "\"Cung hop ly. Xin loi vi da xoi moi.\""
+      ]
+    },
+    "gaFCArchonLetMeSeeHerGoad": {
+      "en": "\"It's not like that at all,\" the archon sputters. \"Laicaille is free and proud! Small, yes, but strategically important. And not tied up in the nepotistic gens politics of Kazeron.\" $HisOrHer face starts turning red, \"They don't understand! Out here we have to work for a living. We face risks those fools can't imagine. What kind of deal is this 'league' if they won't wipe out that pack of pirates holed up in Kapteyn that've been hounding us for... for cycles! And the fleet taxes!\" \n\nArchon $personLastName closes $hisOrHer eyes and takes several deep breaths, then meets your gaze with a new determination.\n\n\"You know what. You're right.\"",
+      "vi_old": "\"Khong he co chuyen do,\" vi Archon noi lap bap. \"Laicaille tu do va kieu hanh! Nho be, dung, nhung co vi tri chien luoc. Va khong bi troi buoc trong thu chinh tri gia dinh tri cua cac gens ben Kazeron.\" Mat vi Archon bat dau do bung len. \"Chung khong hieu dau! O ngoai nay chung toi phai lao dong de sinh song. Chung toi doi mat voi nhung rui ro ma lu ngu do khong the tuong tuong noi. Cai 'lien minh' kieu gi ma khong chiu quet sach bay hai tac chui ruc o Kapteyn, cu quay pha chung toi suot... suot nhieu chu ky! Roi con thue ham doi nua!\"\n\nArchon $personLastName nham mat hit tho sau vai nhip, roi nhin thang vao ban voi mot quyet tam moi.\n\n\"Thuyen truong biet gi khong. Ong noi dung.\"",
+      "opts_en": [
+        "\"I am?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi noi dung sao?\""
+      ]
+    },
+    "gaFCArchonLetMeSeeHerGoad2": {
+      "en": "The archon's voice steadies with a cold rage that's been building for many cycles, it seems. \"It's time to show them who Laicaille belongs to- and it's not a bunch of Kazeron gens-babies tracking dirt onto our fine station.\"",
+      "vi_old": "Giong vi Archon tro nen vung vang, mang theo con thinh no lanh leo duong nhu da tich tu qua nhieu chu ky. \"Da den luc cho chung thay Laicaille thuoc ve ai - va do khong phai mot lu cau am gens Kazeron leo len tram vu tru tinh tuom cua chung toi ma vay ban.\""
+    },
+    "gaFCArchonLetMeSeeHerAppeal": {
+      "en": "\"Look, we value our freedom here as much as- no, we value it more than those tin-pot plutocrats from Kazeron,\" the archon sputters. \"Laicaille is free and proud! And by the stars, that means something here, even if you don't see it, and-\" $HisOrHer face starts turning red, \"they say 'don't ask questions', they say 'League defense' and 'need to know' and 'we've got a handle on it'. Do they? With this whole mess set to explode?\"\n\nArchon $personLastName closes $hisOrHer eyes and takes several deep breaths, then meets your gaze and says, \"You're right. I've been letting those Kazeronian spies push me around. Push Laicaille around. Lord it over us with their 'security clearance' dross. I've... let down what it means to be Laicaillian.\"",
+      "vi_old": "\"Nghe nay, chung toi tran trong su tu do o day ngang - khong, hon han lu tai phiet re tien tu Kazeron,\" vi Archon noi lap bap. \"Laicaille tu do va kieu hanh! Va the tren nhung vi sao, dieu do co y nghia thuc su o day, ngay ca khi thuyen truong khong thay, va-\" Mat vi Archon bat dau do bung len, \"chung bao 'dung hoi nhieu', chung noi 'phong thu League', 'chi nguoi can biet', va 'chung toi da nam tinh hinh'. Nam cai gi chu? Khi ca mo hon don nay sap no tung den noi?\"\n\nArchon $personLastName nham mat hit tho sau vai nhip, roi nhin thang vao ban va noi: \"Thuyen truong noi dung. Toi da de lu gian diep Kazeron do dat mui minh. Dat mui Laicaille. Len mat day doi chung toi bang thu rac ruoi 'quyen truy cap an ninh' cua chung. Toi da... phu long ban sac cua nguoi Laicaille.\"",
+      "opts_en": [
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "Khong noi gi"
+      ]
+    },
+    "gaFCArchonLetMeSeeHerAppeal2": {
+      "en": "The archon's voice steadies with a cold rage that's been building for many cycles, \"But we're better than that. We need to show them who Laicaille really belongs to - not a bunch of Kazeron gens babies tracking dirt onto our fine station.\"",
+      "vi_old": "Giong vi Archon tro nen vung vang, mang theo con thinh no lanh leo da tich tu qua nhieu chu ky: \"Nhung chung toi xung dang hon the nhieu. Chung toi can cho chung thay Laicaille thuc su thuoc ve ai - chu khong phai mot lu cau am gens Kazeron leo len tram vu tru tinh tuom cua chung toi ma vay ban.\""
+    },
+    "gaFCArchonLetMeSeeHerAvoid": {
+      "en": "\"Wait,\" says the archon, still upset, \"You're just going to drop the matter? No, I don't believe it. What's your angle, $playerName? Who are you working for? Westernesse media, one of those stupid holovid programs? Or is this another Kazeron psy-op, playing with those back-water rubes from Laicaille?\" $HeOrShe takes a couple deep breaths and steadies $himOrHerself.\n\n\"Alright Captain $playerName, if that's really who you are. It's not 'fair enough' that I'm willing to cover for some game those upstart Kazeron spies want to play. There's nothing fair about it, nothing fair about how we've been pushed around and manipulated. Laicaille Habitat is free and proud! We don't stand for secret police and secret prisoners and all the old rot from the Domain-era.\"",
+      "vi_old": "\"Khoan da,\" vi Archon noi, van con buc tuc. \"Thuyen truong dinh bo qua chuyen nay sao? Khong, toi khong tin. Ong co y do gi, $playerName? Ong lam viec cho ai? Truyen thong Westernesse, mot trong may cai chuong trinh holovid re tien do a? Hay day lai la mot tro chien tranh tam ly nua cua Kazeron, dua gion voi dam nha que vung sau Laicaille?\" Vi Archon hit tho sau vai nhip de lay lai binh tinh.\n\n\"Duoc thoi, Thuyen truong $playerName, neu do thuc su la ten ong. Chang co gi 'hop ly' khi toi phai bao che cho tro choi cua lu gian diep hoc doi tu Kazeron ca. Chang co gi cong bang trong cach chung toi bi chen ep va thao tung. Laicaille Habitat tu do va kieu hanh! Chung toi khong dung thu cho mat tham, tu bi mat va tat ca nhung thu muc nat tu thoi Domain.\"",
+      "opts_en": [
+        "\"You don't?\""
+      ],
+      "opts_vi_old": [
+        "\"Ong khong dung thu sao?\""
+      ]
+    },
+    "gaFCArchonLetMeSeeHerAvoid2": {
+      "en": "The archon's voice steadies with a cold rage that's been building for many cycles, it seems. \"I'm going to show you and whoever you represent who Laicaille really belongs to - and it's not a bunch of Kazeron gens-babies tracking dirt onto our fine station.\"",
+      "vi_old": "Giong vi Archon tro nen vung vang, mang theo con thinh no lanh leo duong nhu da tich tu qua nhieu chu ky. \"Toi se cho ong va bat ky ke nao dung sau ong thay Laicaille thuc su thuoc ve ai - va do khong phai mot lu cau am gens Kazeron leo len tram vu tru tinh tuom cua chung toi ma vay ban.\""
+    },
+    "gaFCArchonSuccessEnd": {
+      "en": "\"Captain. Take a shuttle. Meet me at the executive docking ring. Let's go see this Scylla Coureuse.\"\n\nThe archon doesn't await your reply before $heOrShe pounds the comms disconnect. You're left staring at the spinning crest of Laicaille Habitat's executive council.",
+      "vi_old": "\"Thuyen truong. Lay mot chiec shuttle. Gap toi tai vong cap ben dieu hanh. Ta di gap co Scylla Coureuse nao.\"\n\nVi Archon khong doi ban tra loi ma dap thang nut ngat lien lac. Ban chi con lai voi bieu tuong dang xoay cua hoi dong dieu hanh Laicaille Habitat.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaFC_relayObjectInteraction": {
+      "en": "You could run a snoop algorithm through the message cache to find \"Scylla Coureuse\" and related keywords. Only recent messages and unencrypted stores will be accessible, but there may be useful intel, and the process is nondestructive.",
+      "vi_old": "Ban co the chay mot thuat toan nghe len qua bo nho dem tin nhan de tim \"Scylla Coureuse\" va cac tu khoa lien quan. Chi nhung tin nhan gan day va kho du lieu chua ma hoa moi truy cap duoc, nhung co the co tinh bao huu ich, va qua trinh nay khong gay hu hai gi.",
+      "opts_en": [
+        "Install and run the snoop algorithm"
+      ],
+      "opts_vi_old": [
+        "Cai dat va chay thuat toan nghe len"
+      ]
+    },
+    "gaFC_relayPrintHostilesText": {
+      "en": "Your $shipOrFleet was recently detected - or is currently being tracked by - a nearby fleet, making a covert hack impossible.",
+      "vi_old": "$shipOrFleet cua ban vua bi phat hien - hoac dang bi mot ham doi gan do bam duoi - khien viec xam nhap bi mat la bat kha thi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaFC_relayInstallHack0": {
+      "en": "A two-spacer team rides a work drone to the relay and makes a quick hull cut to access a hard data connection. Within a minute, the snoop algorithm is set loose, the hull re-sealed, and the ops team returns.\n\nNow you wait for it to do its work.",
+      "vi_old": "Mot doi gom hai thuy thu dieu khien drone cong tac ap sat tram tiep song va cat nhanh vo tau de mo duong ket noi du lieu truc tiep. Chi trong mot phut, thuat toan nghe len duoc tha vao he thong, lop vo duoc han kin lai va doi tac nghiep tro ve.\n\nGio ban chi con viec cho no phat huy tac dung.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFC_relayInstallHack1": {
+      "en": "After a tense hour or so, your comms officer informs you that the snoop is complete. A team of officers and specialists proficient in techops, infosec, and comms has been analyzing the snoop's data as it has come in, and have already prepared a preliminary report.\n\n\"The team is still finishing the detailed analysis and decrypting what we can,\" your comms officer reports, \"But we've got a pretty good idea of the big picture.\"",
+      "vi_old": "Sau khoang mot gio cang thang, si quan lien lac bao rang qua trinh nghe len da hoan tat. Mot doi si quan va chuyen vien gioi ve techops, infosec va lien lac da phan tich du lieu ngay khi no truyen ve, va da chuan bi san bao cao so bo.\n\n\"Doi van dang hoan thien phan tich chi tiet va giai ma nhung gi co the,\" si quan lien lac bao cao, \"Nhung chung ta da nam kha ro buc tranh toan canh roi.\"",
+      "opts_en": [
+        "\"Which is?\""
+      ],
+      "opts_vi_old": [
+        "\"La gi vay?\""
+      ]
+    },
+    "gaFC_relayInstallHack2": {
+      "en": "\"It looks like most major factions and a few freelancers and underworld agents have been showing an anomalous level of activity in the Isirah system. There are plausible explanations for this of course, but what tipped us off was some sloppy infosec by a Pather infiltrator.\"\n\nHere, your comms officer pulls up a communication ID and a League ID summary.",
+      "vi_old": "\"Xem ra hau het cac phe phai lon cung vai tay danh thue va dac vu the gioi ngam deu co hoat dong bat thuong tai he sao Isirah. Tat nhien cung co nhung cach giai thich hop ly, nhung dieu khien chung toi chu y la su cau tha ve bao mat thong tin cua mot ten tham nhap Pather.\"\n\nNoi den day, si quan lien lac keo len mot ma dinh danh lien lac va ban tom tat the can cuoc League.",
+      "opts_en": [
+        "\"Who am I looking at?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi dang nhin ai day?\""
+      ]
+    },
+    "gaFC_relayInstallHack3": {
+      "en": "\"Jensen Gallegos. All the signs of a Pather infiltrator. The ID doesn't hold up to scrutiny as you can see... er, yes captain. The big picture,\" they flip through some irrelevant data logs then focus again on a series of messages sent as text, \"They slipped up here, mentioning Coureuse by name, though misspelled. That led us to discover a simple code system used by what appears to be a cell of Pathers operating on Laicaille Habitat.\"\n\nThe League ID of not-Jensen Gallegos is joined by a handful more IDs with annotated discrepancies and errors.",
+      "vi_old": "\"Jensen Gallegos. Day du dau hieu cua mot ten tham nhap Pather. Ma dinh danh nay khong chiu noi kiem tra ky nhu thuyen truong thay day... a, vang, thuyen truong. Buc tranh toan canh,\" ho luot qua vai ban ghi du lieu vo nghia roi tap trung tro lai vao mot loat tin nhan van ban, \"Chung so y o day, nhac thang ten Coureuse du viet sai chinh ta. Dieu do giup chung ta phat hien ra mot he ma hoa don gian ma mot nhom Pather dang dung de hoat dong tren Laicaille Habitat.\"\n\nThe can cuoc League cua ke gia danh Jensen Gallegos gio dung canh mot nhom the khac day nhung diem mau thuan va sai lech duoc chu thich ro rang.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaFC_relayInstallHack4": {
+      "en": "\"Lots of communication, both text and holo. They think Coureuse is on Laicaille Habitat, but they can't get close to her, and they don't think their identities will hold up to a security check. Which is correct,\" your comms officer says with a touch of pride. \"It sounds like they're asking home base to call in some big guns, whatever that might be. Or whoever.\"\n\nThe full report will be completed within the shift, but you know what you need to know: Laicaille Habitat.",
+      "vi_old": "\"Rat nhieu lien lac, ca van ban lan holo. Chung nghi Coureuse dang o Laicaille Habitat, nhung khong the tiep can co ta, va chung cung khong nghi than phan gia cua minh vuot qua noi kiem tra an ninh. Nhan dinh do hoan toan chinh xac,\" si quan lien lac noi voi mot chut tu hao. \"Nghe co ve chung dang xin tong hanh dinh dieu vai tay com can den, bat ke do la thu gi. Hay la ai.\"\n\nBao cao day du se xong trong ca truc nay, nhung ban da biet dieu can biet: Laicaille Habitat."
+    },
+    "gaFCLaicaileVisitOption": {
+      "opts_en": [
+        "Meet the Archon and visit the safehouse of Scylla Coureuse"
+      ],
+      "opts_vi_old": [
+        "Gap Archon va tham nha an toan cua Scylla Coureuse"
+      ]
+    },
+    "gaFCLaicaileVisitStartText": {
+      "en": "You step off your shuttle to meet the grim-faced Archon $personLastName and $hisOrHer entourage. You are introduced to the other six members of the Laicaille Executive Council; the archon assures you of their full support, though a surreptitious eye roll by one of the council members in the back suggests that the archon's enthusiasm is not shared by all.",
+      "vi_old": "Ban buoc xuong shuttle de gap Archon $personLastName voi ve mat nghiem nghi cung doan tuy tung. Ban duoc gioi thieu voi sau thanh vien con lai cua Hoi dong Dieu hanh Laicaille; vi Archon khang dinh ho ung ho ban het minh, du cai dao mat len lut cua mot thanh vien phia sau cho thay su nhiet tinh cua vi Archon khong phai ai cung tan dong."
+    },
+    "gaFCLaicaileVisitStartAlamangYes": {
+      "en": "The archon's eyes find the package of krill paste tucked under one of your arms (Sub-Kay brand, blue-bar special). $HeOrShe raises an eyebrow but makes no comment.",
+      "vi_old": "Anh mat vi Archon roi vao goi bot krill kep duoi nach ban (nhan hieu Sub-Kay, ban dac biet vach xanh). Vi Archon khe nhuong may nhung khong binh luan gi."
+    },
+    "gaFCLaicailleVisit1": {
+      "en": "Archon $personLastName speaks a quiet word into $hisOrHer commband and a small squad of diversely equipped Laicaille militia appears. \n\n\"Captain, let's go see that safehouse,\" $heOrShe says, and turns to lead your party toward a station transport shaft.",
+      "vi_old": "Archon $personLastName noi khe vai loi vao vong lien lac, va mot tieu doi dan quan Laicaille trang bi du kieu lap tuc xuat hien.\n\n\"Thuyen truong, ta di xem cai nha an toan do thoi,\" vi Archon noi roi quay nguoi dan ca doan ve phia truc van chuyen cua tram.",
+      "opts_en": [
+        "Follow the archon"
+      ],
+      "opts_vi_old": [
+        "Di theo Archon"
+      ]
+    }
+  }
+}

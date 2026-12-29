@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "source": "data/campaign/submarkets.csv",
+    "mode": "add_diacritics",
+    "part": "submarkets_001",
+    "count": 8
+  },
+  "items": {
+    "submarkets.csv::open_market::name": {
+      "en": "Open\r\nMarket",
+      "vi_old": "Cho\nCong khai"
+    },
+    "submarkets.csv::open_market::desc": {
+      "en": "The open market. Only legal goods may be traded here, and transactions are subject to tariffs. More goods are available when stability is high.\r\n\r\nSelling enough of a commodity will temporarily resolve a shortage.",
+      "vi_old": "Cho cong khai. Chi giao dich hang hop phap va phai chiu thue. Do on dinh cang cao, hang hoa cang phong phu.\n\nBan du mot mat hang se tam thoi giai quyet tinh trang khan hiem."
+    },
+    "submarkets.csv::black_market::name": {
+      "en": "Black\r\nMarket",
+      "vi_old": "Cho\nDen"
+    },
+    "submarkets.csv::black_market::desc": {
+      "en": "The black market. Anything and everything can be bought or sold, and there are no tariffs. More goods are available when stability is low.\r\n\r\nSelling enough of a commodity will temporarily resolve a shortage.\r\n\r\nBlack market transactions may catch the eye of authorities, resulting in cargo scans and reduced faction standing, unless the trades are carried out with the transponder turned off.\r\n\r\nEngaging in legitimate trade as a \"cover\" also reduces the probability of attracting the attention of authorities.",
+      "vi_old": "Cho den. Mua ban du moi thu va khong mat thue. Do on dinh cang thap, hang hoa cang nhieu.\n\nBan du mot mat hang se tam thoi giai quyet tinh trang khan hiem.\n\nGiao dich cho den de lot vao mat nha chuc trach, dan den bi soi hang va mat uy tin voi phe cai quan - tru khi ban tat may phat tin hieu (Transponder).\n\nKet hop mua ban hop phap lam \"binh phong\" cung giup giam nguy co bi chu y."
+    },
+    "submarkets.csv::storage::name": {
+      "en": "Storage",
+      "vi_old": "Kho luu tru"
+    },
+    "submarkets.csv::storage::desc": {
+      "en": "Storage space for ships and cargo.",
+      "vi_old": "Kho chua rieng danh cho tau va hang hoa cua ban."
+    },
+    "submarkets.csv::generic_military::desc": {
+      "en": "Trade with $theFaction military base.\r\n\r\nWeapons and other military hardware can be bought and sold here even if they're illegal on the open market. A commission and better standing with $theFaction results in higher-grade hardware being available.\r\n\r\nWill buy locally illegal goods as part of a no-questions-asked buyback program.\r\n\r\nSelling enough of a commodity will temporarily resolve a shortage.",
+      "vi_old": "Giao dich voi can cu quan su cua $theFaction.\n\nVu khi va trang bi quan su co the mua ban tai day ke ca khi bi cam o cho cong khai. Ky hop dong uy nhiem va co uy tin cao voi $theFaction se mo ra nhieu trang bi cao cap hon.\n\nNoi day thu mua ca hang cam dia phuong theo chinh sach khong hoi nguon goc.\n\nBan du mot mat hang se tam thoi giai quyet tinh trang khan hiem."
+    },
+    "submarkets.csv::local_resources::name": {
+      "en": "Resource\r\nStockpiles",
+      "vi_old": "Kho\nTai nguyen"
+    }
+  }
+}

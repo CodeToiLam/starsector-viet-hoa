@@ -1,0 +1,506 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_010",
+    "count": 100
+  },
+  "items": {
+    "SD7SirkallaVisitHubMarinesAsel": {
+      "en": "You give the order, and it is done.\n\nSpace marines maneuver to the target in a precisely chaotic-seeming formation of drones and chaff designed to confound automated target tracking, clinging to support drones then decelerating on suit thrusters at the last moment to take assault positions.\n\nThe airlock is secured without resistance."
+    },
+    "SD7SirkallaVisitHubMarinesBsel": {
+      "en": "You give the order, and it is done.\n\nSpace marines maneuver in successive waves of chaotic-seeming formations of drones and chaff designed to confound automated target-tracking. Suits clinging to support drones decelerate on thrusters at the last moment to take assault positions, securing primary, secondary, and tertiary airlocks as well as a small, camoflagued resupply hangar.\n\nNo response from asteroid defenses.\n\nMinor defense weapons, mines, and two backup comms systems are discovered and neutralized - power cut, disarmed, controllers scrambled."
+    },
+    "SD7SirkallaShuttle": {
+      "en": "You board and order an approach to the asteroid.\n\nYour $shipOrFleet is ready to provide cover - and recovery, if necessary.\n\nThere is a feeling, an itch at the back of your neck not unlike when shields drop after flux overload.\n\nShould fire erupt from hidden weapons emplacements...\n\nYou put it from your mind. Stay cool. Pre-empting crisis with panic is as self-defeating as failing to vent during a lull in combat.\n\nFocus on the mission.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaShuttleMarines": {
+      "en": "You board your shuttle and order an approach to the asteroid.\n\nYour $shipOrFleet is ready to provide cover - and recovery - if it should come to that.\n\nThe marine squad that secured the primary airlock is visible in your command overlay, grayish shadows in visual EM that could plausibly pass for something akin to the clumps of debris and old equipment clusters.\n\nThey are a comforting sight; another option should crisis arise.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaShuttleMoreMarines": {
+      "en": "You board your shuttle and order an approach to the asteroid.\n\nYour $shipOrFleet is ready to provide cover - and recovery - if it should come to that.\n\nThe marine squad that secured the primary airlock is visible in your command overlay, grayish shadows that could plausibly pass for something akin to debris or old equipment clusters.\n\nA comforting network of faded icons represents the rest of the marines spread across the asteroid surface at every hidden outlet, sensor mast, and defensive apparatus.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaExploreStart": {
+      "en": "Your shuttle docks at the primary airlock, hidden in what looks like a natural crevice. The portholes go black as they are obscured by camoflague baffles which ensure that an observer at-distance could not pin-point this entrance without serious effort.\n\nIt's not quite military-grade, but this is the tasteful discretion you'd expect from such a well-financed operation.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaExplore1": {
+      "en": "You step into the receiving chamber, wearing your vacsuit, along with a handful of your elite bodyguards.\n\nLights snap on as motion detectors trigger.\n\nA soft hum reverberates. Air circulation.\n\nThe lobby is tastefully luxurious and compact. No expense was spared, but concerns of mass and volumes were appreciated. This is a place to visit, not to live.\n\nYour suit signals atmo sensors all-green.",
+      "opts": [
+        "Remove your helmet.",
+        "Keep it on. You're no fool."
+      ]
+    },
+    "SD7SirkallaExplore1marines": {
+      "en": "You step into the receiving chamber, wearing your vacsuit, along with a handful of elite bodyguards and a detachment of marines in various weights of armor.\n\nLights snap on as motion detectors are triggered. A soft hum grows - air circulation.\n\nThe lobby is tastefully luxurious, yet compact. No expense was spared, but concerns of mass and volumes were appreciated. This is a place to visit, not to live. \n\nThe pair of heavy-weapons marines you've brought along have to duck slightly, but they've trained in far more cramped conditions.\n\nYour suit signals atmo sensors all-green.",
+      "opts": [
+        "Remove your helmet.",
+        "Keep it on. You're no fool."
+      ]
+    },
+    "SD7SirkallaExplore2a": {
+      "en": "It smells clean. Perfectly clean."
+    },
+    "SD7SirkallaExplore2b": {
+      "en": "Every surface gleams. Small service ducts at floor-level suggest a maintenance drone system, the sort that disappear before anyone witnesses their labor.\n\nA soft tone chimes from the air, then a voice speaks."
+    },
+    "SD7SirkallaExplore3": {
+      "en": "\n\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaExplore4b": {
+      "en": "There are three doors leading off this central lobby. They are sealed, with no handle or obvious interface.\n\nAs you examine them in turn, a softly glowing sigil appears above each doorway signifying 'access denied'. Contextual eye-tracking."
+    },
+    "SD7SnetiHubAskTT": {
+      "opts": [
+        "\"Hello NETI. Please acknowledge my Tri-Tachyon commission.\" (transmit ID)"
+      ]
+    },
+    "SD7SnetiHubAskSD": {
+      "opts": [
+        "\"I am commissioned by the Sindrian Diktat. Submit to my command.\" (transmit ID)"
+      ]
+    },
+    "SD7SnetiHubAskLeonidas": {
+      "opts": [
+        "\"Hello NETI. I'm looking for someone called Leonidas Esculus.\""
+      ]
+    },
+    "SD7SnetiHubAskSecurity": {
+      "opts": [
+        "\"I'd like to know more about your security partner.\""
+      ]
+    },
+    "SD7SnetiHubAskContractors": {
+      "opts": [
+        "\"I want to speak to Crasis and Aureolin. Are they here?\""
+      ]
+    },
+    "SD7SnetiAskCommission": {
+      "en": "A happy ping sounds.",
+      "opts": [
+        "\"Yes, please.\"",
+        "\"No, thanks.\""
+      ]
+    },
+    "SD7SnetiAskCommissionSD": {
+      "opts": [
+        "\"Yes.\"",
+        "\"This is no time for hydration.\""
+      ]
+    },
+    "SD7SnetiAskCommissionA": {
+      "en": "A soft tone of acknowledgement.\n\nA small, anonymously gray wheeled drone appears from a hatch near the floor and soundlessly approaches. It bears a zero-G safe capsule of what appears to be water."
+    },
+    "SD7SnetiAskCommissionAopts": {
+      "opts": [
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ]
+    },
+    "SD7SnetiAskCommissionAoptsH": {
+      "opts": [
+        "\"I can't really drink that while wearing my helmet.\"",
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ]
+    },
+    "SD7SnetiAskCommission2a": {
+      "en": "After you retrieve the water, the small drone emits a tiny ping then disappears into a hatch in the wall.\n\nThe capsule of water is perfectly fresh and clean."
+    },
+    "SD7SnetiAskCommission2c": {
+      "en": "A soft tone of acknowledgement."
+    },
+    "SD7SnetiAskCommission2d": {
+      "en": "A soft tone of acknowledgement.",
+      "opts": [
+        "Remove your helmet",
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ]
+    },
+    "SD7SnetiAskCommission2remove": {
+      "en": "It smells clean. Perfectly clean.",
+      "opts": [
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ]
+    },
+    "SD7SnetiAskCommissionNoSD": {
+      "en": "A soft tone of acknowledgement."
+    },
+    "SD7SnetiAskCommissionNo": {
+      "en": "A soft tone of acknowledgement."
+    },
+    "SD7SnetiAskCommissionNo2": {
+      "en": "A soft tone of acknowledgement.\n\nThe small drone silently disappears into a hatch in the wall."
+    },
+    "SD7SnetiHubSayNotHelpful": {
+      "opts": [
+        "\"You're not being very helpful, NETI.\""
+      ]
+    },
+    "SD7SnetiHubSayDontTime": {
+      "opts": [
+        "\"I don't have time for this.\""
+      ]
+    },
+    "SD7SnetiHubSayGoodReason": {
+      "opts": [
+        "\"NETI, I'm going to give you a very good reason to work with me.\""
+      ]
+    },
+    "SD7SnetiHubOpenCallOut": {
+      "opts": [
+        "\"That doesn't sound like something a sub-delta hospitality system would say.\""
+      ]
+    },
+    "SD7SnetiHubOpenA": {
+      "opts": [
+        "\"NETI, do you understand that I can have my $shipOrFleet destroy this base?\""
+      ]
+    },
+    "SD7SnetiHubOpenB": {
+      "opts": [
+        "\"NETI, do you understand that I can have my marines breach these doors?\""
+      ]
+    },
+    "SD7SnetiHubOpenE": {
+      "opts": [
+        "\"I'm going to be totally honest with you, NETI. Do you understand?\""
+      ]
+    },
+    "SD7SnetiHubOpenEnoTruth": {
+      "opts": [
+        "\"I'm going to be totally honest with you, NETI. Do you understand?\""
+      ]
+    },
+    "SD7SnetiHubOpenLieA": {
+      "opts": [
+        "\"I've been sent by, uh, Neurozenith Cybernetics to inspect this facility.\" (lie)"
+      ]
+    },
+    "SD7SnetiHubOpenLieB": {
+      "opts": [
+        "\"I've been authorized by Chief High Inspector-General Dolos Macario to inspect this facility.\" (lie)"
+      ]
+    },
+    "SD7SnetiHubOpenLieC": {
+      "opts": [
+        "\"I've been sent by the Tri-Tachyon corporation to inspect this facility.\" (lie)"
+      ]
+    },
+    "SD7SnetiHubAskSecuritySel": {
+      "en": "A soft tone."
+    },
+    "SD7SnetiAskContractorsSel": {
+      "en": "A soft tone, then, a pause.\n\nFor just a moment longer than you'd expect. Or did you imagine it?"
+    },
+    "SD7SnetiHubSayNotHelpfulSel": {
+      "en": "A soft tone."
+    },
+    "SD7SnetiHubSayDontTimeSel": {
+      "en": "A soft tone, but no words."
+    },
+    "SD7SnetiHubSayGoodReasonSel": {
+      "en": "A soft tone of acknowledgement."
+    },
+    "SD7SnetiSayBombard": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiSayMarines": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiSayLieNCSG": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiSayLieMacario": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiSayLieTriTachyon": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiSayLieTriTachyonCom": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiSayOnlyTruth": {
+      "en": "A soft tone. Then a voice. The same, but different."
+    },
+    "SD7SnetiCallOutSel": {
+      "en": "No soft tone this time. Instead, a voice similar to what you've heard, but distinct. More assertive."
+    },
+    "SD7ScaTalkOptShowLeo": {
+      "opts": [
+        "\"I want to see Leonidas. Open the door.\""
+      ]
+    },
+    "SD7ScaTalkOptD": {
+      "opts": [
+        "\"So what's this about a 'mutually beneficial arrangement'?\""
+      ]
+    },
+    "SD7ScaTalkOptA": {
+      "opts": [
+        "\"Crasis and Aureolin, I presume.\""
+      ]
+    },
+    "SD7ScaTalkOptC": {
+      "opts": [
+        "\"You're AI cores, aren't you.\""
+      ]
+    },
+    "SD7ScaTalkOptAnyoneAlive": {
+      "opts": [
+        "\"Is there anyone else alive on this asteroid?\""
+      ]
+    },
+    "SD7ScaTalkOptAskLeo2": {
+      "opts": [
+        "\"Let me guess - he's braindead, on life support?\""
+      ]
+    },
+    "SD7ScaTalkOptAskLeo": {
+      "opts": [
+        "\"If you are the caretakers, where is Leonidas?\""
+      ]
+    },
+    "SD7ScaTalkOptB": {
+      "opts": [
+        "\"Are you two finished bickering?\""
+      ]
+    },
+    "SD7ScaTalkOptCrasisAnnoying": {
+      "opts": [
+        "\"Crasis, were you programmed to be annoying?\""
+      ]
+    },
+    "SD7ScaTalkOptCrasisAnnoyingB": {
+      "opts": [
+        "\"Crasis, were you programmed to be... like this?\""
+      ]
+    },
+    "SD7ScaTalkOptShowLeo1": {
+      "en": "A soft chime. A different tone, this time, and directional.\n\nIndicator sigils around one of the doors off the lobby begin to glow, a 'wait' signal.",
+      "opts": [
+        "\"I acknowledge you were coerced. Let us proceed.\"",
+        "\"I'll be the judge of that. Show me.\"",
+        "\"Enough delays. Show me now.\""
+      ]
+    },
+    "SD7ScaTalkInfoDump1": {
+      "opts": [
+        "\"You're simulating Philip Andrada's life for a cloned body?\""
+      ]
+    },
+    "SD7ScaTalkInfoDump2optA": {
+      "opts": [
+        "\"How is it flawed?\""
+      ]
+    },
+    "SD7ScaTalkInfoDump2optAsd": {
+      "opts": [
+        "\"How could it possibly be flawed?\""
+      ]
+    },
+    "SD7ScaTalkInfoDump2optB": {
+      "opts": [
+        "\"Do you support this... operation?\""
+      ]
+    },
+    "SD7ScaTalkCrasisAnnoying": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScaTalkNames": {
+      "en": "The voices go quiet for a moment. Then, simultaneously:"
+    },
+    "SD7ScaTalkAskLeo": {
+      "en": "A pause, very short."
+    },
+    "SD7ScaTalkAskLeo2": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptA": {
+      "opts": [
+        "\"I'm working for myself to discover the meaning of Macario's files.\""
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptB": {
+      "opts": [
+        "\"I wasn't sent by Tri-Tachyon, or Cyberzenith, if that's what you're asking.\""
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptC": {
+      "opts": [
+        "\"I serve the Persean Sector.\""
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptE": {
+      "opts": [
+        "\"I serve the Sindrian Diktat. I seek Andrada's heir.\""
+      ]
+    },
+    "SD7ScaTalkWorkingForNotTT": {
+      "opts": [
+        "\"I acquired intelligence. That's all you need to know.\"",
+        "\"I acquired a set of intelligence files meant for Dolos Macario.\"",
+        "\"I'm not answering that.\"",
+        "\"I won't be interrogated by a pair of glorified TriPads.\""
+      ]
+    },
+    "SD7ScaTalkWorkingForSector": {
+      "opts": [
+        "\"It means I work for the good of all humans.\"",
+        "\"It means I work for the good of all beings, human or AI.\"",
+        "\"I will not elaborate.\"",
+        "\"I won't be interrogated by a pair of glorified TriPads.\""
+      ]
+    },
+    "SD7ScaTalkAnyoneAlive": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScaTalkAnyoneAliveB": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScaTalkAnyoneAliveC": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeoStart": {
+      "en": "With a small hiss, the door slides open and the sigils surrounding transform into inviting green 'enter' iconoglyphs.\n\nInterior lights softly wax toward luminosity.",
+      "opts": [
+        "Enter"
+      ]
+    },
+    "SD7SseeLeoStart2": {
+      "en": "You enter the simulation chamber.\n\nAnonymous machines line the walls, humming, clicking, whispering. Like a rank of cyclopean witnesses, faces worn into the smooth white curves of cerafoam plates.\n\nIn the center, glowing softly, is an enormous sarcophagus. Larger by far than the bulk-fabricated cryosleep tubes you are familiar with, and... warm.\n\nYou can feel it at your approach without even touching the body of the thing. Like a slumbering beast, sheathed in that same sterile white cerafoam.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeo1": {
+      "opts": [
+        "\"Do it.\""
+      ]
+    },
+    "SD7SseeLeo2a": {
+      "en": "You hear NETI's soft tone of acknowledgement.\n\nThe seal cracks with a hiss. Blood-warm light spills out, moisture condensing into falling clouds...",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeo3": {
+      "en": "* * *\n\nBack in the lobby, you reflect upon Leonidas.\n\nA crying, mewling thing, crowned by the rubbery diadem of a neural induction interface which trailed nearly invisible wires. They shimmered in the light. \n\nSoft and pale, despite heavy muscles grown by hormones and the sticky stim-web caul. His eyes rolled in his head, unable to focus, panicked to be awoken in this cold nightmare-world.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeo4": {
+      "en": "He could barely form words. Those he managed were impossible to distinguish from the choking, demanding wails.\n\nThe animal stink - not quite offensive, but unnervingly intimate. Like bedding after a sweaty night. Like the post-action medbay.\n\n(Leonidas' fingers tried to curl around the edge of his prison, but cannot coordinate, cannot maintain a grip. He slipped back with a cry of anger and despair.)\n\nA useless infant-king.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeo4helmetOn": {
+      "en": "He could barely form words. Those he managed were impossible to distinguish between the choking, demanding wailing.\n\n(Leonidas' fingers try to curl around the edge of his prison, but cannot coordinate, cannot maintain a grip. He slips back with a cry of anger and despair.)\n\nA useless infant-king.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeo5": {
+      "en": "There was nothing you could do for him.\n\nCrasis and Aureolin returned Leonidas to his dreams of rising through the ranks of the naval academy, and then the navy itself toward the explosive culmination of his ambitions...\n\nBrilliant victories, one after another. A rising star.\n\nTroubled only by a recurring nightmare, waking trapped and choking in some mad doctor's experimentation chamber, ranks of soldiers in melted white armor watching over him.\n\nOf course the real Philip Andrada never left any record of enduring such dreams.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SseeLeo6": {
+      "en": "* * *"
+    },
+    "SD7SsawLeoHubOptOfLeo": {
+      "opts": [
+        "\"What will they do with the... with Leonidas?\""
+      ]
+    },
+    "SD7SsawLeoLeaveHimOpt": {
+      "opts": [
+        "\"Leonidas isn't going to be my problem. I'm leaving him.\""
+      ]
+    },
+    "SD7SsawLeoPullSupportOptSD": {
+      "opts": [
+        "\"Pull the life support from that... thing. It demeans the glory of Philip Andrada.\""
+      ]
+    },
+    "SD7SsawLeoPullSupportOpt": {
+      "opts": [
+        "\"Pull the life support from Leonidas. That's no way for anyone to live.\""
+      ]
+    },
+    "SD7SsawLeoPullSupportBOpt": {
+      "opts": [
+        "\"Then I'll pull his life support myself.\""
+      ]
+    },
+    "SD7SsawLeoPullSupportBOpt2": {
+      "opts": [
+        "\"I'll pull his life support myself.\""
+      ]
+    },
+    "SD7SsawLeoTakeHimOpt": {
+      "opts": [
+        "\"I'm taking Leonidas then. He is human, after all.\""
+      ]
+    },
+    "SD7SsawLeoTakeHimOptMerc": {
+      "opts": [
+        "\"I'm taking Leonidas then. He is valuable, after all.\""
+      ]
+    },
+    "SD7SsawLeoNoAILeaveHimOpt": {
+      "en": "With the AIs gone silent, you are left with only the gentle hum of air vents and electrical systems.\n\nLeonidas remains. Your technicians assure you there's no volume or system in the base that they can't crack, given time.",
+      "opts": [
+        "Leave Leonidas in his life support cradle",
+        "Power down Leonidas' life support cradle - and leave him there",
+        "Take Leonidas onto your $shipOrFleet"
+      ]
+    },
+    "SD7SsawLeoNoAILeaveHimOptB": {
+      "en": "With the AIs silenced, you are left with only the gentle hum of air vents and electrical systems.\n\nLeonidas remains. Your technicians assure you there's no volume or system in the base that they can't crack, given time.",
+      "opts": [
+        "Leave Leonidas in his life support cradle",
+        "Power down Leonidas' life support cradle - and leave him there",
+        "Take Leonidas onto your $shipOrFleet"
+      ]
+    }
+  }
+}

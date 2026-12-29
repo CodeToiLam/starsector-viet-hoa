@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:patterns",
+    "mode": "add_diacritics",
+    "part": "java_pat_007",
+    "count": 36
+  },
+  "items": {
+    "jp0085": {
+      "en": "^\\\"While we were gawkin', the prox alarm goes and it's battle stations\\\",\\s*(?:he|she) continues\\. Hostile ships came fast upon the salvage fleet, flitting with agility\\s*belying advanced tech\\. They had equally advanced weapons, too, and with those they\\s*attacked with no mercy\\. \\\"It weren't pirates, nor military,\\\" here the spacer loses\\s*(?:his|her) cheer at a good story\\. \\\"Ludd's hells, I swear to you it weren't anything human\\.\\\"$",
+      "vi_old": "\"Trong luc ca dam con dang ngo nguoi ra nhin thi bao dong tiep can reo vang, vao vi tri chien dau,\" ho ke tiep. Nhung con tau thu dich ap sat ham doi truc vot trong chop mat, luon lach linh hoat toat len cong nghe vuot troi. Chung cung so huu vu khi hien dai khong kem, va na dan khong chut thuong tiec. \"Khong phai hai tac, cung chang phai quan doi,\" den day nguoi tho khong gian tat han ve hao hung ke chuyen. \"Dia nguc nha Ludd, toi the voi anh rang chung chang phai thu gi cua con nguoi.\"",
+      "note": "regex_replacement"
+    },
+    "jp0086": {
+      "en": "^\\*The total \"automated ship points\" are equal to the deployment points cost of all automated ships in the fleet, with a multiplier for installed AI cores - (\\d+(?:\\.\\d+)?)([x\\u00d7]) for an Alpha Core, (\\d+(?:\\.\\d+)?)([x\\u00d7]) for a Beta Core, and (\\d+(?:\\.\\d+)?)([x\\u00d7]) for a Gamma Core\\. Due to safety interlocks, ships with AI cores do not contribute to the deployment point distribution\\.$",
+      "vi_old": "*Tong \"diem tau tu dong\" bang chi phi DP cua moi tau tu dong trong ham doi, nhan them he so theo AI Core lap dat - $1x cho Alpha Core, $3x cho Beta Core, va $5x cho Gamma Core. Do khoa an toan, tau gan AI Core khong duoc tinh vao phan bo DP.",
+      "note": "regex_replacement"
+    },
+    "jp0087": {
+      "en": "^(?:He|She) turns out to be the master of a farming commune and (?:he|she) has come \\\"to town\\\" to find distributors for their product\\. (?:He|She)'s got %s units of food that has to be moved as soon as possible and if you buy it all today, you'll get an under-market price of %s per unit\\. And, (?:he|she) says with a wink, \\\"As pious folk, we need not bother with the Church.s tariff\\.\\\",$",
+      "vi_old": "Hoa ra nguoi do dung dau mot cong xa nong nghiep, \"len pho\" de tim dau ra cho san pham. Trong kho dang co %s don vi luong thuc can day di cang som cang tot; neu ban om het ngay hom nay, ban se duoc gia mem duoi muc thi truong, chi %s moi don vi. Roi nguoi do nhay mat: \"Nguoi ngoan dao nhu chung ta can gi ban tam den thue cua Giao hoi chu.\"",
+      "note": "regex_replacement"
+    },
+    "jp0088": {
+      "en": "^The base chance to be recoverable is (\\d+(?:\\.\\d+)?%) for disabled enemy ships, and (\\d+(?:\\.\\d+)?%) for your ships\\. The base chance for weapons from disabled enemy ships to be recovered is (\\d+(?:\\.\\d+)?%), and (\\d+(?:\\.\\d+)?%) for weapons from your ships\\. Ships that have broken apart have half the chance to be recoverable and always suffer lasting structural damage\\.$",
+      "vi_old": "Ti le truc vot co ban la $1 voi tau dich bi vo hieu hoa, va $2 voi tau cua ban. Ti le thu hoi vu khi co ban la $3 tu tau dich, va $4 tu tau cua ban. Tau bi vo lam doi chi con nua ti le truc vot va luon bi hu hai ket cau lau dai.",
+      "note": "regex_replacement"
+    },
+    "jp0089": {
+      "en": "^There they found a planet all shining and red\\. \\\"It weren't anything natural\\. It was all\\.\\.\\. shapes, angles, glowing like plasma\\. That's truth,\\\"\\s*(?:he|she) says quietly, \\\"I've seen Gates, sure, and orbital works big as you like\\. Ain't\\s*never seen anything Domain-made glow like that across a whole planet's face\\.\\s*Not anything that weren't a weapon, I mean\\.\\\"$",
+      "vi_old": "Tai do, ho tim thay mot hanh tinh ruc sang mot mau do. \"No chang he tu nhien. Toan la... nhung hinh khoi, goc canh, phat sang nhu plasma. Noi that day,\" ho ha giong ke tiep, \"Toi thay cong Gate roi, ca may cong trinh quy dao to nhu nui cung thay roi. Nhung chua bao gio thay thu gi cua Domain phat sang phu kin ca mat mot hanh tinh nhu the. Y toi la, tru phi no la vu khi.\"",
+      "note": "regex_replacement"
+    },
+    "jp0090": {
+      "en": "^The old spacer tells you that (.+?) did not live the experience in such\\s*stride as (?:himself|herself), and has taken to drinking themselves senseless\\s*in semi-retirement\\s*(?:on|at)\\s+([^.]+)\\.\\s*\\\"Some folks, I don't think they react well\\s*to the emergency cryo-pods\\. Like a bit o' their brain is still froze up and not coming back\\.\\\"$",
+      "vi_old": "Nguoi tho khong gian gia bao ban rang $1 khong guong day noi sau bien co do nhu minh, va da lao vao ruou che quen ngay thang khi lui ve o an tai $2. \"Co vai nguoi, toi nghi co dia ho khong hop voi khoang ngu dong khan cap. Cu nhu mot phan nao cua ho van bi dong cung va chang bao gio tan ra nua.\"",
+      "note": "regex_replacement"
+    },
+    "jp0091": {
+      "en": "^\\\"I understand why you would assume that; this is a mercenary age\\. But no, nothing quite so transactional\\. History is an uncertain trade, and such an approach would lead to expectations, disappointment, and recrimination\\. All of which I'm eager to avoid, especially the last\\.\\\" An additional wrinkle forms on\\s*(?:his|her) face at this\\.$",
+      "vi_old": "\"Toi hieu vi sao ban lai nghi vay; day la thoi dai cua tien bac ma. Nhung khong, chang co gi song phang mua ban nhu the dau. Lich su la mot nghe bap benh, va kieu lam an do se sinh ra ky vong, that vong, roi trach moc lan nhau. Toi deu muon tranh tat ca nhung thu do, nhat la dieu cuoi cung.\" Noi den day, tren mat ho lai han them mot nep nhan.",
+      "note": "regex_replacement"
+    },
+    "jp0092": {
+      "en": "^\\\"I know who you are\\\", (?:he|she) says\\. \\\"I need your help\\. If they find out what I've done\\.\\.\\. well, let's just say my future with the Path is likely to be a short one\\. So, how about this: you arrange a new identity for me, and I tell you where the base supplying the Pather cells at this colony is located\\.\\\"$",
+      "vi_old": "\"Toi biet ngai la ai,\" nguoi do thi tham. \"Toi can ngai giup. Neu bon ho phat hien ra chuyen toi da lam... cu coi nhu mang toi o con Duong chang con bao lau nua. The nay di: ngai lo cho toi mot danh tinh moi, doi lai toi se chi cho ngai biet can cu dang tiep te cho cac tieu to Pather tai thuoc dia nay nam o dau.\"",
+      "note": "regex_replacement"
+    },
+    "jp0093": {
+      "en": "^You exchange comms with the quartermaster and the very next day (?:he|she) smoothes things along with the port authorities and arranges for the quickest cargo transfer you've ever seen, trading your %s (.+?) for %s (.+?)\\. Afterward, the quartermaster sends you a personal thank-you note\\.$",
+      "vi_old": "Ban lien lac voi vien quan nhu, va ngay hom sau nguoi do da dan xep em xuoi voi cang vu, sap xep man chuyen hang nhanh nhat ban tung thay: doi %s $1 cua ban lay %s $2. Sau do, vien quan nhu con gui rieng cho ban mot buc thu cam on.",
+      "note": "regex_replacement"
+    },
+    "jp0094": {
+      "en": "^You emphasize your interest in the subject by having the spacer's drink refreshed\\.\\s*(?:He|She) shakes (?:his|her) head, \\\"Captain,\\s*I wouldn't wish my fate on you or anyone\\. Besides, I have no idea\\.\\\" A pause, then,\\s*\\\"(.+?) would - that's the pilot,\\\"\\s*(?:he|she) finally admits\\.$",
+      "vi_old": "Ban the hien su quan tam bang cach goi them cho ho mot ly nua. Ho lac dau, \"Thuyen truong a, toi khong muon day so phan cua minh cho anh hay bat cu ai dau. Hon nua, toi cung chang biet gi.\" Ngung mot lat, roi ho danh thu nhan, \"$1 thi biet day - tay phi cong ay.\"",
+      "note": "regex_replacement"
+    },
+    "jp0095": {
+      "en": "^The spacer explains that just (?:he|she) and the pilot got away in an\\s*escape pod which was only \\\"mostly\\\" malfunctioning\\. \\\"The miracle wasn't that I\\s*fixed it, it's that they could thaw enough of me out at the end of it for me to keep\\s*livin', if you call this livin'\\.\\\"$",
+      "vi_old": "Nguoi tho khong gian giai thich rang chi co ho va tay phi cong thoat duoc trong mot khoang thoat hiem chi hong \"gan het\". \"Dieu ky dieu khong phai la toi sua duoc no, ma la sau tat ca, nguoi ta van ra dong duoc du phan co the cua toi de song tiep, neu anh goi day la song.\"",
+      "note": "regex_replacement"
+    },
+    "jp0096": {
+      "en": "(?s)^\\\"Welcome, welcome, please sit! I'm sure you're wondering why I called you over\\.\\\"\\s*(?:He|She) leans in, as if conspiring, \\\"I think we can help each other, you and I\\. See, I have the information,\\\"\\s*(?:he|she) taps the book,\\s*\\\"And you have the means\\.\\\"$",
+      "vi_old": "\"Chao mung, chao mung, moi ngoi! Toi chac ban dang thac mac vi sao toi lai goi ban sang day.\"\n\nHo nho nguoi ve phia truoc nhu dang thi thut am muu, \"Toi nghi chung ta co the giup do lan nhau. The nay nhe, toi co thong tin,\" ho go nhe vao cuon sach, \"Con ban co phuong tien.\"",
+      "note": "regex_replacement"
+    },
+    "jp0097": {
+      "en": "^\\*Enemy weapon range is reduced by the total ECM rating of your deployed ships, up to a maximum of (\\d+(?:\\.\\d+)?%)\\. This penalty is reduced by the ratio of the enemy ECM rating to yours\\. Does not apply to fighters, affects all weapons including missiles\\.$",
+      "vi_old": "*Tam ban vu khi dich bi giam theo tong chi so ECM cua cac tau ban da trien khai, toi da $1. Muc giam nay suy yeu theo ti le ECM cua dich so voi ban. Khong ap dung cho Fighter, anh huong moi vu khi ke ca ten lua.",
+      "note": "regex_replacement"
+    },
+    "jp0098": {
+      "en": "^You consider a trip to (.+?) to see if you can get the exact location of\\s*this mysterious planet with its unknown technology\\. You also realize that the old spacer\\s*has fallen asleep in (?:his|her) seat, cybernetic eyes blanked out in standby mode\\.$",
+      "vi_old": "Ban can nhac mot chuyen di toi $1 xem co the moi duoc vi tri chinh xac cua hanh tinh bi an mang cong nghe la do khong. Ban cung nhan ra nguoi tho khong gian gia da thiep di tren ghe, doi mat dieu khien sinh hoc chuyen sang che do cho toi om.",
+      "note": "regex_replacement"
+    },
+    "jp0099": {
+      "en": "^As the negotiations conclude, the Tri-Tachyon (?:man|woman) leans back, rolling the stem of\\s*(?:his|her) glass between (?:his|her) fingertips\\.\\s*\\\"You didn't accept my initial offer\\\",\\s*(?:he|she) says\\. \\\"I find that reassuring\\.\\\"$",
+      "vi_old": "Khi cuoc dam phan khep lai, nguoi cua Tri-Tachyon nga lung ra ghe, xoay nhe cuong ly giua cac dau ngon tay. \"Ban da khong gat dau ngay voi loi de nghi dau tien cua toi,\" ho noi. \"Toi thay dieu do rat dang tin cay.\"",
+      "note": "regex_replacement"
+    },
+    "jp0100": {
+      "en": "^An impeccable Tri-Tachyon factioneer of completely indeterminate age has you invited to\\s*(?:his|her) booth\\.\\s*(?:He|She) appraises you coolly as\\s*(?:he|she) fills a glass from a bottle that looks to cost more than many starships\\.$",
+      "vi_old": "Mot thanh vien Tri-Tachyon chinh te den muc kho tin va khong the doan noi tuoi tac moi ban vao khoang rieng. Ho danh gia ban voi anh mat lanh lung trong luc rot ruou tu mot cai chai trong co gia con dat hon ca nhieu con tau vu tru.",
+      "note": "regex_replacement"
+    },
+    "jp0101": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% damage to ships larger than frigates if frigate, \\+(\\d+(?:\\.\\d+)?)% damage to capital ships and cruisers if destroyer\\n\\+(\\d+(?:\\.\\d+)?)% peak operating time if frigate, \\+(\\d+(?:\\.\\d+)?)% if destroyer$",
+      "vi_old": "$1+$2% sat thuong len tau lon hon Frigate neu la Frigate, +$3% len Capital/Cruiser neu la Destroyer\n+$4% thoi gian dinh cao neu la Frigate, +$5% neu la Destroyer",
+      "note": "regex_replacement"
+    },
+    "jp0102": {
+      "en": "^At a base level, able to manage up to (\\d+) administrators? and to personally govern (\\d+) colon(?:y|ies)\\. The maximum number of colonies governed personally can be exceeded at the cost of a stability penalty\\.$",
+      "vi_old": "O muc co ban, quan ly toi da $1 quan tri vien va truc tiep cai quan $2 thuoc dia. Vuot gioi han thuoc dia truc tiep cai quan se bi tru do on dinh.",
+      "note": "regex_replacement"
+    },
+    "jp0103": {
+      "en": "^The salvage chief reports that (.+) during the battle can be restored to basic functionalty\\. Recovering ships instead of breaking them for salvage will greatly reduce the salvage gained from these ships\\.$",
+      "vi_old": "Truong doi truc vot bao cao rang $1 trong tran danh co the khoi phuc hoat dong co ban. Giu lai tau thay vi ra xac se giam manh luong phe lieu thu duoc tu cac tau nay.",
+      "note": "regex_replacement"
+    },
+    "jp0104": {
+      "en": "^You also gain (.+?) points as you gain experience; these can be used to\\s*take exceptional actions - to \\\"make your own story\\\", in a way\\. The tutorial will introduce\\s*using these a bit later\\.$",
+      "vi_old": "Ban cung nhan duoc diem $1 khi tich luy kinh nghiem; chung co the dung cho nhung hanh dong phi thuong - theo kieu \"tu viet nen cau chuyen cua rieng ban\". Phan huong dan se gioi thieu cach dung chung ngay sau day.",
+      "note": "regex_replacement"
+    },
+    "jp0105": {
+      "en": "^Unfortunately, a closer analysis of the data brings to light several glaring inconsistencies\\. Looks like (?:he|she) was a bit unhinged, after all -\\s*there's nothing here worth investigating\\.$",
+      "vi_old": "Dang tiec la khi phan tich ky hon, du lieu lo ra hang loat diem mau thuan ro rang. Xem ra vi nay dau oc co van de that - o day chang co gi dang de dieu tra ca.",
+      "note": "regex_replacement"
+    },
+    "jp0106": {
+      "en": "^An old (?:man|woman) sits alone at a table,\\s*leafing through what looks like a genuine hardcopy paper book\\. As you walk by,\\s*(?:he|she) looks up and offers the seat across from (?:him|her)\\.$",
+      "vi_old": "Mot nguoi lon tuoi ngoi mot minh ben ban, lat gio thu trong nhu mot cuon sach giay that su. Khi ban di ngang qua, ho nguoc len va moi ban ngoi o chiec ghe doi dien.",
+      "note": "regex_replacement"
+    },
+    "jp0107": {
+      "en": "^\\*The total nav rating for the deployed ships of the fleet increases the top speed of all ships in the fleet, up to a maximum of (\\d+(?:\\.\\d+)?%)\\. Does not apply to fighters\\.$",
+      "vi_old": "*Tong chi so dieu huong cua cac tau da trien khai se tang toc do toi da cho toan ham doi, toi da $1. Khong ap dung cho Fighter.",
+      "note": "regex_replacement"
+    },
+    "jp0108": {
+      "en": "^(- )?Ships lost in combat have a (\\d+(?:\\.\\d+)?%) \\(if (\\d+(?:\\.\\d+)?) deployment points or higher\\) to (\\d+(?:\\.\\d+)?%) \\((\\d+(?:\\.\\d+)?) DP or lower\\) chance to avoid d-mods$",
+      "vi_old": "$1Tau mat trong tran co ti le $2 (tu $3 DP tro len) den $4 ($5 DP tro xuong) tranh duoc D-mod",
+      "note": "regex_replacement"
+    },
+    "jp0109": {
+      "en": "^You make arrangements with the farm master for pickup of the cargo from a quiet warehouse on the outskirts of (.+?) and transmit the details to your quartermaster to handle\\.$",
+      "vi_old": "Ban hen voi chu cong xa nhan lo hang tai mot nha kho vang ve o ngoai o $1, roi gui chi tiet cho vien quan nhu de lo lieu.",
+      "note": "regex_replacement"
+    },
+    "jp0110": {
+      "en": "^\\\"Ain't nothing, I'm just reading my mail,\\\"\\s*(?:he|she) growls back\\. Then laughs, and taps (?:his|her) temple\\.\\s*\\\"Swear I'll never get proper used to these things\\.\\\"$",
+      "vi_old": "\"Co gi dau, toi dang doc thu thoi,\" ho gau len dap lai. Roi bat cuoi, go tay vao thai duong. \"The la toi chang bao gio quen han duoc may thu nay.\"",
+      "note": "regex_replacement"
+    },
+    "jp0111": {
+      "en": "^\\\"You drive a hard bargain! Very well, it's a deal\\.\\\" (?:He|She) does not appear too displeased\\. You consider that the initial offer was probably on the low side\\.$",
+      "vi_old": "\"Ngai mac ca gat that day! Thoi duoc, chot ke hoach nay.\" Nguoi do xem ra chang may kho chiu. Ban tham nghi muc gia ban dau chac han von da duoc de thap.",
+      "note": "regex_replacement"
+    },
+    "jp0112": {
+      "en": "^A tough looking (?:man|woman) whose worn but well-tailored work suit bears the sigil of a crafts guild sits at a corner table bearing the remnants of a spare meal\\.$",
+      "vi_old": "Mot nguoi co ve cung coi trong bo do lao dong cu ky nhung cat may can than mang huy hieu phuong hoi thu cong dang ngoi tai ban goc, truoc mat la phan con lai cua mot bua an dam bac.",
+      "note": "regex_replacement"
+    },
+    "jp0113": {
+      "en": "^You've kept your promise to the scientist and placed the AI core in a secure container, to be shipped to (?:him|her) as soon as you're back\\s*in civilized space\\.$",
+      "vi_old": "Ban da giu loi hua voi nha khoa hoc va dat chiec AI Core vao thung bao mat, cho gui tra ngay khi quay ve vung khong gian van minh.",
+      "note": "regex_replacement"
+    },
+    "jp0114": {
+      "en": "^Let's lay in a course for (.+?)\\. You don't need to do this to travel,\\s*but it helps keep track of where you're going and how long it'll take to get there\\.$",
+      "vi_old": "Hay dat lo trinh den $1. Ban khong nhat thiet phai lam vay de bay, nhung no giup theo doi diem den va thoi gian du kien.",
+      "note": "regex_replacement"
+    },
+    "jp0115": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% to ECM rating\\* of fleet when piloting a frigate, \\+(\\d+(?:\\.\\d+)?)% when piloting a destroyer, \\+(\\d+(?:\\.\\d+)?)% for larger hulls$",
+      "vi_old": "$1+$2% chi so ECM* ham doi khi lai Frigate, +$3% khi lai Destroyer, +$4% voi tau lon hon",
+      "note": "regex_replacement"
+    },
+    "jp0116": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) to 0-flux speed boost and a high maneuverability bonus if no enemy presence nearby, \\+(\\d+(?:\\.\\d+)?) to 0-flux boost otherwise$",
+      "vi_old": "$1+$2 toc do 0-Flux va tang manh do co dong neu khong co dich o gan, +$3 neu co dich",
+      "note": "regex_replacement"
+    },
+    "jp0117": {
+      "en": "^\\\"See you again soon, somewhere!\\\"\\s*(?:he|she) says\\. \\\"In my line of work, even I don't\\s*know for sure where I'll end up in a couple of months\\.\\\"$",
+      "vi_old": "\"Som gap lai o mot noi nao do nhe!\" ho noi. \"Voi cai nghe nay cua toi, den chinh toi cung chang biet chac vai thang nua minh se dat den dau.\"",
+      "note": "regex_replacement"
+    },
+    "jp0118": {
+      "en": "^Skills that affect your piloted ship - all Combat skills, and a few skills in other aptitudes - can be made \\\"elite\\\" at the cost of a (.+?) point\\.$",
+      "vi_old": "Cac ky nang tac dong len tau ban truc tiep lai - toan bo ky nang Combat va mot so ky nang o nhanh khac - co the nang cap len \"tinh anh\" (elite) voi gia mot diem $1.",
+      "note": "regex_replacement"
+    },
+    "jp0119": {
+      "en": "^A weathered-looking (?:man|woman) whose worn but well-tailored work suit bears the sigil of a farming commune sits at a table drinking small-beer\\.$",
+      "vi_old": "Mot nguoi dan gian day suong gio trong bo do lao dong cu nhung may kheo mang huy hieu cong xa nong nghiep dang ngoi uong bia loang mot minh.",
+      "note": "regex_replacement"
+    },
+    "jp0120": {
+      "en": "^The (.+) not currently hostile, and you have been positively identified\\. Are you sure you want to engage in hostilities with one of their fleets\\?$",
+      "vi_old": "$1 hien khong thu dich voi ban, va danh tinh cua ban da bi xac dinh. Ban co chac muon giao chien voi ham doi cua ho khong?",
+      "note": "regex_replacement"
+    }
+  }
+}

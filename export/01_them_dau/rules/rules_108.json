@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_108",
+    "count": 38
+  },
+  "items": {
+    "contactPrintAcceptTextFaithful": {
+      "en": "$HeOrShe smiles, \"Blessings of Ludd be upon you, captain.\"\nOR\n\"May this agreement be blessed,\" $heOrShe says softly.\nOR\n$HeOrShe smiles, then clasps $hisOrHer hands together. \"May this labor bear sweet fruit.\"\nOR\n\"Let our works bear the fruit of harmony,\" $heOrShe says, then bows $hisOrHer head for a moment.\nOR\n\"Ludd bless,\" $heOrShe says.\nOR\n$HeOrShe nods, and says \"Blessings.\"",
+      "vi_old": "$HeOrShe mim cuoi, \"Cau phuoc lanh cua Ludd o ben ngai, thuyen truong.\"\nOR\n\"Cau mong thoa uoc nay duoc ban phuoc,\" $heOrShe noi diu dang.\nOR\n$HeOrShe mim cuoi roi chap tay. \"Cau cho cong suc nay dom hoa ket trai ngot lanh.\"\nOR\n\"Mong viec lam cua chung ta mang lai trai ngot hoa hop,\" $heOrShe noi roi cui dau mot lat.\nOR\n\"Ludd phu ho,\" $heOrShe noi.\nOR\n$HeOrShe gat dau, noi ngan gon, \"Phuoc lanh.\""
+    },
+    "contactPrintAcceptTextAristo": {
+      "en": "\"What a delightful exchange. I'm sure it'll serve well, captain.\"\nOR\n\"My thanks to you, captain,\" $heOrShe smiles. \"This will make for a splendid anecdote.\"\nOR\n\"Wonderful,\" $heOrShe says. \"Providing you with opportunity has been most diverting.\"",
+      "vi_old": "\"That la mot cuoc trao doi thu vi. Toi chac moi chuyen se suon se thoi, thuyen truong.\"\nOR\n\"Cam on ngai, thuyen truong,\" $heOrShe mim cuoi. \"Chuyen nay se thanh giai thoai tuyet hao day.\"\nOR\n\"Tuyet voi,\" $heOrShe noi. \"Trao cho ngai co hoi dung la thu tieu khien rat thi vi.\""
+    },
+    "contactPrintAcceptTextOfficial": {
+      "en": "\"Good. I should get back to filling out these forms.\"\nOR\n\"Resolved. Can I help you with anything else?\"\nOR\n\"Then it is agreed and done,\" $heOrShe nods.\nOR\n\"Good,\" $heOrShe says, \"All parties confirmed.\"",
+      "vi_old": "\"Tot roi. Toi phai quay lai dien not may bieu mau nay.\"\nOR\n\"Da giai quyet. Toi con giup duoc gi khac khong?\"\nOR\n\"Vay la da thong nhat va hoan tat,\" $heOrShe gat dau.\nOR\n\"Tot,\" $heOrShe noi, \"Cac ben deu da xac nhan.\""
+    },
+    "contactPrintAcceptTextBusiness": {
+      "en": "\"A profitable exchange for both of us, captain,\" $heOrShe says.\nOR\n\"A good deal,\" $HeOrShe smiles, \"Done and sealed.\"\nOR\n\"Always a pleasure doing business,\" $heOrShe says.\nOR\n\"I consider working with you an investment in both our futures,\" $heOrShe says, smiling.",
+      "vi_old": "\"Mot thuong vu sinh loi cho ca doi ben, thuyen truong,\" $heOrShe noi.\nOR\n\"Thoa thuan dep day,\" $HeOrShe mim cuoi, \"Chot so va dong dau.\"\nOR\n\"Luc nao lam an voi ngai cung that thoai mai,\" $heOrShe noi.\nOR\n\"Toi xem viec hop tac voi ngai la mot khoan dau tu cho tuong lai ca hai chung ta,\" $heOrShe mim cuoi noi."
+    },
+    "contactPrintAcceptTextScientist": {
+      "en": "\"I applaud your intelligent choice, captain.\"\nOR\n\"A most rational decision.\"\nOR\n\"You're smarter than you look, captain,\" $heOrShe says as if it were a compliment.\nOR\n\"I knew you'd make the logical choice,\" $heOrShe says.\nOR\n\"Good. Now I just need to calculate... \" $personName starts tapping away at a datapad. \n\n$HeOrShe looks up, \"Oh, are we done?\"\nOR\n\"Hah! I knew you'd say yes. Statistically speaking, assent was all but inevitable sooner or later.\"",
+      "vi_old": "\"Toi tan thuong lua chon thong minh cua ngai, thuyen truong.\"\nOR\n\"Mot quyet dinh het suc ly tri.\"\nOR\n\"Ngai thong minh hon ve be ngoai day, thuyen truong,\" $heOrShe noi nhu the do la mot loi khen.\nOR\n\"Toi biet ngai se dua ra lua chon logic ma,\" $heOrShe noi.\nOR\n\"Tot. Gio toi chi can tinh toan...\" $personName bat dau go thoan thoat len datapad.\n\n$HeOrShe nguoc len, \"O, chung ta xong roi a?\"\nOR\n\"Ha! Toi biet ngai se dong y ma. Xet ve mat thong ke, som muon gi thi cai gat dau cung la dieu tat yeu.\""
+    },
+    "contactPrintAcceptTextVillain": {
+      "en": "A slow smile grows on $hisOrHer face. \"A most delectable agreement, captain.\"\nOR\n\"The pleasure is all mine, I'm sure,\" $heOrShe says darkly.\nOR\n\"Good, good,\" $heOrShe says quietly, then in almost a whisper, \"You will be so very useful to me.\"",
+      "vi_old": "Mot nu cuoi cham rai no tren guong mat. \"Mot thoa thuan ngot ngao lam thay, thuyen truong.\"\nOR\n\"Han hanh la cua toi, chac chan roi,\" $heOrShe noi day am anh.\nOR\n\"Tot, tot lam,\" $heOrShe noi khe, roi gan nhu thi tham, \"Ngai se con rat huu ich voi toi day.\""
+    },
+    "contactPrintAcceptTextPather": {
+      "en": "$HeOrShe nods reverently, \"By Ludd's will we do this.\"\nOR\n$HeOrShe makes a sign of supplication, \"We walk the Path together.\"",
+      "vi_old": "$HeOrShe gat dau thanh kinh, \"Theo y chi cua Ludd, chung ta hanh dong.\"\nOR\n$HeOrShe lam dau khan nguyen, \"Chung ta cung buoc tren Con Duong.\""
+    },
+    "contactPrintDeclineTextGeneric": {
+      "en": "\"Well, let me know if you change your mind.\"\nOR\n$HeOrShe seems to think things over. \"Perhaps next time.\"\nOR\n\"Oh well.\" $HeOrShe shrugs.\nOR\n\"Right,\" $heOrShe says, \"I'm sure I can figure out some alternative.\"\nOR\n$HeOrShe nods, brow furrowed, and says \"I understand.\"\nOR\nA look of disappointment crosses $hisOrHer face, but $heOrShe simply shrugs.\nOR\n$HeOrShe looks thoughtful, \"I see, captain. Your loss I suppose.\"\nOR\n\"It's a missed opportunity, captain, but it's your decision.\"",
+      "vi_old": "\"Vay thi neu doi y cu bao toi nhe.\"\nOR\n$HeOrShe co ve can nhac lai. \"Co le de lan sau.\"\nOR\n\"Thoi vay.\" $HeOrShe nhun vai.\nOR\n\"Ro roi,\" $heOrShe noi, \"Toi chac se xoay so duoc phuong an khac.\"\nOR\n$HeOrShe gat dau, chau may noi, \"Toi hieu.\"\nOR\nNet that vong thoang qua guong mat, nhung $heOrShe chi nhun nhe vai.\nOR\n$HeOrShe thoang ve tram ngam, \"Toi hieu roi, thuyen truong. Thiet thoi cua ngai thoi.\"\nOR\n\"That dang tiec vi bo lo co hoi nay, thuyen truong, nhung do la quyet dinh cua ngai.\""
+    },
+    "genericGreetingNeedTOff": {
+      "en": "After a short wait, your connection request is accepted. The $manOrWoman starts to speak, then glances off-screen and closes the connection, leaving you looking at static.\n\nYou realize that you'll need to come back with your transponder turned off before you're able to do business with this person.",
+      "vi_old": "Sau mot luc cho doi, yeu cau ket noi duoc chap nhan. Nguoi o dau day ben kia ($manOrWoman) dinh mo loi, nhung roi liec mat ra ngoai khung hinh va ngat ket noi ngay, de lai man hinh day nhieu song.\n\nBan nhan ra minh phai tat Transponder roi moi quay lai lam an voi nguoi nay duoc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "genericGreetingNeedClearance": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"You'll need to sort out your issues with the port authority and get docking clearance before we can do any sort of business.\"",
+      "vi_old": "Sau mot luc cho doi, yeu cau ket noi duoc chap nhan.\n\n\"Ngai can giai quyet xong rac roi voi ban quan ly cang va xin giay phep cap ben truoc khi chung ta co the ban bat ky thuong vu nao.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "genericGreetingNeedNoPatrols": {
+      "en": "After a short wait, your connection request is accepted. The $manOrWoman starts to speak, then glances off-screen and closes the connection, leaving you looking at static.\n\nYou realize that you'll need to come back without attracting the attention of patrols before you're able to do business with this person.",
+      "vi_old": "Sau mot luc cho doi, yeu cau ket noi duoc chap nhan. Nguoi o dau day ben kia ($manOrWoman) dinh mo loi, nhung roi liec mat ra ngoai khung hinh va ngat ket noi ngay, de lai man hinh day nhieu song.\n\nBan nhan ra minh phai quay lai ma khong thu hut su chu y cua cac doi tuan tra thi moi lam an voi nguoi nay duoc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "genericGreetingNeedNoPatrolsUW": {
+      "en": "After a short wait, your connection request is accepted. The $manOrWoman starts to speak, then glances off-screen and closes the connection, leaving you looking at static.\n\nYou realize that you'll need to come back without attracting the attention of patrols before you're able to do business with this person.",
+      "vi_old": "Sau mot luc cho doi, yeu cau ket noi duoc chap nhan. Nguoi o dau day ben kia ($manOrWoman) dinh mo loi, nhung roi liec mat ra ngoai khung hinh va ngat ket noi ngay, de lai man hinh day nhieu song.\n\nBan nhan ra minh phai quay lai ma khong thu hut su chu y cua cac doi tuan tra thi moi lam an voi nguoi nay duoc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "cheapComBlurb": {
+      "en": "\"I have a large stockpile of surplus $cheapCom_commodityName available at a low price.\"",
+      "vi_old": "\"Toi dang co mot kho hang du thua $cheapCom_commodityName can thanh ly voi gia thap.\""
+    },
+    "cheapComOfferOption": {
+      "opts_en": [
+        "Ask about the surplus $cheapCom_commodityName"
+      ],
+      "opts_vi_old": [
+        "Hoi ve lo hang du thua $cheapCom_commodityName"
+      ]
+    },
+    "cheapComBlurbBar": {
+      "en": "A $cheapCom_manOrWoman in a cheap business suit sips a reasonably priced drink, occasionally tapping at $hisOrHer TriPad in consternation.",
+      "vi_old": "Mot $cheapCom_manOrWoman trong bo vest doanh nhan re tien nham nhi ly do uong gia phai chang, thinh thoang lai go vao chiec TriPad voi ve lo au."
+    },
+    "cheapComOfferOptionBar": {
+      "opts_en": [
+        "Talk to the concerned $cheapCom_manOrWoman in a cheap business suit"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $cheapCom_manOrWoman lo au trong bo vest re tien"
+      ]
+    },
+    "cheapComOfferTextLocalBar": {
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cheapComOfferTextRemoteBar": {
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cheapComOfferTextLocal": {
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cheapComOfferTextRemote": {
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cheapComTextLocal": {
+      "en": "\"It would come out to,\" $heOrShe squints at $hisOrHer TriPad, \"There- $cheapCom_quantity units of $cheapCom_commodityName for $cheapCom_pricePerUnit per unit. If you can help me clear out this warehouse, it'd do me a real favor.\"",
+      "vi_old": "\"Tinh ra thi,\" $heOrShe nheo mat nhin chiec TriPad, \"Day - $cheapCom_quantity don vi $cheapCom_commodityName voi gia $cheapCom_pricePerUnit moi don vi. Neu ngai giup toi don sach cai kho nay thi dung la cuu nguy lon.\""
+    },
+    "cheapComTextRemote": {
+      "en": "\"There's a surplus stockpile of $cheapCom_quantity units of $cheapCom_commodityName $cheapCom_marketOnOrAt $cheapCom_marketName - that's $cheapCom_dist light-years away - that I can let you have at $cheapCom_pricePerUnit per unit, or $cheapCom_totalPrice total. You'd need to talk to $cheapCom_personPost $cheapCom_personName to make the arrangement.\"",
+      "vi_old": "\"Dang co mot kho hang du thua gom $cheapCom_quantity don vi $cheapCom_commodityName ($cheapCom_marketOnOrAt $cheapCom_marketName) - cach day $cheapCom_dist nam anh sang - toi co the de lai cho ngai voi gia $cheapCom_pricePerUnit moi don vi, tong cong $cheapCom_totalPrice. Ngai se can trao doi voi $cheapCom_personPost $cheapCom_personName de thu xep viec nhan hang.\""
+    },
+    "cheapComTextLocalBar": {
+      "en": "$HeOrShe looks up, \"You're a trader, running a merchant fleet?\" You mumble something inconclusive. \"Oh, that's perfect,\" $heOrShe says.\n\n\"I need to clear out a warehouse as soon as possible,\" $heOrShe shows you $hisOrHer datapad - a cheap TriPad knockoff, now that you see it more closely. \"Right now it's full of $cheapCom_quantity units of $cheapCom_commodityName. If you could help me get rid of them I'd accept a price as low as $cheapCom_pricePerUnit credits per unit. That's a real bargain!\"\n\n$HeOrShe puts down the datapad. \"So what do you think?\"",
+      "vi_old": "$HeOrShe nguoc nhin ban, \"Ngai la thuong nhan, dang van hanh ham doi buon ban dung khong?\" Ban am u mot cau khong ro rang. \"O, tuyet qua,\" $heOrShe noi.\n\n\"Toi can don sach mot nha kho cang som cang tot,\" $heOrShe gio chiec datapad ra - nhin ky thi chi la hang nhai re tien cua TriPad. \"Hien tai trong kho dang chat day $cheapCom_quantity don vi $cheapCom_commodityName. Neu ngai giup toi day duoc lo hang nay di, toi san sang ban voi gia re chi $cheapCom_pricePerUnit Credits moi don vi. Qua hoi roi!\"\n\n$HeOrShe dat chiec datapad xuong ban. \"Ngai thay sao?\""
+    },
+    "cheapComTextRemoteBar": {
+      "en": "$HeOrShe looks up, \"You're a trader, running a merchant fleet?\" You mumble something inconclusive. \"Oh, that's perfect,\" $heOrShe says.\n\n\"We've got a stockpile of $cheapCom_quantity units of $cheapCom_commodityName $cheapCom_marketOnOrAt $cheapCom_marketName that we need to get rid of as soon as possible - that's $cheapCom_dist light-years away. If you could help me out, I'd accept $cheapCom_pricePerUnit credits per unit, which makes it $cheapCom_totalPrice total. A real bargain, captain!\"\n\n$HeOrShe shows you $hisOrHer TriPad displaying a comms contact ID, \"Here, you'd need to speak with my associate, $cheapCom_personName to finalize the sale. I mean, if you're interested.\"",
+      "vi_old": "$HeOrShe nguoc nhin ban, \"Ngai la thuong nhan, dang van hanh ham doi buon ban dung khong?\" Ban am u mot cau khong ro rang. \"O, tuyet qua,\" $heOrShe noi.\n\n\"Chung toi dang co mot lo hang du thua gom $cheapCom_quantity don vi $cheapCom_commodityName ($cheapCom_marketOnOrAt $cheapCom_marketName) can giai phong cang som cang tot - cach day $cheapCom_dist nam anh sang. Neu ngai giup duoc, toi chot gia $cheapCom_pricePerUnit Credits moi don vi, tong cong $cheapCom_totalPrice. Mot mon hoi that su day, thuyen truong!\"\n\n$HeOrShe cho ban xem man hinh TriPad hien ma lien lac, \"Day, ngai can lien he voi cong su cua toi la $cheapCom_personName de hoan tat giao dich. Y toi la, neu ngai co hung thu.\""
+    },
+    "cheapComPickupGreeting": {
+      "en": "\"Ah, it's $playerName isn't it? You must be here to pick up $cheapCom_quantity units of $cheapCom_commodityName for $cheapCom_pricePerUnit credits per unit,\" $heOrShe taps at a TriPad, nodding, \"We can get you set right up if you're prepared to receive the cargo now.\"",
+      "vi_old": "\"A, ngai la $playerName dung khong? Chac ngai toi nhan $cheapCom_quantity don vi $cheapCom_commodityName voi gia $cheapCom_pricePerUnit Credits moi don vi,\" $heOrShe cham vao chiec TriPad, gat dau. \"Chung toi co the chuyen hang ngay neu ngai da san sang tiep nhan.\"",
+      "opts_en": [
+        "Pick up the $cheapCom_commodityName",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Nhan lo hang $cheapCom_commodityName",
+        "Ngat kenh lien lac"
+      ]
+    },
+    "cheapComPickupOptionSel": {
+      "en": "\"Thank you for taking this off my hands.\"",
+      "vi_old": "\"Cam on ngai da ganh giup lo hang nay.\""
+    },
+    "proComBlurb": {
+      "en": "\"I need to procure a quantity of $proCom_commodityName.\"\nOR\n\"I require delivery of a cargo of $proCom_commodityName.\"\nOR\n\"I need a shipment of $proCom_commodityName.\"",
+      "vi_old": "\"Toi can thu mua mot luong $proCom_commodityName.\"\nOR\n\"Toi can giao mot lo hang $proCom_commodityName.\"\nOR\n\"Toi dang thieu mot chuyen hang $proCom_commodityName.\""
+    },
+    "proComBlurbAristo": {
+      "en": "\"I have judged it prudent to maintain a modest stockpile of $proCom_commodityName. Perhaps I could pay you to facilitate the acquisition?\"",
+      "vi_old": "\"Toi nhan thay can duy tri mot kho du tru vua phai $proCom_commodityName de phong than. Co le toi nen tra cong de ngai thu xep viec thu mua nay chu?\""
+    },
+    "proComOfferOption": {
+      "opts_en": [
+        "Ask about the $proCom_commodityName procurement"
+      ],
+      "opts_vi_old": [
+        "Hoi ve hop dong thu mua $proCom_commodityName"
+      ]
+    },
+    "proComBlurbBar": {
+      "en": "A handful of commodity traders downing caffeine-spiked drinks seems to be giving a $proCom_manOrWoman some disappointing news.",
+      "vi_old": "Mot nhom nho lai buon hang hoa dang uong voi tung ngum do uong pha caffein, duong nhu vua bao tin that vong cho mot $proCom_manOrWoman."
+    },
+    "proComBlurbBarUnderworld": {
+      "en": "A pack of seedy-looking traders passing around a narco-stick seem to give a $proCom_manOrWoman disappointing news.",
+      "vi_old": "Mot dam lai buon bam tron dang chuyen tay nhau dieu thuoc phe, ra ve vua dem tin khong vui den cho mot $proCom_manOrWoman."
+    },
+    "proComOfferOptionBar": {
+      "opts_en": [
+        "Talk to the $proCom_manOrWoman who looks disappointed by the commodity traders"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $proCom_manOrWoman dang that vong vi dam lai buon"
+      ]
+    },
+    "proComOfferOptionBarUnderworld": {
+      "opts_en": [
+        "Talk to the $proCom_manOrWoman who looks disappointed by the seedy-looking traders"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $proCom_manOrWoman dang that vong vi dam lai buon bam tron"
+      ]
+    },
+    "proComOfferBeginBar": {
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "proComOfferBegin": {
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "proComTextLocal": {
+      "en": "\"I require $proCom_quantity units of $proCom_commodityName delivered here as soon as possible. It's a rush job so I'll pay over market value, $proCom_pricePerUnit per unit.\"",
+      "vi_old": "\"Toi can $proCom_quantity don vi $proCom_commodityName giao den day cang som cang tot. Day la don gap nen toi se tra cao hon gia thi truong, $proCom_pricePerUnit moi don vi.\""
+    },
+    "proComTextLocalUnderworld": {
+      "en": "\"I need $proCom_quantity units of $proCom_commodityName delivered right here as soon as possible. I don't care where it comes from or how it gets done, so long as it gets here.\"\n\n\"Because I appreciate your... efficiency, let's call it, I'm willing to pay you a generous $proCom_pricePerUnit per unit. Agreed?\"",
+      "vi_old": "\"Toi can $proCom_quantity don vi $proCom_commodityName giao ngay tai day cang som cang tot. Toi chang quan tam hang lay tu dau hay lam cach nao, mien la co mat dung hen.\"\n\n\"Vi toi rat tran trong... su hieu qua cua ngai, cu goi the di, nen toi san long tra hao phong $proCom_pricePerUnit moi don vi. Chot chu?\""
+    },
+    "proComTextRemote": {
+      "en": "\"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName - that's $proCom_dist light-years away. Due to the importance of this shipment, I'll ensure that you're paid $proCom_pricePerUnit per unit, which makes for a total of $proCom_totalPrice credits.\"\n\n\"$proCom_PersonPost $proCom_personName will receive the shipment from you $proCom_marketOnOrAt $proCom_marketName and deliver payment upon completion.\"",
+      "vi_old": "\"Toi can $proCom_quantity don vi $proCom_commodityName giao den $proCom_marketName - cach day $proCom_dist nam anh sang. Vi lo hang nay rat quan trong, toi dam bao ngai se nhan duoc $proCom_pricePerUnit moi don vi, tong cong $proCom_totalPrice Credits.\"\n\n\"$proCom_PersonPost $proCom_personName se tiep nhan lo hang ($proCom_marketOnOrAt $proCom_marketName) va thanh toan ngay khi hoan tat.\""
+    }
+  }
+}

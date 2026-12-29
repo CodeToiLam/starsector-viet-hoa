@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_011",
+    "count": 52
+  },
+  "items": {
+    "ngcSpacerPicked": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ngcPickSecondShip": {
+      "en": "In addition, your fleet includes...",
+      "vi_old": "Ngoai ra, ham doi cua ban con co...",
+      "opts_en": [
+        "A Kite-class shuttle, under the command of an experienced subordinate",
+        "A Shepherd class drone tender, with a cargo of heavy machinery"
+      ],
+      "opts_vi_old": [
+        "Mot chiec tau con lop Kite, do thuoc ha giau kinh nghiem lai",
+        "Mot chiec tau drone lop Shepherd, cho day may moc nang"
+      ]
+    },
+    "ngcDifficulty": {
+      "en": "Select the campaign difficulty level. \"Easy\" is recommended for a first-time player.",
+      "vi_old": "Chon do kho cho chien dich. Nguoi choi moi nen chon \"Easy\" (De).",
+      "opts_en": [
+        "Normal",
+        "Easy"
+      ],
+      "opts_vi_old": [
+        "Binh thuong (Normal)",
+        "De (Easy)"
+      ],
+      "highlights": [
+        "25%",
+        "500",
+        "50%"
+      ]
+    },
+    "ngcWithTutorial": {
+      "opts_en": [
+        "Start with tutorial!"
+      ],
+      "opts_vi_old": [
+        "Bat dau kem huong dan!"
+      ]
+    },
+    "ngcSkipTutorial": {
+      "opts_en": [
+        "Skip it"
+      ],
+      "opts_vi_old": [
+        "Bo qua huong dan"
+      ]
+    },
+    "ngcSkipTutorialNoSkip": {
+      "opts_en": [
+        "Skip it"
+      ],
+      "opts_vi_old": [
+        "Bo qua huong dan"
+      ]
+    },
+    "convDefault": {
+      "en": "You transmit the comms ID and wait for the system to establish a connection.",
+      "vi_old": "Ban truyen ma lien lac va doi he thong ket noi."
+    },
+    "convDefaultGreeting": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Hello. What do you want?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Chao. Anh muon gi?\""
+    },
+    "defaultGreetingIgnore": {
+      "en": "After a short wait, your connection request is denied.",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi bi tu choi.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "defaultGreetingIgnoreB": {
+      "en": "After a short wait, your connection request is denied.",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi bi tu choi.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "convDefaultGreetingSoldier": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Comms open, state your request.\"\nOR\nThe comms resolve to show $Post $personLastName sitting stiffly. \n\n\"Channel clear, go ahead.\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Kenh mo, neu yeu cau.\"\nOR\nHinh anh ro dan, $Post $personLastName ngoi thang tung.\n\n\"Kenh thong thoang, noi di.\""
+    },
+    "convDefaultGreetingSoldierTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Comms open.\" $HeOrShe looks down, frowning. \"Not receiving a valid ident-tag. You should check your comms unit for malfunction.\"\nOR\nThe comms resolve to show $Post $personLastName sitting stiffly. \n\n\"Channel clear, go ahead... hold.\" With a frown, $heOrShe consults a datapad. \"Not receiving a confirm ping for your ident-tag. You'll want to get your comms suite checked, as you're currently against regs.\" ",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Kenh mo.\" $HeOrShe cui xuong, chau may. \"Khong thay ma dinh danh hop le. Anh nen kiem tra lai bo lien lac di.\"\nOR\nHinh anh ro dan, $Post $personLastName ngoi thang tung.\n\n\"Kenh thong thoang, noi... khoan da.\" $heOrShe chau may xem datapad. \"Khong nhan duoc tin hieu xac nhan dinh danh. Anh dang vi pham quy dinh day, kiem tra may lien lac di.\""
+    },
+    "convDefaultGreetingFaithful": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Blessings be upon you. How may I assist?\"\nOR\nThe comms resolve to show $personName, who brings $hisOrHer hands together in greeting.\n\n\"Providence provides. What may I offer you this day?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Cau phuc lanh den voi anh. Toi giup gi duoc?\"\nOR\nHinh anh hien ra $personName, $hisOrHer chap hai tay chao.\n\n\"Quan Phong che cho. Hom nay toi co the giup gi?\""
+    },
+    "convDefaultGreetingPather": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Bless this day, for it brings us one closer to Armageddon.\"\nOR\nThe comms resolve to show $personName, who brings $hisOrHer hands together in greeting.\n\n\"Blessed be our Path, and righteous our hatred of sin,\" $heOrShe says, then looks up.\nOR\nThe connection cycles, glitches, and finally resolves through whatever aging equipment the $post is using.\n\n$HeOrShe looks up, \"With hammer and fiery sword, I greet you.\"\nOR\nAfter a short wait, your connection request is accepted despite a series of protocol mismatch warnings.\n\n\"Praise these end-times, with hammer in hand!\" the $post says in greeting.",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Cau cho ngay hom nay duoc ban phuoc, vi no dua chung ta gan hon toi ngay tan the.\"\nOR\nHinh anh hien ra $personName chap tay $hisOrHer chao.\n\n\"Phuoc thay Con Duong chung ta, va chinh truc thay long cam ghet toi loi,\" $heOrShe noi roi nguoc nhin.\nOR\nKet noi chap chon, nhieu song roi moi hien hinh qua thiet bi cu ky cua $post.\n\n$HeOrShe nguoc nhin: \"Voi cay bua va thanh kiem ruc lua, xin chao nguoi.\"\nOR\nSau mot luc cho, ket noi mo bat chap hang loat canh bao sai giao thuc.\n\n\"Ngoi khen thoi man kiep nay, bua vung trong tay!\" $post chao."
+    },
+    "convDefaultGreetingSpacer": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Aye, what's your business?\"\nOR\nThe comms visuals resolve after several attempts, though with occasional flickers. $PersonName seems to be using an old or rad-damaged comms unit.\n\n\"Bright stars and long burns. How can I be helping?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"U, co chuyen gi vay?\"\nOR\nHinh anh chap chon vai lan moi hien ro. Co ve $PersonName dang dung bo dam cu nat hoac dinh buc xa.\n\n\"Sao sang va hanh trinh dai nhe. Toi giup gi duoc?\""
+    },
+    "convDefaultGreetingSpacerTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Aye, what's your business?\" $HeOrShe gives you a funny look. \"Transponder off, huh. Malfunction, sure. Do I want to know what's going on?\" \nOR\nThe comms visuals resolve after several attempts, though with occasional flickers. $PersonName seems to be using an old or rad-damaged comms unit.\n\n\"Bright stars and long burns. How can I be helping, ah...\" $HeOrShe raises an eyebrow. \"Not getting a valid ident-tag from your comms. Not going to accuse you of running dark, nope. But a bit of advice - you'll want to mind your regs if you don't want a surprise inspection.\" ",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"U, co chuyen gi?\" $HeOrShe nhin ban day an y. \"Tat transponder a. Hong may, dung roi. Lieu toi co nen biet chuyen gi khong day?\"\nOR\nHinh anh chap chon moi hien ro. Co ve $PersonName dung may cu.\n\n\"Sao sang va hanh trinh dai. Toi giup gi duoc, a...\" $HeOrShe nhuong may. \"Khong thay ma dinh danh tu bo dam anh. Khong buoc toi anh chay ngam dau nhe. Nhung khuyen that - coi chung quy dinh neu khong muon bi kiem tra dot xuat.\""
+    },
+    "convDefaultGreetingAristo": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Salutations dear captain. What brings you to me?\"\nOR\nAfter a short wait, your connection request is accepted.\n\n\"Ah, captain $playerName.\" $HeOrShe looks at you expectantly. \"Was this about something I am paying you to do?\"\nOR\nThe comms resolve to $personName's face - distracted by something off-display. \"Oh you've interrupted- well, fine, fine. The damage is done.\"\n\n\"You!\" This, said to someone off-display, \"You can finish up later, I must take this.\"\n\n$PersonName turns to you finally, \"-Well go on, what could be so important?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Kinh chao thuyen truong quy men. Dieu gi dua anh toi tim toi?\"\nOR\nSau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"A, Thuyen truong $playerName.\" $HeOrShe nhin cho doi. \"Chuyen nay lien quan den viec toi dang tra tien cho anh a?\"\nOR\nHinh anh hien ra $personName dang lo dang nhin ra ngoai man hinh. \"O anh cat ngang - thoi, duoc roi. Lo roi.\"\n\n\"Cau kia!\" Quay sang ai do ben ngoai, \"De do lat lam tiep, toi phai nghe cuoc goi nay.\"\n\nCuoi cung $PersonName quay lai ban: \"-Vay noi di, chuyen gi ma quan trong den the?\""
+    },
+    "convDefaultGreetingOfficial": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"This is $Post $personName. How may I be of service?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Day la $Post $personName. Toi co the phuc vu gi?\""
+    },
+    "convDefaultGreetingOfficialToff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"This is $Post $personName.\"\n\nA troubled expression crosses $hisOrHer face. \"Captain, I'm afraid there's a minor malfunction in your comms suite - I'm not seeing a valid ident-tag with your full manifest. You'll want to get that fixed, I'm sure.\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Day la $Post $personName.\"\n\nMot ve ban khoan luot qua mat $hisOrHer. \"Thuyen truong, e rang bo lien lac cua anh dang truc trac nho - toi khong thay ma dinh danh kem ban ke khai. Anh chac se muon sua som day.\""
+    },
+    "convDefaultGreetingBusiness": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Welcome, welcome! What business do you have with me today?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Chao mung, chao mung! Hom nay chung ta lam an gi nao?\""
+    },
+    "convDefaultGreetingBusinessToff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Welcome, welcome! What's the first order of business?\"\n\nA pause. \"Oh, looks like your comms' ident-tag got corrupted. Might want to check your equipment.\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Chao mung, chao mung! Co phi vu gi dau tien nao?\"\n\nMot khoang lang. \"O, hinh nhu ma dinh danh bo dam anh bi loi roi. Nho kiem tra thiet bi nhe.\""
+    },
+    "convDefaultGreetingScientist": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Greetings! I'm very busy, so just tell me what you want.\"\nOR\nAfter a short wait, your connection request is accepted.\n\n\"Hello, hello,\" $heOrShe says, barely looking up from amidst a jumble of diagrams and datasets floating in $hisOrHer virtual workspace. \"What do you need?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Chao! Toi dang rat ban, nen noi thang anh muon gi di.\"\nOR\nSau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"Chao, chao,\" $heOrShe noi, gan nhu chang ngan len khoi mo so do va du lieu troi noi quanh $hisOrHer. \"Anh can gi?\""
+    },
+    "convDefaultGreetingVillain": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Why, what a delicious little $shipOrFleet you have there captain. What brings you to my humble orbit?\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"O, $shipOrFleet cua anh trong ngon lanh qua, thuyen truong. Gio nao dua anh den quy dao khiem ton cua toi vay?\""
+    },
+    "convDefaultGreetingVillainToff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Why, what a delicious little $shipOrFleet you have there captain. What brings you to my humble orbit?\"\n\nA smile flickers on $hisOrHer lips. \"And without an active transponder. Naughty, naughty.\"",
+      "vi_old": "Sau mot luc cho, yeu cau ket noi duoc chap nhan.\n\n\"O, $shipOrFleet cua anh trong ngon lanh qua, thuyen truong. Gio nao dua anh den quy dao khiem ton cua toi vay?\"\n\nMot nu cuoi thoang qua moi $hisOrHer. \"Lai con tat transponder nua chu. Hu qua nha.\""
+    },
+    "convDefaultGreeting2": {
+      "en": "\"Anything else I can do for you?\"\nOR\n\"Oh, it's you. Did you forget something?\"\nOR\n$HeOrShe looks up, \"Oh, hello again.\"",
+      "vi_old": "\"Toi con giup duoc gi nua khong?\"\nOR\n\"O, lai la anh. Quen gi a?\"\nOR\n$HeOrShe ngan len: \"O, chao lan nua.\""
+    },
+    "convDefaultGreeting2Toff": {
+      "en": "\"Oh, it's you,\" $heOrShe says. \"Ident-tag still not working, huh.\"\nOR\n\"Ah, did you forget something?\" $heOrShe asks. \"I'm still not getting your auto-ID. I'll have to reboot my comms system once we're done here.\"\nOR\n$HeOrShe looks up, \"Oh, hello again. Still getting an error on your comms info-tag, by the way. Might want to get that looked at.\"",
+      "vi_old": "\"O, lai la anh,\" $heOrShe noi. \"Ma dinh danh van hong a.\"\nOR\n\"A, quen gi a?\" $heOrShe hoi. \"Toi van chua thay auto-ID cua anh. Xong viec chac phai khoi dong lai he thong.\"\nOR\n$HeOrShe ngan len: \"O, chao lan nua. A ma van loi ma dinh danh bo dam day nhe, nho kiem tra di.\""
+    },
+    "convDefaultGreeting2aristo": {
+      "en": "\"Yes? I expect there's something more you need.\"",
+      "vi_old": "\"Vang? Toi doan anh van con can them dieu gi do.\""
+    },
+    "convDefaultGreeting2official": {
+      "en": "\"$PlayerSirOrMadam, yes.\" $HeOrShe gives you a glance. \"You really should get your comms looked at, it's technically a minor violation to have an inoperative ident-tag.\"",
+      "vi_old": "\"$PlayerSirOrMadam, vang.\" $HeOrShe lieu nhin ban. \"Anh that su nen sua bo lien lac di, de hong ma dinh danh ve ky thuat la vi pham nhe day.\""
+    },
+    "convDefaultGreeting2business": {
+      "en": "\"Yes, what is it?\" $HeOrShe says. \"I should be charging by the minute.\"",
+      "vi_old": "\"Co chuyen gi the?\" $HeOrShe noi. \"Le ra toi phai tinh tien theo phut day.\""
+    },
+    "convDefaultGreeting2villain": {
+      "en": "\"Oh, you've returned?\" $HeOrShe puts on a look of false concern. \"And so soon; I dare not ask.\"",
+      "vi_old": "\"O, quay lai roi a?\" $HeOrShe lam ve lo lang gia tao. \"Som the; khong dam hoi ly do dau.\""
+    },
+    "convDefaultGreeting2soldier": {
+      "en": "\"Acknowledged. This is $personLastName,\" $heOrShe barks. \"Go ahead.\"",
+      "vi_old": "\"Xac nhan. Day la $personLastName,\" $heOrShe nat. \"Noi di.\""
+    },
+    "convDefaultGreeting2faithful": {
+      "en": "\"Good day, again,\" $heOrShe says. \"Pray tell your purpose.\"",
+      "vi_old": "\"Chao anh lan nua,\" $heOrShe noi. \"Xin cho biet muc dich.\""
+    },
+    "convDefaultGreeting2pather": {
+      "en": "\"Your path returns,\" $heOrShe says. \"Pray tell your purpose.\"",
+      "vi_old": "\"Con duong cua anh lai dan ve day,\" $heOrShe noi. \"Xin cho biet muc dich.\""
+    },
+    "convDefaultGreeting2spacer": {
+      "en": "\"Hail again, $personLastName. What's your need?\"",
+      "vi_old": "\"Lai chao, $personLastName. Can gi nao?\""
+    },
+    "convDefaultGreeting2scientist": {
+      "en": "\"You again?\" $HeOrShe gives you a quick glance. \"Yes, yes, I'm here. What is it now?\"",
+      "vi_old": "\"Lai anh a?\" $HeOrShe lieu nhanh. \"U, u, toi nghe day. Gio lai chuyen gi?\""
+    },
+    "convDefaultGreetingActive": {
+      "en": "\"Hello? Uh, you know, never mind. Wrong comms ID.\"",
+      "vi_old": "\"Alo? A, thoi bo di. Nham ma lien lac roi.\""
+    },
+    "addMHubOption": {
+      "opts_en": [
+        "$mh_openOptionText"
+      ],
+      "opts_vi_old": [
+        "$mh_openOptionText"
+      ]
+    },
+    "addMhubCloseOption": {
+      "opts_en": [
+        "\"I'll need to think about it.\""
+      ],
+      "opts_vi_old": [
+        "\"De toi suy nghi them.\""
+      ]
+    },
+    "convOptionLeave": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "convOptionLeavePolite": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "convEnd": {
+      "en": "You cut the comm link.",
+      "vi_old": "Ban ngat ket noi lien lac."
+    },
+    "convEndPolite": {
+      "en": "You cut the comm link after exchanging a few pleasantries.",
+      "vi_old": "Ban ngat ket noi sau vai cau xa giao lich su."
+    },
+    "convEndRude": {
+      "en": "The comms are cut rather abruptly.\nOR\nThe link is immediately terminated.\nOR\nThe image snaps to static, the link rudely broken before both parties' comms could acknowledge the command.",
+      "vi_old": "Kenh lien lac bi cat dot ngot.\nOR\nDuong truyen lap tuc bi ngat.\nOR\nMan hinh vut tat thanh nhieu song, ben kia cup may tho lo khong them doi xac nhan."
+    },
+    "playerOptionsVSContactingNPC": {
+      "en": "As you get near $entityName, you get an incoming comm request.",
+      "vi_old": "Khi ban lai gan $entityName, co mot yeu cau ket noi den.",
+      "opts_en": [
+        "Accept the comm request",
+        "Ignore it"
+      ],
+      "opts_vi_old": [
+        "Chap nhan ket noi",
+        "Bo qua"
+      ]
+    },
+    "npcCommsDecline": {
+      "en": "You decline the comms request and continue on your way.",
+      "vi_old": "Ban tu choi yeu cau ket noi va tiep tuc hanh trinh."
+    },
+    "convTMStart": {
+      "en": "\"Do you want to complete the mission successfully?\"",
+      "vi_old": "\"Anh co muon hoan thanh nhiem vu thanh cong khong?\"",
+      "opts_en": [
+        "Yes",
+        "No"
+      ],
+      "opts_vi_old": [
+        "Co",
+        "Khong"
+      ]
+    },
+    "convTMStartNPCInitiated": {
+      "en": "You accept the comm request.\n\n\"Do you want to complete the mission successfully?\"",
+      "vi_old": "Ban chap nhan ket noi.\n\n\"Anh co muon hoan thanh nhiem vu thanh cong khong?\"",
+      "opts_en": [
+        "Yes",
+        "No"
+      ],
+      "opts_vi_old": [
+        "Co",
+        "Khong"
+      ]
+    },
+    "generic_refuseToDealKnownInhospitable": {
+      "en": "After a short wait, your connection request is accepted. $personName looks at you for a while before speaking.\n\n\"And why would someone on the wrong side of $marketName's authorities want to get in touch with me?\"\n\nYou consider that perhaps coming back with your transponder off and without attracting any undue attention might be a better approach.",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo. $personName nhin ban mot hoi roi moi noi.\n\n\"Ma tai sao mot ke dang bi chinh quyen $marketName ghe lanh lai muon lien he voi toi chu?\"\n\nBan nghi co le quay lai khi da tat transponder va it gay chu y se khon ngoan hon.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "mpm_greetingNeedTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"What? A shipment of $mpm_commodityName? I'm afraid I wouldn't know anyone interested in that sort of thing.\"\n\nOn the balance of things, perhaps waltzing into port without you turning your transponder off in order to get in touch with an underworld figure, wasn't the best idea you've ever had.",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n\"Cai gi? Lo hang $mpm_commodityName a? Toi so minh khong quen ai hung thu voi thu do dau.\"\n\nNghi lai thi cu ngang nhien vao cang khong tat transponder de tim nguoi cua gioi ngam qua la khong phai y hay.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "mpm_greetingEnough": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Greetings! I've been waiting for this $mpm_commodityName shipment.\"",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n\"Chao mung! Toi dang cho lo hang $mpm_commodityName nay day.\""
+    },
+    "mpm_greetingNotEnough": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Greetings! I've been waiting for this $mpm_commodityName shipment. ... and I see that you don't have it yet. Well, you still have some time.\"",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n\"Chao mung! Toi dang cho lo hang $mpm_commodityName nay... ma thay anh chua mang theo a. Thoi, van con thoi gian ma.\""
+    },
+    "mpm_greetingEnoughIllegal": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"So, I hear you've got the stuff.\"",
+      "vi_old": "Sau mot luc cho, ket noi duoc mo.\n\n\"Nghe noi anh co hang roi ha.\""
+    }
+  }
+}

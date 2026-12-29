@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_010",
+    "count": 73
+  },
+  "items": {
+    "anhCantinaAskStartCap": {
+      "en": "The old man looks like a hermit who's been living out in the wastes for countless cycles. His robes are dusty, his skin creased and tanned.\n\nHe smiles mysteriously as you approach, and you can see he is accompanied by a mop-haired kid, a youth of not yet 20 cycles.\n\n\"I have a feeling that you're not the captain we're looking for,\" he says amiably. \"Your $shipOrFleet is far too large. We seek simple transport, not a warfleet.\"\n\nWith that, he puts his hands together and gives a nod, almost a bow.",
+      "opts": [
+        "Return to the bar"
+      ]
+    },
+    "anhCantinaAskStart": {
+      "en": "The old man looks like a hermit who's been living out in the wastes for countless cycles. His robes are dusty, his skin creased and tanned.\n\nHe smiles mysteriously as you approach, and speaks both to you and the mop-haired kid, more a youth of not yet 20 cycles.\n\n\"I have a good feeling about this one.\""
+    },
+    "anhCantinaAskAccept": {
+      "opts": [
+        "\"Okay, you have a deal.\""
+      ]
+    },
+    "anhCantinaAskTransport": {
+      "opts": [
+        "\"Let me guess- you need transport, no need to involve the authorities.\""
+      ]
+    },
+    "anhCantinaAskFeelings": {
+      "opts": [
+        "\"I'd be careful about trusting your feelings around here, old man.\""
+      ]
+    },
+    "anhCantinaAskRobot": {
+      "opts": [
+        "\"What's with the robot, got some kind of AI in there?\""
+      ]
+    },
+    "anhCantinaAskTerroristA": {
+      "opts": [
+        "\"If you're some kind of terrorist, I don't want to know.\""
+      ]
+    },
+    "anhCantinaAskTerroristB": {
+      "opts": [
+        "\"If you're some kind of terrorist, I want to know.\""
+      ]
+    },
+    "anhCantinaAskTerroristC": {
+      "opts": [
+        "\"If you're some kind of terrorist, I want to charge more.\""
+      ]
+    },
+    "anhCantinaAskTerroristD": {
+      "opts": [
+        "\"It's probably best that I not ask.\""
+      ]
+    },
+    "anhCantinaDenyHot": {
+      "opts": [
+        "\"The job sounds too hot for me. Find another captain.\""
+      ]
+    },
+    "ankCantinaDeny": {
+      "opts": [
+        "\"Not worth my time. Find someone else.\""
+      ]
+    },
+    "anhCantinaTransport": {
+      "en": "\"You are quite correct, captain,\" the old man says. \"You shall be paid 10,000 credits upon arrival in Volturn, in the Askonia system. It is as you say: we should like to avoid any patrols or inspections.\"",
+      "opts": [
+        "\"It's a deal.\"",
+        "\"Why do the authorities want you so badly?\""
+      ]
+    },
+    "anhCantinaAuthorities": {
+      "en": "The youth starts to speak, \"Because he's a- \" and the old man lifts a finger in warning, shutting the kid up.\n\n\"Just some old history that most people have forgotten by now. It is best that you not ask, I think.\""
+    },
+    "anhCantinaKnowMore": {
+      "en": "The old man makes a show of exchanging a glance with the kid, who looks worried. \"I don't think we look like terrorists, do you?\""
+    },
+    "anhCantinaDontLookTerrorists": {
+      "en": "The old man's smile returns, like he expected you to say this."
+    },
+    "anhCantinaChargeMore": {
+      "en": "The old man nods like he expected this. The kid looks offended, \"We could buy an old ship for that much! I bet I could get it working in no time, then we just-\" the old man raises a hand to quiet him.\n\n\"I can offer you 17,000 credits upon arrival,\" he says calmly, \"and no more.\"\n\nThe kid crosses his arms and sulks."
+    },
+    "anhCantinaFeelings": {
+      "en": "\"They led you to me, did they not?\" he says, as if it means anything.\n\nThe kid gets a look of awe, eating this line up like ancient wisdom.",
+      "opts": [
+        "\"Sure, whatever.\"",
+        "\"I suppose they did.\""
+      ]
+    },
+    "anhCantinaFeelings2": {
+      "en": "The old man says nothing, the hint of a smile on his lips. The kid looks back and forth between you and the old man, waiting to see what will happen next."
+    },
+    "anhCantinaRobot": {
+      "en": "\"You don't need to worry about our little friend here,\" the old man says.",
+      "opts": [
+        "\"I don't need to worry about it.\"",
+        "\"Actually, I need to know if that thing is safe.\""
+      ]
+    },
+    "anhCantinaRobot1": {
+      "en": "The old man nods, satisfied."
+    },
+    "anhCantinaRobot2": {
+      "en": "The kid finds his tongue. \"Of course it's safe! We bought it from some scavengers and then I took it apart and put it back together myself.\" \n\nIt sounds like he's been holding back an outburst this whole time.\n\n\"I can fix anything!\" he adds.",
+      "opts": [
+        "\"Sure. If I need some farm equipment repaired I'll let you know.\"",
+        "\"I could use a junior engineer in my fleet.\"",
+        "\"So what's this about, old man?\""
+      ]
+    },
+    "anhCantinaRobot3": {
+      "en": "This sets the kid off. \n\n\"I'm not just some dune-farmer,\" the youth says, raising his voice, \"I'm a great pilot just like-\" the old man reaches out and touches him on the shoulder. The kid takes the hint.\n\n\"What my young friend means to say is that we have another task in mind.\""
+    },
+    "anhCantinaRobot4": {
+      "en": "The youth is taken aback by this respect granted to him by a space captain. He looks like he's actually thinking about it. \"I can't, I mean thank you, but I'm a great pilot just like-\" the old man reaches out, holding him back. \n\n\"What my young friend means to say is that his destiny lies elsewhere.\"\n"
+    },
+    "anhCantinaRobot5": {
+      "en": "\"A simple run to Volturn. You'll be paid and then you can forget all about us,\" the old man says, his mysterious smile returning."
+    },
+    "anhCantinaDeny": {
+      "en": "The anger and disappointment on the kid's face is palpable. The old man puts a hand on his shoulder, with just a small motion diverting the rush of youthful emotion.\n\nAs you step away, you overhear the old man speaking softly, \"There is another...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhCantinaAccept": {
+      "en": "You make arrangements for the old man, the youth, and their robot to be shuttled to your $shipOrFleet.\n\nThey don't seem especially dangerous. Surely no one in the Hegemony or Sindrian Diktat is putting much effort into tracking their movements.",
+      "opts": [
+        "Return to the bar"
+      ]
+    },
+    "anhDiktatPatrolGreeting": {
+      "en": "\"Captain,\" the Sindrian Diktat officer says in a level tone, \"We have reason to believe that you carry a terrorist known to the Sindrian Security Directorate.\"\n\n$HeOrShe barely lifts a finger, and a supplementary data package is transmitted to you. Your comms officer attaches the contents to a secondary display: it's the old man from Asharu. Much younger in this looping holo, wearing the military uniform of some minor polity instead of robes.\n\n\"It would expedite my investigation if this individual found his way to my flagship.\" $HeOrShe smiles the coldest, smallest smile in the Sector.",
+      "opts": [
+        "\"I'll need a moment to review my passenger manifest.\" (stall)",
+        "\"I'm transporting a couple sand farmers. It's a charitable act.\"",
+        "\"You have no right to kidnap my passengers.\"",
+        "\"That isn't going to happen.\"",
+        "Cut the comm link"
+      ]
+    },
+    "anhDiktatPatrolStall": {
+      "en": "The Diktat officer gives the barest nod. Your comms officer takes this as a cue to freeze the transmission.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolStall2": {
+      "en": "In a briefing room, the old man watches the holo of his younger self with a wistful smile. The kid is there, looking terrified. Their robot beeps and performs some kind of idling cycle.",
+      "opts": [
+        "\"Care to explain?\"",
+        "\"I don't want to know.\""
+      ]
+    },
+    "anhDiktatPatrolStall30": {
+      "en": "Unfortunately the kid speaks up. \"Wow, is that you? I knew it! You were part of-\" The old man holds up a hand to stop the outburst. He closes his eyes."
+    },
+    "anhDiktatPatrolStall3": {
+      "en": "\"Now there's a man I have not seen in a long, long time,\" he says quietly. \"By now, even I was starting to think he might be dead.\"\n\nHe looks to you now, a glimmer of that younger self appearing in his face. \"Give me over to them, captain. The boy must go to Volturn without me. He will be safe if they have me.\"\n\nThe kid is aghast. \"No!\" he shouts, \"They'll kill you!\"",
+      "opts": [
+        "\"I'm not handing anyone to the Diktat.\"",
+        "\"As you wish.\"",
+        "\"No, this ends here. I'm handing you all over.\""
+      ]
+    },
+    "anhDiktatPatrolStall3No": {
+      "en": "The old man looks more tired than surprised. \n\nThe kid shouts, \"Great! You can fight 'em off with your $shipOrFleet! I can help at the gunnery station, I'm a great shot. I promise I'll be careful and-\"\n\nYou and the old man exchange a look. \"Come, young one,\" the old man says, taking the youth by the shoulder. \"We must let the good captain get to work.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolStall3Yes": {
+      "en": "\"What!?\" the kid shouts, \"You can't do that. You have to fight! You have a $shipOrFleet! You're just going to let those Diktat goons order you around?\" He lunges at you, and is bodily intercepted by the arm of one of your guards. After a yelp and a moment of struggle, the kid folds to an electrostun rod.\n\nThe old man does not give the commotion even a glance. Instead, his eyes are steady on yours. Looking deeply for something.\n\n\"He has so much to learn, $playerName.\" He looks thoughtful, \"Fate may surprise us yet.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolStall3All": {
+      "en": "\"What!?\" the kid shouts, \"You can't do that! You're just-\" he lunges at you, and is bodily intercepted by the arm of one of your guards. After a yelp and a moment of struggle, the kid folds to an electrostun rod.\n\nThe old man does not give the commotion even a glance. Instead, his eyes are steady on yours. Looking deeply for something.\n\n\"So this is how you choose, $playerName.\" He looks thoughtful, \"Fate may surprise us yet.\"",
+      "opts": [
+        "\"Take them away.\""
+      ]
+    },
+    "anhDiktatPatrolGreetingAgain": {
+      "en": "The Diktat officer looks less patient now, the polite smile barely a memory. \n\n\"Captain,\" $heOrShe says in full knowledge of your lies, and knowing you know $heOrShe knows, \"I trust you've thoroughly reviewed your passenger manifest.\""
+    },
+    "anhDiktatPatrolAgainOptionA": {
+      "opts": [
+        "\"I have someone of interest to transfer to your flagship, officer.\""
+      ]
+    },
+    "anhDiktatPatrolAgainOptionB": {
+      "opts": [
+        "\"I have some persons of interest to transfer to your flagship, officer.\""
+      ]
+    },
+    "anhDiktatPatrolAgainOptionC": {
+      "opts": [
+        "\"I'm transporting a couple sand farmers. It's a charitable act.\""
+      ]
+    },
+    "anhDiktatPatrolAgainOptionD": {
+      "opts": [
+        "\"You have no right to kidnap my passengers.\""
+      ]
+    },
+    "anhDiktatPatrolRights": {
+      "en": "The smile disappears, like it barely existed. \n\n\"I see.\"\n\nThe Diktat officer turns away, motioning to $hisOrHer bridge crew, \"In the name of the Supreme Executor I order you to power down your systems and prepare to be boarded,\" then looks back over $hisOrHer shoulder, and adds \"Our search will be... thorough.\"",
+      "opts": [
+        "\"No, that isn't going to happen.\"",
+        "\"I'm transporting a couple sand farmers. It's a charitable act.\"",
+        "Allow the search"
+      ]
+    },
+    "anhDiktatPatrolSearch": {
+      "en": "The Diktat troopers sent to search your fleet seem more interested in bullying your crew and breaking delicate machinery than performing a legitimate search.\n\nYour passengers are easily hidden, but you can tell by the expression on your engineering chief's face that serious damage has been done.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolSearch2": {
+      "en": "\"All glory to the Lion of Sindria,\" $personRank $personLastName with a final smirk before severing the comm-link.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "anhDiktatPatrolNope": {
+      "en": "\"Then,\" $heOrShe seems to find pleasure in $hisOrHer words for the first time, \"You are resisting a lawful search performed under the authority of the Supreme Executor. A hostile act of terrorism against our dear Sindrian Diktat.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolBluff": {
+      "en": "\"Transporting sand farmers,\" the Diktat officer repeats, \"For charity.\"\n\nMore than a hint of disbelief slips out at the final word.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolBluff1": {
+      "en": "Then anger cracks across $hisOrHer face, \"That is the most preposterous lie I've ever-\" \n\nA ping from the other bridge comes across the comms, interrupting the beginning of $hisOrHer tirade. The Diktat officer gives you a killing look then exchanges quiet words with some underlings; your comms officer gives you a tentative nod.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolBluff2": {
+      "en": "Your quick-thinking bridge crew has provided a fake manifest on your behalf, of course.\n\nOf course they would have a plausible but misleading pre-generated crew and passenger manifest ready for just such a situation. If you offered it with enough confidence - and very little delay - it might just work.\n\nYou wait with saintly patience as the Diktat officer has an underling run the fake manifest through the latest Diktat search and verification algorithms.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhDiktatPatrolMixedEnd": {
+      "en": "The old man goes calmly to the shuttle for transfer.\n\n\"Your service to the Supreme Executor will be noted in the official records,\" the Diktat $personRank says as if $heOrShe is reading a script for $hisOrHer bridge crew. \"Your loyalty to the Great Movement is commended, and the reward for turning in a known terrorist will now be transferred to your accounts.\"\n\n$PersonRank $personLastName performs a bizarre salute and shouts something about \"final victory\"; your comms officer manages to extract you from the comms-link without further exchange.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "anhDiktatPatrolBothEnd": {
+      "en": "You have the old man and the kid transferred to the Sindrian Diktat flagship. They even want the robot \"for evidence\", so you have that old piece of junk sent as well.\n\n\"Your service to the Supreme Executor will be noted in the official records,\" $personRank $personLastName says like $heOrShe is reading a script for $hisOrHer bridge crew. \"Your loyalty to the Great Movement is commended, and your reward for turning in a known terrorist and his accomplice will now be transferred.\"\n\n$HeOrShe performs a bizarre salute and shouts something about \"final victory\"; your comms officer manages to extract you from the comm-link without further engagement.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "anhDiktatPatrolHostileEnd": {
+      "en": "\"We shall take no prisoners!\" the Diktat officer shouts, \"Those who harbor terrorists are themselves terrorists, and will be treated as-\"\n\nThe link cuts out. Your comms officer gives you an apologetic look.",
+      "opts": [
+        "\"Battle stations.\""
+      ]
+    },
+    "anhDiktatPatrolBluffEnd": {
+      "en": "You hear an angry call of \"Run it again!\" that perhaps was not intended to get picked up by comms. It takes a few more minutes. \n\n\"Very well,\" the Diktat officer says with what sounds like clenched teeth, \"Your manifest has been verified. Technically.\"\n\nWith a sharp motion, $heOrShe signals to $hisOrHer comms to cut the link.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "anhDiktatPatrolQuestEnd": {
+      "en": "And that's the end of it. You start to wonder how things might have gone differently if you'd carried out the job and snuck what was clearly some kind of former military officer and his protege into contact with a faction of the Askonian underground... \n\nYou call to navigation to lay in a new course.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhCheckCompletionCont": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhCheckCompletion": {
+      "en": "You receive a comms transmission from an obviously illicit orbital repeater which provides directions to a dropoff point for the old man, the kid, and their robot. And the promise of anonymous payment.\n\nAs they walk down the shuttle's ramp, the kid exclaims, \"Wow, a planet made entirely of water!\"",
+      "opts": [
+        "\"It's just a moon, kid. With a rocky core.\"",
+        "Let it go"
+      ]
+    },
+    "anhCheckCompletion2": {
+      "en": "The kid manages not to look disappointed at this revelation."
+    },
+    "anhCheckCompletionOnlyKid": {
+      "en": "You receive a comms transmission from an obviously illicit orbital repeater which provides directions to a dropoff point for the kid, and their robot. And the promise of payment.\n\nThe kid walks sullenly down the shuttle's ramp, his loyal robot trundling behind. As he steps onto the rolling deckplates of Volturn, he looks back.\n\n\"Take care of yourself, I guess,\" he says. \"That's what you're best at, isn't it.\"",
+      "opts": [
+        "\"We all do what we gotta do to survive, kid.\"",
+        "Let it go"
+      ]
+    },
+    "anhCheckCompletionOnlyKidReroute": {
+      "en": "He looks like he's going to take the bait, but the robot bleeps at him, defusing his anger."
+    },
+    "anhCheckCompletionOnlyKid2": {
+      "en": "The kids gives you a look, a mix of sadness and a checked rage that you can tell will risk boiling over for a long time to come.\n\nHe turns to his robot. \"Com'on, let's go,\" he says."
+    },
+    "anhCompletedButNoDocking": {
+      "en": "You're unable to safely deliver your passengers to Volturn right now.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "anhCompleteDelivery": {
+      "en": "The old man smiles and simply says, \"Thank you, my friend,\" then turns up the hood of his robe and leads the strange party into the underworld of Volturn."
+    },
+    "umbraWarbossHelpFightOption": {
+      "opts": [
+        "\"I want to help you fight the Diktat. What can I do?\""
+      ]
+    },
+    "umbraWarbossHelpFight1": {
+      "en": "\"Oh, you're one of those? Easy! Just go kill some Sindies,\" with a laugh, $heOrShe mimes shooting a pistol.\n\n\"Any questions?\""
+    },
+    "umbraWarbossHelpFight1b": {
+      "en": "\"Oh, it's you asking? Imoinu warned me about you.\" \n\n\"Guess it doesn't hurt to give some free advice - listen, it's easy. Just go kill some Sindies,\" $heOrShe mimes shooting a pistol.\n\n\"Now I don't know what spy-game you're playing, but watch your back.\" $HeOrShe smirks, \"I'm watching mine 'round you, truth.\""
+    },
+    "ImoinuGreetDefault": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to Andrada,\" she says as a greeting. \"What do you want?\""
+    },
+    "ImoinuGreetDefaultNice": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to Andrada,\" she says as a greeting. \"Captain $playerName, it's good to see you.\""
+    },
+    "ImoinuGreetDefaultLiar": {
+      "en": "\"$playerName the liar.\" She scowls. \"Didn't I tell you to go suck vacuum?\"\nOR\n\"The liar returns.\" She sniffs, and somehow looks down at you through the comms.\n\n\"Back to waste my time?\""
+    },
+    "ImoinuGreetDefaultAgain": {
+      "en": "\"Back again.\" She gives you a look. \"Did you forget something?\"\nOR\n\"Didn't you just comms?\" She looks annoyed. \"Out with it.\""
+    },
+    "ImoinuGreetDefaultAgainNice": {
+      "en": "\"Back again.\" She gives you a look. \"Can I help you with something?\"\nOR\n\"Didn't you just comms?\" She raises an eyebrow.\n\n\"Well, out with it.\""
+    },
+    "ImoinuGreetDefaultSDR": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to all Andradas,\" she says as a greeting. \"What do you want?\""
+    },
+    "ImoinuGreetPostSDR": {
+      "en": "\"Yeah, what is it?"
+    },
+    "ImoinuGreetPostSDRsad": {
+      "en": "\"Oh. $PlayerName.\" She looks tired. \"What are you here for?\""
+    },
+    "ImoinuGreetPostSDRhappy": {
+      "en": "\"Captain,\" she says in greeting, defiant as ever. \"Welcome to Askonia.\""
+    },
+    "ImoinuGreetPostSDRblowup": {
+      "en": "\"$PlayerName,\" she says, defiant as ever."
+    }
+  }
+}

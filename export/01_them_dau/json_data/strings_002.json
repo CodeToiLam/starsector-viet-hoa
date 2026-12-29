@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "source": "data/strings/strings.json",
+    "mode": "add_diacritics",
+    "part": "strings_002",
+    "count": 58
+  },
+  "items": {
+    "fleetInteractionDialog.recoveryReport": {
+      "en": "After the battle, $crewRecovered crew and $marinesRecovered marines were rescued from lifepods and intact compartments in the wrecks.",
+      "vi_old": "Sau tran chien, $crewRecovered thuy thu va $marinesRecovered thuy quan da duoc cuu khoi khoang thoat hiem va cac khoang tau con nguyen ven."
+    },
+    "fleetInteractionDialog.enemyShipBoardable": {
+      "en": "Your forces are preparing to begin salvage operations, when suddenly an enemy ship's systems come back online. A quick scan picks up $numLifeSigns lifesign(s) on board.",
+      "vi_old": "Luc luong cua ban dang chuan bi truc vot thi dot nhien mot tau dich khoi dong lai he thong. May quet nhanh phat hien $numLifeSigns dau hieu su song tren tau."
+    },
+    "fleetInteractionDialog.engageBoardableDisabled": {
+      "en": "Your forces engage the enemy ship, and a few well-placed shots quickly neutralize it.",
+      "vi_old": "Luc luong cua ban tan cong con tau dich, chi vai phat ban chuan xac da nhanh chong vo hieu hoa no."
+    },
+    "fleetInteractionDialog.engageBoardableDestroyed": {
+      "en": "Your forces engage the enemy ship. A huge explosion blanks out the viewscreens shortly after a few shots impact its damaged hull, and all that's left when visuals come back online is a slowly expanding ball of debris.",
+      "vi_old": "Luc luong cua ban tan cong con tau dich. Mot vu no lon lam trang man hinh chi sau vai loat dan trung than tau hu hai; khi hinh anh tro lai chi con mot dam manh vo dang tan ra cham rai."
+    },
+    "fleetInteractionDialog.engageBoardableEscaped": {
+      "en": "Your forces move to engage the enemy ship, but its crew is able to bring the drive field back online at the last moment and it manages to get away.",
+      "vi_old": "Luc luong cua ban lao vao danh chan, nhung thuy thu doan dich kip kich hoat truong dong luc vao phut chot va thoat than."
+    },
+    "fleetInteractionDialog.letBoardableGo": {
+      "en": "Your forces stand down and let the enemy ship get away.",
+      "vi_old": "Luc luong cua ban ha sung va de con tau dich roi di."
+    },
+    "fleetInteractionDialog.boardingTaskForceSelectedOneShip": {
+      "en": "On receiving its orders, $boardingTaskForceShips moves in to approach the enemy ship.",
+      "vi_old": "Nhan lenh, $boardingTaskForceShips tien lai ap sat con tau dich."
+    },
+    "fleetInteractionDialog.boardingTaskForceSelectedMultiple": {
+      "en": "On receiving their orders, $boardingTaskForceShips move in to approach the enemy ship.",
+      "vi_old": "Nhan lenh, $boardingTaskForceShips tien lai ap sat con tau dich."
+    },
+    "fleetInteractionDialog.boardingApproachDock": {
+      "en": "A hard dock with the enemy hull is established and the assault teams quickly override the security systems on airlocks and blast temporary access points in weakened sections of the hull.",
+      "vi_old": "Doi tau cap cung truc tiep vao than dich; cac to dot kich nhanh chong be khoa cua ap suat va dat min pha lo xuyen qua nhung mang giap yeu."
+    },
+    "fleetInteractionDialog.boardingApproachLaunch": {
+      "en": "Assault teams are launched from about a kilometer out and approach the hull in waves, using personal propulsion systems to brake on the final approach. The defenders have an opportunity to fire on the landing forces with impunity until enough teams land to push inside the hull.",
+      "vi_old": "Cac to dot kich duoc phong ra tu khoang cach mot kilomet, dung bo day ca nhan de giam toc khi tiep can. Ben phong thu co co hoi na dan thoai mai cho den khi du quan bam duoc vao than tau."
+    },
+    "fleetInteractionDialog.boardingOutcomeSelfDestruct": {
+      "en": "As your assault teams start to overcome resistance inside the enemy ship, it self-destructs. Most of the men and women in the boarding party are killed by the explosion.",
+      "vi_old": "Ngay khi doi dot kich bat dau ap dao ben trong, con tau dich kich hoat tu huy. Phan lon chien si trong to do bo da thiet mang trong vu no."
+    },
+    "fleetInteractionDialog.boardingOutcomeShipLost": {
+      "en": "The $boardingTaskForceShipName is destroyed.",
+      "vi_old": "Con $boardingTaskForceShipName bi pha huy."
+    },
+    "fleetInteractionDialog.boardingOutcomeShipDamaged": {
+      "en": "The $boardingTaskForceShipName is seriously damaged.",
+      "vi_old": "Con $boardingTaskForceShipName bi hu hai nghiem trong."
+    },
+    "fleetInteractionDialog.boardingOutcomeTaskForceLost": {
+      "en": "The entire task force docked with the enemy ship is destroyed.",
+      "vi_old": "Toan bo to tau cap man cung tau dich da bi pha huy."
+    },
+    "fleetInteractionDialog.boardingOutcomeTaskForceLostPartial": {
+      "en": "Some of the ships docked with the enemy ship when it exploded are destroyed, while the rest take serious damage.",
+      "vi_old": "Mot so tau cap man khi tau dich phat no da bi pha huy, so con lai hu hai nang."
+    },
+    "fleetInteractionDialog.boardingOutcomeTaskForceDamaged": {
+      "en": "Fortunately, none of the ships in the task force are destroyed.",
+      "vi_old": "May man la khong co con tau nao trong to dot kich bi pha huy."
+    },
+    "fleetInteractionDialog.boardingOutcomeSuccess": {
+      "en": "After overcoming all organized resistance and sweeping every compartment, the commander of the boarding party reports the enemy ship secured and ready to accept a prize crew.",
+      "vi_old": "Sau khi dep sach moi su chong cu co to chuc va ra soat tung khoang, chi huy doi dot kich bao cao da kiem soat con tau dich, san sang don thuy thu doan tiep quan."
+    },
+    "fleetInteractionDialog.boardingOutcomeTooDamaged": {
+      "en": "After overcoming all organized resistance and sweeping every compartment, the commander of the boarding party reports the enemy ship secured. Unfortunately, collateral damage from the fighting has crippled core ship systems beyond repair.",
+      "vi_old": "Sau khi dep sach moi su chong cu co to chuc va ra soat tung khoang, chi huy doi dot kich bao cao da chiem duoc tau dich. Dang tiec la giao tranh da pha hong cac he thong loi khong the sua chua."
+    },
+    "fleetInteractionDialog.boardingOutcomeEscape": {
+      "en": "The entrenched enemy forces are able to hold back your assault teams long enough to finish engine repairs and get away.",
+      "vi_old": "Quan dich co thu thanh cong, cam chan du lau de hoan tat sua chua dong co va chay thoat."
+    },
+    "fleetInteractionDialog.boardingCleanEscapeMissedLaunch": {
+      "en": "At the last moment, the enemy ship regains propulsion and is able to alter its trajectory enough to avoid most of the incoming attackers, gaining enough time to get away. After a recovery effort, $boardingCrewLost crew and $boardingMarinesLost marine(s) remain unaccounted for.",
+      "vi_old": "Vao phut chot, tau dich khoi phuc duoc luc day va be lai du de ne phan lon quan dot kich, tranh thu thoi gian thoat than. Sau khi tim kiem, $boardingCrewLost thuy thu va $boardingMarinesLost thuy quan van mat tich."
+    },
+    "fleetInteractionDialog.boardingNoMarines": {
+      "en": "You have no marines available to conduct boarding operations. Somewhat unhelpfully, an automated system chimes in with a projection that a boarding operation would have zero chance of success.",
+      "vi_old": "Ban khong co thuy quan (Marines) de to chuc do bo. Khong may huu ich lam, he thong tu dong thong bao ty le thanh cong bang 0."
+    },
+    "fleetInteractionDialog.boardingProjection": {
+      "en": "You have $marines marine(s) available. According to simulations run by a gamma-level AI, a boarding operation would have a $boardingSuccessChance chance of success.",
+      "vi_old": "Ban dang co $marines thuy quan. Theo mo phong cua AI cap gamma, ty le thanh cong cua cuoc do bo vao khoang $boardingSuccessChance."
+    },
+    "fleetInteractionDialog.boardingCasualtyReport": {
+      "en": "An after-action assessment indicates $boardingMarinesLost marine(s) lost during the fighting.",
+      "vi_old": "Danh gia sau hanh dong cho thay da mat $boardingMarinesLost thuy quan trong cuoc giao tranh."
+    },
+    "fleetInteractionDialog.friendlyShipBoardable": {
+      "en": "The crew of one of your disabled ships has effected enough repairs for critical systems to come back online. If it's able to regain propulsion, it might be able to rejoin your fleet.",
+      "vi_old": "Thuy thu doan tren mot tau bi vo hieu hoa cua ban da sua kip cac he thong toi quan trong. Neu lay lai duoc luc day, no co the quay ve doi hinh."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableDisabled": {
+      "en": "Unfortunately, enemy ships close in and fire a few well-placed shots to eliminate any chance of that.",
+      "vi_old": "Dang tiec, tau dich ap sat va na vai phat chuan xac, dap tat moi hy vong do."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableDestroyed": {
+      "en": "Unfortunately, enemy ships close in and fire on it before further repairs could be completed. A stray shot must have collapsed the reactor containment field - the ship explodes, leaving behind a slowly expanding field of debris.",
+      "vi_old": "Dang tiec, tau dich ap sat va khai hoa truoc khi kip sua xong. Mot vien dan lac han da lam sap truong chua lo phan ung - con tau no tung, chi con lai dam manh vo troi dat."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableEscaped": {
+      "en": "Before the enemy can close in, engine repairs are completed and the ship gets away to rejoin your fleet.",
+      "vi_old": "Truoc khi dich kip ap sat, dong co da sua xong va con tau thoat duoc de tro ve ham doi."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableLetGo": {
+      "en": "The enemy forces stand down and let the ship complete its repairs and limp away to rejoin your fleet.",
+      "vi_old": "Quan dich ngung tan cong, de con tau hoan tat sua chua va let ve ham doi."
+    },
+    "fleetInteractionDialog.lastFriendlyShipRepairs": {
+      "en": "You take command of the $boardableShipName, quickly organizing repair teams. If it's able to regain propulsion, you might be able to get away.",
+      "vi_old": "Ban tiep quan con $boardableShipName, khan truong dieu phoi doi sua chua. Neu khoi phuc duoc luc day, ban van co co hoi thoat than."
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableDisabled": {
+      "en": "Unfortunately, enemy ships close in and fire a few well-placed shots to eliminate any chance of that.",
+      "vi_old": "Dang tiec, tau dich ap sat va na vai phat chuan xac, dap tat moi hy vong do."
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableDestroyed": {
+      "en": "Unfortunately, enemy ships close in and fire on it before further repairs could be completed. A stray shot must have collapsed the reactor containment field - the ship explodes, leaving behind a slowly expanding field of debris.",
+      "vi_old": "Dang tiec, tau dich ap sat va khai hoa truoc khi kip sua xong. Mot vien dan lac han da lam sap truong chua lo phan ung - con tau no tung, chi con lai dam manh vo troi dat."
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableEscaped": {
+      "en": "Before the enemy can close in, engine repairs are completed and you're able to get away!",
+      "vi_old": "Truoc khi dich kip ap sat, dong co da sua xong va ban da thoat duoc!"
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableLetGo": {
+      "en": "The enemy forces stand down and let your ship complete repairs and limp away.",
+      "vi_old": "Quan dich ngung tan cong, de con tau sua xong va let roi khoi chien truong."
+    },
+    "fleetInteractionDialog.finalOutcomeNoShipsLeft": {
+      "en": "The last thing you remember is the sudden burst of acceleration as the escape pod you're in tears away from your doomed ship.",
+      "vi_old": "Dieu cuoi cung ban con nho la cu giat gia toc manh khi khoang thoat hiem lao ra khoi con tau sap no tung."
+    },
+    "fleetInteractionDialog.creditsLootedReport": {
+      "en": "Salvage crews are able to recover $creditsLooted credit(s) from CPU cores still active in the wreckage.",
+      "vi_old": "Cac doi truc vot da thu hoi duoc $creditsLooted Credits tu nhung loi CPU con hoat dong trong dong do nat."
+    },
+    "fleetInteractionDialog.selectedFlagship": {
+      "en": "You transfer command to $flagship for the upcoming engagement.",
+      "vi_old": "Ban chuyen quyen chi huy sang $flagship cho tran giao tranh sap toi."
+    },
+    "fleetInteractionDialog.noSalvageReport": {
+      "en": "There's no salvage to be had.",
+      "vi_old": "Khong co gi de truc vot."
+    },
+    "fleetInteractionDialog.noSalvageReportPlayerDidNothing": {
+      "en": "Your $playerFleetOrShip does not participate in salvage operations due to its limited contributions throughout the encounter.",
+      "vi_old": "$playerFleetOrShip cua ban khong duoc tham gia truc vot vi dong gop qua it trong tran dau."
+    },
+    "fleetInteractionDialog.salvageReportPlayer": {
+      "en": "Your $playerFleetOrShip is able to participate in salvage operations due to its contributions throughout the encounter.",
+      "vi_old": "$playerFleetOrShip cua ban duoc tham gia truc vot nho nhung dong gop trong tran dau."
+    },
+    "fleetInteractionDialog.crashMothballSelectedOneShip": {
+      "en": "Your order $crashMothballList to power down all combat systems to avoid the risk of malfunctions during battle. The ship's crew directs all available resources to keep the engines running as smoothly as possible.",
+      "vi_old": "Ban ra lenh cho $crashMothballList tat toan bo he thong chien dau de tranh hong hoc khi vao tran. Thuy thu doan don het tai nguyen de giu dong co chay muot nhat co the."
+    },
+    "fleetInteractionDialog.crashMothballSelectedMultiple": {
+      "en": "Your order $crashMothballList to power down all combat systems to avoid the risk of malfunctions during battle. The ship's crews direct all available resources to keep the engines running as smoothly as possible.",
+      "vi_old": "Ban ra lenh cho $crashMothballList tat toan bo he thong chien dau de tranh hong hoc khi vao tran. Thuy thu doan don het tai nguyen de giu dong co chay muot nhat co the."
+    },
+    "fleetInteractionDialog.tooltipCrashMothball": {
+      "en": "Some of your ships suffer from low combat readiness and could experience malfunctions during battle.\n\nTheir combat systems can be powered down to avoid malfunctions and allow the ships to make their best speed to escape.",
+      "vi_old": "Mot so tau cua ban co do san sang chien dau (CR) thap va de bi truc trac trong tran.\n\nCo the tam tat toan bo he thong chien dau de tranh hong hoc va giup chung chay het toc luc rut lui."
+    },
+    "fleetInteractionDialog.tooltipCrashMothballUnavailable": {
+      "en": "All of your ships are ready for combat and do not run the risk of suffering malfunctions.",
+      "vi_old": "Tat ca tau cua ban deu san sang chien dau, khong co nguy co truc trac."
+    },
+    "fleetInteractionDialog.tooltipPursue": {
+      "en": "Forces a battle in which the disengaging forces attempt to get away.",
+      "vi_old": "Ep dich danh mot tran khi chung dang co gang rut lui."
+    },
+    "fleetInteractionDialog.tooltipPursueAutoresolve": {
+      "en": "Orders your second-in-command to handle the pursuit. Offers no risk to your ships, but likely less effective than commanding the pursuit yourself.",
+      "vi_old": "Giao pho chi huy tu xu ly cuoc truy duoi. Khong rui ro cho tau cua ban, nhung thuong kem hieu qua hon tu minh chi huy."
+    },
+    "fleetInteractionDialog.tooltipPursueLostLast": {
+      "en": "Your forces were defeated in the last engagement and are unable to pursue.",
+      "vi_old": "Luc luong cua ban da thua hiep vua roi nen khong the truy duoi."
+    },
+    "fleetInteractionDialog.tooltipPursueStoodDown": {
+      "en": "Your forces stood down after the last engagement and are unable to pursue.",
+      "vi_old": "Luc luong cua ban da nghi danh sau hiep vua roi nen khong the truy duoi."
+    },
+    "fleetInteractionDialog.tooltipPursueSeriousLosses": {
+      "en": "Your forces took serious losses in the last engagement and are unable to pursue.",
+      "vi_old": "Luc luong cua ban chiu ton that nang o hiep vua roi nen khong the truy duoi."
+    },
+    "fleetInteractionDialog.tooltipPursueTooSlow": {
+      "en": "The enemy fleet is too fast for your forces to catch up to.",
+      "vi_old": "Ham doi dich qua nhanh, luc luong cua ban khong duoi kip."
+    },
+    "fleetInteractionDialog.tooltipNoReadyShips": {
+      "en": "None of your ships are combat-ready.",
+      "vi_old": "Khong co con tau nao san sang chien dau."
+    },
+    "fleetInteractionDialog.tooltipNoPersonnel": {
+      "en": "There are no marines available.",
+      "vi_old": "Khong co thuy quan (Marines) nao kha dung."
+    },
+    "fleetInteractionDialog.tooltipHarassRetreat": {
+      "en": "Reduces the combat readiness of all disengaging ships as if they were deployed into combat.\n\nAlso slows down your fleet for a while as your forces require time to reorganize after the harassing action.",
+      "vi_old": "Giam do san sang chien dau (CR) cua moi tau dich dang rut lui nhu the chung vua ra tran.\n\nDong thoi lam cham ham doi cua ban trong mot thoi gian do can sap xep lai doi hinh sau dot quay roi."
+    },
+    "fleetInteractionDialog.tooltipHarassRetreatUnavailable": {
+      "en": "Unable to harass the retreating forces either due to standing down or not having any combat-ready ships.",
+      "vi_old": "Khong the quay roi luc luong rut lui vi dang tam ngung hoac khong co tau san sang chien dau."
+    },
+    "fleetInteractionDialog.tooltipLetThemGoNoPenalty": {
+      "en": "Lets the other fleet leave in peace.\n\nYour fleet does not need to reorganize after the encounter and is not slowed down.",
+      "vi_old": "De ham doi kia roi di yen on.\n\nHam doi cua ban khong can sap xep lai va khong bi giam toc."
+    },
+    "fleetInteractionDialog.tooltipLetThemGo": {
+      "en": "Lets the other fleet leave in peace.\n\nYour fleet does not need to reorganize after the encounter and is not slowed down.",
+      "vi_old": "De ham doi kia roi di yen on.\n\nHam doi cua ban khong can sap xep lai va khong bi giam toc."
+    },
+    "fleetInteractionDialog.tooltipEngage": {
+      "en": "Attack the opposing fleet.\n\nIf you inflict enough damage before retreating, you will be able to disengage without being pursued.",
+      "vi_old": "Tan cong ham doi doi phuong.\n\nNeu gay du thiet hai truoc khi rut, ban se co the rut lui ma khong bi truy duoi."
+    },
+    "fleetInteractionDialog.tooltipCleanDisengage": {
+      "en": "Ends the battle with no risk of being harried by the opposing fleet.\n\nAs the enemy remains in control of the battlespace, you won't be able to conduct any salvage operations.\n\nIf your fleet hasn't taken any hostile actions, disengaging will not do any damage to your standing with the opposing faction.",
+      "vi_old": "Ket thuc cham tran ma khong lo bi dich quay roi khi rut.\n\nVi dich van giu chien truong, ban se khong the truc vot.\n\nNeu ham doi chua he gay han, rut lui se khong lam giam quan he voi phe doi phuong."
+    },
+    "fleetInteractionDialog.tooltipHarrassableDisengage": {
+      "en": "Ends the battle without any risk of pursuit. The opposing fleet may still harry your retreat.\n\nAs the enemy remains in control of the battlespace, you won't be able to conduct any salvage operations.\n\nIf your fleet hasn't taken any hostile actions, disengaging will not do any damage to your standing with the opposing faction.",
+      "vi_old": "Ket thuc cham tran ma khong lo bi truy duoi, du dich van co the quay roi luc ban rut.\n\nVi dich van giu chien truong, ban se khong the truc vot.\n\nNeu ham doi chua he gay han, rut lui se khong lam giam quan he voi phe doi phuong."
+    }
+  }
+}

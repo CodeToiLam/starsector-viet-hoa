@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_119",
+    "count": 28
+  },
+  "items": {
+    "LOCRPtransportLie": {
+      "en": "You send shuttles down - and have marines ready to escort the pirates to the brig for safekeeping.\n\nThrough a security feed, you watch as the shocked pirates step aboard your $shipOrFleet only to be restrained and escorted, shouting and cursing, to overcrowded cells.\n\nTheir trip back to the core worlds won't be pleasant or comfortable, but they won't take up any valuable crew berths.\n\nNext step: find a figure of sufficient authority to reward you with a collective bounty for this mass arrest.",
+      "vi_old": "Ban cho tau con thoi ha canh - cung doi linh thuy danh bo truc san de ap giai dam hai tac vao buong giam.\n\nQua man hinh an ninh, ban nhin dam hai tac sung so buoc len $shipOrFleet cua ban chi de bi khong che va ap giai, vua la het vua chui rua, vao nhung xa lim chat choi.\n\nChuyen tro ve cac hanh tinh trung tam cua chung se chang de chiu hay thoai mai gi, nhung chung se khong chiem bat ky cho ngu thuy thu quy gia nao.\n\nBuoc tiep theo: tim mot nhan vat co du tham quyen de chi tra tien thuong truy na tap the cho vu bat giu quy mo lon nay."
+    },
+    "LOCRPtransportShuttle": {
+      "en": "You order shuttles sent to retrieve the pirates.\n\nThe former pirates are distributed widely among work crews and their communications tagged by your security chief. A close watch will be kept to ensure there's no mutinous scheme afoot, and that the pirates do indeed work their fare back to an appropriate spaceport.",
+      "vi_old": "Ban ra lenh dieu tau con thoi xuong don dam hai tac.\n\nNhung cuu hai tac duoc phan tan rong rai vao cac to lam viec va moi lien lac cua chung deu bi truong ban an ninh danh dau theo doi. Viec giam sat chat che se duoc duy tri de dam bao khong co am muu noi loan nao nay sinh, va dam hai tac thuc su lam cong tra cuoc ve mot cang vu tru thich hop."
+    },
+    "LOCRPtransportShuttleWork": {
+      "en": "You order shuttles sent to retrieve the pirates.\n\nThe former pirates are distributed widely among work crews and their communications tagged by your security officer. A close watch will be kept to ensure they are integrated into your $shipOrFleet and aren't planning to run any mutinous schemes.\n\nAfter the first shift, your security officer reports that although the pirates are not adapting to their circumstances without incident, they seem genuinely enthusiastic about the prospect of food, pay, and interesting work.",
+      "vi_old": "Ban ra lenh dieu tau con thoi xuong don dam hai tac.\n\nNhung cuu hai tac duoc phan tan rong rai vao cac to lam viec va moi lien lac cua chung deu bi si quan an ninh danh dau theo doi. Viec giam sat chat che se duoc duy tri de dam bao chung hoa nhap vao $shipOrFleet cua ban va khong am muu bay tro noi loan.\n\nSau ca truc dau tien, si quan an ninh bao cao rang du qua trinh thich nghi khong phai khong co su co, dam hai tac co ve thuc su hao hung truoc vien canh co com an, luong bong, va cong viec thu vi."
+    },
+    "LOCRPtransportNoRoom": {
+      "en": "\"Oh. Um.\" The pirate smiles nervously, \"Perhaps you'll salvage something, maybe let someone know, or... make some room?\" $heOrShe asks hopefully.\n\n\"That last one- just a joke! Nothing like a joke to pass the long days. Long... long, days,\" $heOrShe trails off.",
+      "vi_old": "\"O. Um.\" Ten hai tac cuoi guong gao, \"Biet dau ngai se vot duoc gi do, hoac nhan ai do, hay la... don bot cho trong?\" nguoi do hoi voi ve day hy vong.\n\n\"Cau cuoi - dua thoi! Chang gi bang mot cau dua de giet thoi gian trong nhung ngay dai dang dac. Nhung ngay... dai, that dai,\" giong nguoi do nho dan."
+    },
+    "LOCRPtransportReconsider": {
+      "en": "\"Oh. Um.\" The pirate smiles nervously, \"Don't let me get in the way of a good think, captain. You've got us at the bottom of a gravwell, we're at your mercy.\"",
+      "vi_old": "\"O. Um.\" Ten hai tac cuoi guong gao, \"Dung de toi lam phien ngai suy nghi, thuyen truong. Ngai giam bon toi duoi day gieng trong luc roi, so phan bon toi nam ca trong tay ngai.\""
+    },
+    "LOCRPraidStart": {
+      "en": "You convene your officers to plan a raid to capture the pirates so that they might be brought to justice and, it is safe to assume, result in an appropriate bounty payout.\n\nThe pirates are few in number and woefully undersupplied.",
+      "vi_old": "Ban trieu tap cac si quan de len ke hoach dot kich bat giu dam hai tac, dua chung ra truoc cong ly va, co the doan chac, thu ve mot khoan tien thuong truy na xung dang.\n\nSo luong hai tac khong nhieu va chung dang thieu thon tiep te tram trong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPraidFinishedA": {
+      "en": "Your officers were conservative in planning, crafting an imaginative tactical scenario which assumed the pirates possess all sorts of armaments and preparation which, in the end, they did not: anti-armor capability, a drone recon network, sentry turrets, field fortifications, and finally an EW-proof ghost gun ambush.\n\nIn the end, the operation is a simple matter of cutting the lights then punching through flimsy shelter walls to stun-round those few pirates with live firearms detected and flagged by the marines' personal combat radar.\n\nThey missed the hand-made bomb, however.",
+      "vi_old": "Cac si quan cua ban da len ke hoach than trong, xay dung mot kich ban tac chien day tuong tuong gia dinh rang dam hai tac so huu du loai vu khi va cong su phong thu ma cuoi cung chung chang he co: kha nang chong giap, mang luoi trinh sat drone, thap phao canh gac, cong su da chien, va cuoi cung la mot tran phuc kich sung ma khang tac chien dien tu (EW).\n\nThuc te, toan bo chien dich chi don gian la cat dien roi pha tung buc tuong ham tru an op ep de ban dan gay choang vao vai ten hai tac co vu khi nong that bi radar tac chien ca nhan cua linh thuy danh bo phat hien va danh dau.\n\nTuy nhien, ho da bo sot qua bom tu che."
+    },
+    "LOCRPraidFinishedB": {
+      "en": "The pirate leader is justifiably defeated-looking, ashamed at being taken so easily despite the circumstances.\n\nThe pirates are removed to the $shipOrFleet brigs, packed closer than even the minimal comforts of the lowest crewmember's berth.",
+      "vi_old": "Guong mat thu linh hai tac lo ro ve bai tran - cung de hieu thoi - xau ho vi bi bat de dang den the du trong hoan canh bi dat nay.\n\nDam hai tac bi dua vao cac buong giam cua $shipOrFleet, nhoi nhet con chat choi hon ca tieu chuan song toi thieu o cho ngu cua thuy thu bac thap nhat."
+    },
+    "LOCRPraidCancel": {
+      "en": "You call for a halt to the raid and consider your options.\n\nIf nothing else, the pirate leader must be sweating in the e-shelter down on the surface. Wondering what you're planning, waiting for the flash and bang of a hostile breach.",
+      "vi_old": "Ban ra lenh dinh chi cuoc dot kich va can nhac cac lua chon cua minh.\n\nIt nhat thi thu linh hai tac han dang toat mo hoi hot trong ham tru an khan cap duoi be mat. Tu hoi ban dang toan tinh gi, cho doi tieng no va anh chop cua mot vu pha cua dot nhap."
+    },
+    "LOCRPoffloadPirates": {
+      "en": "You've arrived at a suitably lawless starport to offload the formerly marooned pirates you rescued. ",
+      "vi_old": "Ban da den mot cang vu tru du vo phap de tha dam hai tac tung bi mac ket ma ban da cuu.",
+      "opts_en": [
+        "Shuttle the marooned pirates to $name",
+        "No, tell them it'll be the next stop at a suitable port."
+      ],
+      "opts_vi_old": [
+        "Dung tau con thoi cho dam hai tac bi bo roi sang $name",
+        "Khong, bao chung la se tha o tram dung ke tiep tai mot cang thich hop."
+      ]
+    },
+    "LOCRPoffloadPiratesNext": {
+      "en": "You've arrived at the next suitably lawless starport to offload the formerly marooned pirates you rescued.",
+      "vi_old": "Ban da den cang vu tru vo phap tiep theo de tha dam hai tac tung bi mac ket ma ban da cuu.",
+      "opts_en": [
+        "Shuttle the marooned pirates to $name"
+      ],
+      "opts_vi_old": [
+        "Dung tau con thoi cho dam hai tac bi bo roi sang $name"
+      ]
+    },
+    "LOCRPoffloadPiratesNo": {
+      "en": "There's grumbling from the pirates, but they accept your promise that the next port will be their last stop.",
+      "vi_old": "Co vai tieng lam bam bat man tu dam hai tac, nhung chung cung chap nhan loi hua cua ban rang cang tiep theo se la tram dung cuoi cung."
+    },
+    "LOCRPoffloadPirates2": {
+      "en": "The pirate crew cheers as they are off-boarded, shouting boasts and singing an off-color song about the variety of substances they plan to abuse. Others, grim-faced, mutter grisly plans to revenge themselves upon Fenius and his crew. \n\nA handful of pirates wish to remain in your employment, offering to forgo the usual signing bonus due to your generosity. Those who have approval from both your security chief and their section leaders are allowed to remain.",
+      "vi_old": "Bang hai tac reo ho khi duoc dua xuong tau, gao het khoe khoang va hat mot bai ca tuc tiu ve du thu chat kich thich ma chung dinh phe pha. Nhung ke khac, mat lanh tanh, lam bam nhung ke hoach tra thu ron nguoi nham vao Fenius va dong bon.\n\nMot nhom nho hai tac muon o lai lam viec cho ban, san sang bo qua tien thuong ky hop dong thong thuong nho su hao phong cua ban. Nhung ai nhan duoc su chap thuan tu ca truong ban an ninh lan truong bo phan deu duoc phep o lai."
+    },
+    "LOCRPoffloadPiratesLuddic": {
+      "en": "You've arrived at a suitably lawless starport to offload the formerly marooned pirates you rescued. They are eager to go, as they've found that Luddic discipline is a poor fit for their swashbuckling lifestyle.",
+      "vi_old": "Ban da den mot cang vu tru du vo phap de tha dam hai tac tung bi mac ket ma ban da cuu. Chung rat nong long muon di, vi da nhan ra ky luat Luddic chang hop chut nao voi loi song phong tung cua minh.",
+      "opts_en": [
+        "Shuttle the pirates to $name"
+      ],
+      "opts_vi_old": [
+        "Dung tau con thoi cho dam hai tac sang $name"
+      ]
+    },
+    "LOCRPoffloadPiratesLuddic2": {
+      "en": "Once they're a safe distance from the ramps of the shuttles, the pirates cheer in relief from the discipline you imposed, shouting and singing about the various substances they plan to abuse. Others mutter grisly plans to revenge themselves upon Fenius and his crew.\n\nA single member of the pirates, having become quite taken with Luddism, wishes to remain in your employment. They forgo the usual signing bonus due to your charity and, with approval from both your security chief and their section leader, are allowed to remain.",
+      "vi_old": "Ngay khi ra khoi tam an toan quanh cau len xuong cua tau con thoi, dam hai tac reo ho nhe nhom vi thoat khoi ky luat ban ap dat, la het va ca hat ve du loai chat kich thich chung dinh phe pha. Nhung ke khac lam bam nhung ke hoach tra thu ron nguoi nham vao Fenius va dong bon.\n\nMot thanh vien duy nhat trong bang hai tac, do da kha tham nhuan giao ly Luddism, muon o lai lam viec cho ban. Nguoi nay tu bo tien thuong ky hop dong thong thuong nho long tu bi cua ban va, voi su chap thuan tu ca truong ban an ninh lan truong bo phan, duoc phep o lai."
+    },
+    "LOCRPoffloadPiratesToPrisonA": {
+      "opts_en": [
+        "Inquire about turning a crew of pirates over to official custody"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec giao nop mot bang hai tac cho co quan chuc nang"
+      ]
+    },
+    "LOCRPoffloadPiratesToPrisonB": {
+      "opts_en": [
+        "Inquire about turning a crew of pirates over to official custody"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec giao nop mot bang hai tac cho co quan chuc nang"
+      ]
+    },
+    "LOCRPoffloadPiratesToPrisonC": {
+      "opts_en": [
+        "Inquire about turning a crew of pirates over to official custody"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec giao nop mot bang hai tac cho co quan chuc nang"
+      ]
+    },
+    "LOCRPoffloadPiratesToPrisonD": {
+      "opts_en": [
+        "Inquire about turning a crew of pirates over to official custody"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec giao nop mot bang hai tac cho co quan chuc nang"
+      ]
+    },
+    "LOCRPimprisonPirates": {
+      "en": "\"Just what I need, more pirates to dispose of,\" $Post $personLastName says with a frown. \"I trust you have some kind of evidence for their crimes? No, don't answer that. I'll have a subordinate handle the whole mess.\"\n\n$HeOrShe has you wait as your comms are transferred to a security officer.",
+      "vi_old": "\"Dung thu toi dang can, them hai tac de xu ly,\" $Post $personLastName noi voi ve mat cau co. \"Toi tin la ngai co bang chung nao do ve toi ac cua chung chu? Khong, khoi tra loi. Toi se bao cap duoi lo toan bo mo hon don nay.\"\n\nBan phai cho mot luc trong khi kenh lien lac duoc chuyen sang mot si quan an ninh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesFaithful": {
+      "en": "\"Ah, yet another pack of spacer criminals, sinners one and all.\" $Post $personLastName says with a frown. \"Ludd forgive me, but I am thankful that I am not required to display saintly mercy in such matters. I'll have a subordinate handle the mess.\"\n\n$HeOrShe has you wait as your comms are transferred to a security officer.",
+      "vi_old": "\"A, lai them mot lu toi pham vu tru, toan nhung ke toi loi.\" $Post $personLastName noi voi ve mat cau co. \"Xin Ludd tha thu, nhung toi thay nhe nhom vi minh khong bi buoc phai ban phat long thuong xot cua bac thanh trong nhung chuyen the nay. Toi se bao cap duoi lo mo hon don nay.\"\n\nBan phai cho mot luc trong khi kenh lien lac duoc chuyen sang mot si quan an ninh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesPather": {
+      "en": "\"You bring me a pack of desperate sinners, captain. Just what am I to do with them?\" $Post $personLastName's frown slowly evaporates. \"With hammer and sword, I'm sure we'll think of something appropriate. I'll have a subordinate handle the whole mess.\"\n\n$HeOrShe has you wait as your comms are transferred to a security officer.",
+      "vi_old": "\"Thuyen truong mang den cho ta mot lu toi nhan tuyet vong. Ta biet phai lam gi voi chung day?\" Net cau co tren mat $Post $personLastName dan tan bien. \"Voi bua va guom, ta chac chan se nghi ra cach xu ly thich dang. Toi se bao cap duoi lo toan bo mo hon don nay.\"\n\nBan phai cho mot luc trong khi kenh lien lac duoc chuyen sang mot si quan an ninh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesAristo": {
+      "en": "\"Oh, delightful: another disgusting herd of space trash come to smear grime on everything they don't steal.\" $Post $personLastName frowns dramatically. \"Well, we know how to treat the criminal element here, trust me on that. I'll have my subordinate handle the mess.\"\n\n$HeOrShe has you wait as your comms are transferred to a security officer.",
+      "vi_old": "\"O, tuyet qua: lai them mot bay rac ruoi vu tru kinh tom keo den boi ban len moi thu chung khong an cap duoc.\" $Post $personLastName cau may kich tinh. \"Du sao thi o day chung toi cung biet cach doi xu voi phan tu toi pham, cu tin toi di. Toi se bao cap duoi lo mo hon don nay.\"\n\nBan phai cho mot luc trong khi kenh lien lac duoc chuyen sang mot si quan an ninh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesBusiness": {
+      "en": "\"Pirates, you say?\" $Post $personLastName considers the matter with a frown. \"It is a small thing, but removing this lot from the spaceways should increase profitability by a fraction of a percent, and every percent counts. I'll transfer you to someone who can make the correct arrangements.\"\n\n$HeOrShe has you wait as your comms are forwarded to a security officer.",
+      "vi_old": "\"Hai tac a?\" $Post $personLastName cau may can nhac van de. \"Chi la chuyen nho thoi, nhung quet sach dam nay khoi cac tuyen duong vu tru se tang bien loi nhuan len vai phan tram le, va tung phan tram deu co gia tri. Toi se chuyen may cho nguoi biet cach sap xep dung quy trinh.\"\n\nBan phai cho mot luc trong khi kenh lien lac duoc chuyen tiep sang mot si quan an ninh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesScientist": {
+      "en": "\"Pirates? How... inefficient,\" $Post $personLastName says, distracted. \"I'm sure I have someone who can handle them for you.\"\n\n$HeOrShe has you wait as your comms are transferred to a security officer.",
+      "vi_old": "\"Hai tac a? That... kem hieu qua,\" $Post $personLastName noi voi ve dang tri. \"Toi chac la co nguoi nao do co the xu ly chung giup ngai.\"\n\nBan phai cho mot luc trong khi kenh lien lac duoc chuyen sang mot si quan an ninh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesVillain": {
+      "en": "\"You're just handing me a crew of pirates?\" $Post $personLastName smiles wickedly. \"Don't you worry, captain, I know how to take care of these sorts of things. Don't you worry one little bit. I'll have a subordinate, ah, handle the matter.\" $HeOrShe winks, suggesting some secretive means that you don't quite follow.\n\nBefore you can inquire, $heOrShe has your comms transferred to a security officer bearing a blank face and a dramatic scar.",
+      "vi_old": "\"Thuyen truong cu the giao nop nguyen mot bang hai tac cho toi a?\" $Post $personLastName no mot nu cuoi xao quyet. \"Dung lo, thuyen truong, toi biet cach xu ly nhung chuyen the nay. Dung lo chut nao ca. Toi se bao cap duoi, a, lo lieu vu nay.\" Nguoi do nhay mat, am chi mot phuong thuc bi mat nao do ma ban khong hieu het duoc.\n\nTruoc khi ban kip hoi them, kenh lien lac da bi chuyen sang mot si quan an ninh voi khuon mat lanh lung vo cam va mot vet seo an tuong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesSpacer": {
+      "en": "\"Shame to see a good crew gone bad,\" $Post $personLastName says with a frown after you explain the situation.\n\n\"Well, send 'em over and I'll have someone process the lot.\"\n\n$HeOrShe has your comms transferred to a security officer who makes the arrangements.",
+      "vi_old": "\"Tiec cho mot thuy thu doan tot lai sa nga,\" $Post $personLastName noi voi ve mat cau co sau khi nghe ban trinh bay tinh hinh.\n\n\"Thoi duoc, cu chuyen chung sang day roi toi se bao nguoi lam thu tuc cho ca bon.\"\n\nKenh lien lac cua ban duoc chuyen sang mot si quan an ninh de sap xep cong viec.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRPimprisonPiratesSoldier": {
+      "en": "\"Pirates,\" $Post $personLastName says with a vicious frown. \"Chaos and insubordination follow piracy. Always, captain. Always.\" $HeOrShe taps $hisOrHer comms interface, \"I'll have a subordinate handle the matter.\"\n\nYour  comms are swiftly transferred to a security officer who makes the arrangements.",
+      "vi_old": "\"Hai tac,\" $Post $personLastName noi voi ve mat cau co han hoc. \"Hon loan va vo ky luat luon di lien voi nan hai tac. Luc nao cung vay, thuyen truong. Luc nao cung vay.\" Nguoi do go nhe vao bang lien lac, \"Toi se bao cap duoi xu ly vu nay.\"\n\nKenh lien lac cua ban nhanh chong duoc chuyen sang mot si quan an ninh de sap xep cong viec.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

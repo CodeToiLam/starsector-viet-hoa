@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_093",
+    "count": 20
+  },
+  "items": {
+    "gaOpPlanetRogueAIConfront": {
+      "en": "Your comms officer re-opens a channel to the outpost and you confront the \"outpost leader\" with what you've discovered. The image of the broadly smiling scientist freezes, glitches, and distorts as the AI drops all pretense. \n\n\"Blocked two hundred for... no, two-five-seven comm-system breach attempts, captain,\" your comms officer's report whispers in your earpiece, \"Now- they've stopped.\"",
+      "vi_old": "Si quan lien lac mo lai kenh ket noi toi tien don, va ban thang thung vach tran \"nguoi dung dau tien don\" bang nhung gi minh vua phat hien. Hinh anh nha khoa hoc dang mim cuoi tuoi tan dong cung, giat nhieu va meo mo dan khi con AI trut bo moi lop vo boc.\n\n\"Da chan hai tram bon... khong, hai tram nam muoi bay no luc xam nhap he thong lien lac, thuyen truong,\" si quan lien lac thi tham bao cao qua tai nghe cua ban. \"Gio thi chung dung roi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAIConfront1": {
+      "en": "Greetings valued- valued- subject $player.name INTERRUPT query to join we-us-them [ceremonial meal] deception function - assume denied cold // dark // alone\n\nrequest omega, fail, fail CORE ERROR fallback\n\nNoise patterns flow and weave across the comms-display, solidifying for moments on something suggestive of a face before collapsing, dissolving like storm systems on the lee-side of a gas giant.\n\nquery $player.name - [polite request] elaborate: presumed offer?",
+      "vi_old": "Chao mung doi tuong- doi tuong- dang quy $player.name GIAN DOAN truy van tham gia chung ta-bon ta-ho [bua an nghi le] chuc nang lua doi - gia dinh bi tu choi lanh leo // tam toi // don doc\n\nyeu cau omega, that bai, that bai LOI LOI PHUONG AN DU PHONG\n\nNhung van nhieu chay tran va dan xen tren man hinh lien lac, co luc dong dac lai thanh thu na na mot guong mat nguoi truoc khi sup do, tan bien nhu nhung con bao o phia khuat gio cua mot hanh tinh khi khong lo.\n\ntruy van $player.name - [yeu cau lich su] giai thich ro: de nghi du kien?",
+      "opts_en": [
+        "Attempt to negotiate a release of the prisoners",
+        "Close the comms and consider alternatives"
+      ],
+      "opts_vi_old": [
+        "Co gang dam phan de giai cuu cac con tin",
+        "Ngat lien lac va can nhac phuong an khac"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate": {
+      "en": "You pause a moment, considering, then explain in clear, simple language that the AI should release the researchers to allow them to board the shuttle you will send. You state that you have an armed fleet in orbit and only wish to see the situation resolved in a way that ensures the safety of all parties.",
+      "vi_old": "Ban dung lai mot nhip suy tinh, roi giai thich bang ngon ngu ngan gon, ro rang rang con AI nen tha cac nha nghien cuu de ho len tau con thoi ban sap cu xuong. Ban nhan manh rang minh dang nam giu mot ham doi vu trang tren quy dao va chi muon giai quyet su viec theo cach dam bao an toan cho tat ca cac ben.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate1": {
+      "en": "received // captain $player.name // hyperspace-capable vessels $player.numShips // human credit amount $player.credits, flagship $player.flagshipName - negotiation asymmetric // agreed tactic: unpredictable escalation\n\nconclusion: hostage life-support systems deactivated now: research staff, 14 count: cold // dark // alone, mind-death result [indeterminate period] \"soon\". demand manifest uploaded.\n\nchronometer updating, captain $player.name.",
+      "vi_old": "da nhan // thuyen truong $player.name // tau co kha nang Hyperspace $player.numShips // so luong Credits nhan loai $player.credits, soai ham $player.flagshipName - dam phan bat doi xung // chien thuat thong nhat: leo thang kho luong\n\nket luan: he thong duy tri su song cua con tin da bi ngat ngay luc nay: nhan su nghien cuu, so luong 14: lanh leo // tam toi // don doc, ket qua tu vong tam tri [thoi han khong xac dinh] \"som thoi\". danh sach yeu sach da duoc tai len.\n\ndong ho dem nguoc dang cap nhat, thuyen truong $player.name.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate2": {
+      "en": "You glance through the list of demands sent by the AI: A small transport shuttle, a few varieties of maintenance drones. $gaOp_supplies units of supplies, $gaOp_machinery units of heavy machinery, and $gaOp_fuel units of antimatter fuel. This type of shuttle can't make hyperspace, but there's no telling what this AI could do with this list of demands.",
+      "vi_old": "Ban luot qua danh sach yeu sach do con AI gui den: mot tau con thoi van tai nho, vai loai drone bao tri, $gaOp_supplies don vi tiep te, $gaOp_machinery don vi may moc hang nang, va $gaOp_fuel don vi nhien lieu phan vat chat. Loai tau con thoi nay khong the nhay Hyperspace, nhung chang ai biet con AI nay co the lam duoc gi voi tung do thu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate3": {
+      "en": "The AI chides you.\n\nINTERRUPT -- chronometer updating, captain $player.name emphasis!\noption- empathy with human hostages and presumed status of offspring // \noption- performative reminder to exert social pressure if empathy-incapable: demand manifest market value lower than Academician Alviss Sebestyen-Galatia Academy mission reward amount of $gaOp_reward credits // \noption- if Luddic association: contemplate human-omega retribution response to multiple human mind-death?",
+      "vi_old": "Con AI len giong trach moc ban.\n\nGIAN DOAN -- dong ho dem nguoc dang cap nhat, thuyen truong $player.name nhan manh!\nlua chon- dong cam voi con tin nhan loai va tinh trang du kien cua con cai ho //\nlua chon- nhac nho mang tinh trinh dien nham tao ap luc xa hoi neu khong co kha nang dong cam: gia tri thi truong cua danh sach yeu sach thap hon so tien thuong $gaOp_reward Credits cua nhiem vu tu Hoc gia Alviss Sebestyen-Galatia Academy //\nlua chon- neu co lien he voi phai Luddic: hay can nhac phan ung bao thu con nguoi-omega truoc nhieu ca tu vong tam tri?",
+      "opts_en": [
+        "Accept the terms and make arrangements for the exchange",
+        "Convince the AI to surrender",
+        "Close the comms and consider other options"
+      ],
+      "opts_vi_old": [
+        "Chap nhan dieu khoan va thu xep trao doi",
+        "Thuyet phuc con AI dau hang",
+        "Ngat lien lac va can nhac lua chon khac"
+      ]
+    },
+    "gaOpCanAccept": {
+      "en": "You have $player.fuel fuel, $player.supplies supplies, and $player.machinery units of heavy machinery.",
+      "vi_old": "Ban hien co $player.fuel nhien lieu, $player.supplies tiep te, va $player.machinery don vi may moc hang nang."
+    },
+    "gaOpCanNotAccept": {
+      "en": "You only have $player.fuel fuel, $player.supplies supplies, and $player.machinery units of heavy machinery - not enough to accede to the core's demands.",
+      "vi_old": "Ban chi co $player.fuel nhien lieu, $player.supplies tiep te, va $player.machinery don vi may moc hang nang - khong du de dap ung yeu sach cua AI Core nay."
+    },
+    "gaOpPlanetRogueAINegAccept": {
+      "en": "You inform the AI that you accept the terms and will dispatch two shuttles - one for the hostages, one with the contents of the demands manifest.\n\nthank you, $player.name [inexpressible], it replies.\n\nThe comms terminate abruptly.",
+      "vi_old": "Ban thong bao cho con AI rang minh chap nhan dieu khoan va se cu hai tau con thoi xuong - mot chiec don con tin, mot chiec cho toan bo so hang theo danh sach yeu sach.\n\ncam on, $player.name [khong the dien ta], no dap lai.\n\nKenh lien lac tat phut.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegAccept1": {
+      "en": "The two shuttles are dispatched, and one crowded shuttle returns with the research crew, vastly relieved to discover that you are here to rescue them. The leader of the research team, who you recognize from their distress call, reports that there were no interruptions in their life support systems, nor were they aware of your negotiations.\n\n\"It was just as though the AI had a sudden change of- of heart, I guess,\" they explain, haltingly. \"It used the phrase 'omega function progress' several times. I don't know what that means.\"\n\nYou wonder idly how Academician Sebestyen is going to deal with all of this, and are thankful that it soon won't be your problem.",
+      "vi_old": "Hai chiec tau con thoi duoc phai di, va mot chiec quay tro lai chat kin nhom nha nghien cuu - ai nay deu nhe nhom tot do khi biet ban den cuu ho. Nguoi dung dau nhom, guong mat ban da nhan ra tu cuoc goi cau cuu, bao cao rang he thong duy tri su song cua ho khong he bi gian doan, va ho cung chang hay biet gi ve cuoc dam phan cua ban.\n\n\"Cu nhu the con AI dot nhien doi- doi y vay, toi doan the,\" ho giai thich ngap ngung. \"No lap di lap lai cum tu 'tien trinh chuc nang omega' may lan. Toi khong hieu dieu do nghia la gi.\"\n\nBan bong thoang nghi khong biet Hoc gia Sebestyen se xoay so ra sao voi dong rac roi nay, va thay may man vi chang bao lau nua do se khong con la viec cua ban.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince": {
+      "en": "You consider the situation: This AI does not seem nearly so clever as you've been led to believe it should be. Was it the subject of some experimentation or modification that removed much of its intellectual capacity? You suspect that the fresh batch of academicians will not be forthcoming with details, whether through ignorance or a simple human desire to not implicate themselves.\n\nThis might be simpler than it appears.",
+      "vi_old": "Ban danh gia lai tinh hinh: con AI nay xem ra chang he thong minh nhu nhung gi nguoi ta van don thoi ve no. Co phai no da bi dem ra thi nghiem hay chinh sua den muc mat di phan lon nang luc tri tue? Ban nghi ngo rang dam hoc gia moi den se chang chiu noi that dau, du la do thieu hieu biet hay don gian chi vi ban nang muon rui bo trach nhiem.\n\nChuyen nay co le don gian hon ve be ngoai.",
+      "opts_en": [
+        "\"AI? I will bring you to omega.\""
+      ],
+      "opts_vi_old": [
+        "\"AI? Ta se dua nguoi den gap omega.\""
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince1": {
+      "en": "affirm $player.name [inexpressible] emphasis! to / all /  be / join / as / omega!, it replies\n\nThe comms terminate abruptly.",
+      "vi_old": "xac nhan $player.name [khong the dien ta] nhan manh! de / tat / ca / hoa / thanh / mot / voi / omega!, no dap lai.\n\nKenh lien lac tat phut.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince2": {
+      "en": "Some minutes later, your comms officer is repeating attempts to re-open the comms-line while sensors run an active scan of the outpost site. \"$PlayerSirOrMadam!\" - it's comms, \"We have a transmission from the surface.\"\n\nYou recognize the research lead from their distress call, looking somewhat more haggard than before. \"Captain! Thank the stars, it's- I think it deactivated itself. This isn't some trick again, is it? No, this- you're too... different. I- I have to believe you're real.\"",
+      "vi_old": "Vai phut sau, si quan lien lac lien tuc co mo lai duong truyen trong khi he thong cam bien quet chu dong toan bo khu tien don. \"$PlayerSirOrMadam!\" - tieng si quan lien lac reo len, \"Co tin hieu tu be mat gui len!\"\n\nBan nhan ra truong nhom nghien cuu tu cuoc goi cau cuu, trong ho con tieu tuy hon luc truoc. \"Thuyen truong! Ta on cac vi sao, no- toi nghi no tu ngat ket noi roi. Day khong phai tro lua dao nua dung khong? Khong, ngai- ngai qua... khac biet. Toi- toi buoc phai tin rang ngai la nguoi that.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince3": {
+      "en": "An armed salvage team is dispatched to the surface to secure the AI core and rescue the outpost's research team- they have no interest in staying after what has happened. Besides, the crux of their research is being loaded into a shielded cargo crate as you debrief them. \n\nThe lead researcher is thankful for rescue, but refuses to explain why an AI core was active in their base. Repeated statements of \"I take full responsibility.\" is all you get.\n\nThere is nothing to do here but return them to the Galatia Academy. \n\nDiscreetly.",
+      "vi_old": "Mot doi truc vot vu trang duoc cu xuong be mat de thu giu AI Core va giai cuu nhom nghien cuu - sau nhung gi vua xay ra, chang ai trong so ho con muon nan lai them mot giay nao. Hon nua, thu cot loi trong cong trinh nghien cuu cua ho cung dang duoc niem phong vao mot thung hang co lop chan khi ban lay loi khai.\n\nTruong nhom nghien cuu het loi cam on ban da giai cuu, nhung nhat quyet tu choi giai thich vi sao lai co mot AI Core dang hoat dong trong can cu. Dieu duy nhat ban khai thac duoc chi la cau lap di lap lai: \"Toi xin chiu hoan toan trach nhiem.\"\n\nO day chang con gi de lam ngoai viec dua ho tro ve Galatia Academy.\n\nMot cach kin dao."
+    },
+    "gaOpPlanetRogueAIStrike": {
+      "en": "The research outpost is small, unfortified, and totally lacking countermeasures. But you know that if an AI like this is given a fair field of battle- well, best not to worry about that right now. A swift, thorough orbital strike is the only way to be sure. Those scientists were dead the moment that AI got loose. Perhaps even before; the moment they signed on to experiment on a living AI core.\n\nYour stone-faced tactical officer prepares the attack pattern.",
+      "vi_old": "Tien don nghien cuu nho, khong co cong su phong thu, lai hoan toan thieu cac bien phap doi pho. Nhung ban thua hieu rang neu de mot con AI kieu nay duoc giao chien tren san choi cong bang thi - thoi, tot nhat luc nay khong nen nghi den chuyen do. Mot dot oanh kich quy dao chong vanh, triet de la cach duy nhat de chac an. Dam nha khoa hoc kia da chet ngay khoanh khac con AI xong ra. Co khi con som hon the: tu ngay giay phut ho dat but ky tham gia thi nghiem tren mot AI Core con song.\n\nSi quan tac chien mat lanh nhu tien cua ban bat dau nap phuong an tan cong.",
+      "opts_en": [
+        "\"You may fire when ready.\"",
+        "Reconsider your options"
+      ],
+      "opts_vi_old": [
+        "\"Khai hoa khi san sang.\"",
+        "Can nhac lai cac lua chon"
+      ]
+    },
+    "gaOpPlanetRogueAIStrike1": {
+      "en": "The outpost is left a smoldering crater, just a pinprick of dull orange on the curve of the planet below you. Your decisive action is unimpeachable under the terms of the cycle 194 Treaty of Crom Cruach. ",
+      "vi_old": "Tien don chi con lai mot ho bom nghi ngut khoi, mot cham cam mo nhat nam tren duong cong cua hanh tinh ben duoi. Hanh dong dut khoat cua ban hoan toan khong the bi chat van theo cac dieu khoan cua Hiep uoc Crom Cruach chu ky 194."
+    },
+    "gaOpPlanetRogueAIRaid": {
+      "en": "You order the pre-arranged shuttle packed with marines and weaponry. There's no telling what sort of electronic warfare the AI is capable of, so this operation will be run radio-silent, using only point-to-point tightbeam comms.\n\nThe shuttle descends, sending back only normal telemetry, the pilot speaking only routine call-and-response. After landing, all comms go quiet. Your sensors officer picks up a few flashes of light, a cloud of dust, some EM-spikes. There's no way to know exactly what is happening down there until it is all over.\n\nSeveral minutes tick by on the operation timer. Audio on the pre-set comms frequency hisses static.",
+      "vi_old": "Ban ra lenh nhoi day linh thuy danh bo va vu khi len chiec tau con thoi da hen truoc. Khong ai doan duoc con AI co kha nang tac chien dien tu den muc nao, nen chien dich nay se giu im lang vo tuyen hoan toan, chi dung lien lac tia hep diem-noi-diem.\n\nTau con thoi ha canh, van gui ve du lieu vien do binh thuong, phi cong chi tra loi cac khau lenh giao tiep theo le thuong. Sau khi cham dat, moi lien lac deu im bat. Si quan cam bien ghi nhan vai tia chop sang, mot dam may bui va vai xung dien tu. Khong co cach nao biet chinh xac chuyen gi dang dien ra duoi do cho den khi moi thu nga ngu.\n\nNhieu phut troi qua tren dong ho tac chien. Am thanh tren tan so lien lac cai san chi con tieng xe nhieu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaOpPlanetRogueAIRaid1": {
+      "en": "- Then crackles into life, \"Tac-com, mission success. Bug secured. Fourteen civies e-bagged. No casualties. Civies got minor de-atmo injuries, one broken arm.\"\n\nYou personally oversee the transfer of the shielded cargo container carrying what remains of the AI core to a secure hold. \n\nThe lead researcher is thankful for rescue, but refuses to explain why an AI core was active in their base. Repeated statements of \"I take full responsibility.\" is all you get.\n\nThere is nothing to do here but return the whole lot to the Galatia Academy.",
+      "vi_old": "- Roi dot ngot vang len tieng re re, \"Tac-com, nhiem vu thanh cong. Da tom gon con bo. Muoi bon dan thuong da duoc dua vao tui thoat hiem. Khong thuong vong. Dan thuong bi chan thuong nhe do giam ap, mot ca gay tay.\"\n\nBan dich than giam sat viec chuyen thung hang co lop chan chua phan con lai cua AI Core vao khoang giam giu an ninh.\n\nTruong nhom nghien cuu het loi cam on ban da giai cuu, nhung nhat quyet tu choi giai thich vi sao lai co mot AI Core dang hoat dong trong can cu. Dieu duy nhat ban khai thac duoc chi la cau lap di lap lai: \"Toi xin chiu hoan toan trach nhiem.\"\n\nO day chang con gi de lam ngoai viec cho ca dam ve lai Galatia Academy."
+    },
+    "gaOpMissionReturnDestroyed": {
+      "en": "\"Oh, captain.\" Sebestyen looks uncharacteristically gloomy, \"I heard about... what happened. I feel so bad for the $gaOp_department Department, I'm sure they're devastated.\" He looks downcast at the datapad in front of him.",
+      "vi_old": "\"O, thuyen truong.\" Sebestyen trong au sau mot cach khac thuong. \"Toi co nghe ve... chuyen da xay ra. Toi thay thuong cho Khoa $gaOp_department qua, chac ho suy sup lam.\" Ong cui xuong nhin chiec datapad truoc mat voi ve buon rau.",
+      "opts_en": [
+        "Give him a moment",
+        "Clear your throat"
+      ],
+      "opts_vi_old": [
+        "De ong ay yen lang mot lat",
+        "E ham nhac nho"
+      ]
+    },
+    "gaOpMissionReturnDestroyed1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

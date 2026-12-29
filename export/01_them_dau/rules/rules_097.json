@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_097",
+    "count": 20
+  },
+  "items": {
+    "ttwi_declineGABA": {
+      "en": "\"Ah. Well then.\" The Tri-Tach captain displays $hisOrHer disappointment in $hisOrHer face - but not so much as to be unseemly. A sadly missed opportunity, $heOrShe seems to say with a small gesture.\n\n\"I'm sure we can do business again in the future,\" $heOrShe says. \"For now, captain, I bid you safe travels. Be sure to add me on TriLink when you receive my request, yes?\"\n\nYou close the channel, then dismiss the notification on your TriPad without reading it.",
+      "vi_old": "\"A. Ra la vay.\" Vi thuyen truong Tri-Tachyon thoang ve that vong tren guong mat - nhung vua du de khong mat ve thanh lich. Mot co hoi dang tiec bi bo lo, cu chi nho cua $heOrShe nhu muon noi the.\n\n\"Toi tin chung ta se con lam an voi nhau trong tuong lai,\" $heOrShe noi. \"Con gio, thuyen truong, chuc ngai thuong lo binh an. Nho dong y ket ban tren TriLink khi nhan duoc loi moi cua toi nhe?\"\n\nBan dong kenh lien lac, roi gat bo thong bao tren TriPad ma chang buon doc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaRRBlurbPirate": {
+      "en": "\"A key academician from $gaRR_department was, um, kidnapped while performing research by pirates based out of $gaRR_marketName and, well, we need someone to retrieve them now that a ransom has been negotiated.\"\n",
+      "vi_old": "\"Mot hoc gia chu chot thuoc $gaRR_department, um, da bi hai tac co can cu tai $gaRR_marketName bat coc khi dang nghien cuu. Chuyen la chung toi can nguoi dua ho tro ve vi tien chuoc da duoc thuong luong xong xuoi roi.\"\n"
+    },
+    "gaRROfferOptionPirate": {
+      "opts_en": [
+        "Ask about the kidnapped researcher"
+      ],
+      "opts_vi_old": [
+        "Hoi ve nha nghien cuu bi bat coc"
+      ]
+    },
+    "gaRRBlurbChurch": {
+      "en": "\"A key academician from $gaRR_department was, um, imprisoned by the Luddic Church on $gaRR_marketName for performing... research. We need someone to pay the, uh, tithe so they can be released.\"",
+      "vi_old": "\"Mot hoc gia chu chot thuoc $gaRR_department, um, da bi Luddic Church giam giu tai $gaRR_marketName vi toi thuc hien... nghien cuu. Chung toi can nguoi den nop, uh, khoan tien dang cung de ho duoc tha ra.\""
+    },
+    "gaRROfferOptionChurch": {
+      "opts_en": [
+        "Ask about the imprisoned researcher"
+      ],
+      "opts_vi_old": [
+        "Hoi ve nha nghien cuu bi giam giu"
+      ]
+    },
+    "gaRRMissionTextPirate": {
+      "en": "\"Um, what happened is Academician $gaRR_researcherName from $gaRR_department was on a research mission outside the core worlds and was... kidnapped by pirates.\"\n\n\"It's so dangerous out there\", Sebestyen looks upset at the thought, \"pirates, space battles, cannibals, meteorites...\" he shudders. \"Just awful, awful.\"",
+      "vi_old": "\"Um, chuyen la Hoc gia $gaRR_researcherName thuoc $gaRR_department dang lam nhiem vu nghien cuu ngoai cac the gioi loi thi bi... hai tac bat coc.\"\n\n\"Ngoai do nguy hiem lam\", Sebestyen trong ro buot ruot khi nghi toi, \"hai tac, giao chien khong gian, ke an thit nguoi, thien thach...\" ong rung minh. \"Kinh khung qua, that su kinh khung.\"",
+      "opts_en": [
+        "\"Cannibals?\"",
+        "\"Pirates?\""
+      ],
+      "opts_vi_old": [
+        "\"Ke an thit nguoi?\"",
+        "\"Hai tac?\""
+      ]
+    },
+    "gaRRMissionTextPirateCannibals": {
+      "en": "\"Oh. I read about it. There was a, a desperate situation, outside the core. Nothing was ever really proven, depending on which report you're going by, but it's more likely the records were destroyed. The way it goes is the crew ran out of supplies, and the captain...\" \n\nThe Academician realizes with a start that he's become rather sidetracked. He picks up his datapad and squints, \"Uh, where was I?\"",
+      "vi_old": "\"O. Toi co doc qua. Ngoai vung loi tung xay ra mot, mot tinh huong tuyet vong. Khong co gi duoc chung minh han hoi, con tuy ban doc bao cao nao, nhung kha nang cao la ho so da bi tieu huy. Nghe dau thuy thu doan can sach nhu yeu pham, roi vi thuyen truong...\"\n\nVi Hoc gia giat minh nhan ra minh vua di qua xa de tai. Ong nhat datapad len, nheo mat nhin: \"Uh, toi noi toi dau roi nhi?\"",
+      "opts_en": [
+        "\"Pirates.\""
+      ],
+      "opts_vi_old": [
+        "\"Hai tac.\""
+      ]
+    },
+    "gaRRMissionTextPirate1": {
+      "en": "\"Right, yes. Pirates.\" He clears his throat, and looks down to read his datapad.\n\n\"Academician $gaRR_researcherName was taken by them. They know that the Galatia Academy looks after its own,\" he looks only slightly relieved by this, \"and will pay a reasonable ransom. In this case they're demanding $gaRR_costNormal credits, which we'll release to you so you can pay the pirates' contact. Um, and their name is $gaRR_contactName, and they can be found $gaRR_onOrAt $gaRR_marketName.\" \n\n\"We'll give you their comm code so all you have to do is sneak into the port somehow, contact $gaRR_contactName, pay the ransom, then return Academician $gaRR_researcherName here to the Galatia Academy for an honorarium of $gaRR_reward credits.\"",
+      "vi_old": "\"Phai, dung roi. Hai tac.\" Ong tang hang roi cui xuong doc datapad.\n\n\"Hoc gia $gaRR_researcherName da bi chung bat di. Chung biet Galatia Academy luon bao ve nguoi cua minh,\" ve mat ong chi nhe nhom doi chut khi nghi toi dieu do, \"va se tra mot khoan tien chuoc hop ly. Trong truong hop nay chung doi $gaRR_costNormal Credits, chung toi se giai ngan cho ban de thanh toan cho dau moi hai tac. Um, ten cua nguoi do la $gaRR_contactName, hien co the tim thay $gaRR_onOrAt $gaRR_marketName.\"\n\n\"Chung toi se giao ma lien lac, ban chi can tim cach len vao cang, goi cho $gaRR_contactName, tra tien chuoc, roi dua Hoc gia $gaRR_researcherName ve day tai Galatia Academy de nhan thu lao $gaRR_reward Credits.\"",
+      "opts_en": [
+        "\"If I find some other way to free the researcher, can I keep the ransom credits?\""
+      ],
+      "opts_vi_old": [
+        "\"Neu toi tim duoc cach khac de cuu nha nghien cuu, toi co duoc giu tien chuoc khong?\""
+      ]
+    },
+    "gaRRMissionTextPirate2": {
+      "en": "\"Um.\" This flusters Sebestyen, \"Oh, stars. I, let me check.\" \n\nJudging by the sudden illumination of his face, Sebestyen has pulled up a thick block of legal text, which he proceeds to scroll rapidly for a minute or so, speed-reading legal clauses.\n\n\"Well, technically,\" he smiles brightly, \"the funds are released to you as 'working capital appropriated to hiree' - that's you - 'pursuant to recovering deliverables listed in addendum A'. So it looks like you would keep the extra funds if you complete the job without using them. Hopefully not by, um. Um.\" he looks queasy, and closes his eyes, and takes a deep breath.",
+      "vi_old": "\"Um.\" Cau hoi khien Sebestyen boi roi ra mat. \"Oi, troi oi. Toi, de toi kiem tra da.\"\n\nNhin anh sang man hinh bat len hat vao khuon mat ong, han la Sebestyen vua mo mot van ban phap ly day com. Ong cuon nhanh chung mot phut, doc luot hang loat dieu khoan.\n\n\"Chao, ve mat ky thuat,\" ong mim cuoi rang ro, \"khoan kinh phi duoc cap cho ban duoi dang 'von luu dong tam ung cho ben nhan thau' - tuc la ban - 'phuc vu viec thu hoi hang muc ban giao neu tai phu luc A'. Nen co ve nhu ban duoc giu phan du neu hoan thanh nhiem vu ma khong can dung den no. Chi mong khong phai bang cach, um. Um.\" Ong trong hoi buon non, nham mat hit tho mot hoi sau.",
+      "opts_en": [
+        "\"Don't worry, I can be very persuasive.\""
+      ],
+      "opts_vi_old": [
+        "\"Dung lo, toi co the rat giau suc thuyet phuc day.\""
+      ]
+    },
+    "gaRRMissionTextPirate3": {
+      "en": "Academician Sebestyen looks up, reassured.\n\n\"So you'll do it?\"",
+      "vi_old": "Hoc gia Sebestyen ngang len, ve mat yen tam han.\n\n\"Vay ban nhan loi chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaRRMissionTextChurch": {
+      "en": "\"Well uh, what happened is Academician $gaRR_researcherName from $gaRR_department was on a research mission, possibly near volumes patrolled by the Luddic- I mean, the Church of Galactic Redemption and was kidna- er, interred by the Knights of Ludd.\"\n\n\"They're, um.\" Sebestyen ponders for a moment, \"Enthusiastic about enforcing certain prescripts. Between you and me, their understanding of theory is a bit loose at best, so there can be... misunderstandings. We- that is, the $gaRR_department department - was assured that the project was cleared by the exarch liaison who runs a shrine here on the Academy Station.\"",
+      "vi_old": "\"Chao uh, chuyen la Hoc gia $gaRR_researcherName thuoc $gaRR_department dang lam nhiem vu nghien cuu, co le gan vung khong gian tuan tra cua Luddic- y toi la, Giao hoi Cuu chuoc Thien ha, va da bi bat co- o, giam giu boi Knights of Ludd.\"\n\n\"Ho, um.\" Sebestyen ngam nghi mot lat. \"Rat nhiet thanh trong viec thuc thi mot so giao luat. Noi rieng giua chung ta nhe, su hieu biet ly thuyet cua ho cung chi o muc mo ho, nen kho tranh khoi... hieu lam. Chung toi - tuc la khoa $gaRR_department - da duoc vi giam muc lien lac coi den ngay tren Tram Hoc vien dam bao rang du an nay da duoc thong qua.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaRRMissionTextChurch1": {
+      "en": "\"So um. We're not sure what went wrong. This might be an inter- um, inter-departmental conflict within the Church?\" Sebestyen stops himself and looks again at his datapad.\n\n\"Right! We need a representative - that'll be you - to travel to $gaRR_marketName and make arrangements with the representative from the Knights of Ludd. It was, um, hinted that a tithe of $gaRR_costNormal credits would smooth things over, so the finance department will give you that cash up-front. Your payment for performing the mission itself would be $gaRR_reward credits.\"",
+      "vi_old": "\"Nen um. Chung toi khong ro truc trac nam o dau. Co le day la xung dot noi bo- um, giua cac nhanh trong Giao hoi?\" Sebestyen chot ngung lai, cui nhin datapad.\n\n\"Phai roi! Chung toi can mot dai dien - tuc la ban - toi $gaRR_marketName de dan xep voi dai dien cua Knights of Ludd. Ho co, um, ban tinh rang mot khoan dang cung $gaRR_costNormal Credits se giup moi chuyen em dep, nen phong tai chinh se ung truoc cho ban so tien do. Thu lao cho rieng ban se la $gaRR_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "\"If I free the researcher without paying, do I keep the ransom credits?\""
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi",
+        "\"Neu toi giai thoat nha nghien cuu ma khong tra tien, toi co duoc giu tien chuoc khong?\""
+      ]
+    },
+    "gaRRMissionTextChurch2": {
+      "en": "\"Um.\" This concept flusters the Academician somewhat, \"Oh, stars. I, uh, let me check.\" \n\nJudging by the illumination on his face, Sebestyen has pulled up a thick block of legal text, which he proceeds to scroll rapidly for a minute, speed-reading legal clauses.\n\n\"Technically,\" he smiles brightly, \"the funds are released to you as 'working capital appropriated to hiree' - that's you - 'pursuant to recovering deliverables listed in addendum A'. So it looks like, yes, you would be able to keep the extra funds if you can complete the job without using them. Hopefully not by, um. Um.\" he looks queasy, and closes his eyes, and takes a deep breath.",
+      "vi_old": "\"Um.\" Y tuong nay khien vi Hoc gia co phan boi roi. \"Oi, troi oi. Toi, uh, de toi kiem tra.\"\n\nNhin anh sang man hinh hat len khuon mat ong, Sebestyen da mo mot van ban phap ly day com. Ong cuon nhanh chung mot phut, doc luot tung dieu khoan.\n\n\"Ve mat ky thuat,\" ong mim cuoi rang ro, \"khoan kinh phi duoc cap cho ban duoi dang 'von luu dong tam ung cho ben nhan thau' - tuc la ban - 'phuc vu viec thu hoi hang muc ban giao neu tai phu luc A'. Nen co ve nhu dung vay, ban se duoc giu phan du neu hoan thanh nhiem vu ma khong can dung den no. Chi mong khong phai bang cach, um. Um.\" Ong trong hoi buon non, nham mat hit tho mot hoi sau.",
+      "opts_en": [
+        "\"Don't worry, I can be very persuasive.\""
+      ],
+      "opts_vi_old": [
+        "\"Dung lo, toi co the rat giau suc thuyet phuc day.\""
+      ]
+    },
+    "gaRRMissionTextChurch3": {
+      "en": "Academician Sebestyen looks up, reassured.\n\n\"So you'll do it?\"",
+      "vi_old": "Hoc gia Sebestyen ngang len, ve mat yen tam han.\n\n\"Vay ban nhan loi chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaRRChurchGreeting": {
+      "en": "The comms open on a Knight of Ludd bearing the handweave and wooden sigil of a knight-captain. \"Blessings of Ludd be upon you,\" $heOrShe says, looking you over with obvious suspicion. $HeOrShe nonetheless maintains a civil tone.\n\n\"How may I serve, $playerBrotherOrSister?\"",
+      "vi_old": "Kenh lien lac mo ra truoc mot Hiep si Ludd mang ao vai det tay va huy hieu go cua chuc dai doi truong. \"Phuoc lanh cua Ludd o cung nguoi,\" nguoi do noi, anh mat soi moi ban day nghi ky. Nhung giong dieu van giu ve lich su.\n\n\"Ta co the giup gi, $playerBrotherOrSister?\"",
+      "opts_en": [
+        "Ask about a certain prisoner associated with the Galatia Academy",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Hoi ve mot tu nhan lien quan den Galatia Academy",
+        "Ngat ket noi"
+      ]
+    },
+    "gaRRChurchGreeting1": {
+      "en": "\"Ah, you're from the Academy. Or not quite- they hired you, is that right?\" $HeOrShe gives you just a glance, \"It is.\"\n\n\"First, I would like to assure you that the individual on whose behalf you are petitioning the Knights has been treated well, though considering their crimes, has been confined to a guest dormitory and had technological privileges... limited.\"\n\nThe Knight flips a page in some kind of real-paper notebook, reading. \"I see here that this academician was caught with a number of... devices, 'research equipment', they say. These devices have been destroyed.\" $HeOrShe looks up to see how you react, then nods to $himOrHerself.",
+      "vi_old": "\"A, nguoi den tu Hoc vien. Hoac khong han - ho thue nguoi, phai vay khong?\" Nguoi do chi liec ban mot cai, \"Dung la vay.\"\n\n\"Truoc tien, ta xin dam bao rang ke ma nguoi dang thay mat xin cho da duoc doi dai tu te. Tuy nhien, xet den toi trang cua han, han bi giam trong khu nha khach va bi han che... dac quyen cong nghe.\"\n\nVi Hiep si lat mot trang trong cuon so tay bang giay that, doc luot qua. \"Ta thay ghi o day rang vi hoc gia nay bi bat cung mot so... thiet bi, 'dung cu nghien cuu', nhu ho noi. Nhung thu do da bi tieu huy.\" Nguoi do ngang len do xet phan ung cua ban, roi khe gat gu mot minh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaRRChurchGreeting1faithful": {
+      "en": "\"You're here on behalf of the Academy. You, who appear to wish to count yourself among the Faithful.\" $HeOrShe does not look impressed. \"You walk a treacherous Path, $playerBrotherOrSister.\"\n\n$HisOrHer eyes turn down toward some kind of real-paper notebook, \"Accept now my assurance that the individual on whose behalf you are petitioning the Knights has been treated well. Though considering their crimes, has been confined to a guest dormitory and had technological privileges... limited.\"\n\nThe Knight flips a page, eyes scanning the text. \"I see here that this academician was caught with a number of devices, 'research equipment', they claim. These devices have been destroyed.\" $HeOrShe looks up to see how you react, then nods to $himOrHerself.",
+      "vi_old": "\"Nguoi den day thay mat cho Hoc vien. Mot ke von ra ve muon duoc xep vao hang ngu nhung nguoi Co Duc Tin.\" Ve mat vi Hiep si chang may an tuong. \"Nguoi dang buoc tren mot Con Duong hiem tro, $playerBrotherOrSister.\"\n\nAnh mat do cui xuong cuon so tay bang giay that: \"Hay yen tam rang ke ma nguoi dang thay mat cau xin van duoc doi dai tu te. Nhung xet den toi trang, han bi giam trong khu nha khach va bi han che... dac quyen cong nghe.\"\n\nVi Hiep si lat sang trang khac, luot mat theo dong chu. \"Ta thay ghi o day rang vi hoc gia nay bi bat cung mot so thiet bi, 'dung cu nghien cuu', theo loi han khai. Chung da bi tieu huy.\" Nguoi do ngang len do xet phan ung cua ban, roi khe gat gu mot minh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaRRChurchGreeting2": {
+      "en": "\"We understand the need for stable relations between our respective institutions,\" $heOrShe says, \"and the mother Church has emphasized this point very precisely to our order. Excubitor Orbis Oak has agreed to waive the usual procedures in place of a generous donation to the Church.\"\n\n\"I trust you have brought the Academy's silver?\" $HeOrShe gives just the hint of a wry smile.",
+      "vi_old": "\"Chung ta hieu ro su can thiet cua moi quan he on dinh giua hai thiet che,\" vi Hiep si noi, \"va Giao hoi me da nhan manh diem nay het suc ro rang voi dong tu chung ta. Excubitor Orbis Oak da dong y bo qua cac thu tuc thong thuong de doi lay mot khoan cong duc hao phong cho Giao hoi.\"\n\n\"Ta tin la nguoi da mang theo ngan luong cua Hoc vien chu?\" Mot nu cuoi cham biem rat khe luot qua khoe moi.",
+      "opts_en": [
+        "Pay $gaRR_costNormal credits for the academician's release",
+        "Negotiate to avoid paying",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Tra $gaRR_costNormal Credits de chuoc hoc gia",
+        "Dam phan de khoi phai tra tien",
+        "Ngat ket noi"
+      ]
+    },
+    "gaRRChurchAccept1": {
+      "en": "The $post nods. \"You may transfer the credits to the port exchanger. Just tell them the sum is to be delivered to the Knights of Ludd.\"\n\nYou nod, and motion for your logistics officer to take care of the transaction.\n\n\"Which leaves us with your wayward academician,\" $heOrShe sighs. \"We shall have them escorted to the outsiders' concourse immediately for your pick-up.\"",
+      "vi_old": "Vi $post gat dau. \"Nguoi co the chuyen Credits toi tram trao doi o cang. Chi can bao ho so tien nay giao cho Knights of Ludd.\"\n\nBan gat dau, ra hieu cho si quan hau can tien hanh giao dich.\n\n\"Vay la chi con lai vi hoc gia lam duong lac loi cua nguoi,\" vi Hiep si tho dai. \"Chung ta se cho nguoi ap giai ho ra sanh don khach ngoai ngay de nguoi nhan.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaRRChurchAccept2": {
+      "en": "The Knight claps $hisOrHer notebook shut. \"-Which concludes our business,\" $heOrShe says, and pauses as if considering $hisOrHer words. \n\n\"I will pray for you, captain. And please, prevail upon the Academy to be more... considerate. Providence guide you.\"",
+      "vi_old": "Vi Hiep si gap manh cuon so lai. \"-The la xong viec cua chung ta,\" nguoi do noi, roi ngung lai nhu dang can nhac loi ke tiep.\n\n\"Ta se cau nguyen cho nguoi, thuyen truong. Va lam on, hay thuyet phuc Hoc vien song biet... y tu hon. Xin Thien y dan duong cho nguoi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_013",
+    "count": 56
+  },
+  "items": {
+    "kpPristineForgeSel2": {
+      "en": "\"A worthy gift,\" her voice blasts. \"The heart of Domain power - torn from the chest of the dead colossus, it will beat now for ME.\" Her words echo painfully off the metal panels of the chamber. \n\n\"Great teeth it shall grow! Again will the Persean Sector learn true fear of the WARLORD.\"\n\nThe court erupts in cheers, and a chaos of stomping boots and pounding longarms resolves into a chant. \"KAN-TA, KAN-TA\". She revels in their praise, and their bloodlust.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpKapteynHasForge": {
+      "en": "Long-abandoned factory rings thrum with activity and glimmer with new construction. Fresh ship hulls are assembled, sharp ribs laid with armored plates and fit with weapons of war. Kanta has installed a pristine nanoforge here, and her family is making use of it."
+    },
+    "kpFusionLamp": {
+      "opts": [
+        "An Orbital Fusion Lamp"
+      ]
+    },
+    "kpFusionLampSel": {
+      "en": "\"What,\" Cydonia's lip curls into a sneer, \"would the mighty warlord do with-\" \n\nThere's a heavy clank, all turn to find that Kanta is standing, trailing trophies and tubes. \"WE ACCEPT,\" her vocoder blasts, the voice inhuman. \"Vacuum AND fire shall greet those prisoners I wish to dispose.\"\n\nThe pirates of the court cheer to this, stomping their feet and slamming weapon-stocks into the deck plates.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpShipBP": {
+      "opts": [
+        "$foundShipBPName"
+      ]
+    },
+    "kpShipBPSel": {
+      "en": "Cydonia inspects the blueprint specifications on his datapad, pallid fingers caressing the display. \"Hmm, mmm, yes.\"\n\nHe capers up Kanta's throne, dodging the twisted remains of hand weapons and morbid totems, to show the pirate queen your offering.\n\nKanta's cybernetic mask of a face does turn to look, and in but a moment her gauntleted arm whirrs and shoves Cydonia away like an annoying pet.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpShipBPSel2": {
+      "en": "She stands with the thrum of servos, sending Cydonia tumbling off the platform. Miraculously, he is not impaled on any of the jagged prizes which festoon the base of Kanta's throne.\n\n\"WE ACCEPT,\" she booms in a voice like a synthesized orbital strike, and raises a gauntleted fist.\n\n\"Install this in our arsenal. A new blade for our hunters, the Sector shall bleed rich and deep!\"\n\nThe pirate court cheers, pounding the deckplates with boots and weapons.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpContact": {
+      "opts": [
+        "Compromising information on $foundContactName, $foundContactFaction $foundContactPost and trusted contact"
+      ]
+    },
+    "kpContactSel": {
+      "en": "Cydonia rolls his eyes theatrically as you declare your willingness to betray a contact at Kanta's will. \"A worthless-\" he begins.\n\nA rhythmic thudding overpowers him, like the sound of a malfunctioning shield capacitor locked into a destructive charge cycle. You suppress your instinctual reaction to that danger as you realize that Kanta is laughing. Cydonia cringes, holding pallid hands over his ears.\n\nWith a dying echo, her laughter stops.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpContactSel2": {
+      "en": "She speaks with the voice of a mechanical demon, \"A willing betrayer; most delectable. You understand that the softest weapon may cause the most pain.\"\n\nHer cyberauged body draws a deep, ragged breath, and she continues, \"The anticipation shall bring us such pleasure.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpFavor": {
+      "opts": [
+        "A favor of her choosing, at any time in the future"
+      ]
+    },
+    "kpFavorSel": {
+      "en": "Cydonia frowns petulantly through your declaration.\n\n\"A favor?\" he calls out shrilly, \"My mighty queen's protection for the feeble promise of a-\"\n\nA metallic boom and the electric hum of overcharged amplification drown out Cydonia's mockery. Kanta's voice is like thunder, echoing off the armored wall-panels of the court chamber. \n\n\"WE ACCEPT.\"\n\nWith those simple words, she sits. Her face, a dark mask, has no expression you can discern. But she might be smiling to herself, somewhere inside her shell.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpGiftsLeave": {
+      "opts": [
+        "\"I shall take my leave to consider what sort of gift befits the pirate queen.\""
+      ]
+    },
+    "kpGiftsLeaveSel": {
+      "en": "You step back from the center of the court-chamber, your time in the garish spotlight now finished.\n\nKanta's metal body hisses on her throne, patient as a landmine. Cydonia scuttles to speak with one or another pirate sergeant responsible for prisoners and petitioners awaiting Kanta's judgment.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "kpGiftsLeave2Sel": {
+      "en": "As you leave, the court rumbles, and calls, jeers and admonitions directed at you, and each other.\n\nPirates in the corridors of Kanta's Den glower and grumble at your passing, their eyes promising secret blood spilled at some future opportunity."
+    },
+    "kpGiftsLeaveGotProtSel": {
+      "en": "You step back from the center of the court-chamber. Kanta's metal body hisses on her throne, patient as a landmine. Cydonia scuttles to speak with one or another pirate sergeant responsible for prisoners and petitioners awaiting Kanta's judgment.\n\nThe pirates shout and cheer, their wild stylings and radical augmentations giving Kanta's Court the aspect of Pandemonium.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "kpGiftsLeaveGotProt2Sel": {
+      "en": "As you leave, pirates call and grab at your hands and slap your back, winking and greeting you as ersatz-sibling, now. Others glower and grumble, their eyes promising secret blood spilled at some future opportunity."
+    },
+    "KantaFavorCourierHailButLost": {
+      "en": "The comm-link flickers, freezes, and restarts as your comms protocols align with whatever the pirate is using.\n\nThe pirate $rank appears, a smug look already emplaced. \"Captain $playerName. I am here on behalf of her mercilessness, Warlord Kanta. It is her wish that you know that her many eyes are watching you.\"\n\n$HeOrShe smiles, displaying teeth filed to points. \"That is all.\"",
+      "opts": [
+        "\"Great. Thanks.\""
+      ]
+    },
+    "KantaFavorCourierHail": {
+      "en": "The comm-link flickers as it establishes the connection. Error codes flash by - outdated protocols and unauthorized modifications.\n\nThe pirate $rank appears, arms crossed. \"Captain $playerName. I bring you greetings from the Warlord Kanta, mighty and ruthless. She has been watching your career and is pleased that you are prospering under her protection agreement.\"\n\nThis must be about the agreement you made, to do Kanta a 'favor' in exchange for her protection.",
+      "opts": [
+        "Continue",
+        "\"What does Kanta want?\"",
+        "\"So that's it? Tell her 'thanks'.\""
+      ]
+    },
+    "KantaFavorCourierHailAlreadyDidFavor": {
+      "en": "The comm-link flickers, freezes, and restarts as your comms protocols align with whatever the pirate is using.\n\nThe pirate $rank appears, a smug look already emplaced. \"Captain $playerName. I am here on behalf of her mercilessness, Warlord Kanta. It is her wish that you know her many eyes are watching over you.\"\n\n$HeOrShe smiles, displaying teeth filed to points. \"That is all.\"",
+      "opts": [
+        "\"Great. Thanks.\""
+      ]
+    },
+    "KantaFavorCourierHail2a": {
+      "en": "The pirate produces a thin, mocking smile which displays $hisOrHer sharpened teeth, and says \"No, that's not 'it', captain.\""
+    },
+    "KantaFavorCourierHail2b": {
+      "en": "The pirate produces a thin, mocking smile which displays $hisOrHer sharpened teeth."
+    },
+    "KantaFavorCourierHail2": {
+      "en": "\"The Warlord Kanta wishes for you to perform a tactical bombardment,\" $heOrShe glances at a battered datapad, \"on the military base of $affk_marketName. This shall demonstrate that none who cross Kanta may escape her reach!\"",
+      "opts": [
+        "\"Fine. I'll do it.\" (accept)",
+        "\"It is my pleasure to fulfill the Warlord's wishes.\" (accept)",
+        "\"No, there has to be some alternative.\" (decline)",
+        "\"Are you mad? Bombard $affk_marketName? It's suicide.\" (decline)"
+      ]
+    },
+    "affkDeclineSelA": {
+      "en": "The pirate puts on a look of concern, probably false. \"This is not a negotiation, captain. The Warlord demands blood and ruin, so it you will provide.\"\n\n\"It comes either from $affk_marketName, or from you,\" $heOrShe casually drops $hisOrHer datapad. \"The choice is yours.\""
+    },
+    "affkDeclineSelB": {
+      "en": "The pirate looks amused. \"There is not,\" $heOrShe shrugs with feigned calm. \n\n\"What Kanta demands, Kanta gets. Our choice is whether to stand in the way of her rage - to what, prove something? It proves nothing. This is the way of the Persean Sector, captain.\"\n\n\"So,\" $heOrShe taps a short rhythm on $hisOrHer control console. \"If it is suicide you think will result, then Kanta can provide your death just as well as some faction-navy. Choose.\""
+    },
+    "affkDeclineSel": {
+      "opts": [
+        "Accept the mission after all",
+        "Assert that you decline Kanta's demand"
+      ]
+    },
+    "affkDeclineSel2": {
+      "en": "\"More's the pity,\" the pirate says coldly, drawing the line of a tear down $hisOrHer face.\n\nThe comms cut to a distorted skull overlaid on scenes of ultraviolence; a common affectation of dedicated, professional pirates.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "affkAcceptSelA": {
+      "en": "\"Of course you will,\" $heOrShe says, \"For when Kanta demands blood, she will have blood. One way or another.\""
+    },
+    "affkAcceptSelB": {
+      "en": "\"I am certain,\" $heOrShe says, \"That Kanta will herself be most pleased by the blood and ruin you create for her.\""
+    },
+    "affkAcceptSel": {
+      "en": "Kanta's minion transfers you the relevant data to perform the operation: a cursory nav entry providing no useful tactical info, a quick skim tells you. Your approach is all up to you. It would definitely be prudent to launch the attack with your transponder off, for starters...\n\n$HeOrShe bares $hisOrHer protruding diamond canines - a hot look among certain crowds, you're sure. \"Remember to have fun,\" $heOrShe says, then cuts the link.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "KantaFavorCourierHailFailed": {
+      "en": "The comm-link flickers as it establishes the connection. Some error codes flash by, something about outdated protocols and unauthorized modifications.\n\nThe pirate $rank appears, arms crossed. \"Captain $playerName. I bring you greetings from the Warlord Kanta. She has been watching your career and is pleased that you are prospering under her protection agreement.\"",
+      "opts": [
+        "\"What does Kanta want?\"",
+        "\"So that's it? Tell her 'thanks'.\""
+      ]
+    },
+    "KantaFavorCourierHailFailedA": {
+      "en": "\"Nothing,\" $heOrShe says. \"Yet.\" \n\nThe pirate flashes a sharp-toothed smile, diamond canines flashing, then hits the comms cutoff.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "KantaFavorCourierHailFailedB": {
+      "en": "\"Yes,\" $heOrShe says, unamused at your flippant remark, \"You should be thankful. You have been spared the Warlord Kanta's thirst for blood and ruin. For now.\" \n\n$HeOrShe leans in, \"When that thirst awakens, you will provide her with what she demands.\" The pirate flashes a sharp-toothed smile, diamond canines flashing, \"One way, or another.\"\n\n$HeOrShe hits the comms cutoff.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "affkBombardmentFinished": {
+      "en": "$marketName fills your bridge tactical display, a spatter of hollowed icons representing dead targets. The last one blinks out. This should make the Warlord Kanta happy, if she is even capable of that emotion anymore.\n\nYou wave a hand to collapse the tactical display, and it winks out obediently. The holomatrix snows then reforms a navigational overview, your $shipOrFleet holding station in the center.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pirateStationKingGreeting": {
+      "en": "The comms flicker and spit, resolving into the grinning image of $post.\n\n\"Well, well, well,\" $heOrShe drawls. \"An independent proprietor has come to my humble outpost. Whatever for?\" $HeOrShe puts on a perplexed look, \"I've heard that it's dangerous out here.\"",
+      "opts": [
+        "\"We have 'business' to discuss.\"",
+        "Cut the comm link"
+      ]
+    },
+    "pirateSKGreetingUntrusted": {
+      "en": "The comms flicker and spit, resolving into the frowning image of $post.\n\n\"The prey crawls before me,\" $heOrShe says, glaring. \"Why should we believe what it has to say?\"",
+      "opts": [
+        "\"We have business to discuss.\"",
+        "Cut the comm link"
+      ]
+    },
+    "pirateSKGreetingUntrustedBad": {
+      "en": "The comms flicker and spit, resolving into the scowling image of $post.\n\n\"Look at you, prey. Writhing and lying and tricking to escape from our trap.\"\n\n\"We'll bleed you dry,\" $heOrShe hisses. ",
+      "opts": [
+        "\"I wish to discuss business.\"",
+        "Cut the comm link"
+      ]
+    },
+    "pirateStationKingBusinessSel": {
+      "en": "\"So we do, so we do. It is pleasing that you've decided to be civilized about it,\" the pirate puts on a self-satisfied smile.\n\n\"The fringe is dangerous!\" $heOrShe explains, \"And my people hungry. I propose that you provide me with 10% of the gross income of your colony. I shall see that my compatriots, ah, protect your trade lanes and rein in the desperate scavengers who might feel enticed to raid for much-needed supplies.\""
+    },
+    "pirateStationKingBusinessSelUntrusted": {
+      "en": "\"So we do, so we do.\" The pirate does not smile. \"And yet. You say 'business', but I'm no fool - I've heard of your treachery. Call me a pirate, but I rob and kill honestly.\"\n\n$HeOrShe continues without considering $himOrHerself to have made any kind of contradiction, \"I am also known for my forgiving moods. So I shall offer you a chance to repair your reputation: give me 10% of the gross income from your colony. My compatriots will protect your trade lanes and rein in the desperate scavengers who might feel enticed to raid for much-needed supplies.\"\n\n$HeOrShe puts on a conciliatory grin."
+    },
+    "pirateStationKingBusinessSelUntrustedBad": {
+      "en": "\"Business? You're a liar, captain. I'd respect if you shot me in the back, but only if you did it honestly. This?\" $HeOrShe shakes $hisOrHer head in disgust, apparently, at your duplicity.\n\n\"I'll not be your next fool. The only business there is to do between us will be done through ships of war.\"",
+      "opts": [
+        "\"You'll have 10% of the gross income of my colonies and I'll tell you why you'll accept.\"",
+        "\"Never mind.\""
+      ]
+    },
+    "pirateStationKingBusinessSelEndedFaceToFace": {
+      "en": "\"Come now,\" $heOrShe says. \"I respect that you... ended our previous, ah, agreement to my face. You aren't a coward, I'll give you that much.\"\n\n$HeOrShe sighs, shaking $hisOrHer head. \"Coward or not, you also aren't to be trusted.\" $HeOrShe spreads $hisOrHer hands, acting the thoughtful administrator. \"I have people to care for. How can I do that if tomorrow you might come to me and tell me our deal is off? That's no way to deal.\"",
+      "opts": [
+        "\"You'll have 10% of the gross income of my colonies and I'll tell you why you'll accept.\"",
+        "\"Never mind.\""
+      ]
+    },
+    "pirateStationKingBizOptA": {
+      "opts": [
+        "Decline the deal"
+      ]
+    },
+    "pirateStationKingBizOptB": {
+      "opts": [
+        "\"10 percent is too much. Be reasonable.\""
+      ]
+    },
+    "pirateStationKingBizOptC": {
+      "opts": [
+        "\"An outrageous demand! You can see the power of my $shipOrFleet from where you sit.\""
+      ]
+    },
+    "pirateStationKingBizOptD": {
+      "opts": [
+        "Accept the deal"
+      ]
+    },
+    "pirateSKtooMuchReasonable": {
+      "en": "\"I'm afraid my compatriots will accept no less. In my position, I must... provide. A king who does not provide...\" \n\nA note of legitimate worry seems to have entered $hisOrHer voice. $HeOrShe tries to cover it by re-asserting a smug smile, but it is half-hearted at best.\n\n\"Come now; as the king of a gang yourself - whatever you want to call it - you understand. We are all shackled in a great chain from high to low and low to high. The weak must pledge what strength they have to the powerful so that they are not crushed.\"",
+      "opts": [
+        "\"You justify piracy with that nonsense?\"",
+        "\"So you're calling me weak.\"",
+        "\"So you're calling me powerful.\""
+      ]
+    },
+    "pirateSKtooMuchReasonableA": {
+      "en": "$HeOrShe shrugs, smile wavering."
+    },
+    "pirateSKtooMuchReasonableC": {
+      "en": "\"I, um.\" $HeOrShe realizes that $heOrShe has walked into a trap of $hisOrHer own making - and coughs, lamely.\n\n\"And possibly even among possible equals, each must contribute what they are best able, don't you agree? A few credits for protection, it's a fair trade.\""
+    },
+    "pirateSKtooMuchFleet": {
+      "en": "\"And an admirable fleet it is,\" $heOrShe admits, giving a moment of dainty applause. \"But greater empires than yours have sent fleets to sweep away the rubbish, yes?\"\n\n$HeOrShe leans closer to the comm-interface, smile gone. \"Believe me, captain, I have no desire for this to come to a fight. My crews... they have expectations. If I do not meet them, they will toss me out the airlock and find someone who will.\"\n\n$HeOrShe sits back. \"Heavy is the crown,\" $heOrShe mutters grimly."
+    },
+    "psk_acceptStorySel": {
+      "en": "The pirate snorts and crosses $hisOrHer arms. \"Listening.\"\n\nYou pull up the report prepared by your quartermaster and begin reading the executive summary, taking care to enunciate the large numbers describing the credits moving through your properties.\n\nIt takes little to inflame the pirate's greed. You pause dramatically and look over your TriPad; $personName licks $hisOrHer lips and says \"You have yourself a deal.\"",
+      "opts": [
+        "\"I knew you'd see reason.\""
+      ]
+    },
+    "pirateStationKingDeclineSel": {
+      "en": "$HeOrShe shakes $hisOrHer head as if sad, \"I tried, didn't I. It'd be such a shame if something happened to your lovely little colony.\""
+    },
+    "pirateStationKingAcceptSel": {
+      "en": "The pirate pulls a bottle of something from behind $hisOrHer comms console, and lifts it up.\n\n\"To our mutual betterment!\" $heOrShe declares, then takes a long glug. $HeOrShe slams the bottle on the console, and wipes $hisOrHer mouth with $hisOrHer sleeve, not quite suppressing a belch.\n\nAnd with that it seems that your 'arrangement' is sealed.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PSKCancelDealOption": {
+      "opts": [
+        "\"Our agreement no longer suits me.\""
+      ]
+    },
+    "psk_cancelDealSel": {
+      "en": "\"Oh!\" $HeOrShe actually jumps a bit with the shock of your pronouncement, but quickly tries to play it cool. \"More's the pity. This'll be a black mark on my otherwise perfect day. But,\" $heOrShe shrugs, \"I get it. Gotta look out for number one. If you don't, you look like easy prey.\"\n\n$HeOrShe thumps $hisOrHer chest, almost managing to hide the tremble in $hisOrHer hands. \"Point made, message received. Now, will you reconsider?\"",
+      "opts": [
+        "\"It's over. Don't make me repeat myself.\"",
+        "\"Okay, let's keep the protection deal.\""
+      ]
+    },
+    "psk_cancelDealNeverMidn": {
+      "en": "\"Wisely done, captain.\" $HeOrShe tries to conceal $hisOrHer relief. \"Why fight when our arrangement means we can each spend more time enjoying the better things in life?\"\n\n$HeOrShe flicks a grubby bottle of something stashed beside the comms console, making a distinct 'ting' sound."
+    },
+    "psk_cancelDealConfirm": {
+      "en": "$HeOrShe goes still. \"I, I think we understand one another, $playerName.\"\n\n\"My raiders will be hunting you. Don't bore them, now.\" The $post makes a toothy and joyless grimace."
+    }
+  }
+}

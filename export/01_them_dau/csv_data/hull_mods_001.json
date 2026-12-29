@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "add_diacritics",
+    "part": "hull_mods_001",
+    "count": 97
+  },
+  "items": {
+    "hull_mods.csv::advancedshieldemitter::name": {
+      "en": "Accelerated Shields",
+      "vi_old": "Shield Tang Toc"
+    },
+    "hull_mods.csv::advancedshieldemitter::desc": {
+      "en": "Increases the turn rate of the ship's shields by %s and the rate at which the shields are raised by %s.",
+      "vi_old": "Tang %s toc do xoay khien va %s toc do bat khien."
+    },
+    "hull_mods.csv::advancedshieldemitter::short": {
+      "en": "Increases shield turn rate and extension speed.",
+      "vi_old": "Tang toc do xoay va bat khien."
+    },
+    "hull_mods.csv::advancedshieldemitter::sModDesc": {
+      "en": "Increases the shield's turn rate and raise rate by an additional %s.",
+      "vi_old": "Tang them %s toc do xoay va toc do bat khien."
+    },
+    "hull_mods.csv::adaptive_coils::name": {
+      "en": "Adaptive Phase Coils",
+      "vi_old": "Cuon Phase Thich Ung"
+    },
+    "hull_mods.csv::adaptive_coils::desc": {
+      "en": "Phase coils are less able to maintain a connection with normal space as the ship's hard flux levels rise, resulting in a greatly reduced top speed as the coils struggle to gain traction.\r\n\r\nThis modification allows the coils to handle higher levels of hard flux, increasing the threshold at which speed bottoms out by %s. For standard-design coils with no other modifications, this takes the threshold from %s to %s.",
+      "vi_old": "Khi hard Flux tang cao, cuon Phase giam toc do toi da rat manh.\r\n\r\nNang cap nay nang nguong chiu hard Flux truoc khi toc do cham day them %s. Voi cuon Phase tieu chuan, nguong nay tang tu %s len %s."
+    },
+    "hull_mods.csv::adaptive_coils::short": {
+      "en": "Reduces impact of hard flux level on top speed while phased.",
+      "vi_old": "Giam tac hai cua hard Flux len toc do khi dang Phase."
+    },
+    "hull_mods.csv::advancedoptics::name": {
+      "en": "Advanced Optics",
+      "vi_old": "Quang Hoc Cao Cap"
+    },
+    "hull_mods.csv::advancedoptics::desc": {
+      "en": "Extends the range of beam weapons by %s, but reduces their turn rate by %s. Cumulative with Integrated Targeting Unit.",
+      "vi_old": "Tang %s tam ban vu khi beam, nhung giam %s toc do xoay. Cong don voi Integrated Targeting Unit."
+    },
+    "hull_mods.csv::advancedoptics::short": {
+      "en": "Increases beam weapon range.",
+      "vi_old": "Tang tam ban vu khi beam."
+    },
+    "hull_mods.csv::turretgyros::name": {
+      "en": "Advanced Turret Gyros",
+      "vi_old": "Con Quay Thap Phao"
+    },
+    "hull_mods.csv::turretgyros::desc": {
+      "en": "Increases the turn rate of all turrets by %s.",
+      "vi_old": "Tang %s toc do xoay cua moi thap phao (turret)."
+    },
+    "hull_mods.csv::turretgyros::short": {
+      "en": "Increases turret turn rate.",
+      "vi_old": "Tang toc do xoay thap phao."
+    },
+    "hull_mods.csv::turretgyros::sModDesc": {
+      "en": "Increases damage to missiles and fighters by %s. Increases damage to smaller ships by %s per size class of difference.",
+      "vi_old": "Tang %s sat thuong len ten lua va tiem kich. Tang %s sat thuong len tau nho hon theo moi bac kich thuoc chenh lech."
+    },
+    "hull_mods.csv::armoredweapons::name": {
+      "en": "Armored Weapon Mounts",
+      "vi_old": "Gia Vu Khi Boc Giap"
+    },
+    "hull_mods.csv::armoredweapons::desc": {
+      "en": "Increases the durability of all weapons by %s and reduces recoil by %s, but decreases weapon turn rate by %s. Also increases the ship's armor by %s.",
+      "vi_old": "Tang %s do ben vu khi va giam %s do giat, nhung giam %s toc do xoay vu khi. Tang them %s giap cho tau."
+    },
+    "hull_mods.csv::armoredweapons::short": {
+      "en": "Makes weapons harder to disable, reduces recoil.",
+      "vi_old": "Vu khi kho bi hong, giam do giat."
+    },
+    "hull_mods.csv::armoredweapons::sModDesc": {
+      "en": "Increases the rate of fire of all non-missile weapons by %s.",
+      "vi_old": "Tang %s toc do ban cho moi vu khi khong phai ten lua."
+    },
+    "hull_mods.csv::assault_package::name": {
+      "en": "Assault Package",
+      "vi_old": "Goi Xung Kich"
+    },
+    "hull_mods.csv::assault_package::desc": {
+      "en": "Increases the ship's hull integrity by %s, armor by %s, and flux capacity by %s.\r\n\r\nWill try to engage enemies and otherwise act as a combat ship in battle.",
+      "vi_old": "Tang %s than tau, %s giap va %s suc chua Flux.\r\n\r\nTau se chu dong lao vao danh nhu tau chien."
+    },
+    "hull_mods.csv::assault_package::short": {
+      "en": "Increases hull integrity, armor, and flux capacity.",
+      "vi_old": "Tang than tau, giap va suc chua Flux."
+    },
+    "hull_mods.csv::autorepair::name": {
+      "en": "Automated Repair Unit",
+      "vi_old": "Bo Tu Sua Chua"
+    },
+    "hull_mods.csv::autorepair::desc": {
+      "en": "Reduces the time required to repair disabled weapons and engines (in combat) by %s.",
+      "vi_old": "Giam %s thoi gian sua vu khi va dong co bi hong trong tran."
+    },
+    "hull_mods.csv::autorepair::short": {
+      "en": "Increases weapon repair rate in combat.",
+      "vi_old": "Sua vu khi nhanh hon trong tran."
+    },
+    "hull_mods.csv::autorepair::sModDesc": {
+      "en": "Reduces repair time to %s, and reduces overload duration by %s.",
+      "vi_old": "Giam thoi gian sua xuong con %s va giam %s thoi luong qua tai (Overload)."
+    },
+    "hull_mods.csv::auxiliarythrusters::name": {
+      "en": "Auxiliary Thrusters",
+      "vi_old": "Dong Co Phu"
+    },
+    "hull_mods.csv::auxiliarythrusters::desc": {
+      "en": "Increases the ship's maneuverability by %s.",
+      "vi_old": "Tang %s do co dong cua tau."
+    },
+    "hull_mods.csv::auxiliarythrusters::short": {
+      "en": "Increases maneuverability.",
+      "vi_old": "Tang do co dong."
+    },
+    "hull_mods.csv::auxiliarythrusters::sModDesc": {
+      "en": "Increases the 0-flux speed boost by %s, and %s the 0-flux turn rate bonus.",
+      "vi_old": "Tang %s muc tang toc khi 0 Flux va %s bonus toc do xoay khi 0 Flux."
+    },
+    "hull_mods.csv::ballistic_rangefinder::name": {
+      "en": "Ballistic Rangefinder",
+      "vi_old": "May Do Tam Dan Dao"
+    },
+    "hull_mods.csv::ballistic_rangefinder::short": {
+      "en": "Increases base range of small and medium weapons in ballistic slots.",
+      "vi_old": "Tang tam ban goc cho vu khi nho va vua o khe vu khi vat ly."
+    },
+    "hull_mods.csv::blast_doors::name": {
+      "en": "Blast Doors",
+      "vi_old": "Cua Chong No"
+    },
+    "hull_mods.csv::blast_doors::desc": {
+      "en": "Installs additional hermetic and heavily reinforced doors at critical junctures throughout the ship. Increases hull integrity by %s.\r\n\r\nShip takes %s fewer crew casualties from hull damage sustained in combat.",
+      "vi_old": "Lap them cua kin chiu luc o cac vi tri trong yeu. Tang %s than tau.\r\n\r\nGiam %s thuong vong thuy thu khi than tau trung dan trong tran."
+    },
+    "hull_mods.csv::blast_doors::short": {
+      "en": "Increases hull integrity, reduces crew casualties.",
+      "vi_old": "Tang than tau, giam thuong vong thuy thu."
+    },
+    "hull_mods.csv::blast_doors::sModDesc": {
+      "en": "Increases the crew casualty reduction to %s.",
+      "vi_old": "Nang muc giam thuong vong thuy thu len %s."
+    },
+    "hull_mods.csv::converted_hangar::name": {
+      "en": "Converted Hangar",
+      "vi_old": "Khoang Chua Hoan Cai"
+    },
+    "hull_mods.csv::converted_hangar::short": {
+      "en": "Improvised fighter bay for non-carriers.",
+      "vi_old": "Khoang tiem kich do che cho tau thuong."
+    },
+    "hull_mods.csv::converted_hangar::sModDesc": {
+      "en": "Increases the rate at which the fighter replacement rate recovers by %s for cruisers, and by %s for capital ships. No added effect for destroyers.",
+      "vi_old": "Tang toc do hoi ty le thay the tiem kich them %s cho Cruiser va %s cho Capital. Khong co tac dung them voi Destroyer."
+    },
+    "hull_mods.csv::converted_fighterbay::name": {
+      "en": "Converted Fighter Bay",
+      "vi_old": "Khoang Fighter Hoan Cai"
+    },
+    "hull_mods.csv::converted_fighterbay::desc": {
+      "en": "Converts the ship's fighter bays housing built-in wings into improvised cargo holds, giving it an additional %s cargo capacity and reducing its crew requirements by %s per fighter bay. The crew reduction is limited to a maximum of %s.",
+      "vi_old": "Bien khoang tiem kich co san thanh khoang hang tam: tang %s suc chua hang va giam %s thuy thu yeu cau moi khoang (toi da %s)."
+    },
+    "hull_mods.csv::converted_fighterbay::short": {
+      "en": "Converts built-in fighter bays into improvised cargo holds.",
+      "vi_old": "Bien khoang tiem kich co san thanh khoang hang."
+    },
+    "hull_mods.csv::converted_fighterbay::sModDesc": {
+      "en": "Monthly maintenance cost reduced by %s per fighter bay.",
+      "vi_old": "Giam %s chi phi vat tu bao tri hang thang moi khoang tiem kich."
+    },
+    "hull_mods.csv::dedicated_targeting_core::name": {
+      "en": "Dedicated Targeting Core",
+      "vi_old": "Loi Ngam Chuyen Dung"
+    },
+    "hull_mods.csv::dedicated_targeting_core::desc": {
+      "en": "Increases the range of ballistic and energy weapons by %s/%s for cruisers/capital ships.\r\n\r\nCannot be installed on a frigate or a destroyer, and cannot work in conjunction with Integrated Targeting Unit.\r\n\r\nMost combat ships install either an Integrated Targeting Unit or a Dedicated Targeting Core, with the exception of more specialized variants.",
+      "vi_old": "Tang %s/%s tam ban cho vu khi vat ly va nang luong tren Cruiser/Capital.\r\n\r\nKhong lap duoc len Frigate hay Destroyer; khong dung chung voi Integrated Targeting Unit.\r\n\r\nHau het tau chien thuong dung Integrated Targeting Unit hoac Dedicated Targeting Core."
+    },
+    "hull_mods.csv::dedicated_targeting_core::short": {
+      "en": "Increases weapon range, more so for larger ships.",
+      "vi_old": "Tang tam ban vu khi, manh hon tren tau lon."
+    },
+    "hull_mods.csv::dedicated_targeting_core::sModDesc": {
+      "en": "Increases the range bonus to %s for cruisers and %s for capital ships.",
+      "vi_old": "Nang bonus tam ban len %s cho Cruiser va %s cho Capital."
+    },
+    "hull_mods.csv::defensive_targeting_array::name": {
+      "en": "Defensive Targeting Array",
+      "vi_old": "Mang Ngam Phong Thu"
+    },
+    "hull_mods.csv::defensive_targeting_array::desc": {
+      "en": "Standard fighter communication links are re-purposed to provide short-range targeting data.\r\n\r\nIncreases fighter damage to missiles and other fighters by %s, but makes the fighters unable to leave the vicinity of their ship.",
+      "vi_old": "Chuyen duong truyen tiem kich sang ho tro ngam tam gan.\r\n\r\nTang %s sat thuong tiem kich len ten lua va tiem kich khac, nhung khoa chung bay quanh tau me."
+    },
+    "hull_mods.csv::defensive_targeting_array::short": {
+      "en": "Increases fighter PD damage, reduces fighter roam range to zero.",
+      "vi_old": "Tang sat thuong phong thu (PD) tiem kich, khoa bay gan tau me."
+    },
+    "hull_mods.csv::defensive_targeting_array::sModDesc": {
+      "en": "Extends range of ballistic and energy weapons of the ship's fighters by %s units.",
+      "vi_old": "Tang them %s don vi tam ban cho vu khi vat ly va nang luong cua tiem kich."
+    },
+    "hull_mods.csv::eccm::name": {
+      "en": "ECCM Package",
+      "vi_old": "Goi ECCM"
+    },
+    "hull_mods.csv::eccm::desc": {
+      "en": "Reduces the chance for missiles launched by the ship to be affected by electronic counter-measures and flares by %s.\r\n\r\nA CPU core adjunct in each missile increases missile top speed by %s and missile maneuverability by %s, as well as significantly improving the guidance algorithm.\r\n\r\nAlso reduces the weapon range reduction due to enemy ECM by %s.",
+      "vi_old": "Giam %s ty le ten lua cua tau bi phao sang va nhieu dien tu lua.\r\n\r\nLoi CPU phu tang %s toc do toi da, %s do co dong va cai thien manh dan duong ten lua.\r\n\r\nGiam them %s muc giam tam ban do ECM dich."
+    },
+    "hull_mods.csv::eccm::short": {
+      "en": "Improves missile speed and guidance, reduces effect of enemy Electronic Warfare.",
+      "vi_old": "Ten lua nhanh va chuan hon, khang ECM dich."
+    },
+    "hull_mods.csv::eccm::sModDesc": {
+      "en": "Fully negates the weapon range reduction, and makes the ship's missiles always ignore flares.",
+      "vi_old": "Xoa sach muc giam tam ban va giup ten lua cua tau luon bo qua phao sang."
+    },
+    "hull_mods.csv::ecm::name": {
+      "en": "ECM Package",
+      "vi_old": "Goi ECM"
+    },
+    "hull_mods.csv::ecm::desc": {
+      "en": "When deployed in combat, grants %s/%s/%s/%s ECM rating, depending on this ship's hull size.",
+      "vi_old": "Khi ra tran, cong %s/%s/%s/%s diem ECM tuy co than tau."
+    },
+    "hull_mods.csv::ecm::short": {
+      "en": "Increases ship's ECM rating.",
+      "vi_old": "Tang diem ECM cua tau."
+    },
+    "hull_mods.csv::escort_package::name": {
+      "en": "Escort Package",
+      "vi_old": "Goi Ho Tong"
+    },
+    "hull_mods.csv::escort_package::desc": {
+      "en": "When this ship is within approximately %s su of a larger friendly vessel, increases this ship's maneuverability by %s, and top speed by %s. Also increases ballistic and energy weapon range by %s.\r\n\r\nThese bonuses are %s for destroyers when the nearby friendly is a capital ship.",
+      "vi_old": "Khi dung trong pham vi %s su canh tau dong minh lon hon: tang %s do co dong, %s toc do toi da va %s tam ban vu khi vat ly va nang luong.\r\n\r\nVoi Destroyer di canh Capital, cac bonus nay la %s."
+    },
+    "hull_mods.csv::escort_package::short": {
+      "en": "Increases maneuverability, top speed, and weapon range when near larger friendly ship.",
+      "vi_old": "Tang co dong, toc do va tam ban khi di canh tau lon hon."
+    },
+    "hull_mods.csv::escort_package::sModDesc": {
+      "en": "Reduces damage taken by shields and armor by %s for destroyers, and by %s for cruisers.",
+      "vi_old": "Giam %s sat thuong len khien va giap cho Destroyer, va %s cho Cruiser."
+    },
+    "hull_mods.csv::expanded_deck_crew::name": {
+      "en": "Expanded Deck Crew",
+      "vi_old": "Tang Thuy Thu San Bay"
+    },
+    "hull_mods.csv::expanded_deck_crew::desc": {
+      "en": "Reduces the rate at which the fighter replacement rate decreases due to fighter losses by %s, and increases the rate at which it recovers by %s.\r\n\r\nIncreases the crew required by %s per fighter bay.",
+      "vi_old": "Giam %s toc do tut ty le thay the tiem kich khi mat tiem kich, tang %s toc do hoi phuc.\r\n\r\nTang them %s thuy thu yeu cau moi khoang tiem kich."
+    },
+    "hull_mods.csv::expanded_deck_crew::short": {
+      "en": "Improves fighter replacement rate, increases crew requirements.",
+      "vi_old": "Hoi tiem kich nhanh hon, ton them thuy thu."
+    },
+    "hull_mods.csv::magazines::name": {
+      "en": "Expanded Magazines",
+      "vi_old": "Mo Rong Bang Dan"
+    },
+    "hull_mods.csv::magazines::desc": {
+      "en": "Increases the ammo capacity or the number of charges for ballistic and energy weapons by %s.",
+      "vi_old": "Tang %s so vien dan hoac luot dung cho vu khi vat ly va nang luong."
+    },
+    "hull_mods.csv::magazines::short": {
+      "en": "Increases ammo/charges for ballistic and energy weapons.",
+      "vi_old": "Tang dan/luot dung vu khi vat ly va nang luong."
+    },
+    "hull_mods.csv::magazines::sModDesc": {
+      "en": "Increases the ammo/charge regeneration rate for ballistic and energy weapons by %s.",
+      "vi_old": "Tang %s toc do hoi dan/luot dung cho vu khi vat ly va nang luong."
+    },
+    "hull_mods.csv::missleracks::name": {
+      "en": "Expanded Missile Racks",
+      "vi_old": "Mo Rong Gia Ten Lua"
+    },
+    "hull_mods.csv::missleracks::desc": {
+      "en": "Increases the ammo capacity of missile weapons by %s.",
+      "vi_old": "Tang %s so dan cua ten lua."
+    },
+    "hull_mods.csv::missleracks::short": {
+      "en": "Increases missile weapon ammo.",
+      "vi_old": "Tang dan ten lua."
+    },
+    "hull_mods.csv::missleracks::sModDesc": {
+      "en": "Reduces the rate of fire of missile weapons by %s.",
+      "vi_old": "Giam %s toc do ban cua ten lua."
+    },
+    "hull_mods.csv::extendedshieldemitter::name": {
+      "en": "Extended Shields",
+      "vi_old": "Shield Mo Rong"
+    },
+    "hull_mods.csv::extendedshieldemitter::desc": {
+      "en": "Increases the shield's coverage by %s degrees.",
+      "vi_old": "Mo rong goc che cua khien them %s do."
+    },
+    "hull_mods.csv::extendedshieldemitter::short": {
+      "en": "Increases maximum shield arc.",
+      "vi_old": "Mo rong goc khien toi da."
+    },
+    "hull_mods.csv::extendedshieldemitter::sModDesc": {
+      "en": "Increases the shield's coverage by an additional %s degrees.",
+      "vi_old": "Mo rong them %s do cho goc che cua khien."
+    },
+    "hull_mods.csv::fluxcoil::name": {
+      "en": "Flux Coil Adjunct",
+      "vi_old": "Cuon Flux Phu"
+    },
+    "hull_mods.csv::fluxcoil::desc": {
+      "en": "Increases the ship's flux capacity by %s/%s/%s/%s, depending on hull size. Not as efficient as flux capacitors - most useful when added to a design that already carries the maximum possible number of capacitors.",
+      "vi_old": "Tang %s/%s/%s/%s suc chua Flux tuy co than tau. Khong loi bang gan capacitor - chi nen lap khi da gan kich capacitor."
+    },
+    "hull_mods.csv::fluxcoil::short": {
+      "en": "Increases flux capacity.",
+      "vi_old": "Tang suc chua Flux."
+    },
+    "hull_mods.csv::fluxcoil::sModDesc": {
+      "en": "Increases flux capacity by a further %s/%s/%s/%s, making the coil as efficient as adding capacitors.",
+      "vi_old": "Tang them %s/%s/%s/%s suc chua Flux, hieu qua ngang voi gan capacitor."
+    },
+    "hull_mods.csv::fluxdistributor::name": {
+      "en": "Flux Distributor",
+      "vi_old": "Bo Phan Phoi Flux"
+    },
+    "hull_mods.csv::fluxdistributor::desc": {
+      "en": "Increases the ship's flux dissipation by %s/%s/%s/%s, depending on hull size. Not as efficient as flux vents - most useful when added to a design that already carries the maximum possible number of vents.",
+      "vi_old": "Tang %s/%s/%s/%s toc do xa Flux tuy co than tau. Khong loi bang gan flux vent - chi nen lap khi da gan kich flux vent."
+    },
+    "hull_mods.csv::fluxdistributor::short": {
+      "en": "Increases flux dissipation.",
+      "vi_old": "Tang toc do xa Flux."
+    },
+    "hull_mods.csv::fluxdistributor::sModDesc": {
+      "en": "Increases flux dissipation by a further %s/%s/%s/%s, making the distributor as efficient as adding vents.",
+      "vi_old": "Tang them %s/%s/%s/%s toc do xa Flux, hieu qua ngang voi gan flux vent."
+    },
+    "hull_mods.csv::shield_shunt::name": {
+      "en": "Shield Shunt",
+      "vi_old": "Cat Bo Shield"
+    },
+    "hull_mods.csv::shield_shunt::desc": {
+      "en": "Removes the ship's shields. The external emitter nodes are replaced with reinforced plating, increasing the ship's armor by %s.",
+      "vi_old": "Thao bo khien, thay bang giap gia co tang %s giap cho tau."
+    },
+    "hull_mods.csv::shield_shunt::short": {
+      "en": "Removes shields, increases armor.",
+      "vi_old": "Bo khien, tang giap."
+    },
+    "hull_mods.csv::shield_shunt::sModDesc": {
+      "en": "Increases the ship's armor by an additional %s.",
+      "vi_old": "Tang them %s giap cho tau."
+    },
+    "hull_mods.csv::frontshield::name": {
+      "en": "Makeshift Shield Generator",
+      "vi_old": "May Phat Shield Tam"
+    },
+    "hull_mods.csv::frontshield::desc": {
+      "en": "Installs a makeshift, inefficient shield generator on the ship. The shield emitter is locked in a forward-facing position and has a %s degree arc.",
+      "vi_old": "Lap khien do che hieu suat thap, khoa phia truoc voi goc che %s do."
+    },
+    "hull_mods.csv::frontshield::short": {
+      "en": "Installs basic shields on shieldless ship.",
+      "vi_old": "Lap khien co ban cho tau khong co khien."
+    },
+    "hull_mods.csv::missile_autoloader::name": {
+      "en": "Missile Autoloader",
+      "vi_old": "Tu Nap Ten Lua"
+    },
+    "hull_mods.csv::missile_autoloader::short": {
+      "en": "Reloads missile weapons in small missile mounts",
+      "vi_old": "Tu nap lai ten lua o khe ten lua nho."
+    },
+    "hull_mods.csv::missile_autoloader::sModDesc": {
+      "en": "Increases the post-reload cooldown to %s seconds.",
+      "vi_old": "Tang thoi gian cho sau khi nap lai len %s giay."
+    },
+    "hull_mods.csv::hardenedshieldemitter::name": {
+      "en": "Hardened Shields",
+      "vi_old": "Shield Cuong Hoa"
+    },
+    "hull_mods.csv::hardenedshieldemitter::desc": {
+      "en": "Reduces the amount of damage taken by shields by %s. Also reduces the chance that shields will be pierced by EMP arcs from weapons like the Ion Beam.",
+      "vi_old": "Giam %s sat thuong len khien. Giam luon ty le khien bi tia EMP (nhu Ion Beam) xuyen thung."
+    },
+    "hull_mods.csv::hardenedshieldemitter::short": {
+      "en": "Reduces damage taken by shields.",
+      "vi_old": "Giam sat thuong nhan vao khien."
+    }
+  }
+}

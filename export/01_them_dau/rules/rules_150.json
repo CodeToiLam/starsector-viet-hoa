@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_150",
+    "count": 31
+  },
+  "items": {
+    "gaKAFCreturnToAcademy8": {
+      "en": "Through the silence, you can almost hear Baird thinking.\n\nThe transport pod hisses to a halt, and you feel the subtle shift of agrav fields. You step off and note that this seems to be a back entrance which allows Baird to avoid the waiting room full of important people unused to being asked to wait.",
+      "vi_old": "Trong su im lang dac quanh, ban gan nhu co the nghe thay tung dong suy nghi cua Baird.\n\nKhoang trung chuyen xi hoi roi dung han, va ban cam nhan duoc su chuyen dich tinh te cua truong chong trong luc. Buoc ra ngoai, ban nhan ra day co le la loi cua sau giup Baird tranh phai di qua phong cho chat kin nhung nhan vat quan trong von chang quen voi viec phai cho doi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaKAFCreturnToAcademy9": {
+      "en": "You follow Provost Baird into her office, and the doors close with a notable absence of sound. She motions you to a seat in front of her desk.\n\n\"Captain, allow me to properly compensate you for your good work. You've brought me two valuable assets today.\" She taps a command and your personal datapad pings in response. \"I trust this will help cover certain of your expenses.\"\n\nBaird unlocks her desk interface and enters some commands; your personal datapad pings twice in response.",
+      "vi_old": "Ban theo chan Vien truong Baird buoc vao van phong cua ba; canh cua khep lai trong su im ang den la thuong. Ba ra hieu cho ban ngoi vao chiec ghe truoc ban lam viec.\n\n\"Thuyen truong, hay de toi tra thu lao xung dang cho cong suc cua chuyen nay. Hom nay thuyen truong da mang ve cho toi hai tai san quy gia.\" Ba go mot lenh va chiec datapad ca nhan cua ban khe keu bao tin. \"Toi tin so tien nay se giup trang trai mot phan chi phi.\"\n\nBaird mo khoa giao dien tren ban lam viec va nhap vai lenh; chiec datapad ca nhan cua ban vang len hai tieng bao nua.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaKAFCreturnToAcademy10": {
+      "en": "Baird taps at her interface, and the office holo-projector begins to glow. Her face illuminated by the image floating before you.\n\n\"She seems to be settling in,\" Baird says, watching what appears to be the feed from a gleaming new physics laboratory. Coureuse is being introduced by Sebestyen to various academicians, judging by their formal dress, and technicians in various states of protective garb. They look young and eager to begin work.\n\nSebestyen looks up, seeming to make eye contact with you - a subjective effect from the projector. He taps something on the datapad he's holding.",
+      "vi_old": "Baird cham tay len giao dien, va may chieu holo trong van phong bat dau toa sang. Anh sang tu hinh anh lo lung phia truoc hat len guong mat ba.\n\n\"Co ay co ve dang quen dan,\" Baird noi, doi theo doan hinh anh nhu duoc truyen ve tu mot phong thi nghiem vat ly moi tinh sang loang. Coureuse dang duoc Sebestyen gioi thieu voi nhieu hoc gia trong trang phuc trang trong, cung cac ky thuat vien mac du kieu do bao ho. Ho trong con tre va hao huc bat tay vao viec.\n\nSebestyen ngang len, ngo nhu dang cham mat voi ban - mot hieu ung chu quan tu may chieu. Ong cham tay thao tac gi do tren chiec datapad dang cam.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaKAFCreturnToAcademy11": {
+      "en": "Baird's interface pings, and she taps a response.\n\nA small cluster of documents join the surveillance feed, detailed reports on Gargoyle's activities hanging in the air, including a time-table for decrypting the Kallichore Archive.\n\n\"Sebestyen is more capable than he appears. He is both persistent and meticulous, as you can see.\"",
+      "vi_old": "Giao dien cua Baird vang len tieng chuong bao, va ba cham tay phan hoi.\n\nMot xap tai lieu nho hien ra ben canh luong hinh anh giam sat: nhung bao cao chi tiet ve hoat dong cua Gargoyle lo lung giua khong trung, kem theo ca lich trinh giai ma Kallichore Archive.\n\n\"Sebestyen co nang luc hon ve be ngoai nhieu. Ong ta vua kien tri vua ti mi, nhu da thay day.\""
+    },
+    "personnelOfficerGreeting": {
+      "en": "\"Greetings $playerSirOrMadam,\" $Rank $personLastName says with a salute.\n\n\"If you require additional officers for your fleet operations I'm prepared to review some of our most promising candidates for your approval.\" ",
+      "vi_old": "\"Chao $playerSirOrMadam,\" $Rank $personLastName chao dieu lenh.\n\n\"Neu ngai can them si quan cho hoat dong ham doi, toi san sang loc ra mot so ung vien trien vong nhat de ngai phe duyet.\""
+    },
+    "personnelOfficerGreetingTooSoon": {
+      "en": "\"Greetings $playerSirOrMadam. I've located a few promising officer candidates and provided you with their comms IDs so you can find them in the local comm directory.\"\n\nA pause, and then $heOrShe helpfully adds, \"They're ready to be interviewed at your convenience.\"",
+      "vi_old": "\"Chao $playerSirOrMadam. Toi da tim duoc vai ung vien si quan day trien vong va gui ma ID lien lac cua ho de ngai tra cuu trong danh ba lien lac dia phuong.\"\n\nNgung mot nhip, roi $heOrShe an can noi them: \"Ho da san sang phong van bat cu khi nao ngai ranh.\""
+    },
+    "personnelOfficerLookForOfficersOpt": {
+      "opts_en": [
+        "\"I'm looking for officers with some... specific qualities.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi dang tim cac si quan co mot vai... pham chat cu the.\""
+      ]
+    },
+    "personnelOfficerLookForOfficersSel": {
+      "en": "\"Naturally,\" $heOrShe says.\n\n\"What sort of disposition did you have in mind, $playerSirOrMadam?\"",
+      "vi_old": "\"Tat nhien roi,\" $heOrShe noi.\n\n\"Ngai dang nham toi kieu tinh cach nhu the nao, $playerSirOrMadam?\"",
+      "opts_en": [
+        "Timid",
+        "Cautious",
+        "Steady",
+        "Aggressive",
+        "Reckless"
+      ],
+      "opts_vi_old": [
+        "Rut re",
+        "Than trong",
+        "Vung vang",
+        "Hung hang",
+        "Lieu linh"
+      ]
+    },
+    "PersonnelOfficerPersonalityPicked": {
+      "en": "\"Understood.\" $HeOrShe taps on a TriPad, then looks up. \n\n\"If you had particular skills in mind, I can further filter the candidate pool...\"",
+      "vi_old": "\"Ro roi.\" $HeOrShe cham tay len chiec TriPad, roi nguoc len.\n\n\"Neu ngai co tinh toi ky nang cu the nao, toi co the loc sau hon nua trong danh sach ung vien...\"",
+      "opts_en": [
+        "Select the skills",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Chon ky nang",
+        "Ngat kenh lien lac"
+      ]
+    },
+    "PersonnelOfficerPicksMade": {
+      "en": "\"Excellent. I think I have a few candidates that may fulfill your requirements. I'll forward their comms IDs to your TriPad so you can find them in the local comm directory and perform interviews at your leisure.\"\n\n\"It's always a pleasure to place good talent, $playerSirOrMadam.\"",
+      "vi_old": "\"Tuyet voi. Toi nghi minh co vai ung vien co the dap ung yeu cau cua ngai. Toi se chuyen ID lien lac cua ho vao TriPad cua ngai de ngai tim trong danh ba dia phuong va phong van luc tien tay.\"\n\n\"Bo tri duoc nhan tai luon la niem vinh hanh cua toi, $playerSirOrMadam.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "CSFdefaultGreeting": {
+      "en": "\"Greetings $playerSirOrMadam,\" $personName gives you a snappy salute.\n\n\"Would you like to order deployment of a resupply mission or combat task force?\"",
+      "vi_old": "\"Chao $playerSirOrMadam,\" $personName chao dieu lenh gon gang.\n\n\"Ngai muon ra lenh trien khai nhiem vu tiep te hay mot luc luong tac chien?\""
+    },
+    "CSFdefaultGreetingAgain": {
+      "en": "\"Pleasure to see you again, $playerSirOrMadam,\" $personName gives you another salute.\n\n\"Would you like to order deployment of a resupply mission or combat task force?\"",
+      "vi_old": "\"Rat vui duoc gap lai, $playerSirOrMadam,\" $personName lai chao dieu lenh.\n\n\"Ngai muon ra lenh trien khai nhiem vu tiep te hay mot luc luong tac chien?\""
+    },
+    "CallSupportFleetBeginFromBaseCom": {
+      "opts_en": [
+        "Discuss sending a task force to meet your $shipOrFleet at a destination"
+      ],
+      "opts_vi_old": [
+        "Ban viec cu luc luong tac chien den gap $shipOrFleet cua ban tai mot diem hen"
+      ]
+    },
+    "CSFcallInFromBaseSel": {
+      "en": "Your $post explains that $heOrShe can assemble a task force for either a combat or support mission profile then have the fleet dispatched to a system of your choosing. There it will meet you at the standard rendezvous: the inner system jump-point.\n\nThere are expenses to consider when assembling and outfitting such a fleet, of course.",
+      "vi_old": "Vi $post giai thich rang co the tap hop mot luc luong dac nhiem theo cau hinh tac chien hoac ho tro, sau do dieu dong ham doi den he sao do ban chon. Tai do, ho se gap ban o diem tap ket tieu chuan: diem nhay vong trong cua he sao.\n\nTat nhien, can tinh den chi phi khi tap hop va trang bi mot ham doi nhu vay.",
+      "opts_en": [
+        "Plan a resupply mission",
+        "Plan the deployment of a combat task force",
+        "\"Never mind, just reviewing combat readiness.\""
+      ],
+      "opts_vi_old": [
+        "Len ke hoach nhiem vu tiep te",
+        "Len ke hoach trien khai luc luong tac chien",
+        "\"Thoi, toi chi dang kiem tra do san sang chien dau thoi.\""
+      ]
+    },
+    "CallSupportFleetBeginFromRelay": {
+      "en": "There's a short delay as your comms officer corrects for time-space distortion between your $shipOrFleet and your command-control center.\n\n\"Secure hyperwave link established, captain,\" comms reports. \"Encryption is green, line open. What are your orders?\"",
+      "vi_old": "Co mot do tre ngan trong khi si quan thong tin hieu chinh sai lech khong-thoi gian giua $shipOrFleet cua ban va trung tam chi huy.\n\n\"Duong truyen sieu song bao mat da thiet lap, thuyen truong,\" bo phan thong tin bao cao. \"Ma hoa xanh, kenh da mo. Menh lenh cua ngai la gi?\"",
+      "opts_en": [
+        "Plan a resupply mission",
+        "Plan the deployment of a combat task force",
+        "\"Never mind, just testing the hardware.\""
+      ],
+      "opts_vi_old": [
+        "Len ke hoach nhiem vu tiep te",
+        "Len ke hoach trien khai luc luong tac chien",
+        "\"Thoi, chi kiem tra thiet bi thoi.\""
+      ]
+    },
+    "CallSupportFleetReturnCommRelay": {
+      "en": "\"Yes $playerSirOrMadam,\" your comms officer says with a nod.",
+      "vi_old": "\"Ro, $playerSirOrMadam,\" si quan thong tin gat dau."
+    },
+    "CallSupportFleetReturnPerson": {
+      "en": "\"Of course, $playerSirOrMadam,\" $heOrShe says with flawless professional grace.",
+      "vi_old": "\"Tat nhien roi, $playerSirOrMadam,\" $heOrShe noi voi tac phong chuyen nghiep chuan muc."
+    },
+    "CallSupportFleetPickSize1": {
+      "en": "You can order a support fleet to bring any needed crew, fuel, and supplies based on an assessment of your fleet's current needs prepared by your quartermaster.",
+      "vi_old": "Ban co the ra lenh cho mot ham doi ho tro mang theo thuy thu doan, nhien lieu va nhu yeu pham can thiet dua tren bang danh gia nhu cau hien tai do si quan quan nhu chuan bi.",
+      "opts_en": [
+        "Call in a small supply fleet",
+        "Call in a medium supply fleet",
+        "Call in a large supply fleet",
+        "Belay the order"
+      ],
+      "opts_vi_old": [
+        "Goi ham doi tiep te co nho",
+        "Goi ham doi tiep te co vua",
+        "Goi ham doi tiep te co lon",
+        "Huy menh lenh"
+      ]
+    },
+    "CallSupportFleetPickSize2": {
+      "en": "A combat task force will assist your $shipOrFleet in battle in the target system. The fleet can be ordered to follow your own $shipOrFleet or hold a given position.",
+      "vi_old": "Mot luc luong tac chien se yem tro $shipOrFleet cua ban trong giao tranh tai he sao muc tieu. Ham doi nay co the nhan lenh di theo $shipOrFleet cua ban hoac chot giu mot vi tri nhat dinh.",
+      "opts_en": [
+        "Call in a small task force",
+        "Call in a medium task force",
+        "Call in a large task force",
+        "Belay the order"
+      ],
+      "opts_vi_old": [
+        "Goi luc luong tac chien co nho",
+        "Goi luc luong tac chien co vua",
+        "Goi luc luong tac chien co lon",
+        "Huy menh lenh"
+      ]
+    },
+    "CallSupportFleetPickTargetSupport": {
+      "en": "\"Acknowledged, $playerSirOrMadam,\" your quartermaster salutes then defers to your navigation officer, who asks \"Where shall we meet the support fleet, captain?\"\n\nA star chart unfolds in the primary bridge display.\n\nThere's a baseline cost to send out a fleet and, of course, additional expense the further the destination is from one of your military bases.",
+      "vi_old": "\"Ro, $playerSirOrMadam,\" si quan quan nhu chao dieu lenh roi nhuong loi cho si quan hoa tieu, nguoi hoi: \"Chung ta se gap ham doi ho tro o dau, thuyen truong?\"\n\nMot ban do sao mo ra tren man hinh chinh cua dai chi huy.\n\nCo mot khoan chi phi co ban de dieu ham doi di, va tat nhien chi phi se tang them neu diem den cang xa cac can cu quan su cua ban.",
+      "opts_en": [
+        "Select a destination",
+        "Belay the order"
+      ],
+      "opts_vi_old": [
+        "Chon diem den",
+        "Huy menh lenh"
+      ]
+    },
+    "CallSupportFleetPickTargetCombat": {
+      "en": "\"Understood, $playerSirOrMadam. Where do you want to send the task force?\" \n\nA star chart unfolds in the primary bridge display.\n\nThere's a baseline cost to send out a fleet and, of course, additional expense the further the destination is from one of your military bases.",
+      "vi_old": "\"Ro, $playerSirOrMadam. Ngai muon cu luc luong tac chien den dau?\"\n\nMot ban do sao mo ra tren man hinh chinh cua dai chi huy.\n\nCo mot khoan chi phi co ban de dieu ham doi di, va tat nhien chi phi se tang them neu diem den cang xa cac can cu quan su cua ban.",
+      "opts_en": [
+        "Select a destination",
+        "Belay the order"
+      ],
+      "opts_vi_old": [
+        "Chon diem den",
+        "Huy menh lenh"
+      ]
+    },
+    "CallSupportFleetTargetSupportBase": {
+      "en": "\"Understood, $playerSirOrMadam.\" \n\n\"Where do you want the resupply fleet to meet you, captain?\" $HeOrShe pulls up a star chart in your shared comms-display workspace.\n\nThere's a baseline cost to send out a fleet and, of course, additional expense the further the destination is from one of your military bases.",
+      "vi_old": "\"Ro, $playerSirOrMadam.\"\n\n\"Ngai muon ham doi tiep te gap minh o dau, thuyen truong?\" $HeOrShe keo mot ban do sao len khong gian hien thi lien lac chung.\n\nCo mot khoan chi phi co ban de dieu ham doi di, va tat nhien chi phi se tang them neu diem den cang xa cac can cu quan su cua ban.",
+      "opts_en": [
+        "Select a destination",
+        "Belay the order"
+      ],
+      "opts_vi_old": [
+        "Chon diem den",
+        "Huy menh lenh"
+      ]
+    },
+    "CallSupportFleetTargetCombatBase": {
+      "en": "\"Understood, $playerSirOrMadam.\" \n\n\"Where do you want to send the task force, captain?\" $heOrShe asks, pulling up a star chart in your shared comms-display workspace.\n\nThere's a baseline cost to send out a fleet and, of course, additional expense the further the destination is from one of your military bases.",
+      "vi_old": "\"Ro, $playerSirOrMadam.\"\n\n\"Ngai muon cu luc luong tac chien den dau, thuyen truong?\" $heOrShe hoi, keo mot ban do sao len khong gian hien thi lien lac chung.\n\nCo mot khoan chi phi co ban de dieu ham doi di, va tat nhien chi phi se tang them neu diem den cang xa cac can cu quan su cua ban.",
+      "opts_en": [
+        "Select a destination",
+        "Belay the order"
+      ],
+      "opts_vi_old": [
+        "Chon diem den",
+        "Huy menh lenh"
+      ]
+    },
+    "CallFleetTargetSelected": {
+      "en": "You review your operations logs which contain a live projection for the arrival of $fleetTypeNameInText at the $fleetDestinationName - $fleetDays days.",
+      "vi_old": "Ban xem lai nhat ky tac chien hien thi du bao truc tiep ve thoi diem $fleetTypeNameInText den noi tai $fleetDestinationName - $fleetDays ngay.",
+      "opts_en": [
+        "Confirm your orders",
+        "You made arrangements ahead of time and expect the fleet to arrive shortly",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Xac nhan menh lenh",
+        "Ban da sap xep tu truoc va du kien ham doi se toi ngay",
+        "Thoi"
+      ]
+    },
+    "csf_normalSel": {
+      "en": "You review your operations logs which contain a live projection for the arrival of $fleetTypeNameInText.",
+      "vi_old": "Ban xem lai nhat ky tac chien hien thi du bao truc tiep ve thoi diem $fleetTypeNameInText den noi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "csf_instantSel": {
+      "en": "You review your operations logs which contain a live projection for the arrival of $fleetTypeNameInText.",
+      "vi_old": "Ban xem lai nhat ky tac chien hien thi du bao truc tiep ve thoi diem $fleetTypeNameInText den noi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "resupplyOpenComms": {
+      "en": "\"Good to see you, $playerSirOrMadam,\" $PersonLastName says with a grin.\n\n\"We've got holds filled with everything your $shipOrFleet could possibly need. Just give the order and we'll begin cargo transfer.\"",
+      "vi_old": "\"Mung duoc gap lai, $playerSirOrMadam,\" $PersonLastName noi voi nu cuoi tuoi.\n\n\"Khoang hang chung toi chat day moi thu $shipOrFleet cua ngai co the can. Chi can ra lenh la chung toi bat dau chuyen hang ngay.\"",
+      "opts_en": [
+        "\"You may begin the transfer, $rank.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Bat dau chuyen hang di, $rank.\"",
+        "Ngat kenh lien lac"
+      ]
+    },
+    "resupplyOpenCommsAlreadyGave": {
+      "en": "\"Bright stars, $playerSirOrMadam,\" $Rank $PersonLastName says.\n\n\"We've given you all we've got, captain. You'll see us burning back to base before you know it.\"",
+      "vi_old": "\"Sao troi sang ro, $playerSirOrMadam,\" $Rank $PersonLastName noi.\n\n\"Chung toi da giao het nhung gi co trong tay roi, thuyen truong. Ngai se thay chung toi dot dong co quay ve can cu ngay thoi.\"",
+      "opts_en": [
+        "\"Want to make a few credits on the side? (sell)",
+        "\"Burn bright, $rank.\""
+      ],
+      "opts_vi_old": [
+        "\"Muon kiem them it credits ben ngoai chu? (ban)\"",
+        "\"Thuan buom xuoi gio, $rank.\""
+      ]
+    },
+    "csf_giveResourcesSel": {
+      "en": "\"Aye captain, it'll be my pleasure,\" $heOrShe says.\n\nBefore long your primary bridge display is overwhelmed by a swarm of cargo drones and teams of their zero-g trained handlers. Your operations chief oversees this process of controlled chaos with cool efficiency and reports the transfer completed before even a single shift has elapsed. ",
+      "vi_old": "\"Ro thuyen truong, rat han hanh,\" $heOrShe noi.\n\nChang may choc man hinh chinh tren dai chi huy tran ngap mot bay drone van tai cung cac doi dieu phoi vien duoc huan luyen lam viec trong moi truong khong trong luc. Si quan tac chien cua ban dieu hanh canh hon loan co kiem soat nay bang su lanh lung hieu qua, roi bao cao viec chuyen hang hoan tat truoc ca khi het mot ca truc.",
+      "opts_en": [
+        "\"Want to make a few credits on the side? (sell)",
+        "\"Thank you. Burn bright, $rank.\""
+      ],
+      "opts_vi_old": [
+        "\"Muon kiem them it credits ben ngoai chu? (ban)\"",
+        "\"Cam on. Thuan buom xuoi gio, $rank.\""
+      ]
+    },
+    "csf_sellStuffOptResupplyFleet": {
+      "opts_en": [
+        "\"Want to make some credits on the side? I need to offload extra cargo.\""
+      ],
+      "opts_vi_old": [
+        "\"Muon kiem them it credits khong? Toi can xa bot hang du.\""
+      ]
+    },
+    "csf_sellStuffOptOther": {
+      "opts_en": [
+        "\"Heading back to the core soon? I could sell you some cargo.\""
+      ],
+      "opts_vi_old": [
+        "\"Sap quay ve Vung Loi a? Toi co the ban lai it hang cho anh.\""
+      ]
+    }
+  }
+}

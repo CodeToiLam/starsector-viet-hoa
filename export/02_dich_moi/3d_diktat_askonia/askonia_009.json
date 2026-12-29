@@ -1,0 +1,380 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_009",
+    "count": 74
+  },
+  "items": {
+    "SD7SelyEnter2a": {
+      "en": "Before a particularly tall set of doors, cast bronze of intricate geometry, your lead bodyguard holds up a hand. A small blast is felt more than it is heard, a rapidly damped shock through the agrav and the air.\n\n\"Defense bot cluster. Shielded vault,\" your bodyguard says, eyes outward, scanning for threat. \"All clear.\""
+    },
+    "SD7SelyEnter2b": {
+      "en": "Before a particularly tall set of doors, cast bronze of intricate geometry, your lead bodyguard holds up a hand. A series of small blasts is felt more than it is heard, a rapidly damped shock through the agrav and the air.\n\n\"Defense bot cluster. Shielded vault,\" your bodyguard says, eyes outward, scanning for threat. \"Blue squad ambushed while escorting a tech team. All clear now.\""
+    },
+    "SD7SelyEnter3": {
+      "en": "The doors open silently, revealing a shadowy gallery. The whiff of burning and blood-red emergency lights are all that remain of the danger.\n\nA tech has forwarded a diagram to your personal datapad; you're coming up on the central control room.",
+      "opts": [
+        "Enter the control room"
+      ]
+    },
+    "SD7SelyEnter4": {
+      "en": "The faux-historical cladding was laid with a lighter hand here. The space is still ruinously airy for asteroid construction, but the control consoles and display units remind you more of a modern starship bridge.\n\nThe effect is somewhat spoiled by the man in a white uniform who appears to have been cut down by a sword - some time ago, well before your arrival from the looks of the dried brown-black stain spilling across the floor. He lies face-down, dead. Without seeing his face you can tell he is older, his build heavier, his skin darker than the image of Hector.\n\nSome maintenance bot's tracks have drawn flaking lines back and forth across the room then out through a surreptitious hatch.\n\nAs you take this in, the primary display chimes, and a test pattern blinks through the holo-projector. Your bodyguards raise weapons, one at the display, others to cover access points.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyTauntB1": {
+      "en": "He's back.\n\n\"I've been proven right at every step, haven't I. Macario has been useful to me.\"\n\nHector puts on a slow smile.\n\n\"His insight is derived from long study of the degenerate itinerancy of spacers.\"\n\n\"Yes, I mean you.\" He points accusation, enjoying the drama. \"See how you dance to my prediction at every step? A few baubles and insinuations is all it took.\""
+    },
+    "SD7SelyTauntB1opts": {
+      "opts": [
+        "\"Where are you hiding? Enough games.\"",
+        "\"You really drank up the Andradan ideology, haven't you.\"",
+        "\"I'm going to have to have a chat with Macario after I track you down.\"",
+        "\"...You're not even in this asteroid, are you.\""
+      ]
+    },
+    "SD7SelyTauntB1optsSD": {
+      "opts": [
+        "\"You've studied Andradaism I see, but Macario has misled you.\"",
+        "\"Please, enough! I am loyal to the blood of Andrada!\"",
+        "\"Where are you hiding? We must speak.\"",
+        "\"I'm going to have to have a chat with Macario after I track you down.\"",
+        "\"...You're not even in this asteroid, are you.\""
+      ]
+    },
+    "SD7SelyTauntB2": {
+      "en": "Hector doesn't acknowledge your words. He proceeds without hesitation, unburdened by self-doubt. He's clearly inherited the Andradan oratory gift.\n\n\"You only destroy. You cannot build, not really. That's why you'll always fail. You see-\"\n\nYou see that this is a recording.\n\nThe eyes appear to follow you, the body language almost plausibly reacting to your movement. The holo is, no doubt, assisted by the same Tri-Tachyon human interfacing software that's allowed Philip Andrada to continue giving his speeches these past cycles.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyTauntB3": {
+      "en": "If what Hector says is true, if Dolos Macario really is feeding him 'intel', then the Spider of Sindria has a lot to answer for.\n\nAt least Hector is wrapping up his speech.\n\n\"...only regret is that I am not here to personally witness your destruction. Think of it as returning to the embrace of your chosen home: nothing and nowhere!\"",
+      "opts": [
+        "Shut it off",
+        "Shoot the display unit"
+      ]
+    },
+    "SD7SelyEnding1": {
+      "en": "Almost instantly you feel it through the decking - a shudder, the warble of agrav plates as they compensate for a sudden inertial disruption.\n\nThe shock of a rolling explosion hits a split second later.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyEnding2": {
+      "en": "The lights fade to black as the agrav releases you to Elysium's natural microgravity.\n\nIndependently powered emergency lights rise in a hellish glow pierced by your bodyguards' spots. Unsecured objects jostled by the shockwaves float away from surfaces - datapads, a stylus, a drinking vessel.\n\nThe corpse in its cloud of flakes of dried blood.\n\nDisciplined tactical chatter from your marines and techs fills the comms as they enact emergency protocols.",
+      "opts": [
+        "\"Report. What was that explosion?\""
+      ]
+    },
+    "SD7SelyEnding3": {
+      "en": "Your sensors officer replies from your flagship's bridge: several enormous mining charges, the sort usually encountered at the business end of a Hammer torpedo, buried in the crust of Elysium. Some signal, probably optical hardwire, set it off.\n\nThe enormous internal habitable volume has been breached and the structural integrity of the asteroid - previously reinforced in iterative stages of construction - is fatally compromised.\n\nIn short, the place is coming down around you, falling in upon itself.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyEnding4": {
+      "en": "This is not as immediately dangerous as the planet-bound might expect. The asteroid's true gravity is, after all, miniscule.\n\nWhile this cluster of mountain-sized boulders may eventually collapse and even crush these marbled halls into so much gravel, much of your crew - former asteroid miners - know to keep calm, for these titanic masses accelerate slowly indeed in their infinitesimal shared attraction.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyEnding5": {
+      "en": "Your marines and crew evacuate carefully, using many of the same tools which allowed them to access the secrets of this base to exfiltrate without casualties.\n\nThe investigation, however, must be cut short. Few datacores were obtained and little of the base could be fully explored.\n\nBy his word, as much as it can be trusted, Hector is not in or on Elysium. It was once his home, but he left it a death-trap.\n\nA trap for you, in particular.\n\nYou consider this.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyEnding6": {
+      "en": "As you ponder your next move, a fusion reactor deep in the core of the asteroid collapses catastrophically.\n\nIt flashes in the display, a small star smothered in dust."
+    },
+    "SD7SelyMercHail": {
+      "en": "\"Captain $playerName!\"\n\nThe mercenary $rank shouts your name like an invective.\n\n\"You... WILL... be destroyed.\"\n\n$HeOrShe turns on $hisOrHer heel, a half-cape fluttering dramatically. One hand is raised, as if waiting to give a fire order.\n\nThere is a short pause in which you might insert a word into this drama."
+    },
+    "SD7SelyMercOptSD": {
+      "opts": [
+        "\"Do not attack! I bear a commission of the Sindrian Diktat.\""
+      ]
+    },
+    "SD7SelyMercOptMon": {
+      "opts": [
+        "\"Do you understand the monster you're assisting?\""
+      ]
+    },
+    "SD7SelyMercOptMonSD": {
+      "opts": [
+        "\"Do you understand the monster you're assisting?\""
+      ]
+    },
+    "SD7SelyMercOptBribe": {
+      "opts": [
+        "\"75,000 credits.\""
+      ]
+    },
+    "SD7SelyMercOptBribeNo": {
+      "opts": [
+        "\"75,000 credits.\""
+      ]
+    },
+    "SD7SelyMercOptBribeLie": {
+      "opts": [
+        "\"75,000 credits.\" (lie)"
+      ]
+    },
+    "SD7SelyMercOptFleet": {
+      "opts": [
+        "\"You've rather misjudged your fleet's strength, $post.\""
+      ]
+    },
+    "SD7SelyMercOptFleetNo": {
+      "opts": [
+        "\"You've rather misjudged your fleet's strength, $post.\""
+      ]
+    },
+    "SD7SelyMercOptFleetLie": {
+      "opts": [
+        "\"You've rather misjudged your fleet's strength, $post.\" (lie)"
+      ]
+    },
+    "SD7SelyMercOptFleetSel": {
+      "en": "The hand wavers. $HisOrHer head turns to the side, looking perhaps to $hisOrHer tactical officer.\n\nShouted words from the other bridge, distorted by comms privacy algorithms. $PersonLastName's head snaps to the side, $hisOrHer invulnerable look faltering for a moment. Then it turns to anger.\n\n\"Space your excuses, coward! Traitor!\" $HisOrHer invectives are directed at an officer on $hisOrHer own bridge.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyMercOptFleetSel2": {
+      "en": "The mercenary $post struggles with $hisOrHer belt for a moment then draws a pistol which snaps to a threatening position somewhere off-link. More shouting.\n\nThe link snaps off. It's unclear if the flash was a weapons discharge or just noise at the end of an interrupted comms buffer.\n\nRegardless, chaos on the mercenary's bridge may provide you with an opportunity for easy disengagement.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyMercOptFleetLieSel": {
+      "en": "The hand wavers. $HisOrHer head turns to the side, looking perhaps to $hisOrHer tactical officer."
+    },
+    "SD7SelyMercOptMonSel": {
+      "en": "$HeOrShe looks back over a shoulder. The hand waves a dismissal.\n\n\"$PlayerSirOrMadam. I serve only the splendor of battle. The credits of my patron merely pave a path toward the glory of war."
+    },
+    "SD7SelyMercOptSDsel": {
+      "en": "The have waves a dismissal.\n\n\"And I, captain, serve glorious battle. The credits of my patron merely pave the path toward the glory of the warrior.\"\n\n$HeOrShe looks over one shoulder, almost coy.\n\n\"I have heard much spoken of those loyal to the Lion of Sindria. Perhaps your reputed fervor will enhance the honor of my victory.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SelyMercOptBribeSel": {
+      "en": "The hand wavers. The moment draws out."
+    },
+    "SD7SelyMercOptBribeLieSel": {
+      "en": "The hand wavers. The moment draws out."
+    },
+    "SD7SelyMercOptBribeOptA": {
+      "opts": [
+        "Transfer 75,000 credits"
+      ]
+    },
+    "SD7SelyMercOptBribeOptB": {
+      "opts": [
+        "\"Perhaps 50,000 will suffice?\""
+      ]
+    },
+    "SD7SelyMercOptBribeOptC": {
+      "opts": [
+        "\"Perhaps 50,000 will suffice?\""
+      ]
+    },
+    "SD7SelyMercOptBribeOptD": {
+      "opts": [
+        "\"Perhaps 50,000 will suffice?\" (lie)"
+      ]
+    },
+    "SD7SelyMercOptBribeOptE": {
+      "opts": [
+        "\"Actually, never mind.\""
+      ]
+    },
+    "SD7SelyMercBribe2": {
+      "en": "As the transfer pings, the hand waves a dismissal.\n\n\"I, $playerSirOrMadam, serve glorious battle. Credits merely pave a path toward the glory of war, whether they come from my patron or from my...\" $HeOrShe considers $hisOrHer words for a moment, then looks over one shoulder, almost coy. \"My supplicant.\"\n\n$HeOrShe spins once more to face you, half-cape fluttering in a practiced motion.\n\n\"Until we meet again - in battle, no doubt.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SelyMercBribeAbort": {
+      "en": "\"A coward's ruse!\" shouts $personName. \"I smelled it from the start. This is no true warrior we face in battle, but a cashier, a mere credit-pinching accountant.\""
+    },
+    "SD7SelyMercAttack": {
+      "en": "$HeOrShe spins once more to face you, half-cape fluttering in a practiced motion.\n\n\"Fly, fly now my hunters! My beautiful knights of the vacuum! Fight gloriously!\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SirkallaDevOption": {
+      "opts": [
+        "DEV open Irkalla/Leonidas options"
+      ]
+    },
+    "SD7SirkallaDevHubOptsA": {
+      "opts": [
+        "Give me 48 marines"
+      ]
+    },
+    "SD7SirkallaDevHubOptsB": {
+      "opts": [
+        "set went Jangala mask off (for 1 day)"
+      ]
+    },
+    "SD7SirkallaDevHubOptsC": {
+      "opts": [
+        "add 2 to truth ethos (currently $player.ethosTruth)"
+      ]
+    },
+    "SD7SirkallaDevHubOptsD": {
+      "opts": [
+        "reset all flags and go to Aureolin/Crasis dialog"
+      ]
+    },
+    "SD7SirkallaDevHubOptsE": {
+      "opts": [
+        "dev quick finish this section (set found Leonidas)"
+      ]
+    },
+    "SD7SirkallaDevHubOptsF2": {
+      "opts": [
+        "set player.metRemnants to true for 3 days"
+      ]
+    },
+    "SD7SirkallaDevHubOptsG": {
+      "opts": [
+        "call spawn Irkalla Merc fleet"
+      ]
+    },
+    "SD7SirkallaDevHubOptsH": {
+      "opts": [
+        "give me a TT commission for like 3 days"
+      ]
+    },
+    "SD7SirkallaDevHubOptsBack": {
+      "opts": [
+        "back"
+      ]
+    },
+    "SD7SirkDevTestF": {
+      "en": "set player.metRemnants to TRUE (for 3 days)"
+    },
+    "SD7SirkDevTestG": {
+      "en": "Spawned Irkalla merc fleet nearby. Enjoy."
+    },
+    "SD7SirkDevTestH": {
+      "en": "You are now sort-of have a Tri-Tachyon commission (for the purposes of the dialog checks, not for anything else)"
+    },
+    "SD7SirkDevGiveMarines": {
+      "en": "DEV Here you go!"
+    },
+    "SD7SirkDevMaskOff": {
+      "en": "DEV Set player.jangalaWentMaskOff to true for 1 day"
+    },
+    "SD7SirkDevTruth": {
+      "en": "DEV Done. You're truthier."
+    },
+    "SD7SirkDevAIStart": {
+      "en": "DEV Resetting...\n\nunset visited\nunset askedLeonidas\nstonewalled = 0\nunset wasDenied\nunset gotHint\nunset madeThreat\nunset player.sd7s_didAIReveal\ndoing Call global.sd7s_ref updateData\noption = sd7s_irkallaExplore2b"
+    },
+    "SD7SirkDevEnd": {
+      "en": "DEV Setting everything finished..."
+    },
+    "SD7SirkallaOpenInteractionDialog": {
+      "en": "You $shipOrFleet matches orbit with the asteroid $name."
+    },
+    "SD7SirkallaOptStart": {
+      "en": "The spheroid rolls in the display before you, a lumpy and mottled mass.",
+      "opts": [
+        "\"Sensors, report.\""
+      ]
+    },
+    "SD7SirkallaOptStartPostVisit": {
+      "en": "Even from afar, it is clear that Irkalla has been not merely erased but purged. The expensively-fitted base facilities, the hidden redundant comms units and sensors, the drone bays and camouflaged primary airlock have been reduced to ragged holes.\n\nThis was not a clean job. A great deal of explosives were employed.\n\nThe work looks almost spiteful."
+    },
+    "SD7SirkallaOptLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SD7SirkallaStartFirstVisit": {
+      "en": "You recognize the knowing smile on your sensors officer's face even before they feed the scan results to the primary display.\n\nTell-tale signs of a hidden habitable volume are evident: thermal abnormalities only noticeable at close range, the near-vacuum whiff of disturbed regolith and cold thruster maneuvers.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaFirstVisit2": {
+      "en": "Such hideaways are not uncommon. They're used by miners, surveyors, scavengers, and other commercial ops.\n\nMilitary outposts operated by major factions are usually, but not always, polite enough to signal an officiously threatening warning before opening fire. Pirates tend not to follow such niceties as a rule.\n\nThis one more resembles the former, because just as your $shipOrFleet comes close enough that your approach is undeniable, your comms officer's console lights up with a warning chime.",
+      "opts": [
+        "\"Patch it through, comms.\""
+      ]
+    },
+    "SD7SirkallaFirstVisit3": {
+      "en": "\"...prosecuted with deadly force.\"\n\n\"Repeat: This is a private navigational volume operated by a registered subsidiary of the Tri-Tachyon Corporation. In case of emergency maneuvering failure, please respond with EMERGENCY to request a customer service intervention. Invocation of this feature constitutes agreement with all terms, available upon request, including payment of charges deemed reasonable by the Tri-Tachyon Corporation.\"\n\n\"This celestial object is 'Vital Safety Or Life Support Infrastructure' as defined under interfactional commerce law, and any attempt to interfere with operation will be...\"",
+      "opts": [
+        "Order nav to continue approach",
+        "\"Emergency.\"",
+        "\"Tactical, target the source of that comms with a precision strike.\""
+      ]
+    },
+    "SD7SirkallaFirstVisit3tt": {
+      "en": "\"...prosecuted with deadly force.\"\n\n\"Repeat: This is a private navigational volume operated by a registered subsidiary of the Tri-Tachyon Corporation. In case of emergency maneuvering failure, please respond with EMERGENCY to request a customer service intervention. Invocation of this feature constitutes agreement with all terms, available upon request, including payment of charges deemed reasonable by the Tri-Tachyon Corporation.\"\n\n\"This celestial object is 'Vital Safety Or Life Support Infrastructure' as defined under interfactional commerce law, and any attempt to interfere with operation will be...\"",
+      "opts": [
+        "\"Automated system- I hold a Tri-Tachyon commission.\" (transmit ID)",
+        "Order nav to continue approach",
+        "\"Emergency.\"",
+        "\"Tactical, target the source of that comms with a precision strike.\""
+      ]
+    },
+    "SD7SirkallaFirstVisit4e2": {
+      "en": "A reassuring chime sounds.\n\n\"Emergency assistance protocol initiated.\"\n\n\"Please match orbit at safe distance. A Tri-Tachyon capital assurance patrol has been signalled. Help will arrive soon. Do not approach this transmitter. The Tri-Tachyon Corporation thanks you for deactivating defensive weapon systems to ensure the safety of emergency response technicians. The charges added to your account are in accordance with interfactional commerce law.\"\n\nSoothing music begins to play over the comms.\n\n\"The Tri-Tachyon Corporation thanks you for your cooperation. Help will arrive soon. Message repeats...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SirkallaFirstVisitE2": {
+      "en": "Your comms officer exchanges a confused look with Sensors.\n\n\"Sensors found a weak hypercomms pulse sent before the base signalled on comms. Before $shipOrFleet close approach with target. No clear read, but.\"\n\nComms pauses. \"Speculation: a signal was sent out when we were first detected at long range. This automated comms message is a delaying tactic.\"\n\nTactical speaks, \"Assume potential hostiles incoming, $playerSirOrMadam. Soon.\"",
+      "opts": [
+        "\"We'd better get this over with quickly, then.\""
+      ]
+    },
+    "SD7SirkallaFirstVisitE2tt": {
+      "en": "Your comms officer exchanges a confused look with Sensors.\n\n\"Sensors found a weak hypercomms pulse sent before the base signalled on comms. Before $shipOrFleet close approach with target. No clear read, but.\"\n\nComms pauses. \"Speculation: a signal was sent out when we were first detected at long range. This automated comms message is a delaying tactic.\"\n\nTactical speaks, \"Assume potential hostiles incoming, $playerSirOrMadam. With respect, it is best to assume the worst despite the Tri-Tachyon commission.\"",
+      "opts": [
+        "\"We'd better get this over with quickly, then.\""
+      ]
+    },
+    "SD7SirkallaFirstVisit4strike": {
+      "en": "Tactical gives swift acknowledgement and a ray flits across the tactical display to blink out on the target, leaving the expanding, fading virtual cone of a debris cloud.\n\nComms speaks, \"It's gone quiet, $playerSirOrMadam.\"\n\n\"$PlayerSirOrMadam.\" Your tactical officer speaks up. \"Should presume a warning signal got out and potential hostiles will be incoming. A few shifts, a matter of days... if this is Tri-Tachyon, they'll send someone.\"",
+      "opts": [
+        "\"We'd better get this over with quickly, then.\""
+      ]
+    },
+    "SD7SirkallaFirstVisitStart": {
+      "en": "Your officers await your orders.\n\nNothing has shown up on the long-range scans. Yet."
+    },
+    "SD7SirkallaVisitHubMarinesB": {
+      "opts": [
+        "\"I want a platoon of marines deployed. Secure the entire asteroid.\""
+      ],
+      "highlights": [
+        "48"
+      ]
+    },
+    "SD7SirkallaVisitHubMarinesA": {
+      "opts": [
+        "\"I want a section of marines deployed. Secure an airlock.\""
+      ],
+      "highlights": [
+        "12"
+      ]
+    },
+    "SD7SirkallaVisitHubShuttle": {
+      "opts": [
+        "\"Prepare my shuttle. I'm going in.\""
+      ]
+    }
+  }
+}

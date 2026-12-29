@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_029",
+    "count": 76
+  },
+  "items": {
+    "SD7SmaeusBarWasLooking": {
+      "en": "After a moment he grunts an acknowledgement, then approaches and sits beside you. He gives the bartender a glance, then looks back at you.\n\nThe buzz of general conversation from the other patrons starts to rise, tentatively. You don't have to guess what they're talking about\n\n\"So you know. How?\"\n\nThe bartender places a drinking vessel in front of Moroz. Without looking, he lifts it, pauses, then downs perhaps half the volume. ",
+      "opts": [
+        "\"It's a long story...\""
+      ]
+    },
+    "SD7SmaeusBarBuyDrink": {
+      "en": "After a moment he grunts an affirmation and sits beside you. He gives the bartender a glance and they rush off for what must be his usual.\n\nThe buzz of general conversation from the other patrons starts to rise, tentatively. You don't have to guess what they're talking about.\n\nMoroz looks back at you as his drink appears.\n\n\"You know. About Pericles. How?\"\n\nWithout looking at it, he lifts his drink, pauses, then downs perhaps half the volume. ",
+      "opts": [
+        "\"It's a long story.\""
+      ]
+    },
+    "SD7SmaeusBarChatStory1": {
+      "en": "Moroz finishes the drink. Then takes a deep breath, gestures to the bartender, and returns his attention to you.\n\n\"I have time.\""
+    },
+    "SD7SmaeusBarChatStory1opts": {
+      "opts": [
+        "Tell him the broad strokes. You must maintain some OPSEC",
+        "Tell him everything. His son is dead, he deserves to know",
+        "Tell him little. Control the narrative to your advantage"
+      ]
+    },
+    "SD7SmaeusBarChatStory1optsSD": {
+      "opts": [
+        "Tell him the broad strokes. You must maintain some OPSEC",
+        "Tell him everything. A part of Philip Andrada died under his care.",
+        "Tell him little. Control the narrative to your advantage"
+      ]
+    },
+    "SD7SmaeusBarTellAll": {
+      "en": "You tell him everything you know, and how - starting at the ugly encounter in a Sindrian bar with an intelligence officer who was shot by the Spider of Sindria himself not long after.\n\nYou even show him the files on your TriPad. Each clone of Andrada, each put into a different place and raised - in some form - in a different way.\n\nYou get the feeling, behind his gruff manner, that he acknowledges and values the trust you've given him. Maeus does not ask for a copy of the files, though from his questions you get the impression that he'd guessed at the edges of the truth already. All seven of them.\n\nMaeus is no trained intellectual, but his mind is sharp and suspicious. It's what he's had to be to get this far in his trade.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarTellSome": {
+      "en": "You tell Maeus the broad strokes of what you've found, starting with the facts of the matter: Dolos Macario pulled you into a scheme, and you acquired some of his files. You had those files decrypted and discovered the cloning project.\n\nMaeus is no trained intellectual, but his mind is sharp - and suspicious. It's what he's had to be to get this far in his trade.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarTellLittle": {
+      "en": "You tell him little but for the key facts of the matter - that you acquired files intended for Macario and decrypted them without his knowledge, you investigated where they led and found a project to produce clones of Philip Andrada. You don't specify how many, or how exact your intel is.\n\nHis eyes are suspicious. Maeus has a sharp mind, even if he's no academician.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarTellStory1": {
+      "en": "\"I thank you captain,\" he says, setting another glass among the crowd of empties.\n\n\"I know who must die.\" He takes a deep breath, looking up and away.\n\n\"Dolos Macario.\"\n\nHe stands. Impressively steady for how much he's had."
+    },
+    "SD7SmaeusBarTellStory1opts": {
+      "opts": [
+        "\"Good hunting.\"",
+        "\"Wait. Maeus. Perhaps we could... coordinate our efforts.\""
+      ]
+    },
+    "SD7SmaeusBarTellStory1optsSD": {
+      "opts": [
+        "\"Macario? You think he's behind... this?\"",
+        "\"Macario serves the Sindrian Diktat! That would be treason.\"",
+        "\"If Macario killed Pericles, then he deserves to die.\""
+      ]
+    },
+    "sd7sMaeusBarChatSDmacA": {
+      "en": "Maeus gives you a long look.\n\n\"I think you are not stupid, captain. But you can be stupid.\" He jabs a finger at you. \"You know who Dolos Macario is? You heard stories, about what he's done? I think you have. There are too many, told by too many, to be lies made to make a man look bad.\"\n\n\"Besides,\" his expression closes, darkly. \"I do know what kind of man Dolos Macario is.\"\n\nHe stands up, pushes his (latest) empty glass back.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sd7sMaeusBarChatSDmacC": {
+      "en": "\"Yes,\" he says. \"I will kill Dolos Macario in my way, and you will do what you do.\"\n\nMaeus stands, shoving his (latest) glass back to join the others.\n\n\"Burn bright.\"\n\nHe leaves."
+    },
+    "sd7sMaeusBarChatSDmac2": {
+      "en": "\"It is how it is. I will kill Dolos Macario in my way, and you will do what you do.\" Maeus shrugs.\n\n\"Burn bright.\"\n\nHe leaves."
+    },
+    "SD7SmaeusBarTellOfferA": {
+      "en": "He looks at you again, judging. And as he sits, he smiles a smile that promises blood.\n\n* * *",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarTellOfferB": {
+      "en": "\"No,\" he says. \"There is not trust here.\" He shows this, moving his hand between you and him.\n\n\"It is how it is. I will kill Dolos Macario in my way, and you will do what you do.\" Maeus shrugs.\n\n\"Burn bright.\"\n\nHe leaves."
+    },
+    "SD7SmaeusBarTellOfferC": {
+      "en": "\"No,\" he says. \"There is not trust here.\" He shows this, moving his hand between you and him.\n\n\"It is how it is.\" He shrugs. \"I will kill Dolos Macario in my way, and you will do what you do.\"\n\n\"Burn bright.\"\n\nHe leaves."
+    },
+    "SD7SmaeusBarTellOfferComrade": {
+      "en": "Before he leaves, he calls you 'comrade' and shares talk of strategies of assassination and covert ops, raiding and piracy, and lopsided fleet actions.\n\nIt is no small task, taking down Macario, and no truly hard plans can be made this night. But you have gained an ally who seeks blood vengeance and will give his life for that cause.\n\nAt the time and place of need, Maeus will fight Macario. This he swears.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "OrthrusVIPpostMorozA": {
+      "en": "\"Wait.\" $HeOrShe looks at you disapprovingly. \"Aren't you the spacer that tried to shoot Moroz? I'd be careful showing my face around here, if I were you.\"\nOR\nAfter a moment a dark look crosses the $rank's face. \"I recognize you. There was a bulletin from munisec. You're that spacer that pulled on a gun on Moroz.\"\nOR\nThe $post does a double-take.\n\n\"Hey! You're that crazy spacer that pulled on Maeus Moroz when he had his back turned... like a coward.\""
+    },
+    "OrthrusVIPpostMorozB": {
+      "en": "\"Wait.\" $HeOrShe looks at you disapprovingly. \"You're not that spacer that shot Moroz in the back, are you? You've got some nerve showing your face around here.\"\nOR\nAfter a moment a dark look crosses the $rank's face. \"I recognize you. There was a bulletin from munisec. You're that spacer that shot Moroz!\"\nOR\nThe $post does a double-take.\n\n\"You're that crazy spacer that shot Maeus Moroz in the back... like a coward.\""
+    },
+    "OrthrusVIPpostMorozFleet": {
+      "en": "\"And if that wasn't enough, you blew his fleet out of the sky.\" $HeOrShe shakes $hisOrHer head, making $hisOrHer feelings on the matter quite clear.\nOR\n\"Then you ambushed his fleet in orbit to finish the job.\" $HeOrShe shakes $hisOrHer head at the injustice.\nOR\n\"If that wasn't enough, you attacked him in orbit. It's amazing you weren't declared pirate then and there.\""
+    },
+    "OrthrusVIPpostMorozOptA": {
+      "opts": [
+        "\"He wanted someone to blame and was going to attack me! It was self defense.\""
+      ]
+    },
+    "OrthrusVIPpostMorozOptB": {
+      "opts": [
+        "\"I'm not going to apologize, so don't ask.\""
+      ]
+    },
+    "OrthrusVIPpostMorozOptC": {
+      "opts": [
+        "\"Don't talk to me about Moroz.\""
+      ]
+    },
+    "OrthrusVIPpostMorozOptSelA": {
+      "en": "\"Maybe he wanted someone to blame,\" $heOrShe concedes. \"But you can't just gun people down.\"\n\n\"Anyway, I don't want to hear your excuses. Let's just get this over with so you can burn nice and bright... away from Orthrus.\""
+    },
+    "OrthrusVIPpostMorozOptSelB": {
+      "en": "\"I didn't,\" $heOrShe says coldly.\n\n\"Now, can we conclude whatever business you have here? Quickly?\""
+    },
+    "OrthrusVIPpostMorozOptSelC": {
+      "en": "$HeOrShe takes a deep breath.\n\n\"What do you want? Let's get this over with.\""
+    },
+    "SD7SleoToOwnColony": {
+      "opts": [
+        "Consider a more permanent arrangement for Leonidas Andrada in this colony..."
+      ]
+    },
+    "SD7SleoToOwnColonyOptStart": {
+      "en": "Leonidas could be kept in cryosleep nearly indefinitely in a secure bunker. The Persean Sector would be kept safe from him, and he from the Persean Sector.\n\nOtherwise, his unique medical condition would require highly specialized medical facilities unlikely to be found outside of a cryorevival facility... or, you are forced to admit, within the medical establishment of some well-established major faction in the Core Worlds."
+    },
+    "LeoToOwnColonyOptBunker": {
+      "opts": [
+        "Place Leonidas' cryosleep unit into a secure, defended bunker"
+      ]
+    },
+    "LeoToOwnColonyOptRevival": {
+      "opts": [
+        "Place Leonidas Andrada into rehabilitation therapy in the cryorevival facility "
+      ]
+    },
+    "LeoToOwnColonyOptBack": {
+      "opts": [
+        "Consider other options"
+      ]
+    },
+    "SD7SleoOwnColonyBunkerSel": {
+      "en": "He'll be kept safe. Deep underground, secured by automated defenses. A powerful symbol, kept hidden.\n\nJust in case."
+    },
+    "SD7SleoOwnColonyRevivalSel": {
+      "en": "He's set on the path to recovery. Cryo-revival deals with many damaged cases; he will receive the best treatment possible.\n\nPerhaps he'll even be capable of leading something like a normal life, one day."
+    },
+    "SD7SherculesToHegemonyOption": {
+      "opts": [
+        "\"I told Hercules Cyrino to use my Hegemony contacts to go into hiding.\""
+      ]
+    },
+    "SD7SherculesToOrcusOption": {
+      "opts": [
+        "\"I told Hercules Cyrino to contact you about going into hiding.\""
+      ]
+    },
+    "SD7SherculesToOrcusSel": {
+      "en": "\"Hercules Andrada? I haven't heard anything about that.\""
+    },
+    "SD7SherculesToOrcus2": {
+      "en": "He picks up a datapad. \"And if I did,\" he says, \"I would be remiss to discuss a matter of strategic concern to the Persean Sector with clearance.\"\n\nHis tone suggests that the discussion is concluded.",
+      "opts": [
+        "Continue",
+        "\"You're sure?\""
+      ]
+    },
+    "SD7SherculesToOrcus2heg": {
+      "en": "\"As far as we know,\" he picks up a datapad, \"Hercules dropped off the map shortly after your visit.\""
+    },
+    "SD7SherculesToOrcus3hegA": {
+      "opts": [
+        "\"You're sure?\"",
+        "\"You're sure?\""
+      ]
+    },
+    "SD7SherculesToOrcus3hegB": {
+      "opts": [
+        "\"You're sure?\"",
+        "\"Did you have him killed?\""
+      ]
+    },
+    "SD7SherculesToRaoAsk3hegSure": {
+      "en": "\"Yes.\" He gives you a look.\n\n\"End of discussion.\""
+    },
+    "SD7SherculesToRaoAsk3hegSureSP": {
+      "en": "\"Yes.\" He gives you a look.\n\nHis look is the mask of command. Giving orders, and knowing that people will die. Graying spacers or pale kids fresh from the docks of Chicomoztoc. Saints, villains, and all between - bloody statistics will tell their fate. They might be one of the lucky ones, again and again, but their commander is always marked by death.\n\nWhat is one more bright orphan from Nova Maxios?\nA statistic.\n\n\"End of discussion,\" he growls, and slams the comms cut-off."
+    },
+    "SD7SherculesToRaoAsk3confront": {
+      "en": "Rao slowly puts down his datapad, folds his hands together, and looks at you.\n\nHis expression is perfectly blank in exactly the way a commanding officer shows their anger and disappointment in a subordinate.\n\n\"Was I unclear during our previous conversation?\"",
+      "opts": [
+        "\"I just want the truth.\"",
+        "\"How can you have an innocent man killed?\"",
+        "\"I think you did the right thing.\""
+      ]
+    },
+    "SD7SherculesToRaoAsk3confrontA": {
+      "en": "\"That's a luxury we have not been able to afford for a long, long time, $titleHeg.\""
+    },
+    "SD7SherculesToRaoAsk3confrontB": {
+      "en": "\"By giving the order. And you're lying to yourself if you don't think you've given that order before, over and over.\""
+    },
+    "SD7SherculesToRaoAsk3confrontC": {
+      "en": "\"I don't.\""
+    },
+    "SD7SherculesToRaoAskConfrontOut": {
+      "en": "\"We're done here,\" he says, and slams the comms cut-off.\n\n* * *\n\nIt might be wise to wait a day or so before trying to contact Admiral Rao again."
+    },
+    "SD7SleoToOrcusOption": {
+      "opts": [
+        "\"I have Leonidas Andrada in cryosleep. Will you take him?\""
+      ]
+    },
+    "SD7SleoToOrcusSel1": {
+      "en": "\"Cryosleep.\" Rao gives you a questioning look.",
+      "opts": [
+        "\"He cannot function in his body.\" (explain)"
+      ]
+    },
+    "SD7SleoToOrcusSel2": {
+      "en": "You explain that Leonidas has never left his life support cradle. He's lived over 20 cycles in a dream of Philip Andrada's life concocted by a pair of AI cores.\n\nRao's brow furrows as he listens.\n\n\"Yes, we will take him,\" he says, finally.",
+      "opts": [
+        "Order Leonidas transferred to Ragnar Complex",
+        "\"Will you keep him safe?\"",
+        "\"Actually... I'm having second thoughts. Never mind.\""
+      ]
+    },
+    "SD7SleoToOrcusSafe": {
+      "en": "\"Meaning?\"\n\nHe shakes his head, not waiting for an answer.\n\n\"My primary concern is keeping the Persean Sector safe from yet another Andrada.\""
+    },
+    "SD7SleoToOrcusDecline": {
+      "en": "\"Are you sure?\" Rao says, voice dropping into his command pitch.\n\n\"Do you understand what it means to have another Andrada out there? A symbol, a rallying point, for Philip's so-called movement, his 'transcendent philosophy'? His thousand-cycle empire?\"\n\nNo sly smile. Orcus looks older this way.\n\n\"They will kill for him without hesitation. They will carry out bombings, assassinations, black propaganda. They will make war. You must understand - that is what he is a symbol of, and what he will represent as long as he lives.\"",
+      "opts": [
+        "Order Leonidas transferred to Ragnar Complex",
+        "\"I understand. Good-bye.\" (cut the comms)"
+      ]
+    },
+    "SD7SleoToOrcusDecline2": {
+      "en": "Rao does not let an expression break across his face, but he does not look pleased."
+    },
+    "SD7SleoToOrcusAccept": {
+      "en": "The arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit into the bowels of Ragnar Complex. The telemetry from the subtle tracking device you had installed on the unit cuts off as soon as it is wheeled through the first set of doors.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SleoToOrcusAccept2": {
+      "en": "\"Call it a bounty,\" says Rao as the credits transfer comes through.\n\n\"For the weight of one more Andrada removed from the Persean Sector.\"",
+      "opts": [
+        "Continue",
+        "\"'Removed?' Are you going to kill him?\""
+      ]
+    },
+    "SD7SleoToOrcusAccept3": {
+      "en": "\"Do you want me to answer that question?\"\n\nHis eyes are cold, and hard.",
+      "opts": [
+        "\"No.\"",
+        "\"Yes.\""
+      ]
+    },
+    "SD7SleoToOrcusAccept4a": {
+      "en": "He closes his eyes, and nods."
+    },
+    "SD7SleoToOrcusAccept4b": {
+      "en": "\"The clone has to die,\" he says.",
+      "opts": [
+        "\"Why?\"",
+        "\"Good.\"",
+        "\"I don't like it.\"",
+        "\"That's monstrous. He's helpless!\""
+      ]
+    },
+    "SD7SleoToOrcusAccept5a": {
+      "en": "He closes his eyes, and nods."
+    },
+    "SD7SleoToOrcusAccept5b": {
+      "en": "\"Do you understand what it means for there to be an Andrada out there? He's a symbol, a rallying point, for Philip's so-called movement. That frozen body need never wake at all for this to be so.\"\n\nNo sly smile. Orcus looks older this way.\n\n\"The mutineers and their followers will kill for him. They will carry out bombings and assassinations. They will make civil war. You must understand that is what the blood of Andrada means to them.\""
+    },
+    "SD7SleoToOrcusAccept5c": {
+      "en": "He closes his eyes, and nods."
+    },
+    "SD7SleoToOrcusAccept5d": {
+      "en": "\"Most of those who die in war are helpless. And it is monstrous,\" he says, repeating your condemnations. \"Cry for that injustice if it provides you with something, captain. But not on my comms.\"\n\n\"Enjoy the credits,\" he adds, then reaches for the comms cut-off.\n\nHis face freezes for a moment in the display, then flickers away.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SleoToSiyavongOption": {
+      "opts": [
+        "\"I have Leonidas Andrada in cryosleep. Will you take him?\""
+      ]
+    },
+    "SD7SleoToSiyavong1": {
+      "en": "Siyavong's expression remains neutral.\n\n\"He is... damaged, is he not?\"",
+      "opts": [
+        "\"He cannot... physically function. His mind may be intact.\" (explain)"
+      ]
+    },
+    "SD7SleoToSiyavong2": {
+      "en": "You explain that he was raised in a dream-life concocted by a pair of AI cores, never leaving his life support cradle.\n\nAfter a long moment taking this in, Siyavong speaks. \"Given his condition, Leonidas does not seem to present a threat to the stability of the Sector. Not now, anyway. But he remains a potent symbol which could one day return.\"\n\nHe looks up, at nothing, for a moment. Not meeting your eye.\n\n\"And you would give him over to Fleet Intelligence?\" he asks.",
+      "opts": [
+        "\"For protection. You could protect him, right?\"",
+        "\"I trust you to do the right thing. Not for Gens Hannan. For the Persean League. The Persean Sector.\"",
+        "\"And I trust you to use him to advance the cause of of the Persean League.\"",
+        "\"And I want you to make sure Reynard Hannan knows who gave him an Andrada.\""
+      ]
+    },
+    "SD7SsiyavongTakeLeoA": {
+      "en": "Siyavong looks at you for a long moment before speaking.\n\n\"Not if Fleet Intelligence decided his existence was a threat to the Persean League.\""
+    },
+    "SD7SsiyavongTakeLeoB": {
+      "en": "Siyavong looks at you for a long moment.\n\n\"Your... high opinion weighs heavy, captain. And I must remind you that Fleet Intelligence trusts me to uphold my vow of service to that organization, and to the Persean League.\""
+    },
+    "SD7SsiyavongTakeLeoC": {
+      "en": "Siyavong looks at you for a long moment before he speaks.\n\n\"Yes, Fleet Intelligence would see to that.\""
+    },
+    "SD7SsiyavongTakeLeoD": {
+      "en": "Siyavong looks at you for a long moment before he speaks.\n\n\"I suppose I must remind you, captain, that I do not work for Reynard Hannan.\" A quick albeit hollow smile. \"Fleet Intelligence, however, does serve by the directives of the Prime Demarchon.\""
+    },
+    "SD7SsiyavongTakeLeoOptA": {
+      "opts": [
+        "\"Are you saying that Leonidas will be killed if I hand him over to you?\""
+      ]
+    },
+    "SD7SsiyavongTakeLeoOptB": {
+      "opts": [
+        "\"I'll give you Leonidas.\" (give the order)"
+      ]
+    },
+    "SD7SsiyavongTakeLeoOptC": {
+      "opts": [
+        "\"I cannot give you Leonidas.\""
+      ]
+    },
+    "SD7SsiyavongTakeLeoOptBack": {
+      "opts": [
+        "\"Perhaps we should talk about something else.\" (back)"
+      ]
+    },
+    "SD7SsiyavongTakeLeoOpts2Asel": {
+      "en": "\"I am not. But it is also a thing I could not say.\"\n\nHis expression is pained, now, the lingering smile quite gone.\n\n\"I hope you understand me.\"",
+      "opts": [
+        "\"I understand.\"",
+        "\"Why the word games? Just speak plainly for once!\""
+      ]
+    },
+    "SD7SsiyavongTakeLeoOpts2A2a": {
+      "en": "He nods."
+    }
+  }
+}

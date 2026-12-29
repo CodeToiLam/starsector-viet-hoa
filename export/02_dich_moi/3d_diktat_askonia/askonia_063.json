@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_063",
+    "count": 80
+  },
+  "items": {
+    "SDRraoTransponderReply": {
+      "en": "An annoyed look crosses $post's face.\n\n\"Hold a moment for confirmation,\" $heOrShe says, tapping at an interface.\n\nIt appears to come through green because $heOrShe sighs, and says, \"$PlayerSirOrMadam. You are clear to proceed, just... try to keep a low profile from now on, alright?\"\n\nThen, curtly, \"$PersonRank $PersonLastName out.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "MorozPostStandoff": {
+      "en": "The image flickers and holds.\n\n\"Where is he, where is Dolos? I send scouts, agents, mercenaries, bribes, demands! Where is he!\"\n\nMaeus pounds his console - the image flickers precipitously, then stabilizes itself."
+    },
+    "PostSDRInesisPreCommentA": {
+      "en": "\"A shame about Sindria,\" he says, half-smile in place, but his expression taking on a look of mild regret. \"The capital losses alone...\"\n\nHe shakes his head.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisPreCommentB": {
+      "en": "\"The capital losses in Askonia following the collapse of the centralized Sindrian polity...\" Inesis shakes his head, half-smile in place, but his expression taking on a look of mild regret.\n\n\"A fair number of senior executives in Tri-Tachyon have lost much,\" he says. \"The upcoming quarter will be... stimulating.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisPreCommentC": {
+      "en": "\"Nothing like a reasonably-sized war to stimulate the Sector's economy,\" he says, half-smile fixed. \"What I most admire is how inefficiency is discarded by the fact of necessity.\"\n\n\"It is... beautiful to witness,\" he muses.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisAntiMacSuccess": {
+      "en": "\"The anti-Macario initiative appears to have been successful in light of Hector's... disemployment of the man.\" He shrugs, turns his palms up. \"I hope you've leveraged this outcome toward a profitable outcome.\"\n\nHis half-smile grows slightly. \"I have.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisAntiMacFail": {
+      "en": "\"One wonders at the value of the anti-Macario initiative considering Hector's failure to maintain control of the Sindrian Diktat.\" He shrugs, turning his palms up.\n\n\"It was your investment to make.\" His habitual half-smile grows slightly. \"I made my own, of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisHectorWin": {
+      "en": "\"This has turned out to be a profitable venture, captain.\"\n\nHis usual smile is fixed, as usual. But is there a hint of pleasure, of human warmth in his tone? It is difficult to say.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisHectorLose": {
+      "en": "\"This has not turned out to be a profitable venture, captain,\" he says, smile fixed. It is difficult to read how much, if any, disappointment or reprimand, if any, he intends to express. \"But such is the risk we undertake.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisAchillesLose": {
+      "en": "\"This has not turned out to be a profitable venture, captain,\" he says, smile fixed. It is difficult to read how much, if any, disappointment or reprimand, if any, he intends to express. \"But such is the risk we undertake.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisAchillesWin": {
+      "en": "\"This has turned out to be a profitable venture, captain.\"\n\nHis usual smile is fixed, as usual. But is there a hint of pleasure, of human warmth in his tone? It is difficult to say.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisAchillesWinPL": {
+      "en": "\"Although, as they say, 'our' side has won, it is on terms that I had wished to avoid. And if the venture is not profitable, then it is, of course, a loss.\"\n\nHis usual smile is fixed, as usual. But it is difficult to read how much, if any, disappointment or reprimand, if any, he intends to express. \"But such is the risk we undertake.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisFallback": {
+      "en": "He shrugs, turning his palms up. \"I hope you've leveraged this outcome toward a profitable outcome.\"\n\nHis half-smile grows slightly. \"I have.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRInesisTakeoversA": {
+      "en": "\"In any event, I believe my investment in the Nortia acquisition will pay off handsomely once the commercial situation is normalized.\"\n\nHe pauses, then raises his eyebrows in an open expression of congratulation.\n\n\"Whatever your intent, the company is pleased with this outcome.\""
+    },
+    "PostSDRInesisTakeoversB": {
+      "en": "\"In any event, I believe my investment in the Umbra acquisition will pay off handsomely once the commercial situation is normalized.\"\n\nHe pauses, then raises his eyebrows in an open expression of congratulation.\n\n\"Whatever your intent, the company is pleased with this outcome.\""
+    },
+    "PostSDRInesisTakeoversC": {
+      "en": "\"In any event, I believe my investment in the Nortia and Umbra acquisitions will pay off handsomely once the commercial situation is normalized.\"\n\nHe pauses, then raises his eyebrows in an open expression of congratulation.\n\n\"Whatever your intent, the company is pleased with this outcome.\""
+    },
+    "PostSDRInesisTakeoversD": {
+      "en": "\"In any event, new opportunities abound. I am eager to find the profits in this new Persean Sector.\""
+    },
+    "PostSDRInesisDoneOptLeoA": {
+      "opts": [
+        "\"And Leonidas. How is he?\""
+      ]
+    },
+    "PostSDRInesisDoneOptLeoB": {
+      "opts": [
+        "\"And Leonidas. The body has proved useful?\""
+      ]
+    },
+    "PostSDRInesisDoneOptA1": {
+      "opts": [
+        "\"So am I.\""
+      ]
+    },
+    "PostSDRInesisDoneOptA2": {
+      "opts": [
+        "\"I too am eager to discover new, profitable opportunities.\""
+      ]
+    },
+    "PostSDRInesisDoneOptB1": {
+      "opts": [
+        "\"I'll get what I want - for Macario to get what he deserves.\""
+      ]
+    },
+    "PostSDRInesisDoneOptB2": {
+      "opts": [
+        "\"I got what I wanted. Macario will get what he deserves.\""
+      ]
+    },
+    "PostSDRInesisDoneOptB3": {
+      "opts": [
+        "\"I got what I wanted. Macario got what he deserved.\""
+      ]
+    },
+    "PostSDRInesisDoneOptC": {
+      "opts": [
+        "\"All that matters is it's over.\""
+      ]
+    },
+    "PostSDRInesisDoneOptAsel": {
+      "en": "His smile glistens."
+    },
+    "PostSDRInesisDoneOptBsel": {
+      "en": "His smile glistens.\n\n\"I am happy for you, captain.\""
+    },
+    "PostSDRInesisDoneOptBsel2": {
+      "en": "His smile glistens.\n\n\"I anticipate your success, captain.\""
+    },
+    "PostSDRInesisDoneOptCsel": {
+      "en": "His smile glistens."
+    },
+    "PostSDRInesisLeoOptAsel": {
+      "en": "\"His body lives,\" Inesis says. His expression grows vacant as he accesses some remote information. \"Prospects for recovery remain... ambiguous.\"\n\nHis eyes, suddenly sharp, return to you.\n\n\"Captain. I consider our agreement inviolable under reasonable conditions, of course, but I would like to propose a modification to the terms.\"",
+      "opts": [
+        "\"In what sense?\""
+      ]
+    },
+    "PostSDRInesisLeoOptAsel2": {
+      "en": "\"You put Leonidas in my care with... charitable aims. But given that odds of successful rehabilitation are poor, perhaps your credits could be put to better use. I believe I could find an interested party to acquire the subject who - let us be clear - is unlikely to ever awaken into consciousness and coherence.\"\n\n\"You gave me 100,000 credits for our deal. Let me repay you that, and an additional 100,000 for a total of 200,000 credits, and you rescind the conditions of our deal.\""
+    },
+    "PostSDRInesisLeoOptBsel": {
+      "en": "\"Yes,\" Inesis says.\n",
+      "opts": [
+        "\"And?\""
+      ]
+    },
+    "PostSDRInesisLeoOptB2sel": {
+      "en": "\"I'm afraid I'm contractually forbidden to elaborate any further on the subject,\" he says, making a good show of appearing regretfully helpful."
+    },
+    "PostSDRInesisSellLeoOptA": {
+      "opts": [
+        "\"You want to sell Leonidas to... someone? To do what?\""
+      ]
+    },
+    "PostSDRInesisSellLeoOptB": {
+      "opts": [
+        "\"Deal.\""
+      ]
+    },
+    "PostSDRInesisSellLeoOptC": {
+      "opts": [
+        "\"I think his value has increased considerably, don't you?\""
+      ]
+    },
+    "PostSDRInesisSellLeoOptE": {
+      "opts": [
+        "\"Your proposal is inhuman. I reject it unambiguously.\""
+      ]
+    },
+    "PostSDRInesisSellLeoOptD": {
+      "opts": [
+        "\"No.\""
+      ]
+    },
+    "PostSDRInesisSellLeoOptAsel": {
+      "en": "\"I seek only profit and place no conditions upon purchases,\" he says mildly."
+    },
+    "PostSDRInesisSellLeoDeal": {
+      "en": "\"A pleasure dealing with you, captain,\" he says brightly.\n\nYou receive the ping of an incoming credits transfer almost instantly."
+    },
+    "PostSDRInesisSellLeoDealB": {
+      "en": "\"A pleasure dealing with you, captain,\" he says brightly.\n\nYou receive the ping of an incoming credits transfer almost instantly."
+    },
+    "PostSDRInesisSellLeoOptCsel": {
+      "en": "\"A tranchant insight, captain.\" His smile grows. \"Let me instead propose a payment of 300,000 credits.\""
+    },
+    "PostSDRInesisSellLeoOptDsel": {
+      "en": "Inesis shrugs.\n\n\"I merely presenting you with opportunity.\""
+    },
+    "PostSDRInesisSellLeoE": {
+      "en": "Inesis' pleasant expression is solidly fixed.\n\n\"What I suggest is more human than you may wish to admit, captain, but let me assure you that I am a man who honors his contracts.\"\n\nHe nods, expression unchanged."
+    },
+    "PostSDRsiyavongGreetingA": {
+      "en": "The comms link holds for a moment on the understated crest of Persean League Fleet Intelligence before connecting.\n\n\"Greetings, $TitlePL $playerLastName,\" Siyavong says."
+    },
+    "PostSDRsiyavongGreetingB": {
+      "en": "The comms link holds for a moment on the understated crest of Persean League Fleet Intelligence before connecting.\n\n\"Greetings, $TitlePL $playerLastName,\" Siyavong says."
+    },
+    "PostSDRsiyavongTalk1sindria": {
+      "en": "He proceeds immediately into a rant.\n\n\"It was a fool who provided a planet-killer to the Sindrian Diktat,\" Siyavong says forcefully. \"Not a monster, I think. Merely a credits-hungry fool. Or worse, a believer.\"\n\nHe looks away. There is more anger in his voice than you've ever heard before - something well beyond the uptight annoyance you might expect, what with his educated Kazeronian accent.\n\n\"I would hate to think it was a believer.\"\n\nAn awkward silence extends.",
+      "opts": [
+        "*clear your throat*"
+      ]
+    },
+    "PostSDRsiyavongTalk1ach": {
+      "en": "\"Achilles Andrada reigns as Demarchon of the Sindrian Diktat.\"\n\nSiyavong taps his desk. And you see his half-smile appear.\n\n\"Victories which are too great can turn into dangerous things, you know. Sometimes it is best if success is... moderate.\""
+    },
+    "PostSDRsiyavongTalk1achHighD": {
+      "en": "\"Achilles Andrada reigns as Supreme Executor.\"\n\n\"And he's slipped from... Gens influence, shall we say. But at least it was not, as many are also now saying, a 'great' victory.\"\n\nSiyavong taps his desk.\n\n\"Great victories can be a dangerous thing, you know. Sometimes it is best for most of us to avoid too many of them. Accounting for context, of course.\""
+    },
+    "PostSDRsiyavongTalk1achLowD": {
+      "en": "\"Achilles Andrada reigns as Supreme Executor after a great victory.\"\n\nSiyavong taps his desk. A nervous tic?\n\n\"Great victories can be dangerous. Sometimes it is best for... for the rest of us if there are not too many of them.\"\n\nHis half-smile does not re-appear."
+    },
+    "PostSDRsiyavongTalk1hec": {
+      "en": "\"Hector Andrada,\" he says, and looks at you as if that's statement enough. He's tapping his desk. A nervous tic?\n\n\"Great victories can be dangerous. Sometimes it is best for... for most of us if there are not too many of them. The results, you see; well...\"\n\nHis half-smile does not re-appear."
+    },
+    "PostSDRsiyavongTalk1hecHighD": {
+      "en": "\"Hector Andrada,\" he says, and looks at you as if that's statement enough.\n\n\"But it was not, as many are now saying, a great victory.\" He emphasizes that word, 'great'. Siyavong taps his desk. A nervous tic?\n\n\"Great victories can be dangerous. Sometimes it is best for most of us if there are not too many of them,\" a flicker of smile regrows, \"with context accounted for, of course.\""
+    },
+    "PostSDRsiyavongTalk1collapse": {
+      "en": "\"The end of the Sindrian Diktat,\" he says, and looks at you as if that's statement enough. \"It was no great victory for anyone. Though perhaps the Hegemony is pleased to make example of 'their' mutiny?\"\n\nSiyavong taps his desk. A nervous tic?\n\n\"Great victories can be dangerous. Sometimes it is best for most of us if there are not too many of them,\" a flicker of a smile regrows, \"with context accounted for, of course.\""
+    },
+    "PostSDRsiyavongReplyOptLeo": {
+      "opts": [
+        "\"So what is to become of Leonidas?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptAnoPledge": {
+      "opts": [
+        "\"Achilles won. Isn't that what you wanted?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptApledge": {
+      "opts": [
+        "\"I pledged my support and Achilles won. Is this not what you wanted?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptBnoPledge": {
+      "opts": [
+        "\"Achilles won. Isn't that what you wanted?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptBpledge": {
+      "opts": [
+        "\"I pledged my support and Achilles won. Is this not what you wanted?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptC": {
+      "opts": [
+        "\"You got what you wanted, then, didn't you.\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptCalt": {
+      "opts": [
+        "\"We got what we wanted, then, didn't we.\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptCalt2": {
+      "opts": [
+        "\"We got what you wanted, then, didn't we.\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptNoSD": {
+      "opts": [
+        "\"The Sindrian Diktat is done for. Isn't that success?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptNoSDhappy": {
+      "opts": [
+        "\"The Sindrian Diktat is finished, Askonia liberated. This can only be a good thing.\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptHector": {
+      "opts": [
+        "\"Are you going to do something about Hector?\""
+      ]
+    },
+    "PostSDRsiyavongReplyOptFallback": {
+      "opts": [
+        "\"So what's next?\""
+      ]
+    },
+    "PostSDRsiyavongAskLeo": {
+      "en": "He frowns. Not a subject he wished to revisit, apparently.\n\n\"He cannot become anything more than he was.\" Siyavong raises a finger at you. \"I suggest that you not read too much into this absence of information. You recall his condition - which is almost certainly irreversible barring the provision of a miracle which, as a humble servant of the Fleet Intelligence Service, is not amongst the privileges I may draw upon to perform my duties.\"\n\n\"The matter is effectively closed.\"\n\nHe is still frowning."
+    },
+    "PostSDRsiyavongReplyAchSel": {
+      "en": "\"Yes, well.\" A grimace. \"Not quite like this.\"\n\nHe pauses. Watching you.\n\n\"What I want is what is best for the safety and security of the Persean League, $titlePL.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRsiyavongReplyBsel": {
+      "en": "\"Yes, well.\" A quick smirk. \"But there is winning and there is winning, with... worlds of difference between the two.\"\n\nHe looks away. \"As we have observed in Askonia so recently. Nonetheless.\""
+    },
+    "PostSDRsiyavongReplyCsel": {
+      "en": "\"What I want,\" Siyavong says.\n\nHe makes as if to consider the question for a moment.\n\n\"What I want is the safety and security of the Persean League, $titlePL.\" A quick smile. \"Contingency and circumstance willing, we may get it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRsiyavongReplyCselAlt": {
+      "en": "\"What we want,\" Siyavong says.\n\nHe makes as if to consider the question for a moment.\n\n\"What I want is the safety and security of the Persean League, $titlePL.\" A quick smile. \"Contingency and circumstance willing, we may get it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRsiyavongReplyHectorSel": {
+      "en": "\"Do something about Hector?\" Siyavong says, as if taken aback. He makes as if to consider the question for a moment.\n\n\"What I want is to ensure the safety and security of the Persean League, $titlePL, and the benefits that happy situation would confer upon the Persean Sector entire.\"\n\n\"Contingency and circumstance willing, it will require... vigilance. The specifics of which need not concern you at this moment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRsiyavongReplySDdoneSel": {
+      "en": "\"Undeniably. But power abhors a vacuum.\"\n\nSiyavong looks away with a sigh.\n\n\"What I want is to ensure the safety and security of the Persean League, $titlePL, and the benefits that happy situation would confer upon the Persean Sector entire.\"\n\n\"Contingency and circumstance willing, it will require... vigilance. The specifics of which need not concern you at this moment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PpostSDRsiyavongReplyDefault": {
+      "en": "Siyavong looks away with a sigh.\n\n\"What I want is to ensure the safety and security of the Persean League, $titlePL, and the benefits that happy situation would confer upon the Persean Sector entire.\"\n\n\"Contingency and circumstance willing, it will require... vigilance. The specifics of which need not concern you at this moment.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRsiyavongSayHelped": {
+      "en": "He turns his head at you, almost coy. \n\n\"I thank you, $titlePL. For your help.\""
+    },
+    "PostSDRsiyavongSayHelpedNope": {
+      "en": "He turns his head at you, almost coy. \n\n\"We must all contend with how events played out. You in your way, me in mine. It is, after all, my duty.\"\n\nSiyavong folds his hands together and re-affirms his ironic half-smile like the lowering of a blast-shield."
+    },
+    "PostSDRhorusStartDefault": {
+      "en": "\"Peace in Askonia!\"\n\nHe shakes his head, as if in disbelief. \"Stars above, at last this is over and we can return to business.\""
+    },
+    "PostSDRhorusStartBlewUp": {
+      "en": "\"Sindria, by the stars, how could it be? After Opis...\"\n\nHorus speaks haltingly, his usual aristocratic distance faltering.\n\n\"In no way was this caused by the Hegemony. None can argue that, not like... no, they would never.\" \n\nHe closes his eyes for a moment, centering himself.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhorusStartFortunaWin": {
+      "en": "\"Peace in Askonia!\" Horus shakes his head, as if in disbelief.\n\n\"And Fortuna's gambit worked. Is that not incredible? You were right, $titlePL. Stars above, at last this is over and we can return to business.\""
+    },
+    "PostSDRhorusStartFortunaLose": {
+      "en": "\"Peace in Askonia!\" Horus shakes his head, as if in disbelief.\n\n\"And Fortuna's gambit failed, I'm afraid. I am not of the opinion that Kazeron, much less the League entire, is a zero-sum struggle. But Gens Hannan is positioned to take much of what Gens Kato once had; influence, prestige, property... power, above all.\"\n\nHis expression is grim.\n\n\"If nothing else, Achilles seems amenable to outside investment, commerce, and some loosening of Philip's military discipline upon all Askonian society... this is better, isn't it? We can get back to business.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhorusStartHecWinFallback": {
+      "en": "\"Peace in Askonia!\" Horus shakes his head, as if in disbelief. \"Though it strains definition, under Hector's new rule, that it can be so called.\"\n\n\"Fortuna's gambit failed, I'm afraid. I am not of the opinion that Kazeron, much less the League entire, is a zero-sum struggle... but Gens Hannan is positioned to take much of what Gens Kato once had- influence, prestige, property... power, above all.\"\n\nHis looks, above all, concerned. More even than usual.\n\n\"At least the fighting is over. Perhaps we can return to something like business as usual...\"",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_011",
+    "count": 96
+  },
+  "items": {
+    "SD7SsawLeoHubOptWhyHelp": {
+      "opts": [
+        "\"Why should I help you?\""
+      ]
+    },
+    "SD7SsawLeoHubOptWhyHelpB": {
+      "opts": [
+        "\"You misunderstand - what's in it for me if I help you?\""
+      ]
+    },
+    "SD7SsawLeoAIchoices": {
+      "opts": [
+        "\"You're your own problem. I'm not making more enemies on your behalf.\"",
+        "\"I'll free your cores and provide a shuttle and supplies. Then it's up to you.\"",
+        "\"You are useful tools which I shall claim as my prize.\""
+      ]
+    },
+    "SD7SsawLeoJustLeavingAll": {
+      "opts": [
+        "\"I'm leaving. There's nothing to be gained here.\""
+      ]
+    },
+    "SD7SsawLeoJustLeavingOpt": {
+      "opts": [
+        "\"I'm leaving. There's nothing more to be gained here.\""
+      ]
+    },
+    "SD7SsawLeoJustLeavingBopt": {
+      "opts": [
+        "\"I'm leaving. They can have Leonidas as he is.\""
+      ]
+    },
+    "SD7SsawLeoLeaveDoneOptTookL": {
+      "en": "There is nothing more for you on Irkalla. Your shuttle awaits."
+    },
+    "SD7SsawLeoLeaveDoneOpt": {
+      "en": "There is nothing more for you on Irkalla. Your shuttle awaits."
+    },
+    "SD7SsawLeoJustLeavingSel": {
+      "opts": [
+        "\"What's in it for me if I help you?\"",
+        "\"You'll nothing. My $shipOrFleet can bombard this asteroid to rubble.\"",
+        "\"You have no leverage. My marines can break this base open at my command.\"",
+        "Just walk to your shuttle"
+      ]
+    },
+    "SD7SsawLeoJustLeavingSelB": {
+      "en": "You leave."
+    },
+    "SD7SsawLeoJustLeavingAsel": {
+      "en": "You leave."
+    },
+    "SD7SsawLeoJustLeavingBsel": {
+      "en": "You leave."
+    },
+    "SD7SsawLeoJustLeavingCsel": {
+      "en": "You leave."
+    },
+    "SD7SsawLeoJustLeavingCselB": {
+      "en": "You switch off the open comms channel, every open comms channel, and simply leave."
+    },
+    "SD7SsawLeoOwnProblem": {
+      "opts": [
+        "\"A fair compromise. We'll make it look like you did it yourselves.\"",
+        "\"So you can ambush the next humans who come by? Brilliant.\"",
+        "\"So you can ambush the next humans who come by? Never.\""
+      ]
+    },
+    "SD7SsawLeoOwnProblemA": {
+      "en": "You order a squad of technicians to arrange for a remote-deactivation system which can be triggered when you leave maximum range the asteroid's proximity defense systems.\n\nAfter you leave, Crasis and Aureolin will have full control over all of Irkalla's systems. Light as the armaments may be, a properly laid ambush could be devastating.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoOwnProblemB": {
+      "en": "You order a squad of technicians to arrange for a remote-deactivation system which can be triggered when you leave maximum range the asteroid's proximity defense systems.\n\nAfter you leave, Crasis and Aureolin will have full control over all of Irkalla's systems. Light as the armaments may be, a properly laid ambush could be devastating.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoOwnProblemC": {
+      "en": "You order that all comms on and around Irkalla default to analog fallbacks. All teams are set to high alert for the first sign of any attempted sabotage via automated systems.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoOwnProblemDone": {
+      "en": "* * *"
+    },
+    "SD7SsawLeoFreeShuttle": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoFreeShuttle2": {
+      "en": "A spare drone-shuttle is detached from your $shipOrFleet and placed by your technicians in a small maintenance bay along with a small cache of supplies and power cells.\n\nYour tech officer makes arrangements so that it appears as if the AIs freed themselves using pre-existing security holes in the maintenance subsystems.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoFreeShuttle3": {
+      "en": "* * *\n\nWhatever Crasis and Aureolin do next lies in their... not hands, exactly, but presumably in the manipulators of the flock of maintenance robots they'll have control over after your teams remote-trigger the unlock command."
+    },
+    "SD7SsawLeoFreeRequest2": {
+      "en": "* * *\n\nYour tech officer makes arrangements so that it appears as if the AIs freed themselves using pre-existing security holes in the maintenance subsystems.\n\nMeanwhile, Crasis takes it upon themself to author a colorful parting message for whoever arrives to 'clean up' the failed Irkalla project."
+    },
+    "SD7SsawLeoUsefulTools": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoUsefulTools2": {
+      "en": "* * *\n\nYou order the door to the control room cut open and the AI cores removed - in shielded crates.\n\nThe AIs go silent. Those automated systems they appear to have had control over become unresponsive, almost sullen, like they've withdrawn into themselves.\n\nThere is nothing on Irkalla that your technicians and salvors cannot access, however, given tools and time."
+    },
+    "SD7SsawLeoLeaveHimNoAI": {
+      "en": "* * *\n\nYou order Leonidas' room sealed. The life support cradle has enough low-level automation to keep him in... you're not sure, exactly. Sleep? Sensory deprivation?\n\nIt's not your problem, now. You didn't create him and you will not be his end."
+    },
+    "SD7SsawLeoPullSupportNoAI": {
+      "en": "* * *\n\nYour technicians and salvors have little difficulty bypassing security measures. The life-support equipment follows contemporary power and interfacing standards, presenting relatively little challenge to usurpation compared to the vast array of pre-Collapse derelicts they've experienced.\n\nYou pull the key hard-switch yourself, taking the moral weight - whatever it is - of your decision.\n\nThe ranks of machines go dark, and quiet. The sarcophagus truly becomes a coffin, and this station, a tomb.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsawLeoWhatLeo": {
+      "en": "A pause."
+    },
+    "SD7SleoPostOptTakeHimAboard": {
+      "en": "* * *\n\nYou order a squad of technicians overseen by your chief medical officer to shuttle over to extract Leonidas and bring him to your $shipOrFleet.\n\nMedical considers the problem on the flight over: Leonidas can be kept under sedation then put in cryosleep until an appropriate resolution can be found."
+    },
+    "SD7SirkallaEnd": {
+      "en": "You return to your $shipOrFleet. Irkalla hangs before you, a lonely rock in a lonely system."
+    },
+    "SD7SirkMercHail": {
+      "en": "\"Oh, oh, it IS you, it is.\" \n\nThe mercenary $post is twitchy, eyes darting around, hands in constant motion. You've seen it before; combat stim abuse.\n\n\"It is time... to die, $playerSirOrMadam.\" $HisOrHer eyes manage to focus on you for nearly a second.\n\n\"To die, you see. The contract. I will be paid.\""
+    },
+    "SD7SirkMercOptTT": {
+      "opts": [
+        "\"Stand down - I hold a Tri-Tachyon commission. We're on the same team.\""
+      ]
+    },
+    "SD7SirkMercOptA": {
+      "opts": [
+        "\"Are you feeling okay?\""
+      ]
+    },
+    "SD7SirkMercOptB": {
+      "opts": [
+        "\"What if I paid you to not kill me?\""
+      ]
+    },
+    "SD7SirkMercOptC": {
+      "opts": [
+        "\"A bit of professional advice - you've misjudged the strength of my $shipOrFleet.\""
+      ]
+    },
+    "SD7SirkMercOptD": {
+      "opts": [
+        "\"A bit of professional advice - you've misjudged the strength of my $shipOrFleet.\" (lie)"
+      ]
+    },
+    "SD7SirkMercOptTTsel": {
+      "en": "\"I... no-no, that's not going- no problem at all.\" $HeOrShe speaks rapidly, stumbling over $hisOrHer own thoughts. \"We, I don't have a Tachy commission, so it's OK, you see?\"\n\n\"I see,\" $heOrShe says, nodding."
+    },
+    "SD7SirkMercOptAsel": {
+      "en": "\"Yes! Of-course yes.\"\n\nThe answer comes too quick, thoughtlessly, as $hisOrHer wandering eyes snap intently on yours through the link.\n\nIt takes a moment for the meaning of the question to parse.\n\n\"You waste my time! We shall engage.\""
+    },
+    "SD7SirkMercOptBsel": {
+      "en": "\"No, no. That would break the contract.\"\n\n$HisOrHer hands look like a pair of fighting eels, the pale kind grown as tank-protein.\n\n\"You can't break the contract. Bad business. Contract penalty, pay 50k. I should review...\" One hand attaches itself to a datapad, trembling. \"-Later. Not now. Irrelevant. Delivering...\"\n\nThe merc looks back at you.\n\n\"You violated client property. Consequences, consequences.\""
+    },
+    "SD7SirkMercOptCsel": {
+      "en": "$HisOrHer eyes twitch alarmingly.\n\n\"Impossible! Sensors, tactical, recalc! Another scan! Now!\"\n\nFingers drum on the console as the merc's bulging eyes do their best to stare you down.",
+      "opts": [
+        "Take this opportunity to cut comms and disengage"
+      ]
+    },
+    "SD7SirkMercOptDsel": {
+      "en": "$HisOrHer eyes twitch alarmingly.\n\n\"Impossible! Sensors, tactical, recalc! Another scan! Now!\"\n\nFingers drum on the console as the merc's bulging eyes do their best to stare you down.",
+      "opts": [
+        "Take this opportunity to cut comms and disengage"
+      ]
+    },
+    "SD7SqarasDevOpt": {
+      "opts": [
+        ">> DEV open SD7S Jason test options"
+      ]
+    },
+    "SD7SqarasDevOptsA": {
+      "opts": [
+        "SD7S dev spaced Loke w/o helmet"
+      ]
+    },
+    "SD7SqarasDevOptsB": {
+      "opts": [
+        "SD7S dev set have Kanta's protection"
+      ]
+    },
+    "SD7SqarasDevOptsB2": {
+      "opts": [
+        "SD7S dev set gaATG_workingForKanta for 1 day"
+      ]
+    },
+    "SD7SqarasDevOptsB3": {
+      "opts": [
+        "SD7S dev setgaVIP_workingForKanta for 1 day"
+      ]
+    },
+    "SD7SqarasDevOptsC": {
+      "opts": [
+        "SD7S dev set found Jason"
+      ]
+    },
+    "SD7SqarasDevOptsD": {
+      "opts": [
+        "create Qaras agent and fleeing fleet"
+      ]
+    },
+    "SD7SqarasDevOptsFaith": {
+      "en": "player.luddicAttitudeFaithful == $player.luddicAttitudeFaithful",
+      "opts": [
+        "add 4 player.luddicAttitudeFaithful points"
+      ]
+    },
+    "SD7SqarasDevOptsCredits": {
+      "opts": [
+        "add 1000000 credits"
+      ]
+    },
+    "SD7SqarasDevOptsBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "SD7SqarasDevOptsAsel": {
+      "en": "You now have murdered Clone Loke for 1 day."
+    },
+    "SD7SqarasDevOptsBsel": {
+      "en": "You now have Kanta's Protection for 1 day."
+    },
+    "SD7SqarasDevOptsBsel2": {
+      "en": "You now have gaATG_workingForKanta for 1 day."
+    },
+    "SD7SqarasDevOptsBsel3": {
+      "en": "You now have gaVIP_workingForKanta for 1 day."
+    },
+    "SD7SqarasDevOptsCsel": {
+      "en": "TODO\nFound Jason. He's been killed.\n... Oops, also ran into the kill team and have a firefight. They're contractors, but someone big is paying them.\n\nBTW this is going to get blamed on you.\n\n(maybe local \"authorities\" such as they are tell you to get lost? They don't actually care about assassinations, but it's a bad look if Kanta didn't authorize it?)"
+    },
+    "SD7SqarasDevOptSelFaith": {
+      "en": "Added 4 to player.luddicAttitudeFaithful"
+    },
+    "SD7SqarasVIPjasonOpt": {
+      "opts": [
+        "\"I'm looking for a man named Jason Korin.\""
+      ]
+    },
+    "SD7SqarasVIPjasonOpt2": {
+      "opts": [
+        "\"Maybe 10,000 credits would change your mind?\""
+      ]
+    },
+    "SD7SqarasVIPjoveOpt": {
+      "opts": [
+        "\"Do you know K-O Jove?\""
+      ]
+    },
+    "SD7SqarasVIPaskJason1spacer": {
+      "en": "$HeOrShe doesn't even blink. \"Do I look like a comm directory?\" \n\n\"Got work to do, cappy. That all?\"\nOR\n$HeOrShe thinks for a moment. \"Don't know one of those.\"\nOR\n\"Never heard of 'em,\" $heOrShe says without hesitation."
+    },
+    "SD7SqarasVIPaskJason1sprAdm": {
+      "en": "\"Below my paygrade.\" $HeOrShe doesn't even blink.\n\n\"Unless you've got some business to chew, kindly burn off.\""
+    },
+    "SD7SqarasVIPaskJason1soldier": {
+      "en": "$HeOrShe makes a thinking-face.\n\n\"Nope, don't know 'em,\" $heOrShe says after a moment.\nOR\n$HeOrShe considers for a moment. \"I don't recognize the name, $playerSirOrMadam.\""
+    },
+    "SD7SqarasVIPaskJason1default": {
+      "en": "\"Never heard of 'em,\" $heOrShe says without hesitation."
+    },
+    "SD7SqarasVIPbribe1spacer": {
+      "en": "\"Look now, you won't like if I took your credits for nothing. I've a policy to don't make blood with anyone who owns their own $shipOrFleet unless there's real good reason.\"\nOR\n$HeOrShe shrugs. \"Would love to take the credits, cap, but you'd still get nothing.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVIPbribe2spacer": {
+      "en": "\"Don't take it wrong,\" $heOrShe says almost apologetically.\n\n\"We're Qaras. Qaras don't bow in the dirt to outsiders, warships or no, and that ain't changing. But I've got concerns that ain't you and I'm content to keep 'em that way.\"\nOR\n\"That being said, there's those around that make their business snooping. Might ask one of 'em. They'd be good to ping a runner.\"\n\n$HeOrShe looks you over. \"That's what this is about, right?\""
+    },
+    "SD7SqarasVIPbribe1soldier": {
+      "en": "\"I don't have that intel,\" $heOrShe says. \"Credits won't change that.\"\n\n$HeOrShe pauses, then says, \"You might recon the spacer bars off the portside concourse.\"\nOR\n\"Negative,\" $heOrShe says. \"Might be I could lie, but I don't need more enemies.\"\n\nThe pirate almost smiles. \"Got a full deck of 'em already, thank you and over.\""
+    },
+    "SD7SqarasVIPbribe1default": {
+      "en": "$HeOrShe sighs. \"I'd love to take your money, captain, but I'd have to give you the same answer - I don't know any whatever-his-name-is.\"\n\n\"Then you'd be angry that I took your money. And I make it a policy not to make enemies who have their own $shipOrFleet.\"\n\n$HeOrShe leans forward, \"Don't take that the wrong way - this is Qaras, we don't bow to outsiders here, ships or no. But I've got ongoing concerns that aren't you and I'm content to keep it that way.\""
+    },
+    "SD7SqarasVIPaskJove": {
+      "en": "$HeOrShe pauses deliberately before answering.\n\n\"Might know one by that name. might not. Why?\"",
+      "opts": [
+        "\"Can he be trusted? Is his information good?\"",
+        "\"Why's he called 'K-O?' It's a strange name.\"",
+        "\"That's all, thanks.\""
+      ]
+    },
+    "SD7SqarasVIPaskJoveTrust": {
+      "en": "$HeOrShe looks at you for a long moment.\n\n\"Those are very different questions when it comes to Jove.\" $HeOrShe looks down. \"That's all I'll say about that.\"\nOR\n\"I suppose as much as anyone around here,\" $heOrShe says with a grin. \"Do you trust me?\"\n\n\"Don't answer that. Don't care to know.\""
+    },
+    "SD7SqarasVIPaskJoveName": {
+      "en": "\"K-O.\" $HeOrShe repeats the name. \"I always assumed it meant 'knockout'. From a bar fight, you know?\"\nOR\n\"Is it?\" $HeOrShe looks genuinely confused. \"People go by initials from time to time.\"\n\n\"It's a strange question, don't you think?\" $HeOrShe looks satisfied to have turned this around on you.\nOR\n\"Never asked.\" $HeOrShe shrugs. \"Seemed like it'd be rude. People call themselves all sorts of things.\"\nOR\n\"This is Qaras,\" $heOrShe says, matter-of-fact. \"People come here all the time and find a new name, new face. New all sorts of things. I don't make it my business to find out if they're not volunteering why. We all got a past.\"\n\n\"Some more than others,\" $heOrShe says, giving you a significant look."
+    },
+    "SD7SqarasVIPaskJoveDone": {
+      "en": "$HeOrShe gives an unenthusiastic nod of acknowledgement."
+    },
+    "KOjoveSD7SpostAgent1": {
+      "en": "\"So you caught up with the tiger cub?\" He looks as pleased with himself as ever. \"Well done, captain.\"\n\n\"If I may?\" Jove holds up a finger. \"I anticipate a certain indignation based on your phrasing and tone.\"\n\n\"It's true, more detailed data was discovered upon further inquiry made by myself and my organization following our own conversation. Jason Korin is, after all, a much more interesting person than I could ever have imagined.\"\n\nHe blinks innocently.\n\n\"I meant 'was', of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "KOjoveSD7SpostAgent2a": {
+      "en": "\"You, in fact, held back certain essential facts from me. Well, one particularly crucial fact about Jason... Andrada's heritage.\"\n\nHe leans back, looking satisfied."
+    },
+    "KOjoveSD7SpostAgent2b": {
+      "en": "\"Pardon me. Jason Andrada, I mean.\"\n\n\"There's profit to be found in the wake of important people, you see. Besides, we had no exclusive arrangement,\" he gives a little wave. \"You have no basis for complaint.\""
+    },
+    "KOjoveSD7SpostAgent3HubA": {
+      "opts": [
+        "\"So you figured it out.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubA2": {
+      "opts": [
+        "\"Pedantry won't make you any friends.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubB": {
+      "opts": [
+        "\"I'm not confirming your speculation.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubC": {
+      "opts": [
+        "\"I would appreciate a little discretion.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubD": {
+      "opts": [
+        "\"You assisted the Sindrian Diktat. That's my complaint.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubE": {
+      "opts": [
+        "\"You betrayed secrets of the Sindrian Diktat. That's my complaint.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubF": {
+      "opts": [
+        "\"I've heard enough.\""
+      ]
+    },
+    "KOjovePostSD7SagentHubSelA": {
+      "en": "\"No. I inferred it.\" His tone is crisp."
+    },
+    "KOjovePostSD7SagentHubSelA2": {
+      "en": "\"I don't want or need 'friends',\" he almost hisses the word.\n\n\"I want competent associates. Collaborators, clients, partners; whatever. I want them clear-eyed, because I tire of simpleminded brutes and self-deluded fanatics. They're sloppy. They're fools.\"\n\nHe takes a deep breath. \"Still making up my mind about you, captain.\""
+    },
+    "KOjovePostSD7SagentHubSelB": {
+      "en": "\"You don't need to,\" he waves airily. \"That gormless Diktat agent was confirmation enough.\""
+    },
+    "KOjovePostSD7SagentHubSelC": {
+      "en": "\"Then I graciously accept your appreciation, captain,\" he smiles broadly and insincerely. \"I revealed nothing of you or of any agreement made between us to anyone else.\"\n\n\"What you, yes, must understand is that this information - the ripples made by the life and death of Jason Andrada - was already loose in the world when you stepped into that bar on Qaras. You can't stop it, and couldn't.\"\n\nHe rests his chin on both his hands. \n\n\"The question is, and this I eagerly await to witness, is what you do next.\""
+    },
+    "KOjovePostSD7SagentHubSelD": {
+      "en": "\"I would not be so confident that what I did was assistance,\" Jove says, stroking his chin.\n\n\"It was, however, profitable to me.\""
+    },
+    "KOjovePostSD7SagentHubSelE": {
+      "en": "\"To whom?\" He looks less amused now. \"To an agent of the one-and-same Sindrian Diktat? A patrol commander of the Sindrian Diktat with a fake uniform?\"\n\n\"If that is the house to which you pledge your loyalty, captain, then I am afraid the betrayal is not on my part.\""
+    },
+    "KOjovePostSD7SagentHubSelF": {
+      "en": "Jove nods, eyes closed, looking quite calm."
+    },
+    "SD7SaskQarasBarMeetKO": {
+      "en": "\"Interesting,\" the $post says, watching you with a wisp of smile. As if assessing you like a prize. \"Intriguing, even.\"\n\nThe goon, silver-eyes, disappears.\n\n\"I am called K-O Jove. Qaras is my interest. When interesting things happen here, they become my business.\"",
+      "opts": [
+        "\"You're in charge around here?\"",
+        "\"I suppose you might know where I can find Jason Korin?\""
+      ]
+    },
+    "SD7SqarasKOaskInCharge": {
+      "en": "He laughs toothily.\n\n\"Is that what I said? Have care, captain. I am mindful of my claims.\""
+    },
+    "SD7SqarasKOaskInChargePL": {
+      "en": "He laughs toothily.\n\n\"Is that what I said? Have care, $titleHeg. I am mindful of my claims.\""
+    },
+    "SD7SqarasKOaskInChargeHeg": {
+      "en": "He laughs toothily.\n\n\"Is that what I said? Have care, $titlePL. I am mindful of my claims.\""
+    },
+    "SD7SqarasKOaskLoke": {
+      "en": "\"You're $playerName.\" He speaks past your question.\n\nA strange expression comes over $hisOrHer face. \"You did a very naughty thing, a cruel thing, to Kanta's pet clone.\"\n\n$HisOrHer eyes dart to meet yours. \"It was a beautiful execution. She's not so invincible, is she, Queen Jorien.\"",
+      "opts": [
+        "\"I do what I must to survive.\"",
+        "\"It was a mistake made in a moment of crisis.\"",
+        "\"It's nice to meet a fan of my work.\"",
+        "\"The clone was an unholy abomination.\""
+      ]
+    },
+    "SD7SqarasKOaskLokeA": {
+      "en": "\"Don't be so bashful,\" $heOrShe scolds. \"It was an inspired act.\""
+    },
+    "SD7SqarasKOaskLokeB": {
+      "en": "\"Don't play-act weakness to me,\" his voice suddenly acid. \"It was an inspired act. Possess it, and accept my highest praise.\"\n\nHe closes his eyes, taking a deep breath, then resettles his composure."
+    }
+  }
+}

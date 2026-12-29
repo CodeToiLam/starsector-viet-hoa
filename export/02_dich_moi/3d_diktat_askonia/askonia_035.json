@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_035",
+    "count": 100
+  },
+  "items": {
+    "SDSEinesisMacarioOutWarn3": {
+      "en": "He glances at you one last time.\n\n\"You'll be attacked by a well-equipped war fleet. Could be mercenary, could be private. You didn't hear this from me, of course.\"\n\n\"Profit in all your ventures, captain,\" he says cheerfully.",
+      "opts": [
+        "\"Yeah, you too.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskAch": {
+      "opts": [
+        "\"I'd like to discuss the Achilles support operation.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskHec": {
+      "opts": [
+        "\"I'd like to discuss the Hector support operation.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskHecNoMac": {
+      "opts": [
+        "\"I'd like to discuss the Hector support operation.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskAntiMac": {
+      "opts": [
+        "\"I'd like to discuss the anti-Macario operation.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskMacNotDone": {
+      "en": "\"Yes? I believe we are waiting for you to upload the software attack into the Askonia comms relay.\"\n\nHe nods, politely.\n\n\"Once that is completed, the operation may proceed.\"",
+      "opts": [
+        "\"Of course. I'll get right on that.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAsk": {
+      "en": "\"It is going well. And I'm making a fair little profit for my trouble, as well.\"\n\nHe nods, politely. \"With you to thank, of course.\""
+    },
+    "SDSEinesisHelpStatusAskAgain": {
+      "en": "\"Everything is proceeding as planned,\" he says with a smile."
+    },
+    "SDSEinesisHelpStatusAskOptsA": {
+      "opts": [
+        "\"You could thank me by giving me a share of those profits.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsB": {
+      "opts": [
+        "\"I want you to change the faction you're supporting.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsC1": {
+      "opts": [
+        "\"I want you the end your support for Achilles.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsC2": {
+      "opts": [
+        "\"I want you the end your support for Hector.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsC2b": {
+      "opts": [
+        "\"I want you the end your support for Hector.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsC3": {
+      "opts": [
+        "\"I want you the end your operation against Macario.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsD": {
+      "opts": [
+        "\"I find your sudden enthusiasm for this cause... a little disturbing.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsBack": {
+      "opts": [
+        "\"I suppose that's all we have to say about that.\""
+      ]
+    },
+    "SDSEinesisHelpStatusAskOptsAutoBack": {
+      "en": "\"Now I believe that's all we have to discuss on that subject,\" he adds.\n\n\"Was there something else you wished to discuss? Some more exotic samples of interest for Director Glamor-Rotanev's projects, perhaps?\""
+    },
+    "SDSEinesisHelpStatusAskShare": {
+      "en": "\"Oh? I suppose I could.\" He makes a show of considering the thought.\n\n\"But I'd rather not.\" \n\nHe smiles pleasantly."
+    },
+    "SDSEinesisHelpStatusAskChange": {
+      "en": "\"Change? Now?\"\n\nHis pleasant smile looks troubled, just a little.\n\n\"Quite impossible. I've got a good, clean operation running. It nearly runs itself - I've acquired some top talent, you see. And they're motivated, how they're motivated!\"\n\nHe shakes his head. \"It's not only irrational, it's unaesthetic. I'm sure you understand.\"\n\nHis smile returns to its usual glow."
+    },
+    "SDSEinesisHelpStatusAskStop": {
+      "en": "\"Stop?\"\n\nHis smile wavers.\n\n\"Oh, no, captain. This is going to continue. It's how I've got everything set up, you see. It's like a beautiful machine, not quite perfect, but close enough. Efficient, effective, profitable... and it won't stop until the work is done.\""
+    },
+    "SDSEinesisHelpStatusAskEnthusiasm": {
+      "en": "\"Disturbing?\" His face forms a look of concern. \"I'm sorry to hear that, captain. I thought you would be pleased.\"\n\n\"But please- rest easy in the knowledge that you've done the right thing. I've found a particular satisfaction in pursuing your objective - and the opportunity for profits therein.\"\n\nHe smiles."
+    },
+    "SDSEinesisHelpStatusAskBack": {
+      "en": "\"Yes,\" he says with a smile. \"I suppose so.\""
+    },
+    "SDRinesisLateHelpStart": {
+      "en": "\"Askonia!\" His artificial smile brightens.\n\n\"A dynamic situation indeed, ripe with opportunity. New market segments are seeing extraordinary demand spikes.\""
+    },
+    "SDRinesisLateHelpReconsider": {
+      "en": "Inesis looks at you attentively, his expression inviting you to speak."
+    },
+    "SDRinesisLateHelpReconsiderReb1": {
+      "en": "He smiles. \"I fully respect and appreciate your offer. It is a point of pride to bend directives from above toward profitable ends, but this would be too far.\"\n\n\"With my apologies and regrets, I must decline.\""
+    },
+    "SDRinesisLateHelpReconsiderReb2": {
+      "en": "\"Perhaps there is,\" he says."
+    },
+    "SDRinesisLateHelpStartOptA": {
+      "opts": [
+        "\"I want your help taking down Dolos Macario.\""
+      ]
+    },
+    "SDRinesisLateHelpStartOptAch": {
+      "opts": [
+        "\"I want you to help support Achilles Andrada.\""
+      ]
+    },
+    "SDRinesisLateHelpStartOptHec": {
+      "opts": [
+        "\"I want you to help support Hector Andrada.\""
+      ]
+    },
+    "SDRinesisLateHelpStartOptR": {
+      "opts": [
+        "\"I want your help supporting the Askonian rebels.\""
+      ]
+    },
+    "SDRinesisLateHelpStartOptBack": {
+      "opts": [
+        "\"Never mind, for now.\""
+      ]
+    },
+    "SDRinesisLateHelpAchAccept": {
+      "en": "He nods, not quite a bow."
+    },
+    "SDRinesisLateHelpHecAccept": {
+      "en": "\"I'll be making certain arrangements. Sharing intel, weapons technology... I hope your opinion of Hector proves correct.\"\n\n\"For your sake,\" he continues brightly, \"I hope his reputation - yes, already - is much exaggerated. At the risk of being presumptuous, I would suggest bringing news of our arrangement to Hector yourself.\"\n\n\"Making a good impression is paramount, in business and... other fields of human endeavor.\""
+    },
+    "SDRinesisLateHelpHecAcceptOutA": {
+      "opts": [
+        "\"But how do I contact Hector if I am shoot-on-sight to the Sindrian Diktat navy?\""
+      ]
+    },
+    "SDRinesisLateHelpHecAcceptOutAalt": {
+      "opts": [
+        "\"This will help me prove my loyalty to Hector.\""
+      ]
+    },
+    "SDRinesisLateHelpHecAcceptOutB": {
+      "opts": [
+        "\"Advice noted.\""
+      ]
+    },
+    "SDRinesisLateHelpHecAcceptOutC": {
+      "opts": [
+        "\"Advice noted.\""
+      ]
+    },
+    "SDRinesisLateHelpHecAcceptOutA2": {
+      "en": "\"There is a comms relay in the Askonia system. A nimble fleet with a clever commander,\" he nods generously toward you, \"could sneak in, hack the relay, and establish a comms-link directly with the Sindrian Diktat military network. It all runs on our software, there's nothing to worry about.\"\n\nHe winks. Your TriPad pings.",
+      "opts": [
+        "\"Thanks. I think.\""
+      ]
+    },
+    "SDRinesisLateHelpHecAcceptOutDone": {
+      "en": "Inesis smiles helpfully."
+    },
+    "SDRinesisLateHelpHecAcceptOutDoneB": {
+      "en": "Inesis smiles helpfully, suspiciously bereft of judgment."
+    },
+    "SDRinesisLateHelpMe": {
+      "en": "\"You?\"\n\nInesis' face ripples strangely.\n\nThe silence extends uncomfortably.",
+      "opts": [
+        "\"Yes, me. If Philip Andrada could conquer Askonia, so can I.\""
+      ]
+    },
+    "SDRinesisLateHelpMe2": {
+      "en": "He blinks, once.\n\n\"Fascinating.\"",
+      "opts": [
+        "\"I'm asking how you will assist me. I will reward my supporters.\""
+      ]
+    },
+    "SDRinesisLateHelpMe3": {
+      "en": "\"No doubt,\" he says. \"It is a... bold proposal, captain. Quite exceptional. Thank you for sharing your intentions with me.\"\n\nHe refolds his hand neatly, and politely.",
+      "opts": [
+        "\"So will you help? What will it cost?\""
+      ]
+    },
+    "SDRinesisLateHelpMe4": {
+      "en": "Inesis produces a soft, pleasant chuckle.\n\n\"I fear I must decline your generous offer, captain. I have sufficient employment at present which provides me with stimulation and opportunity for advancement.\"\n\nHe adjusts his hands. \"Your's is an exciting notion, there is no doubt. I shall watch in admiration of your ambition.\"\n\nHis smile is refreshed."
+    },
+    "SDRinesisLateHelpJustMac1": {
+      "en": "\"Macario has committed his resources to removing internal and external opposition.\"\n\nHis half-smile is unchanged. \n\n\"We can begin with making that job more difficult - more expensive, more frustrating. He'll be... made incompetent.\"\n\nInesis closes his eyes for a moment, then opens them. Is that an entrepreneurial gleam? It could be. Or it could be a retina-cast vision overlay aug.",
+      "opts": [
+        "\"How do you propose to do that?\""
+      ]
+    },
+    "SDRinesisLateHelpJustMac2": {
+      "en": "\"A software attack. Through the hypercomms system.\"\n\nWithout lifting a finger, Inesis conjures an image in your shared comms-volume: a diagram of the Askonia system. It zooms into a highlighted entity - the comms relay.\nAskonia's primary hub of interstellar communication and data transfer.\n\nThis would be a classic Tri-Tachyon tactic - it was employed to great effect in the AI Wars.\n\n\"You'll receive a software package,\" he says. \"Don't worry, it'll be quite harmless... until you upload it into the relay.\"",
+      "highlights": [
+        "comms relay"
+      ]
+    },
+    "SDRinesisLateHelpJustMac2optA": {
+      "opts": [
+        "\"The relay surrounded by hostile fleets on a war footing?\""
+      ]
+    },
+    "SDRinesisLateHelpJustMac2optB": {
+      "opts": [
+        "\"I know the place. The kill-order was put on hold, so it shouldn't be hard.\""
+      ]
+    },
+    "SDRinesisLateHelpJustMac2optC": {
+      "opts": [
+        "\"I know the place. I have a commission, it'll be easy.\""
+      ]
+    },
+    "SDRinesisLateHelpJustMac3": {
+      "en": "\"Indeed! This falls neatly within your solution skill-set,\" he says brightly.\n\n\"My projections for your odds of success are remarkably high.\"",
+      "opts": [
+        "\"Thanks?\"",
+        "\"You have no idea how reassuring that sounds.\"",
+        "\"They're one hundred percent, I assume.\""
+      ]
+    },
+    "SDRinesisLateHelpJustMac4a": {
+      "en": "His pleasant smile is re-asserted."
+    },
+    "SDRinesisLateHelpJustMac4b": {
+      "en": "He laughs dutifully.\n\nAnd does not elaborate."
+    },
+    "SDRinesisLateHelpJustMac4c": {
+      "en": "His pleasant smile is re-asserted."
+    },
+    "SDSEtalkToSiyavongGenProAch": {
+      "opts": [
+        "\"We need to talk about Askonia. And Achilles.\""
+      ]
+    },
+    "SDSEtalkToSiyavongGenProHec": {
+      "opts": [
+        "\"We need to talk about Askonia. And Hector.\""
+      ]
+    },
+    "SDSEtalkToSiyavongGenAntiMac": {
+      "opts": [
+        "\"We need to talk about Askonia. And Dolos Macario.\""
+      ]
+    },
+    "SDSEtalkToSiyavongFromHorus": {
+      "opts": [
+        "\"Horus Yaribay asked me to speak with you.\""
+      ]
+    },
+    "SDSEtalkToSiyavongFromHorusB": {
+      "opts": [
+        "\"Horus Yaribay asked me to speak with you.\""
+      ]
+    },
+    "SDSEtalkToSiyavongFromHorus2": {
+      "en": "He folds his hands neatly.\n\n\"I expect he mentioned the possibility of assistance from Fleet Intelligence regarding certain alarming allegations made against you on behalf of a polity of some significance.\"",
+      "opts": [
+        "\"Yes, exactly. He said you'd help me.\"",
+        "\"I've come to ask for your help.\"",
+        "\"I've come to you... to work together.\""
+      ]
+    },
+    "SDSEtalkToSiyavong1fromR": {
+      "en": "He pauses for a moment, politely, then continues.\n\n\"I have been made aware by the office of the Prime Demarchon that assistance from Fleet Intelligence has been requested to deal with... certain alarming allegations made against you on behalf of a polity of some significance.\"",
+      "opts": [
+        "\"Thanks, Reynard.\"",
+        "\"Yes, I could use your help.\"",
+        "\"Look, you don't have to do this because Reynard asked you to.\""
+      ]
+    },
+    "SDSEtalkToSiyavong1": {
+      "en": "He pauses for a moment, politely, then continues.\n\n\"I am aware that certain alarming allegations have been made against you on behalf of a polity of some significance, $titlePL. Fleet Intelligence does not share their outlook.\"",
+      "opts": [
+        "\"About that. I'd like your help.\"",
+        "\"About that... I need your help.\"",
+        "\"Well, that's a comfort.\""
+      ]
+    },
+    "SDSEtalkToSiyavong2a": {
+      "en": "He raises an eyebrow."
+    },
+    "SDSEtalkToSiyavong2b": {
+      "en": "He raises an eyebrow."
+    },
+    "SDSEtalkToSiyavong2c": {
+      "en": "A small smile appears.\n\n\"I am glad,\" he says.",
+      "opts": [
+        "\"I've come to ask for your help.\"",
+        "\"I've come to you... to work together.\""
+      ]
+    },
+    "SDSEtalkToSiyavong2d": {
+      "en": "He raises an eyebrow."
+    },
+    "SDSEtalkToSiyavong2e": {
+      "en": "\"I do, in fact,\" Siyavong says. \"He is the Prime Demarchon.\""
+    },
+    "SDSEtalkToSiyavong3heg": {
+      "en": "An ironic half-smile appears.\n\n\"You bear a commission of the Hegemony, captain. I'm afraid your request is rather... untoward. Are you sure you wouldn't rather speak with, oh,\" he waves a hand casually, \"someone like Admiral Orcus Rao? I believe he's sometimes called 'the Rogue of Raesvelg'?\"",
+      "opts": [
+        "\"You helped me on Yesod. That must have been for a reason.\"",
+        "\"If that's your answer, then perhaps I will.\""
+      ]
+    },
+    "SDSEtalkToSiyavong3heg2": {
+      "en": "\"Helped you demonstrate some discretion,\" a certain tone enters his voice, \"yes.\"\n\nHe puts his hands together.\n\n\"What is the outcome you wish to see out of this, captain-auxiliary of the Hegemony?\""
+    },
+    "SDSEtalkToSiyavong3heg2out": {
+      "en": "\"Then I bid you a good day, captain. Perhaps you might ask Orcus Rao how many sons of Andrada he's already had killed,\" he says, tone superficially quite pleasant. \"He could, and would. Of that I have no doubt.\"\n\nSiyavong reaches for the comms cut-off and terminates the connection.\n\nYou're left with the mute crest of Fleet Intelligence.\""
+    },
+    "SDSEtalkToSiyavong3hegOutOptA": {
+      "opts": [
+        "Talk to Orcus Rao instead"
+      ]
+    },
+    "SDSEtalkToSiyavong3hegOutOptB": {
+      "opts": [
+        "Forget Siyavong and the Hegemony, all I need is myself"
+      ]
+    },
+    "SDSEtalkToSiyavong3hegOutSelA": {
+      "en": "Orcus Rao has the resources of the Hegemony behind him and, besides, you bear a commission.\n\nHe is sure to help you if you help him serve the cause of the Hegemony. "
+    },
+    "SDSEtalkToSiyavong3tt": {
+      "en": "An ironic half-smile appears.\n\n\"You bear a commission of Tri-Tachyon, captain. Your request might be seen as... a touch untoward. Are you sure you wouldn't rather speak with some,\" he waves a hand casually, \"ambitious senior executive interested in funding a 'risky venture'?\"",
+      "opts": [
+        "\"You helped me on Yesod. That must have been for a reason.\"",
+        "\"If that's your answer, I'll go do just that.\""
+      ]
+    },
+    "SDSEtalkToSiyavong3tt2": {
+      "en": "\"Helped you demonstrate some discretion,\" a certain tone enters his voice, \"yes.\"\n\nHe puts his hands together.\n\n\"What is the outcome you wish to see out of this, contract-captain for the Tri-Tachyon Corporation?\""
+    },
+    "SDSEtalkToSiyavong3ttOut": {
+      "en": "\"Wonderful. Have a good day, $titlePL,\" he says crisply, then reaches for the comms cut-off.\n\nYou're left with the mute crest of Fleet Intelligence."
+    },
+    "SDSEtalkToSiyavong3ttOutOptA": {
+      "opts": [
+        "Talk to Faro Inesis instead"
+      ]
+    },
+    "SDSEtalkToSiyavong3ttOutOptB": {
+      "opts": [
+        "Talk to Rayan Arroyo instead"
+      ]
+    },
+    "SDSEtalkToSiyavong3ttOutOptC": {
+      "opts": [
+        "Forget Siyavong and Tri-Tachyon, all I need is myself"
+      ]
+    },
+    "SDSEtalkToSiyaTTtoInesis": {
+      "en": "With the help of Inesis - and it might take a little negotiation or, failing that, bribery - you'll be able to identify an opening."
+    },
+    "SDSEtalkToSiyaTTtoArroyo": {
+      "en": "With the help of Arroyo - and it might take a little negotiation or, failing that, bribery - you'll be able to identify an opening."
+    },
+    "SDSEtalkToSiyaOutWait": {
+      "en": "You don't need the League. Maybe there's someone else, someone who understands your potential. Or maybe you don't need anyone at all.\n\nYou'll find your opening."
+    },
+    "SDSEtalkToSiyavong3formerSD": {
+      "en": "An ironic half-smile appears.\n\n\"You bear... bore, rather - my apologies - a commission of the Sindrian Diktat. Your request might be seen as untoward. Are you sure you wouldn't rather speak,\" he waves a hand, then frowns.\n\n\"I suppose you are considered something of an outlaw by the authorities of the Diktat at present, aren't you.\"\n\nHe puts his hands together.\n\n\"What is the outcome you wish to see out of this, former disciple of the Lion of Sindria?\""
+    },
+    "SDSEtalkSiyavongSDForAch": {
+      "en": "Siyavong nods. \"The situation is moving quickly, now, and it is necessary that he act... more openly.\"\n\nHe picks up his datapad and glances at it. Then back at you.\n\n\"Go to Yesod. Speak to Achilles. We'll arrange something to do about Macario's accusations.\"\n\nA half-smile appears on his face as he reaches for the comms cut-off.",
+      "opts": [
+        "\"What are you going to do?\"",
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkSiyavongSDForAchOutA": {
+      "en": "His smile grows a little, but he does not answer.\n\nThe comms cut."
+    },
+    "SDSEtalkToSiyavong3pl": {
+      "en": "\"You bear a commission of the Persean League, of course. It is my duty and pleasure to provide assistance to your person on behalf of Fleet Intelligence.\"\n\n\"Collective defense against hostile acts is, after all, why the League exists. Whether a member polity, a citizen, or an acting commissioned naval adjunct.\" His tone is quite earnest. \"How can we assist?\""
+    },
+    "SDSEtalkToSiyavong3dem": {
+      "en": "\"And as you are a demarchon of the Persean League, it is my duty and pleasure to provide assistance to your polity and person on behalf of the Persean League.\"\n\n\"Collective defense against hostile acts is, after all, why the League exists.\" His tone is quite earnest. \"How may we assist?\""
+    },
+    "SDSEtalkToSiyavong3warcrim": {
+      "en": "\"I'm afraid it is against Fleet Intelligence policy to assist, ah, 'suspected' war criminals.\"\n\nHe makes an insincerely apologetic expression.\n\n\"I have full confidence in your ability to... assert a unique solution, $titlePL. Good day.\"\n\nHe hits the comms cut-off.",
+      "opts": [
+        "I don't need his help anyway"
+      ]
+    },
+    "SDSEtalkToSiyavong3default": {
+      "en": "\"I must admit - and I'm sure you'll keep this between us - that you have a not insignificant file in the archives of Fleet Intelligence.\"\n\nHis coy, half-smile asserts itself more strongly than before.\n\n\"So it is not without consideration that I ask you: what, above all, do you want?\""
+    },
+    "SDSEtalkToSiyavongWant1": {
+      "en": "Siyavong's expression is politely receptive."
+    },
+    "SDSEtalkSiyavongHyder": {
+      "opts": [
+        "\"I told Oxana Hyder she should back Achilles.\""
+      ]
+    },
+    "SDSEtalkSiyavongARC": {
+      "opts": [
+        "\"Reynard asked me to supply Imoinu Kato, of ARC, with weapons.\""
+      ]
+    },
+    "SDSEtalkSiyavongACA": {
+      "opts": [
+        "\"Horus asked me to supply the Askonia Charterist rebels of Nortia. By the way.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptQPQ": {
+      "opts": [
+        "\"I get it. What do you want me to do?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptSD": {
+      "opts": [
+        "\"I've come to put my support behind the true heir - Achilles Andrada.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptSD2": {
+      "opts": [
+        "\"I've come to put my support behind the true heir - Hector Andrada.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptKato": {
+      "opts": [
+        "\"I'm supporting Fortuna Kato's plan to install Achilles as Supreme Executor.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptKatoMerc": {
+      "opts": [
+        "\"Fortuna Kato promised to pay me well to help install Achilles as Supreme Executor.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptAz": {
+      "opts": [
+        "\"I suppose we could start with clearing my name of Macario's slander.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptA": {
+      "opts": [
+        "\"Above all, I want to clear my name of Macario's slander.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptB": {
+      "opts": [
+        "\"I want Dolos Macario destroyed, thoroughly and forever.\""
+      ]
+    }
+  }
+}

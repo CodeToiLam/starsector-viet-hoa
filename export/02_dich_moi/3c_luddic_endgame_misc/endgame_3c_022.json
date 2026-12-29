@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_022",
+    "count": 80
+  },
+  "items": {
+    "LKEjethroIntroA": {
+      "en": "He looks over your uniform, then past you toward the ridgeline. \"You came a long way. Captain, I assume?\""
+    },
+    "LKEjethroIntroB": {
+      "en": "He looks over your uniform, then past you toward the ridgeline.\n\n\"You came a long way. And you brought warriors.\" He turns back to the graves, \"I've counted two, so far.\""
+    },
+    "LKEjethroFarm": {
+      "en": "\"It is.\" He looks down at the graves. \"It was.\"\n\n\"I've discovered that I'm a poor farmer, captain. It seems like everything withers at my touch.\""
+    },
+    "LKEjethroJeff": {
+      "en": "He gives you a strange look. \"If you really want to, I suppose.\"",
+      "opts": [
+        "\"Jeff it is. More efficient.\"",
+        "\"Jeff it is. It's less... you know.\"",
+        "\"I'm not being serious. Your name is Jethro.\""
+      ]
+    },
+    "LKEjethroJeffA": {
+      "en": "\"Less Luddic, you mean,\" he says with a smirk. \"I understand.\""
+    },
+    "LKEjethroJeffB": {
+      "en": "\"Less Luddic,\" he says with a smirk. \"I understand.\""
+    },
+    "LKEjethroJeffC": {
+      "en": "\"Ah,\" he smiles awkwardly. \n\n\"I apologize. This is all... not a shock, exactly. A rather large turn on the path that I have found to be my life, I suppose. It is a lot to reflect upon, now that it is happening.\""
+    },
+    "LKEjethroWhat": {
+      "en": "\"I failed,\" he says.\n\nAfter a moment, he speaks again, \"And I confess, I wanted to fail. After meeting the recruiter on Chalcedon...\" Bornanew shakes his head.",
+      "opts": [
+        "\"Sedge?\"",
+        "\"Sedge? Don't worry, I killed him.\""
+      ]
+    },
+    "LKEjethroWhatToldShot": {
+      "en": "\"I failed,\" he says.\n\nAfter a moment, he speaks again, \"And I confess, I wanted to fail. After meeting the recruiter on Chalcedon...\"\n\nBornanew shakes his head.",
+      "opts": [
+        "\"Sedge.\""
+      ]
+    },
+    "LKEjethroWhat2a": {
+      "en": "\"Yes,\" he looks surprised, \"That was his name. I did not like the man. I did not like the things I would have to do to make him like me.\"\n\nBornanew looks away, \"He seemed to be someone I might have been if I had lived a different life. Walked a different path.\"",
+      "opts": [
+        "\"Don't worry, I killed Sedge.\"",
+        "\"The deed is done. Or not done, in your case. Let it go.\"",
+        "\"But you're not him. That's why Jaspis wants you back.\"",
+        "\"You'll have to learn to be a lot less squeamish if you're to be a Knight.\""
+      ]
+    },
+    "LKEjethroWhat2b": {
+      "en": "\"You- what?\" He looks you in the eyes, to confirm that you are telling the truth. He quickly discovers that you are.\n\n\"I have no words,\" he says, shaking his head.",
+      "opts": [
+        "\"Aren't you a Knight Initiate? How can you be so squeamish?\"",
+        "\"Don't worry about it.\"",
+        "\"You could try 'thank you'.\""
+      ]
+    },
+    "LKEjethroWhatSedgeKilledA": {
+      "en": "\"I might not be when I get back,\" he admits.\n\n\"But you're right. It is probable that a Knight will be called upon to kill to defend the Faith. It is what I agreed to, what I swore I would learn.\"",
+      "opts": [
+        "\"Look, this one was on me. Don't worry about it.\"",
+        "\"See? This is why you're the man for whatever Jaspis is up to.\"",
+        "\"It gets easier with practice.\""
+      ]
+    },
+    "LKEjethroWhatSedgeKilledB": {
+      "en": "\"I feel that I must,\" he says. \"In one sense, his death is due to my choices, though I had no way of knowing it.\"\n\n\"It is true also that he was, by all accounts - and indeed in my judgment - an evil man. His faith twisted in upon itself. It shielded him from remorse for his... actions.\"",
+      "opts": [
+        "\"You're worrying about it. I told you not to.\"",
+        "\"See? This is why you're the man for whatever Jaspis is up to.\"",
+        "\"It gets easier with practice.\""
+      ]
+    },
+    "LKEjethroWhatSedgeKilledC": {
+      "en": "\"I cannot do that,\" he says.\n\n\"I do concede that he was, by all accounts and indeed my judgment, an evil man. His faith, it was twisted in upon itself. It shielded him from remorse for his... actions.\"",
+      "opts": [
+        "\"... You're welcome.\"",
+        "\"See? This is why you're the man for whatever Jaspis is up to.\"",
+        "\"It gets easier with practice.\""
+      ]
+    },
+    "LKEjethroWhatSedgeKilledCb": {
+      "en": "\"I cannot do that,\" he says.",
+      "opts": [
+        "\"... You're welcome.\"",
+        "\"See? This is why you're the man for whatever Jaspis is up to.\"",
+        "\"It gets easier with practice.\""
+      ]
+    },
+    "LKEjethroWhatSedgeKilled2A": {
+      "en": "He nods hesitantly, and says \"Then I will speak no further on this matter.\""
+    },
+    "LKEjethroWhatSedgeKilled2B": {
+      "en": "He gives you a skeptical look, \"That worries me all the more.\""
+    },
+    "LKEjethroWhatSedgeKilled3B": {
+      "en": "\"Your words are a cold comfort, captain.\""
+    },
+    "LKEjethroWhy": {
+      "en": "\"The Reverend Archcurate,\" he says automatically.\n\n\"Sorry,\" he adds quickly. \"Habit. They really drill it into you in the Church. Archcurate Jaspis... told me I could call her Sophronia, as if I was family.\"\n\n\"She wants to change the path of the Faith, I believe. She believes I can help her do it.\""
+    },
+    "LKEjethroWhyOptA": {
+      "opts": [
+        "\"But you're just one person.\""
+      ]
+    },
+    "LKEjethroWhyOptB": {
+      "opts": [
+        "\"People died for me to find you.\""
+      ]
+    },
+    "LKEjethroWhyOptC": {
+      "opts": [
+        "\"I shot a man to find you.\""
+      ]
+    },
+    "LKEjethroWhyOptD": {
+      "opts": [
+        "\"No one else seems to think much of you.\""
+      ]
+    },
+    "LKEjethroWhyOptE": {
+      "opts": [
+        "\"She's getting a bit old.\""
+      ]
+    },
+    "LKEjethroWhyOptAResp": {
+      "en": "\"So was Ludd,\" he says, and laughs. \n\n\"Ah,\" he catches himself, and wipes his eyes. \"Forgive me my blasphemy. I do not believe I am Ludd; I do not hear God's word in the songs of angels.\""
+    },
+    "LKEjethroWhyOptBResp": {
+      "en": "He sighs deeply. \"Was it necessary?\"",
+      "opts": [
+        "\"That's not important now. I have a mission to complete.\"",
+        "\"Yes. In conflicts between the powerful, that's how it works.\"",
+        "\"No. I may have overreacted.\""
+      ]
+    },
+    "LKEjethroWhyOptBRespNotImp": {
+      "en": "\"Gilead,\" he says, staring at the graves."
+    },
+    "LKEjethroWhyOptBRespYes": {
+      "en": "He looks at you uneasily, but says nothing."
+    },
+    "LKEjethroWhyOptBRespNo": {
+      "en": "\"I see,\" he looks at you uneasily."
+    },
+    "LKEjethroWhyOptDResp": {
+      "en": "He shrugs. \"The Reverend Archcurate does. And that was enough to bring you here, for me.\"\n\nHe glances over at you, \"I don't care to speculate about how many credits she's wasting on me.\""
+    },
+    "LKEjethroWhyOptEResp": {
+      "en": "\"Yes,\" he says and glances at you. Expecting some news of Jaspis' health, maybe. He turns away again.\n\n\"Time comes for us all. I expect she sees that. She wants to leave behind a world... that's better, I think.\"",
+      "opts": [
+        "\"An admirable cause.\"",
+        "\"A hopeless dream.\"",
+        "Say nothing."
+      ]
+    },
+    "LKEjethroWhyOptERespA": {
+      "en": "He grunts acknowledgement, looking down at the brightly painted graves."
+    },
+    "LKEjethroWhyOptERespB": {
+      "en": "He doesn't respond. Just looks down at the brightly painted graves."
+    },
+    "LKEjethroDeadHopeless": {
+      "en": "He quickly turns to stare at you with a strange intensity. \"I-,\" he begins, and his words catch in his throat. He breathes heavily for a moment, almost unsteady on his feet.\n\n\"No,\" he says. \"I'm coming with you to Gilead. It's what I have to do.\"",
+      "opts": [
+        "\"Feeling okay?\"",
+        "Give him a moment",
+        "\"Don't die for real on me, now.\""
+      ]
+    },
+    "LKEjethroDeadHopelessA": {
+      "en": "\"No,\" he says, then \"Yes, I mean. I'm fine. Just, the answer is no. I'm coming with you to Gilead. It's what I have to do.\""
+    },
+    "LKEjethroDeadHopelessB": {
+      "en": "\"No,\" he says. \"The answer is no. I'm coming with you to Gilead. It's what I have to do.\""
+    },
+    "LKEjethroDead": {
+      "en": "He quickly turns to stare at you with a strange intensity. \"I-,\" he begins, and his words catch in his throat. He breathes heavily for a moment, almost unsteady on his feet.",
+      "opts": [
+        "\"Feeling okay?\"",
+        "Give him a moment",
+        "\"Don't die for real on me, now.\""
+      ]
+    },
+    "LKEjethroDead1a": {
+      "en": "After a moment, he lets a breath out, and then almost - but not quite - casually wipes a sleeve across his face. His eyes are red, you see.\n\n\"Yes. Yes, I am well. Is your offer serious? You would do this thing for me?\""
+    },
+    "LKEjethroDead1b": {
+      "en": "He lets a breath out, and then almost casually wipes a sleeve across his face. His eyes are red, you see.\n\n\"Forgive me,\" he clears his throat. \"Is your offer serious? You would do this thing for me?\""
+    },
+    "LKEjethroDead1c": {
+      "en": "After a moment, he lets a breath out, and then almost - but not quite - casually wipes a sleeve across his face. His eyes are red, you see.\n\n\"Yes. Yes, I am well. Is your offer serious? You would do this thing for me?\""
+    },
+    "LKEjethroDead2": {
+      "opts": [
+        "\"Yes. Just say the word.\"",
+        "\"Of course. I just need a body to substitute.\" (look pointedly at the graves)",
+        "\"I'm afraid I cannot. The Archcurate gave me a mission and I intend to complete it.\""
+      ]
+    },
+    "LKEjethroDead3a": {
+      "en": "\"No,\" he says with a sudden ferocity.\n\nHe catches himself, then begins again, more calmly, \n\"And no, forget about all of that. I'm coming with you to Gilead. I have to.\""
+    },
+    "LKEjethroDead3b": {
+      "en": "\"Of course,\" he says quietly. \"I have a duty; I made a promise.\""
+    },
+    "LKEjethroDeadOut1": {
+      "en": "He looks, struck silent, at the light coming through the trees.\n\n\"Let someone else walk my path.\"\n\nHe turns to you. \"I accept. Tell Jaspis... tell her... I should write something, maybe...\"",
+      "opts": [
+        "\"No. You must live for yourself now.\"",
+        "\"You should. It will help. She was... emotional.\""
+      ]
+    },
+    "LKEjethroDeadOut2a": {
+      "en": "He sighs, covering his face with his hands. \"I can't do this. I'm sorry.\"\n\n\"I have a duty. I made a promise. It's what I have to do.\""
+    },
+    "LKEjethroDeadOut2b": {
+      "en": "\"But...\" he falls silent.\n\nIn a long minute, he appears to accept your words.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEjethroDeadOut3": {
+      "en": "\"This is it then,\" he turns and looks at you once more.",
+      "opts": [
+        "\"It is. Burn bright, burn long.\" (leave)",
+        "\"It is. Blessed be your path.\" (leave)",
+        "\"It is. Keep your head down.\" (leave)"
+      ]
+    },
+    "LKEjethroDeadOut3c": {
+      "en": "You walk from the graves, from the dry grove, and return to your shuttle, and it returns you to your $shipOrFleet.\n\nJethro Bornanew - the man who was once called Jethro Bornanew - is a free man now. Free of his oath, free of schemes; free to live his next life, whatever it may be.",
+      "opts": [
+        "And about the body..."
+      ]
+    },
+    "LKEjethroDeadOut3cMarines": {
+      "en": "You walk from the graves, from the dry grove. Your marine squad falls in like spirits of the desert summoned to material form.\n\nJethro Bornanew - the man who was once called Jethro Bornanew - is a free man now. Free of his oath, free of schemes; free to live his next life, whatever it may be.",
+      "opts": [
+        "And about the body..."
+      ]
+    },
+    "LKEjethroDeadOut4": {
+      "en": "Finding a body to substitute for Bornanew is not difficult. One that appears to have died a violent death, but at least a quick death?\n\nShot in the back by a Pather seems likely, but too dramatic. An accident, then; even easier. A thruster malfunction at the docks. Over in a split second, and no one really to blame except slipshod safety/control measures. One of those unhappy little events that Providence provides to bring an unexpected end to the path of life... and which burns away obvious identifying features.\n\nThe Reverend Archcurate will accept a closed-casket burial, you think."
+    },
+    "LKEjethroLetsGoThen": {
+      "en": "You and Bornanew walk from the graves, from the dry grove.\n\n\"There's nothing here I need,\" Bornanew says as you pause before the dying farmstead. \"I am prepared to leave.\"\n\nThe shuttle returns you to your $shipOrFleet."
+    },
+    "LKEjethroLetsGoThenMarines": {
+      "en": "You walk with Bornanew from the graves, from the grove. The marine squad falls in like spirits of the desert summoned to material form.\n\n\"There's nothing here I need,\" Bornanew says as you pause before the dying farmstead. \"I am prepared to leave.\"\n\nThe shuttle returns to your $shipOrFleet."
+    },
+    "LKEreturnToGileadDeadJaspisOpt": {
+      "opts": [
+        "\"I found Bornanew.\""
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis2": {
+      "en": "\"And.\" Her tone is flinty; she is not unperceptive.",
+      "opts": [
+        "\"I have his body for you.\" (lie)",
+        "\"I told him I would tell you he is dead.\""
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis3": {
+      "en": "\"I understand,\" she says. A wall of ice, betrayed only by a glint in her eyes.\n\n\"Have him sent down. I shall compel the Knights to make the correct arrangements.\"\n\nShe pauses, taking a deep breath.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis4": {
+      "en": "\"Captain. You have provided me... closure. You shall receive your compensation. May Providence guide us, may God forgive us.\"\n\nShe closes the link somewhat abruptly, sending you to a CGR standby mode which is quickly picked up by an aide who arranges the credits transfer, and a flight path for the shuttle to deliver the body."
+    },
+    "LKEreturnToGileadDeadJaspis5": {
+      "en": "After a long, long moment she speaks.\n\n\"I understand,\" she says, a wall of ice.\n\n\"Was the notion his, or yours?\"",
+      "opts": [
+        "\"Mine.\"",
+        "\"His.\"",
+        "\"It doesn't matter.\""
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis5a": {
+      "en": "She nods, slowly, with the weight of her years."
+    },
+    "LKEreturnToGileadDeadJaspis5b": {
+      "en": "She nods, slowly, with the weight of her years."
+    },
+    "LKEreturnToGileadDeadJaspis5c": {
+      "en": "\"Perhaps it does not,\" she says in bitter agreement."
+    },
+    "LKEreturnToGileadDeadJaspis6": {
+      "en": "\"You have failed to fulfill the terms of our agreement.\"",
+      "opts": [
+        "\"I gave you the truth. Is that not enough?\"",
+        "\"I accept that failure because I have freed a man.\"",
+        "\"Do you want me to go kidnap him?\"",
+        "\"Would it make you happy if I shot Bornanew and brought back his body?\""
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis6a": {
+      "en": "\"It is not,\" she says sharply. \"But it is all I have, so upon it I shall subsist.\"\n\nA long pause, and then, \"You shall receive your credits.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis6a2": {
+      "en": "She closes the link abruptly, sending you to a CGR standby mode. An instant later, a secretary activates the comms to arrange for the credits transfer in a terse transaction."
+    },
+    "LKEreturnToGileadDeadJaspis6b": {
+      "en": "\"What a joyous world is yours,\" Jaspis says, \"where all may be free as they like with little concern of the evil permitted reign by their dereliction of God-given necessity.\"\n\nA pause, then, \"You shall receive your credits.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis6b2": {
+      "en": "She closes the link abruptly, sending you to a CGR standby mode. An instant later, a secretary activates the comms to arrange for the credits transfer in a terse transaction."
+    },
+    "LKEreturnToGileadDeadJaspis6c": {
+      "en": "\"No. Leave him. Free will was given to us by God that we would use it, and err.\"\n\nA pause, then, \"You shall receive the credits.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEreturnToGileadDeadJaspis6c2": {
+      "en": "She closes the link abruptly, sending you to a CGR standby mode. An instant later, a secretary activates the comms to arrange for the credits transfer in a terse transaction."
+    },
+    "LKEreturnToGileadDeadJaspis6d": {
+      "en": "She gives you a surprisingly fierce look through old, blind eyes.\n\n\"No. Leave the matter closed. We shall not speak again.\"\n\nShe closes the link."
+    },
+    "LKEreturnToGileadJaspisOption": {
+      "opts": [
+        "\"I found Bornanew. He's here, with my $shipOrFleet.\""
+      ]
+    },
+    "LKEreturnToGileadJaspis2": {
+      "en": "\"Heavens rejoice!\" A ray of unselfconscious joy breaks through the Archcurate's well-tended walls.\n\n\"You must bring him here, I must see him,\" she pauses, then laughs at herself. \"You know what I mean. Come now, I shall have the Knights forgo their accustomed rigidity.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEreturnToGileadJaspis3": {
+      "en": "She cuts her end of the comm-link with unusual speed, leaving you with a static holding image provided by the Church: a human silhouette descending to Gilead on a beam of light.\n\nAn implausible image at best.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "LKEreturnToGileadShuttle": {
+      "opts": [
+        "Take a shuttle with Bornanew to the surface"
+      ]
+    },
+    "LKEendingStart": {
+      "en": "Your shuttle is given an unusually expedient flight path to the complex housing Jaspis' office.\n\nBornanew watches the green world of Gilead grow below you.",
+      "opts": [
+        "Let him watch",
+        "\"It's no Mazalot, is it.\"",
+        "\"How are you doing, $global.jethroName?\""
+      ]
+    },
+    "LKEendingStartA": {
+      "en": "He smiles, acknowledging the absurdity of your statement.\n\n\"Mazalot wasn't all bad. There was a sort of freedom there that can't be found on Gilead, though much danger as well.\"\n\nHe turns back to the view, \"I did miss the green.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEendingStartB": {
+      "en": "He smiles politely.\n\n\"Apprehensive, I confess. I believe I shall be punished by the Knights, though the Reverend Archurate may try to shield me. I shall ask her not to. An oath is an oath.\"\n\n\"I suspect there will be much silent contemplation and scrubbing of floors.\" He looks thoughtful, \"They do like that sort of thing. I don't mind it.\"\n\nHe turns back to the face of Gilead.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEendingJaspisStart": {
+      "en": "You are met on the landing pad by a solemn Luddic Knight and attending Knight Initiate. The Knight's frown deepens noticeably as they take in Bornanew. \n\nKnight Ailanthus leads you to Archcurate Jaspis' office in otherwise judgmental silence. Bornanew takes this treatment in stride, enjoying the gardens and fresh air.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEendingJaspis1": {
+      "en": "As you enter Jaspis' office, Knight Ailanthus inhales to announce you - and the Archcurate interrupts. \n\n\"Jethro, here you are!\" she says, \"Providence provides!\" Knight Ailanthus lets out a cough, and Jaspis responds by waving them away.\n\n\"As well, I must attest, by way of the efforts of the good captain whose footsteps I hear also,\" she says, smiling, \"For lest we forget, the Path of the righteous will not walk upon itself, is that not so?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEendingJaspis2": {
+      "en": "Bornanew takes Jaspis' small, frail hand in his own.\n\n\"Yes, of course. Please, Mother Sophronia, you must not get too excited. It is just me, and I have caused you much distress.\"\n\n\"Yes and truly, \" she says, shaking Bornanew off. \"And for it you've already decided to undergo some senseless display of penance, I doubt not. An unseemly habit learnt from the Knights.\"\n\n\"Captain,\" she turns toward you. \"You must grow tired of this, so I shall be succinct: you have my deepest gratitude. My secretary shall see that you receive your payment.\"\n\nShe aims herself at the doorway, \"Degory, attend!\"",
+      "opts": [
+        "\"Good luck, $global.jethroName.\"",
+        "Leave"
+      ]
+    },
+    "LKEendingWrapup1a": {
+      "en": "As you leave with Degory, you hear Jaspis address Bornanew.\n\n\"The balance of power is changed; both I and the Faith's future have need of you. But...\"\n\n\"Why 'Jeff'?\" she asks.\n\nYou don't hear his reply.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEendingWrapup1b": {
+      "en": "Bornanew puts his hands together and nods his head.\n\nBlind to his response, Jaspis begins to address him, \"The balance of power is changed; both I and the Faith's future have need of you...\""
+    }
+  }
+}

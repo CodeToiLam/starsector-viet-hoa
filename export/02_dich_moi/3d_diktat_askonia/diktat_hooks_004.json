@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "diktat_hooks_004",
+    "count": 85
+  },
+  "items": {
+    "SD7SzgrBringFiles": {
+      "opts": [
+        "\"I acquired potentially critical encrypted intel about the Sindrian Diktat. It may be valuable...\""
+      ]
+    },
+    "SD7SzgrBringFiles2": {
+      "en": "\"Take it to Faro Inesis. Achaman. Magec system.\"\n\nShe doesn't bother to infuse her voice with even a pretense of interest.\n\n\"Next item.\""
+    },
+    "SD7SzgrBringFiles2b": {
+      "en": "\"Take it to my strategic analyst, name is Faro Inesis. Achaman Franchise Station, Magec system.\"\n\nShe doesn't bother to infuse her voice with even a pretense of interest.\n\n\"Next item.\""
+    },
+    "andradaOfficeSpeak": {
+      "en": "$Rank $PersonName's face tightens a little, somehow.\n\n\"You do not simply speak with,\" $heOrShe takes on a corrective tone, \"the Supreme Executor, the Lion of Sindria, Admiral Philip Andrada.\"\n\nA pause for breath, then $heOrShe continues, \"And I would warn you to show proper deference to the greatness of the man.\""
+    },
+    "andradaOfficeSpeak2": {
+      "en": "$Rank $PersonName nods, just a little.\n\n\"As you surely realize, the Lion of Sindria receives countless petitions from his loyal followers. I shall log your request.\""
+    },
+    "andradaOfficeServe": {
+      "en": "You notice a small eye-twitch.\n\n\"The office of the Supreme Executor does not provide handouts. It is the strong who find themselves drawn to the glorious vision of Supreme Executor Admiral Philip Andrada, and who, through his Movement, shall return civilization to the Persean Sector and then the former Domain.\" \n\n$HeOrShe looks up, you presume at a portrait of Andrada. \"It is only, ONLY through service to his unique and glorious vision for a new humanity that excellence may be achieved.\"\n\n$HisOrHer gaze lowers toward you, now. \"The only question you must answer is: how do you fit into that vision?\" $HisOrHer eyes narrow, \"Or will you find yourself among the dregs of history?\""
+    },
+    "andradaOfficeServe2": {
+      "en": "$Rank $PersonName nods dutifully, and something similar to but distinct from pleasure crosses $hisOrHer face.\n\n\"Submission to Supreme Executor Admiral Philip Andrada's glorious new vision for the future is the first step. Let me send you some literature...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "andradaOfficeBook": {
+      "en": "\"This will be your starting place; a short book of wisdom assembled from the musings of the Lion of Sindria. Citizens of the Sindrian Diktat, followers of the Glorious Vision, find that these words may uplift them in all aspects of daily life.\"\n\n$HeOrShe leans in, \"Personally, I like to read a few lines before sleep and upon waking. I find it focuses my mind and aligns my will with the necessity of the Movement.\n\nReturning to $hisOrHer former posture, $heOrShe continues, \"Serve the interests of the Sindrian Diktat. You may be so lucky that a place for you may be found in our Movement - find an administrator and they may assist you in taking on a commission in service of the Supreme Executor.\"",
+      "opts": [
+        "\"Uh, thanks.\"",
+        "\"I'll be sure to study it. Constantly.\" (lie)",
+        "\"I'll be sure to study it. Constantly.\""
+      ]
+    },
+    "andradaOfficeBook1": {
+      "en": "\"Excellent,\" $heOrShe says with a decisive nod."
+    },
+    "andradaOfficeBook1sd": {
+      "en": "\"Excellent,\" $heOrShe says with a decisive nod."
+    },
+    "andradaOfficeBook2": {
+      "en": "\"It is you who will thank me, in time,\" $heOrShe says without irony."
+    },
+    "andradaOfficeServe2gotBook": {
+      "en": "\"Serve the interests of the Sindrian Diktat,\" $heOrShe says without hesitation. \n\n\"You may find yourself, through submission to the Glorious Vision of our Movement, in a position to serve the Sindrian Diktat. Speak with an administrator and they may assist you in taking on a commission.\""
+    },
+    "HyderGreetingStart": {
+      "en": "Deputy Star Marshal Hyder appears, her face impassive. "
+    },
+    "HyderGreetDefault": {
+      "en": "\"Contact identified, maintain course,\" she speaks to another bridge officer before turning to comms.\n\n\"Independent fleet, hear me: stay clear of our operational volume and you will not be fired upon.\"\n\nShe motions for an underling to cut the comms.\n\n\"Hyder out.\""
+    },
+    "HyderGreetDefaultHostile": {
+      "en": "\"Hostile identified, prepare battlestations,\" she speaks to another bridge officer before turning to comms.\n\n\"Independent fleet, hear me: your opportunity for honorable surrender has passed. Prepare to be destroyed in battle.\"\n\n\"Hyder out.\" The comms snap off before you have a chance to speak.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "HyderGreetDefaultSD": {
+      "en": "\"Contact identified, maintain course,\" she speaks to another bridge officer before turning to comms.\n\n\"Commission-bearing fleet, hear me: you are directed to stay clear of our operational volume as we perform official maneuvers.\"\n\nShe motions for an underling to cut the comms.\n\n\"Hyder out.\""
+    },
+    "HyderGreetDefaultTrustPostSTDU": {
+      "en": "\"Captain,\" she says, unexpressive but with a carefully respectful tone. \"Please stay clear of our operational volume.\" \n\nAnd pause. \"We have nothing further to discuss at this time.\n\nShe motions for an underling to cut the comms.\n\n\"Hyder out.\""
+    },
+    "HyderGreetDefaultPostSTDU": {
+      "en": "\"Independent fleet,\" she says, not acknowledging your previous contact, \"Hear me: stay clear of our operational volume and you will not be fired upon.\"\n\n\"Hyder out.\"\n\nShe motions for an underling to cut the comms."
+    },
+    "HyderGreetDefaultSDPostSTDU": {
+      "en": "\"Commission-bearing fleet,\" she says, not acknowledging your previous contact, \"Hear me: your are directed to stay clear of our operational volume as we perform official maneuvers.\"\n\n\"Hyder out.\"\n\nShe motions for an underling to cut the comms."
+    },
+    "SD7SmacarioUrgentMatter": {
+      "opts": [
+        "\"There is an urgent matter. I must speak with the Chief Inspector.\""
+      ]
+    },
+    "SD7SmacarioBringMatter": {
+      "opts": [
+        "\"I bring a matter of highest importance regarding the Sindrian Diktat.\""
+      ]
+    },
+    "SD7SmacarioFoundSons": {
+      "opts": [
+        "\"Tell Dolos I found the sons.\""
+      ]
+    },
+    "SD7SmacarioEarlyCut": {
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SmacarioUrgentMatter1": {
+      "en": "\"Acknowledged,\" he says impatiently.\n\n\"As I explained, all subversion should be reported to an appropriate officer of the Patriotic Citizen-Security Reports section. The Chief High Inspector-General does not answer to,\" now the sneer, \"random spacers.\""
+    },
+    "SD7SmacarioUrgentMatter2Opt": {
+      "opts": [
+        "\"I am no random 'spacer'. I've performed work for Macario.\""
+      ]
+    },
+    "SD7SmacarioUrgentMatter2OptSD": {
+      "opts": [
+        "\"I am no random 'spacer'. I bear a commission of the Sindrian Diktat!\""
+      ]
+    },
+    "SD7SmacarioBringMatter2SDcom": {
+      "en": "\"Your status has already been noted. This conversation is concluded.\"\n\nHis eyes narrow ever so slightly. As if he might say something more, but he chooses not to. Instead-\n\n\"Glory to the Sindrian Diktat.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SmacarioBringMatter2": {
+      "en": "His eyes flicker, indicating something. Likely annoyance.\n\n\"Noted. If the Chief High Inspector-General wishes to contact you, you will be contacted.\" He turns away. \"This conversation is concluded.\"\n\n\"Glory to the Sindrian Diktat.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SmacarioTellFoundSons": {
+      "en": "An annoyed look flashes on his face.\n\n\"Wasting my time may be seen as hindering official duties of an officer of the Ministry of Internal Security which, in turn, may be treated as an act of terroristic insubordination and-\"\n\nHe pauses, reaching for his ear. Indignant expression frozen.\n\n\"I-\" His voice catches, and he clears his throat. The blood has drained from his face.\n\n\"Acknowledged. Forwarding comms.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmacarioTellFoundSons2": {
+      "en": "A silhouette appears.\n\nMacario moves forward, revealing an amused smirk.\n\nHe moves to speak and an odd sound seems to escape from his mouth before he can contain it.\n\nA cough; a pause. He looks up and begins again.\n\n\"My, my, we've been busy busy, Captain $playerLastName. I've been watching you, of course.\"\n\nHe inhales sharply. \"Closely.\""
+    },
+    "SD7SmacarioFoundSonsOptsA": {
+      "opts": [
+        "\"I need to know what you're doing. What's your goal?\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsB": {
+      "opts": [
+        "\"I want you to leave me alone. I don't care about any of this.\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsC": {
+      "opts": [
+        "\"I want you to pay me to forget about all of this...\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsD": {
+      "opts": [
+        "\"Macario. We need to save the Sindrian Diktat - together.\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsE": {
+      "opts": [
+        "\"Have you betrayed Philip Andrada? Are you behind the assassins?\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsF": {
+      "opts": [
+        "\"I'm going to stop whatever you're doing, Dolos.\""
+      ]
+    },
+    "SD7SmacarioTellFoundSons3": {
+      "en": "\"Shh, shh.\" He hushes you, like an infant. \"Nothing you say matters. So much rotting air.\""
+    },
+    "SD7SmacarioTellFoundSons3check": {
+      "en": "\"You lied to me, $playerName. Of course I could tell. Every time,\" his voice is thin, animated by hate. \"You fool. You insect. You pathetic, faithless spacer.\""
+    },
+    "SD7SmacarioTellFoundSons4": {
+      "en": "\"You will receive what you deserve...\"\n\nHe trails off, mouth hanging open. Idly, he wipes a drop of spittle with the sleeve of his uniform.\n\nThen he turns away, as if he's forgotten he was talking to you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmacarioTellFoundSons5": {
+      "en": "The comms go dark.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sdBarRaid0": {
+      "en": "As you start to take in the clientele, the lights flicker. The sundry holos and screens fuzz and go blank as EM interference scrambles their inputs. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdBarRaid1": {
+      "en": "With a series of bangs, troopers in light combat frames burst through every entrance, shouting amplified orders, waving vicious little guns. \n\nRandom INTSEC raid; you know enough to appear calm and keep your hands away from your sidearm.\n\nEach patron is scanned and, in-turn, their fate is revealed by a subtle movement of the lead INTSEC officer signaling whether they are to be left alone or arrested. Most are spared.",
+      "opts": [
+        "Keep cool"
+      ]
+    },
+    "sdBarRaid2": {
+      "en": "One group of spacers appears to believe they have something to hide. As the officer approaches, they break into action. One manages to half-draw a concealed weapon but is hit with the crack of an electrostun/restraint-foam round. The convulsing body crashes through a table, sending pieces of broken glass up in glittering parabolae.\n\nThe rest of the party are restrained and beaten, the drumming of clubs on flesh eventually overtaking the cries of pain and outrage. Outsiders look on in horror; the staff and locals have a glazed, unfocused expression; it is safest to see nothing.",
+      "opts": [
+        "Watch",
+        "Don't look"
+      ]
+    },
+    "sdBarRaid3": {
+      "en": "The Diktat Internal Security officer walks slowly on a tangent to you, examining each of your bodyguards from their feet to their weapons before shifting his gaze to you. You stare for a moment into dark eyes.",
+      "opts": [
+        "Say nothing",
+        "\"This is barbaric.\"",
+        "\"Thank you for your service, sir.\"",
+        "\"Thank you for your service, sir.\" (sarcastic)"
+      ]
+    },
+    "sdBarRaid2nothing": {
+      "en": "His eyes narrow and flick down to his scanner.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdBarRaid2thanks": {
+      "en": "He says nothing, just stares at you for a moment as if a chair tried to start a conversation. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdBarRaid2thanksNice": {
+      "en": "He responds with the automatic phrase, \"The Movement is its own reward.\"\n\nIf his tone does not contain warmth, at least it holds the comfort that his internal IFF has slotted you into a non-hostile category. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdBarRaid2barbaric": {
+      "en": "He says nothing, just stares at you for a moment. His off-hand twitches significantly and your world explodes with light and pain.",
+      "opts": [
+        "Close your eyes and cover your vitals"
+      ]
+    },
+    "sdBarRaid2sarcastic": {
+      "en": "He says nothing, just stares at you for a moment. His off-hand twitches significantly and your world explodes with light and pain.",
+      "opts": [
+        "Close your eyes and cover your vitals"
+      ]
+    },
+    "sdBarRaidBeating": {
+      "en": "You find yourself slumped against a rattling air vent in a minor offshoot of the commercial concourse. One of your guards, bleeding and appallingly bruised, applies a dermal patch to your neck and your consciousness acknowledges the ocean of pain receding like a tide, leaving a loose hollowness in your chest and numbing cold in your limbs.\n\nINTSEC simply wanted to send a message, it appears. Nothing more, nothing less.",
+      "opts": [
+        "Just get back to your ship",
+        "Swear that you will have revenge",
+        "Admit that you had it coming"
+      ]
+    },
+    "sdBarRaidBeatingTreatment": {
+      "en": "It would almost be more reassuring to feel the pain. Without it, you feel empty. And tired.\n\nWith the help of your guards, you slowly make your way back to your ship.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "sdBarRaidBeatingRevenge": {
+      "en": "You focus on the INTSEC officer's face, using your physical pain to sear it into your memory. \n\nOne day, you swear, he will receive justice.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "sdBarRaidBeatingHadItComing": {
+      "en": "You reflect that this is simply how power works. When challenged, it must prove itself or the illusion evaporates.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "sdBarRaidEnd": {
+      "en": "The INTSEC officer gives a small nod to the guards, then moves on with arbitrary authority to the next spacer captain, who is given a similar treatment.\n\nApparently this means you're free to go. There will be no more business to be done at this bar for the rest of the shift. Even the corridors outside are strangely quiet, the populace recognizing the tell of a crackdown.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "sdOpenDevOptions": {
+      "opts": [
+        ">> (dev) SDTU The Usurpers test options"
+      ]
+    },
+    "sdDevOptionHubA": {
+      "opts": [
+        "start The Usurpers mission"
+      ]
+    },
+    "sdDevOptionHubB": {
+      "opts": [
+        "set The Usurpers mission as completed"
+      ]
+    },
+    "sdDevOptionHubC": {
+      "opts": [
+        "set player sdtu_toldCadenPlayerBacksHim"
+      ]
+    },
+    "sdDevOptionHubC2": {
+      "opts": [
+        "set sdtu_toldCadenPlayerBacksHimLie"
+      ]
+    },
+    "sdDevOptionHubC3": {
+      "opts": [
+        "set player sdtu_setCadenOffAboutMacario"
+      ]
+    },
+    "sdDevOptionHubD": {
+      "opts": [
+        "set player enraged Caden"
+      ]
+    },
+    "sdDevOptionHubE": {
+      "opts": [
+        "start Ram's bar raid (for SDTU)"
+      ]
+    },
+    "sdDevOptionHubMacExec": {
+      "opts": [
+        "set Macario gave PC an Executor as reward"
+      ]
+    },
+    "sdDevOptionHubOut": {
+      "opts": [
+        "return to previous dialog"
+      ]
+    },
+    "sdDevOptionHubOptionC": {
+      "en": "Done."
+    },
+    "sdDevOptionHubOptionC2": {
+      "en": "Done."
+    },
+    "sdDevOptionHubOptionC3": {
+      "en": "Done."
+    },
+    "sdtuStartDev2": {
+      "en": "Your comms officer calls for your attention, \"Captain, we have incoming from... um, an official channel. No ID provided.\" They forward the link to your personal interface.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuStart2": {
+      "en": "Your comms officer calls for your attention, \"Captain, we have incoming from... um, an official channel. No ID provided.\" They forward the link to your personal interface.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuStartInfo0": {
+      "en": "A Sindrian Diktat officer appears. You first recognize the uniform of the internal security ministry; the secret police. Then you recognize his face."
+    },
+    "sdtuStartInfo1a": {
+      "en": "You were at a spacer bar, not too long ago. This officer led a raid, and his security troops beat some jumpy spacers near to death, and arrested others.\n\nWhat game is he playing by contacting you like this? Does he even remember you?\n\nHe must."
+    },
+    "sdtuStartInfo1b": {
+      "en": "You were at a spacer bar, not too long ago. This officer led a raid, and his security troops beat some jumpy spacers near to death, and arrested others. You told him what you thought of his actions, and for that he had you beaten."
+    },
+    "sdtuStartInfo2a": {
+      "en": "And you swore that revenge would be yours. Now might be your chance, if you play this right. But what's his game here, why is he approaching you?"
+    },
+    "sdtuStartInfo2b": {
+      "en": "And you understood that he was simply exercising the power he had, as he must from his position. Now he's back. What game is he playing? Does he even remember you?\n\nHe must."
+    },
+    "sdtuStartInfo2c": {
+      "en": "You returned to your ship where some fine med-tech did its work. Now he's back. What game is he playing? Does he even remember you?\n\nHe must."
+    },
+    "sdtuStartInfo3": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamProposal1": {
+      "en": "\"Greetings Captain $playerName,\" says $Rank Ram with detached authority. \"I've been following your career for some time. You are, mm, quite ideally placed.\"\n\n\"I need you to help me save the Sindrian Diktat.\" He produces a painful-looking smile at this, and looks like he expects you to return it."
+    },
+    "sdtuRamProposalResponse1": {
+      "opts": [
+        "\"As bearer of a Sindrian Diktat commission, it is my duty to help.\""
+      ]
+    },
+    "sdtuRamProposalResponse2": {
+      "opts": [
+        "\"What could you possibly want from me?\""
+      ]
+    },
+    "sdtuRamProposalResponse3": {
+      "opts": [
+        "\"Do you remember me? I remember you.\""
+      ]
+    },
+    "sdtuRamProposalResponse4": {
+      "opts": [
+        "\"You had your thugs beat me. Now you want my help?\""
+      ]
+    },
+    "sdtuRamProposalResponse5": {
+      "opts": [
+        "\"I hate the Sindrian Diktat. I don't want to save it.\""
+      ]
+    },
+    "sdtuRamProposalResponse6": {
+      "opts": [
+        "\"I'm in. Where do we start?\""
+      ]
+    },
+    "sdtuRamRespCommission": {
+      "en": "\"Yes, yes,\" Ram leans in, an odd gleam to his eyes now apparent. \n\n\"You see clearly that Philip Andrada's vision has been corrupted from the glorious early days. The ministries have fallen to infighting and corruption; our fleets are bloated with incompetents, our factories run by degenerate plunderers. The martial virtues which defined our once-glorious Diktat have been lost - we must reclaim them.\"\n\n\"The Supreme Executor is not himself, and may already be dead. We see holos, but who can say if they are true? Corrupt advisors are exploiting the situation for their own benefit, so it is up to us - the front-line officers loyal to the Movement, who know blood and sweat - to save the Diktat!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "sdtuRamRespWhatWant": {
+      "en": "\"The Sindrian Diktat has strayed from its course,\" says Ram, leaning in, an odd gleam to his eyes now apparent. \n\n\"The Supreme Executor is no longer at the helm of the ship of state; holos appear with his image, yes, but they can be faked. It is obvious that the ministries have fallen to in-fighting and self-serving corruption, our warfleets given to profit-driven bloat.\"\n\n\"Without the true vision of the Supreme Executor, the center cannot hold. Corrupt advisors rule now, and are influenced by shadowy forces funded by our enemies. Something must be done!\"",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_019",
+    "count": 100
+  },
+  "items": {
+    "SD7ShercToOwnAskSelAgainA": {
+      "en": "Your inquiry is rapidly answered.\n\n\"$PlayerSirOrMadam. We have attempted to contact the subject without success.\" Their expression is neutral. \"We're carrying out discreet investigation and surveillance.\"",
+      "opts": [
+        "\"Good. Keep it up and tell me if you find anything.\"",
+        "\"I want you to go quiet, don't attract attention. But keep the line open if he comms.\""
+      ]
+    },
+    "SD7ShercToOwnAskSelAgainB": {
+      "en": "Your inquiry is rapidly answered.\n\n\"$PlayerSirOrMadam. We have not received communication from the subject.\"",
+      "opts": [
+        "\"Then take the initiative. Make contact with Hercules.\"",
+        "\"Acknowledged. Keep it quiet, but keep the line open.\""
+      ]
+    },
+    "SD7ShercToOwnAskSel1a": {
+      "en": "\"Yes, $playerSirOrMadam. Will do.\"",
+      "opts": [
+        "Cut the link"
+      ]
+    },
+    "SD7ShercToOwnAskSel1b": {
+      "en": "\"Yes, $playerSirOrMadam. Will do.\"",
+      "opts": [
+        "Cut the link"
+      ]
+    },
+    "SDSEhercToOwnAskSelAgain": {
+      "en": "Your inquiry is rapidly answered.\n\n\"$PlayerSirOrMadam. No change in the situation. Operation is ongoing.\"",
+      "opts": [
+        "\"Good. Keep it up and tell me if you find anything.\"",
+        "\"I want you to go quiet, don't attract attention. But keep the line open if he comms.\""
+      ]
+    },
+    "SDSEhercToOwnAskSel": {
+      "en": "Your inquiry is rapidly answered.\n\n\"$PlayerSirOrMadam. Successful contact was initiated by the subject and pick-up arrangements were made.\" A nervous look. \"It was a short timescale, very recent... we had to act before we could confirm with you.\"\n\n\"But he didn't show. No further contact attempt was made. And no hard confirmation on who contacted us - they just... claimed to be Hercules. Text only. We have no additional information on the situation.\"",
+      "opts": [
+        "\"You acted appropriately. Continue the operation, but be very careful.\"",
+        "\"Disappointing. I want to be contacted as soon as anything changes!\""
+      ]
+    },
+    "SDSEhercToOwnAskSel1a": {
+      "en": "\"Yes, $playerSirOrMadam. Acknowledged. Will do.\"",
+      "opts": [
+        "Cut the link"
+      ]
+    },
+    "SDSEhercToOwnAskSel1b": {
+      "en": "\"Yes, $playerSirOrMadam. Will do.\"",
+      "opts": [
+        "Cut the link"
+      ]
+    },
+    "SDRhercToOwnAskSel1": {
+      "en": "\"There has been no further contact with the subject. We've received nothing, we've found nothing.\"\n\nHesitation.",
+      "opts": [
+        "\"And?\""
+      ]
+    },
+    "SDRhercToOwnAskSel2": {
+      "en": "\"It's... almost speculation, almost. But our agents have found... patterns which suggest that other operatives have been looking for Hercules.\"\n\n\"Surveillance anomalies, reactive software inquiries set off by our own search - very discreet, we were never tracked,\" they add rapidly. \"Suspect the others are private agents, but some very likely backed by major factions. Very sophisticated, very subtle. High access.\"",
+      "opts": [
+        "\"But no sign of Hercules.\""
+      ]
+    },
+    "SDRhercToOwnAskSel3": {
+      "en": "\"Correct, $playerSirOrMadam. It's possible someone else got to him first.\"\n\nTheir expression is closed. \n\n\"We'll send a priority message to you, directly, if the situation changes.\"",
+      "opts": [
+        "\"Acknowledged.\" (cut the link)"
+      ]
+    },
+    "SDRhercToOwnAskDone": {
+      "en": "Nothing, then, from Hercules. Wherever he is.\n\nIf he's even still alive."
+    },
+    "SD7SyesodDevOpt": {
+      "opts": [
+        ">> (dev) SD7S Achilles options"
+      ]
+    },
+    "SD7SyesodDevOptHub": {
+      "opts": [
+        "Set found Achilles and completed this part of SD7S",
+        "force begin conversation with Achilles",
+        "Set player.payingHouseHannan player is paying off Reynard (for 1 day)",
+        "Set player met Imoinu and Dardan Kato for 1 day",
+        "Set player did favour for Horus Yaribay ( gaveDaudYaribayContact ) for 1 day",
+        "Set player told Horus about Menes in BFFI for 1 day",
+        "force start Fortuna Kato conversation",
+        "Go to page 2",
+        "Back to dialog root"
+      ]
+    },
+    "SD7SyesodDevOptHub2": {
+      "opts": [
+        "set player.ethosMercenary +2",
+        "set bffi_betrayedMenesToHorus for 1 day",
+        "set player.toldReynardVoteHimOut for 1 day",
+        "global.gaATG_missionCompleted for 1 day",
+        "global.bffi_missionCompleted for 1 day",
+        "global.sd7s_siyavongDidDecryption for 1 day",
+        "Go back to page 1",
+        "Back to dialog root"
+      ]
+    },
+    "SD7SyesodDevOptA": {
+      "en": "Found Achilles, options:\n- stays with PL, hand over to Finlay Siyavong in Fleet Intelligence\n- take him to Hyder to push his claim\n- try to convince him to go to Orcus Rao \"for his protection\" (He'll agree, but actually duck out to go with PL intelligence)\n\nBTW an assassin tried to take him out already and failed - thats what really happened in the bar, the random fight story is a coverup"
+    },
+    "SD7SyesodDevOptB": {
+      "en": "DEV starting conversation with Achilles Kallian"
+    },
+    "SD7SyesodDevOptPayingReynard": {
+      "en": "DEV player.payingHouseHannan set for 1 day"
+    },
+    "SD7SyesodDevOptMetKatos": {
+      "en": "DEV set\nplayer.metDardanKato true 1\nplayer.metImoinuKato true 1"
+    },
+    "SD7SyesodDevOptSetHorus": {
+      "en": "DEV player.gaveDaudYaribayContact set to true for 1 day"
+    },
+    "SD7SyesodDevOptSetMenes": {
+      "en": "DEV player.bffi_betrayedMenesToHorus set to true for 1 day"
+    },
+    "SD7SyesodDevOptFortuna": {
+      "en": "DEV beginning Fortuna Kato conversation"
+    },
+    "SD7SyesodDevHub2a": {
+      "en": "Done"
+    },
+    "SD7SyesodDevHub2b": {
+      "en": "Done"
+    },
+    "SD7SyesodDevHub2c": {
+      "en": "Done"
+    },
+    "SD7SyesodDevHub2e": {
+      "en": "Done"
+    },
+    "SD7SyesodDevHub2f": {
+      "en": "Done"
+    },
+    "SD7SyesodDevHub2g": {
+      "en": "Done"
+    },
+    "SD7SachillesOpenComms": {
+      "en": "The comms stall on the crest of the Persean League navy.\n\nNo one is accepting a connection.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SachillesOpenCommsFirst": {
+      "en": "The link snaps into an active connection. The young man looks impatient.\n\n\"Yes, what do you want?\"\n\nHis face is familiar from the intel reports. And historical holos.\n\nOnce you know what, who, you're looking at, it's impossible to unsee. But, strikingly, in a Persean League Fleet uniform rather than that of a Hegemony officer. It feels quite wrong."
+    },
+    "SD7SachillesStart": {
+      "en": "The link snaps into an active connection. The young man looks impatient.\n\n\"Yes, what do you want?\"\n\nHis face is familiar from the intel reports. And historical holos.\n\nOnce you know what, who, you're looking at, it's impossible to unsee. But, strikingly, in a Persean League Fleet uniform rather than that of a Hegemony officer. It feels quite wrong."
+    },
+    "SD7SachillesStartHubSDopt": {
+      "opts": [
+        "\"You've the blood of Philip Andrada! I am sworn to protect you.\""
+      ]
+    },
+    "SD7SachillesStartHubAopt": {
+      "opts": [
+        "\"I heard you got into a bar fight.\""
+      ]
+    },
+    "SD7SachillesStartHubAoptB": {
+      "opts": [
+        "\"I heard someone tried to assassinate you.\""
+      ]
+    },
+    "SD7SachillesStartHubFopt": {
+      "opts": [
+        "\"Fleet Intel knows about you. Are you content to be their pawn?\""
+      ]
+    },
+    "SD7SachillesStartHubBopt": {
+      "opts": [
+        "\"Your life may be in danger, lieutenant.\""
+      ]
+    },
+    "SD7SachillesStartHubCopt": {
+      "opts": [
+        "\"Your life is in danger, lieutenant. I'm here to help you.\""
+      ]
+    },
+    "SD7SachillesStartHubDopt": {
+      "opts": [
+        "\"Your life is in danger, lieutenant. I'm here to help you.\" (lie)"
+      ]
+    },
+    "SD7SachillesStartHubEopt": {
+      "opts": [
+        "\"You're a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesBarFight": {
+      "en": "He looks over you for a long moment before responding.\n\n\"That's what lots of people heard.\"",
+      "opts": [
+        "\"You're saying it didn't happen?\""
+      ]
+    },
+    "SD7SachillesBarFightB": {
+      "en": "He looks over you for a long moment before responding.\n\n\"They told everyone it was a bar fight.\" After another pause, he speaks, \"What is it you want, spacer.\"\n\nThe latent irritation makes his question into a demand: explain yourself."
+    },
+    "SD7SachillesBarFight2": {
+      "en": "\"Not like that.\" He pauses for a moment, then says, \"What is it you want, spacer.\"\n\nThe latent irritation makes his question into a demand: explain yourself."
+    },
+    "SD7SachillesStartHubAsel": {
+      "en": "\"I am well aware,\" he says, unflinching.\n\n\"And who are you to come here, to Yesod, and tell me this?\""
+    },
+    "SD7SachillesWarnYouOptsA": {
+      "opts": [
+        "\"Did someone already come for you? An assassin?\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsB": {
+      "opts": [
+        "\"That was one assassin. Do you have any idea what you're up against?\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsC": {
+      "opts": [
+        "\"I am $playerName. The question is who you are.\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsD": {
+      "opts": [
+        "\"Because you're a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsE": {
+      "opts": [
+        "\"I am $playerName. And you know you're a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesAlready": {
+      "en": "He tilts his head ever so slightly, gaze locked through the comms.\n\nMaking a point of giving you no answer."
+    },
+    "SD7SachillesHelpYou": {
+      "en": "\"Help me.\" His words are deadpan, unbelieving.\n\n\"Why would you help me? Who even are you?\""
+    },
+    "SD7SachillesHelpYouLie": {
+      "en": "\"Help me.\" His words are deadpan, unbelieving.\n\n\"Why would you help me? Who even are you?\""
+    },
+    "SD7SachillesWho1": {
+      "opts": [
+        "\"I am $playerName. The question is, who are you.\"",
+        "\"Because you're a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesWho2": {
+      "en": "His eyes drill into you.\n\nIt's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.\n\nHe knows."
+    },
+    "SD7SachillesWho2know": {
+      "en": "His eyes drill into you.\n\nIt's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia."
+    },
+    "SD7SachillesSiyavong": {
+      "en": "\"Everyone is someone's pawn, captain,\" he says. A touch of amusement appears on his lips. \"Until they're not.\"\n\nHis eyes drill into you. It's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia."
+    },
+    "SD7SachillesWhoOptsA": {
+      "opts": [
+        "\"Did Fleet Intelligence tell you? Was it Siyavong?\""
+      ]
+    },
+    "SD7SachillesWhoOptsB": {
+      "opts": [
+        "\"You already know, don't you.\""
+      ]
+    },
+    "SD7SachillesTellBlood1": {
+      "en": "He barely reacts to your assertion.\n\nInstead, his eyes drill into you. It's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.",
+      "opts": [
+        "\"You... already know. Of course you do.\""
+      ]
+    },
+    "SD7SachillesTellClone1": {
+      "en": "He barely reacts to your revelation.\n\nInstead, his eyes drill into you. It's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.",
+      "opts": [
+        "\"You already know.\""
+      ]
+    },
+    "SD7SachillesTellClone2": {
+      "en": "The touch of a self-satisfied smile appears on his lips, and Achilles nods; a gesture of respect for catching on.\n\n\"I suspected,\" he says. \"So did Fleet Intel, for some time. Their agent contacted me and confirmed it.\""
+    },
+    "SD7SachillesFinlayTell": {
+      "en": "The touch of a self-satisfied smile appears. Achilles nods; a gesture of respect for catching on so quickly.\n\n\"I suspected,\" he says. \"So did Fleet Intel, for quite some time. Siyavong confirmed it when he finally contacted me.\""
+    },
+    "SD7SachillesOutOptsSDblood": {
+      "opts": [
+        "\"You've the blood of Andrada. Do you understand what that means?\""
+      ]
+    },
+    "SD7SachillesOutOptsSDCom": {
+      "opts": [
+        "\"The Sindrian Diktat needs a leader. You could be the one.\""
+      ]
+    },
+    "SD7SachillesOutOptsPerCom": {
+      "opts": [
+        "\"You need to go into hiding. Fleet Intel is sure to help you.\""
+      ]
+    },
+    "SD7SachillesOutOptsFleetIntTT": {
+      "opts": [
+        "\"You can't do this without serious financial backing, Achilles.\""
+      ]
+    },
+    "SD7SachillesOutOptsFleetInt": {
+      "opts": [
+        "\"Kazeron is going to use you up. Like it uses everyone.\"",
+        "\"You're going to need help, Achilles. Allies.\""
+      ]
+    },
+    "SD7SachillesOutOptsFleetFallback": {
+      "opts": [
+        "\"Kazeron is going to use you up. Like it uses everyone.\"",
+        "\"You're going to need help, Achilles. Allies.\""
+      ]
+    },
+    "SD7SachillesOutOpts": {
+      "opts": [
+        "\"Is the Persean League going to back you? Do you trust them?\""
+      ]
+    },
+    "SD7SachillesOutOptsHegCom": {
+      "opts": [
+        "\"You need to go into hiding. The Hegemony would be willing to assist.\""
+      ]
+    },
+    "SD7SachillesOutOptsHector": {
+      "opts": [
+        "\"Another one of you is already making a move. Macario's pawn.\""
+      ]
+    },
+    "SD7SachOutOptsUse": {
+      "en": "\"Let them try,\" he says softly."
+    },
+    "SD7SachOutOptsAlliesB": {
+      "en": "His brow raises fractionally, as if to say, you?"
+    },
+    "SD7SachOutOptsAllies": {
+      "en": "His brow raises fractionally, as if to say, you?"
+    },
+    "SD7SachOutOptsTrust": {
+      "en": "He does not answer; his expression is stern."
+    },
+    "SD7SachOutOptsHide": {
+      "en": "\"I will not hide.\""
+    },
+    "SD7SachOutOptsHeg": {
+      "en": "\"The Hegemony,\" he says with a scowl. \"Don't be naive. I will not hide.\"\n\nHe re-examines you."
+    },
+    "SD7SachOutOptsLeader": {
+      "en": "His expression is level, and stern."
+    },
+    "SD7SachOutOptsLeaderB": {
+      "en": "His expression is level, and stern. Truly a young Andrada in the flesh."
+    },
+    "SD7SachOutOptsMacario": {
+      "en": "His lip twitches once, but he remains collected."
+    },
+    "SD7SachOutSDcom": {
+      "en": "\"I am going to ask you a question.\" He asserts his right to shift the conversation, lifting his gaze slightly.\n\n\"I know you bear a commission of the Sindrian Diktat. A pledge of loyalty to the Supreme Executor, my father.\"\n\n\"I understand that he is insensible and close to death.\"\n\nAchilles betrays no particular emotion as he says this.\n\n\"When the time comes, will you honor your pledge - to me? Don't answer yet,\" he says sharply. \"It would be premature.\"",
+      "opts": [
+        "Continue",
+        "\"Yes! I pledge to you!\""
+      ]
+    },
+    "SD7SachOut1": {
+      "en": "\"We should meet,\" he says. \"I find you can only truly sense one's measure in the flesh.\"\n\nHe holds up a hand. \"A public place. On Yesod Station.\"",
+      "opts": [
+        "\"I know of a spacer bar...\"",
+        "\"It's too risky. You need armed guards.\"",
+        "\"It's too risky. We'll be overheard.\""
+      ]
+    },
+    "SD7SachOut1b": {
+      "en": "He closes his eyes for a moment, frustration managing to break through his poise.\n\n\"No. You don't,\" he says, the voice of command. \"Not yet. Be calm and listen.\"",
+      "opts": [
+        "Listen",
+        "\"Yes, sir. I shall listen.\""
+      ]
+    },
+    "SD7SachOut1c": {
+      "en": "He releases a short breath, giving you a reprimanding look."
+    },
+    "SD7SachOut1riskyA": {
+      "en": "\"I have them,\" he says."
+    },
+    "SD7SachOut1riskyB": {
+      "en": "\"I have means, captain.\""
+    },
+    "SD7SachOut2": {
+      "en": "\"There's a spacer bar,\" he continues. \"You'll know of it. And if you don't, you'll be directed to it. We shall settle what is to be done.\"\n\nHe hits the comms shut-off.",
+      "opts": [
+        "Cut the comm link and shuttle to Yesod Station"
+      ]
+    },
+    "SD7SachOutBar": {
+      "en": "\"I know of it as well,\" he says. \"We shall settle what is to be done.\"\n\nHe hits the comms shut-off.",
+      "opts": [
+        "Cut the comm link and shuttle to Yesod Station"
+      ]
+    },
+    "SD7SyesodAskVIPopt": {
+      "opts": [
+        "\"Do you know a Lieutenant Achilles Kalian?\""
+      ]
+    },
+    "SD7SyesodAskVIPpm": {
+      "en": "$Post $personLastName considers the name for a moment.\n\n\"Nope, don't know him.\"",
+      "opts": [
+        "Recent transfer. Awaiting assignment?\"",
+        "\"Well, thanks anyway.\""
+      ]
+    },
+    "SD7SyesodAskVIPpmBarfight": {
+      "en": "$Post $personLastName considers the name for a moment.\n\n\"Nope, don't know him.\"",
+      "opts": [
+        "Recent transfer. Awaiting assignment. Got in a bar fight?\"",
+        "\"Well, thanks anyway.\""
+      ]
+    },
+    "SD7SyesodAskVIPpmA": {
+      "en": "\"No problem,\" $heOrShe says."
+    },
+    "SD7SyesodAskVIPpmB": {
+      "en": "\"Oh, of course,\" $heOrShe says, nodding. \"Got into a bar fight. I heard about that.\"",
+      "opts": [
+        "\"So you know Lieutenant Kalian?\"",
+        "\"What'd you hear about it?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmBbar": {
+      "en": "\"Oh, of course,\" $heOrShe says, nodding.\n\n\"I heard about that.\"",
+      "opts": [
+        "\"So you know Lieutenant Kalian?\"",
+        "\"What'd you hear about it?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmBb": {
+      "en": "\"Oh, of course,\" $heOrShe says, nodding. \"I heard about that.\"\n\n$HeOrShe looks you over. \"And you... you got into one too, didn't you?\" $HeOrShe shakes $hisOrHer head.",
+      "opts": [
+        "\"Let's focus on Kalian. What'd you hear about the fight?\"",
+        "\"So you know Lieutenant Kalian?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmC": {
+      "en": "\"That he was in a bar fight, yes,\" $heOrShe says. \"That's it.\"",
+      "opts": [
+        "\"What'd you hear about it?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmD": {
+      "en": "\"That it happened,\" $heOrShe says. \"Kalian and some spacer, I think? The station commander was not happy, sent out a memo about military-civil relations.\"",
+      "opts": [
+        "\"So you do know Lieutenant Kalian!\""
+      ]
+    },
+    "SD7SyesodAskVIPpmDb": {
+      "en": "\"That it happened,\" $heOrShe says. \"Kalian and some spacer, I think? The station commander was not happy, sent out a memo about military-civil relations.\"\n\n\"You sure didn't help, did you,\" $heOrShe adds. \"I'd stay out of the station commander's way if I were you.\"",
+      "opts": [
+        "\"So you do know Lieutenant Kalian!\""
+      ]
+    },
+    "SD7SyesodAskVIPpmE": {
+      "en": "$HeOrShe thinks for a moment.\n\n\"The station commander was not happy. Sent out a memo about military-civil relations. I'm Fleet, captain. Need to keep everyone happy, military and commercial alike.\"\n\n\"If one of mine got in a fight,\" $heOrShe says, \"they'd be cleaning the heads for a month. That's all I'll say about that.\""
+    },
+    "SD7SyesodAskVIPpmF": {
+      "en": "\"No. Just that he got in a fight.\" $HeOrShe shrugs.\n\n\"Sorry, that's all I've got.\""
+    },
+    "SD7SyesodAskVIPpmFb": {
+      "en": "\"No. Just that he got in a fight. I suppose it wasn't with you?\"\n\n$HeOrShe pauses a moment, looking to see if you'll volunteer anything, then shrugs.\n\n\"Anyway, have you got some business to discuss?\""
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "diktat_hooks_003",
+    "count": 77
+  },
+  "items": {
+    "RaoPitchTestTooSoon": {
+      "en": "\"You have promise, captain, that's true. But,\" he takes on an avuncular tone, \"I don't think you've got enough experience to handle what I've got in mind.\"\n\n\"Put yourself out there, take on some jobs. We may speak again on this later.\"\n\nHis tone makes it clear that the issue is settled. For now."
+    },
+    "RaoPitchTestSDTU": {
+      "en": "\"You've got promise, captain.\" He pauses. \"And I believe you have the experience to handle what I've got in mind.\"",
+      "opts": [
+        "\"And what do you have in mind?\""
+      ]
+    },
+    "RaoPitchTestGAKAbluff": {
+      "en": "\"You've got promise, captain. You know how to slip out of a trap. You know how to use any means available to win.\"\n\nHe pauses. \"It speaks well for what I have in mind.\"\"",
+      "opts": [
+        "\"And what do you have in mind?\""
+      ]
+    },
+    "RaoPitchTestSwords": {
+      "en": "\"You have promise, captain. Especially if your captaining is anything like your swordplay. You spilled blood for honor in personal combat. That is more than most can say.\"\n\nHe pauses. \"It speaks well for you, for what I have in mind.\"",
+      "opts": [
+        "\"And what do you have in mind?\""
+      ]
+    },
+    "RaoPitchTestSwords2": {
+      "en": "\"You have promise, captain. You were brave enough to take up the sword with full knowledge of the art, fight... and lose. Your blood was spilled for honor in personal combat. That is more than most can say.\"\n\nHe pauses. \"It speaks well for you, for what I have in mind.\"",
+      "opts": [
+        "\"And what do you have in mind?\""
+      ]
+    },
+    "RaoPitchTriTachyonCom": {
+      "en": "\"You've found lucrative employment of a sort with the Tri-Tachyon corporation, however.\"\n\nHe leans back. \"We could discuss this matter again if that situation were to change.\""
+    },
+    "RaoPitchDiktatCom": {
+      "en": "\"Huh.\" He chews on his lip.\n\n\"Why not ask your boss, Dolos Macario, for a job? I'm sure he's got some dissidents to space.\""
+    },
+    "RaoPitchDiktatCom2a": {
+      "opts": [
+        "\"Who is Dolos?\"",
+        "\"Look, I just take Diktat money. I'm a merc. Like you were.\"",
+        "\"I take it that's a 'no', then.\""
+      ]
+    },
+    "RaoPitchDiktatCom2b": {
+      "opts": [
+        "\"I just take Diktat money. I'm a mercenary. Like you were.\"",
+        "\"You're a worm compared to the genius of Dolos Macario!\"",
+        "\"I take it that's a 'no'.\""
+      ]
+    },
+    "RaoPitchDiktatCom3a": {
+      "en": "\"He calls himself the 'The Spider of Sindria', but that's not right,\" Rao says. \"He's a self-satisfied little worm that's chewed his way into the rotten heart of the Sindrian Diktat. You should meet him.\"\n\nRao's smile is cold.\n\n\"Go. Meet him. Go on, now.\" He makes a shoo motion, then slaps the comms cut-off."
+    },
+    "RaoPitchDiktatCom3b": {
+      "en": "\"Correct,\" he says icily.\n\nHe makes a shoo motion. \"Off with you.\"\n\nThe comms cut."
+    },
+    "RaoPitchDiktatCom3c": {
+      "en": "\"You're not like me,\" he says. \"I was a mercenary, yes. But that was not all I was. And it is not all I am.\"\n\n\"I am a Rao,\" his voice is full and strong. \"I am an officer of the Hegemony Navy despite the best efforts of a few among us who love rules and uniforms more than they love the service and the cause.\"\n\nHe sits back down, a piercing and newly earnest look fixed on you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RaoPitchDiktatCom3c2": {
+      "en": "\"You are what you do, not the lies you tell yourself.\"\n\nHe reaches for an interface, pauses, then speaks.\n\n\"Now go away.\""
+    },
+    "RaoPitchDiktatCom3d": {
+      "en": "\"Hah,\" Orcus Rao says, rolling his eyes. \"We got another one.\"\n\nHe makes a shoo motion. \"Off with you.\"\n\nThe comms cut."
+    },
+    "RaoPitchHegCom": {
+      "en": "\"You're already signed up with the Hegemony. Good. That saves me a lot of bureaucratic nonsense.\""
+    },
+    "RaoPitchLeagueCom": {
+      "en": "\"As you bear the commission of the Persean League...\" He makes a half-shrug. \"I can't have you in a position of divided loyalty.\"\n\n\"Let us speak again on the matter if your situation changes.\"\n\nHis tone makes it clear that the issue is settled. For now."
+    },
+    "RaoPitchLeagueMember": {
+      "en": "\"Seeing as you're a full, albeit junior, member of the Persean League we can't have you in a position of divided loyalty, can we.\"\n\nHe produces a little shrug. \"Let us speak again on the matter if your situation changes.\"\n\nHis tone makes it clear that the issue is settled. For now."
+    },
+    "RaoPitchLeagueHannan": {
+      "en": "\"Seeing as you're a full, albeit junior, member of the Persean League... well, we can't very well divide your loyalties.\"\n\n\"Besides,\" a fleeting smile appears. \"I see you've fallen into Reynard Hannan's orbit. An ego of that size produces a gravity well which is very difficult to escape.\"",
+      "opts": [
+        "\"My membership in the Persean League is my business.\"",
+        "\"Reynard is insufferable, but I could not get a better deal.\"",
+        "\"Reynard is a great man. I follow him gladly.\""
+      ]
+    },
+    "RaoPitchLeagueHannanA": {
+      "en": "\"Of course.\"\n\nHe sits back, face falling into shadow."
+    },
+    "RaoPitchLeagueHannanB": {
+      "en": "\"But you made the deal,\" Rao says impishly. \"You didn't have to.\"",
+      "opts": [
+        "\"I don't need to explain myself to you.\"",
+        "\"I have a plan to get out of it. You'll see.\"",
+        "\"Is the Hegemony offering its protection against the League?\""
+      ]
+    },
+    "RaoPitchLeagueHannanBexplain": {
+      "en": "\"Then nothing more need be said.\"\n\nHis tone makes it clear that the conversation is over.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "RaoPitchLeagueHannanBprot": {
+      "en": "Rao holds a finger to his cheek for a moment, thinking.\n\n\"It could be earned,\" he says. \"But that's up to you.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RaoPitchLeagueHannanC": {
+      "en": "\"What admirable loyalty! How Reynard earns it, I've never understood. I must study his leadership closely, for I obviously have much to learn.\" The sarcasm runs thick.\n\nRao sits back, face falling into shadow.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RaoPitchLeagueYaribay": {
+      "en": "\"Seeing as you're a full, albeit junior, member of the Persean League... we can't have you in a position of divided loyalty, can we.\"\n\nHe produces a little shrug.\n\n\"But perhaps,\" he looks aside. \"We might have a mutual friend on Kazeron?\"",
+      "opts": [
+        "\"I'm sure I couldn't say.\"",
+        "\"Horus Yaribay, you mean. And his desire for unification with the Hegemony.\"",
+        "\"I'm not sure I want to get involved in such a scheme just now.\""
+      ]
+    },
+    "RaoPitchLeagueYaribayMum": {
+      "en": "\"I understand. Keeping with his trust is more important than serving that goal.\" He leans back, \"It's interesting.\"",
+      "opts": [
+        "\"Speculate if you like, I have nothing to say.\"",
+        "\"Hypothetically, I would require the consent of the third party before discussing anything.\"",
+        "\"I'm not sure I want to get involved in such a scheme just now.\""
+      ]
+    },
+    "RaoPitchLeagueYaribayMum2b": {
+      "en": "Rao raises an eyebrow, his expression amused."
+    },
+    "RaoPitchLeagueYaribay2": {
+      "en": "He smiles coyly, leaving your statement deliberately unanswered.\n\n\"It is possible our work together would serve certain common goals.\"",
+      "opts": [
+        "\"What'd you have in mind?\"",
+        "\"Thank you for the offer, but perhaps not just now.\""
+      ]
+    },
+    "RaoPitchChurchNo": {
+      "en": "\"Although the Hegemony is no stranger to making common cause with the Church of Galactic Redemption...\"\n\nHe makes a half-shrug.\n\n\"You've chosen your path. I couldn't possibly distract you from your god-bothering.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RaoPitchChurchMaybe": {
+      "en": "\"The Hegemony is no stranger to making common cause with the Church of Galactic Redemption...\" He makes a half-shrug.\n\n\"I suppose,\" he says slowly, \"If you can put up with me, I can deal with your god-bothering.\"",
+      "opts": [
+        "\"What'd you have in mind?\"",
+        "\"Thank you for the offer, but perhaps not just now.\"",
+        "\"You disrespect the Faith with such comments.\""
+      ]
+    },
+    "RaoPitchChurchMaybeGuns": {
+      "en": "\"The Hegemony is no stranger to making common cause with the Church of Galactic Redemption...\" He makes a half-shrug, then pauses to look right at you.\n\n\"It's the guns you've given Standfast,\" his words are precise, \"that convince me of your dedication.\"\n\nHe looks away, casual again. \"If you can put up with me, I can deal with your god-bothering.\"",
+      "opts": [
+        "\"What'd you have in mind?\"",
+        "\"Thank you for the offer, but perhaps not just now.\"",
+        "\"You disrespect the Faith with such comments.\""
+      ]
+    },
+    "RaoPitchChurchDisrespect": {
+      "en": "\"Ludd, I think, doesn't need self-appointed curates to shield the Faith from my little comments,\" he says, his eyes suddenly sharp. \"Pray on the matter. I insist.\"\n\nHe leans back, and his face falls into shadow.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RaoPitchOffer": {
+      "en": "\"I'd like to offer you work. You don't have to salute me, and I'll make sure you're paid promptly.\"\n\nHe leans forward, his hands together. \"What do you think? Could be fun. Play your cards right, and you'll be a legend.\""
+    },
+    "RaoPitchHubOptA": {
+      "opts": [
+        "\"What sort of work do you need done?\""
+      ]
+    },
+    "RaoPitchHubOptB": {
+      "opts": [
+        "\"You show little respect for your fellow officers of the Hegemony.\""
+      ]
+    },
+    "RaoPitchHubOptC": {
+      "opts": [
+        "\"What are these 'unique circumstances'? What is your goal?\""
+      ]
+    },
+    "RaoPitchHubOptD": {
+      "opts": [
+        "\"Is this about taking down the Sindrian Diktat?\""
+      ]
+    },
+    "RaoPitchHubOptE": {
+      "opts": [
+        "\"Why is it personal with Andrada?\""
+      ]
+    },
+    "RaoPitchHubOptF": {
+      "opts": [
+        "\"I accept.\""
+      ]
+    },
+    "RaoPitchHubOptG": {
+      "opts": [
+        "\"I'm not so sure about this.\""
+      ]
+    },
+    "RaoPitchOptRespect": {
+      "en": "\"The truth makes few friends.\" Rao produces a wry smile.\n\n\"I never could stand a fool, especially when that fool is an honorable member of the Strategic Assembly. So,\" he holds his hand out to indicate his surroundings, Ragnar Complex.\n\n\"It's not so bad.\""
+    },
+    "RaoPitchOptWhatNeed": {
+      "en": "\"A proper officer of the Hegemony is taught to leap toward the enemy, blazing guns. Once the noise quiets down, they'll wait, slack-jawed, for the medals to be pinned to their uniforms.\" \n\n\"Such is the way of the Domain, which we must uphold.\"\n\nHe half-raises a finger, a quirk on his lips. \"Officially,\" he concludes.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RaoPitchOptWhatNeed2": {
+      "en": "\"Baikal was kind enough to find me a place where I could get important work done. I deal with... let us call them 'unique circumstances'. And for this I find it necessary to associate with energetic freelancers.\"\n\n\"I'll ensure you're paid promptly for a roster of small merc jobs.\"\n\n\"Then, perhaps something big will come up. When it does, I want to know I can count on you.\""
+    },
+    "RaoPitchOptTakeCircumstances": {
+      "en": "\"I'm offering you the chance to be the grit that throws history off its axis.\"\n\nHe lets his sly smile fade. \"There are many bodies of power turning just now. Grinding away, warships and bombings and riots and resources.\"\n\n\"The Persean Sector needs change, or it will grind what's left of us to dust.\""
+    },
+    "RaoPitchOptTakeDiktat": {
+      "en": "A cold, quick expression passes over his face.\n\n\"Let us say that I'd be as satisfied as any Hegemony officer to cut down that pompous traitor. Setting aside even the matter of honor, I have a personal dislike of the man.\""
+    },
+    "RaoPitchOptPersonal": {
+      "en": "Rao lets out a slow breath. \"That's talk for old comrades, over drink.\"\n\nHe leans back, not quite committing to a frown.\n\n\"Patience, captain.\""
+    },
+    "RaoPitchOptCourtMartial": {
+      "en": "\"There's rules to break when you need to win, and there's betrayal. These are very different things, fundamentally so, captain. He and I have done the former, but he threw away his honor with the latter.\"\n\n\"We are not. the. same.\" Rao's words come out slow, and cold. \n"
+    },
+    "RaoPitchAccept": {
+      "en": "\"Good,\" his approval comes with his sly smile. \"Have your people set up secure comms. We'll show the Strategic Assembly how it's done.\""
+    },
+    "RaoPitchNopeGentle": {
+      "en": "\"Let us speak again on the matter if your situation changes.\"\n\nHis tone makes it clear that the issue is settled. For now."
+    },
+    "RaoPitchNopeFirm": {
+      "en": "\"Nothing more need be said.\"\n\nHis tone makes it clear that the conversation is over.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEFortunaKatoGreetingToAchilles": {
+      "en": "Fortuna appears.\n\n\"$TitlePL $PlayerName. I expect to see you soon at Yesod.\"\n\n\"Perhaps we will speak further after your conversation with Achilles,\" she says."
+    },
+    "SD7SyaribayDiscussStartOpt": {
+      "opts": [
+        "\"I'd like the discuss the encrypted files I brought to you.\""
+      ]
+    },
+    "SD7SyaribayDiscussStartSel": {
+      "en": "\"Yes... yes, of course.\" He turns aside, makes a shoo motion, then returns his focus to you.\n\n\"As I understand it, a version of these so-called ANDRADA files was released to the Council of Demarchons. I am not, strictly speaking, supposed to have access to them...\"",
+      "opts": [
+        "\"But you do?\"",
+        "\"I will send you my full copy.\" (send the files)"
+      ]
+    },
+    "SD7SyaribayDiscussStart2": {
+      "en": "\"As a gentleman,\" he speaks deliberately. \"I would not besmirch the good name of the Coucil of Demarchons by implying the files were leaked by one of their esteemed class.\"\n\n\"Having said that, my understanding is that certain of the files were redacted per the privilege of the Prime Demarchon's office.\"\n\nHe glances away.\n\n\"Reynard moved more quickly than I expected. I had thought the files could be introduced without objection to the council during a quiet moment...\"",
+      "opts": [
+        "\"I will send you my full copy.\" (send the files)",
+        "\"I'm sure the Prime Demarchon has a good reason for restricting certain information.\""
+      ]
+    },
+    "SD7SyaribayDiscussStart3": {
+      "en": "\"Of course,\" he says. \"I would never suggest you do otherwise.\"",
+      "opts": [
+        "\"Good. Let us discuss other matters, then.\"",
+        "\"I'm just kidding. I'll send you my full copy.\" (send the files)"
+      ]
+    },
+    "SD7SyaribayDiscussStartGive": {
+      "en": "\"You have my thanks, $titlePL.\"\n\nHe nods, not quite a bow.\n\n\"As a gentleman,\" he speaks deliberately. \"I would not besmirch the good name of the Coucil of Demarchons by implying the files were leaked by one of their esteemed class.\"\n\n\"Having said that, my understanding is that certain of the files were redacted per the privilege of the Prime Demarchon's office.\"\n\nHe glances away.\n\n\"Reynard moved more quickly than I expected. I had thought the files could be introduced without objection to the council during a quiet moment...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyaribayDiscussStartGiveB": {
+      "en": "\"You have my thanks, $titlePL.\"\n\nHe nods, not quite a bow."
+    },
+    "SD7SyaribayDiscussStartGive2": {
+      "en": "\"It is essential the Council know the full truth, unbiased by the interests of... certain gens.\"\n\nHe coughs politely, then re-settles his posture."
+    },
+    "SD7SyaribayDiscussSiy": {
+      "en": "\"I trust you are coordinating with Special Agent Siyavong?\""
+    },
+    "SD7SyaribayDiscussSiyOptA": {
+      "opts": [
+        "\"I am, yes.\""
+      ]
+    },
+    "SD7SyaribayDiscussSiyOptB": {
+      "opts": [
+        "\"I will, yes.\""
+      ]
+    },
+    "SD7SyaribayDiscussSiyOptD": {
+      "opts": [
+        "\"I have no intention of doing so.\""
+      ]
+    },
+    "SD7SyaribayDiscussSiySelA": {
+      "en": "He nods.\n\n\"You are most patriotic, $titlePL, I am sure. I hope your service renders the Persean League more just and... disentangled from certain embarassments.\"\n\n\"Now I ought let you return to your work. We shall have much to discuss upon its completion, no doubt.\""
+    },
+    "SD7SyaribayDiscussSiySelC": {
+      "en": "He nods.\n\n\"You are most patriotic, $titlePL, I am sure. I hope your service renders the Persean League more just and... disentangled from certain embarassments.\"\n\n\"Now I ought let you return to your work. We shall have much to discuss upon its completion, no doubt.\""
+    },
+    "SD7SyaribayDiscussSiySelD": {
+      "en": "Horus produces a strained look.\n\n\"It is disappointing to hear you say that. If I could, I would persuade you otherwise - as a matter of patriotism toward the League, of course.\"",
+      "opts": [
+        "\"I'll consider your words.\"",
+        "\"My answer stands.\""
+      ]
+    },
+    "SD7SyaribayDiscussSiySelDyes": {
+      "en": "He nods.\n\n\"You are most gracious, $titlePL. I hope your service renders the Persean League more just and... disentangled from certain embarassments.\"\n\n\"Now I ought let you return to your work.\""
+    },
+    "SD7SyaribayDiscussSiySelDno": {
+      "en": "He nods.\n\n\"I won't trouble you further upon the matter, then, $titlePL.\"\n\nA pause.\n\n\"I believe that will be all?\""
+    },
+    "SDRhorusAskFortunaBackAchilles": {
+      "en": "\"You mean to ask Gens Yaribay to join the Gens Kato voting block against the Prime Demarchon, of course,\" he says.\n\n\"Fortuna has made her position, and her offer, clear during ongoing unofficial negotiations.\"\n\nHe pauses, looking aside. Somewhere far away.\n\n\"I do find it... interesting, and notably intentional, that she asked you to be the messenger for this implied final proposal.\"\n\nHorus seems amused, if resigned.",
+      "opts": [
+        "\"Do you have an answer?\""
+      ]
+    },
+    "SDRhorusAskFortunaBackAchillesA": {
+      "en": "\"With respect for your position, $titlePL,\" he says, bowing his head ever so slightly, \"I shall be content to respond to Fortuna directly.\"\n\n\"You need not trouble yourself to repeat the inquiry in the future,\" he adds after a moment of reflection.\n\nHe didn't say it, but this sounds a lot like 'no'."
+    },
+    "SDRhorusAskFortunaBackAchillesB": {
+      "en": "\"Yes,\" he says, returning to look at you through the link.\n\n\"You may tell Fortuna Kato that I accept her terms and proposal on behalf of Gens Yaribay,\" he says, bowing is head ever so slightly.\n\n\"I am sure you'll want to bring her the news yourself.\""
+    },
+    "SDSEyaribayAskReynardSupportOpt": {
+      "opts": [
+        "\"You should back the Prime Demarchon against Fortuna Kato's scheme for Achilles.\""
+      ]
+    },
+    "SDSEyarAskReySupportSel": {
+      "en": "\"You truly believe I should?\"\n\nHe looks strained.\n\n\"I suppose my Gens has much to gain if Fortuna's plans fail. To be second is no shameful thing. And I must look first to the safety of Gens Yaribay... our future which is inexorably bound to Gens Hannan.\"\n\nHe pauses, then muses, \"There will always future opportunities.\"",
+      "opts": [
+        "\"Do it. Gens Yaribay will be rewarded for your loyalty.\"",
+        "\"On second thought, there's much to consider.\" (back)"
+      ]
+    },
+    "SDSEhorusSelectSideMehA": {
+      "en": "\"You speak with conviction and clarity,\" he says. \"I shall consider your counsel, $titlePL.\""
+    },
+    "SDSEhorusSelectSideMehB": {
+      "en": "\"You speak with conviction and clarity,\" he says. \"I shall consider your counsel, $titlePL.\""
+    },
+    "SDSEyarAskReySupportSide": {
+      "en": "\"You speak with conviction and clarity. I shall seriously consider your counsel, $titlePL.\""
+    },
+    "SDSEyarAskReySupportSideSDR": {
+      "en": "\"You speak with conviction and clarity. I believe... I do believe I shall do as you suggest, $titlePL.\"\n\nHe still looks uneasy, but a sense of confidence in having made a hard decision settles in his expression."
+    },
+    "SD7SInesisFromTTcontactOpt": {
+      "opts": [
+        "\"A... contact told me to speak with you.\""
+      ]
+    },
+    "SD7SInesisFromTTcontactSel": {
+      "en": "His eyes flicker.\n\n\"Yes, I see. I believe it was mentioned that you might have a very particular inquiry?\""
+    }
+  }
+}

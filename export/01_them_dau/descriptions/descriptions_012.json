@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "source": "data/strings/descriptions.csv",
+    "mode": "add_diacritics",
+    "part": "descriptions_012",
+    "count": 73
+  },
+  "items": {
+    "ACTION_TOOLTIP::engage::text1": {
+      "en": "Order your fleet to engage the target and any nearby enemy ships, without exposing themselves to undue danger.",
+      "vi_old": "Ra lenh ham doi giao chien voi muc tieu va cac tau dich lan can, nhung van giu an toan, khong lieu linh lao vao the chet."
+    },
+    "ACTION_TOOLTIP::engage::text2": {
+      "en": "Engage",
+      "vi_old": "Giao chien"
+    },
+    "ACTION_TOOLTIP::defend::text1": {
+      "en": "Order your fleet to defend this location or ship.\n\nA significant number of ships will be assigned regardless of whether there are any enemy ships in the vicinity.\n\nIf this location is an objective and is lost, this assignment will change to \"Assault\".",
+      "vi_old": "Ra lenh ham doi phong thu vi tri hoac con tau nay.\n\nSe dieu mot luong tau lon bat ke co dich quanh do hay khong.\n\nNeu day la muc tieu ban do va bi mat, lenh se tu chuyen ve \"Tan cong\"."
+    },
+    "ACTION_TOOLTIP::defend::text2": {
+      "en": "Defend",
+      "vi_old": "Phong thu"
+    },
+    "ACTION_TOOLTIP::civilian_rally::text1": {
+      "en": "Order all civilian craft such as freighters, tankers, and transports to gather at the designated location.",
+      "vi_old": "Ra lenh toan bo tau dan su (tau cho hang, tau cho dau, tau van tai) tap trung tai vi tri chi dinh."
+    },
+    "ACTION_TOOLTIP::civilian_rally::text2": {
+      "en": "Rally Civilian Craft",
+      "vi_old": "Tap hop tau dan su"
+    },
+    "ACTION_TOOLTIP::rally_task_force::text1": {
+      "en": "Order a custom group of ships to gather at this location.\n\nNo ships will be assigned automatically; only ships that receive direct orders to carry out this assignment will do so.",
+      "vi_old": "Ra lenh mot nhom tau tuy chon tap trung tai vi tri nay.\n\nKhong tau nao tu dong tham gia; chi nhung tau nhan lenh truc tiep moi bay toi."
+    },
+    "ACTION_TOOLTIP::rally_task_force::text2": {
+      "en": "Rally Task Force",
+      "vi_old": "Tap hop dac nhiem"
+    },
+    "ACTION_TOOLTIP::strike_base::text1": {
+      "en": "Order bombers, torpedo bombers, and support fighters to gather at this location.\n\nAll bombers on strike assignments will route through the nearest strike force waypoint before proceeding to the target. Bombers will also rendezvous here until the wing is at full strength, if carriers are on the field.",
+      "vi_old": "Ra lenh may bay nem bom, nem ngu loi va tiem kich ho tro tap hop tai day.\n\nCac phi doi nem bom lam nhiem vu tan cong se bay qua diem tap ket gan nhat truoc khi lao vao muc tieu, va cho nhau du quan so neu con tau san bay tren san."
+    },
+    "ACTION_TOOLTIP::strike_base::text2": {
+      "en": "Rally Strike Force",
+      "vi_old": "Tap ket doi khong kich"
+    },
+    "ACTION_TOOLTIP::rally_fighters::text1": {
+      "en": "Order fighters to meet at this location while waiting for lost fighters to be replaced by a carrier.",
+      "vi_old": "Ra lenh tiem kich tap trung tai vi tri nay trong luc cho tau san bay phong them may bay thay the."
+    },
+    "ACTION_TOOLTIP::rally_fighters::text2": {
+      "en": "Fighter Rendezvous",
+      "vi_old": "Diem hen tiem kich"
+    },
+    "ACTION_TOOLTIP::carrier_base::text1": {
+      "en": "Order a carrier to maintain position at the designated location.",
+      "vi_old": "Ra lenh tau san bay giu nguyen vi tri tai khu vuc chi dinh."
+    },
+    "ACTION_TOOLTIP::carrier_base::text2": {
+      "en": "Rally Carrier",
+      "vi_old": "Giu tau san bay"
+    },
+    "ACTION_TOOLTIP::patrol::text1": {
+      "en": "Order some available light craft to guard the area.",
+      "vi_old": "Ra lenh vai tau nhe dang ranh ra tuan tra canh giu khu vuc nay."
+    },
+    "ACTION_TOOLTIP::patrol::text2": {
+      "en": "Patrol",
+      "vi_old": "Tuan tra"
+    },
+    "ACTION_TOOLTIP::show_video::text1": {
+      "en": "Show a live video feed from the selected ship.",
+      "vi_old": "Hien thi hinh anh truc tiep tu con tau dang chon."
+    },
+    "ACTION_TOOLTIP::show_video::text2": {
+      "en": "Show Video Feed",
+      "vi_old": "Xem camera tau"
+    },
+    "ACTION_TOOLTIP::more_info::text1": {
+      "en": "Show detailed information about the selected entity.",
+      "vi_old": "Hien thi thong tin chi tiet ve doi tuong dang chon."
+    },
+    "ACTION_TOOLTIP::more_info::text2": {
+      "en": "More Info",
+      "vi_old": "Xem chi tiet"
+    },
+    "ACTION_TOOLTIP::remove_waypoint::text1": {
+      "en": "Remove the currently selected waypoint and related assignments.",
+      "vi_old": "Xoa diem danh dau dang chon va cac nhiem vu lien quan."
+    },
+    "ACTION_TOOLTIP::remove_waypoint::text2": {
+      "en": "Remove Waypoint",
+      "vi_old": "Xoa diem hen"
+    },
+    "ACTION_TOOLTIP::recon::text1": {
+      "en": "Order a frigate or a fighter wing to scout the waypoint.",
+      "vi_old": "Dieu mot chiec Frigate hoac mot phi doi tiem kich di trinh sat diem nay."
+    },
+    "ACTION_TOOLTIP::recon::text2": {
+      "en": "Recon",
+      "vi_old": "Trinh sat"
+    },
+    "ACTION_TOOLTIP::full_escort::text1": {
+      "en": "Order up to 4 frigates, 2 destroyers, or a cruiser and some lighter craft to escort the target, depending on what ships are available.\n\nOnly ships that are capable of keeping up with the target are assigned.",
+      "vi_old": "Dieu toi da 4 Frigate, 2 Destroyer hoac 1 Cruiser kem tau nhe di ho tong muc tieu (tuy tau san co).\n\nChi chon nhung tau du toc do bam kip muc tieu."
+    },
+    "ACTION_TOOLTIP::full_escort::text2": {
+      "en": "Heavy Escort",
+      "vi_old": "Ho tong hang nang"
+    },
+    "ACTION_TOOLTIP::light_escort::text1": {
+      "en": "Order a single frigate to escort the target.\n\nOnly ships that are capable of keeping up with the target are assigned.",
+      "vi_old": "Dieu mot chiec Frigate di ho tong muc tieu.\n\nChi chon tau du toc do bam kip muc tieu."
+    },
+    "ACTION_TOOLTIP::light_escort::text2": {
+      "en": "Light Escort",
+      "vi_old": "Ho tong nhe"
+    },
+    "ACTION_TOOLTIP::destroyer_escort::text1": {
+      "en": "Order a pair of frigates or a destroyer to escort the target.\n\nOnly ships that are capable of keeping up with the target are assigned.",
+      "vi_old": "Dieu mot cap Frigate hoac mot chiec Destroyer di ho tong muc tieu.\n\nChi chon tau du toc do bam kip muc tieu."
+    },
+    "ACTION_TOOLTIP::destroyer_escort::text2": {
+      "en": "Medium Escort",
+      "vi_old": "Ho tong trung"
+    },
+    "ACTION_TOOLTIP::repair_and_refit::text1": {
+      "en": "Order this fighter wing to go back to the nearest carrier for repairs.\n\nDestroyed fighters will be replaced and the weapons of all fighters will be reloaded.",
+      "vi_old": "Ra lenh phi doi tiem kich nay quay ve tau san bay gan nhat de sua chua.\n\nTiem kich bi ban ha se duoc bu lai va toan bo vu khi duoc nap day dan."
+    },
+    "ACTION_TOOLTIP::repair_and_refit::text2": {
+      "en": "Repair & Refit",
+      "vi_old": "Ve sua & nap dan"
+    },
+    "ACTION_TOOLTIP::search_and_destroy::text1": {
+      "en": "Order the selected ship to engage enemy targets at its discretion, instead of being assigned to specific tasks.",
+      "vi_old": "Cho phep con tau nay tu do san lung va giao chien theo phan doan rieng thay vi bi rang buoc vao nhiem vu co dinh."
+    },
+    "ACTION_TOOLTIP::search_and_destroy::text2": {
+      "en": "Search & Destroy",
+      "vi_old": "Tu do san diet"
+    },
+    "ACTION_TOOLTIP::retreat::text1": {
+      "en": "Order the selected ship to retreat from battle while defending itself.\n\nDoes not require a command point or open command frequency if the ship is out of peak time and is losing combat readiness.",
+      "vi_old": "Ra lenh tau nay rut lui khoi tran dau trong khi van tu ve.\n\nKhong ton diem chi huy neu tau da het peak time va dang tut CR."
+    },
+    "ACTION_TOOLTIP::retreat::text2": {
+      "en": "Retreat",
+      "vi_old": "Rut lui"
+    },
+    "ACTION_TOOLTIP::direct_retreat::text1": {
+      "en": "Order the selected ship to retreat from battle at best speed.\n\nDoes not require a command point or open command frequency if the ship is out of peak time and is losing combat readiness.",
+      "vi_old": "Ra lenh tau nay rut lui het toc luc khoi chien truong.\n\nKhong ton diem chi huy neu tau da het peak time va dang tut CR."
+    },
+    "ACTION_TOOLTIP::direct_retreat::text2": {
+      "en": "Direct Retreat",
+      "vi_old": "Rut lui khan cap"
+    },
+    "ACTION_TOOLTIP::transfer_command::text1": {
+      "en": "Transfer yourself and your staff to another ship.\n\nYou'll be able to take control of it once the command shuttle reaches its destination.",
+      "vi_old": "Chuyen ban va ban chi huy sang mot con tau khac.\n\nBan se cam lai tau moi ngay khi thuyen chi huy cap manh."
+    },
+    "ACTION_TOOLTIP::transfer_command::text2": {
+      "en": "Transfer Command",
+      "vi_old": "Chuyen soai ham"
+    },
+    "ACTION_TOOLTIP::strike::text1": {
+      "en": "Order fighters to attack this ship. Carriers assigned to this task will send their fighters to attack it and will attempt to stay within fighter range, but will otherwise maneuver and choose their own non-fighter targets independently.\n\nOther types of ships given this assignment will try to attack the targeted ship regardless of the tactical situation, exposing themselves to greater risk, as if given the \"Eliminate\" command.",
+      "vi_old": "Ra lenh tiem kich tap kich con tau nay. Tau san bay duoc giao se tung tiem kich vao danh va co giu trong tam bay, nhung van tu xu ly di chuyen va muc tieu khac.\n\nCac loai tau khac nhan lenh nay se co lao vao diet muc tieu bat chap tinh the, chiu rui ro cao nhu lenh \"Tieu diet\"."
+    },
+    "ACTION_TOOLTIP::strike::text2": {
+      "en": "Fighter Strike",
+      "vi_old": "Tiem kich tap kich"
+    },
+    "ACTION_TOOLTIP::harass::text1": {
+      "en": "Order a single frigate to harass this ship while staying out of its weapon range.",
+      "vi_old": "Dieu mot chiec Frigate quay roi con tau nay nhung luon dung ngoai tam ban cua no."
+    },
+    "ACTION_TOOLTIP::harass::text2": {
+      "en": "Harass",
+      "vi_old": "Quay roi"
+    },
+    "ACTION_TOOLTIP::intercept::text1": {
+      "en": "Order your fleet to launch a dedicated attack on this ship. Ships given this assignment will try to attack the targeted ship regardless of the tactical situation, exposing themselves to greater risk.",
+      "vi_old": "Ra lenh ham doi don suc tan cong dut diem con tau nay. Tau nhan lenh se bat chap tinh the chien thuat de lao vao ha guc muc tieu, chiu rui ro rat cao."
+    },
+    "ACTION_TOOLTIP::intercept::text2": {
+      "en": "Eliminate",
+      "vi_old": "Tieu diet"
+    },
+    "ACTION_TOOLTIP::target::text1": {
+      "en": "Target the selected enemy ship or fighter wing leader.",
+      "vi_old": "Khoa muc tieu vao tau dich hoac chiec dau dan phi doi dang chon."
+    },
+    "ACTION_TOOLTIP::target::text2": {
+      "en": "Set as Target",
+      "vi_old": "Chon lam muc tieu"
+    },
+    "ACTION_TOOLTIP::assign_task::text1": {
+      "en": "Override the chain of command to personally give one of your ships or fighter wings a specific assignment.",
+      "vi_old": "Ghi de chuoi chi huy de dich than giao mot nhiem vu cu the cho tau hoac phi doi nay."
+    },
+    "ACTION_TOOLTIP::assign_task::text2": {
+      "en": "Assign Task...",
+      "vi_old": "Giao nhiem vu..."
+    },
+    "ACTION_TOOLTIP::rescind::text1": {
+      "en": "Countermand the selected ship or fighter wing's direct orders and let it be assigned to tasks automatically.",
+      "vi_old": "Huy menh lenh truc tiep cua tau/phi doi nay de he thong tu dieu phoi lai."
+    },
+    "ACTION_TOOLTIP::rescind::text2": {
+      "en": "Rescind Orders",
+      "vi_old": "Huy lenh rieng"
+    },
+    "ACTION_TOOLTIP::cancel_assignment::text1": {
+      "en": "Cancel the selected assignment. Ships and fighter wings currently carrying it out will be automatically reassigned to other duties.\n\nIf the selection is a waypoint, it will also be removed.",
+      "vi_old": "Huy nhiem vu dang chon. Cac tau va phi doi lien quan se tu chuyen sang viec khac.\n\nNeu la diem danh dau, no cung se bi xoa."
+    },
+    "ACTION_TOOLTIP::cancel_assignment::text2": {
+      "en": "Cancel Assignment",
+      "vi_old": "Huy nhiem vu"
+    },
+    "ACTION_TOOLTIP::autopilot::text1": {
+      "en": "Enable autopilot. Your flagship will navigate and fight automatically and will be assigned tasks as appropriate, along with the rest of your fleet.",
+      "vi_old": "Bat tu dong lai. Soai ham cua ban se tu di chuyen, chien dau va nhan nhiem vu chung voi ham doi."
+    },
+    "ACTION_TOOLTIP::autopilot::text2": {
+      "en": "Toggle Autopilot",
+      "vi_old": "Bat/tat tu lai"
+    },
+    "ASTEROID::asteroid::text1": {
+      "en": "A pitted chunk of metal, ice, or rock hurtling through space. Mainly significant for being a navigational hazard.",
+      "vi_old": "Mot tang kim loai, bang hoac da chi chit ho va cham dang lao giua khong gian. Chu yeu la moi nguy hiem hang hai."
+    },
+    "PLANET::gas_giant::text1": {
+      "en": "Primarily composed of hydrogen and helium gases. The temperature and pressure at the core are extreme, but not enough to sustain the deuterium fusion that would turn the planet into a brown dwarf star.",
+      "vi_old": "Cau tao chu yeu tu khi hydro va heli. Nhiet do va ap suat o loi cuc cao nhung van chua du de duy tri phan ung nhiet hach deuterium bien no thanh sao lun nau."
+    },
+    "PLANET::ice_giant::text1": {
+      "en": "A giant planet composed primarily of water, ammonia and methane. Within the depths, gravity generates enough pressure to form a core of metallic hydrogen.",
+      "vi_old": "Hanh tinh khong lo chu yeu gom nuoc, amoniac va metan. Sau ben trong, trong luc nen tao ra mot loi hydro kim loai."
+    },
+    "PLANET::lava::text1": {
+      "en": "A geologically unstable planet without a permanently formed crust. Glowing fissures and active volcanoes litter the surface, the magma they spew forth combining to form flows that travel hundreds of kilometers across the charred surface.",
+      "vi_old": "Hanh tinh bat on dia chat, khong co lop vo co dinh. Cac khe nut ruc sang va nui lua phun trao trai rong, tao ra nhung dong nham thach chay dai hang tram kilomet."
+    },
+    "PLANET::frozen::text1": {
+      "en": "Water or ammonia ice is the primary surface feature of this world. Below the surface, there may be a liquid ocean or a rocky crust.",
+      "vi_old": "Bang nuoc hoac amoniac phu khap be mat. Duoi lop bang do co the an giau mot dai duong long hoac lop vo da."
+    },
+    "PLANET::barren::text1": {
+      "en": "Radiation from the nearby star ravages the surface of this world due to the lack of an atmospheric ozone layer. No significant geological activity. No indigenous life forms.",
+      "vi_old": "Thieu tang ozon bao ve, be mat hanh tinh nay bi buc xa tu ngoi sao gan do thieu dot lien mien. Khong co hoat dong dia chat hay su song ban dia."
+    },
+    "PLANET::barren_deep_space::text1": {
+      "en": "A barren rock hurtling through space. No atmosphere and no significant geological activity.",
+      "vi_old": "Mot tang da tro troi lao giua vu tru. Khong khi quyen, khong hoat dong dia chat dang ke."
+    },
+    "PLANET::toxic::text1": {
+      "en": "Carbon and sulphur dioxide gases dominate the atmosphere of this world, making it toxic to all known life. In addition, the gases create a runaway greenhouse effect that increases surface temperature and atmospheric pressures to extremely high levels.",
+      "vi_old": "Khi CO2 va SO2 thong tri bau khi quyen, doc hai voi moi sinh vat duoc biet den. Hieu ung nha kinh mat kiem soat day nhiet do va ap suat len muc khung khiep."
+    },
+    "PLANET::jungle::text1": {
+      "en": "A lush and verdant biosphere sits on the surface of this water-rich world. Warm air and water currents permeate the planet's biosphere, leading to perfect conditions for flora and fauna at all latitudes.",
+      "vi_old": "Sinh quyen xanh tot phu khap hanh tinh giau nuoc nay. Dong khi va dong hai luu am ap tao dieu kien ly tuong cho thuc dong vat o moi vi do."
+    },
+    "PLANET::terran::text1": {
+      "en": "A geologically stable world with a nitrogen-oxygen atmosphere, a magnetic field and ample amounts of liquid water. The axis of rotation creates mild seasons. This type of planet is named for the reputed ancestral home of all human beings in the galaxy.",
+      "vi_old": "Hanh tinh on dinh dia chat voi khi quyen nito-oxy, tu truong va nuoc long doi dao. Truc nghieng tao cac mua diu mat. Ten loai duoc dat theo que huong co xua cua nhan loai."
+    },
+    "PLANET::terran-eccentric::text1": {
+      "en": "A near-terran compatible ecosystem has taken tentative hold on this world despite highly abnormal planetary conditions. That this planet maintains a breathable atmosphere (or near enough) is a testament to the tenacity and adaptability of biological life.",
+      "vi_old": "He sinh thai gan giong Trai Dat da bam tru du dieu kien hanh tinh rat bat thuong. Viec no duy tri duoc bau khi quyen gan nhu tho duoc la minh chung cho suc song manh liet cua tu nhien."
+    },
+    "PLANET::desert::text1": {
+      "en": "This planet is dry as bone and swirling with dust, stellar radiation mercilessly beats the surface. The life-sustaining water of this world has dissipated over the aeons due to a weak magnetic field.",
+      "vi_old": "Kho khoc va mu mit bui, hung tron buc xa sao du doi. Luong nuoc xua kia da bay hoi sach qua hang ty nam vi tu truong qua yeu."
+    },
+    "PLANET::barren-desert::text1": {
+      "en": "A deathly dry world, the surface exhibits the warm hue of oxidized iron compounds. A thin atmosphere prevails on worlds of this class, the predominant carbon dioxide stirred occasionally into planet-wide dust storms. Icecaps of atmospheric CO2 may form and sublime with the turn of the seasons.",
+      "vi_old": "The gioi kho han chet choc voi sac do am cua sat bi oxy hoa. Bau khi quyen mong chu yeu la CO2 doi khi cuon len thanh bao bui toan cau, dong bang o hai cuc vao mua dong."
+    },
+    "PLANET::arid::text1": {
+      "en": "An inhospitable, dry world that has a much smaller percentage of water in its atmosphere than the terran standard. Nonetheless, an atmosphere and magnetic field protect the surface from stellar radiation permitting a small biosphere to slowly eke out an existence here.",
+      "vi_old": "The gioi kho han khac nghiet voi ham luong nuoc trong khi quyen thap hon nhieu so voi chuan Trai Dat. Du vay, khi quyen va tu truong van che chan du de mot sinh quyen nho be bam tru."
+    },
+    "PLANET::tundra::text1": {
+      "en": "A terran-extreme variant world with a nitrogen-oxygen atmosphere maintained by a relatively subdued biosphere that exists largely within the oceans that undergo periodic freeze-thaw cycles. The surface is very cold indeed, but it is human-viable if precautions are observed. Carbon dioxide may freeze out of the atmosphere at the poles during the local winter.",
+      "vi_old": "Bien the cuc lanh cua hanh tinh Trai Dat voi khi quyen nito-oxy duy tri boi sinh quyen trong dai duong dong-tan theo mua. Be mat lanh buot nhung con nguoi van song duoc neu de phong ky."
+    },
+    "PLANET::cryovolcanic::text1": {
+      "en": "A frozen wasteland covered with volcanoes that erupt ammonia or more rarely, water instead of magma.",
+      "vi_old": "Vung hoang mac dong bang phu day nui lua phun amoniac hoac hiem hon la nuoc thay vi nham thach."
+    },
+    "PLANET::rocky_metallic::text1": {
+      "en": "A rocky-metallic husk-world, its shattered landscape is a record of a violent history. Kilometers-deep chasms rive the surface and craters pit lava-fields beneath inert volcanoes that dwarf any of those on Old Earth. Planets like this are valued for mining operations. There is no significant ecology and only trace atmosphere.",
+      "vi_old": "Vo boc da - kim loai nhan nho in dau lich su du doi: hem vuc sau hang kilomet va ho thien thach ben canh nhung nui lua tat khong lo. Rat co gia tri khai khoang, hau nhu khong co khi quyen hay sinh thai."
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_020",
+    "count": 67
+  },
+  "items": {
+    "SD7SyesodAskVIPselSC": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something.\n\n\"It would be inappropriate to discuss internal Fleet affairs, captain. Unless you have a complaint to make?\"",
+      "opts": [
+        "\"No complaint. I'm looking to contact Lieutenant Kalian.\""
+      ]
+    },
+    "SD7SyesodAskVIPselSCbar": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something.\n\n\"It would be inappropriate to discuss internal Fleet affairs, captain. Unless you have a complaint to make?\"",
+      "opts": [
+        "\"No complaint. I'm looking to contact Lieutenant Kalian.\"",
+        "\"Yes, uh. There was an altercation in a spacer bar...\""
+      ]
+    },
+    "SD7SyesodAskVIPselSCheg": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something.\n\n\"It would be inappropriate to discuss internal Fleet affairs. Especially with a commissioned auxiliary of the Hegemony.\"\n\n$HeOrShe reaches for the comms cut-off.\n\n\"Good day, captain.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyesodSCselA": {
+      "en": "\"He is unavailable,\" $heOrShe says. \"On assignment.\"",
+      "opts": [
+        "\"I see. Thank you for your time.\"",
+        "\"I was under the impression that he was unassigned at present.\""
+      ]
+    },
+    "SD7SyesodSCselBb": {
+      "en": "$HeOrShe looks at you from overtop a datapad.\n\n\"Yes, I see now. And you were involved. Threw the first punch, as the surveillance proved. Struck a cadet of the Persean League Navy. Then you were told to leave.\"\n\nThe $post takes a deep breath.\n\n\"We're being very lenient with you, captain.\" $HeOrShe reaches for the comms cut-off.\n\n\"Good day and good-bye.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyesodSCselB": {
+      "en": "\"And you were not involved, captain,\" $heOrShe says icily. \"I repeat, it would be inappropriate to discuss internal Fleet affairs.\"\n\n$HeOrShe reaches for the comms cut-off.\n\n\"Good day, captain.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyesodSCselC": {
+      "en": "$HeOrShe nods with only mild displeasure."
+    },
+    "SD7SyesodSCselD": {
+      "en": "\"Your 'impression' has no connection to Fleet,\" $heOrShe says icily. \"And I repeat, it is inappropriate for me to discuss internal Fleet affairs with an outsider.\"\n\n$HeOrShe reaches for the comms cut-off.\n\n\"Good day, captain.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyesodAskVIPselSCcom": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something. Then looks back up at you, wearily.\n\n\"I don't make it a habit of discussing internal Fleet affairs, $titlePL. Even with those who bear our commission. I have orders to be highly discrete in matters involving Lieutenant Kalian after the... incident.\""
+    },
+    "SD7SyesodSCinc0a": {
+      "opts": [
+        "\"The incident - the bar fight with a spacer?\""
+      ]
+    },
+    "SD7SyesodSCinc0b": {
+      "opts": [
+        "\"The incident?\""
+      ]
+    },
+    "SD7SyesodSCinc1a": {
+      "en": "$HeOrShe pauses for a moment, then speaks.\n\n\"That's the story, yes. But it wasn't a bar fight - it was a targeted attack. An assassination attempt.\""
+    },
+    "SD7SyesodSCinc1b": {
+      "en": "$HeOrShe pauses for a moment, then speaks.\n\n\"Cover story was he got in a bar fight. But it wasn't - it was a targeted attack. An assassination attempt.\""
+    },
+    "SD7SyesodSCinc1opts": {
+      "en": "\"Strange, though. Wasn't Pathers that did it, or ANTIs or anything like that. And why a lieutenant? Kalian was impressive in the academy, but he's nobody. No history, no gens.\"",
+      "opts": [
+        "\"Huh. Weird. I'd like to speak with him - do you have his comms ID?\"",
+        "\"It's probably because he's a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SyesodSCinc2a": {
+      "en": "$HeOrShe sighs.\n\n\"Sorry, $playerLastName. Direct orders.\"\n\n\"We should wrap. Weird business going around, like some Fleet Intelligence op. I don't like it, but no one asked me or told me anything.\"\n\n\"That'll be you too, if you know what's good for you. Give me a stand-up fight, stick to your guns - those you can count on.\"\n\n$HeOrShe clears $hisOrHer throat and reaches for the comms cut-off. \"Good day, then.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyesodSCinc2b": {
+      "en": "$Post $PersonLastName stares at you for a long, long moment. Processing.\n\n\"$TitlePL,\" $heOrShe says finally. \"Your comms signal must have had a glitch, it seems like your last statement got garbled.\"\n\n\"I believe we must now conclude our discussion. I have... a meeting. To attend.\"\n\n$HeOrShe clears $hisOrHer throat and reaches for the comms cut-off.\n\n\"Good day, then.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyesodAskVIPselAdmin": {
+      "en": "$Post $personLastName gets an annoyed look.\n\n\"Yes? A lieutenant you say? I'm an administrator of the civilian polity, captain. Ask someone from Fleet about your lieutenant, like our local station commander.\"\n\n$HeOrShe sighs.\n\n\"Did you have anything relevant to my duties to discuss?\""
+    },
+    "SD7SyesodAskAdminAgainOptA": {
+      "opts": [
+        "\"I'm asking about Lieutenant Kallian as a Demarchon of the Persean League.\""
+      ]
+    },
+    "SD7SyesodAskAdminAgainOptB": {
+      "opts": [
+        "\"I bear a commission of the Persean League. I ask again, do you know of a Lieutenant Kallian?\""
+      ]
+    },
+    "SD7SyesodAskAdminDemCom": {
+      "en": "\"I see. However, $playerSirOrMadam, I remain a civilian administrator.\"\n\n$HeOrShe picks up a datapad. \"Out of respect for your dedication to the defense of the League, I'll do what I can. Which isn't much. I assume this is somehow pursuant to factional defense interests?\"\n\n$HeOrShe looks up at you, but doesn't wait for a reply, then executes a series of taps on datapad.\n\n\"I've sent a request with your comms ID to my Fleet liaison. Maybe they'll help, maybe not. You'll know if you get a comms request.\"\n\n$HeOrShe leans back. \"That help?\"",
+      "opts": [
+        "\"Yes, thank you.\"",
+        "\"It's the least you could do.\""
+      ]
+    },
+    "SD7SyesodAskAdminDemComA": {
+      "en": "\"You're welcome,\" $heOrShe says. \"Is there anything else I can help with?\""
+    },
+    "SD7SyesodAskAdminDemComB": {
+      "en": "An annoyed look.\n\n\"You're so very welcome, captain. Now I have an important meeting.\"\n\n$HeOrShe hits the comms cut-off."
+    },
+    "SD7SyesodAskAdminDem": {
+      "en": "$personName sits up straight. \"My apologies, Demarchon. I didn't recognize you in this context - my comms suite should have...\"\n\n$HeOrShe gives an annoyed glance to the side, perhaps directed at the comms technician.\n\n\"Nonetheless, I'm not familiar with... Kalian, you said? An officer in Fleet? Hm.\" $HeOrShe taps at $hisOrHer datapad.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyesodAskAdminDem2": {
+      "en": "\"Yes, it looks like we did have a transfer recently. Lieutenant... Kalian. Yes.\"\n\n$HisOrHer eyes scan the datapad. \"Wow.\"",
+      "opts": [
+        "\"'Wow'?\""
+      ]
+    },
+    "SD7SyesodAskAdminDem3": {
+      "en": "\"They usually send us... well, between you and me, demarchon, Yesod isn't exactly Fleet's top priority.\"\n\n\"We get the dregs. Drunks, fools, and the most disgraced of the gens-babies to lead them. Your Kalian? His record says he was flagged for an early command. Someone thought he'd have a serious career. Then it looks like that got squashed by...\" $HeOrShe taps for a moment the interface. \"Some major gens or other. Shame.\"\n\n\"Not that Kalian is totally clean... Looks like he got into a fight in a spacer bar not long after transfer. Public record suppressed. Someone up high felt bad for him, I'd guess.\"",
+      "opts": [
+        "\"An officer should know to control himself regardless of the circumstances.\"",
+        "\"He lost a prime opportunity to corruption. It's natural to take out that anger.\"",
+        "\"Do you have a comms ID? I'd like to speak with him.\""
+      ]
+    },
+    "SD7SyesodAskAdminDem4a": {
+      "en": "\"I suppose.\" A look of concern crosses $hisOrHer face. \"But he should have the sense to direct it where it belongs.\""
+    },
+    "SD7SyesodAskAdminDem4b": {
+      "en": "\"I suppose. The young...\" $HeOrShe looks up. \"They have much to learn. I hope Fleet knows what it's doing here.\""
+    },
+    "SD7SyesodAskAdminDem4c": {
+      "en": "\"I do, in fact.\" $HeOrShe taps the datapad. \"You should have it now.\"\n\n\"Good luck with... with whatever you're up to, demarchon. Maybe give Lieutenant Kallian a bit of advice on how to deal with the gens?\"\n\n$name smirks, then shakes $hisOrHer head.\n\n\"Anything else today?\""
+    },
+    "SD7SyesodAskVIPselSO": {
+      "en": "\"Kalian, Kalian...\" $HeOrShe looks up, rubbing $hisOrHer ear.\n\nAfter a moment, $hisOrHer eyes light up. \"Lieutenant Kalian, of course.\"\n\n\"Recent transfer. Fine young man. Such potential! Couldn't tell you why he got assigned to Yesod, but they don't tell the quartermaster anything, ha-ha.\""
+    },
+    "SD7SyesodAskSOhubPotential": {
+      "opts": [
+        "\"What do you mean by potential?\""
+      ]
+    },
+    "SD7SyesodAskSOhubClassified": {
+      "opts": [
+        "\"You couldn't tell me why he transferred? Is it classified?\""
+      ]
+    },
+    "SD7SyesodAskSOhubContact": {
+      "opts": [
+        "\"Can you give me Kalian's comms ID?\""
+      ]
+    },
+    "SD7SyesodAskSOhubContOptA": {
+      "opts": [
+        "\"Perhaps someone in your position could put a 'donation' to good use...\""
+      ]
+    },
+    "SD7SyesodAskSOhubContOptB": {
+      "opts": [
+        "\"I am commissioned by the Persean League, $rank.\""
+      ]
+    },
+    "SD7SyesodAskSOhubContOptC": {
+      "opts": [
+        "\"I am a Demarchon of the Persean League, $rank.\""
+      ]
+    },
+    "SD7SyesodAskSOhubOutOptNice": {
+      "opts": [
+        "\"Thank you for your help.\""
+      ]
+    },
+    "SD7SyesodAskSOhubOutOpt": {
+      "opts": [
+        "\"I'll continue my search elsewhere.\""
+      ]
+    },
+    "SD7SyesodAskSOhubOutOptNiceSel": {
+      "en": "\"M'pleasure,\" $personLastName says and gives a casual salute before signing off the link."
+    },
+    "SD7SyesodAskSOhubOutOptSel": {
+      "en": "$PersonLastName shrugs and hits the comms cut-off."
+    },
+    "SD7SyesodAskSOcontA": {
+      "en": "$HeOrShe smiles and shakes $hisOrHer head.\n\n\"No, I'll not be taking a bribe. Quartermaster's privilege is one thing, but there's some matters you don't stick fingers in if you want to keep all ten or so.\"\n\n\"And Lieutenant Kalian? I want the best for him, I suppose. He was polite. No gens-baby, that one.\"",
+      "opts": [
+        "\"I understand. I apologize if I overstepped propriety.\"",
+        "\"I do too. I'm looking for him because his life may be in danger.\""
+      ]
+    },
+    "SD7SyesodAskSOcontA2a": {
+      "en": "\"I've already forgotten,\" $heOrShe says with a wink."
+    },
+    "SD7SyesodAskSOcontA2b": {
+      "en": "Now $heOrShe looks concerned.\n\n\"Don't know what that might be about, captain, and I don't want to know. Sounds like it's above my pay grade. I think you should talk to the station commander.\""
+    },
+    "SD7SyesodAskSOhubClassSel": {
+      "en": "\"Oh, I don't know,\" $heOrShe says.\n\n\"Like I said, I'm the quartermaster. It's always 'we need this list of materiel and we need it yesterday'. Now if they'd bothered to plan ahead and comms me for a chat to let me know what's been planned, maybe drop off an extra crate of this or that, it'd make everyone's life easier.\"\n\n$PersonLastName shakes $hisOrHer head."
+    },
+    "SD7SyesodAskSOhubPotentSel": {
+      "en": "\"You get a feel for it in my position,\" $heOrShe says, lifting $hisOrHer chin. \"Some new officers, they expect you to come to them and beg for a requisition list. As if I need to make more work for myself!\"\n\n\"Kalian, he showed before his first duty shift. Polite, to-the-point, organized. Practically did my job for me - with a fine salute, on top.\"\n\n$HeOrShe leans back, smiling, \"And he did all of that looking bruised and battered like he'd fell down from orbit! Made an impression, I tell you. And, ha-ha, he must have made an impression on some spacer scu- some, er, unruly individuals at the bar.\""
+    },
+    "SD7SyesodAskSOhubContactSel": {
+      "en": "\"I don't know about that, $playerSirOrMadam.\" $HeOrShe drums a few fingers on $hisOrHer console with a renewed look of concern for regulations.\n\n\"If it's not a request from Fleet, I can't just give out the comms IDs of an officer unless it's been approved.\"\n\n$HeOrShe shrugs. \"Sorry.\""
+    },
+    "SD7SyesodAskSOhubContBSel": {
+      "en": "$HeOrShe looks down, pokes at an interface, and frowns.\n\n\"So you are.\"\n\nMore tapping at the interface. The frown deepens.\n\n\"Looks like his comms ID really has been classified by FleetInt. So no luck, captain. Maybe Kalian got into a fight with the wrong spacer, eh?\"\n\n\"I'm sorry, but I'm not going to step on FleetInt's toes for you, $playerSirOrMadam. Best of luck finding Lieutenant Kalian.\""
+    },
+    "SD7SaskYesodBar1": {
+      "en": "\"Achilles Kalian? Of course we know him! He's the one who wiped the floor with some spacer trash last week, ha-ha!\"\n\nA couple other young officers start chanting \"Kalian! Kalian!\"\n\nAfter this fails to inspire the rest of the bar to take up the chant, they conclude with a cheer nonetheless and down their drinks.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SaskYesodBar2": {
+      "en": "The officers' pointman slams a drinking vessel down and wipes his mouth on his sleeve.",
+      "opts": [
+        "\"I feel like you good folks could use another round - on me.\"",
+        "\"Alright, let's settle down.\"",
+        "\"Uh, I have a pressing appointment elsewhere.\" (leave)"
+      ]
+    },
+    "SD7SaskYesodBar2PLcom": {
+      "en": "\"Hey,\" one of the junior officers is looking between you and their datapad, albeit somewhat unsteadily. \"You're a... you have a commish... mission.\"\n\nAfter a moment of confusion, the message gets across - you bear a League commission and therefore are one of the \"good ones\" - the exact words used.\n\nThis results in a cheer to your integrity and honorable bearing followed by enthusiastic back-slapping and drink-spilling.",
+      "opts": [
+        "\"I feel like you good folks could use a round on me.\"",
+        "\"Alright, let's settle down.\"",
+        "\"I have a pressing appointment elsewhere.\" (leave)"
+      ]
+    },
+    "SD7SaskYesodBar2PLmem": {
+      "en": "\"Hey,\" one of the junior officers is looking between you and their datapad, albeit somewhat unsteadily. \"You're a, uh... a democh... demarchon!\"\n\nEveryone stands up a bit straighter, adopting a somewhat more respectable, though still wobbly, composure.\n\n\"$PlayerSirOrMadam,\" their apparent leader declares. \"It would be an honor to share a drink with you.\"\n\nA chorus of \"ayes\" follow this proclamation.",
+      "opts": [
+        "Well, it's not like you have much choice"
+      ]
+    },
+    "SD7SaskYesodBarPLmem2": {
+      "en": "You share a round with the junior officers. Learning that they are drinking with a demarchon of the League has put them into a somewhat stunned state.\n\nThey do their best to maintain their composure - sitting up straight, albeit unsteadily in a few cases, and sipping their drinks rather than downing them all at once.\n\nA few polite questions are managed - where is your planet, what are its notable qualities - before you can firmly turn the conversation to your own purposes.",
+      "opts": [
+        "\"I hear Lieutenant Kalian is unassigned. I'd like to speak with him...\""
+      ]
+    },
+    "SD7SaskYesodBarOtherCom": {
+      "en": "\"Hey,\" one of the junior officers is looking at their datapad, albeit somewhat unsteadily. \"You're not with us.\"\n\nLow muttering; the officers seem to withdraw their drinks as if you might snatch them away, or seed them with some spacer-poison."
+    },
+    "SD7SaskYesodBarOtherComNope": {
+      "en": "\"Hey,\" one of the junior officers is looking at their datapad, albeit somewhat unsteadily. \"You're not with us.\"\n\nLow muttering; the officers seem to withdraw their drinks as if you might snatch them away, or seed them with some spacer-poison."
+    },
+    "SD7SaskYesodBarOtherComHeg": {
+      "en": "You hear the words \"heggie\" and \"Mairaath\" along with the broadside of dark looks."
+    },
+    "SD7SaskYesodBarOtherComSD": {
+      "en": "You hear the words \"sindie\" and \"Cruor\" alongside some skeptical looks."
+    },
+    "SD7SaskYesodBarOtherComLuddic": {
+      "en": "You hear the words \"luddie\" and \"mazzie\" alongside with some skeptical looks."
+    },
+    "SD7SaskYesodBarOtherComTT": {
+      "en": "You hear the words \"tachy\" along with some skeptical looks."
+    },
+    "SD7SaskYesodBarOtherComOther": {
+      "en": "Having run an ID, it appears they've discovered that while you bear a commission, it is not with the Persean League, which appears to put your character into question."
+    },
+    "SD7SaskYesodBarOtherComOtherB": {
+      "en": "Having run an ID, it appears they've discovered that you don't bear a faction commission at all - you're just some random spacer out for their own self."
+    },
+    "SD7SaskYesodBarOtherCom3": {
+      "opts": [
+        "\"I feel like you good folks could use a round on me.\"",
+        "\"Alright, let's settle down.\"",
+        "\"I have a pressing appointment elsewhere.\" (leave)"
+      ]
+    },
+    "SD7SaskYesodBarRoundA": {
+      "en": "You couldn't have delivered a more fitting line to a more receptive audience.\n\nThe cheers and stomping earn a worried look from the barkeeper, but they know where the credits come from and who it's profitable to keep happy."
+    },
+    "SD7SaskYesodBarRound2": {
+      "en": "More than one of the officers is forced to retreat from the field to 'vent flux', as they put it, before the ruckus quiets enough that you can find an opportunity to turn the conversation toward your inquiry.",
+      "opts": [
+        "\"I hear Kalian was unassigned. Shame. But I might have an opportunity...\""
+      ]
+    },
+    "SD7SaskYesodBarRoundB": {
+      "en": "Their 'leader' seems unsure, and looks back at the gang to gauge their mood. By their state of inebriation, their mood seems to be a matter of pure chance.\n\nA shaking head, a displeased noise. It spreads into frowns and glares and more muttering.\n\n\"I don't think so, cap,\" the 'leader' says dismissively. \"We don't rec with your kind. Kalian knew what to do with your type.\"\n\nThe implied threat earns some hoots and encouragement.",
+      "opts": [
+        "\"I have a pressing appointment elsewhere.\" (leave)",
+        "Wipe the smirk off his face... with your fist."
+      ]
+    },
+    "SD7SaskYesodBarRoundC": {
+      "en": "Their 'leader' seems unsure, and looks back at the gang to gauge their mood. By their state of inebriation, their mood seems to be a matter of pure chance.\n\nA shrug, a sheepish grin. This spreads into approving sounds, then cheers. The 'leader' nods at you.\n\n\"A drinks a drink, isn't it? Come on, then.\"\n\nYou're pulled to their table and hailed as someone landing halfway between a worthy competitor and a fellow-warrior.",
+      "opts": [
+        "\"Bartender, a round for my new friends!\""
+      ]
+    },
+    "SD7SaskYesodBarNeutral2": {
+      "en": "One round turns into two, and a good impression is solidified."
+    },
+    "SD7SaskYesodBarRoundD": {
+      "en": "\"I don't think so, cap,\" their 'leader' says dismissively.\n\nSome derisive hoots are emitted from the pack of officers. \"We don't rec with your kind. Achilles knew what to do with you.\"\n\nThe implied threat earns some jeers and encouragement.",
+      "opts": [
+        "\"I have a pressing appointment elsewhere.\" (leave)",
+        "Wipe the smirk off his face - with your fist"
+      ]
+    },
+    "SD7SaskYesodBarSettleA": {
+      "en": "The junior officers sheepishly give in to your authority, shushing their drunker comrades and arranging themselves respectfully at the table. It isn't a passable parade formation, but it's a good sight more civilized than the state you found them in.\n\nThe bartender gives you a grateful look as they find this opportunity to finally clear some of the empties."
+    }
+  }
+}

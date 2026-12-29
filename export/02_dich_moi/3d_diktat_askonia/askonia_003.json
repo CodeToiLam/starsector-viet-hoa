@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_003",
+    "count": 96
+  },
+  "items": {
+    "SD7SgargDecrypt2b": {
+      "en": "\"Me?\" An eyeroll. \"Don't be ridiculous.\""
+    },
+    "SD7SgargDecrypt2c": {
+      "en": "Gargoyle shrugs. \"We were done talking.\""
+    },
+    "SD7SgargDecrypt2d": {
+      "en": "\"Anyway, this is a hot one! Spicy with rads, yum yum. Names, locations, records... Seven Andradas now? Well, eight. Well. Maybe six or so. Actually, you'll want to confirm that...\"\n\nBlocks of text appear as if in thin air. Images. Reports.",
+      "opts": [
+        "\"Would you please transfer the decrypted files to me?\""
+      ]
+    },
+    "SD7SgargDecrypt3": {
+      "en": "\"Oh, right.\" The hacker looks up. \n\n\"I think I'm going to have to make a new friend at the Academy,\" Gargoyle says with an impudent grin.\n\n\"You'd best read it all for yourself, cappy,\" they say, attention drifting back to the virtual display swarm.",
+      "opts": [
+        "Close the comms then open the files"
+      ]
+    },
+    "SD7SgargAskFinish": {
+      "en": "You transfer the files to a secure workspace accessible via your TriPad."
+    },
+    "SD7SarroyoOpt": {
+      "opts": [
+        "\"I need your help decrypting a set of secret intel files.\""
+      ]
+    },
+    "SD7SarroyoAsk1": {
+      "en": "\"Intel files,\" he repeats your words with more than a dash of skepticism.\n\n\"Whose?\"",
+      "opts": [
+        "\"I think they belong to Dolos Macario. You've heard of him?\"",
+        "\"They concern the Sindrian Diktat. Philip Andrada, actually, in particular.\"",
+        "\"It's probably best if I don't tell you.\""
+      ]
+    },
+    "SD7SarroyoAsk2a": {
+      "en": "\"Yes.\" He rubs his temples. \"I've heard of him.\""
+    },
+    "SD7SarroyoAsk2b": {
+      "en": "\"Yes.\" He rubs his temples. \"They would, wouldn't they.\""
+    },
+    "SD7SarroyoAsk2c": {
+      "en": "\"Yes.\" He rubs his temples. \"It probably is.\""
+    },
+    "SD7SarroyoAsk3": {
+      "en": "\"You know what I'm going to say, right?\"",
+      "opts": [
+        "\"'No'?\"",
+        "\"'Talk to Gargoyle'.\"",
+        "\"'I'd love to help.'?\"",
+        "\"'I'm going to explain to you how we're going to short volatiles futures.'\""
+      ]
+    },
+    "SD7SarroyoAsk3a": {
+      "en": "\"Correct,\" he says. \"Then I say that this is probably the sort of stupid scheme Gargoyle would love.\"\n\nArroyo cuts the comms.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SarroyoAsk3b": {
+      "en": "\"Well done,\" he says. \n\nArroyo cuts the comms.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SarroyoAsk3c": {
+      "en": "\"No,\" he says. \"The answer was 'no'. Then I say that this is probably the sort of stupid scheme Gargoyle would love.\"\n\nArroyo cuts the comms.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SarroyoAsk3d": {
+      "en": "This catches him off-guard.\n\n\"Maybe you're not as hopeless as I thought,\" he says. \"I still don't want to be involved. Take this to Gargoyle, it sounds like the sort of stupid scheme they'd love.\"\n\n\"Now get out of here,\" he turns away. \"I need to comms my volatiles guy.\"\n\nArroyo cuts the feed.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7ScontactHegOption": {
+      "opts": [
+        "\"I have unique intel concerning the Sindrian Mutiny.\" (send files)"
+      ]
+    },
+    "SD7ScontactDaudOption": {
+      "opts": [
+        "\"I have unique intel concerning the Sindrian Mutiny.\""
+      ]
+    },
+    "SD7ShegVIPoption": {
+      "opts": [
+        "\"I have unique intel concerning the Sindrian Mutiny.\" (send files)"
+      ]
+    },
+    "SD7SPLVIPoption": {
+      "opts": [
+        "\"I have possibly critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ]
+    },
+    "SD7SPLContactOption": {
+      "opts": [
+        "\"I have what may be critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ]
+    },
+    "SD7SintelReynardOption": {
+      "opts": [
+        "\"I have critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ]
+    },
+    "SD7SintelHorusOptions": {
+      "opts": [
+        "\"I have possibly critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ]
+    },
+    "SD7SintelHorusOptionsNoCom": {
+      "opts": [
+        "\"Siyavong won't decrypt the files unless I have a Persean League commission...\""
+      ]
+    },
+    "SD7ShorusDeniedNoCom": {
+      "en": "\"Hmm,\" Horus rubs his chin. \"A wise and necessary precaution, no doubt.\"\n\n\"I suppose you'll have to earn a commission with the League, granted by a senior official with that power,\" he continues. \"I can help you find reputable work but it is up to you to prove yourself sufficient to that honor.\""
+    },
+    "SD7SPLdecryptionSel": {
+      "en": "\"Critical intel, you say? Hmm.\"\n\n$PersonName closes $hisOrHer eyes, thinking for a moment.\n\n\"This sounds like something Fleet Intel should know about. I think I may know who will know what to do with this...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SPLdecryptionSel2a": {
+      "en": "$HeOrShe taps at a TriPad. \"I'm going to give you the comms ID for Special Agent Finlay Siyavong. He has an office on Kazeron. He'll know what to do.\""
+    },
+    "SD7SPLdecryptionSel2b": {
+      "en": "$HeOrShe taps at a TriPad. \"I'm going to give you the comms ID...\"",
+      "opts": [
+        "\"Is it for Special Agent Finlay Siyavong?\""
+      ]
+    },
+    "SD7SPLdecryptionSel2c": {
+      "en": "\"I- yes. Yes it is,\" $heOrShe says, looking surprised. \"I guess you're better connected than I thought.\""
+    },
+    "SD7SPLdecryptionSel3": {
+      "en": "\"Well, good luck. Hope your find turns out to be something useful.\""
+    },
+    "SD7SdecryptionPLreynardSel": {
+      "en": "Reynard considers your words as a felid might consider a shiproach. A smug grin appears.\n\n\"If this intel is encrypted how do you know it is as 'critical' as you so claim?\"",
+      "opts": [
+        "\"Because this was meant for Dolos Macario.\" (explain)"
+      ]
+    },
+    "SD7SdecryptionPLreynard2": {
+      "en": "You explain the situation. Macario's bizarre requests, the sudden interruption and the recovery from the skull of a courier killed in space by a merc on the edge of Askonia.\n\nReynard pretends to stifle a yawn.\n\n\"Fine, fine, perhaps it is something,\" he says. \"Take it to Fleet Intelligence. Special Agent Finlay Siyavong.\"\n\nA tap at his TriPad and a comms ID appears in your interface. Reynard sets his face, not giving a look of approval - or, for once, condescension.\n\n\"Off you go. I'll receive a report if it's anything.\""
+    },
+    "SD7SdecryptionPLhorusSel": {
+      "en": "\"The Sindrian Diktat,\" Horus says, repeating your words. He thinks for a moment.\n\n\"The League has maintained a distasteful partnership with the Diktat against the Hegemony for many cycles. I do wonder, however...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SdecryptionPLhorus2": {
+      "en": "He looks back to the feed.\n\n\"If this is 'critical intel', as you say, I can only hope for an opportunity to shake up the status quo established by Reynard Hannan. Considering the character of the Sindrian Diktat, any presumed intelligence data should prove... troublesome. Therefore it is important that it be presented objectively, and to do so we need it to get into the professional bureaucracy before it becomes 'handled' by a major gens.\"\n\n\"That includes Gens Yaribay,\" he says with a self-effacing look. \"Your trust is appreciated, as a matter of course.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SdecryptionPLhorus3": {
+      "en": "\"Take the files to Fleet Intelligence,\" he says, a tone of aristocratic command entering his voice. \"Special Agent Finlay Siyavong.\"\n\nHe taps at a TriPad and a comms ID appears in your interface.\n\n\"Gens Yaribay shall be watching the situation, captain.\"\n\nHe allows the hint of a smile, though there's worry in his eyes."
+    },
+    "SD7SttVIPoption": {
+      "opts": [
+        "\"I need to access some very sensitive, heavily encrypted files.\""
+      ]
+    },
+    "SD7SttContactOption": {
+      "opts": [
+        "\"I need to access some very sensitive, heavily encrypted files.\""
+      ]
+    },
+    "SD7StriDecryptAskSel": {
+      "en": "\"Decryption?\" $HeOrShe smiles.\n\n\"That won't be a problem. No one beats Tri-Tachyon at data technology, and I'm sure we can come to a discreet arrangement... if you've got the credits.\"\n\n$HeOrShe puts $hisOrHer hands together, eager to do business. \"If you upload a sample of the files, I can give you a better idea of what level of... investment you're going to need.",
+      "opts": [
+        "Upload a sample of the ANDRADA files",
+        "\"Maybe later.\" (back)"
+      ]
+    },
+    "SD7StriDecryptAsk2": {
+      "en": "You watch $personLastName's eyes as $heOrShe skims the file header.\n\n\"This won't be cheap,\" $heOrShe says. \"If this is what it looks like.\"",
+      "opts": [
+        "\"What would you say this looks like?\"",
+        "\"Let's discuss credits.\""
+      ]
+    },
+    "SD7StriDecryptAsk2appears": {
+      "en": "\"It might be sensitive information of interest to... a commercial partner of the Tri-Tachyon Corporation,\" $heOrShe says with a slightly more strained smile.",
+      "opts": [
+        "\"The Sindrian Diktat is a partner of Tri-Tachyon?\"",
+        "\"Then we'll be careful. Let's discuss credits.\""
+      ]
+    },
+    "SD7StriDecryptAsk2appears2": {
+      "en": "\"Ah,\" $heOrShe spreads his hands, thinks better of it, and puts $hisOrHer hands together again. \"Every major faction in the Persean Sector is a commercial partner of the Tri-Tachyon Corporation! Even the Luddic Church. Isn't that something?\"\n\n\"It is true that there are occasional conflicts - 'kinetic negotiations', if you will - which put profitable ventures on hold. But in the end everyone recognizes that the market is the ultimate driver of prosperity, whatever political rhetoric they claim to embrace.\"\n\n\"After the dust settles, Tri-Tachyon is always open for business.\" $HeOrShe produces a business-friendly smile.",
+      "opts": [
+        "\"How inspiring. Let's discuss credits.\""
+      ]
+    },
+    "SD7StriDecryptAsk2proceed": {
+      "en": "\"As we discussed, for a 20,000 credit finders-fee I can forward you to someone who will take care of everything.\"",
+      "highlights": [
+        "20,000"
+      ]
+    },
+    "SD7StriDecryptAsk2proceedB": {
+      "en": "\"As we discussed,\" $heOrShe sighs, \"I'll accept a 16,000 credit finders-fee then forward you to someone who will take care of everything.\"",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptAsk2proceedC": {
+      "en": "\"As we discussed,\" $heOrShe sighs, \"I'll accept a 12,000 credit finders-fee then forward you to someone who will take care of everything.\"",
+      "highlights": [
+        "12,000"
+      ]
+    },
+    "SD7StriDecryptFeeHubPay10k": {
+      "opts": [
+        "\"20,000 credits. I accept.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubPay8k": {
+      "opts": [
+        "\"16,000 credits. I accept.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubPay6k": {
+      "opts": [
+        "\"12,000 credits. I accept.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubA": {
+      "opts": [
+        "\"Absurd! How about 10,000 credits?\""
+      ]
+    },
+    "SD7StriDecryptFeeHubB": {
+      "opts": [
+        "\"I could just take this to Gargoyle. You know, the hacker?\""
+      ]
+    },
+    "SD7StriDecryptFeeHubC": {
+      "opts": [
+        "\"I could probably just sell these files to another faction and make quite a profit.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubOut": {
+      "opts": [
+        "\"I'll find someone else.\" (decline)"
+      ]
+    },
+    "SD7StriDecrypt5kPropose": {
+      "en": "\"16,000 credits,\" $heOrShe shoots back.",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptGargoyle8k": {
+      "en": "$HeOrShe licks $hisOrHer lips, consternated.\n\n\"16,000 credits,\" $heOrShe says.",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptGargoyle6k": {
+      "en": "$HeOrShe licks $hisOrHer lips, consternated.\n\n\"12,000 credits,\" $heOrShe says. \"Take it or leave it.\"",
+      "highlights": [
+        "12,000"
+      ]
+    },
+    "SD7StriDecryptGargoyleNo": {
+      "en": "$HeOrShe licks $hisOrHer lips, consternated.\n\n\"Then see what you can get out of that anarchist,\" $heOrShe says. \"You'll probably end up with a virus in your flagship for the trouble.\""
+    },
+    "SD7StriDecryptSell": {
+      "en": "\"You think you're the first spacer,\" $heOrShe says, \"with a datacore full of noise claiming to have essential intel for sale?\""
+    },
+    "SD7StriDecryptSell8k": {
+      "en": "\"But because I admire your spirit, I'll do 16,000 credits,\" $heOrShe says.",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptSell6k": {
+      "en": "\"Only because I admire your assertive negotiation, I'll do it for 12,000 credits,\" $heOrShe says. \"Are you in or out?\"",
+      "highlights": [
+        "12,000"
+      ]
+    },
+    "SD7StriDecryptSellNo": {
+      "en": "$HeOrShe crosses $hisOrHer arms. \"Go on, try it. It'll be a waste of time, and time is credits.\""
+    },
+    "SD7StriDecryptDecline": {
+      "en": "\"You'll be back,\" $heOrShe says, projecting confidence."
+    },
+    "SD7StriDecryptAccept1": {
+      "en": "$PersonName glances at a TriPad. \"Payment received. Thank you, captain.\""
+    },
+    "SD7StriDecryptAccept2a": {
+      "en": "$HeOrShe gives you a 20,000 credit smile."
+    },
+    "SD7StriDecryptAccept2b": {
+      "en": "$HeOrShe gives you a 16,000 credit smile."
+    },
+    "SD7StriDecryptAccept2c": {
+      "en": "$HeOrShe gives you a 12,000 credit smile."
+    },
+    "SD7StriDecryptAccept3": {
+      "en": "\"Faro Inesis is your man. I'll forward you his contact information...\""
+    },
+    "SD7StriDecryptAccept4a": {
+      "opts": [
+        "\"Thank you. I think.\"",
+        "\"I've already met Faro Inesis! What'd I pay you for?\""
+      ]
+    },
+    "SD7StriDecryptAccept4b": {
+      "opts": [
+        "\"Thank you. I think.\""
+      ]
+    },
+    "SD7StriDecryptAccept5a": {
+      "en": "\"Thank me after you see some profits from this venture of yours,\" $heOrShe says.\n\n\"Now I ought to open a comms to my investment agent to talk about volatiles futures...\""
+    },
+    "SD7StriDecryptAccept5b": {
+      "en": "\"I'd call it a successful consultation to enhance efficiency in underutilized partner connections.\"\n\nThis line is delivered in complete earnestness.\n\n\"Thank me after you see some profits from this venture of yours,\" $heOrShe says with a wink. \"Now I've got some volatiles futures to look into...\""
+    },
+    "SD7SfoundIntelReportHegDaudCom": {
+      "en": "For a moment, you see the eyes of the junior cadet glaze over, mask-like, setting shields against another lunatic who is convinced they have key intel that will 'help' the High Hegemon.\n\nThen you see the question cross their face - you do, after all, hold a commission with the Hegemony. That must count for something.\n\n\"$PlayerSirOrMadam. I am not authorized to receive, um, potentially confidential intelligence. May I forward your comms-link?\"",
+      "opts": [
+        "\"Yes, do it.\"",
+        "\"No. I must speak with the High Hegemon!\""
+      ]
+    },
+    "SD7SfoundIntelReportHegDaud": {
+      "en": "For a moment, you see the eyes of the junior cadet glaze over, mask-like, setting shields against another lunatic who is convinced they have key intel that will 'help' the High Hegemon.\n\nThey don't quite sigh as they put on a resigned air - what they're doing will be technically correct even if a superior officer is sure to be annoyed. Duty is duty.\n\n\"$PlayerSirOrMadam. I am not authorized to receive, um, potentially confidential intelligence. May I forward your comms-link?\"",
+      "opts": [
+        "\"Yes, do it.\"",
+        "\"No. I must speak with the High Hegemon!\""
+      ]
+    },
+    "SD7SfoundIntelReportHegDaud2": {
+      "en": "\"Affirmative, $playerSirOrMadam. One moment.\"\n\nThe comms-link image twitches into the crest of the Hegemony.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfoundIntelReportHegDaud3": {
+      "en": "After a few minutes, the comms flutter and stabilize."
+    },
+    "SD7SfoundIntelReportHegDaud4": {
+      "en": "\"Captain $playerLastName,\" $Rank $personLastName begins, with more than a touch of impatience.\n\n\"I'm told you have an important intelligence report to pass up the chain of command.\"",
+      "opts": [
+        "\"Yes. I have unique intel concerning the Sindrian Mutiny.\" (send files)"
+      ]
+    },
+    "SD7SfoundIntelReportHeg": {
+      "en": "You watch $PersonRank $personLastName's face as $heOrShe skims the file headers of the report.\n\nSeven names, seven Andradas. Seven blocks of heavily encrypted data. Skepticism is followed by concern.\n\n$HeOrShe looks at you gravely. \"Where did you get this?\"",
+      "opts": [
+        "\"It was intended for Dolos Macario.\"",
+        "\"I recovered it from a debris field in Askonia.\"",
+        "\"I prefer not to reveal that information at this time.\""
+      ]
+    },
+    "SD7SfoundIntelReportHegContact": {
+      "en": "You watch $personLastName's face as $heOrShe skims the file headers of the report.\n\nSeven names, seven Andradas. Seven blocks of heavily encrypted data. Skepticism is followed by concern.\n\n$HeOrShe looks at you gravely. \"Where did you get this?\"",
+      "opts": [
+        "\"It was intended for Dolos Macario.\"",
+        "\"I recovered it from a debris field in Askonia.\"",
+        "\"I prefer not to reveal that information at this time.\""
+      ]
+    },
+    "SD7SfoundIntelReportHegA": {
+      "en": "This earns you an unusual expression - for a senior Hegemony officer, at least.\n\n\"I'm not sure I want to know how you got it.\" $HeOrShe holds up a finger, a warning. \"And perhaps best if you didn't. There's a standing order which I believe applies to this case.\""
+    },
+    "SD7SfoundIntelReportHegB": {
+      "en": "$HeOrShe raises an eyebrow.\n\n\"I see. There's a standing order which I believe applies to this situation.\""
+    },
+    "SD7SfoundIntelReportHegC": {
+      "en": "$HeOrShe raises an eyebrow.\n\n\"I see. Well, there's a standing order which I believe applies to this case... if this is what it appears to be.\"\n\nAnother skeptical look. \"Could be another fake from the Spider. Well, this can be the old renegade's problem.\""
+    },
+    "SD7ShegFoundIntelReport2": {
+      "en": "\"Take this directly to Admiral Orcus Rao. His command is the Ragnar Complex, orbiting Ragnar in the Valhalla System.\"",
+      "opts": [
+        "\"Orcus Rao. Got it.\""
+      ]
+    },
+    "SD7ShegFoundIntelReport3": {
+      "en": "\"Item two, per that order,\" $heOrShe taps at an interface, and a view of $hisOrHer comms interface appears in the comms.\n\n\"I ask you to witness. I shall now delete the files I received from you.\"\n\n$PersonLastName appears to delete the files, then runs a scrub of $hisOrHer comm system's temporary memory buffer.\n\nWith this done, $heOrShe nods to you. \"Captain.\"",
+      "opts": [
+        "\"Deletion witnessed.\""
+      ]
+    },
+    "SD7ShegFoundIntelReport4": {
+      "en": "\"Thank you,\" $heOrShe says. \"We shall speak no more of this. Go to Rao.\""
+    },
+    "SD7SintelOrcusRaoOption": {
+      "opts": [
+        "\"I have an intel report concerning the Sindrian Mutiny.\""
+      ]
+    },
+    "SD7SintelRao": {
+      "en": "\"Interesting. Perhaps even useful,\" he says, \"unless Dolos was just getting bored and wants to stir up trouble.\"\n\nHe taps at his comms interface and a transfer link appears.\n\n\"$TitleHeg,\" he prompts."
+    },
+    "SD7SintelRaoHubOptA": {
+      "opts": [
+        "\"Will you use AI cores to decrypt the files?\""
+      ]
+    },
+    "SD7SintelRaoHubOptB": {
+      "opts": [
+        "Upload the ANDRADA files"
+      ]
+    },
+    "SD7SintelRaoHubOptMerc": {
+      "opts": [
+        "\"The merc you sent to intercept Macario's courier? That courier.\""
+      ]
+    },
+    "SD7SintelRaoHubOptC": {
+      "opts": [
+        "\"They were intended for Dolos Macario.\""
+      ]
+    },
+    "SD7SintelRaoHubOptD": {
+      "opts": [
+        "\"I recovered them from a debris field in Askonia.\""
+      ]
+    },
+    "SD7SintelRaoHubOptE": {
+      "opts": [
+        "\"I prefer not to reveal that information at this time.\""
+      ]
+    },
+    "SD7SintelRaoHubOptF": {
+      "opts": [
+        "\"You hired the merc that made that debris field.\""
+      ]
+    },
+    "SD7SintelRaoHubOptOut": {
+      "opts": [
+        "\"So can you decrypt the files?\""
+      ]
+    },
+    "SD7SintelRaoHiredMerc": {
+      "en": "\"Allegedly,\" he says.",
+      "opts": [
+        "\"So you knew a courier was transporting the files. Allegedly.\""
+      ]
+    },
+    "SD7SintelRaoHiredMerc2": {
+      "en": "He says nothing.\n\nAfter a moment, he speaks. \"Possibly transporting something unusual and important to Macario, anyway. Good thing he told you what to look for, isn't it.\"",
+      "opts": [
+        "\"Where did this courier come from?\""
+      ]
+    },
+    "SD7SintelRaoHiredMerc3": {
+      "en": "He looks at you, judging for a few seconds.\n\n\"Tri-Tachyon. An element within Tri-Tachyon, anyway. Usually it's technology and expert technicians. This one looked different.\"\n\nHe puts his hands together, a show of patience to hide anything but."
+    },
+    "SD7SintelRaoAI": {
+      "en": "\"You know better than to ask a question like that, $titleHeg.\""
+    },
+    "SD7SintelRao3merc": {
+      "en": "\"Huh,\" he says, then stares off for a moment, thinking.\n\n\"Huh.\" He looks back at you. \"Nice work.\""
+    }
+  }
+}

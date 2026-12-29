@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_021",
+    "count": 100
+  },
+  "items": {
+    "SD7SaskYesodBarSettleB": {
+      "en": "Boos and jeers erupt. You're obviously no fun at all.\n\nThe officers do settle into a relatively sullen din after a minute, but they seem unlikely to engage in a conversation."
+    },
+    "SD7SaskYesodBarSettleC": {
+      "en": "Boos and jeers erupt. It's become clear that you're no fun at all, and the mood is taking a turn for the ugly.",
+      "opts": [
+        "Step away and find a quiet corner of the bar to reassess your options",
+        "\"I have a pressing appointment. Elsewhere.\" (leave)"
+      ]
+    },
+    "SD7SaskYesodBarSettleD": {
+      "en": "Boos and jeers erupt. You're no fun at all.\n\nOne larger, drunker junior officer steps to your face, flashes a grin to his comrades, then delivers his line.\n\n\"Achilles knew what to do with your kind.\"",
+      "opts": [
+        "\"I have a pressing appointment elsewhere.\" (leave)",
+        "Wipe the smirk off his face - with your fist"
+      ]
+    },
+    "SD7SyesodBarFight1": {
+      "en": "* * *\n\nYou got a good first hit in.\n\nBut there were a lot of them, and they're Fleet officers in a Persean League polity. This doesn't make them tougher than the usual crowd, but they enjoy certain exceptional legal protections.\n\nYour bodyguards could only do so much to pull you from the chaos - your honor, perhaps, intact. Bodily you are battered and bruised, uniform torn, and your local reputation besmirched.\n\nThe MuniSec officer who 'interviews' you makes it clear that someone higher up gave an order to sweep this incident away. They just want you gone, and quietly."
+    },
+    "SD7SyesodBarCheckLeaveEarly": {
+      "en": "You make a quick exit before things get out of control."
+    },
+    "SD7SyesodBarCheckLeaveEarlyHos": {
+      "en": "It doesn't take a tactician to read the room. You make a quick exit before things get ugly."
+    },
+    "SD7SyesodBarHearKalianPloy": {
+      "en": "You're treated to an enthusiastic retelling of the injustice faced by Kalian - a brilliant officer, the academy's finest - who received a choice assignment then had it withdrawn at the last moment. And then, again, about his confrontation with a barbaric spacer who dared malign the good name of the League (generally) and (in particular) Fleet.\n\nSour talk about Gens-babies taking the choice missions is much quieter. You steer the conversation back toward what could be done for Kalian - perhaps a private request for increased fleet patrols to quell piracy, even mercenary work...\n\nThe drunk League officers are more than happy to help their comrade make a useful contact.",
+      "opts": [
+        "Say your polite good-byes and leave"
+      ]
+    },
+    "SD7SyesodBarHearKalianPloyEnd": {
+      "en": "You deftly extract yourself before the officers can ply you with ill-advised quantities of drink."
+    },
+    "SD7SyesodSiyavongStart": {
+      "en": "Comms signals for your attention.\n\n\"$PlayerSirOrMadam, there's an incoming comms. Persean League Fleet Intelligence, it says.\"",
+      "opts": [
+        "\"Put it through.\""
+      ]
+    },
+    "SD7Ssiyavong2a": {
+      "en": "\"Captain $playerName. I am Lieutenant Finlay Siyavong of the Persean League Fleet Intelligence Service.\"\n\n\"It is so very interesting to finally meet you,\" he says with a chuckle. \"You have a peculiar way of placing yourself at the center of fascinating events.\""
+    },
+    "SD7Ssiyavong2b": {
+      "en": "Once again it is Finlay Siyavong of the Persean League Fleet Intelligence Service. \n\n\"Captain $playername,\" he says, \"You never cease to surprise me in your ability to find yourself in the middle of some critical, fascinating... series of events.\""
+    },
+    "SD7Ssiyavong2c": {
+      "en": "\"$TitlePL $playername,\" he begins, \"Let me welcome to Yesod.\"\n\n\"I've only just arrived, I'm afraid, and catching up with the local... situation. Else I would have contacted you sooner.\"\n\nHe folds his hands together.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Ssiyavong3": {
+      "en": "\"We're going to need you to be somewhat more discreet about Achilles moving forward. He is, after all, a Fleet officer and technically a citizen of the Persean League.\""
+    },
+    "SD7SsiyavongQuipsA": {
+      "en": "\"I trust Baird is not too upset?\" His little smile grows."
+    },
+    "SD7SsiyavongQuipsB": {
+      "en": "\"And before I forget, you dextrously handled that little problem between Menes Yaribay and the Church. Well done.\""
+    },
+    "SD7SsiyavongQuipsC": {
+      "en": "\"Before we proceed - I'm sorry to hear about your experience in the local bar. Very unfortunate. If it is any consolation, the officers involved have been sternly reprimanded.\""
+    },
+    "SD7SsiyavongHubOptsKnew": {
+      "opts": [
+        "\"Did you know about Achilles before I brought you the intel?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsKnewB": {
+      "opts": [
+        "\"I need to speak with Achilles, agent.\""
+      ]
+    },
+    "SD7SsiyavongHubOptsHelp": {
+      "opts": [
+        "\"You could have sent a message ahead. Secured cooperation with my investigation.\""
+      ]
+    },
+    "SD7SsiyavongHubOptsFactors": {
+      "opts": [
+        "\"What 'factors'? Factions In the Persean League?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsA": {
+      "opts": [
+        "\"Nice to see you too. Where's Achilles?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsAfirstAlt": {
+      "opts": [
+        "\"Nice to meet you. What's this about?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsAfirst": {
+      "opts": [
+        "\"Nice to meet you. Where's Achilles?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsB": {
+      "opts": [
+        "\"You know all about Achilles already, don't you.\""
+      ]
+    },
+    "SD7SsiyavongHubOptsWhy": {
+      "opts": [
+        "\"Why would you help me when it feels like a FleetInt cover-up around here.\""
+      ]
+    },
+    "SD7SsiyavongHubOptsWhyB": {
+      "opts": [
+        "\"It feels like a FleetInt cover-up around here. What happened to free association?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsC": {
+      "opts": [
+        "\"I've just been trying to talk to him all along!\""
+      ]
+    },
+    "SD7SsiyavongHubOptsD": {
+      "opts": [
+        "\"Where I stand is he must be stopped. You understand why, don't you?\""
+      ]
+    },
+    "SD7SsiyavongHubOptsCheckSDc": {
+      "opts": [
+        "\"I bear a commission of the Sindrian Diktat. It is my duty to protect Achilles.\""
+      ]
+    },
+    "SD7SsiyavongHubOptsCheckSDb": {
+      "opts": [
+        "\"I am pledged to defend the immortal blood of Andrada!\""
+      ]
+    },
+    "SD7SsiyavongKnow": {
+      "en": "\"I will not be providing you with an answer to that question, captain,\" he says. \"Besides, it has become irrelevant.\""
+    },
+    "SD7SsiyavongKnowB": {
+      "en": "\"And I shall not stand in your way, $titlePL,\" he says."
+    },
+    "SD7SsiyavongKnow2": {
+      "en": "\"Perhaps,\" he says. \"Perhaps that would have been indiscreet considering...\" He waves a hand.\n\n\"Factors.\""
+    },
+    "SD7SsiyavongKnow3": {
+      "en": "\"Factors,\" he repeats, voice hardening.\n\n\"I will worry about it. You should proceed with your investigation. Allow me to forward the comms-link...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsiyavongWhy": {
+      "en": "\"Because it's cleaner this way,\" he says, moving his hand in a delicate wipe, the sort one would use to clear an interface of cluttered data-snippets. \"I am smoothing out an awkward situation for the benefit of all parties.\"\n\nHe seems satisfied with this for a moment. Then says, voice growing an edge, \"I will not elaborate.\""
+    },
+    "SD7SsiyavongWhyB": {
+      "en": "\"It's cleaner this way,\" he says, moving his hand in a delicate wipe, the sort one would use to clear an interface of cluttered data-snippets. \"I am smoothing out an awkward situation for the benefit of all parties. Directing possibilities.\"\n\nHe seems satisfied with this for a moment. Then says, voice growing an edge, \"I shall not elaborate.\""
+    },
+    "SD7SsiyavongWhereAlt": {
+      "en": "\"I think you know,\" he says, the smile going brittle. \"You've asked everyone else already. Why not me?\""
+    },
+    "SD7SsiyavongWhere": {
+      "en": "\"He's nearby.\" His smile becomes something more brittle. \"And safe.\""
+    },
+    "SD7SsiyavongKnowAbout": {
+      "en": "His smile becomes something more brittle. \"He is nearby, captain. And safe.\""
+    },
+    "SD7SsiyavongSpeak": {
+      "en": "\"What I'm less certain of is why you are here. Making so much noise. Asking so many people 'where is Achilles', 'I want to talk to Achilles'.\"\n\nFor a fleeting moment you consider that his impression of your voice is not entirely charitable. \n\n\"But that's only partly my concern,\" he adds philosophically. \"I think you should speak with him yourself. Work out... where you stand.\""
+    },
+    "SD7SsiyavongSpeakHeg": {
+      "en": "\"What I'm less certain of is why you are here. Making so much noise. Asking so many people 'where is Achilles', 'I want to talk to Achilles'.\"\n\nFor a fleeting moment you consider that his impression of your voice is not entirely charitable. \n\n\"It's unbecoming of one bearing a Hegemony commission... in a Persean League polity, in this political climate. But that's only partly my concern,\" he adds philosophically. \"I think you should speak with him yourself. Work out... where you stand.\""
+    },
+    "SD7SsiyavongSD": {
+      "en": "Siyavong gives you a strange look."
+    },
+    "SD7SsiyavongBlood": {
+      "en": "Siyavong gives you a very strange look as he seems to think something over for a moment."
+    },
+    "SD7SsiyavongTalk": {
+      "en": "\"So you say,\" he says, then glances at a TriPad.\n\n\"Allow me to forward the comms-link...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsiyavongTalkB": {
+      "en": "\"Have patience,\" he says. \"There are many... factors involved.\" He glances at a TriPad.\n\n\"Allow me to forward the comms-link...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsiyavongStopped": {
+      "en": "\"It's too late for that,\" Siyavong says. \"Events larger than he, or you, are already in motion.\"\n\n\"I'm trying to help you, captain,\" he says, leaning closer. Then he glances down at a TriPad.\n\n\"Allow me to forward your comms-link to his.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SsiyavongForward": {
+      "en": "Siyavong's face flickers into static, and for a moment you see only the static of a dead channel.",
+      "opts": [
+        "Wait"
+      ]
+    },
+    "SD7SfortunaBar1": {
+      "en": "You begin to scan the clientele, searching for the distinct face of Achilles Andrada. Failing that, Fleet uniforms with their backs turned - one looks over his shoulder and meets your eyes for a moment."
+    },
+    "SD7SfortunaBar2a": {
+      "en": "It's a suspicious look. Not Achilles."
+    },
+    "SD7SfortunaBar2b": {
+      "en": "A frown and a glare is all you get. It's not Achilles."
+    },
+    "SD7SfortunaBar2c": {
+      "en": "You get a smile, a raised glass, and an open look - another round, captain? You acknowledge the gesture, but keep searching for Achilles."
+    },
+    "SD7SfortunaBar2d": {
+      "opts": [
+        "Keep looking",
+        "Ping your bodyguards and keep looking"
+      ]
+    },
+    "SD7SfortunaBar3b": {
+      "en": "You have bodyguards both overt and incognito - dressed as spacers on shore-leave, a technician just off-shift. Their heads scan the room's firing lines, and an EW specialist taps at their datapad as if checking for messages.\n\nYou can imagine the subtle sensors tagging the various low-powered hand weapons carried by the clientele. They would appear in the optics, cybernetic or simple hardware, of your guards. A dense cluster of pistols would show in the pack of League Fleet junior officers in one corner.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaBar3": {
+      "en": "A hush falls, and heads turn.\n\nYou follow them toward the figure who has appeared at the bar's entrance: a silhouette of glittering shadow. A squad of attendants calmly file around her like invading infantry.\n\nHer costume is ostentatious, like a monarch of old Earth.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaBar4": {
+      "en": "\"I'll have the room.\" Her voice is raised with a resonant confidence quite comfortable delivering outrageous demands.\n\nThose who understand the implications of her presence take quick last sips and leave. Those who don't are quietly, even forcefully, escorted out by aides - guards? Their uniforms are gilt with touches of Gens Kato fancy, but you can tell by their movement that there are panels of flex-armor and subtle weapons beneath.\n\nThe Matriarch of Gens Kato turns her gaze upon you as the bar empties. Two chairs are pulled up, a table given a wipe-down.\n\nShe sits, regal.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sfortuna1": {
+      "en": "\"Captain $PlayerName,\" she says.\n\n\"I should have met with you sooner.\"",
+      "opts": [
+        "\"Where's Achilles?\"",
+        "\"A pleasure to meet you, ma'am. Where's Achilles?\"",
+        "\"Yes, you should have. This bait-and-switch is beneath both of us.\""
+      ]
+    },
+    "SD7Sfortuna2a": {
+      "en": "\"Safe,\" she says."
+    },
+    "SD7Sfortuna2b": {
+      "en": "\"Safe,\" she says, with a nod acknowledging your polite words in a strained situation."
+    },
+    "SD7Sfortuna2c": {
+      "en": "Her look cools slightly."
+    },
+    "SD7Sfortuna3": {
+      "en": "She traces a hand on the table. \"An attempt on Achilles' life was made on this very spot. It was blind luck that the first shot missed.\"\n\nHer eyes rise."
+    },
+    "SD7Sfortuna4default": {
+      "en": "\"Then you appear.\"\n\n\"An independent spacer. A warlord, some say.\""
+    },
+    "SD7Sfortuna4heg": {
+      "en": "\"Then you appear. Bearing a commission of the Hegemony.\"\n\n\"Meddling.\""
+    },
+    "SD7Sfortuna4church": {
+      "en": "\"Then you appear. A servant of the cult of Ludd?\" She looks skeptical."
+    },
+    "SD7Sfortuna4tt": {
+      "en": "\"Then you appear. A commissioned contractor for the Tri-Tachyon corporation.\""
+    },
+    "SD7Sfortuna4league": {
+      "en": "\"Then you appear. Bearing a commission of the League. Loyal, ostensibly, to our noble project.\""
+    },
+    "SD7Sfortuna4leagueB": {
+      "en": "\"Then you appear. A member of the League in full, but moreover, a creature of Reynard Hannan.\""
+    },
+    "SD7Sfortuna4leagueC": {
+      "en": "\"Then you appear. A full member of the League due, in part, to the largesse of Reynard Hannan.\""
+    },
+    "SD7Sfortuna4leagueHorus": {
+      "en": "\"Then you appear. A special 'friend' of Horus Yaribay, are you? I haven't quite pinned down what you're receiving in return for your support.\""
+    },
+    "SD7Sfortuna4sd": {
+      "en": "\"Then you appear. Are you another automaton sworn to Philip Andrada's little experiment in ideology?\""
+    },
+    "SD7SfortunaHubReynardAOpt": {
+      "opts": [
+        "\"I am no 'creature' of Reynard!\""
+      ]
+    },
+    "SD7SfortunaHubYaribayOpt": {
+      "opts": [
+        "\"Does Horus Yaribay know about what you're doing here?\""
+      ]
+    },
+    "SD7SfortunaAboutHannanOpt": {
+      "opts": [
+        "\"So is this a play against Gens Hannan?\""
+      ]
+    },
+    "SD7SfortunaHubReynardBOpt": {
+      "opts": [
+        "\"I told Reynard I would vote him out at the first opportunity. Will you help me?\""
+      ]
+    },
+    "SD7SfortunaHubReynardCOpt": {
+      "opts": [
+        "\"Reynard Hannan blackmailed me. I'm not his 'creature'.\""
+      ]
+    },
+    "SD7SfortunaTTHubOpt": {
+      "opts": [
+        "\"Tri-Tachyon's commission allows me to take initiative. As you have with Achilles.\""
+      ]
+    },
+    "SD7SfortunaAndradaKidnapOpt": {
+      "opts": [
+        "\"Andrada's genius is transcendent. As is his blood!\""
+      ]
+    },
+    "SD7SfortunaAndradaSelfOpt": {
+      "opts": [
+        "\"I am no 'automaton'. My commission is held with my own self-interest in mind.\""
+      ]
+    },
+    "SD7SfortunaAndradaOrderOpt": {
+      "opts": [
+        "\"I am no automaton. I seek only to bring order to the growing chaos.\""
+      ]
+    },
+    "SD7SfortunaHubHegOpt": {
+      "opts": [
+        "\"If I'm meddling, then what is this? You've taken Achilles for your tool.\""
+      ]
+    },
+    "SD7SfortunaHubSiyavongOpt": {
+      "opts": [
+        "\"Are you working with Finlay Siyavong, from Fleet Intelligence?\""
+      ]
+    },
+    "SD7SfortunaHubLeagueOpt": {
+      "opts": [
+        "\"I serve the Persean League. Who is served by making Achilles your tool?\""
+      ]
+    },
+    "SD7SfortunaWhatSchemeOpt": {
+      "opts": [
+        "\"What is your scheme with Achilles?\""
+      ]
+    },
+    "SD7SfortunaAndradaWhoOpt": {
+      "opts": [
+        "\"Why Achilles? Why not another?\""
+      ]
+    },
+    "SD7SfortunaAndradaHowOpt": {
+      "opts": [
+        "\"So how will you ensure Achilles becomes Supreme Executor?\""
+      ]
+    },
+    "SD7SfortunaAndradaEndOpt": {
+      "opts": [
+        "\"Andrada must be destroyed. His hateful polity, his clones. All of it.\""
+      ]
+    },
+    "SD7SfortunaAndradaDisagreeOpt": {
+      "opts": [
+        "\"It appears that we disagree about what is to be done.\""
+      ]
+    },
+    "SD7SfortunaImoinuHubOpt": {
+      "opts": [
+        "\"I spoke to Imoinu. Your granddaughter, I believe?\""
+      ]
+    },
+    "SD7SfortunaDardanHubOpt": {
+      "opts": [
+        "\"I met Dardan. Your grandson, if I am not mistaken?\""
+      ]
+    },
+    "SD7SfortunaAskYaribay": {
+      "en": "She shrugs. Then she looks up at you.\n\n\"You mean to align yourself with Horus Yaribay,\" she says, looking you over. \n\n\"$TitlePL. You know he is too hesitant, too cautious. You and I know why the Hegemony can't simply be invited to 'clean up' their errors and crimes in Askonia. The situation has evolved - this is an opportunity to unseat Reynard Hannan from what he believes is his personal throne in the office of Prime Demarchon by shifting the center of power of the Persean League and, indeed, the Sector.\"\n\n\"Horus will understand that it was necessary to do it my way, in the end.\""
+    },
+    "SD7SfortunaAskYaribayOptsA": {
+      "opts": [
+        "\"How will supporting some renewed Diktat lead to the peace Horus desires?\""
+      ]
+    },
+    "SD7SfortunaAskYaribayOptsB": {
+      "opts": [
+        "\"Won't this set off the Hegemony? Don't you risk a greater conflict?\""
+      ]
+    },
+    "SD7SfortunaAskYaribayOptsC": {
+      "opts": [
+        "\"If you support Achilles, it means there will be civil war in Askonia.\""
+      ]
+    },
+    "SD7SfortunaAskYaribayOptsD": {
+      "opts": [
+        "\"Let us set aside Horus for the moment...\""
+      ]
+    },
+    "SD7SfortunaAskYaribayOptsAsel": {
+      "en": "\"Would you propose allowing Dolos Macario to dictate the constitution of a renewed Sindrian Diktat?\"\n\nShe pauses, then answers herself, \"There's little that'd be worse.\""
+    },
+    "SD7SfortunaAskYaribayOptsBsel": {
+      "en": "\"Every act entails risk,\" she says steadily. \"The question is if you seize the opportunity to direct events or cede it to another.\" \n\n\"Anyway, the High Hegemon is no fool.\" Fortuna speaks confidently, \"He will do everything to minimize the spread of conflict. To minimize further fallout which embarasses the project of the Hegemony.\""
+    },
+    "SD7SfortunaAskYaribayOptsCsel": {
+      "en": "\"Yes!\" Her hand makes a small fist.\n\n\"And if I don't, who stands to stop a new consolidation of power within the Sindrian Diktat? For cycles now the polity has been as paralyzed as the drooling corpse of Philip Andrada.\"\n\n\"Imagine Dolos Macario behind Caden, or some clone he's managed to indoctrinate, with the full, unified power of the Sindrian Diktat! It would be disaster.\""
+    },
+    "SD7SfortunaAskYaribayOptsDsel": {
+      "en": "\"Let's,\" she agrees."
+    },
+    "SD7SfortunaReynardA": {
+      "en": "\"As you wish,\" she says, conceding absolutely nothing.\n\n\"I shall speak as if he shall hear every word, of course.\""
+    },
+    "SD7SfortunaReynardB": {
+      "en": "\"Temper your enthusiasm, captain,\" she says calmly. \"I have a plan for Reynard.\""
+    },
+    "SD7SfortunaReynardC": {
+      "en": "\"I know of what happened,\" she says. \"And you are his until you're freed.\"\n\nShe holds up a hand, delicately. \"We may yet speak of that. Patience.\""
+    }
+  }
+}

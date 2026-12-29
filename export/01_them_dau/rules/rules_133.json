@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_133",
+    "count": 22
+  },
+  "items": {
+    "academyFleetConvEnki": {
+      "en": "\"Ah,\" $hisOrHer eyes dart around, but find no way to avoid an uncomfortable subject.\n\n\"It was during the Second AI War, you see. 12, 13 cycles ago? A Galatia Academy research flotilla stumbled onto a secret Hegemony project in the Tia-Taxet system. Between war paranoia, phase-raiders, and the general hyperwave comms breakdown... \", $heOrShe closes $hisOrHer eyes, \"The Hegemony attacked. No Academy ships survived. Incredible loss. Survivors, some. I spoke with one on Syrinx, in fact. They ended up in a prison-hab for the rest of the war.\"\n\n\"It doesn't get talked about much, at least in the Hegemony. But even the Academy didn't push as hard as they could have for reparations... \" $HeOrShe trails off, then looks up. \"Anyway, that's in the past.\" ",
+      "vi_old": "\"A,\" anh mat $hisOrHer dao quanh, nhung khong tim ra duong tron tranh mot chu de kho xu.\n\n\"Chuyen xay ra hoi Chien tranh AI lan thu hai, ngai biet day. 12, 13 chu ky truoc nhi? Mot phi doi nghien cuu cua Hoc vien Galatia tinh co dung do mot du an bi mat cua Hegemony o he sao Tia-Taxet. Giua con hoang tuong thoi chien, may ten cuop tau phase, va he thong lien lac song sieu khong gian sup do khap noi...\", $heOrShe nham mat lai, \"Hegemony no sung. Khong chiec tau nao cua Hoc vien song sot. Ton that khong tuong. Nguoi song sot thi co vai nguoi. Thuc ra toi tung noi chuyen voi mot nguoi tren Syrinx. Ho ket thuc trong trai giam quy dao suot phan con lai cua cuoc chien.\"\n\n\"Nguoi ta khong hay nhac toi chuyen nay, it nhat la trong Hegemony. Nhung den ca Hoc vien cung khong lam cang de doi boi thuong nhu le ra ho co the lam...\" $HeOrShe bo lung cau noi, roi nguoc len. \"Du sao thi chuyen do cung qua roi.\"",
+      "opts_en": [
+        "\"So how's the pay?\"",
+        "Say your farewells and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"The thu lao ra sao?\"",
+        "Noi loi tam biet va ngat kenh lien lac"
+      ]
+    },
+    "academyFleetConvPay": {
+      "en": "\"Oh, well enough. Not top-rate, not bottom. I'll give you a little tip,\" $heOrShe winks. \"The real reward is the connections you make. You got the big doers-and-sayers from every faction wanting to send their best and brightest to the Galatia Academy. I'll introduce myself personally, 'As captain, I will see to your child's absolute safety', and so on. They love that.\"\n\n\"Then,\" $heOrShe says with emphasis, \"You get jobs from those big-money big-influence folks.\"",
+      "vi_old": "\"O, du song thoi. Khong phai muc dinh, cung khong phai bet bat. De toi mach cho ngai mot meo nho,\" $heOrShe nhay mat. \"Phan thuong thuc su la may moi quan he ngai gay dung duoc. May ong lon ba lon tai phiet tu moi phe phai deu muon gui con cai gioi giang nhat cua ho vao Hoc vien Galatia. Toi se dich than gioi thieu, kieu 'Voi tu cach thuyen truong, toi se dam bao an toan tuyet doi cho con cua ngai', dai loai the. Ho me tit.\"\n\n\"Roi sau do,\" $heOrShe nhan manh, \"Ngai se nhan duoc hop dong tu dam tai phiet lam tien nhieu quyen do.\"",
+      "opts_en": [
+        "\"Smart. Thanks for the tip.\"",
+        "\"Seems obvious.\"",
+        "Say your farewells and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Khon ngoan day. Cam on vi meo nho.\"",
+        "\"Nghe cung hien nhien thoi.\"",
+        "Noi loi tam biet va ngat kenh lien lac"
+      ]
+    },
+    "academyFleetConvPay1": {
+      "en": "\"Any time,\" $heOrShe says, pleased to pass on some spacer wisdom. \"Speaking of time, I think it's about mine to burn on. Safe travels, captain.\"",
+      "vi_old": "\"Luc nao chang duoc,\" $heOrShe noi, hai long vi chia se duoc chut kinh nghiem dan khong gian. \"Ma nhac den thoi gian, toi nghi cung den luc minh phai bat dong co di tiep roi. Thuong lo binh an, thuyen truong.\"",
+      "opts_en": [
+        "Say your farewells and cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Noi loi tam biet va ngat kenh lien lac"
+      ]
+    },
+    "academyFleetConvPay2": {
+      "en": "\"As you will,\" $heOrShe says, rolling $hisOrHer eyes. \"I guess you know where you're going, then. A good day to you, captain,\" $heOrShe concludes, intentionally using a dirtsider farewell.",
+      "vi_old": "\"Tuy ngai thoi,\" $heOrShe noi, dao mat ngao ngan. \"Chac ngai biet minh dang di dau roi chu gi. Chuc mot ngay tot lanh, thuyen truong,\" $heOrShe ket loi, co tinh dung cau chao kieu dan mat dat.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "greetingsScavMairaathNeutral": {
+      "en": "\"Comms open and receiving,\" says $Post $name. \"We're just out here looking for a lost bit o' Mairaath's glory days.\"\nOR\n\"Scanned and identified. Maintaining distance and heading.\"\n\nThe $post looks you over, and decides to make smalltalk. \"It gets me down, seeing Mairaath like this.\"",
+      "vi_old": "\"Kenh lien lac mo va dang nghe,\" $Post $name noi. \"Chung toi chi ra day tim kiem mot chut tan du vang son cua Mairaath thoi.\"\nOR\n\"Da quet va nhan dien. Giu khoang cach va huong bay.\"\n\nVi $post nhin ngam ban mot luot, roi quyet dinh tan gau doi cau. \"Nhin Mairaath ra nong noi nay khien toi thay nao ne qua.\""
+    },
+    "greetingsScavMairaathQ1": {
+      "opts_en": [
+        "\"What happened to Mairaath?\""
+      ],
+      "opts_vi_old": [
+        "\"Chuyen gi da xay ra voi Mairaath?\""
+      ]
+    },
+    "greetingsTradeMairaathNeutral": {
+      "en": "\"Comms open and receiving,\" says $Post $name. \"We're running trade here, the Mairaath route. And yes, there's still something worth buying and selling.\"\nOR\n\"Hail received,\" says the $post. \"Maintaining course. It's still worth running the Mairaath route, and I'd do it even if it weren't.\"",
+      "vi_old": "\"Kenh lien lac mo va dang nghe,\" $Post $name noi. \"Chung toi dang chay tuyen thuong mai Mairaath. Va dung roi, van con thu dang de mua ban.\"\nOR\n\"Da nhan tin hieu,\" vi $post noi. \"Giu nguyen huong bay. Chay tuyen Mairaath van dang cong, ma ke ca khong dang thi toi van se chay.\""
+    },
+    "greetingsTradeMairaathQ1": {
+      "opts_en": [
+        "\"Why wouldn't it be worth doing the Mairaath route?\""
+      ],
+      "opts_vi_old": [
+        "\"Sao lai khong dang chay tuyen Mairaath?\""
+      ]
+    },
+    "greetingsMairaathQ1A1": {
+      "en": "$HeOrShe looks at you for a long moment, a touch of amusement hiding sadness.\n\n\"I suppose if you're not from around here, you'd have to have it told.\"\n\n\"Used to be, Mairaath was a wonder of the Persean Sector. Three great cities in orbit, the Astropoli, and below a wonder of terraforming biotechnology.\" Bitterness enters $hisOrHer voice now, \"Some Pathers took offense to people living long and well and without fear of the dark, so... \"",
+      "vi_old": "$HeOrShe nhin ban hoi lau, net cuoi nhe khong giau noi noi buon.\n\n\"Chac neu ngai khong phai dan vung nay thi phai ke lai tu dau thoi.\"\n\n\"Ngay xua, Mairaath tung la ky quan cua Persean Sector. Ba dai do thi tren quy dao, cac Astropoli, va ben duoi la mot ky quan cong nghe sinh hoc cai tao hanh tinh.\" Giong $hisOrHer bat dau nhiem ve cay dang, \"Mot lu Pather gai mat khi thay nguoi ta song tho, song sung tuc va khong biet so bong toi, the la...\"",
+      "opts_en": [
+        "\"So... ?\""
+      ],
+      "opts_vi_old": [
+        "\"The la...?\""
+      ]
+    },
+    "greetingsMairaathQ1A2": {
+      "en": "\"They blew it up,\" $heOrShe says, stone-faced. \"The mad fanatics, they blew it up. Most terrible act of terrorism the Sector has ever had inflicted, if you ask me. Tens of millions dead, all the dreams and world turned to ash. The real miracle is anyone survived.\" $HeOrShe indicates $himOrHerself, \"My ancestors did, somehow.\"\n\n\"Mayasuran until the end. And beyond the end, because not even the end of our world could kill us all off. Might be living off the scraps, but we're still living.\"\n\n$HeOrShe is proud, still, despite Mairaath's lost glory.",
+      "vi_old": "\"Chung cho no tung,\" $heOrShe noi, mat lanh tanh. \"Lu cuong tin dien ro do, chung cho no tung het. Vu khung bo kinh hoang nhat ma Sector tung phai hung chiu, neu hoi toi. Hang chuc trieu nguoi chet, moi giac mo va ca the gioi hoa thanh tro bui. Phep mau thuc su la van con nguoi song sot.\" $HeOrShe chi tay ve phia $himOrHerself, \"To tien toi da vuot qua duoc, bang cach nao do.\"\n\n\"Nguoi Mayasura cho den tan cung. Va vuot qua ca tan cung, boi ngay ca khi the gioi cua chung toi sup do cung khong the giet sach tat ca duoc. Co the chung toi dang song bam vao manh vun, nhung it ra van con song.\"\n\n$HeOrShe van giu tron niem kieu hanh, bat chap hao quang da mat cua Mairaath."
+    },
+    "greetingsLuddicPatrolCanaan": {
+      "en": "\"Contact. Comms open,\" says $Rank $name. \"We are ever-watchful in defense of holy Gilead.\"",
+      "vi_old": "\"Phat hien muc tieu. Mo kenh lien lac,\" $Rank $name noi. \"Chung ta luon canh giac bao ve Gilead thieng lieng.\""
+    },
+    "greetingsLuddicPatrolCanaanQ1": {
+      "opts_en": [
+        "\"What makes Gilead so holy?\""
+      ],
+      "opts_vi_old": [
+        "\"Dieu gi khien Gilead thieng lieng den vay?\""
+      ]
+    },
+    "greetingsLuddicPatrolCanaanQ1A": {
+      "en": "$HeOrShe blinks. \"Why, the Prophet Ludd was called to Gilead, in the Persean Sector, in a divine vision. Ludd came and touched the earth of Gilead and declared it a gift of providence, and thereupon called all the faithful to turn it into a garden world, a living example of the sacred balance of life, a place of pilgrimage.\"\n\n\"Believer or no,\" $heOrShe says earnestly, \"you would be welcomed to visit the shrine on Gilead and see for yourself.\"",
+      "vi_old": "$HeOrShe chop mat. \"Sao lai khong chu, Tien Tri Ludd da duoc goi den Gilead, o Persean Sector, trong mot khai huyen thieng lieng. Ludd da dat chan cham vao dat Gilead va tuyen bo day la mon qua cua thien menh, roi tu do keu goi moi tin do bien noi nay thanh mot the gioi vuon tuoc, mot tam guong song ve su can bang thieng lieng cua su song, mot noi hanh huong.\"\n\n\"Du co tin dao hay khong,\" $heOrShe noi chan thanh, \"ngai deu duoc chao don den tham den tho tren Gilead de tu mat chung kien.\""
+    },
+    "greetingsScavengerCanaan": {
+      "en": "\"Reading you clear, super-green all 'round,\" says $Post $name. \"Don't worry, we're just doing honest business. Not touching a thing on Gilead, no $playerSirOrMadam!\"  ",
+      "vi_old": "\"Nghe ro, moi thu deu xanh lech an toan,\" $Post $name noi. \"Dung lo, chung toi chi lam an luong thien thoi. Chang dam dung mot ngon tay vao Gilead dau, khong he $playerSirOrMadam!\""
+    },
+    "greetingsScavengerCanaanQ1": {
+      "opts_en": [
+        "\"Wait, why can't you touch Gilead?\""
+      ],
+      "opts_vi_old": [
+        "\"Khoan da, sao lai khong duoc dung vao Gilead?\""
+      ]
+    },
+    "greetingsScavengerCanaanQ1A": {
+      "en": "\"Oh now, you don't start too,\" $heOrShe says. \"I didn't mean anything by it.\" \n\nA long pause, then $heOrShe says, \"Ah, you were asking for real. Well, it's the Luddic holy world, isn't it? They're very strict about who goes there and what they get up to. You don't want to mess around with the Knights of Ludd, they couldn't tell a joke from a declaration of war.\"\n\n\"Keep your nose clean around them and their world, that's all I'm saying.\" $HeOrShe nods, \"Free bit of advice.\"",
+      "vi_old": "\"Oi troi, ngai cung dung bat dau gio giong the chu,\" $heOrShe noi. \"Toi dau co y gi dau.\"\n\nIm lang mot luc lau, roi $heOrShe noi, \"A, ngai hoi that a. Cha, do la thanh dia cua Luddic ma, dung khong? Ho nghiem ngat lam voi chuyen ai duoc den do va lam gi. Ngai chang muon day vao Hiep si cua Ludd dau, ho chang phan biet noi cau dua voi loi tuyen chien dau.\"\n\n\"Giu cho ban than sach se quanh ho va hanh tinh cua ho, toi chi muon noi vay thoi.\" $HeOrShe gat dau, \"Mot loi khuyen mien phi day.\""
+    },
+    "HistorianBackstoryBlurb00": {
+      "en": "\"Sometimes I ponder what my life would be in the Domain - an uncollapsed Domain, that is,\" $heOrShe says, contemplative. \"A glittering sea of living worlds, each filled with history.\"\n\n\"Though I suspect someone who went needling around asking uncomfortable questions might get into a spot of trouble, eh?\" $HeOrShe gives an unacademic snort. \"I've managed to produce enough of that - trouble, I mean - for myself in the here-and-now. If you don't anger the institutions you're not doing good work, I think.\"",
+      "vi_old": "\"Doi khi toi tu hoi cuoc doi minh se ra sao neu con song trong Domain - y toi la mot Domain chua tung sup do,\" nha su hoc tram ngam noi. \"Mot dai duong lap lanh cua nhung the gioi song dong, moi noi deu chat chua lich su.\"\n\n\"Du toi ngo rang mot ke cu di xoi moi va dat nhung cau hoi kho chiu cung de dinh rac roi lam, nhi?\" Vi hoc gia khut mui mot tieng chang may hoc thuat. \"Ma toi cung da tu tao du rac roi cho minh ngay tai day va bay gio roi. Neu anh khong lam may co quan quyen luc noi dien, nghia la anh chua lam viec tot dau, toi nghi vay.\""
+    },
+    "HistorianBackstoryBlurb01": {
+      "en": "\"Oh 'Infernium', yes yes. It's a bit of Luddic vernacular, refers to antimatter starship fuel. Though what they really mean,\" and here $heOrShe stresses the word, \"is rather more.\"\n\n\"In certain texts the term encompasses all AM applications, or even all high-energy processes. 'The get of Mammon and Belial', one creative firebrand called it. I like that one; I've always enjoyed the dramatic rhetoric of Luddic folk-preaching tradition.\"",
+      "vi_old": "\"A, 'Infernium', dung dung. Do la tu ngu dan gian cua phe Luddic, chi nhien lieu tau vu tru phan vat chat. Nhung dieu ho thuc su muon noi,\" den day nha su hoc nhan giong, \"con rong hon nhieu.\"\n\n\"Trong mot so kinh sach, tu do bao gom moi ung dung phan vat chat, tham chi moi quy trinh nang luong cao. 'Con de cua Mammon va Belial', mot nha truyen giao nong nay day sang tao tung goi nhu the. Toi thich cau do; toi von luon khoai giong van hung bien day kich tinh trong truyen thong giang dao dan gian cua Luddic.\""
+    },
+    "HistorianBackstoryBlurb02": {
+      "en": "\"Now I may be old, but there are older by far. If the records are to be believed - and I do believe, the Hegemony keeps very good records - then the pirate Warlord Kanta was born well before the Collapse. Or shall we call her ex-Domain Armada officer Jorien Kanta?\" $HeOrShe looses a wheezing laugh. \n\n\"Oh yes, she had a name like anyone else, once upon a time. One wonders if it's expensive biomods or periodic cryosleep that keeps her going. I'd love to find out...\"",
+      "vi_old": "\"Toi co the da gia, nhung con co nhung ke gia hon toi gap boi. Neu ho so dang tin - va toi tin la vay, Hegemony luu tru ho so rat tot - thi thu linh hai tac Kanta sinh truoc ca thoi Collapse rat lau. Hay chung ta nen goi ba ta la cuu si quan Ham doi Domain Jorien Kanta?\" Nha su hoc bat ra mot trang cuoi kho khe.\n\n\"O dung day, ba ta cung tung co mot cai ten nhu bao nguoi khac, ngay xua la the. Thu hoi thu gi da giu ba ta song lau den vay: bien doi sinh hoc dat tien, hay ngu dong dinh ky? Toi rat muon tim hieu...\""
+    },
+    "HistorianBackstoryBlurb03": {
+      "en": "\"Hmm, history is not all the study of 'great leaders', but one can't help but admire a narrative of glorious victory, hubris, and ignominious end. Philip Andrada, for instance.\"\n\n$HisOrHer gaze drifts into the past as $heOrShe speaks, \"I remember like it was yesterday. He embodied all that was proud and good in the Hegemony. Practically deified on every holo following his defeat of the Warlord Loke. Oh, how we celebrated at that news! It was the vanquishing of chaos itself, the dawn of a new golden age. So it felt, once.\"\n\n\"His turn wounded us,\" $heOrShe says softly. \"It wounded the Hegemony itself, very deeply.\" $HeOrShe nods to $himOrHerself, drifting back into some old memory.",
+      "vi_old": "\"Hmm, lich su khong phai luc nao cung chi la chuyen ve cac 'vi lanh tu vi dai', nhung kho ai cuong lai duoc mot cau chuyen ve chien thang huy hoang, su kieu ngao, va ket cuc nhuc nha. Philip Andrada la mot vi du.\"\n\nAnh mat nha su hoc troi ve qua khu khi cat loi, \"Toi nho nhu moi hom qua. Han tung la hien than cua moi thu tu hao va tot dep nhat o Hegemony. Gan nhu duoc phong thanh tren moi kenh holo sau khi danh bai Warlord Loke. Oi, chung toi da an mung tin do cuong nhiet biet bao! Do nhu la cuoc danh bai chinh su hon loan, binh minh cua mot thoi hoang kim moi. Ngay xua cam giac dung la nhu the.\"\n\n\"Cu tro mat cua han da lam chung ta ton thuong,\" nha su hoc khe noi. \"No lam ca Hegemony ton thuong, sau sac vo cung.\" Vi hoc gia gat dau voi chinh $himOrHerself, roi chim dan vao mot ky uc cu."
+    },
+    "HistorianBackstoryBlurb04": {
+      "en": "\"I've considered cryosleep. Pay the fee, jump ahead a hundred cycles to see how everything turns out. As a historian, by the stars, it's quite an appeal! On the other hand - yes, yes - I know the statistics. The failure rates are low nowadays... if you find a good vault. But it still scares me. You could just go to sleep and never wake up.\" \n\n$HeOrShe laughs darkly, \"Though that's every single day, isn't it? Ah, I have too much work to do, anyway...\"",
+      "vi_old": "\"Toi da tung nghi den chuyen ngu dong. Tra tien, nhay coc mot tram chu ky xem moi thu troi ve dau. La mot nha su hoc, lay nhung vi sao lam chung, dieu do hap dan lam chu! Mat khac - dung, dung - toi biet ro so lieu thong ke. Ty le that bai thoi nay thap lam... neu anh tim duoc mot ham ngu tot. Nhung no van lam toi so. Anh hoan toan co the di ngu roi khong bao gio tinh lai.\"\n\nNha su hoc cuoi tram buon, \"Du ngay nao chang co nguy co do, dung khong? A ma toi con qua nhieu viec phai lam, ke di...\""
+    },
+    "HistorianBackstoryBlurb05": {
+      "en": "\"Aliens! Hah. No, there's nothing well documented enough to be considered,\" $heOrShe stresses the words, \"Legitimate History.\"\n\n\"Yes yes, if you want to experience xenolife, visit Jangala and take your pills and quarantine shower.\"\n\n\"But that's simply not what is meant, is it. We want there to be someone else out there like us, someone to talk to, someone to tell us we're not alone, someone to give us answers. Someone who cares. Perhaps we're looking in the wrong place? Or thinking in the wrong way?\" $HeOrShe dismisses the thought with the shake of $hisOrHer head. \"Eh, but this grows into speculation. Not my trade!\"",
+      "vi_old": "\"Nguoi ngoai hanh tinh! Ha. Khong dau, chang co bang chung nao du chac chan de duoc xem la,\" nha su hoc nhan manh tung chu, \"Lich su Chinh thong.\"\n\n\"Dung dung, neu muon trai nghiem sinh vat ngoai hanh tinh, cu ghe Jangala, uong thuoc roi tam khu khuan.\"\n\n\"Nhung dieu nguoi ta thuc su muon dau phai thu do, dung khong? Chung ta khao khat co ai do giong minh o ngoai kia, ai do de tro chuyen, ai do noi rang chung ta khong don doc, ai do cho ta cau tra loi. Ai do quan tam. Co le ta dang tim nham cho? Hay nghi theo mot cach sai lam?\" Vi hoc gia lac dau gat bo y nghi ay. \"E, nhung noi nua lai thanh suy doan mat. Khong phai nghe cua toi!\""
+    }
+  }
+}

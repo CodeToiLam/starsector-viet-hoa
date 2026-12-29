@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_028",
+    "count": 51
+  },
+  "items": {
+    "SD7SorthrusAskPericlesNaw": {
+      "en": "\"Sorry, captain.\" $PersonName puts on an officious facade. \"My position requires that I maintain a professional distance from such matters.\"\n\n$HeOrShe clears $hisOrHer throat.\n\n\"Do you have any official business to discuss?\""
+    },
+    "SD7SorthrusAskPericlesAdmin": {
+      "en": "\"Does regular work for the Orthrus Polity with my stamp of approval, so I've got his comms right here.\"\n\n$HeOrShe gives you a warning look. \n\n\"Watch out for his kid though.That one won't meet a good end, mark my words.\""
+    },
+    "SD7SorthrusAskPericlesSupply": {
+      "en": "\"We sometimes allocate his firm fuel and supplies in support of officially sanctioned ops. Mostly anti-pirate patrols for the small players the Hegemony isn't bothered to track down.\"\n\n\"Never had any problems with Maeus. His son... well. Anyway, here's the comms. Good luck!\""
+    },
+    "SD7SorthrusAskPericlesPM": {
+      "en": "\"We've always got the Wolves coming and going from the spaceport. This is their base of operations, you know? May be a bunch of cold-blooded killers, but they're OUR cold-blooded killers. Even with those hulls with Hegemony marks Maeus took in after one of those Heggie jobs.\"\n\n$HeOrShe gives a cynical grin. \"I sleep better knowing we're their home base. Anyway, here's his comms ID.\""
+    },
+    "SD7SorthrusAskAvAgain": {
+      "en": "$PersonName puts on an officious facade. \"My position requires that I maintain a certain distance from... such matters.\"\n\n$HeOrShe feels $heOrShe has already said too much, in other words. Perhaps another local official can help.\n\n$HeOrShe clears $hisOrHer throat. \"Perhaps there is something else I can help you with?\""
+    },
+    "SD7SorthrusVIPaskAventine": {
+      "en": "\"Pericles... Aventine?\" $HeOrShe rubs $hisOrHer chin. \"Haven't heard that name, no. Not a common name, Pericles...\"\n\n\"Do you mean Pericles Moroz, the son of Maeus Moroz? Maeus runs the Samarra Wolves, a merc company based here on Orthrus. They regularly take on security contracts both from the polity and private jobs. Often enough for the Hegemony, too, if you'll believe it.\"",
+      "opts": [
+        "\"They work for the Hegemony?\"",
+        "\"Moroz, of course. Do you have his comms ID?\""
+      ]
+    },
+    "SD7SorthrusVIPaskAventineHeg": {
+      "en": "\"Pericles... Aventine?\" $HeOrShe rubs $hisOrHer chin. \"Haven't heard of them, no. Pericles though... not a common name.\"\n\n\"Do you mean Pericles Moroz, son of Maeus Moroz? Maeus runs the Samarra Wolves, a merc company based here on Orthrus. They regularly take on security contracts both from the polity and private jobs. Often enough for the Hegemony, too, if you'll believe- er.\" $HeOrShe coughs.\n\n\"What I mean, $titleHeg, is Maeus doesn't have a commission like you do, but he does work closely with the Hegemony.",
+      "opts": [
+        "\"They work for the Hegemony?\"",
+        "\"Moroz, of course. Do you have his comms ID?\""
+      ]
+    },
+    "SD7SorthrusVIPaskCommsB1": {
+      "en": "\"Maeus Moroz is who you'll want to talk to. He's the owner-operator of the Samarra Wolves Private Security Corporation.\"\n\n$HeOrShe picks up a datapad and taps at it for a moment."
+    },
+    "SD7SorthrusVIPaskCommsB2": {
+      "en": "$HeOrShe picks up a datapad and taps at it for a moment. Then gives you a skeptical look.\n\n"
+    },
+    "SD7SorthrusVIPaskComms": {
+      "en": "\"Maeus Moroz, that's who you'll want to talk to. He's the owner-operator of the Samarra Wolves Private Security Corporation.\"\n\n$HeOrShe picks up a datapad and taps at it for a moment."
+    },
+    "SD7SorthrusVIPaskWorkHeg": {
+      "en": "\"Sometimes. Considering how they bend the law from time to time, it's... well.\" $HeOrShe just shrugs. \"But Maeus gets the job done. Pericles too, although...\"\n\n$HeOrShe frowns and shakes $hisOrHer head.",
+      "opts": [
+        "\"Although what?\""
+      ]
+    },
+    "SD7SorthrusVIPaskWorkHeg2": {
+      "en": "The $post examines you for a moment.\n\n\"Between you and me, captain, he's... overenthusiastic. I wouldn't use the word 'bloodthirsty', that's not quite it, but...\"",
+      "opts": [
+        "\"And the Hegemony allows it?\"",
+        "\"What does Maeus think? Isn't he in charge?\""
+      ]
+    },
+    "SD7SorthrusVIPaskWorkHeg3heg": {
+      "en": "$PersonLastName smiles uncertainly.\n\n\"You're not new to this, captain. Orthrus is not Hegemony space, not yet anyway. So let me put it to you straight.\"\n\n\"When the Hegemony can't get the results it wants within their system of rules and regulations, they'll still get the results they want. You understand?\"",
+      "opts": [
+        "\"If Pericles is a problem, why doesn't Maeus rein him in?\""
+      ]
+    },
+    "SD7SorthrusVIPaskWorkHeg3per": {
+      "en": "\"He is,\" $heOrShe says. \"For now. What scares me is what Pericles would be like if he wasn't.\"\n\n$HeOrShe clears $hisOrHer throat and glances away. \n\n\"I need not remind you that I consider this conversation to be in strict confidence.\"",
+      "opts": [
+        "\"Of course. And the Hegemony - they allow this?\""
+      ]
+    },
+    "SD7SorthrusVIPaskWorkHeg3perHeg": {
+      "en": "\"He is,\" $heOrShe says. \"For now. What scares me is what Pericles would be like if he wasn't.\"\n\n$HeOrShe clears $hisOrHer throat and glances away. \n\n\"I need not remind you that I consider this conversation to be in strict confidence.\"",
+      "opts": [
+        "\"Of course. And the Hegemony - we, they allow this?\""
+      ]
+    },
+    "SD7SorthrusVIPaskWorkHeg4heg": {
+      "en": "$personLastName forms the hint of a questioning smile.\n\n\"You're not new to this, captain. Let me put it to you straight. When the Hegemony can't get the results it wants within their system of rules and regulations... they'll still get the results they want. You understand?\"\n\n\"I've said too much already.\" $HeOrShe looks away, tapping at an interface. \"Lots of work to do. Burn bright?\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SorthrusVIPaskWorkHeg4per": {
+      "en": "\"I think he does.\"\n\n$HeOrShe gives you a long look.\n\n\"I need not remind you that I consider this conversation to be in strict confidence.\"\n\n$HeOrShe looks away, tapping at an interface.\n\n\"Lots of work to do. Burn bright?\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SaskOrthrusBar1": {
+      "en": "You ask around about a mercenary you've heard of by the name of Pericles Aventine, focusing on drawing out the comfortable-looking regulars who know the local volume.\n\nIt doesn't take so long, nor the purchase of so many drinks.\n\n\"'Aventine' eh? You must mean Pericles Moroz.\"\n\nAn old spacer interjects herself into your present, fruitless inquiry. The trade agent lifts your gifted drink in salute and waves you toward your new source. ",
+      "opts": [
+        "Sit and have the old spacer's drink refreshed"
+      ]
+    },
+    "SD7SaskOrthrusBar1b": {
+      "en": "You ask around about a mercenary you've heard of by the name of Pericles Moroz, focusing on drawing out the comfortable-looking regulars who know the local volume.\n\nIt doesn't take so long, nor the purchase of so many drinks.\n\n\"Pericles 'eh? I know of 'im. Even met 'im, in a manner of speaking.\"\n\nAn old spacer interjects herself into your present, fruitless inquiry. The trade agent lifts your gifted drink in salute and waves you toward your new source. ",
+      "opts": [
+        "Sit and have the old spacer's drink refreshed"
+      ]
+    },
+    "SD7SaskOrthrusBar2": {
+      "en": "\"-And the kid's got a talent for combat,\" she continues. \"A natural leader, to boot. Presence, and voice like a plasma cutter. Ambitious though, and ruthless. He don't know to quit when he's won, y'see.\"\n\nShe lifts the fresh drink that's appeared and flashes a titanium smile.",
+      "opts": [
+        "\"But he gets the job done, right?\"",
+        "\"You're saying he overextends his fleet?\"",
+        "\"I don't see how it's possible to win too much.\""
+      ]
+    },
+    "SD7SaskOrthrusBar2c": {
+      "en": "\"Listen close.\" She sets down the drinking-vessel.\n\n\"You're hired for a job, you do the job. Everyone's happy, 'cept maybe them who wanted to pull an ambush. Fair be fair.\"\n\nShe pauses, looking somewhere distant.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SaskOrthrusBar3": {
+      "en": "\"Let me put it like this. If you go too far, beyond the job... then it's for blood and glory. For yourself.\"\n\n\"Risks the job, risks the credits. Scare off some pirates, that's fair. Give 'em a fight if they come looking for one, that's fair. Hunt 'em down after they run, tankers and all, across two systems? Poppin' escape pods to boot?\"\n\n\"That ain't fair. That's making enemies.\" She finished her drink in one long swig, then stands. \"S'all I'll say. Thanks for the drink.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SaskOrthrusBar4": {
+      "en": "The bartender appears to retrieve the empty vessel, and looks casually toward the departing spacer.\n\n\"You've been asking about Pericles. He's here, sometimes. Drinks all 'round after a big score. Folks like him plenty when the night starts, but by the end...\"\n\nHe turns to give you an appraising look.\n\n\"Not looking for trouble, right? Business?\""
+    },
+    "SD7SaskOrthrusBarOptA": {
+      "opts": [
+        "\"I need to talk to Pericles. It's a... family matter.\""
+      ]
+    },
+    "SD7SaskOrthrusBarOptB": {
+      "opts": [
+        "\"Business. Got a job. I'm hearing he's good, maybe great.\" (lie)"
+      ]
+    },
+    "SD7SaskOrthrusBarOptC": {
+      "opts": [
+        "\"He's in danger. I need to warn him.\""
+      ]
+    },
+    "SD7SaskOrthrusBarOptD": {
+      "opts": [
+        "\"He's a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SaskOrthrusBar4a": {
+      "en": "\"Spoke with Moroz yet? Maeus Moroz? Closest thing to a family Pericles has. Maeus doesn't go out on jobs so much anymore.\"\n\nThe bartender gives the table a wipe, then shrugs. \"Takes a hard bastard to love another like a son. Almost heartwarming.\"\n\n\"Mind you, don't be saying I said it here, or anywhere else. Like I told, they're hard. They're killers. Do Heggies work sometimes, sometimes not. I'll give you his comms, for it's no secret.\"\n\nWith a nod, the bartender throws the towel over their shoulder and scuttles away with the drinkware.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "SD7SaskOrthrusBar4aAlready": {
+      "en": "\"Spoke with Moroz yet? Maeus Moroz? Closest thing to a family Pericles has. Maeus doesn't go out on jobs so much anymore.\"\n\nThe bartender gives the table a wipe, then shrugs. \"Takes a hard bastard to love another like a son. Almost heartwarming.\"\n\n\"Mind you, don't be saying I said it here, or anywhere else. Like I told, they're hard. They're killers. Do Heggies work sometimes, sometimes not. I'll give you his comms, for it's no secret.\"\n\nWith a nod, the bartender throws the towel over their shoulder and scuttles away with the drinkware.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "SD7SaskOrthrusBar4b": {
+      "en": "\"You heard true, then. Pericles is like a son to Moroz.\"\n\nHe pauses to see if you recognize the name.\n\n\"Maeus Moroz. He's a hard bastard, but maybe it takes one to be the father to another. Almost heartwarming. But they're killers. Do Heggie work sometimes, sometimes not. Maybe you know that already, maybe that's why you're asking. So, yeah, Pericles is here sometimes. Not seem him for a few shifts though.\"\n\nWith a nod, the bartender throws the towel over his shoulder and scuttles away with the drinkware.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "SD7SaskOrthrusBar4c": {
+      "en": "The bartender squints at you as he gives the table a wipe.\n\n\"Pericles. Always throwing himself at danger. Did he finally cross Kanta or something?\"\n\nThen, quickly, \"I'm not asking for an answer, and I'd welcome you not to start any trouble here. I got a bar to run and a long life I want to live. Will take your order at the bar if you're buying.\"\n\nThe bartender scuttles away.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "SD7SaskOrthrusBar4d": {
+      "en": "\"Stars above.\" The bartender exclaims, looking up. He recognizes you're not a drunk, and seems to be praying you're just a crank.\n\n\"If that's... if you think that, I don't need to hear about it. That's loose talk. Especially about Pericles. Mind what you're broadcasting, clear?\"\n\nThe bartender scuttles away with the drinkware without wiping down the table.",
+      "opts": [
+        "Look back to the bar"
+      ]
+    },
+    "SD7SaskOrthrusBarAgain": {
+      "en": "You're in mid-conversation with a heavy freighter pilot when the words seem suddenly loud in your ears. Your hand goes to your sidearm - a subconscious response to the hush you now realize fell over the bar.\n\n\"You!\" A shout from a broad figure silhouetted in the door. \"Take my son's name from your dirt-eating mouth!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarConfront": {
+      "en": "\"You one of them?\" He stomps toward you, patrons clearing from his path. \"Are you? Did you do it, or one of your lackeys? Speak you rad-blasted coward!\"\n\nMoroz advances quickly, hand reaching for a nasty boarding pistol hanging from his rig.\n\nYour bodyguards - acting like tipsy crew a moment ago - respond as trained, low-power energy weapons appearing and one particularly augmented brute, armor bulky under coveralls, puts himself between you and Moroz.\n\nMoroz halts, a mean look on his face. Eyes red.",
+      "opts": [
+        "\"Maeus Moroz, I presume?\"",
+        "\"I'm looking for Pericles Aven... Moroz.\"",
+        "\"Ask politely and then I'll consider it.\"",
+        "\"Did I do what? I've only just arrived.\""
+      ]
+    },
+    "SD7SmaeusBarConfront1d": {
+      "en": "The hatred hardens on his face.\n\n\"I won't spill your blood here, out of respect. Come to space. One of us must die.\""
+    },
+    "SD7SmaeusBarConfront1c": {
+      "en": "\"So you know. You know, $playerName.\" His voice has gone cold as the abyss.\n\n\"You show you know too much to not be involved. It is all clear now - you murdered my son. Or you're with those that did it.\"\n\nHe spits.\n\n\"I won't spill your blood here, out of respect. Come to space. One of us must die.\""
+    },
+    "SD7SmaeusBarConfrontYesNo": {
+      "en": "His eyes move left, then right, acknowledging your bodyguards.\n\nHe spits.\n\n\"Did you kill my son? Answer!\"",
+      "opts": [
+        "\"You mean Pericles? No, I did not.\"",
+        "\"No, but I wish I did. He was the spawn of Philip Andrada.\"",
+        "\"Yes. His name was Pericles Andrada and he had to die.\" (lie)"
+      ]
+    },
+    "SD7SmaeusBarConfrontYesNoSD": {
+      "en": "His eyes move left, then right, acknowledging your bodyguards.\n\nHe spits.\n\n\"Did you kill my son? Answer!\"",
+      "opts": [
+        "\"You mean Pericles? No, I did not.\"",
+        "\"Pericles? Never! For he is the blood of Andrada.\"",
+        "\"No, but I wish I did. He was the spawn of Philip Andrada.\"",
+        "\"Yes. His name was Pericles Andrada and he had to die.\" (lie)"
+      ]
+    },
+    "SD7SmaeusBarConfront2a": {
+      "en": "He stares at you for a long moment. His eyes have seen death, and many times over. You can tell.\n\nHis hand moves away from his pistol and slowly clenches into a fist.\n\n\"You lie,\" he says. \"I won't spill your blood here, out of respect. Come to space. One of us must die.\"",
+      "opts": [
+        "Say nothing",
+        "\"You're making a mistake, Maeus.\"",
+        "\"Don't you want to hear what I have to say?\"",
+        "\"I had nothing to do with it! I swear this by the stars and life they give.\""
+      ]
+    },
+    "SD7SmaeusBarConfront2sd": {
+      "en": "He stares at you for a long moment. His eyes have seen death, and many times over. You can tell.\n\nMaeus takes a deep breath. His hand moves away from his pistol and he looks sad, now, and old.",
+      "opts": [
+        "\"Let me buy you a drink. You deserve no less.\"",
+        "\"It is true I was searching for him. I found out who he is.\""
+      ]
+    },
+    "SD7SmaeusBarConfront2truth": {
+      "en": "He stares at you for a long moment. His eyes have seen death, and many times over. You can tell.\n\nMaeus takes a deep breath. His hand moves away from his pistol and he looks sad, now, and old.",
+      "opts": [
+        "\"Let me buy you a drink. You could use it.\"",
+        "\"I was looking for him, it's true. I found out who he is.\""
+      ]
+    },
+    "SD7SmaeusBarConfront2sp": {
+      "en": "He narrows his eyes, his gaze boring through your armor. It is relentless, and unforgiving. But you hold.\n\nMaeus takes a deep breath. He closes his eyes, and his hand moves away from the pistol.\n\nHe looks sad, now, and old.",
+      "opts": [
+        "\"Let me buy you a drink. You could use it.\"",
+        "\"I was looking for him, it's true. I found out who he is.\""
+      ]
+    },
+    "SD7SmaeusBarConfrontBlood": {
+      "en": "The hatred hardens on his face.\n\n\"I won't spill your blood here, out of respect. Come to space. One of us must die.\""
+    },
+    "SD7SmaeusBarChallenge1": {
+      "en": "He turns his back and walks toward the door.\n\nAll eyes were on him. Now they're on you.",
+      "opts": [
+        "Let him walk",
+        "Shoot him in the back",
+        "\"Wait! We can talk this through.\""
+      ]
+    },
+    "SD7SmaeusBarChallengeWalk": {
+      "en": "He becomes a silhouette in the corridor. The door slides shut.\n\nThe buzz of general conversation from the other patrons starts to rise, tentatively. They're polite enough to make an effort not to stare. You don't have to guess what they're talking about.\n\nAs for Pericles, he appears to be dead. And his adoptive father is hellbent on vengeance anywhere he can find it."
+    },
+    "SD7SmaeusBarChallengeShootA": {
+      "en": "In a swift motion you draw and aim, center of mass, and contemplate the act of murder. To act with unthinking ruthlessness - it must require practice, you find, because suddenly it is a slippery conviction. You blink, then hold your breath. Just do it, no thought. You begin to squeeze the-\n\nWith a cry, the bartender swats your arm down. It's a mercy you don't pull the trigger.\n\nNor do any of your bodyguards who, weapons drawn, seem confused at what they're supposed to do. Cold-blooded murder is not their remit.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarShootA2": {
+      "en": "Shouts of outrage. You distinctly hear the words \"calling MuniSec\".\n\nYour bodyguards hustle you out a side exit.",
+      "opts": [
+        "Return to your $shipOrFleet - quietly"
+      ]
+    },
+    "SD7SmaeusBarShootReturn": {
+      "en": "Your guards manage to return you to your $shipOrFleet before pointed inquiries from the local security apparatus flood the comms buffer.\n\nBesides, you've discovered that Pericles is dead. Someone got to him first and got away without giving Maeus his revenge. He's grasping for someone to blame and found you."
+    },
+    "SD7SmaeusBarShootReturnShot": {
+      "en": "It is a testament to their training that they manage to get you back to your $shipOrFleet before the pointed inquiry from the local security apparatus appears in your comms buffer.\n\nBesides, you've discovered that Pericles is dead. Someone got to him first and got away without giving Maeus a chance for revenge. He was grasping for someone to blame - you - but you settled the matter before he could return to his fleet."
+    },
+    "SD7SmaeusBarShootB": {
+      "en": "In a swift motion you draw, aim, and fire. Perfect clarity.\n\nThe blast claps your ears sharply. The bartender, who was standing nearby, swats your firing arm down a moment too late.\n\nYour bodyguards, weapons drawn, seem confused at what they're supposed to do. Such cold-blooded murder is not their remit.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SmaeusBarShoot2": {
+      "en": "Horrified shouts, outrage, screaming. A firearms discharge alarm. Your bodyguards hustle you out a side exit.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

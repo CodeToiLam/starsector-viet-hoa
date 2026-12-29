@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_110",
+    "count": 27
+  },
+  "items": {
+    "dcomBlurb": {
+      "en": "\"I trust you, captain,\" $heOrShe says carefully, \"There's a sensitive matter regarding the facilities of a long-time competitor of mine...\" \nOR\n\"We've built up a good rapport, I think,\" $heOrShe says, watching you carefully. \"I have a sensitive matter to discuss regarding the facilities of a... competitor.\"",
+      "vi_old": "\"Toi tin tuong ban, thuyen truong,\" ho noi than trong. \"Co mot chuyen kha nhay cam lien quan den co so cua mot doi thu lau nam cua toi...\"\nOR\n\"Chung ta da gay dung duoc su an y kha tot, toi nghi vay,\" ho noi, quan sat ban ky luong. \"Toi co mot chuyen nhay cam muon ban ve co so cua mot... doi thu canh tranh.\""
+    },
+    "dcomOfferOption": {
+      "opts_en": [
+        "Ask about the 'sensitive matter'"
+      ],
+      "opts_vi_old": [
+        "Hoi ve 'chuyen nhay cam'"
+      ]
+    },
+    "dcomBlurbBar": {
+      "en": "A $dcom_manOrWoman in an expensive business suit is clutching a TriPad with what seems like barely-restrained rage. Just staring into space.",
+      "vi_old": "Mot $dcom_manOrWoman trong bo vest dat tien dang siet chat chiec TriPad nhu the co kim nen con thinh no. Mat chi nhin vo dinh vao khoang khong."
+    },
+    "dcomOfferOptionBar": {
+      "opts_en": [
+        "Carefully approach the angry $dcom_manOrWoman in the expensive suit"
+      ],
+      "opts_vi_old": [
+        "Than trong tiep can $dcom_manOrWoman dang tuc gian trong bo vest dat tien"
+      ]
+    },
+    "dcomOfferTextBar": {
+      "en": "You exude understanding. If someone needed to vent a little flux, why, you'd be the perfect audience. It takes only halfway through a light drink before you have the angry $manOrWoman opening up about $hisOrHer problems. \n\nYou murmur vague agreement at the injustice done to honest folk, the irony of laws used as a shield by dishonest actors. Someone could do something, maybe.",
+      "vi_old": "Ban to ra thau hieu. Neu ai do dang can xa bot chut Flux, ban chinh la nguoi lang nghe ly tuong. Moi uong duoc nua ly ruou nhe, $manOrWoman dang noi gian da bat dau trut bau tam su.\n\nBan gat gu dong tinh mo ho truoc nhung bat cong giang xuong nguoi lam an luong thien, va su tro treu khi luat phap bi ke gian dung lam la chan. Biet dau ai do nen lam mot dieu gi do.",
+      "opts_en": [
+        "\"Someone should do something, maybe.\"",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Biet dau ai do nen lam mot dieu gi do.\"",
+        "Tu choi"
+      ]
+    },
+    "dcomOfferTextBar2": {
+      "en": "\"It'd be a rational response. Proportional, even,\" $heOrShe says intensely, $hisOrHer rage now the deathly cold of a cryovolcano. \"If their warehouse $dcom_marketOnOrAt $dcom_marketName was raided by an unassociated third party,\" $heOrShe smiles vengefully, lifting a drink in a salute to you, \"I could arrange $dcom_reward credits to find their way into your account if that happened. I'll provide all the necessary tactical details, of course.\"\n\nA quick review of $hisOrHer TriPad suggests that you'd need around $dcom_marines marines to carry off the operation. You note that it lies within $dcom_marketFactionArticle $dcom_marketFaction logistics zone, so performing such a raid may anger the local authorities. Even taking stealth measures may not entirely avert suspicion.",
+      "vi_old": "\"Do se la mot phan ung hop ly. Tham chi la tuong xung,\" ho noi, giong sac lanh - con gian gio da lanh ngat nhu mot nui lua bang. \"Neu nha kho cua chung $dcom_marketOnOrAt $dcom_marketName bi mot ben thu ba khong lien quan dot kich,\" ho mim cuoi day han thu, nang ly chao ban, \"toi co the sap xep de $dcom_reward credits tu chay vao tai khoan cua ban. Tat nhien toi se cung cap day du chi tiet chien thuat.\"\n\nLuot nhanh tren TriPad, ban uoc tinh can khoang $dcom_marines linh thuy danh bo de thuc hien vu nay. Ban cung luu y rang muc tieu nam trong vung hau can cua $dcom_marketFactionArticle $dcom_marketFaction, nen mot cuoc dot kich co the choc gian chinh quyen dia phuong. Du co giau dau vet den dau cung chua chac tranh het duoc nghi ngo.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "dcomOfferTextContact": {
+      "en": "\"If my competitor's warehouse $dcom_marketOnOrAt $dcom_marketName was raided by some third party,\" $heOrShe nods at you, $hisOrHer meaning clear \"I would arrange for $dcom_reward credits to be transferred to your account.\"\n\n\"My tacticians' analysis suggests that $dcom_marines marines would be sufficient.\" $HeOrShe pauses a moment, then adds \"And I would suggest going in quietly; this is $dcom_marketFactionArticle $dcom_marketFaction logistics zone and my intent is to send a message, not a broadcast.\"",
+      "vi_old": "\"Neu nha kho cua doi thu toi $dcom_marketOnOrAt $dcom_marketName bi mot ben thu ba nao do dot kich,\" ho gat dau voi ban, ham y da qua ro rang, \"toi se sap xep chuyen $dcom_reward credits vao tai khoan cua ban.\"\n\n\"Phan tich cua doi ngu chien thuat ben toi cho thay $dcom_marines linh thuy danh bo la du.\" Ho im lang mot lat roi noi them: \"Va toi khuyen ban nen hanh dong kin dao; day la khu vuc hau can cua $dcom_marketFactionArticle $dcom_marketFaction, ma y toi la muon gui mot thong diep chu khong phai phat song toan Sector.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "DCOMRaidFinished": {
+      "en": "You review a ground-level feed from a marine's suit cam. Flashbulbs of demolition charges stutter then after half a breath a heavy roll of thunder catches up with the photons.\n\nWith the raid completed and proof uploaded to a secure darknet address, your datapad pings softly to indicate that an anonymous payment has been received.",
+      "vi_old": "Ban xem lai doan ghi hinh mat dat tu camera gan tren giap mot linh thuy danh bo. Anh chop tu cac khoi thuoc no pha huy loe len tung nhip, roi nua nhip tho sau, mot trang sam ren vang moi duoi kip anh sang.\n\nVu dot kich hoan tat va bang chung da duoc tai len mot dia chi darknet bao mat; may tinh bang cua ban khe keu len bao mot khoan thanh toan an danh vua chuyen toi."
+    },
+    "DCOMMercHail": {
+      "en": "The mercenary $personRank looks very pleased, and perhaps a touch overconfident as the comms display stabilizes. \n\n\"Tsk, tsk,\" $heOrShe says. \"One can't expect to raid the holdings of major business concerns $dcom_marketOnOrAt $dcom_marketName and not have to deal with the consequences.\" $HeOrShe smiles, satisfied, as $heOrShe motions to someone off-display. The tell-tale glint of combat alerts appear in $hisOrHer eyes.",
+      "vi_old": "Vien $personRank linh danh thue trong vo cung dac y, tham chi co phan qua tu tin, khi man hinh lien lac on dinh lai.\n\n\"Chep, chep,\" ho noi. \"Dau ai co the dot kich tai san cua cac tap doan lon $dcom_marketOnOrAt $dcom_marketName ma khong phai ganh hau qua chu.\" Ho cuoi man nguyen, ra hieu cho ai do ngoai khung hinh. Anh loe dac trung cua canh bao tac chien da hien ro trong doi mat ay.",
+      "opts_en": [
+        "\"If that's so, sending you was a mistake.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Neu vay thi gui nguoi toi day la sai lam roi.\"",
+        "Im lang"
+      ]
+    },
+    "cpmBlurb": {
+      "en": "\"I'd like to set up an economic arrangement with a reliable colonial producer of $cpm_commodityName covering a period of several cycles.\"\nOR\n\"I'm looking to invest in a colony which can produce $cpm_commodityName reliably for several cycles.\"",
+      "vi_old": "\"Toi muon thiet lap mot thoa thuan kinh te voi mot thuoc dia san xuat $cpm_commodityName on dinh trong nhieu chu ky.\"\nOR\n\"Toi dang tim cach dau tu vao mot thuoc dia co kha nang san xuat $cpm_commodityName deu dan trong nhieu chu ky.\""
+    },
+    "cpmOfferOption": {
+      "opts_en": [
+        "Ask about becoming a supplier of $cpm_commodityName"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec tro thanh nha cung cap $cpm_commodityName"
+      ]
+    },
+    "cpmBlurbBar": {
+      "en": "A $cpm_manOrWoman in a business suit sits in a private booth thoughtfully perusing a top-line TriPad alongside a bottle of something expensive.",
+      "vi_old": "Mot $cpm_manOrWoman trong bo vest doanh nhan dang ngoi o buong rieng, cham chu xem mot chiec TriPad doi moi ben canh chai ruou dat tien."
+    },
+    "cpmOfferOptionBar": {
+      "opts_en": [
+        "Approach the thoughtful-looking business$cpm_manOrWoman in the private booth"
+      ],
+      "opts_vi_old": [
+        "Tiep can doanh nhan $cpm_manOrWoman dang tram tu trong buong rieng"
+      ]
+    },
+    "cpmBlurbBarPirate": {
+      "en": "A $cpm_manOrWoman in a private booth thoughtfully peruses a top-line TriPad alongside a bottle of something expensive. Definitely a rich smuggler.",
+      "vi_old": "Mot $cpm_manOrWoman trong bo vest doanh nhan dang ngoi o buong rieng, cham chu xem mot chiec TriPad doi moi ben canh chai ruou dat tien. Chac chan la mot tay buon lau lam tien."
+    },
+    "cpmOfferOptionBarPirate": {
+      "opts_en": [
+        "Approach the thoughtful-looking smuggler in the private booth"
+      ],
+      "opts_vi_old": [
+        "Tiep can tay buon lau dang tram tu trong buong rieng"
+      ]
+    },
+    "cpmBlurbBarPather": {
+      "en": "A $cpm_manOrWoman in a private booth thoughtfully peruses a top-line TriPad alongside a bottle of something expensive. Definitely a rich smuggler.",
+      "vi_old": "Mot $cpm_manOrWoman trong bo vest doanh nhan dang ngoi o buong rieng, cham chu xem mot chiec TriPad doi moi ben canh chai ruou dat tien. Chac chan la mot tay buon lau lam tien."
+    },
+    "cpmOfferOptionBarPather": {
+      "opts_en": [
+        "Approach the thoughtful-looking smuggler in the private booth"
+      ],
+      "opts_vi_old": [
+        "Tiep can tay buon lau dang tram tu trong buong rieng"
+      ]
+    },
+    "cpmOfferTextBar": {
+      "en": "You approach the private booth, doing your best to look both important and well-connected. It seems to work; the $cpm_manOrWoman looks up from $hisOrHer TriPad and motions for you to join $himOrHer.\n\n\"Captain $playerName. Please, sit.\" $heOrShe gives a small smile at catching you off-guard, and pours a tiny glass of something decadent from the bottle. \"I've heard so much about your accomplishments. It's all very enterprising. Bravo.\"\n\n$HeOrShe raises the tiny glass, \"To opportunity,\" sips, then places the glass down beside $hisOrHer TriPad. \"I have a proposal for you. An opportunity.\"",
+      "vi_old": "Ban tien toi buong rieng, co gang to ra minh vua co tam anh huong vua lam quen rong. Co ve da hieu qua; $cpm_manOrWoman do nguoc len khoi chiec TriPad va ra hieu moi ban ngoi.\n\n\"Thuyen truong $playerName. Xin moi ngoi.\" Ho mim cuoi nhe khi thay ban hoi bat ngo, roi rot mot ly nho thu ruou xa xi tu chai. \"Toi da nghe rat nhieu ve nhung thanh tich cua ban. Rat biet nam bat co hoi. Gioi lam.\"\n\nHo nang chiec ly nho: \"Chuc cho co hoi,\" nhap mot ngum roi dat xuong canh TriPad. \"Toi co mot de nghi danh cho ban. Mot co hoi.\"",
+      "opts_en": [
+        "\"What kind of opportunity?\"",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "\"Co hoi gi vay?\"",
+        "Tu choi"
+      ]
+    },
+    "cpmOfferTextBar2": {
+      "en": "\"I need a steady supply of $cpm_needed units of $cpm_commodityName from a reliable colonial administrator. My organization would expect first delivery within $cpm_missionCycles cycles. Once established, I would arrange for monthly payments of $cpm_monthlyPayment credits over $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n$HeOrShe slides $hisOrHer TriPad across the table for your review. It states the terms of the contract as described. \"I believe this arrangement could benefit both of us for a long time.\"",
+      "vi_old": "\"Toi can mot nguon cung on dinh gom $cpm_needed don vi $cpm_commodityName tu mot quan tri vien thuoc dia dang tin cay. To chuc cua toi mong doi chuyen giao hang dau tien trong vong $cpm_missionCycles chu ky. Khi moi thu da vao guong, toi se sap xep thanh toan hang thang $cpm_monthlyPayment credits trong $cpm_contractCycles chu ky, tong cong la $cpm_totalPayment credits.\"\n\nHo truot chiec TriPad qua mat ban de ban xem qua. Cac dieu khoan hop dong dung nhu nhung gi vua noi. \"Toi tin thoa thuan nay se dem lai loi ich lau dai cho ca hai ben.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cpmOfferTextContact": {
+      "en": "\"I need a steady supply of $cpm_needed units of $cpm_commodityName from a reliable colonial administrator. I would expect full production brought online within $cpm_missionCycles cycles. Once established, I would arrange for monthly payments of $cpm_monthlyPayment credits over $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n\"This could prove quite lucrative if you could guarantee the stable supply chain our operation requires,\" $heOrShe says.",
+      "vi_old": "\"Toi can mot nguon cung on dinh gom $cpm_needed don vi $cpm_commodityName tu mot quan tri vien thuoc dia dang tin cay. Toi mong doi day chuyen san xuat di vao hoat dong day du trong vong $cpm_missionCycles chu ky. Khi da on dinh, toi se sap xep thanh toan hang thang $cpm_monthlyPayment credits trong $cpm_contractCycles chu ky, tong cong la $cpm_totalPayment credits.\"\n\n\"Thuong vu nay co the sinh loi kha lon neu ban dam bao duoc chuoi cung ung on dinh ma chung toi can,\" ho noi.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cpmBlurbUW": {
+      "en": "\"I need someone I can count on to arrange for a colonial producer of $cpm_commodityName over a period of several cycles.\"",
+      "vi_old": "\"Toi can mot nguoi dang tin cay de thu xep nguon cung $cpm_commodityName tu thuoc dia trong nhieu chu ky.\""
+    },
+    "cpmOfferOptionUW": {
+      "opts_en": [
+        "Ask about becoming a supplier of $cpm_commodityName"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec tro thanh nha cung cap $cpm_commodityName"
+      ]
+    },
+    "cpmBlurbBarUW": {
+      "en": "A $cpm_manOrWoman sits alone in a private booth, flanked by discreet bodyguards. There is a sinister vibe to their bearing.",
+      "vi_old": "Mot $cpm_manOrWoman ngoi mot minh trong buong rieng, hai ben la cac ve si kin dao. Toat ra tu phong thai cua ho la mot ve day nguy hiem."
+    },
+    "cpmOfferOptionBarUW": {
+      "opts_en": [
+        "Approach the sinister $cpm_manOrWoman in the private booth"
+      ],
+      "opts_vi_old": [
+        "Tiep can $cpm_manOrWoman day nguy hiem trong buong rieng"
+      ]
+    },
+    "cpmOfferTextBarUW": {
+      "en": "You approach the private booth, doing your best to look both important and well-connected. It seems to work; the $cpm_manOrWoman waves back $hisOrHer bodyguards and motions for you to join $himOrHer.\n\n\"Is it Captain $playerName? Of course it is.\" $HeOrShe pours $himOrHerself something from the fabulously expensive bottle at the center of the table. \"My informants have told me so much about you. Your accomplishments,\" $hisOrHer eyebrows lift, \"Your exploits. I admire your pursuit of power. No, don't deny it,\" $heOrShe says, swirling $hisOrHer glass, \"You do it well, and that is why we are speaking.\"\n\n$HeOrShe empties $hisOrHer glass, then says \"I would very much like us to work together.\"",
+      "vi_old": "Ban tien toi buong rieng, co gang to ra minh vua co tam anh huong vua lam quen rong. Co ve da hieu qua; $cpm_manOrWoman do phat tay bao ve si lui lai roi ra hieu moi ban ngoi.\n\n\"Co phai thuyen truong $playerName khong? Tat nhien la phai roi.\" Ho tu rot cho $himOrHerself mot ly tu chai ruou dat tien kinh khung dat giua ban. \"Nguoi cua toi da ke rat nhieu ve ban. Nhung thanh tich cua ban,\" cap long may khe nhuong len, \"nhung chien tich cua ban. Toi nguong mo khao khat quyen luc do. Khong, dung choi,\" ho noi, khe xoay chiec ly, \"ban lam rat gioi, va do la ly do chung ta dang ngoi noi chuyen.\"\n\nHo can ly roi noi: \"Toi rat muon chung ta hop tac.\"",
+      "opts_en": [
+        "Continue",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc",
+        "Tu choi"
+      ]
+    },
+    "cpmOfferTextBarUW2": {
+      "en": "\"I require a steady supply of $cpm_needed units of $cpm_commodityName from a colonial administrator who is willing to ensure reliability by any means necessary.\"\n\n\"Any.\" $HeOrShe pounds $hisOrHer glass on the table to emphasize the point. \n\n\"My organization would expect a first delivery within $cpm_missionCycles cycles. Once established, I would arrange for monthly payments of $cpm_monthlyPayment credits over $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n$HeOrShe pours two glasses from the bottle. \"If you agree, I will accept you on your word.\" $HeOrShe produces a chilling smile and motions toward the glasses. \"This partnership could prove to be very profitable, $playerName.\" ",
+      "vi_old": "\"Toi doi hoi mot nguon cung on dinh gom $cpm_needed don vi $cpm_commodityName tu mot quan tri vien thuoc dia san sang dam bao do tin cay bang moi gia.\"\n\n\"Moi gia.\" Ho dan manh chiec ly xuong ban de nhan manh.\n\n\"To chuc cua toi se cho chuyen hang dau tien trong vong $cpm_missionCycles chu ky. Khi da di vao ne nep, toi se sap xep chi tra hang thang $cpm_monthlyPayment credits trong $cpm_contractCycles chu ky, tong cong $cpm_totalPayment credits.\"\n\nHo rot hai ly tu chai ruou. \"Neu ban dong y, toi se tin vao loi hua cua ban.\" Mot nu cuoi lanh toat hien tren moi khi ho ra hieu ve phia hai chiec ly. \"Moi quan he hop tac nay co the mang lai loi nhuan khong lo day, $playerName.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "cpmOfferTextContactUW": {
+      "en": "\"I require a steady supply of $cpm_needed units of $cpm_commodityName from a colonial administrator who is willing to ensure reliability by any means necessary. My organization would expect your operation to be set up within $cpm_missionCycles cycles. Once established, I would make monthly payments to you of $cpm_monthlyPayment credits. These would continue for $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n\"If you agree, I will accept you on your word,\" $heOrShe says. \"We make a good team, $playerName. Who would dare stand against such a partnership?\" $HeOrShe produces a chilling smile.",
+      "vi_old": "\"Toi doi hoi mot nguon cung on dinh gom $cpm_needed don vi $cpm_commodityName tu mot quan tri vien thuoc dia san sang dam bao do tin cay bang moi gia. To chuc cua toi mong doi co so cua ban duoc thiet lap trong vong $cpm_missionCycles chu ky. Sau khi on dinh, toi se chuyen cho ban $cpm_monthlyPayment credits moi thang. Khoan nay keo dai trong $cpm_contractCycles chu ky, tong cong $cpm_totalPayment credits.\"\n\n\"Neu ban dong y, toi se tin vao loi hua cua ban,\" ho noi. \"Chung ta la mot cap bai trung tuyet voi, $playerName. Ai dam dung ra can duong mot lien minh nhu vay chu?\" Ho no mot nu cuoi lanh leo.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_016",
+    "count": 74
+  },
+  "items": {
+    "SD7SgaBairdOut5b": {
+      "en": "He's as safe as can be hoped for someone in his position. Baird won't throw him out an airlock, nor will she let his life be wasted.\n\nAnahita Baird may be ambitious, but she's no Macario."
+    },
+    "SD7SgaBairdOut5a": {
+      "en": "* * *\n\nThe junior agent who met you in the reception lounge taps at a datapad, then pauses.\n\n\"Oh, that's funny. You're the second person today who asked about Cyrino. He must be doing some exciting work! He's an Assistant Academician in Post-Collapse History. Here, I'll transmit the office address to your datapad. Our wayfinding assistant will guide you to his office.\"\n\nThey smile, pleased to be so helpful.",
+      "opts": [
+        "Find his office",
+        "\"Wait, who else was looking for Hercules? Baird?\""
+      ]
+    },
+    "SD7SgaOption": {
+      "opts": [
+        "Ask about meeting Hercules Cyrino"
+      ]
+    },
+    "SD7SgaOptionSel": {
+      "en": "They tap a datapad, then pause.\n\n\"Oh, that's funny. You're the second person today who asked about Cyrino. He must be doing some exciting work! He's an Assistant Academician in Post-Collapse History. Here, I'll transmit the office address to your datapad. Our wayfinding assistant will guide you to his office.\"\n\nThey smile, pleased to be so helpful.",
+      "opts": [
+        "Find his office",
+        "\"Wait, who else was looking for Hercules?\""
+      ]
+    },
+    "SD7SgaOptionAskWhoElse": {
+      "en": "\"Oh, um.\" The junior agent scratches their chin.\n\n\"A man. He was... tall. Er, taller than me, anyway. He seemed nice? I didn't really pay attention, sorry. I talk to a lot of people when I'm on-shift.\"\n\n\"Is he a friend of yours?\"",
+      "opts": [
+        "\"Yeah. A friend. I'll go catch up.\"",
+        "\"I'm not sure yet. Thanks for your help.\""
+      ]
+    },
+    "SD7SgaOptionAskWhoElseBaird": {
+      "en": "\"The provost? Oh no, ha-ha. She wouldn't need to talk to me.\" The junior looks at their datapad, thinking.\n\n\"It was a man. He was... tall. Er, taller than me, anyway. He seemed nice? I didn't really pay attention, sorry. I talk to a lot of people when I'm on-shift.\"\n\n\"Is he a friend of yours?\"",
+      "opts": [
+        "\"Yeah. A friend. I'll go catch up.\"",
+        "\"I'm not sure yet. Thanks for your help.\""
+      ]
+    },
+    "SD7SgaOptionAskWhoElse2a": {
+      "en": "\"Good luck!\" the junior agent says as you're walking away."
+    },
+    "SD7SgaOptionAskWhoElse2b": {
+      "en": "\"You're welcome!\" the junior agent calls out as you're walking away."
+    },
+    "SD7SgaSeeHercules": {
+      "en": "With the help of the academy's wayfinding agent software you soon find yourself standing outside Hercules' office.\n\nThis appears to be an afterthought of architecture, a warren of low-level academicians crammed into an oddly shaped volume around some vast piece of life support infrastructure embedded within (and partly without) the station's outer hull.\n\nThere are two names on the door:",
+      "opts": [
+        "Knock"
+      ]
+    },
+    "SD7SgaSeeHercules2": {
+      "en": "An unfamiliar face appears, looking annoyed.\n\n\"It's not office hours. If yo-\"\n\nShe realizes that you're not a student of the academy, and the annoyed look takes a turn toward skepticism.\n\n\"$PlayerSirOrMadam. Um. Can I help you?\"",
+      "opts": [
+        "\"Is Academician Cyrino in?\""
+      ]
+    },
+    "SD7SgaSeeHercules3": {
+      "en": "\"Assistant Academician. The distinction... never mind. Yes, he's here.\"\n\nWith that, Assistant Academician Benoit (you presume) allows the door to open fully and, with an eyeroll, retreats to a workstation crammed into one half of the small office.\n\nAt a second workstation, a young man with a familiar look is concentrating on a dense cloud of holo-text.",
+      "opts": [
+        "Enter the office"
+      ]
+    },
+    "SD7SgaTalkHercules1": {
+      "en": "His desk is tidy, loose items neatly secured, spacer-style. Hercules collapses his holodisplay with a tap, then meets your eyes.\n\n\"Ah, hello, I'm Assistant Academician Cyrino. Make yourself comfortable, um-\"\n\nHe gestures toward a rolling stool that appears to be shared between the two academicians for what guests they receive. It doesn't look comfortable."
+    },
+    "SD7SgaTalkHercules1openA": {
+      "en": "\"You were looking for... me?\""
+    },
+    "SD7SgaTalkHercules1openB": {
+      "en": "\"Is this about...\" He catches himself. \"I mean, what is this about?\""
+    },
+    "SD7SgaTalkHercHub1Baird": {
+      "opts": [
+        "\"Did Provost Baird talk to you already?\""
+      ]
+    },
+    "SD7SgaTalkHercHub1A": {
+      "opts": [
+        "\"You're from Nova Maxios, right?\""
+      ]
+    },
+    "SD7SgaTalkHercHub1A3": {
+      "opts": [
+        "\"Provost Baird spoke with you.\""
+      ]
+    },
+    "SD7SgaTalkHercHub1A2": {
+      "opts": [
+        "\"Did someone else come looking for you? A stranger from outside the Academy?\""
+      ]
+    },
+    "SD7SgaTalkHercHub1B": {
+      "opts": [
+        "\"Is there somewhere we can have a private discussion?\""
+      ]
+    },
+    "SD7SgaTalkHercHub1C": {
+      "opts": [
+        "\"Assistant Academician Benoit. I'm going to have to ask you to leave.\""
+      ]
+    },
+    "SD7SgaTalkHercHub1D": {
+      "opts": [
+        "\"I need to tell you something important. You may be in danger.\""
+      ]
+    },
+    "SD7SgaTalkHercHub1E": {
+      "opts": [
+        "\"Do you know you're a clone of Philip Andrada?\""
+      ]
+    },
+    "SD7SgaTalkHercHub1F": {
+      "opts": [
+        "\"You bear the immortal blood of the Supreme Executor, Philip Andrada.\""
+      ]
+    },
+    "SD7SgaTalkHercHub1B2": {
+      "opts": [
+        "\"Did she call you 'Herc'?\""
+      ]
+    },
+    "SD7SgaTalkHercHerc": {
+      "en": "\"It's a nickname,\" he says.",
+      "opts": [
+        "\"I see. As I was saying...\"",
+        "\"Alright, Herc.\"",
+        "\"Are you two...\""
+      ]
+    },
+    "SD7SgaTalkHercHerc2a": {
+      "en": "He crosses his arms."
+    },
+    "SD7SgaTalkHercHerc2b": {
+      "en": "He gives you a look.\n\n\"Most people around here just call me 'Cyrino' or 'assistant academician'.\""
+    },
+    "SD7SgaTalkHercHerc2c": {
+      "en": "\"We share an office,\" he says quickly. \"That's it.\"\n\n\"You came here for something important?\""
+    },
+    "SD7SgaTalkHercBaird": {
+      "en": "He glances at Benoit, who is pointedly building her own cloud of arcane glyphs.\n\n\"I don't know what you're talking about,\" he says.",
+      "opts": [
+        "\"Yes you do. Do you want this to be a private conversation?\"",
+        "Let it go"
+      ]
+    },
+    "SD7SgaTalkHercBairdB": {
+      "en": "\"I don't know what you're talking about,\" he says.",
+      "opts": [
+        "\"Yes you do. Do you want this to be a private conversation?\"",
+        "Let it go"
+      ]
+    },
+    "SD7SgaTalkHercBaird2": {
+      "en": "He looks at you expectantly.\n\nTrying not to look nervous."
+    },
+    "SD7SgaTalkHercNovaMaxios": {
+      "en": "He glances at Benoit, who is pointedly building her own cloud of arcane glyphs.\n\n\"Yes, I am.\" He pauses.\n\n\"Um, what's this about? Is it about... Is there some kind of problem?\""
+    },
+    "SD7SgaTalkHercNovaMaxiosB": {
+      "en": "\"Yes. Yes I am.\" He pauses. \"What's this about? Is it about... Is there some kind of problem?\""
+    },
+    "SD7SgaTalkHercNovaMaxiosC": {
+      "en": "\"Yes I am.\" He pauses. \"Is it about... Is there some kind of problem?\""
+    },
+    "SD7SgaTalkHercMakeItPrivate": {
+      "en": "In response, Benoit's holodisplay shuts down and she looks over at the two of you. \n\n\"Look,\" she says. \"It sounds like you've got some personal news to deliver here, so I'll clear out for a few.\"\n\nHercules begins to speak, but Benoit interrupts, standing. \"It's fine, Herc. I need to go grab something with caffeine in it anyway. I'll be back in 15.\"\n\nShe slips past the stool and lets the door close gently behind her."
+    },
+    "SD7SgaTalkHercPleaseLeave": {
+      "en": "Benoit's holodisplay shuts down and she gives Hercules a can-you-believe-this-guy look. \n\n\"It sounds like you've got some kind of important personal news to deliver,\" she says. \"So I'll clear out for a few.\"\n\nHercules begins to speak, but Benoit interrupts, standing. \"It's fine, Herc. Buy me a tea later to make up for it.\"\n\nThe door is closed assertively behind you. Hercules takes a deliberate breath then returns his attention to you.\n\n\"She'll be fine. You were saying?\""
+    },
+    "SD7SgaTalkHercStrangerBenoit": {
+      "en": "\"I don't think-\" He pauses, looks over at Benoit.\n\nShe speaks. \"There was that man who stopped by earlier, when you were getting food, remember? He wasn't from the Academy...\"\n\nHercules frowns, turning his eyes back to you. Looking at you anew as his body tenses. You can tell, now, that he's been in more than one fight. In the passing of a long moment he concludes that you are not a threat.\n\nNot immediately, at least.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercStrangerBenoitG": {
+      "en": "\"I don't think-\" He pauses, looks over at Benoit.\n\nShe speaks. \"There was that man who stopped by earlier, when you were getting food, remember? He wasn't from the Academy...\"\n\nHercules frowns, turning his eyes back to you. \"I also got a comms from a very strange...\"\n\nHe looks at you anew as his body tenses. You can tell, now, that he's been in more than one fight. In the passing of a long moment he concludes that you are not a threat.\n\nNot immediately, anyway.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercStrangerBenoit2": {
+      "en": "He looks at you full-on. \"We need to talk.\"\n\n\"Erdene.\" There it is. A hint of the Andrada in his tone. Then it softens. \"Give me the room for 15?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercStrangerBenoit3": {
+      "en": "\"Oh... kay. I wanted some tea anyway.\"\n\nBenoit hits an off-command on her workstation and slips around you to leave the office. She pauses at the door.\n\n\"If you want me to call security...\"\n\nHercules shakes his head. \"It's fine. I'll deal with it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercStrangerBenoit4": {
+      "en": "The door closes.\n\nHe frowns, watching you.\n\n\"Who are you?\" he demands, a shot across your bow.\n\nAnd there, there is the Andrada steel in his voice. That's the voice that commanded war fleets burning in the skies of Askonian worlds.",
+      "opts": [
+        "\"$playerName. But that's the wrong question.\""
+      ]
+    },
+    "SD7SgaTalkHercStranger": {
+      "en": "\"No, I don't-\" He pauses.\n\n\"Actually, yes. Erdene said someone stopped by earlier asking for me. I was getting something to eat, and...\"\n\nHe frowns, pulling back slightly. Looking at you anew as his body tenses. You can tell, despite his academic bearing, that he's been in more than one fight. You can also tell, in the passing of a long moment, that he's concluded you are not a threat. Not immediately, anyway.\n\n\"Who are you?\" he demands.\n\nThere's the Andrada steel. That's the voice that commanded warfleets burning in the skies of Askonian worlds.",
+      "opts": [
+        "\"$playerName. But that's the wrong question.\""
+      ]
+    },
+    "SD7SgaTalkHercStrangerG": {
+      "en": "\"I received a very strange comms from...\" He pauses, and reconsiders.\n\n\"Actually, yes. Erdene said someone stopped by earlier asking for me. I was getting something to eat, and...\"\n\nHe frowns, pulling back slightly. Looking at you anew as his body tenses. You can tell, despite his academic bearing, that he's been in more than one fight. You can also tell, in the passing of a long moment, that he's concluded you are not a threat. Not immediately, anyway.\n\n\"Who are you?\" he demands.\n\nThere's the Andrada steel. That's the voice that commanded warfleets burning in the skies of Askonian worlds.",
+      "opts": [
+        "\"$playerName. But that's the wrong question.\""
+      ]
+    },
+    "SD7SgaTalkHercStrangerBaird": {
+      "en": "\"Yes.\" He pauses. \"Erdene said someone stopped by earlier asking for me. I was getting something to eat, and...\"\n\nHe frowns, pulling back slightly. Looking at you anew as his body tenses. You can tell, despite his academic bearing, that he's been in more than one fight. You can also tell, in the passing of a long moment, that he's concluded you are not a threat. Not immediately, anyway.\n\n\"Who are you?\" he demands.\n\nThere's the Andrada steel. That's the voice that commanded warfleets burning in the skies of Askonian worlds.",
+      "opts": [
+        "\"$playerName. But that's the wrong question.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaSlow": {
+      "en": "\"Danger?\" You can see him tense, a threat assessment playing over his face in a brief flash.\n\nA student joke- who set this up? No, the gravity you carry yourself with doesn't support that conclusion. Maybe you're a crank, brain garbled by too long moldering in an unsavory corner of the dark hypernet. But again, your demeanor is wrong - your uniform tidy, hygiene unlapsed.\n\nHe's been in a fight before, you can tell; and you can tell in the passing of a long moment that he's concluded you are not the threat.\n\n\"Who are you?\" he demands.\n\nThere's the Andrada steel. That's the voice that commanded warfleets burning in the skies of Askonian worlds.",
+      "opts": [
+        "\"$playerName. But that's the wrong question.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaSlowB": {
+      "en": "\"Danger,\" he says the word.\n\nA threat assessment plays over his face, but not surprise. He's been in a fight before. He was ready. And of course - Baird told him something.\n\n\"She didn't send you, did she. Who are you?\" he demands.\n\nThere's the Andrada steel. That's the voice that commanded warfleets burning in the skies of Askonian worlds.",
+      "opts": [
+        "\"$playerName. Baird didn't actually tell you, did she.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaSlow2": {
+      "en": "Your name means nothing to him.\n\nThe next question is in his eyes, but he doesn't want to be the one to ask it. As if to do so would be exposing a weakness.",
+      "opts": [
+        "\"I'll say it, then. Do you know who you are?\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaSl2b": {
+      "en": "Your confirmation is in his eyes. Baird told him something to get him scared, but not everything.\n\nHe badly wants to know what's going on, but doesn't want to ask. As if to do so would be exposing a weakness.",
+      "opts": [
+        "\"Do you know who you are?\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaSlow3": {
+      "en": "He swallows. Blinks. Eyes hard. Waiting you out.",
+      "opts": [
+        "\"Hercules. You're a clone of Philip Andrada.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaSlow4": {
+      "en": "His expression is fascinating.\n\nNotably, he is not struck senseless, not really. You watch each step as he processes your statement.\n\nSkepticism. Dismissal. Anything but the truth. Not the truth. Two seconds have passed.\n\nHe knows. His eyes go unfocused and his mouth opens; rapid shallow breaths."
+    },
+    "SD7SgaTalkHercTellAndradaSl4bd": {
+      "en": "His expression is fascinating.\n\nNotably, he is not struck senseless, not really. You watch each step as he processes your statement.\n\nSkepticism, at first. Some student joke. But no, not with Baird's attention. Not with someone who has your gravity and demeanor. He blinks as his mind raises theories and is forced to dismiss them. Anything but the truth. Not the truth. Two seconds have passed.\n\nHe knows. His eyes go unfocused and his mouth opens; rapid shallow breaths."
+    },
+    "SD7SgaTalkHercTellAndrada": {
+      "en": "His expression is fascinating.\n\nNotably, he is not struck senseless, not really.\n\nSkepticism, at first. Another student joke. Who set this up? But no, your gravity and demeanor support that scenario. Dismissal, next: You're some crank, developed a theory after your brain was garbled by unsavory corners of the hypernet. But again, your demeanor is wrong - your uniform, too tidy. No lapsed hygiene, no signs of chem abuse. He blinks as his mind raises theories and is forced to dismiss each in turn.\n\nOnly a second or two has passed. But he knows. Not exactly why, or how, but...\n\nHis eyes go unfocused and his mouth opens; rapid shallow breaths.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercTellAndradaNoB": {
+      "en": "His expression is fascinating.\n\nNotably, he is not struck senseless, not really.\n\nSkepticism, at first. Another student joke. Who set this up? But no, your gravity and demeanor support that scenario. Dismissal, next: You're some crank, developed a theory after your brain was garbled by unsavory corners of the dark hypernet. But again, your demeanor is wrong - your uniform, too tidy. No lapsed hygiene, no signs of chem abuse. He blinks as his mind raises theories and is forced to dismiss each in turn.\n\nOnly a second or two has passed. But he knows. Not exactly why, or how, but...\n\nHis eyes go unfocused and his mouth opens; rapid shallow breaths."
+    },
+    "SD7SgaTalkHercTellAndrada2": {
+      "en": "\"Ha-ha! That's a good one.\" Assistant Academician Benoit peers over her wall of text.\n\n\"You should see your face, Herc.\"\n\n\"Erdene.\" He speaks without turning to her, a hint of Andrada steel coming through in his voice. \"Give me 15.\" His voice softens. \"Please. I need the room with-\"\n\nHe turns to her, eyes finally focused. \"We...\" He looks back at you. \"We need to talk.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercTellAndrada3": {
+      "en": "\"Oh... kay. I wanted some tea anyway.\" Benoit hits a lock-command on her workstation then slips past you to leave the office. And pauses.\n\n\"If you want me to get security...\"\n\nHercules shakes his head. \"It's fine. I'll deal with it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SgaTalkHercTellAndrada4": {
+      "en": "The door closes. He's staring at you."
+    },
+    "SD7SgaTalkHercTellAndHubOptBd": {
+      "opts": [
+        "\"Baird told you there was danger, didn't she. But not why.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptA": {
+      "opts": [
+        "\"Want proof? I've got the intel file. On you.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptAb": {
+      "opts": [
+        "\"You should read the intel file. On you.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptB": {
+      "opts": [
+        "\"Feeling okay? Need a moment?\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptC": {
+      "opts": [
+        "\"I'm curious, how's it feel to be the clone of a mass-murdering dictator?\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptCsd": {
+      "opts": [
+        "\"I'm curious, how does it feel to... to BE one of the greatest men of our era?"
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptCa": {
+      "opts": [
+        "\"I'm here to make sure you're not another Philip Andrada.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptCb": {
+      "opts": [
+        "\"I'm here to help you. Prepare you.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptD": {
+      "opts": [
+        "\"You might be in danger.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptE": {
+      "opts": [
+        "\"Your life is in danger.\""
+      ]
+    },
+    "SD7SgaTalkHercTellAndHubOptG": {
+      "opts": [
+        "\"You're being targeted for assassination.\""
+      ]
+    },
+    "SD7SgaTellAndHubOptNotAnother": {
+      "en": "\"Why would I... look, captain,\" he says. \"All I want to do is be left alone and study history.\""
+    },
+    "SD7SgaTellAndHubOptPrepare": {
+      "en": "\"Prepare me? For what? I'm a historian,\" he says. \"I study history.\" "
+    },
+    "SD7SgaTellAndHubOptBdsel": {
+      "en": "His eyes are wide. \"She said there was a threat against me. Security would come check- I thought it was... well, not this.\""
+    },
+    "SD7SgaTellAndHubOptAsel": {
+      "en": "A pause.\n\n\"Yes.\" Then, \"Please.\"",
+      "opts": [
+        "Transfer the file"
+      ]
+    },
+    "SD7SgaTellAndHubOptAsel3": {
+      "en": "He takes a couple minutes to skim the summaries; he's quick. A trained researcher.\n\nHe sighs, leans back, and rubs his eyes.\n\n\"Okay,\" he says. \"This is... comprehensive. Where'd you get it?\"",
+      "opts": [
+        "\"To make a long story short, Dolos Macario.\""
+      ]
+    },
+    "SD7SgaTellAndHubOptAsel4": {
+      "en": "\"The Chief High Inspector-General of the Sindrian Diktat. The Spider of Sindria,\" he says. To his credit, Hercules only looks a little sick to his stomach.\n\n\"That isn't good.\"\n\nHe looks away for a moment. Then back.\n\n\"Are you working for him?\"",
+      "opts": [
+        "\"Not as such. I'm here of my own initiative.\""
+      ]
+    },
+    "SD7SgaTellAndHubOptAsel4return2": {
+      "en": "\"To do what, exactly?\""
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "meta": {
+    "source": "data/strings/descriptions.csv",
+    "mode": "add_diacritics",
+    "part": "descriptions_015",
+    "count": 79
+  },
+  "items": {
+    "SHIP_SYSTEM::canister_flak::text1": {
+      "en": "Fires a large number of flak canisters with variable-timed proximity fuses all around the ship.",
+      "vi_old": "Xa hang loat hop dan Flak co ngoi tiep can ra xung quanh tau."
+    },
+    "SHIP_SYSTEM::canister_flak::text2": {
+      "en": "Defensive",
+      "vi_old": "Phong thu"
+    },
+    "SHIP_SYSTEM::canister_flak::text3": {
+      "en": "Fires a large number of flak canisters with variable-timed proximity fuses all around the ship. Each canister deals 200 High Explosive damage in an area and is targeted to avoid friendly fire.",
+      "vi_old": "Xa hang loat hop dan Flak quanh tau: moi hop gay 200 sat thuong no (pha giap) dien rong, tranh dong minh."
+    },
+    "SHIP_SYSTEM::phaseteleporter::text1": {
+      "en": "The ship instantly teleports to any desired nearby location.",
+      "vi_old": "Dich chuyen tuc thoi tau toi diem chon o gan."
+    },
+    "SHIP_SYSTEM::phaseteleporter::text2": {
+      "en": "Movement",
+      "vi_old": "Di chuyen"
+    },
+    "SHIP_SYSTEM::phaseteleporter::text3": {
+      "en": "The ship instantly teleports to any desired nearby location.",
+      "vi_old": "Dich chuyen tuc thoi toi diem chon o gan."
+    },
+    "SHIP_SYSTEM::displacer::text1": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system slowly builds up to three charges which can then be expended in short order.",
+      "vi_old": "Dich chuyen ngan theo huong dang bay. Tich toi da 3 luot dung."
+    },
+    "SHIP_SYSTEM::displacer::text2": {
+      "en": "Movement",
+      "vi_old": "Di chuyen"
+    },
+    "SHIP_SYSTEM::displacer::text3": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system can store up to three charges at once.",
+      "vi_old": "Dich chuyen ngan theo huong dang bay. Tich toi da 3 luot."
+    },
+    "SHIP_SYSTEM::displacer_degraded::text1": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system slowly builds up to two charges which can then be expended in short order.",
+      "vi_old": "Dich chuyen ngan theo huong dang bay. Tich toi da 2 luot dung."
+    },
+    "SHIP_SYSTEM::displacer_degraded::text2": {
+      "en": "Movement",
+      "vi_old": "Di chuyen"
+    },
+    "SHIP_SYSTEM::displacer_degraded::text3": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system can store up to two charges at once.",
+      "vi_old": "Dich chuyen ngan theo huong dang bay. Tich toi da 2 luot."
+    },
+    "SHIP_SYSTEM::drone_pd::text1": {
+      "en": "Deploys a large number of laser-armed defensive drones. The drones can be ordered to closely guard the ship or roam freely around it.",
+      "vi_old": "Tha nhieu drone phong thu (PD) gan laser; co the chon bay sat bao ve hay tuan tra tu do."
+    },
+    "SHIP_SYSTEM::drone_pd::text2": {
+      "en": "Drones (high tech)",
+      "vi_old": "Drone (cong nghe cao)"
+    },
+    "SHIP_SYSTEM::drone_pd::text3": {
+      "en": "Deploys a large number of laser-armed defensive drones.",
+      "vi_old": "Tha nhieu drone phong thu (PD) gan laser."
+    },
+    "SHIP_SYSTEM::drone_pd_x2::text1": {
+      "en": "Deploys several defensive drones armed with light machine guns. The drones can be ordered to closely guard the ship or roam freely around it.",
+      "vi_old": "Tha nhieu drone phong thu (PD) gan Light Machine Gun; bao ve sat tau hoac bay tu do."
+    },
+    "SHIP_SYSTEM::drone_pd_x2::text2": {
+      "en": "Drones (midline)",
+      "vi_old": "Drone (tam trung)"
+    },
+    "SHIP_SYSTEM::drone_pd_x2::text3": {
+      "en": "Deploys several defensive drones armed with light machine guns.",
+      "vi_old": "Tha nhieu drone phong thu (PD) gan sung may nhe."
+    },
+    "SHIP_SYSTEM::drone_borer::text1": {
+      "en": "Deploys several combat-modified mining drones. The drones are highly autonomous and capable of operating far from the mothership.",
+      "vi_old": "Tha cac drone dao mo do lai de chien dau, hoat dong xa tau me."
+    },
+    "SHIP_SYSTEM::drone_borer::text2": {
+      "en": "Drones (low tech)",
+      "vi_old": "Drone (cong nghe thap)"
+    },
+    "SHIP_SYSTEM::drone_borer::text3": {
+      "en": "Deploys several combat-modified drones armed with mining lasers. Drones have long operating range.",
+      "vi_old": "Tha cac drone gan laser dao mo. Tam hoat dong rong."
+    },
+    "SHIP_SYSTEM::drone_sensor::text1": {
+      "en": "Deploys a pair of drones whose on-board sensors improve the ship's weapon and sensor range. Each drone is also armed with an ion cannon.",
+      "vi_old": "Tha cap drone tang tam ban vu khi va tam radar cho tau. Moi drone kem 1 Ion Cannon."
+    },
+    "SHIP_SYSTEM::drone_sensor::text2": {
+      "en": "Drones (high tech)",
+      "vi_old": "Drone (cong nghe cao)"
+    },
+    "SHIP_SYSTEM::drone_sensor::text3": {
+      "en": "Deploys a pair of drones that improve the ship's weapon and sensor range. Each drone is also armed with an ion cannon.",
+      "vi_old": "Tha cap drone tang tam ban va radar. Moi drone co 1 Ion Cannon."
+    },
+    "SHIP_SYSTEM::ammofeed::text1": {
+      "en": "Activates an advanced - but jamming-prone - mechanism for quickly delivering ammo to the ship's ballistic weapon emplacements. The mechanism must be re-calibrated and cooled before it can be used again.",
+      "vi_old": "Tang toc nap dan cuc nhanh cho vu khi vat ly (de ket nen phai hieu chinh va lam mat lai sau khi dung)."
+    },
+    "SHIP_SYSTEM::ammofeed::text2": {
+      "en": "Offensive",
+      "vi_old": "Tan cong"
+    },
+    "SHIP_SYSTEM::ammofeed::text3": {
+      "en": "Provides a flux cost reduction and a brief boost to the rate of fire of all ballistic weapons.",
+      "vi_old": "Giam chi phi Flux va tang ngan han toc do ban cho vu khi vat ly."
+    },
+    "SHIP_SYSTEM::emp::text1": {
+      "en": "Activates an EMP generator. Nearby missiles, fighters, weapon emplacements and engines of enemy ships are all targeted and can be disabled in short order.\n\nUnfortunately, on-board weapon systems must be shut down to provide power for this device. The EMP pulses are also not very effective against enemy shields.",
+      "vi_old": "Phat tia set EMP lam liet ten lua, tiem kich, vu khi va dong co dich o gan.\n\nNhuoc diem: tat vu khi tau minh khi bat va bi khien dich chan gan het."
+    },
+    "SHIP_SYSTEM::emp::text2": {
+      "en": "Special",
+      "vi_old": "Dac biet"
+    },
+    "SHIP_SYSTEM::emp::text3": {
+      "en": "Generates lightning arcs that quickly knock out enemy missiles, weapons, and engines within range. Mostly negated by shields.",
+      "vi_old": "Phat tia set khoa ten lua, vu khi va dong co dich trong tam. Kem hieu qua truoc khien."
+    },
+    "SHIP_SYSTEM::phasecloak::text1": {
+      "en": "Temporarily moves the ship into an alternate dimension known as p-space. The ship can still be detected by its phase coil emissions, but can not be hit by any weapons. Flux can not be dissipated in p-space, resulting in a constant buildup that forces the ship to come back to normal space eventually. Subjective time passes more quickly for the ship and its crew while in p-space.\n\nThe phase cloak generator is large and has significant power requirements, and so generally replaces shields as a ship's primary means of defense.",
+      "vi_old": "Dua tau vao p-space: ne sach moi don tan cong va tua nhanh thoi gian cho tau. Khong the xa Flux va hard Flux tang lien tuc den khi phai hien hinh.\n\nThuong thay the khien lam phong thu chinh."
+    },
+    "SHIP_SYSTEM::phasecloak::text2": {
+      "en": "Special",
+      "vi_old": "Dac biet"
+    },
+    "SHIP_SYSTEM::phasecloak::text3": {
+      "en": "Moves the ship into an alternate dimension where time passes more quickly. Ship can not be hit by any weapons; builds up hard flux while active.",
+      "vi_old": "Vao p-space (thoi gian nhanh hon): bat tu truoc dan nhung tich hard Flux khi bat."
+    },
+    "SHIP_SYSTEM::drone_terminator::text1": {
+      "en": "Deploys a single advanced drone that features a phase cloak, a modified phase skimmer, and an arsenal of weapons that would be impressive even on a heavy fighter.\n\nEven more impressive is the mini-fac that's capable of producing replacement drones in combat, ensuring that the host ship is not without escort for long.\n\nThe drone also possesses an aggressive delta-level AI personality that allows it to roam much farther from the mothership than most other drone systems - that are either entirely on remote-control, or feature a sub-gamma personality at best.\n\nThis design is also unique in that it was created through the cooperation of two rival corporations. Fabrique Orbitale provided the chassis and system designs, while Tri-Tachyon experts were responsible for the controlling AI.",
+      "vi_old": "Tha 1 drone sieu cap co phase cloak, phase skimmer va hoa luc ngang tiem kich hang nang. Mat se duoc tu che tao lai ngay trong tran.\n\nAI cap delta hieu chien nen bay rat xa tau me. San pham hop tac giua Fabrique Orbitale va Tri-Tachyon."
+    },
+    "SHIP_SYSTEM::drone_terminator::text2": {
+      "en": "Drone (attack)",
+      "vi_old": "Drone (tan cong)"
+    },
+    "SHIP_SYSTEM::drone_terminator::text3": {
+      "en": "Deploys a single highly advanced drone. The drone will be slowly rebuilt if it's destroyed.",
+      "vi_old": "Tha 1 drone sieu cap. Tu che tao lai cham neu bi ban ha."
+    },
+    "SHIP_SYSTEM::reservewing::text1": {
+      "en": "Deploys reserve fighters that can fight for a short time before returning to the carrier, temporarily doubling the number of fighters in the wing.",
+      "vi_old": "Goi them tiem kich du bi trong thoi gian ngan, tam gap doi quan so phi doi."
+    },
+    "SHIP_SYSTEM::reservewing::text2": {
+      "en": "Carrier",
+      "vi_old": "Tau san bay"
+    },
+    "SHIP_SYSTEM::reservewing::text3": {
+      "en": "Deploys reserve fighters that can fight for a short time before returning to the carrier, temporarily doubling the number of fighters in the wing.",
+      "vi_old": "Goi tiem kich du bi tam thoi, gap doi quan so phi doi."
+    },
+    "SHIP_SYSTEM::targetingfeed::text1": {
+      "en": "Sends real-time targeting data to fighter wings from this carrier, temporarily increasing their damage.",
+      "vi_old": "Truyen du lieu ngam ban truc tiep cho tiem kich cua tau nay, tam tang sat thuong."
+    },
+    "SHIP_SYSTEM::targetingfeed::text2": {
+      "en": "Carrier",
+      "vi_old": "Tau san bay"
+    },
+    "SHIP_SYSTEM::targetingfeed::text3": {
+      "en": "Sends real-time targeting data to fighter wings from this carrier, temporarily increasing their damage.",
+      "vi_old": "Truyen du lieu ngam ban cho tiem kich cua tau, tam tang sat thuong."
+    },
+    "SHIP_SYSTEM::recalldevice::text1": {
+      "en": "Teleports all fighters back to the carrier, allowing them to be quickly refitted and relaunched.",
+      "vi_old": "Dich chuyen toan bo tiem kich ve tau san bay de nap lai va xuat kich nhanh."
+    },
+    "SHIP_SYSTEM::recalldevice::text2": {
+      "en": "Carrier",
+      "vi_old": "Tau san bay"
+    },
+    "SHIP_SYSTEM::recalldevice::text3": {
+      "en": "Teleports all fighters back to the carrier, allowing them to be quickly refitted and relaunched.",
+      "vi_old": "Dich chuyen moi tiem kich ve tau de nap va phong lai nhanh."
+    },
+    "SHIP_SYSTEM::energy_lash::text1": {
+      "en": "Fires a voltaic arc at the targeted ship, powering and activating certain ship systems.\n\nWhen targeting an enemy ship, deals EMP damage. Can hit, and briefly overloads phased targets.",
+      "vi_old": "Ban tia dien kich hoat he thong dac biet tren tau dong minh.\n\nBan trung dich se gay EMP; ban trung va gay qua tai (Overload) ngan ca muc tieu dang phase."
+    },
+    "SHIP_SYSTEM::energy_lash::text2": {
+      "en": "Special",
+      "vi_old": "Dac biet"
+    },
+    "SHIP_SYSTEM::energy_lash::text3": {
+      "en": "Activates certain ship systems on targeted friendly ships. When targeting an enemy, deals EMP damage. Can hit, and briefly overloads phased targets.",
+      "vi_old": "Kich hoat he thong dong minh. Ban dich gay EMP, trung va qua tai (Overload) ngan muc tieu dang phase."
+    },
+    "SHIP_SYSTEM::displacer_threat::text1": {
+      "en": "Teleports the ship a short distance in the direction it's traveling.",
+      "vi_old": "Dich chuyen ngan theo huong dang bay."
+    },
+    "SHIP_SYSTEM::displacer_threat::text2": {
+      "en": "Movement",
+      "vi_old": "Di chuyen"
+    },
+    "SHIP_SYSTEM::displacer_threat::text3": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system is only charged when the ship is hit by an Energy Lash.",
+      "vi_old": "Dich chuyen ngan theo huong dang bay. Chi nap luot khi trung Energy Lash."
+    },
+    "SHIP_SYSTEM::incursion_mode::text1": {
+      "en": "Increases the ship's top speed, flux dissipation, and charge regeneration rate, as well as overall aggressiveness.",
+      "vi_old": "Tang toc do toi da, toc do xa Flux, toc do hoi luot va do mau chien cua tau."
+    },
+    "SHIP_SYSTEM::incursion_mode::text2": {
+      "en": "Offensive",
+      "vi_old": "Tan cong"
+    },
+    "SHIP_SYSTEM::incursion_mode::text3": {
+      "en": "Increases the ship's top speed, flux dissipation, and charge regeneration rate, as well as overall aggressiveness. The system is only activated when the ship is hit by an Energy Lash.",
+      "vi_old": "Tang toc do, toc do xa Flux, hoi luot va do mau chien. Chi bat khi trung Energy Lash."
+    },
+    "SHIP_SYSTEM::extraction_protocol::text1": {
+      "en": "Increases the ship's top speed and forces it to back off while firing all available weapons. The ship will vent at the end of the maneuver, and all of its ammo and charge using weapons, including missiles, will be reloaded.",
+      "vi_old": "Tang toc lui lai trong khi xa het vu khi kha dung. Xong don se tu xa Flux (Vent) va nap lai moi vu khi dung dan/luot, ke ca ten lua."
+    },
+    "SHIP_SYSTEM::extraction_protocol::text2": {
+      "en": "Defensive",
+      "vi_old": "Phong thu"
+    },
+    "SHIP_SYSTEM::extraction_protocol::text3": {
+      "en": "Increases the ship's top speed and forces it to back off while firing all available weapons. The ship will vent at the end of the maneuver, and all of its ammo and charge using weapons, including missiles, will be reloaded. The system is only activated when the ship is hit by an Energy Lash.",
+      "vi_old": "Tang toc lui lai va xa het vu khi, xong tu xa Flux (Vent) va nap lai moi vu khi/ten lua. Chi bat khi trung Energy Lash."
+    },
+    "SHIP_SYSTEM::fragment_volley::text1": {
+      "en": "Extends the range of non-PD fragment weapons and rapidly fires them.",
+      "vi_old": "Tang tam ban cho vu khi fragment khong phai phong thu (PD) va ban xa lien tiep cuc nhanh."
+    },
+    "SHIP_SYSTEM::fragment_volley::text2": {
+      "en": "Offensive",
+      "vi_old": "Tan cong"
+    },
+    "SHIP_SYSTEM::fragment_volley::text3": {
+      "en": "Extends the range of non-PD fragment weapons and rapidly fires them. The system is only activated when the ship is hit by an Energy Lash, and has a long cooldown.",
+      "vi_old": "Tang tam ban va xa nhanh vu khi fragment (tru phong thu (PD)). Chi bat khi trung Energy Lash, hoi chieu lau."
+    },
+    "SHIP_SYSTEM::construction_swarm::text1": {
+      "en": "Launches a construction swarm that will build a new Threat unit.",
+      "vi_old": "Tha bay tho lap rap them 1 don vi Threat moi."
+    },
+    "SHIP_SYSTEM::construction_swarm::text2": {
+      "en": "Special",
+      "vi_old": "Dac biet"
+    },
+    "SHIP_SYSTEM::construction_swarm::text3": {
+      "en": "Launches a construction swarm that will build a new Threat unit. Reduces the ship's combat readiness.",
+      "vi_old": "Tha bay tho lap rap don vi Threat moi. Giam do san sang chien dau (CR) cua tau."
+    },
+    "SHIP_SYSTEM::convulsive_lunge::text1": {
+      "en": "The projection lunges through n-space, away from danger or towards prey.",
+      "vi_old": "Lao vot qua n-space de ne nguy hiem hoac ap sat con moi."
+    },
+    "SHIP_SYSTEM::convulsive_lunge::text2": {
+      "en": "Movement",
+      "vi_old": "Di chuyen"
+    },
+    "SHIP_SYSTEM::convulsive_lunge::text3": {
+      "en": "The projection lunges through n-space, away from danger or towards prey.",
+      "vi_old": "Lao vot qua n-space de ne nguy hiem hoac ap sat con moi."
+    },
+    "SHIP_SYSTEM::darkened_gaze::text1": {
+      "en": "\"The eye looks upon ruin.\"",
+      "vi_old": "\"Con mat nhin thang vao su huy diet.\""
+    },
+    "SHIP_SYSTEM::darkened_gaze::text2": {
+      "en": "Offensive",
+      "vi_old": "Tan cong"
+    },
+    "SHIP_SYSTEM::darkened_gaze::text3": {
+      "en": "\"The eye looks upon ruin.\"",
+      "vi_old": "\"Con mat nhin thang vao su huy diet.\""
+    },
+    "SHIP_SYSTEM::tenebrous_expulsion::text1": {
+      "en": "The projection expels a large volume of shrouded substrate, confusing targeting systems and blocking lines of fire, then pulls back quickly behind the screen.",
+      "vi_old": "Phun khoi vat chat shrouded lam mu ngam ban va chan duong dan, roi giat nhanh lui ve sau."
+    },
+    "SHIP_SYSTEM::tenebrous_expulsion::text2": {
+      "en": "Defensive",
+      "vi_old": "Phong thu"
+    },
+    "SHIP_SYSTEM::tenebrous_expulsion::text3": {
+      "en": "The projection expels a large volume of shrouded substrate, confusing targeting systems and blocking lines of fire, then pulls back quickly behind the screen.",
+      "vi_old": "Phun vat chat shrouded lam nhieu ngam ban va chan dan, roi lui nhanh ve sau."
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text1": {
+      "en": "The vortex moves through n-space, following the curvature of local space-time and gradually destabilizing. When destabilized, it will explode, dealing massive damage in an area round it.",
+      "vi_old": "Xoay troi qua n-space, dan mat on dinh roi no cuc lon tren dien rong."
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text2": {
+      "en": "Special",
+      "vi_old": "Dac biet"
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text3": {
+      "en": "The vortex moves through n-space, following the curvature of local space-time, gradually destabilizing, and eventually exploding to deal 2000 Energy damage in a large area.",
+      "vi_old": "Xoay troi qua n-space, mat on dinh roi no gay 2000 sat thuong nang luong dien rong."
+    },
+    "CUSTOM::stable_location::text1": {
+      "en": "This otherwise unremarkable point in the surrounding vast emptiness is a local minimum in the star system's hyperwave field. The relative lack of interference makes it uniquely suited for the placement of hyperwave-tech-using structures.",
+      "vi_old": "Diem khong gian trong trai nay thuc chat la mot vung cuc tieu trong truong sieu song cua he sao. Nho it bi nhieu, no dac biet thich hop de dat cac cong trinh ung dung cong nghe sieu song."
+    },
+    "CUSTOM::comm_relay::text1": {
+      "en": "A Domain-era technology used primarily on the frontier, this is a hyperwave communications array which transmits and receives data between star systems at faster-than-light speeds. The rapidly pulsing hyperwaves suitable for FTL data transmission have been shown to damage DNA so these relays are always stationed away from habitats.",
+      "vi_old": "Cong nghe thoi Domain dung chu yeu o bien vien: mot tram lien lac sieu song truyen/nhan du lieu lien sao nhanh hon anh sang. Vi xung sieu song gay hai DNA, cac tram nay luon duoc dat xa khu dan cu."
+    },
+    "CUSTOM::comm_relay_makeshift::text1": {
+      "en": "An imitation of the Domain-era counterpart, constructed using what passes for the state of the art in the Sector. Nonetheless, a makeshift comm relay is capable of facilitating faster-than-light comms between star systems, even if the transmission speeds are less than ideal and the occasional phantom comm streams picked up give nightmares to even the most seasoned operators.",
+      "vi_old": "Ban mo phong cong nghe Domain duoc dung bang trinh do cao nhat hien co o Sector. Van giup lien lac lien sao nhanh hon anh sang, du toc do khong ly tuong va thi thoang bat phai nhung luong song ma mi khien ca nhan vien ky cuu phai gap ac mong."
+    },
+    "CUSTOM::sensor_array::text1": {
+      "en": "A Domain-era technology, this is a super-high-resolution passive monitoring array with a transmitter capable of real-time, faster-than-light data transmission within the star system. The data is used to supplement the regular sensor readings made by fleets.",
+      "vi_old": "Cong nghe thoi Domain: mang giam sat thu dong do phan giai sieu cao kem bo phat truyen du lieu nhanh hon anh sang theo thoi gian thuc trong he sao, bo tro manh me cho cam bien cua ham doi."
+    }
+  }
+}

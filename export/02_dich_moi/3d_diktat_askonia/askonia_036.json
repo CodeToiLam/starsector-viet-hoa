@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_036",
+    "count": 59
+  },
+  "items": {
+    "SDSEtalkSiyavongWantOptC": {
+      "opts": [
+        "\"I want to end the evil of the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptHeg": {
+      "opts": [
+        "\"I want to support Hegemony influence over Askonia.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptHorus": {
+      "opts": [
+        "\"I want to support... Gens Yaribay.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptD": {
+      "opts": [
+        "\"I serve the Persean League. How can I help you?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptE": {
+      "opts": [
+        "\"I wish to help Achilles become Supreme Executor.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantOptDone": {
+      "opts": [
+        "\"I don't think you can help me.\""
+      ]
+    },
+    "SDSEtellSiyavongAboutHyder": {
+      "en": "\"You- that is, Deputy Star Marshal Oxana Hyder?\"\n\nHe opens his mouth, then closes it to process your words.\n\n\"Did she agree?\"",
+      "opts": [
+        "\"She didn't give an answer. But I think she trusts me.\"",
+        "\"I think so. I hope so.\""
+      ]
+    },
+    "SDSEtellSiyavongAboutHyderA": {
+      "en": "He blinks, considers for a moment, then nods with apparent satisfaction.\n\n\"Good. Yes. Thank you, $titlePL. I shall only hope that she... takes your advice to, ah, heart.\""
+    },
+    "SDSEtalkToSiyavongOutDone": {
+      "en": "\"Very well, $titlePL,\" he says, then reaches for the comms cut-off. \"Have a good day.\"",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkToSiyavongAskARC": {
+      "en": "\"He... the ARC? On Umbra?\"\n\nSiyavong's customary half-smile falters. \"I see. This is not... ah, the details of such an operation have not been forwarded to the FIS. Yet.\"\n\nHis expression is tight. \"We shall... ask for clarification from the office of the Prime Demarchon.\"",
+      "opts": [
+        "\"Good. I'll proceed as requested, then.\"",
+        "\"Look. He's setting up Fortuna Kato to fail.\""
+      ]
+    },
+    "SDSEtalkToSiyavongAskARC2": {
+      "en": "Siyavong looks up for a second, as if pleading with some higher power.\n\nYou swear he mutters something about \"Gens\" under his breath, but it's hard to say for sure before he returns to you with a professional, pleasant facade firmly in-place.\n\n\"I see,\" he says. \"We... shall ask for clarification from the office of the Prime Demarchon. We need not discuss this matter further at this time, thank-you.\""
+    },
+    "SDSEtalkToSiyavongAskACA": {
+      "en": "\"The ACA? On Nortia.\"\n\nSiyavong's customary half-smile falters. \"I see.\"\n\nHis expression is tight. \"We shall... ask for clarification about the situation from Gens Yaribay, naturally.\"",
+      "opts": [
+        "\"Yes, that'd be a good idea. Now where were we...\"",
+        "\"Horus wants to support the Hegemony against the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEtalkToSiyavongAskACA2": {
+      "en": "Siyavong looks up for a second, as if pleading with some higher power.\n\nYou swear he mutters something about \"Gens\" under his breath, but it's hard to say for sure before he returns to you with a professional, pleasant facade firmly in-place.\n\n\"Of course,\" he says. \"We... shall ask for clarification. We need not discuss this matter further at this time, thank-you.\""
+    },
+    "SDSEtalkSiyavongWantSelAyes": {
+      "en": "\"We can help with that, yes.\" He picks up a datapad and taps at it, then looks back at you.\n\n\"Anything else?\""
+    },
+    "SDSEtalkSiyavongWantSelAnoBut": {
+      "en": "\"Unfortunately it would be beyond our remit to dedicate League resources to your... personal problems.\"\n\nHe picks up a datapad and taps at it for a moment. Then looks back at you..\n\n\"Unless it became necessary to the pursuit of League interests, of course.\""
+    },
+    "SDSEtalkSiyavongWantSelB": {
+      "en": "\"Thoroughly?\" He quirks his lip, considering for a moment. Then he picks up a datapad and gives you a look. \"Yes, I think that can be arranged. Provided you cooperate within the... greater framework in place.\"\n\nHe taps at the datapad for a moment."
+    },
+    "SDSEtalkSiyavongWantSelB2notPL": {
+      "en": "\"It would, of course, be beyond my remit to dedicate League resources to your... personal vendettas.\" He looks up. \"Unless it became necessary for the pursuit of League interests.\"",
+      "opts": [
+        "\"I get it. What do you want from me?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelB2PL": {
+      "en": "\"As you bear a commission of the Persean League, I shall of course render what assistance I can.\" His eyes meet yours through the link. \"And I shall ask you to perform a patriotic act. This is not a matter of exchange or an order. Consider it an appeal to... a sense of duty and purpose.\"",
+      "opts": [
+        "\"I understand. What do you want me to do?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelC": {
+      "en": "He pauses a moment to look at you, eyebrow raises.\n\n\"I must admit, $titlePL, I hadn't taken you for an idealist, much less the moralist. Nonetheless,\" he looks down, and picks up a datapad. \"I believe that will suffice.\"\n\nHe taps at it for a moment."
+    },
+    "SDSEtalkSiyavongWantSelHeg": {
+      "en": "Siyavong just stares at you for a moment.\n\n\"$TitlePL. You... do understand why that is contrary to my mission? And indeed, my entire purpose?\"\n\nHe raises a hand, gesturing to you to please not answer or elaborate.\n\n\"So.\" Siyavong lifts his TriPad officiously. \"I'm afraid your proposed course of action does not align with the long-term stability and security of the Persean League.\"\n\nHe glances up at you. \"Good day, captain?\"",
+      "opts": [
+        "\"I truly believe reconciliation will bring peace to the Sector.\"",
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkSiyavongWantSelHorus": {
+      "en": "\"I see.\" His habitual half-smile seems somewhat more brittle. \"Yaribay is, of course, a powerful Gens in good standing and is, perhaps, arguably overrepresented in the League Council.\"\n\nHe nods, not quite a bow.",
+      "opts": [
+        "\"I get it. What do you want from me?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelHorus2a": {
+      "en": "\"It would, of course, be beyond my remit to dedicate League resources to any... personal cause, whether your own or even a respected gens.\" He looks up. \"Unless it became necessary for the pursuit of League interests.\"",
+      "opts": [
+        "\"I get it. What do you want from me?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelHorus2b": {
+      "en": "\"Seeing as you bear a commission of the Persean League, I shall of course render what assistance I can.\" His eyes meet yours through the link.\n\n\"And I shall ask you to perform a patriotic act. This is not a matter of exchange or an order. Consider it an appeal to... a sense of duty and purpose.\"",
+      "opts": [
+        "\"I understand. What do you want me to do?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelC2notPL": {
+      "en": "\"It would be beyond our remit to dedicate League resources to some... moral crusade.\" He looks up. \"Unless it became necessary for the pursuit of League interests, of course.\"",
+      "opts": [
+        "\"I get it. What do you want from me?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelC2PL": {
+      "en": "\"As you bear a commission of the Persean League, I shall of course render what assistance I can.\" His eyes meet yours through the link. \"And I shall ask you to perform a patriotic act. This is not a matter of exchange or an order. Consider it an appeal to... a sense of duty and purpose.\"",
+      "opts": [
+        "\"I understand. What do you want me to do?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelD": {
+      "en": "He nods deeply, almost a bow.\n\n\"Of course, $titlePL,\" he says, \"I salute your enthusiasm. And I have, in fact, planned for how to best leverage your... involvement.\"\n\nThat half-smile appears again.\n\n\"I suppose it is obvious that you should first go to Achilles Andrada. Yesod, once more. Pledge your support for his cause. Publically.\"",
+      "opts": [
+        "\"I can do that.\""
+      ],
+      "highlights": [
+        "Pledge your support"
+      ]
+    },
+    "SDSEtalkSiyavongWantSelDr": {
+      "en": "He nods deeply, almost a bow.\n\n\"Of course, $titlePL,\" he says, \"I salute your enthusiasm. And I have, in fact, planned for how to best leverage your... involvement.\"\n\nThat half-smile appears again.\n\n\"I believe you should first go to Achilles Andrada. Yesod, once more. Pledge your support for his cause. Publically.\"",
+      "opts": [
+        "\"I can do that.\"",
+        "\"The Prime Demarchon told me I could back Achilles or not, it is my choice.\"",
+        "\"Look, Reynard wants to sabotage Fortuna. He's going to undermine Achilles.\""
+      ],
+      "highlights": [
+        "Pledge your support"
+      ]
+    },
+    "SDSEtalkSiyavongWantSelDrA": {
+      "en": "\"He said that?\" Siyavong almost maintains his composure.\n\n\"I... well, of course you are fundamentally a free agent, $titlePL, and I respect that you will make a decision in accordance with your beliefs.\"\n\nHe looks down, thinking for a moment. Then speaks.\n\n\"Fleet Intelligence requests that you cooperate with the Achilles plan, and give him your public backing, in the interest of the Persean League.\"",
+      "opts": [
+        "\"Yes, I'll do it.\"",
+        "\"Sure, I'll do it.\" (lie)",
+        "\"I'm afraid I can't do that.\"",
+        "\"I'm afraid I can't do that. It would be deceptive.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelDrAH": {
+      "en": "Siyavong almost maintains his composure.\n\n\"I... well, of course you are fundamentally a free agent, $titlePL, and I respect that you will make a decision in accordance with your beliefs.\"\n\nHe looks down, thinking for a moment. Then speaks.\n\n\"Fleet Intelligence requests that you cooperate with the Achilles plan, and give him your public backing. As a patriotic act in the interest of the Persean League.\"",
+      "opts": [
+        "\"Sure, I'll do it.\"",
+        "\"Sure, I'll do it.\" (lie)",
+        "\"I'm afraid I can't do that.\"",
+        "\"I'm afraid I can't do that. It would be deceptive.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelDrB": {
+      "en": "Siyavong blinks rapidly.\n\n\"I see,\" he says.\n\n\"We shall ask for clarification from the office of the Prime Demarchon. We need not discuss this detail further, thank you.\"\n\nHe clears his throat.\n\n\"My request stands. Will you back Achilles?\"",
+      "opts": [
+        "\"Sure, I'll do it.\"",
+        "\"Sure, I'll do it.\" (lie)",
+        "\"I'm afraid I can't do that.\"",
+        "\"I'm afraid I can't do that. It would be deceptive.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelDrBH": {
+      "en": "Siyavong blinks rapidly.\n\n\"Indeed,\" he says.\n\n\"We shall ask for clarification from the office of the Prime Demarchon. We need not discuss this detail further, thank you.\"\n\nHe clears his throat.\n\n\"My request stands. Will you back Achilles?\"",
+      "opts": [
+        "\"Sure, I'll do it.\"",
+        "\"Sure, I'll do it.\" (lie)",
+        "\"I'm afraid I can't do that.\"",
+        "\"I'm afraid I can't do that. It would be deceptive.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelDrBtold": {
+      "en": "Siyavong's half-smile is looking increasingly strained.\n\n\"I understand,\" he says, with perhaps more expression than intended. \"The FIS will coordinate its actions with the directives of the office of the Prime Demarchon and otherwise act within the bounds of the law of the Persean League to uphold the integrity and mission of the service.\"\n\nHe leans forward, just slightly, speaking more quietly. \"We do our best not to interfere with the Gens of Kazeron, $titlePL. We have a mission - I have a mission - and I mean to perform it to the best of my abilities.\"\n\nHe clears his throat.\n\n\"My request stands. Will you back Achilles?\"",
+      "opts": [
+        "\"Sure, I'll do it.\"",
+        "\"Sure, I'll do it.\" (lie)",
+        "\"I'm afraid I can't do that.\"",
+        "\"I'm afraid I can't do that. It would be deceptive.\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelE": {
+      "en": "Siyavong pauses for a moment, half-smile slowly fading.\n\n\"How direct,\" he says to himself with deliberate patience.\n\n\"Well,\" he lifts his TriPad officiously and glances at it, \"your, ah, proposed action does indeed align with our operational objectives in pursuit of the long-term stability and security of the Persean League.\"",
+      "opts": [
+        "\"Good. What's our plan?\""
+      ]
+    },
+    "SDSEtalkSiyavongWantSelEsd": {
+      "en": "Siyavong pauses for a moment, half-smile slowly fading.\n\n\"What a... lively sentiment,\" he says to himself deliberately.\n\n\"Well,\" he lifts his TriPad officiously and glances at it. \"Whatever your feelings, your proposed action does align with our operational objectives in pursuit of the long-term stability and security of the Persean League.\"\n\nHe glances up at you. \"Of course.\"",
+      "opts": [
+        "\"Good. What's our plan?\""
+      ]
+    },
+    "SDSEtalkSiyavongSDForHec": {
+      "en": "Siyavong pauses for a moment, half-smile slowly fading.\n\n\"What a... lively sentiment,\" he says to himself.\n\n\"Well,\" he lifts his TriPad officiously and glances at it. \"I'm afraid your proposed course of action does not align with the long-term stability and security of the Persean League.\"\n\nHe glances up at you. \"Good day, captain.\"",
+      "opts": [
+        "\"Wait- truly, I believe Hector will bring stability to the Sector.\"",
+        "\"Coward! The League will be ground to ash under Hector Andrada's fleets!\"",
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkSiyavongSDForHecA": {
+      "en": "\"An unexpected argument,\" he says. \"However both common sense and our strategic analysts disagree.\"\n\nSiyavong clears his throat.\n\n\"Strongly,\" he adds, pauses, then says \"Good day, captain.\"\n\nThe comms cut."
+    },
+    "SDSEtalkSiyavongSDForHecB": {
+      "en": "\"Good day, captain,\" he repeats.\n\nThen cuts the comms."
+    },
+    "SDSEtalkSiyavongOurPlan1": {
+      "en": "\"Our? Indeed,\" he says, pointedly. \"I have, in fact, prepared for certain contingencies surrounding your involvement.\"\n\nThat half-smile appears again.\n\n\"I suppose it is obvious that you should first go to Achilles Andrada. Yesod, once more. Pledge your support for his cause. Publically.\""
+    },
+    "SDSEtalkSiyavongOurPlan1sd": {
+      "en": "\"I have, in fact, prepared for certain contingencies surrounding your involvement.\"\n\nThat half-smile appears again.\n\n\"You should first go to Achilles Andrada. Yesod, once more. Pledge your support for his cause. Publically. Given your feelings on the matter, I trust you will be amenable to my proposal?\"",
+      "opts": [
+        "\"Of course. I'll do it.\"",
+        "\"No, I don't think so.\""
+      ]
+    },
+    "SDSEtalkToSiyavongWhatWantDo": {
+      "en": "That half-smile appears.\n\n\"Go to Achilles Andrada. Yesod, once more. Pledge your support for his cause. Publically.\""
+    },
+    "SDSEtalkSiyavongOurPlan1confirm": {
+      "opts": [
+        "\"I'll do it.\"",
+        "\"I don't like him.\"",
+        "\"No, I don't think so.\""
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan1confirmRao": {
+      "opts": [
+        "\"I'll do it.\"",
+        "\"I don't like him.\"",
+        "\"No, I don't think so.\""
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan1confirmKatoMerc": {
+      "opts": [
+        "\"And when do I get paid?\"",
+        "\"I'll do it.\"",
+        "\"I don't like him.\"",
+        "\"No, I don't think so.\""
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan1conRey": {
+      "opts": [
+        "\"I can do that.\"",
+        "\"The Prime Demarchon told me I could back Achilles or not, it is my choice.\"",
+        "\"Look, Reynard wants to sabotage Fortuna. He's going to undermine Achilles.\""
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan1conHor": {
+      "opts": [
+        "\"I, uh, can do that.\"",
+        "\"Horus Yaribay told me you could only give advice, not orders.\"",
+        "\"Horus wants to back the Hegemony. I don't think Achilles is a part of his plan.\""
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan1conHorB": {
+      "opts": [
+        "\"I, uh, can do that.\"",
+        "\"Horus Yaribay told me you could only give advice, not orders.\""
+      ]
+    },
+    "SDSEtalkSiyavongOutPlanKatoMerc": {
+      "en": "He lowers his datapad. Impatiently, you'd say.\n\n\"I shall not involve myself in any... outside arrangements you've made. That is your business.\"\n\nThe datapad comes back up. \"My business is the welfare of the Persean League. To that point, we return to my proposal: Achilles. Will you pledge?\""
+    },
+    "SDSEtalkSiyavongAskMyself": {
+      "en": "You can tell Siyavong is suppressing some expression.\n\n\"I... wish you success, $titlePL,\" he says.",
+      "opts": [
+        "\"So I'll do it if he approves. Is that good enough for you?\""
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan2PL": {
+      "en": "\"Good,\" he says.\n\n\"We'll have to do something about the terrible defamation you've endured.\" He glances down at his TriPad, and taps something. \"We've a department that specializes in this class of problem.\"\n\nHe produces what you think is meant to be a reassuring smile. \"I'll handle everything, $titlePL.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan2b": {
+      "en": "\"Good,\" he says."
+    },
+    "SDSEtalkSiyavongOurPlan2a": {
+      "en": "\"Good,\" he says.\n\n\"We'll also have to do something about the terrible defamation you've endured.\" He glances down at his TriPad, and taps something. \"We've a department that specializes in this class of problem. I'll handle everything, $titlePL.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan2c": {
+      "en": "\"Good,\" he says.\n\n\"We'll do something about the terrible defamation you've endured.\" He glances down at his TriPad, and taps something. \"There is a department that specializes in this class of problem. I'll handle everything, $titlePL.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan2lie": {
+      "en": "\"Good,\" he says.\n\n\"We'll also have to do something about the terrible defamation you've endured.\" He glances down at his TriPad, and taps something. \"We've a department that specializes in this class of problem. I'll handle everything, $titlePL.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan2no": {
+      "en": "He lets your statement sink in a moment. \"I see,\" he says, not pleased. \"I shall respect your decision.\"\n\n\"Now. We'll do something about the terrible defamation you've endured.\" He glances down at his TriPad, and taps something. \"We've a department that specializes in this class of problem. I'll handle everything, $titlePL.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan2noTruth": {
+      "en": "He lets your statement sink in a moment.\n\n\"If that is how you see it, then I respect your integrity,\" he says at last.\n\n\"Now. We'll do something about the terrible defamation you've endured.\" He glances down at his TriPad, and taps something. \"We've a department that specializes in this class of problem. I'll handle everything, $titlePL.\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan3checkB": {
+      "en": "\"But before we continue,\" he says, \"there's a small matter...\"",
+      "opts": [
+        "\"Yes?\""
+      ]
+    },
+    "SDSEsiyavongSupplyGive2": {
+      "en": "\"We wish to ensure your ability to operate your $shipOrFleet through the critical events we anticipate will occur soon, quite soon. In the interests of the League, of course.\"\n\nYou hear a soft ping from your TriPad - a notification from your quartermaster expressing surprise at an inquiry from the logistics manager of a spaceport-adjacent warehouse concerning a bay leased under your name.\n\nSiyavong smiles.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan4": {
+      "en": "He places his own TriPad carefully back down on his desk. \n\n\"I look forward to seeing you at the ceremony, $titlePL.\"\n\nA half-smile appears on his face as he reaches for the comms cut-off.",
+      "opts": [
+        "\"Wait, what ceremony?\"",
+        "Cut the comms"
+      ]
+    },
+    "SDSEtalkSiyavongOurPlan4no": {
+      "en": "He places his own TriPad carefully back down on his desk. \n\n\"I will miss you at the ceremony, $titlePL. But I must leave you to your own designs,\" he says, looking away. \"Good day, $titlePL.\"\n\nA half-smile appears on his face as he reaches for the comms cut-off.",
+      "opts": [
+        "\"Wait, what ceremony?\"",
+        "Cut the comms"
+      ]
+    }
+  }
+}

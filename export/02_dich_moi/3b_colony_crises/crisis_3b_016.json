@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_016",
+    "count": 53
+  },
+  "items": {
+    "notRH_joinLeagueSel": {
+      "en": "\"I see, I see,\" $heOrShe puts $hisOrHer hands together, considering $hisOrHer next words.\n\n\"There's an official process. Find a sponsor, send a delegation to meet the League Council, a question period, a vote.\" $HisOrHer eyes turn to you now, somehow meeting yours through the comms. \"But what you're going to want to do is talk to Reynard Hannan. Nothing will move through the League Council unless Gens Hannan allows it.\" $HisOrHer eyes turn away again, and $heOrShe gives a small shrug.\n\n\"Welcome to Kazeron.\""
+    },
+    "plReynardHannanStopPaying": {
+      "opts": [
+        "\"I'm stopping the payments to Gens Hannan, effective immediately.\""
+      ]
+    },
+    "rh_stopPayingSel": {
+      "en": "\"Oh? If you're facing bankruptcy, I could have a word with some investors. As a personal favor, of course.\" He oozes noblesse oblige, reflecting on your situation.\n\nThen a reasonable yet concerned look comes over him. \"I understand now - you wish to avoid appearing as though you must beg. Perhaps my people could set up some kind of arrears system? Quietly, of course. No outsiders need know of your troubles.\"\n\nHe smiles.",
+      "opts": [
+        "\"I'm not asking for help. I'm telling you the payments end. Now.\"",
+        "\"Never mind, I've reconsidered.\""
+      ]
+    },
+    "rh_abortNoPaySel": {
+      "en": "\"Of course; I assumed you had misspoken.\" He looks casually aside, taking in what is no doubt a spectacular view. \n\n\"It is the sort of thing you might do, and which I, of course, forgive.\""
+    },
+    "rh_confirmNoPaySel": {
+      "en": "Reynard's eyebrows raise by perhaps half a centimeter at your display.\n\n\"You could have been a client of greatness.\" He leans back, expression very cold. \"It saddens me to find that you are either more a fool than I imagined, or that you do not fully comprehend the consequences of crossing Gens Hannan.\"\n\n\"Now I shall have to make a... demonstration of you.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "plReynardHannanRestartPayments": {
+      "opts": [
+        "\"My decision to stop payments to Gens Hannan may have been ill-considered.\""
+      ]
+    },
+    "rh_restartPaymentsSel": {
+      "en": "\"Poor thing.\" Reynard smiles sadly, the facade of forgiveness written across his face. \"I hope you've learned your lesson.\"\n\nHe drops the expression for steely indifference. \"Understand full and well that you're only going to get this one chance to cross me and return.\"",
+      "opts": [
+        "\"Yes, I made a terrible mistake. Please accept my apologies.\" ",
+        "\"Never mind, I didn't come here to beg.\""
+      ]
+    },
+    "rh_abortPayAgainSel": {
+      "en": "Reynard sighs, rolling his eyes."
+    },
+    "rh_confirmPayAgainSel": {
+      "en": "\"Treasure my forgiveness, captain. It is a rare and precious gift.\" He stares down, somehow, through the comms; imperious.\n\n\"Uphold your end of our arrangement, or your earlier problems will seem like a walk in the parks of Gilead.\"",
+      "opts": [
+        "End the conversation"
+      ]
+    },
+    "rh_restartPaymentsRefuse1": {
+      "en": "\"Recall my words, captain. You had one chance for forgiveness,\" he says grimly, \"and you wasted it.\"\n\n\"Do not recall to me your betrayal.\""
+    },
+    "rh_restartPaymentsRefuse2": {
+      "en": "\"There is a stain on you, captain,\" he says gravely. \"It is the reek of one who does not keep their word. Lies I can forgive as mere intrigue... but to betray an oath?\"\n\nHis head shakes, slowly. \"Worse than dishonorable, it is uncivilized. You're a barbarian, captain. You cannot be a part of the world I've built.\"\n\n\"Don't misunderstand me,\" he stops, and fixing his gaze on you. \"Barbarians have their use, nonetheless.\""
+    },
+    "rh_restartPaymentsRefuse3": {
+      "en": "\"Your little scrap of a colony - what was it called? I forget - is not a member of the Persean League, captain. What need have I to be patron to barbarians?\"\n\nHe sighs, looking away. \"I grant that mercs like you have their uses. But it always feels like one must sanitize after such transactions.\""
+    },
+    "rh_restartPaymentsRefuse4": {
+      "en": "\"No.\"\n\nReynard leans back, hands coming together in front of him. His lack of explanation is quite intentional, and it feels like acknowledging it would concede him a minor victory."
+    },
+    "GensHannanMachinationsHail": {
+      "en": "The connection flashes valid, and the merc captain appears before you, hands steepled.\n\n\"$playerName.\" $HeOrShe has an open, neutral expression. \"When you become a client of the gens, you make an agreement.  If you fail to uphold your end of that agreement, I am paid to make you into an example of what happens to people who do not respect Gens Hannan.\"\n\n$HeOrShe waits a moment, then adds apologetically, \"The terms of my contract require that I tell you this. I will be attacking you now, I suggest you order combat stations.\" $HeOrShe reaches for the comms cut-off.",
+      "opts": [
+        "\"Understandable, if inconvenient.\"",
+        "Say nothing"
+      ]
+    },
+    "triTachCommerceRaiderComms": {
+      "en": "\"Contact acknowledged,\" the merc stares at you, dead-eyed.\n\n\"We're in the middle of contract operations, don't waste my time.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "triTachCommerceRaiderCommsWeaker": {
+      "en": "\"Contact acknowledged,\" the merc stares at you, sweaty and dead-eyed.\n\n\"We're in the middle of a contract operation. Set to disengage from your $shipOrFleet in three, two...\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttma_detachmentCommsNotHostile": {
+      "en": "\"Greetings, independent $shipOrFleet,\" the $post says. \"Please be advised to keep course clear of this detachment as we may perform navigational maneuvers.\"\n\n\"If you have business matters to discuss, please contact Operations Command.\"\n\n\"And on behalf of Tactistar,\" $heOrShe adds, \"I would like to wish you a very safe day.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttma_detachmentCommsHostile": {
+      "en": "\"Acknowledging contact with hostile $shipOrFleet,\" the $post says grimly.\n\n\"Be advised that the operating protocols of this detachment do not preclude hostile action against your $shipOrFleet,\" $heOrShe says. It's a jurisprudent threat, but one nonetheless implied.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "TTMACommandGreeting1": {
+      "en": "\"Tactistar Operational Command Fleet acknowledging,\" the $post looks to a display, \"$ShipOrFleet of Captain $playerName.\"\n\n$HeOrShe raises $hisOrHer eyebrows, \"I will note, for your benefit, that your ident is included within our operational contract. Now I don't make a habit of discussing contractual fulfillment details with the, ah, target. But.\"\n\nThe Tactistar $post stops before making you some kind of offer - this would presumably be against the terms of $hisOrHer contract - but $heOrShe does look like $heOrShe expects some kind of offer."
+    },
+    "TTMACommandGreeting2": {
+      "en": "\"Tactistar Operational Command Fleet acknowledging,\" the $post looks to a display, \"$ShipOrFleet of Captain $playerName.\"\n\n$HeOrShe raises $hisOrHer eyebrows, \"Your profile is included within the scope of our contract. I am forbidden from discussing contract details with, ah, project success targets. But be advised that Tactistar will pursue hostile action against you and your $shipOrFleet for the duration of our private operational bond.\"\n\nThe Tactistar $post is all business, cold as the void; you're just a project goal to $himOrHer."
+    },
+    "TTMACommandOptions1": {
+      "opts": [
+        "\"How about I pay you half a million credits to raid the $triTachSystem instead.\""
+      ]
+    },
+    "TTMACommandOptions2": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttma_offerBribe1Sel": {
+      "en": "\"Captain, captain!\" $HeOrShe shakes $hisOrHer head in a pretense of shock, \"My word is my bond. Besides, Tactistar holds a contract! A contract which includes a generous signing payment.\"\n\n\"Where would we be if mercenaries could simply sell their services to the highest bidder, with no regard for such concepts as honor and, after a fashion, morality?\" $HeOrShe gestures vaguely, \"Just imagine the sort of world we would live in.\"\n\n$HeOrShe looks off into space for a few seconds, as if lost in a daydream. $HeOrShe turns back to face you, expression perfectly earnest. \"No, your offer simply will not do.\"",
+      "opts": [
+        "\"I understand. A million, then?\"",
+        "Cut the comm link"
+      ]
+    },
+    "ttma_offerBribe2Sel": {
+      "en": "\"I would be pleased to accept your offer on behalf of the Tactistar Space Security Corporation,\" the $post beams.\n\n$HeOrShe waves a hand, \"We have people who can sort out the details, but provisionally we'll substitute a few of the ident tokens in the standard form and proceed from there. In fact, we could begin shifting operational assets immediately... upon payment in full.\"",
+      "opts": [
+        "Arrange the credits transfer",
+        "Cut the comm link"
+      ]
+    },
+    "ttma_bribeConfirmSel": {
+      "en": "\"Pleasure doing business with you, Captain $playerName. Now, if you don't mind, I have orders to transmit.\"\n\n$HeOrShe smiles and reaches for the comms shutoff, then pulls back, remembering something.\n\n\"And on behalf of Tactistar,\" $heOrShe says, \"I would like to wish you a very safe day.\"",
+      "opts": [
+        "\"Burn bright, $rank.\""
+      ]
+    },
+    "TTCR_BountyHunterOptionsButWolf": {
+      "opts": [
+        "\"Um. I've reached an understanding with Tri-Tachyon. You can stand down.\""
+      ]
+    },
+    "TTCR_BountyHunterOptionsButPhase": {
+      "opts": [
+        "\"On the contrary, I've reached an understanding with Tri-Tachyon.\""
+      ]
+    },
+    "TTCR_BountyHunterOptionsButDer": {
+      "opts": [
+        "\"Not necessary. I've reached an understanding with Tri-Tachyon.\""
+      ]
+    },
+    "TTCR_BountyHunterOptionsButDer2": {
+      "opts": [
+        "\"How could you attack a $playerBrotherOrSister of the Faith?\""
+      ]
+    },
+    "TTCR_BountyHunterOptionsCut": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "TTCRBountyHunterWolfpack": {
+      "en": "\"$PlayerName, is it? Ah- ah ah,\" $heOrShe makes a strange stuttering sound. You're not sure if it's a laugh, or vacuum-damaged lungs. \n\n\"Consider me s-so delighted to meet our s-source of plunder.\" The $post sits there with an odd smile, eyes large. $HeOrShe seems content to simply look at you."
+    },
+    "ttcrBH_butSelWolfpack": {
+      "en": "\"Oh- ah ah, is that s-so?\" $HeOrShe looks almost hurt, eyes twitching as they access an implanted interface.\n\n\"N-no, there is-is nothing here about the bounty being canceled. My ah ah employer would never make this kind of error.\"\n\n\"S-so s-sorry captain, you will s-still have to s... die.\"\n\n$HisOrHer eyes move in an odd half-arc, presumably disabling safety locks on combat systems, judging by your tactical officer's reaction in your peripheral vision.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "TTCRBountyHunterPhase": {
+      "en": "The link flickers and stabilizes, mostly.\n\n$HeOrShe stares at you for a moment, expressionless. Then speaks. \"I'm afraid that conversation will serve no purpose here, $PlayerName.\"\n\nAn audio-visual warble lingers, never quite caught by the comms software. "
+    },
+    "ttcrBH_butSelPhase": {
+      "en": "Only $hisOrHer eyes move, a reptilian flicker to an auxiliary display, then back to you. It occurs to you that they haven't yet blinked.\n\n\"Your words are irrelevant. Only a recall order coded with the keys I've exchanged with my Tri-Tachyon contact would suffice. Failing that, the contract stands.\"\n\nA wash of distortion ripples across the display.\n\n\"Terminating comms,\" $heOrShe says.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "TTCRBountyHunterDerelict": {
+      "en": "The comms crackle slowly into a stable link.\n\n\"Blessed day, my friend!\" $HeOrShe smiles widely, then reconsiders. \"But perhaps not so much for you?\"\n\nThe $post rustles around in some junk on $hisOrHer console, out of sight of the comms, then examines a beat-up datapad. \"Knew it! By the holy stars in Ludd's commode, it's $playerName!\" \n\n\"Shall we pray together before getting on with it?\""
+    },
+    "ttcrBH_butSelDerelict": {
+      "en": "\"Oh then I must be the High Hegemon!\" $HeOrShe laughs. \"But, forgive me, forgive me - it's a virtue, you know; forgiveness,\" $heOrShe says. \"I'll check.\"\n\nThe $post turns and shouts, \"Peregrine, anything in the comms log about a contract recall?\"\n\n$HeOrShe looks back at the comms for a quick second to give you a skeptical smirk, then seems to listen carefully. There's some kind of shouted reply, impossible to make out through the crackle of the comms hardware.",
+      "opts": [
+        "\"Well?\""
+      ]
+    },
+    "ttcrBH_butSelDerelict2": {
+      "en": "\"Bad news.\"\n\n$HeOrShe shrugs, \"For you, anyway. I'll say a prayer once it's over, and I'll make it quick. Why, by next shift you'll be sipping tea with Ludd and the holy Pneuma! I'm almost jealous.\"\n\n$HeOrShe stretches, then sits back upright. \"Let's to it, shall we?\" ",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttcrBH_butSelDerelictFaith": {
+      "en": " $HeOrShe isn't even taken aback. \"For a large enough bounty, of course!\"\n\n\"I have a family, $playerBrotherOrSister. A very large family. And think of the good works! Mammon's lucre does much to soothe such suffering.\"\n\n$PersonName puts $hisOrHer hands together piously, \"I think - no, I have faith! - Ludd will understand.\" $HeOrShe closes $hisOrHer eyes to mutter a prayer through a beatific smile."
+    },
+    "ttMakeDealOptNotContact": {
+      "opts": [
+        "\"I've experienced some recent 'friction' with Tri-Tachyon. It's time we made a mutually beneficial deal.\""
+      ]
+    },
+    "ttMakeDealOptContact": {
+      "opts": [
+        "\"Perhaps we can work together to solve my ongoing 'problems' with Tri-Tachyon.\""
+      ]
+    },
+    "ttMakeDealOptContactArroyo": {
+      "opts": [
+        "\"Rayan, do you think you could arrange a deal to solve my ongoing 'friction' with Tri-Tachyon?\""
+      ]
+    },
+    "ttMakeDealOptNotContactArroyo": {
+      "opts": [
+        "\"I'd like to discuss the possibility of a deal to solve my ongoing 'friction' with Tri-Tachyon.\""
+      ]
+    },
+    "ttMakeDealOptSelNoHostile": {
+      "en": "\"I'm sorry,\" $Post $personLastName says, \"but you appear to be engaged in a state of overt hostility with the Tri-Tachyon Corporation.\"\n\n\"Corporate guidelines expressly forbid official negotiation with polities, corporations, and entities which are actively engaged in destructive acts against Company property and human resources.\" \n\n$HeOrShe produces an insincere smile."
+    },
+    "ttMakeDealOptSelNoHostileArroyo": {
+      "en": "\"Really?\" Arroyo's tone is irritated. \"You're in the middle of a declared open war with Tri-Tachyon and you expect them to listen to some clever little deal I bring to them on your behalf?\" \n\n\"Star above,\" he shakes his head almost disbelieving. \"The PR hit alone...\" "
+    },
+    "ttMakeDealOptSelNoHostileArroyoContact": {
+      "en": "\"Really?\" Arroyo looks irritated. \"First things first: you don't call me 'Rayan'.\"\n\n\"Second, how can you possibly believe it would be that simple? You're in the middle of a declared open war with Tri-Tachyon. They aren't going to simply cut a deal with you through me.\" \n\nHe shakes his head. \"Just imagine. The PR would be terrible.\""
+    },
+    "ttMakeDealOptSelNoContact": {
+      "en": "\"I'm sorry,\" $Post $personLastName says, \"I'm afraid I can't help you with that request. I must also inform you that Company guidelines require that I report this conversation to my superior; I'm sure they will... take care of you.\"\n\n$HeOrShe produces an insincere smile."
+    },
+    "ttMakeDealOptSelNoContactArroyo": {
+      "en": "\"No,\" he says.\n\nArroyo doesn't quite smile, but seems somehow satisfied with himself."
+    },
+    "ttMakeDealOptSelNoUnimportant": {
+      "en": "\"Ah,\" $HeOrShe begins. \"Your proposal is intriguing. The trouble is...  hmm.\" $HeOrShe thinks for a moment.\n\n\"I'd like to help you, I really would. However it is my sincerely held belief that bringing this proposal to my superiors is substantially more likely to impede my career than promote it.\"\n\n\"I'm sure you both understand and empathize with my predicament.\" $HeOrShe shrugs as if apologizing."
+    },
+    "ttMakeDealOptSelContact": {
+      "en": "You explain your perspective on the situation, and the Tri-Tachyon $Post nods along, nothing seeming to come as a surprise.\n\n\"I see you, I hear you, and I believe that together we can solve this misunderstanding,\" $heOrShe says, voice warmed by client-relations protocol training. $HeOrShe shifts to an apologetic look, \"Of course I wouldn't want you to think that I was behind any of this. Tri-Tachyon is a big believer in healthy internal competition, and some executives become... overenthusiastic.\" $HeOrShe shakes her head, \"Terribly misjudged and disrespectful of the business relationship you and I have built together.\" \n\n$HisOrHer contenance shifts seamlessly to negotiation-mode, \"So if you'll allow me to walk you through a modest proposal...\"",
+      "opts": [
+        "Review the proposal"
+      ]
+    },
+    "ttMakeDealOptSelContactLowTrust": {
+      "en": "You explain your perspective on the situation. The Tri-Tachyon $Post looks, if anything, more and more skeptical.\n\n\"What we have is a bit of a 'trust gap'. You've broken some very important agreements made with various parties. This complicates the pitch. But I do believe that we can downplay this misunderstanding,\" $heOrShe explains, voice warmed by client-relations protocol training.\n\n\"The Tri-Tachyon corporation has working experience with post-crisis PR difficulties, and I suspect that certain executives could be persuaded to come to an understanding about your past actions.\" $HeOrShe smiles brightly. \"After all, one of our core values is 'thinking outside the box'.\"\n\n$HisOrHer contenance shifts seamlessly to negotiation-mode, \"So if you'll allow me to walk you through a modest proposal...\"",
+      "opts": [
+        "Review the proposal"
+      ]
+    },
+    "ttMakeDealOptSelContact2": {
+      "en": "$PersonName reviews a package of terms. Data-sharing of certain nav charts and commodity futures projections, mutual safety protocols for trade fleets, shared field and in-dock servicing arrangements. What it amounts to is increased accessibility for your colonies' trade based on market size- and, proportionally, for Tri-Tachyon as well. \n\n\"'Cartel' is such an unpleasant word,\" $heOrShe says. \"I prefer - and Marketing agrees with this - to think of our proposal to you as a strategic partnership which will enhance Tri-Tachyon shareholder value, increase customer satisfaction, and,\" $heOrShe smiles hungrily, \"make us both a lot of credits.\"",
+      "opts": [
+        "Confirm the deal",
+        "Cut the comm link"
+      ],
+      "highlights": [
+        "increased accessibility"
+      ]
+    },
+    "ttMakeDealOptSelContactConfirm": {
+      "en": "\"It's been a pleasure doing business with you, $playerName. I'm glad we can profitably put all of that unpleasantness behind us.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "ttMakeDealOptSelContactArroyo": {
+      "en": "\"Hm,\" Arroyo leans back, thoughtful.\n\n\"First,\" he says. \"You don't call me 'Rayan'.\"\n\nHe drums his fingers on his onyx desk, thinking. \"There may be a way to make this work,\" he says speculatively. \"Tri-Tachyon believes in internal competition, and if the reports I'm reading are any indication, the senior execs behind your 'friction' have somewhat overplayed their hand. The Financial Predictor section is seeing a lot of red coming up despite their best efforts to cover it up, and that means blood will spill.\"\n\n\"Figuratively, of course.\" A fierce smile begins to grow on Rayan's face. \"Unless... well, let's talk details.\"",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

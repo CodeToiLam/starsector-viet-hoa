@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_106",
+    "count": 35
+  },
+  "items": {
+    "soeFightWin5": {
+      "en": "Later - how much later you don't care to consider just yet - you stand unsteadily before your shuttle. The manor staff are efficient; your entourage has been summoned. Some look like they've been woken from sleep, and you note one guard stealthily popping an anti-inebriant. They keep their tone professional, but you can tell that they are glowing with pride. Word of your victory obviously spread quickly through the waiting flight crews.\n\nNeriene appears to see you off from the launch pad. She is well composed despite the excesses of the ball.\n\n\"You've made some friends tonight,\" Neriene says with a hint of a smile, which fades. \"And some enemies.\"",
+      "vi_old": "Ve sau - bao lau thi luc nay ban chang buon nghi toi - ban dung loang choang truoc tau con thoi cua minh. Gia nhan dinh thu lam viec rat gon gang; doan tuy tung cua ban da duoc trieu tap. Mot so trong nhu vua bi dung day tu giac ngu, va ban de y thay mot linh gac len nhet vien thuoc giai ruou vao mieng. Ho van giu giong dieu chuyen nghiep, nhung ban thay ro ai nay deu ruc sang ve tu hao. Ro rang tin chien thang cua ban da lan nhanh khap cac doi bay dang cho ben ngoai.\n\nNeriene xuat hien o bai dap de tien ban. Co van giu duoc phong thai ung dung bat chap nhung cuoc vui qua tron cua buoi da tiec.\n\n\"Toi nay ngai da ket them vai nguoi ban day,\" Neriene noi, khoe moi thoang cuoi roi tat dan. \"Va cung them vai ke thu.\"",
+      "opts_en": [
+        "\"Fun party. See you around, maybe.\"",
+        "\"And now my enemies know what's waiting for them.\"",
+        "\"I hope to count you among those friends.\"",
+        "\"I'm never coming to one of these balls ever again.\"",
+        "\"I can't believe you convinced me to take part in that debauched bloodsport.\""
+      ],
+      "opts_vi_old": [
+        "\"Tiec vui lam. Biet dau se gap lai.\"",
+        "\"Va gio ke thu cua toi cung biet dieu gi dang cho chung roi day.\"",
+        "\"Toi mong co cung co ten trong so nhung nguoi ban do.\"",
+        "\"Toi se khong bao gio dat chan toi may buoi da tiec kieu nay nua.\"",
+        "\"Khong the tin noi co lai thuyet phuc toi tham gia cai tro do mau suy doi do.\""
+      ]
+    },
+    "soeFightWinMaybe": {
+      "en": "She nods, the hint of a smile returning. \"Maybe.\" She turns away before you can reply, and walks back toward the manor complex.",
+      "vi_old": "Co gat dau, nu cuoi nhe lai thoang hien tren moi. \"Biet dau day.\" Co quay di truoc khi ban kip dap loi, rao buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightWinBravado": {
+      "en": "Her brow furrows. \"And your friends, I suppose,\" she says, and turns away.\n\nShe starts back toward the manor complex before you can reply.",
+      "vi_old": "Chan may co nhi lai. \"Va ca ban be cua ngai nua, toi doan the,\" co noi, roi quay lung.\n\nCo buoc nguoc ve phia khu dinh thu truoc khi ban kip len tieng.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightWinDatingSim": {
+      "en": "\"I'd like that,\" she says, the smile returning.\n\nShe looks like she might say more but instead nods and turns away, heading back toward the manor complex before you can reply.",
+      "vi_old": "\"Toi cung mong vay,\" co noi, nu cuoi lai no tren moi.\n\nCo trong nhu dinh noi them dieu gi, nhung roi chi gat dau quay di, buoc ve phia khu dinh thu truoc khi ban kip dap loi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightWinNeverAgain": {
+      "en": "She nods toward the distant storm clouds, thoughtful, \"I can't say I blame you. Perhaps we shall meet again in a more... civilized context.\"\n\nWith that, she turns away and heads toward the manor complex.",
+      "vi_old": "Co huong mat ve phia nhung dam may bao noi chan troi, tram ngam. \"Toi khong trach ngai duoc. Co le chung ta se gap lai trong mot hoan canh... van minh hon.\"\n\nNoi xong, co quay nguoi buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightWinRude": {
+      "en": "She looks shocked, \"You actually think I-\" she interrupts herself, holding her palm toward you, her expression hardening.\n\nNeriene opens her mouth to speak, then closes it and quickly turns away, heading back toward the manor complex.",
+      "vi_old": "Co sung sot. \"Ngai thuc su nghi toi-\" co tu ngat loi, gio ban tay ve phia ban, guong mat dan cung lai.\n\nNeriene he moi dinh noi, nhung roi ngam lai va nhanh chong quay di, rao buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightWinPrevail": {
+      "en": "Your shuttle rejoins your $shipOrFleet above $entityName.",
+      "vi_old": "Tau con thoi dua ban quay lai voi $shipOrFleet phia tren $entityName."
+    },
+    "soeFightLose": {
+      "en": "You slowly awaken. You feel distinctly unwell; there is no pain, but instead the wrongness of separated flesh. \n\nA portable automedic beeps beside you, cold tubes running into your body. A vaguely Neriene Rao-shaped figure asks you something.",
+      "vi_old": "Ban tu tu tinh lai. Ca nguoi kho chiu mot cach ro ret; khong he thay dau, chi co cam giac sai lech quai di cua da thit vua bi xe toac.\n\nMot may y te tu dong xach tay keu bip ben canh, nhung ong day lanh ngat cam vao co the ban. Mot bong nguoi mo ao mang dang hinh Neriene Rao dang hoi ban dieu gi do.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "soeFightLose1": {
+      "en": "You're leaning against a bench, you think, with someone's uniform jacket behind your head. Tall windows glow in the twilight, the blurred forms of revelers moving within.\n\nThe mirrors have been allowed to set, leaving the sky glowing darkly in deepest blue.",
+      "vi_old": "Ban dang tua lung vao mot chiec ghe dai, ban doan the, sau dau ke mot chiec ao khoac quan phuc cua ai do. Nhung khung cua so cao ruc sang trong anh chang vang, in bong nhoa nhet cua nhung ke tiec tung qua lai ben trong.\n\nHe thong guong phan chieu da duoc ha xuong, de lai bau troi ruc toi mot sac xanh tham sau tham.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "soeFightLose2": {
+      "en": "\"Come on, let's get you back to your shuttle.\"\n\nNeriene pulls you to your feet. Your head spins for a moment, then the automedic whirrs. A sense of fragile wellness fills you.\n\nShe gingerly leads you to a discreet servants' access lift and back to your shuttle's pad.",
+      "vi_old": "\"Nao, de toi dua ngai ve lai tau con thoi.\"\n\nNeriene do ban dung day. Dau ban quay cuong trong choc lat, roi may y te tu dong re len khe khe. Mot cam giac de chiu mong manh lan khap nguoi.\n\nCo nhe nhang dan ban theo mot thang may kin dao danh cho gia nhan de quay lai bai dap cua tau con thoi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "soeFightLose3": {
+      "en": "The manor staff are efficient; your entourage has been summoned. They keep their tone professional, but you can tell that their mood is cautious. Word of your loss obviously spread quickly through the waiting flight crews.\n\nNeriene sees you off from the launch pad.\n\n\"Well,\" she says uncomfortably, \"I apologize for... for everything. We're not all clannish brutes.\"",
+      "vi_old": "Gia nhan dinh thu lam viec rat gon gang; doan tuy tung cua ban da duoc trieu tap. Ho van giu giong dieu chuyen nghiep, nhung ban cam nhan ro bau khong khi de dat, than trong. Ro rang tin ban bai tran da lan nhanh khap cac doi bay dang cho ben ngoai.\n\nNeriene tien ban o bai dap.\n\n\"Chuyen la,\" co noi voi ve nguong ngung, \"toi xin loi vi... vi tat ca moi chuyen. Khong phai ai trong chung toi cung la lu vu phu cuc bo dau.\"",
+      "opts_en": [
+        "\"I won't hold their actions against you.\"",
+        "\"Fun party. Glad I survived it.\"",
+        "\"Now they know I won't back down. I won that much.\"",
+        "\"I enjoyed the dance. We should do it again.\"",
+        "\"Don't. They just showed me what you really are.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi se khong do loi chuyen cua ho len co.\"",
+        "\"Tiec vui lam. Mung la minh con song sot.\"",
+        "\"Gio thi ho biet toi khong lui buoc roi day. It nhat toi da thang duoc dieu do.\"",
+        "\"Toi thich dieu nhay do. Hom nao ta lam lai nhe.\"",
+        "\"Khoi di. Ho vua cho toi thay ban chat that su cua cac nguoi roi day.\""
+      ]
+    },
+    "soeFightLoseWontHold": {
+      "en": "She nods grimly, accepting your words.\n\n\"Until a better time, captain.\" She turns away before you can reply, heading toward the manor complex.",
+      "vi_old": "Co gat dau u am, don nhan loi ban.\n\n\"Hen gap lai vao mot dip tot hon, thuyen truong.\" Co quay di truoc khi ban kip dap loi, rao buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightLoseParty": {
+      "en": "\"Me too,\" she says with the start of a smile.\n\n\"Until next time, captain,\" she says, turning back toward the manor complex before you can reply.",
+      "vi_old": "\"Toi cung vay,\" co noi, khoe moi thoang cuoi.\n\n\"Hen gap lai, thuyen truong,\" co noi, quay buoc ve phia khu dinh thu truoc khi ban kip dap loi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightLoseBravado": {
+      "en": "Her brow furrows. \"At the academy we were taught to avoid battle on terms set by the enemy.\" \n\nShe looks like she might say more, but decides against it. With a shake of her head she turns away before you can respond, heading back toward the manor complex.",
+      "vi_old": "Chan may co nhi lai. \"O hoc vien, chung toi duoc day phai tranh giao chien theo luat choi do ke dich dat ra.\"\n\nCo trong nhu dinh noi them, nhung roi lai thoi. Lac dau nhe, co quay di truoc khi ban kip phan hoi, buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightLoseDatingSim": {
+      "en": "\"I'd like that,\" she says, her smile finally returning.\n\nShe looks like she might say more but instead nods quickly and turns away before you can reply, heading back toward the manor complex.",
+      "vi_old": "\"Toi cung mong vay,\" co noi, nu cuoi cuoi cung cung quay tro lai.\n\nCo trong nhu dinh noi them dieu gi, nhung roi chi gat dau voi va quay di truoc khi ban kip dap loi, buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightLoseRude": {
+      "en": "She looks hurt, opens her mouth to speak, then closes it and quickly turns away, heading toward the manor complex.",
+      "vi_old": "Co lo ve ton thuong, he moi dinh noi roi lai ngam chat, nhanh chong quay lung buoc ve phia khu dinh thu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "soeFightLoseLeave": {
+      "en": "Your shuttle rejoins your $shipOrFleet above $entityName.",
+      "vi_old": "Tau con thoi dua ban quay lai voi $shipOrFleet phia tren $entityName."
+    },
+    "fusionLampBeginPlayer": {
+      "en": "Your comms officer establishes a connection to the fusion lamp's governor, then switches the command terminal to your display interface.\n\n\"Welcome, [CUSTOMER NAME]! Please review the spectrum customization options for your Fabrique Orbitale [PRODUCT NAME] below. If you require assistance from a customer service expedition, please contact [COMMS ID CORRUPTED].\"",
+      "vi_old": "Si quan lien lac cua ban thiet lap ket noi voi bo dieu khien den nhiet hach, roi chuyen thiet bi dau cuoi chi huy sang man hinh hien thi cua ban.\n\n\"Chao mung, [TEN KHACH HANG]! Vui long xem cac tuy chon tuy chinh quang pho cho san pham Fabrique Orbitale [TEN SAN PHAM] ben duoi. Neu can ho tro tu doi tham hiem cham soc khach hang, vui long lien he [MA LIEN LAC BI HONG].\""
+    },
+    "fusionLampBeginNonPlayer": {
+      "en": "Your comms officer tries to establish a connection to the fusion lamp's governor interface, but the terminal is secured. Each failed login dumps the display feed back to an advertisement for the \"Fabrique Orbitale Plasma Dynamo\".\n\nBronzed, athletic sophisticates lounge in the midst of an unlikely display of glassware in primitive-chic luxury as several suns set on some watery horizon; the suns' glows flare to fill the screen with a rising fanfare, which crescendos, then fades to the Fabrique Orbitale logo and its distinctive orbiting-O. \n\nYou terminate the feed.",
+      "vi_old": "Si quan lien lac cua ban co gang thiet lap ket noi voi giao dien dieu khien cua den nhiet hach, nhung he thong da bi khoa bao mat. Moi lan dang nhap that bai, man hinh lai bi day nguoc ve mot doan quang cao cho \"Fabrique Orbitale Plasma Dynamo\".\n\nNhung quy ong quy ba da ram nang, dang ve san chac va sang chanh dang nga lung giua mot bo suu tap do thuy tinh xa xi kieu nguyen thuy pha hien dai day vo ly, trong khi nhieu mat troi lan xuong duong chan troi day nuoc; anh sang cac mat troi bung len lap day man hinh cung doan nhac chao don vang doi, len den cao trao roi mo dan ve bieu tuong Fabrique Orbitale voi chu O quay quanh quy dao dac trung.\n\nBan ngat ket noi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "fusionLampMainOptions": {
+      "opts_en": [
+        "Adjust the lamp's visible emission range",
+        "Help",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Dieu chinh dai phat xa nhin thay cua den",
+        "Tro giup",
+        "Roi di"
+      ]
+    },
+    "fusionLampHelp": {
+      "en": "\"Please consult your Fabrique Orbitale Orbital Fusion Lamp Non-AI Classified Expert System Manual Agent (tm) for instructions on how to reconfigure the Orbital Fusion Lamp Product (tm) for other industrial and military applications.\"\n\nYour breath catches at the words \"military applications\", but there is no more information forthcoming. And, needless to say, you're not in possession of a Fabrique Orbitale Orbital Fusion Lamp Non-AI Classified Expert System Manual Agent (tm).",
+      "vi_old": "\"Vui long tham khao Tai lieu Huong dan He chuyen gia Tuyet mat Khong AI cua Den nhiet hach Quy dao Fabrique Orbitale (tm) de biet cach tai cau hinh San pham Den nhiet hach Quy dao (tm) cho cac ung dung cong nghiep va quan su khac.\"\n\nBan chot nin tho truoc cum tu \"ung dung quan su\", nhung chang co them thong tin nao duoc tiet lo. Va di nhien, ban lam gi co cuon Tai lieu Huong dan He chuyen gia Tuyet mat Khong AI cua Den nhiet hach Quy dao Fabrique Orbitale (tm) nao trong tay."
+    },
+    "fusionLampColorOptions": {
+      "en": "\"Please enjoy the multitude of color options provided to ensure optimal comfort and health to your [COLONISTS / EMPLOYEES / CUSTOMERS / OTHER].\"\n\nAfter a moment's contemplation, you decide to set the color to...",
+      "vi_old": "\"Vui long tan huong vo van tuy chon mau sac nham dam bao su thoai mai va suc khoe toi uu cho [CU DAN THUOC DIA / NHAN VIEN / KHACH HANG / DOI TUONG KHAC] cua quy khach.\"\n\nSau mot thoang can nhac, ban quyet dinh chinh mau sang...",
+      "opts_en": [
+        "Factory-default orange",
+        "Foreboding red, like Askonia",
+        "Actinic blue, like Isirah",
+        "Incandescent white, like Hybrasil",
+        "Comfortable yellow, like Corvus",
+        "Calming green, like no star in the galaxy",
+        "Go back"
+      ],
+      "opts_vi_old": [
+        "Mau cam mac dinh tu nha may",
+        "Mau do diem go, nhu Askonia",
+        "Mau xanh quang hoa, nhu Isirah",
+        "Mau trang ruc sang, nhu Hybrasil",
+        "Mau vang de chiu, nhu Corvus",
+        "Mau xanh la diu mat, chang giong ngoi sao nao trong thien ha",
+        "Quay lai"
+      ]
+    },
+    "fusionLampOrange": {
+      "en": "Thank you for using the Fabrique Orbitale Color Selector (tm)!",
+      "vi_old": "Cam on quy khach da su dung Bo chon Mau Fabrique Orbitale (tm)!"
+    },
+    "fusionLampRed": {
+      "en": "Thank you for using the Fabrique Orbitale Color Selector (tm)!",
+      "vi_old": "Cam on quy khach da su dung Bo chon Mau Fabrique Orbitale (tm)!"
+    },
+    "fusionLampBlue": {
+      "en": "Thank you for using the Fabrique Orbitale Color Selector (tm)!",
+      "vi_old": "Cam on quy khach da su dung Bo chon Mau Fabrique Orbitale (tm)!"
+    },
+    "fusionLampWhite": {
+      "en": "Thank you for using the Fabrique Orbitale Color Selector (tm)!",
+      "vi_old": "Cam on quy khach da su dung Bo chon Mau Fabrique Orbitale (tm)!"
+    },
+    "fusionLampYellow": {
+      "en": "Thank you for using the Fabrique Orbitale Color Selector (tm)!",
+      "vi_old": "Cam on quy khach da su dung Bo chon Mau Fabrique Orbitale (tm)!"
+    },
+    "fusionLampGreen": {
+      "en": "Thank you for using the Fabrique Orbitale Color Selector (tm)!",
+      "vi_old": "Cam on quy khach da su dung Bo chon Mau Fabrique Orbitale (tm)!"
+    },
+    "contactDefaultGreeting": {
+      "en": "\"It's good to see you, captain.\" says $personName.\nOR\n\"Greetings, captain.\" says $personName, \"Shall we discuss business?\"",
+      "vi_old": "\"Rat vui duoc gap lai, thuyen truong.\" $personName noi.\nOR\n\"Chao thuyen truong.\" $personName noi. \"Chung ta ban chuyen cong viec chu?\""
+    },
+    "contactGreetingSoldier": {
+      "en": "\"This is $personName,\" $heOrShe says crisply, \"Comm line is open.\"\nOR\n\"Comms open, $personName speaking. What is your query?\"\nOR\n\"Line's open. State your request.\"",
+      "vi_old": "\"Day la $personName,\" $heOrShe noi dut khoat, \"Kenh lien lac da mo.\"\nOR\n\"Kenh mo, $personName nghe. Yeu cau cua anh la gi?\"\nOR\n\"Duong truyen thong suot. Trinh bay yeu cau.\""
+    },
+    "contactGreetingFaithful": {
+      "en": "\"Blessings be upon you,\" $heOrShe says, making a sign of $hisOrHer faith.\nOR\n\"Blessings of Ludd be upon you, captain.\"\nOR\n\"It looks like Providence has brought us together once more, captain.\"",
+      "vi_old": "\"Cau xin phuoc lanh den voi ngai,\" $heOrShe noi, lam dau theo duc tin cua minh.\nOR\n\"Cau mong phuoc lanh cua Ludd soi duong cho thuyen truong.\"\nOR\n\"Xem ra Thien Menh lai dua chung ta den voi nhau mot lan nua, thuyen truong.\""
+    },
+    "contactGreetingSpacer": {
+      "en": "\"Oh hullo,\" says $personName, \"What's the plan?\"\nOR\n\"Bright stars and cool jets, capt'n,\" $heOrShe says.",
+      "vi_old": "\"A chao,\" $personName noi, \"Ke hoach sao roi?\"\nOR\n\"Sao sang va dong co mat me nhe, thuyen truong,\" $heOrShe chao."
+    },
+    "contactGreetingAristo": {
+      "en": "\"Oh, it's the space captain, how delightful,\" says $personName. \"Your manner of speaking is so colorful.\"\nOR\n\"Captain $playerName. Of course,\" says $personName. \"I presume you require patronage toward some ambition?\"\nOR\n\"Greetings, greetings,\" $heOrShe says, a hue of magnanimity entering $hisOrHer voice.\n\n\"It is ever so rewarding to work with someone who appreciates what I do for them.\"",
+      "vi_old": "\"O, vi thuyen truong vu tru day roi, that thu vi,\" $personName noi. \"Cach an noi cua ngai that giau sac thai.\"\nOR\n\"Thuyen truong $playerName. Duong nhien roi,\" $personName noi. \"Toi doan ngai can su bao tro cho tham vong nao do?\"\nOR\n\"Chao ngai, chao ngai,\" $heOrShe noi, giong thoang net hao phong be tren.\n\n\"That man nguyen khi hop tac voi nguoi biet tran trong nhung gi toi lam cho ho.\""
+    },
+    "contactGreetingOfficial": {
+      "en": "\"Greetings once more captain,\" says $personName as $heOrShe pulls up a datapad, \"Let me just pull up my agenda and we can proceed.\"",
+      "vi_old": "\"Chao ngai mot lan nua, thuyen truong,\" $personName noi trong luc mo mot chiec datapad. \"De toi xem lai lich trinh roi chung ta bat dau.\""
+    },
+    "contactGreetingBusiness": {
+      "en": "\"You're back, wonderful,\" says $personName. \"Let's get down to business, shall we?\"\nOR\n\"Back for more? I'm sure we'll make lots of credits together.\"\nOR\n\"Captain! So good to see you. I've been going over some exciting opportunities.\"",
+      "vi_old": "\"Ngai quay lai roi, tuyet voi,\" $personName noi. \"Vao thang cong viec chu nhi?\"\nOR\n\"Quay lai kiem them a? Toi chac chung ta se thu ve khong it Credits cung nhau.\"\nOR\n\"Thuyen truong! Rat vui duoc gap ngai. Toi vua xem qua vai co hoi day hua hen.\""
+    }
+  }
+}

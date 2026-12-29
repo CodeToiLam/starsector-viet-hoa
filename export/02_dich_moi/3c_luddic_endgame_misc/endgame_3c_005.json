@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_005",
+    "count": 66
+  },
+  "items": {
+    "lppHookWalkAlready": {
+      "en": "\"Oh! Pardon my presumption, $playerBrotherOrSister. May... may I pray with you for a safe journey through the holy vacuum?\" \n\nThe novice perhaps asked this rhetorically, for they're already clasping their hands, eyes closed, and calling for submission before divine providence that you may navigate holy Creation to better serve in carrying out Ludd's teachings, and so on.",
+      "opts": [
+        "Pretend to join the novice in prayer",
+        "Join the novice in prayer",
+        "Politely pretend to join the novice in prayer",
+        "Take this opportunity to sneak away"
+      ]
+    },
+    "lppHookJoinPrayer": {
+      "en": "You join the novice in prayer, repeating the words as best you can with hands clasped. At first it feels silly to partake in this naive ritual led by a cloistered child of the Church. It is like a lamb leading the lion. \n\nAnd yet.\n\nPerhaps there is value in the unblushing faith held by such an innocent.\n\nWhen the prayer finishes, the novice beams a bright smile at you. Behind, you notice that the shrine's Curate Sacraria - the priest of highest authority here - has been watching your exchange from a candle-lit alcove.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookPretendPrayer": {
+      "en": "You keep quiet and let the youth rattle on while you get in a good eye-roll. \n\nLetting out a sigh, you happen to spot the shrine's Curate Sacraria, the priest of highest authority here, watching your interaction from a candle-lit alcove. They make eye contact and raise an eyebrow.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookPretendPolite": {
+      "en": "You politely hold your hands together and mumble something prayer-like, taking a moment to appreciate the poetry of the quoted scripture despite the naive delivery.\n\nWhen the prayer finishes, the novice beams a bright smile at you. Behind them, you notice that the shrine's Curate Sacraria - the priest of highest authority here - has been watching your exchange from a candle-lit alcove.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookLearn": {
+      "en": "\"Wonderful! Blessed already are those whose spirit of reason calls them to the Church.\"\n\nThis is everything they could have hoped for, everything they've been training for. You're given an earful and more about sin, forgiveness, redemption, and the spiritual salve of a simple life. Lots about walking a path and stories about how all sorts of people were impressed with things Ludd said and did.\n\nThe novice winds down, and, noticing your endurance flagging, says \"May... may I pray with you for a safe journey through the holy vacuum?\"",
+      "opts": [
+        "Politely pretend to join the novice in prayer",
+        "Join the novice in prayer",
+        "Pretend to join the novice in prayer",
+        "Just walk away"
+      ]
+    },
+    "lppHookYesAnd": {
+      "en": "\"Oh, praise Ludd!\" the novice exclaims, \"That you would be so drawn to spiritual salvation, $playerBrotherOrSister. May... may I pray with you for a safe journey through the holy vacuum?\"",
+      "opts": [
+        "Politely pretend to join the novice in prayer",
+        "Join the novice in prayer",
+        "Pretend to join the novice in prayer",
+        "Just walk away"
+      ]
+    },
+    "lppHookProAI": {
+      "en": "This stops the novice short with a look just this side of panic. It is as if hearing you blaspheme so might sully their own faith. You notice their hands unconsciously motion a sign of contrition.\n\n\"Ah, that is not- pardon me, I mean to say, 'Blessed are the ignorant', so Ludd said, 'that they might be led on their first steps toward the path to righteousness.' And I believe that, t-truly,\" the novice stammers.\n\nYou see movement now, from the candle-lit alcove behind the novice.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookTroll": {
+      "en": "This stops the novice short with a look just this side of panic. It is as if hearing you blaspheme so might sully their own faith. You notice their hands unconsciously motion a sign of contrition.\n\n\"Ah, that is not- pardon me, I mean to say, 'Blessed are the ignorant', so Ludd said, 'that they might be led on their first steps toward the path to righteousness.' And I believe that, t-truly,\" the novice stammers.\n\nYou see movement now, from the candle-lit alcove behind the novice.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookAntiTech1": {
+      "en": "The novice seems to brighten up at this. \"It's actually a misunderstanding that the teachings of Ludd are anti-technological, after all...\" They see the look on your face at the threat of another scripture reading. \n\n\"Ahem. In other words, we believe the problem with advanced technology is not necessarily intrinsic. Well, some technologies are abhorrent- planet-killers, mind-interfacing, crass immortality. Anyway, the six industrial sins are committed when the human spirit is corrupted by technology used without virtue.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookAntiTech2": {
+      "en": "Point made, they nod emphatically. \"You fly a space-ship, right? There are many good reasons to do this. To deliver charity, to unite families, to feed the hungry...\"\n\nThe novice rattles off some extremely optimistic scenarios, and you're forced to concede - to yourself - that it's not unlikely that some of these causes have been inadvertently served in the course of your career.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookLeaveA": {
+      "en": "\"Wait,\" says the novice, \"I-\"\n\nAnd you're gone."
+    },
+    "lppHookLeaveB": {
+      "en": "\"Oh,\" says the novice, \"I-\"\n\nAnd you're gone."
+    },
+    "lppHookCurateStart": {
+      "en": "As if on cue - or perhaps because they were hovering nearby the whole time - the curate of the shrine steps up to you and the novice."
+    },
+    "lppHookCurateStartIntroA": {
+      "en": "\"That's quite enough, my child,\" they say with iron concealed beneath soft words, \"Perhaps you should undertake a prayer of contrition in the chapel while I speak with the captain.\"\n\nAbashed, the novice bows and flees. The curate turns to you, face worn with lines of more than just patience."
+    },
+    "lppHookCurateStartIntroB": {
+      "en": "\"Ah, the blessed faith of the young,\" the curate dismisses the novice with a nod. \"Forthright and, I'm afraid, tactless.\"\n\n\"My name is $personName, and I am entrusted with the care of this shrine. I felt called to personally welcome you, captain.\""
+    },
+    "lppHookCurateResponse0": {
+      "opts": [
+        "\"I'm not a pilgrim, I just wanted to see the shrine.\""
+      ]
+    },
+    "lppHookCurateResponse1": {
+      "opts": [
+        "\"Thank you. It's very nice.\""
+      ]
+    },
+    "lppHookCurateResponse2": {
+      "opts": [
+        "\"What do you mean 'called'?\""
+      ]
+    },
+    "lppHookCurateResponse4": {
+      "opts": [
+        "\"Blessings be, curate.\""
+      ]
+    },
+    "lppHookCurateResponse5": {
+      "opts": [
+        "\"I bet you use that line with everyone.\""
+      ]
+    },
+    "lppHookCurateResponse6": {
+      "opts": [
+        "\"It's good to finally talk to an adult.\""
+      ]
+    },
+    "lppHookCurateNope": {
+      "en": "\"You are welcome here,\" the curate calls to you as you go. \"Always.\""
+    },
+    "lppHookCurateThanks1": {
+      "en": "The curate smiles. \"You have my welcome whether you have come for faith or not.\""
+    },
+    "lppHookCurateThanks": {
+      "en": "\"Perhaps your interest here is purely secular?\" The curate smiles a little, then says \"You have my welcome whether you come with faith or not.\""
+    },
+    "lppHookCurateAdult": {
+      "en": "\"Forgive them their youth,\" the curate says with a sad smile. \"We live it but once.\""
+    },
+    "lppHookCurateBlessing": {
+      "en": "The curate smiles a little. \"You speak already as if you walk among the Faithful. But as Ludd said, 'The truth of words is revealed by where stands the speaker.'\""
+    },
+    "lppHookCurateUseLine": {
+      "en": "\"Yes.\" The curate smiles a little, \"Yes, I do. You have caught me out from atop a world-weary wall built around your soul.\""
+    },
+    "lppHookCurateCalled": {
+      "en": "The curate smiles a little. Is $heOrShe hiding something behind $hisOrHer display of piety?"
+    },
+    "lppHookCurateSegue": {
+      "en": "\"It is my calling to serve the pilgrims who come here.\" \n\nA pause, then, \"And also those who are not pilgrims.\" $HeOrShe looks expectantly at you, $hisOrHer silence asking which one you are - pilgrim or not?"
+    },
+    "lppHookCurateSegueNot": {
+      "en": "\"It is my calling to serve the pilgrims who come here.\" \n\nA pause, then, \"And also those who are not pilgrims.\" $HeOrShe looks expectantly at you."
+    },
+    "lppHookCurateResponseB1": {
+      "opts": [
+        "\"Tell me about this place.\""
+      ]
+    },
+    "lppHookCurateResponseB5": {
+      "opts": [
+        "\"I am just visiting.\""
+      ]
+    },
+    "lppHookCurateResponseB2": {
+      "opts": [
+        "\"I would like to consider myself a pilgrim.\" "
+      ]
+    },
+    "lppHookCurateResponseB3": {
+      "opts": [
+        "\"How do you know I'm not a pilgrim?\""
+      ]
+    },
+    "lppHookCurateResponseB4": {
+      "opts": [
+        "\"Thank you; my interest is purely secular.\""
+      ]
+    },
+    "lppHookCurateStartPilgrimage": {
+      "en": "\"Then you may rest certain that you have come to the right place,\" the curate says warmly."
+    },
+    "lppHookCurateHowKnow": {
+      "en": "The curate nods. \"A fair rebuke. It is simply that you do not look like a pilgrim to me. I should not be so rigid of mind.\""
+    },
+    "lppHookCurateAgnosticOut": {
+      "en": "The curate nods. \"Each person finds expression of spirit in their own way. That is the beauty of the gift of consciousness. Or,\" $heOrShe adds with a wink, \"Its evolution, as you may prefer.\""
+    },
+    "lppHookCurateInfoDump": {
+      "en": "$HeOrShe clears $hisOrHer throat, then gives a practiced speech: \"Taken together, these shrines form the Pilgrim's Path. It is not merely a linear path through space. Though of course,\" $heOrShe takes a patient tone, \"In secular use the name has been given to the major shipping lanes between Church and Hegemony-controlled volumes.\" \n\nThe curate continues, \"The Pilgrim's Path is a spiritual journey unique to each individual as they explore and discover their faith through our shared teachings, the holy Word gifted to us by the Creator who touched the prophet Ludd. The faithful are encouraged to make a pilgrimage at least once in their life, if they are able.\"",
+      "opts": [
+        "\"How many shrines are there?\"",
+        "\"One could make a few credits transporting pilgrims between shrines...\"",
+        "\"It could be charitable to transport pilgrims between shrines...\"",
+        "\"I would like to visit the shrines.\"",
+        "\"Fascinating. Well, I'll be off.\""
+      ]
+    },
+    "lppHookCurateHowManyA": {
+      "en": "\"Gilead, Jangala, Hesperus... a handful,\" $heOrShe says with a pause, eyes searching. \"Some have been lost over the years; Opis of course. And others sanctified anew. Here of course; Beholder Station orbiting Kumari Aru, though militant elements frequent the volume. And Volturn, though the present authorities are fickle about access.\"\n\n\"There... was, or possibly is, a shrine on Killa. It is a dangerous place however, to say nothing of the system's infestation of pirates.\"",
+      "opts": [
+        "\"One could make a few credits transporting pilgrims between shrines...\"",
+        "\"It could be charitable to transport pilgrims between shrines...\"",
+        "\"I would like to visit the shrines.\"",
+        "\"I would make a pilgrimage to each of the shrines.\"",
+        "\"Fascinating. Well, I'll be off.\""
+      ]
+    },
+    "lppHookCurateHowManyB": {
+      "en": "\"Gilead, Jangala, Hesperus... a handful,\" $heOrShe says with a pause, eyes searching. \"Some have been lost over the years; Opis of course. And others sanctified anew. There is Beholder Station orbiting Kumari Aru, though militant elements frequent there. And Volturn, though the present authorities are fickle about access.\"\n\n\"There... was, or possibly is, a shrine on Killa. It is a dangerous place however, to say nothing of the system's infestation of pirates.\"",
+      "opts": [
+        "\"One could make a few credits transporting pilgrims between shrines...\"",
+        "\"It could be charitable to transport pilgrims between shrines...\"",
+        "\"I would like to visit the shrines.\"",
+        "\"I would make a pilgrimage to each of the shrines.\"",
+        "\"Fascinating. Well, I'll be off.\""
+      ]
+    },
+    "lppHookCurateCredits": {
+      "en": "\"Ye... es,\" the curate says, eyeing you skeptically.\n\n\"I'm sure,\" $heOrShe continues charitably, \"that charging a nominal fare for fuel, air, and foodstuff would not be wholly out of line. The faithful would not expect you to beggar yourself to provide safe transport.\""
+    },
+    "lppHookCurateCharity": {
+      "en": "The curate smiles at your words. \"Yes, to do so would be a praiseworthy service.\""
+    },
+    "lppHookCurateVisit": {
+      "en": "\"Might you indeed,\" the curate says with a small smile. \"Even to a secular visitor they represent wonders both beautiful and terrible of human and natural aspects of Creation.\"\n\n\"Some unbelievers, I am told, have inadvertently found their faith while walking the Pilgrim's Path.\" $HeOrShe shrugs coyly, \"Providence works in ways most mysterious.\""
+    },
+    "lppHookCuratePilgrimage": {
+      "en": "The curate lets a broad smile appear. \"Then let me be first to welcome you on your first step on the Pilgrim's Path. You will experience wonders both beautiful and terrible, great and small, of human and natural aspects of Creation.\"\n\n\"Some unbelievers, I am told, have inadvertently found their faith while walking the Pilgrim's Path.\" $HeOrShe shrugs, \"Providence works in ways mysterious to us.\""
+    },
+    "lppHookCurateCredits2": {
+      "en": "\"To those ends, if indeed this is your intended venture, I should provide you with coordinates of all the known shrines of the Pilgrim's Path. Though... some shrines have been lost. Opis, of course, is no more. There was, or possibly is, a shrine on Killa. It is possessed of many dangers, I hear, even beyond that system's infestation of pirates. Nonetheless, ah-\""
+    },
+    "lppHookCurateFascinating": {
+      "en": "\"Before you go, captain, I beg you indulge me. I would 'upload' to you the coordinates for all of the known shrines of the Pilgrim's Path. Perhaps you will follow this fascination?\"\n\n$HeOrShe fumbles with a battered off-brand datapad, clearly uncomfortable with its use.",
+      "opts": [
+        "Show $himOrHer how to do it"
+      ]
+    },
+    "lppHookCurateShrineCoordinates1": {
+      "en": "\"Here, captain, let me 'upload' to you the coordinates for all of the known shrines of the Pilgrim's Path.\"\n\n$HeOrShe fumbles with a battered off-brand datapad, clearly uncomfortable with its use.",
+      "opts": [
+        "Show $himOrHer how to do it"
+      ]
+    },
+    "lppHookCurateUpload": {
+      "en": "After a moment, you point out the correct sequence of commands for transferring the nav data.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookCurateUpload2": {
+      "en": "\"My thanks,\" $heOrShe says humbly.",
+      "opts": [
+        "\"By the way, do you know one Brother Livewell Cotton?\"",
+        "Say your good-byes and leave",
+        "\"I'm sure this will be interesting, curate.\"",
+        "\"No, thank you. Now I have a journey to begin.\"",
+        "\"Now I know where to avoid. Good-day.\"",
+        "\"Not Moloch nor Mammon shall lead me astray.\""
+      ]
+    },
+    "lppHookCurateSeeyaAgnostic": {
+      "en": "$PersonPost $personName nods in acknowledgement as you take the first step on whatever path you might follow."
+    },
+    "lppHookCurateSeeyaFaithful": {
+      "en": "$PersonPost $personName motions a sign of blessing as you take your first step on this Pilgrim's Path."
+    },
+    "lppHookCurateSeeyaCynical": {
+      "en": "$PersonPost $personName gives you a strange look as you walk away, as if $heOrShe knows not what path you might take."
+    },
+    "lppHookCurateSeeyaPather": {
+      "en": "$PersonPost $personName gives you a strange look as you walk away, as if $heOrShe has concern for the path you might take."
+    },
+    "lppHookCurateCottonAsk": {
+      "en": "The curate freezes, suddenly wary. \"Ah.\"\n\n$HeOrShe lets a breath out. \"Now there's a name I have not heard in a very long time.\"\n\nBefore you can speak, the curate continues \"It's nothing untoward. I do tend to this shrine and my transient flock, but I am not a hermit. Of course I have heard of Cotton. And met him on one occasion. I made my report to the Knights long ago and that was the end of it.\"\n\n\"I hesitate to ask, but must: why do you inquire so?\"",
+      "opts": [
+        "\"I'm looking for him.\"",
+        "\"I wish to join him.\"",
+        "\"I am going to kill him.\"",
+        "\"I'd rather not say.\""
+      ]
+    },
+    "lppHookCurateCottonLooking": {
+      "en": "\"And were you to find him?\"",
+      "opts": [
+        "\"I would talk to him.\"",
+        "\"I wish to join him.\"",
+        "\"I am going to kill him.\"",
+        "\"I'd rather not say.\""
+      ]
+    },
+    "lppHookCurateCottonWontSay": {
+      "en": "\"Well. Whatever your intentions, I would counsel you to walk a path far from 'Brother' Cotton,\" the curate says flatly.\n\nThe curate brushes off $hisOrHer robes. \"If it pleases you,\" $heOrShe does not meet your eyes, \"I shall attend to the other pilgrims now.\"",
+      "opts": [
+        "Say your good-byes and leave"
+      ]
+    },
+    "lppHookCurateCottonTalk": {
+      "en": "The curate looks tired, but considers this response. \n\n\"Would he tell you anything you did not already believe?\" $HeOrShe sits down on a bench with a sigh. \"You need not answer that. And I would prefer you did not.\"\n\n\"People come to this shrine seeking answers. I have found that most who come here already have the answers they seek; truly what they seek is permission to accept that which they already know.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHookCurateCottonTalk2": {
+      "en": "The curate stands, and brushes off $hisOrHer robe. \"If it pleases you,\" the curate does not meet your eyes, \"I shall attend to the other pilgrims now.\"",
+      "opts": [
+        "Say your good-byes and leave"
+      ]
+    },
+    "lppHookCurateCottonJoin": {
+      "en": "\"I would counsel you against that path,\" the curate says flatly.\n\nThe curate brushes off $hisOrHer robes. \"If it pleases you,\" $heOrShe does not meet your eyes, \"I shall attend to the other pilgrims now.\"",
+      "opts": [
+        "Say your good-byes and leave"
+      ]
+    },
+    "lppHookCurateCottonKill": {
+      "en": "The curate sighs, rubbing $hisOrHer eyes as if a sharp headache had just come upon $himOrHer, then speaks.\n \n\"I could not say if you would find the finality you seek on that particular path.\"",
+      "opts": [
+        "\"Why not?\"",
+        "\"By broadside or sidearm, I can ensure finality.\""
+      ]
+    },
+    "lppHookCurateCottonKill2a": {
+      "en": "\"He's not the first of his kind, nor will he be the last, nor is he the only,\" $heOrShe says with a pained voice.\n\n\"If it pleases you,\" the curate does not meet your eyes, \"I shall attend to the other pilgrims now.\"",
+      "opts": [
+        "Say your good-byes and leave"
+      ]
+    },
+    "lppHookCurateCottonKill2b": {
+      "en": "\"As you say,\" the curate concedes without meeting your eyes.\n\n\"If it pleases you,\" the curate does not meet your eyes, \"I shall attend to the other pilgrims now.\"",
+      "opts": [
+        "Say your good-byes and leave"
+      ]
+    },
+    "lppHookShrineLeave": {
+      "en": "The flight in your return shuttle is uneventful, yet you are keenly aware of the thin envelope of technology protecting you from the ravages of vacuum and radiation."
+    },
+    "lppHookShrineLeaveBeholder": {
+      "en": "The flight in your return shuttle is uneventful, yet you are keenly aware of the thin envelope of technology protecting you from the ravages of vacuum and radiation.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppBeholderShrineMainOptions": {
+      "opts": [
+        "Visit the shrine",
+        "Make an offering",
+        "Return to your $shipOrFleet"
+      ]
+    }
+  }
+}

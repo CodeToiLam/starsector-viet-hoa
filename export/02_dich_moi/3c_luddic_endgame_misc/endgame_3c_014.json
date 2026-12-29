@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_014",
+    "count": 78
+  },
+  "items": {
+    "lppHesperusShrineDoVisitAgain3": {
+      "en": "Subdued chanting, warped by the strange geometry of this cultic industrial space, blends with the air-cyclers. The candles burn clean and bright, gleaming off the multitude of bladed facets adorning every surface of the shrine's interior, a monument to sacral bloodshed.\n\nYou are left in a prayer-niche to contemplate the horror.",
+      "opts": [
+        "Leave the shrine"
+      ]
+    },
+    "lkeJaspisMissionOfferOption": {
+      "opts": [
+        "\"I've given your proposal some thought. I will find your missing agent.\""
+      ]
+    },
+    "lkeJaspisMissionInfoOption": {
+      "opts": [
+        "\"I want to talk about your proposal, about the missing agent.\""
+      ]
+    },
+    "lkeJaspisInfoHub": {
+      "en": "The Archcurate stops what she's doing, holds her hands together, and looks roughly toward the comm-feed.\n\n\"Yes?\""
+    },
+    "lkeJaspisInfoAsk1": {
+      "opts": [
+        "\"You mentioned payment for the job.\""
+      ]
+    },
+    "lkeJaspisInfoAsk2": {
+      "opts": [
+        "\"What if I can't find him? What if he is dead?\""
+      ]
+    },
+    "lkeJaspisInfoAsk3": {
+      "opts": [
+        "\"This could be dangerous. I need more details.\""
+      ]
+    },
+    "lkeJaspisInfoAsk4": {
+      "opts": [
+        "Ask about something else"
+      ]
+    },
+    "lkeJaspisInfoAsk1reply": {
+      "en": "\"I did,\" she says. \"25,000 credits upon your pledge, 50,000 credits upon the novice's return to me.\"",
+      "highlights": [
+        "25,000",
+        "50,000"
+      ]
+    },
+    "lkeJaspisInfoAsk2reply": {
+      "en": "This gives the Archcurate pause. \n\n\"I pray that you will find him, and I have faith that Providence will provide your path. If you are thwarted, then I shall accept the records of your investigation in exchange for just compensation.\"\n\n\"And... if the worst came to pass, I would have his body receive a proper burial among the Knights.\" The old woman deflates a little, you can see, at the thought."
+    },
+    "lkeJaspisInfoAsk3reply": {
+      "en": "She considers her words as she sips something - tea, you suppose.\n\n\"He went amongst the wrathful and ill-led heretics of the so-called Luddic Path. If my understanding of your accomplishments is correct, then you have a full and fair idea of what you may face.\"\n\n\"Battle. In the void and upon the earth, entered through iniquitous trickery.\" She nods to herself, \"That is how they fight. I would not ask you to walk amongst them if I did not think you were capable of matching their wickedness.\""
+    },
+    "lkeJaspisStart": {
+      "en": "She closes her eyes and bows her head, hands held together. You would swear she is saying a quiet prayer.\n\nHer blind eyes open, and she looks at you across the comm-link.\n\n\"His name is Jethro Bornanew,\" she says.",
+      "opts": [
+        "Continue"
+      ],
+      "highlights": [
+        "Jethro Bornanew"
+      ]
+    },
+    "lkeJaspisStart2": {
+      "en": "\"He is a late-initiated Novice of the Luddic Knights. My assistant will provide you with an identity file.\"\n\n\"Novice Bornanew has infiltrated a cell of heretical militants affiliated with the so-called Luddic Path. I have not heard from him in some time.\"\n\n\"It's been far too long,\" she adds quietly.",
+      "opts": [
+        "\"What was his last known position?\""
+      ]
+    },
+    "lkeJaspisStart3": {
+      "en": "\"Chalcedon, in the Kumari Kandam system. He was to join some inner circle of the Path; he was to meet with a leader, or some manner of recruiter. Nothing have I heard since.\"\n\nFor a moment the Archcurate looks upward, and her lips move soundlessly, before she returns to face you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeJaspisStart4": {
+      "en": "\"If heretics must die to secure his release,\" she says, \"then do what must be done. Their blood will be washed away by that of the innocent, the seas and rivers that these 'Pathers' have spilled in the course of their heretical crusade. God will be your judge.\""
+    },
+    "lkeJaspisStart4credits": {
+      "en": "\"You will be paid, of course. My office shall provide you an advance of 25,000 credits, with an additional 50,000 credits upon... resolution.\"",
+      "highlights": [
+        "25,000",
+        "50,000"
+      ]
+    },
+    "lkeJaspisStartHubOp1": {
+      "opts": [
+        "\"Then I will find Bornanew.\""
+      ]
+    },
+    "lkeJaspisStartHubOp1b": {
+      "opts": [
+        "\"I can promise only to try.\""
+      ]
+    },
+    "lkeJaspisStartHubOp3": {
+      "opts": [
+        "\"Can you tell me more about his mission?\""
+      ]
+    },
+    "lkeJaspisStartHubOp6": {
+      "opts": [
+        "\"Can you tell me more about Bornanew?\""
+      ]
+    },
+    "lkeJaspisStartHubOp2": {
+      "opts": [
+        "\"You sound... a little bloodthirsty when it comes to the Path.\""
+      ]
+    },
+    "lkeJaspisStartHubOp5": {
+      "opts": [
+        "\"Is this about Brother Cotton?\""
+      ]
+    },
+    "lkeJaspisStartHisMission": {
+      "en": "\"Mm,\" she thinks for a moment before proceeding. \"He was to pose as a man broken and lost, looking for a cause to illuminate his path. This would require little play-acting on Jethro's part.\" \n\n\"He would join a particular branch of the Luddic Path and prove himself by his aptitude and charm to make association with centermost leaders. He would send information to us, receive orders in return, and perform certain acts to influence the heretics' decisions.\"",
+      "opts": [
+        "\"He is acting as your spy.\"",
+        "\"Is it possible he turned on you?\""
+      ]
+    },
+    "lkeJaspisStartHisMission1": {
+      "en": "\"Yes,\" the Archcurate says. \"He is a good man, and so driven, who would take on this heavy burden to ease suffering and combat wrathful heresy.\""
+    },
+    "lkeJaspisStartHisMission2": {
+      "en": "\"No,\" the Archcurate says without hesitation. \"He is a good man, and so driven.\"",
+      "opts": [
+        "\"I accept your view of him, but you must consider the possibility.\"",
+        "\"Then he may be... in trouble.\"",
+        "Speak of other matters"
+      ]
+    },
+    "lkeJaspisStartHisMission3": {
+      "en": "\"I mustn't and I shan't,\" she says fiercely. \"And that will be the end of it.\""
+    },
+    "lkeJaspisStartHisMission4": {
+      "en": "\"That he may,\" she says softly."
+    },
+    "lkeJaspisStartBornanew": {
+      "en": "\"His is a gentle soul, though rough-treated. He was in the House of Penitents when his case was brought before me, some years ago.\" The Archcurate turns slightly, as if taking in a vision from memory. \"Prison, you would call it.\"\n\n\"It is my duty, more than simply charity, to review petitions of absolution as my schedule permits. I found in Jethro a bright mind, contrite and eager to learn anew. His crimes were not so great, and his part due more to his desire to please his associates than some inborn malice. I made his repentance my cause for a time, and by its end, he took on a new name, and he asked... how could he serve.\"\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeJaspisStartBornanew2": {
+      "en": "\"There was need for someone of his... experience. I sent him to train with the Knights, whereupon he became an initiate, and upon achieving the rank of novice he was assigned back to my Office of Archcuratorship to earn his knighthood through the service I required of him.\"\n\n\"I confess,\" she says quietly, \"I fear that I have again spent the life of a good man. It is my pride-,\" Jaspis gives a bitter little laugh. \"Perhaps it truly blinds me.\"",
+      "opts": [
+        "\"You don't know that he's dead.\"",
+        "\"... Again?\"",
+        "Speak of other matters"
+      ]
+    },
+    "lkeJaspisStartBornanew3": {
+      "en": "\"No. But the specter of his death weighs upon me as if it were already so.\"\n\nShe sighs. \"I am old, captain, and perhaps I have borne this office too long. Let us speak of finding Bornanew, not of my guilt.\""
+    },
+    "lkeJaspisStartBornanew4": {
+      "en": "\"Yes.\" She sighs, \"I am old, captain, and perhaps I have borne this office too long. Let us speak of Bornanew now, not of my guilt.\""
+    },
+    "lkeJaspisStartBlood1": {
+      "en": "Her expression tightens, multiplying the wrinkles on her face. \"This I cannot deny.\"\n\n\"These heretics have vexed me for more years than you've lived; they have read Ludd's words through a glass, darkly, and they have seen a fearful vision. A dear and now departed fellow-walker said that it is a vision I have too-long contemplated.\"\n\nShe raises her hands, palms upward, \"God shall weigh my soul,\" one hand drops. \"I shall accept that judgment.\""
+    },
+    "lkeJaspisStartCotton": {
+      "en": "You would swear that she gives you a hard look with her blind eyes.\n\n\"I cannot answer wholly yes or no,\" she says. \"At one point, it might have been. Now I am not so sure.\""
+    },
+    "lkeJaspisStartCottonB": {
+      "en": "You would swear that she gives you a hard look with her blind eyes.\n\n\"I cannot answer wholly yes or no,\" she says. \"At one point, it might have been. Now I am not so sure.\"",
+      "opts": [
+        "\"And you still want me to deliver your 'message' to Cotton.\""
+      ]
+    },
+    "lkeJaspisStartCottonB2": {
+      "en": "\"If that devil appears,\" she says, \"then give him his due.\""
+    },
+    "lkeJaspisStartEnd1": {
+      "en": "\"I pray that you do. May a friendly star light your Path.\"\n\nArchcurate Jaspis signs off, and a shy novice opens the line to transfer your advance payment. They say a quiet \"Blessed be your day,\" before closing the link.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "lkeChalcedonPWgreetRaid": {
+      "en": "The comms flicker and stabilize, displaying the $personPost before you."
+    },
+    "lkeChalcedonQMgreetRaid": {
+      "en": "The comms fuzz and flickers before finally stabilizing into the $personPost before you."
+    },
+    "lkeChalcedonAdminGreet": {
+      "en": "The comms connection snaps into sync unusually quickly, displaying the $personPost before you."
+    },
+    "lkeChalcedonPWignore": {
+      "en": "The comm-link flickers, but fails to connect. It seems like you're being ignored, for now."
+    },
+    "lkeChalcedonQMignore": {
+      "en": "The comm-link flickers, but fails to connect. It seems like you're being ignored, for now."
+    },
+    "lkeChalcedonAdminIgnore": {
+      "en": "The comm-link flickers, but fails to connect. It seems like you're being ignored, for now."
+    },
+    "lkeChalcedonGreetJangalaCrush": {
+      "en": "\"Blessed...\" $heOrShe goes silent, mouth open, and blinks. \"$PlayerName.\"\n\n\"You dare show your face here after attacking the Faithful on Jangala? You, you who have the blood of innocents on your hands!\"\nOR\n$HeOrShe puts $hisOrHer hands together. \"Providence provides,\" and trails off as $heOrShe looks up at you.\n\n\"Captain $PlayerName,\" $hisOrHer mouth twists, like it speaks a curse. \"You. The brute of Jangala. You who crush the Faithful who ask only to pray in a holy place. Your presence is an offense.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonGreetLokeRaid": {
+      "en": "\"Blessed...\" $heOrShe goes silent, mouth open, and blinks. \"$PlayerName.\"\n\n\"You dare show your face here after raiding Epiphany? You, you who have the blood of innocents on your hands? I have prayed long for your destruction.\"\nOR\n$HeOrShe puts $hisOrHer hands together. \"Providence provides,\" and trails off as $heOrShe looks up at you.\n\n\"Captain $PlayerName,\" $hisOrHer mouth twists, like it speaks a curse. \"The brutish invader, desecrator of Epiphany! You who assault the Faithful and steal away those who gave their heart to Ludd at the behest of that blood-soaked pirate queen. Your face is an offense to my eyes.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonGreetAlert": {
+      "en": "\"Captain,\" the voice of your comms officer quietly speaks in your ear, \"They've sent some kind of signal out. Nearby Pather fleets will be alerted to our position.\"\n\nYou acknowledge the report and turn your attention back to the seething Pather on the comms link."
+    },
+    "lkeChalcedonVIPoptsHostile1": {
+      "opts": [
+        "\"I'm looking for a man named Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonVIPoptsHostile2": {
+      "opts": [
+        "\"I'm looking for a Path recruiter.\""
+      ]
+    },
+    "lkeChalcedonVIPoptsHostile3": {
+      "opts": [
+        "\"And I shall send my marines to kill and burn if you don't give me what I want.\""
+      ]
+    },
+    "lkeChalcedonVIPoptsHostile4": {
+      "opts": [
+        "\"And I will bomb your pathetic cult from orbit if I don't get what I want.\""
+      ]
+    },
+    "lkeChalcedonVIPoptsHostile5": {
+      "opts": [
+        "\"This is a terrible misunderstanding! It's not what it looks like.\""
+      ]
+    },
+    "lkeChalcedonVIPoptsHostileEnd": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "LKEchalVIPdemandBornanew": {
+      "en": "There is no recognition on $hisOrHer face; nonetheless, $personName spits a retort: \"For what, to murder? You'll get no man from us.\""
+    },
+    "LKEchalVIPdemandRecruiter": {
+      "en": "\"For what,\" $heOrShe spits, \"To murder? We'll not hand one of our own to you.\""
+    },
+    "lkeChalcedonVIPoptHostileSP1a": {
+      "en": "You explain that while you were indeed at the protest on Jangala Station on that fated day, it is not all as it appears. \n\nThe holos that leaked out were manipulated by secret Hegemony AI cores which substituted your face for that of a Hegemony officer on the scene. The cowards are trying to deflect blame away from themselves! It is obvious that the long-term goal of the Hegemony is to stamp out all spiritual belief, the better to assert AI-led control over the population and turn all humans into mere machines, cogs in a new Domain; a mechanistic galaxy-straddling Moloch built in defiance of God's creation!",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonVIPoptHostileSP1b": {
+      "en": "You explain that while marines under your command were indeed deployed on that fateful day on Epiphany, you were in fact trying to stop an Hegemony black-ops raid being run through the pirate Warlord Kanta. It was the subsequent black propaganda/cover-up that placed you at the center of the action.\n\nKanta is, of course, a hollowed-out shell controlled by an AI core; an abomination in the eyes of all followers of Ludd but indeed the very image of the Hegemony's ultimate goal for all humanity in the Persean Sector: machine-slaves to false AI-gods tasked with building a new Domain; a mechanistic galaxy-straddling Moloch to defy the very nature of God's creation!",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonVIPoptHostileSP2": {
+      "en": "Your voice breaks with emotion as you explain the depths of conspiracy set by the AIs to pit human against human, and of your victimhood has turned you toward, for the first time, reconsidering the goals and ideals of the Luddic Path. \n\nYou can tell from the horror on $personPost's face, and subsequent affirmation - they're right, about everything - that the arc of your story is too enticing not to take root. Though absurd, it feels right, and plays to a deep-rooted sense of persecution.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonVIPoptHostileSP3": {
+      "en": "\"Please, fellow $playerBrotherOrSister, let us begin anew,\" $heOrShe says. \"My name is $personName, and we walk with Blessed Ludd.\"\n\n$HeOrShe brings $hisOrHer hands together and says a short prayer, then looks back up to you.\n\n\"You have come here to Chalcedon looking for something. Tell me now, how many I assist?\""
+    },
+    "lkeChalcedonThreatGo1": {
+      "en": "\"Truly, you are a devil of the Domain returned from hell to torment us anew,\" $heOrShe says, spitting.\n\n$HeOrShe looks down, letting out a shuddering sigh, then looks back to you. Shame is on $hisOrHer face."
+    },
+    "lkeChalcedonThreatGo2a": {
+      "en": "\"I speak truth when I tell you that I know no man by the name Jethro Bornanew. I can... it is not simple. We have some computer records, but only for what is truly necessary. Those who walk the Path do not wish their names to be written in the book of Moloch.\"\n\n\"But, but. I can ask. Make inquiries for you. Just... you can stay on the comms, yes? I will find your man.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonThreatGo2b": {
+      "en": "\"You want a recruiter? I don't understand. Any recruiter? Tell me true what you want that you may take your hellfire far away from my home.\"",
+      "opts": [
+        "\"I want Jethro Bornanew.\""
+      ]
+    },
+    "LKEchalcedonThreatGo3": {
+      "en": "The Pather stays on the comms, trying to appease your ruthlessness. $HeOrShe makes calls to various contacts in the loose collection of fragmentary sects, religious militias, and warlords that makes up the planetary administration. \n\nIt's all quite tedious, but within an hour or so $personName gets a hit - someone has indeed heard the name Jethro Bornanew and knows that he spoke to a recruiter by the unlikely name of Wrestling Sedge.",
+      "opts": [
+        "Continue"
+      ],
+      "highlights": [
+        "Wrestling Sedge"
+      ]
+    },
+    "LKEchalcedonThreatGo4": {
+      "en": "$PersonName looks stricken as they explain the hitch in this discovery.\n\n\"Sedge. He won't talk to you. He... doesn't use comms.\"",
+      "opts": [
+        "\"Make him use comms. An exception. For me.\"",
+        "\"Gee, that's too bad...\" (reach for controls)",
+        "\"A meeting, then.\""
+      ]
+    },
+    "LKEchalcedonThreatSedgeA": {
+      "en": "\"I... look, I can't,\" $heOrShe says, sweating. \"Sedge's flock is armed and, and he's... taken with the pneuma. He doesn't fear death. He kills those who anger him. But wait, wait.\""
+    },
+    "LKEchalcedonThreatSedgeB": {
+      "en": "\"Wait, wait!\" $heOrShe shouts, sweating."
+    },
+    "LKEchalcedonThreatSedgeC": {
+      "en": "\"Yes,\" $heOrShe breaks into a desperate grin, \"A meeting. Exactly.\""
+    },
+    "LKEchalcedonThreatSedge2": {
+      "en": "\"Sedge agreed to meet you. I don't know why, but he suggested it. At a spacer bar, even. Neutral ground, yes? He said he wanted to speak with you. I don't understand it, but he's... he's taken with the pneuma. He does not fear death.\"\n\n\"It's all I can do. Please. I'll transmit the location to you now.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "lkeChalcedonVIPstartPather": {
+      "en": "\"Blessed is our way,\" $heOrShe says, \"on this Path together, $playerBrotherOrSister.\"\n\nThe $personPost smiles, \"Yes, we have heard of you. Good things; godly things.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonVIPstartChurch": {
+      "en": "\"Blessed peace upon you,\" $heOrShe begins with a tone of skepticism. \"I cannot but wonder what brings one who walks with the Church among us who are so far from Gilead.\" $HeOrShe makes a quick reassuring smile, \"I seek no fight, mind; you are spoken well of... by some.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonVIPreason1": {
+      "en": "\"You joined the faithful in resisting, albeit symbolically, the Hegemony oppressors who desecrate the holy world of Jangala. It is a small thing, and surely inadequate, but,\" $heOrShe smiles, \"Your first step on the Path won't stomp our enemies out all at once.\""
+    },
+    "lkeChalcedonVIPreason3": {
+      "en": "\"I am told that Brother Cotton would like you to be told of his kind regards.\" $HeOrShe lifts an eyebrow, \"I shan't ask why, though it does make one curious.\""
+    },
+    "lkeChalcedonVIPreason2": {
+      "en": "\"And a young Knight Initiate - former Initiate, I should say - spoke well of your simple words on Hesperus which set him on a new Path.\""
+    },
+    "lkeChalcedonVIPreasonDefault": {
+      "en": "\"It is said that you walk with us. Perhaps not quite on the same Path, but close enough that we might pray together with truth in our hearts.\""
+    },
+    "lkeChalcedonVIPFriendlyResp1": {
+      "opts": [
+        "\"I'm looking for someone who may have joined the Path.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp2": {
+      "opts": [
+        "\"I'm looking for someone who recruits for the Path.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp2b": {
+      "opts": [
+        "\"Look, he had to talk to someone, right? A recruiter?\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp2c": {
+      "opts": [
+        "\"He came here to join the Luddic Path. His name is Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp3": {
+      "opts": [
+        "\"I'm searching for Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyRespEnd": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    }
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_041",
+    "count": 89
+  },
+  "items": {
+    "BlancCryoAccountsPass": {
+      "en": "He folds his hands together.\n\n\"How may the Mbaye-Gogol Cryosanctum assist you in your journey through time?\""
+    },
+    "BlancTalkCryosanctumHub": {
+      "en": "Gallu Blanc's smile couldn't thaw ice-phase hydrogen.\n\n\"Although I do not usually deal directly with clients, I take pleasure in facilitating services for exceptional individuals.\"\n\nHe nods minutely, a glacial magnanimity.\n\n\"How may the Mbaye-Gogol Cryosanctum assist you in your journey through time?\""
+    },
+    "BlancTalkCryoPackageHub": {
+      "opts": [
+        "\"Let's discuss a cryosanctum package.\""
+      ]
+    },
+    "BlancTalkCryoLeonidas": {
+      "opts": [
+        "\"I'd like to arrange long-term storage for a unique case.\" (store Leonidas in the cryosanctum)"
+      ]
+    },
+    "BlancTalkCryoHubBackOpt": {
+      "opts": [
+        "\"Perhaps another time.\" (back)"
+      ]
+    },
+    "BlancCryoStoreLeo": {
+      "en": "You explain your requirements in somewhat elliptical terms. It is a politically and ethically sensitive proposal, after all.\n\nAs Blanc picks up on your intimations, he almost looks amused. \"Hardly a unique case, $playerSirOrMadam.\"\n\n\"We welcome many guests with... unique medical situations to the Mbaye-Gogol Cryosanctum.\"\n\n\"May we suggest a secure, mid-term care package for 100,000 credits? It has a 50-cycle guarantee of integrity with very reasonable rewewal options.\"",
+      "highlights": [
+        "100,000"
+      ]
+    },
+    "BlancCryoStoreLeoAgain": {
+      "en": "\"I believe I recall the details of the situation,\" Blanc says, stone-faced.\n\n\"May we suggest a secure, mid-term care package for 100,000 credits? It has a 50-cycle guarantee of integrity with very reasonable renewal options.\"",
+      "highlights": [
+        "100,000"
+      ]
+    },
+    "BlancCryoStoreLeoHubOptA": {
+      "opts": [
+        "Accept his terms"
+      ]
+    },
+    "BlancCryoStoreLeoHubOptBack": {
+      "opts": [
+        "\"Perhaps another time.\" (back)"
+      ]
+    },
+    "BlancCryoStoreLeoAccept": {
+      "en": "The arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit into the bowels of Nomios. The telemetry from the subtle tracking device you had installed on the unit cuts off as soon as it is wheeled through the first set of doors.\n\nLeonidas will be safe, here. And the Sector safe from Leonidas.\n\nFor now."
+    },
+    "BlancTalkCryoPackageSel": {
+      "en": "\"Certainly.\"\n\nBlanc's mouth arranges itself into something he was probably told looked pleasant.\n\nHe makes a subtle motion, and a form appears in the comms-link. A list of packages. You skim the text - various levels of insurance, guarantees, bodily integrity maintained... regrowth of damaged elements upon thawing, neural integrity treatments...",
+      "opts": [
+        "\"Tell me more about the budget package.\"",
+        "\"I see you have a midline package...\"",
+        "\"I'm interested in the deluxe package.\"",
+        "\"These feel limiting. Do you have something truly exceptional to offer?\"",
+        "\"Perhaps another time.\" (back)"
+      ]
+    },
+    "BlancTalkCryoPackageBudget": {
+      "en": "\"I'm not sure this is the right choice for you, captain. But,\" he lays a patient expression over his disapproval, \"perhaps we may establish a... baseline.\"\n\n\"The budget option discards most of the unnecessary appendages, and indeed most of the corpus itself. These components help offset the expense of offering such a... reasonable option, you see.\"",
+      "opts": [
+        "\"So you'd chop off my head?\""
+      ]
+    },
+    "BlancTalkCryoPackageBudget2": {
+      "en": "\"Not exactly,\" he says, blandly correcting you. \"The procedure is quite controlled, and retains a reasonable portion of the spinal cord to ease reconstruction.\"\n\nA pause.\n\n\"It was also found that the standard cryocephalic unit permits the storage of certain... additional small organs considered by some to have sentimental value, as well. A popular option.\"",
+      "opts": [
+        "Confirm this choice",
+        "\"Let's review your other offerings...\" (back)"
+      ]
+    },
+    "BlancTalkCryoPackageMid": {
+      "en": "\"Of course,\" he says with the mildest disapproval. \"A common option for... those of limited means.\"\n\n\"Much of the body is preserved, though to fit the smaller, and more efficient, long-term cryo units, certain reversible procedures are undergone to remove as much unnecessary volume and mass as possible.\"",
+      "opts": [
+        "\"Tell me more of this... reversible procedure.\""
+      ]
+    },
+    "BlancTalkCryoPackageMid2": {
+      "en": "He smiles icily. \n\n\"The commonplace organs are removed - to bring down the cost of cryosanctum, you see. And then, much of the fat, muscle, and bones are...\"\n\nBlanc licks his lips. You'd swear his tongue makes a rasping sound, but that may simply have been signal interference. \n\n\"Think of it as... folding. Folding was an ancient art on Old Earth, I am told,\" he muses. \"The resulting package is quite compact, retaining all the distinctive elements of mind and body, to be... reconstructed at a future date.\"",
+      "opts": [
+        "Confirm this choice",
+        "\"Let's review your other offerings...\" (back)"
+      ]
+    },
+    "BlancTalkCryoPackageDeluxe": {
+      "en": "\"Ah, the deluxe.\" An attempt at a pleasant expression creaks into being on his face.\n\n\"This is the full-body option. We provide a custom-tuned cryosarcophagus which, I must note, is a far more sophisticated piece of equipment than the standard emergency survival tube spacefarers are familiar with. And it is not quite infinitely more reliable than the crude, mass-fabricated things many of our own ancestors were lucky enough to survive on their journey to the Persean Sector.\"\n\nYou'd swear Blanc is nearly enthusiastic about the subject.\n\n\"We guarantee a slot in our top-of-the-line cryorevival facilities and provide enhanced recuperation procedures. As we like to say, 'Your future self will feel younger than you do today'.\"\n\nHe smiles, teeth like dead ivory.",
+      "opts": [
+        "Confirm this choice",
+        "\"Let's review your other offerings...\" (back)"
+      ]
+    },
+    "BlancTalkCryoPackageBest": {
+      "en": "\"You have exceptional taste, I can tell, captain,\" Blanc says, eyes widening slightly.\n\n\"If you provide us with a budget of, perhaps, five million credits, you will be treated as though you were one of the legendary immortal monarchs of Old Earth.\"\n\n\"The custom-tuned cryosarcophagus and top-of-the-line cryomedical monitoring team - rotated and replaced throughout your stay - come without question. Your awakening, a kind of second birth, would be attended by the finest care that the investments Mbaye-Gogol has made into the future of human health can provide.\"\n\n\"Many of our Directors have themselves made a... similar decision.\"",
+      "opts": [
+        "Confirm this choice",
+        "\"Let's review your other offerings...\" (back)"
+      ],
+      "highlights": [
+        "five million"
+      ]
+    },
+    "BlancTalkCryoPackageBudgetSel": {
+      "en": "\"Very well, Captain $playerName. We shall make the arrangements...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BlancTalkCryoPackageMidSel": {
+      "en": "\"Very well, Captain $playerName. We shall make the arrangements...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BlancTalkCryoPackageDeluxeSel": {
+      "en": "\"Very well, Captain $playerName. We shall make the arrangements...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BlancTalkCryoPackageBestSel": {
+      "en": "\"Very well, Captain $playerName. We shall make the arrangements...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "DEVplayerColonyMenuOpt": {
+      "opts": [
+        ">> (dev) player colony dev/test options"
+      ]
+    },
+    "SD7SleoToOwnColonyDEV": {
+      "opts": [
+        "Give player Leonidas and set not resolved (to test)"
+      ]
+    },
+    "DEVplayerColonyMenuBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "SD7SleoToOwnColonyDEVsel": {
+      "en": "Done."
+    },
+    "DEVqarasOpt": {
+      "opts": [
+        ">> (dev) Qaras / K-O Jove / player weapon test options"
+      ]
+    },
+    "DEVqarasOptSel": {
+      "opts": [
+        "Show K-O Jove",
+        "Set player chose to talk to Jove re Macario post Askonia Crisis 2",
+        "Set AskoniaStandoffCompleted to true so you can hunt down Macario",
+        "CHOOSE YOUR WEAPON",
+        "Set Reynard Hannan 'gift' of Macario to true",
+        "unset Jove away",
+        "Back"
+      ]
+    },
+    "DEVqarasUnsetJoveAway": {
+      "en": "done"
+    },
+    "DEVqarasReynardGift": {
+      "en": "Done. If you jump immediately to talking to K-O Jove, it's as if Reynard sent you here after a post-SDR conversation."
+    },
+    "DEVqarasShowKOJove": {
+      "en": "Done."
+    },
+    "DEVqarasSetJoveMacarioSel": {
+      "en": "Done."
+    },
+    "DEVqarasSetAskoniaStandoffDone": {
+      "en": "Done.\n\nIf you haven't actually finished the Askonia Crisis 2, this WILL mess with things. This is ONLY to be used to test SDSW / Spiders Web"
+    },
+    "DEVqarasChooseWeapon": {
+      "en": "What'll it be, pardner?\n\n(any previous selection will be automatically unset)",
+      "opts": [
+        "Grenades",
+        "Pistol",
+        "Knife",
+        "Poison Spray",
+        "Monofiliment Wire",
+        "None",
+        "Sword"
+      ]
+    },
+    "DEVqarasChooseGrenade": {
+      "en": "selected GRENADES"
+    },
+    "DEVqarasChoosePistol": {
+      "en": "selected PISTOL"
+    },
+    "DEVqarasChooseKnife": {
+      "en": "selected KNIFE"
+    },
+    "DEVqarasChooseSpray": {
+      "en": "selected SPRAY"
+    },
+    "DEVqarasChooseWire": {
+      "en": "selected WIRE"
+    },
+    "DEVqarasChooseNone": {
+      "en": "selected NONE"
+    },
+    "DEVqarasChooseSword": {
+      "en": "selected SWORD"
+    },
+    "DEVretirementTestsOption": {
+      "opts": [
+        ">> (dev) retirement test options"
+      ]
+    },
+    "DEVretirementTestParent": {
+      "opts": [
+        "test retirement dialog as if via Ext Mode",
+        "test retirement dialog as if via Historian",
+        "set good rep with all factions and all misc flags",
+        "set Luddic Faithful max (mutually exclusive)",
+        "set Luddic Pather max (mutually exclusive) ",
+        "set Gens Hannan favor (mutually exclusive)",
+        "set Gens Kato favor (mutually exclusive)",
+        "set Gens Yaribay favor (mutually exclusive)",
+        "Leave"
+      ]
+    },
+    "DEVretirementFlagsA": {
+      "en": "Set everything for you.\n\nRemember:\n- faction commissions are still up to you.\n- Persean League membership is also up to you\n- having 1 or more colonies is also on you"
+    },
+    "DEVretirementFlagsHannan": {
+      "en": "Done. Gens Hannan 4 ever.\nMake sure you're commission w/ PL btw"
+    },
+    "DEVretirementFlagsKato": {
+      "en": "Done. Gens Kato 4 ever.\nMake sure you're commission w/ PL btw"
+    },
+    "DEVretirementFlagsYaribay": {
+      "en": "Done. Gens Yaribay 4 ever.\nMake sure you're commission w/ PL btw"
+    },
+    "DEVretirementTest": {
+      "en": "It's time to face it, you are not what you once were.\n\nThe cycles wear on you. Combat maneuvers jar your creaking bones and your skin is tanned by the radiation of distant stars whose light grows dimmer in your eyes.\n\nBut the things you have seen! The works of dead empires, the fresh faces of green crew on their first op; tactical lasers glittering in the debris of forgotten battles.\n\nYou've lived a life beyond the imagination of the planet-bound. But it is a life hard-lived.",
+      "opts": [
+        "Choose somewhere to retire gracefully",
+        "No! It does not have to end"
+      ]
+    },
+    "DEVretirementTestH": {
+      "en": "Your story could end here, starfarer. You can retire, enjoy yourself, and finally rest.\n\nThe question is, where and how?"
+    },
+    "BeginRetirement": {
+      "en": "It's time to face it, you are not what you once were.\n\nThe cycles wear on you. Combat maneuvers jar your creaking bones and your skin is tanned by the radiation of distant stars whose light grows dimmer in your eyes.\n\nBut the things you have seen! Death to wonder; the works of dead empires and fresh faces green crew on their first op; tactical lasers glittering in the debris of forgotten battles.\n\nYou've lived a life beyond the imagination of the planet-bound. But it is a life hard-lived.",
+      "opts": [
+        "Choose somewhere to retire gracefully",
+        "No! It does not have to end"
+      ]
+    },
+    "retire_gracefullySel": {
+      "en": "Your story can end here, starfarer. It's time to enjoy your retirement.\n\nThe question is, where and how?"
+    },
+    "retire_optionOwn": {
+      "opts": [
+        "Settle down as leader of your colony"
+      ]
+    },
+    "retire_optionOwnPlural": {
+      "opts": [
+        "Settle down as leader of your colonies"
+      ]
+    },
+    "retire_optionLuddicA": {
+      "opts": [
+        "A nice farm on Gilead, perhaps"
+      ]
+    },
+    "retire_optionLuddicB": {
+      "opts": [
+        "A sprawling ranch on Tartessus"
+      ]
+    },
+    "retire_optionQaras": {
+      "opts": [
+        "A shielded penthouse on Qaras"
+      ]
+    },
+    "retire_optionChalcedon": {
+      "opts": [
+        "A hermitage on Chalcedon, far from corrupting influences"
+      ]
+    },
+    "retire_optionTT": {
+      "opts": [
+        "You recall Arroyo's mountain-top chateau... why not buy your own?"
+      ]
+    },
+    "retire_optionGalatia": {
+      "opts": [
+        "The Galatia Academy could use a new professor- Contemporary Space Combat Studies?"
+      ]
+    },
+    "retire_optionHegemonyCom": {
+      "opts": [
+        "Perhaps the Hegemony naval academy of Coatl could use a new instructor?"
+      ]
+    },
+    "retire_optionLeagueFikenhild": {
+      "opts": [
+        "Fikenhild was nice. Perhaps a luxury suite atop an arcology..."
+      ]
+    },
+    "retire_optionLeagueKazeronHannan": {
+      "opts": [
+        "Kazeron is a center of culture, industry, and politics..."
+      ]
+    },
+    "retire_optionLeagueKazeronKato": {
+      "opts": [
+        "Kazeron is a center of culture, industry, and politics..."
+      ]
+    },
+    "retire_optionLeagueKazeronYaribay": {
+      "opts": [
+        "Kazeron is a center of culture, industry, and politics..."
+      ]
+    },
+    "retire_optionLeagueOwn": {
+      "opts": [
+        "Settle down as Demarchon of your colony"
+      ]
+    },
+    "retire_optionLeagueOwnPlural": {
+      "opts": [
+        "Settle down as Demarchon of your colonies"
+      ]
+    },
+    "retire_optionIndieAsharu": {
+      "opts": [
+        "The endless dunes of Asharu call..."
+      ]
+    },
+    "retire_optionIndieNovaMaxios": {
+      "opts": [
+        "Nova Maxios, proud and free"
+      ]
+    },
+    "retire_optionNeutral": {
+      "opts": [
+        "Somewhere comfortable, neutral, and above all anonymous"
+      ]
+    },
+    "retire_optionNoCydonia": {
+      "opts": [
+        "On second thought, maybe I'll comms Cydonia"
+      ]
+    },
+    "retire_optionNo": {
+      "opts": [
+        "No! It does not have to end"
+      ]
+    },
+    "retire_optionNoHistorian": {
+      "opts": [
+        "No, never mind"
+      ]
+    },
+    "RetireGileadSel": {
+      "en": "Gilead.\n\nA garden world, a human world, the farthest thing from the death and cold of space. Surrounded by the blessing of life and living.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireTartessusSel": {
+      "en": "Tartessus.\n\nYou may finally rest, letting each day present you with a tapestry of sun-lit clouds over endless plains.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireQarasSel": {
+      "en": "Qaras.\n\nWhere you may rest upon a throne atop the rabble and riot, a place you've earned by grit, blood, and lucre.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireChalcedonSel": {
+      "en": "Chalcedon.\n\nYour Path, you decide, leads into the eye of the storm. That is where peace may be found, if the divine so wills it.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireEochuBresSel": {
+      "en": "Yours, of course, would be bigger.\n\nYou envision a palace set upon the mountains of Eochu Bre; a raw, new land whose life and living is wrought by the ingenuity of humanity... and of its creations.\n\nIt will be the ultimate celebration of the tool-makers, the world-shapers who claim the raw clay of the universe and produce splendor and wealth; it is all that it means to be human and more.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireGalatiaSel": {
+      "en": "The Galatia Academy.\n\nA ray of knowledge illuminating the shadows of war, a beacon of hope and education guiding those who are honest and true. Your influence may better the minds you nurture - one small part of lifting the Persean Sector out of this dark age.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireCoatlSel": {
+      "en": "Coatl Academy.\n\nIf humanity is to survive this long dark era, it needs to instill discipline, honor, and excellence in those fresh-faced cadets who will one day become officers in the Hegemony navy.\n\nThey stand against chaos and warlordism. They will defend the Persean Sector from inhuman threats both known and unknown. If the Domain is to be rebuilt, it will be by their blood.\n\nYou can do your part to help them do theirs."
+    },
+    "RetireFikenhildSel": {
+      "en": "Fikenhild.\n\nAn ocean of freedom and leisure - for those who, like you, can afford clear skies, endless seas, and a penthouse atop one of the five glittering arcologies.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireKazeronHannanSel": {
+      "en": "Kazeron.\n\nHeart of the Persean League and the rising power of the Sector. If there is to be a future for humanity, it may very well be forged here.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireKazeronYaribaySel": {
+      "en": "Kazeron.\n\nHeart of the Persean League and the rising power of the Sector. If there is to be a future for humanity, it may very well be forged here.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireKazeronKatoSel": {
+      "en": "Kazeron.\n\nHeart of the Persean League and the rising power of the Sector. If there is to be a future for humanity, it may very well be forged here.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireColonySel": {
+      "en": "You are the executive officer of your colonial apparatus, majority-owner of most key infrastructure. But you aspire to be more than a bureaucrat: what if you were a leader?\n\nNow you may dedicate yourself to this work, transforming the polity into something more than a legal entity enumerating a wage-roll of mercenaries, contractors, and desperate fortune-seekers.\n\nMass-fabricated shelters will become homes; the sprawl slumped along webs of maximum-efficiency grown outward from spaceports will become towns, communities.\n\nPerhaps one day these shining cities and their inhabitants will share a sense of purpose and being: a true polity.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireDemarchonSel": {
+      "en": "You are demarchon, leader of the people. More than a mere executive officer of a colonial apparatus, more than a distant majority-owner of key infrastructure and bureaucrat.\n\nNow you may dedicate yourself to this work, transforming the polity into something more than a legal entity enumerating a wage-roll of mercenaries, contractors, and desperate fortune-seekers.\n\nMass-fabricated shelters will become homes; the sprawl slumped along webs of maximum-efficiency grown outward from spaceports will become towns, communities.\n\nPerhaps one day these shining cities and their inhabitants will share a sense of purpose and being: a true polity.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireAsharuSel": {
+      "en": "Asharu, desert world.\n\nFew would choose to make it their home, but you are someone quite unlike most.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireNovaMaxiosSel": {
+      "en": "Nova Maxios.\n\nWhere fate is self-made, and you are your accomplishments, not the name someone else gave you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "RetireNeutralSel": {
+      "en": "Finally, a time for rest.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "retire_NOSel": {
+      "en": "You still hear the whispers of the moons, the songs of the stars. You live at such a velocity that it feels impossible to stop now.\n\nThere is no part of you that cannot be replaced; there are chems and replacements to enhance failing senses, overlaid and embedded smart-systems to assist failing memory and reaction time. Modules and modifications integrated into your body and mind. There are even dealers in lost miracles of the Domain - irreplaceable nanoscale devices, artificial machine-proteins, components only found in forgotten orbits of ruined worlds.\n\nBut they will become more and more expensive.",
+      "opts": [
+        "Technology will make me better, stronger, faster",
+        "On second thought, retirement sounds nice"
+      ]
+    },
+    "BeginRetirementOptional": {
+      "en": "Your story could end here, starfarer. You can retire, enjoy yourself, and finally get some rest.\n\nThe question is, where and how?"
+    }
+  }
+}

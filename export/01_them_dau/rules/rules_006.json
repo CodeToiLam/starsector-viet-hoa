@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_006",
+    "count": 33
+  },
+  "items": {
+    "TTpatrolWeirdMods2OMKI": {
+      "en": "$HeOrShe pauses, then begins again.\n\n\"You appear to be operating a very unusual ship, captain.\" $HeOrShe looks, wide-eyed in disbelief, at a secondary display.\n\n$HisOrHer eyes dart back to stare through the comm-link.",
+      "vi_old": "$HeOrShe ngung mot nhip, roi noi tiep.\n\n\"Anh duong nhu dang van hanh mot con tau cuc ky bat thuong, thuyen truong.\" $HeOrShe mo tron mat nhin man hinh phu nhu khong tin noi.\n\nAnh mat $HisOrHer giat nguoc lai nhin thang qua kenh lien lac.",
+      "opts_en": [
+        "\"Is this about the Onslaught Mk.I?\"",
+        "\"Is that right? How interesting.\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi_old": [
+        "\"Vi chiec Onslaught Mk.I sao?\"",
+        "\"Vay sao? Thu vi day.\"",
+        "\"Sap co rac roi gi a?\""
+      ]
+    },
+    "TTpatrolWeirdMods3a": {
+      "en": "\"Yes. And... yes.\" $HeOrShe clears $hisOrHer throat.",
+      "vi_old": "\"Vang. Va... vang.\" $HeOrShe e hang giong."
+    },
+    "TTpatrolWeirdMods3b": {
+      "en": "A look of deep consternation crosses the $post's face. The answer is clearly 'no', but $heOrShe seems unable to say so. After several agonized seconds, $heOrShe manages to produce a response.\n\n\"I've... never seen anything like it.\"",
+      "vi_old": "Ve boi roi sau sac luot qua khuon mat $post. Cau tra loi ro rang la 'khong', nhung $heOrShe nhu khong dam noi ra. Sau vai giay vat va, $heOrShe moi nan duoc mot cau.\n\n\"Toi... chua tung thay thu gi nhu the.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "TTpatrolWeirdMods3c": {
+      "en": "\"I don't... no, no trouble.\" $HeOrShe clears $hisOrHer throat.",
+      "vi_old": "\"Toi khong... khong, khong rac roi gi dau.\" $HeOrShe e hang giong."
+    },
+    "TTpatrolWeirdMods3OMKI": {
+      "en": "\"...Yes,\" $heOrShe says. \"Yes, I suppose it is.\"",
+      "vi_old": "\"...Vang,\" $heOrShe noi. \"Vang, toi doan la vi no.\""
+    },
+    "TTpatrolWeirdMods4": {
+      "en": "\"There's a message I am supposed to deliver.\" $HeOrShe looks at $hisOrHer secondary display.\n\n\"Tri-Tachyon's Director of Special Acquisitions, Zunya Glamor-Rotanev, would like to invite you to a meeting. On Eochu Bres.\"\n\n$HeOrShe looks back to you. \"'At your earliest convenience', it says. And something about a reward.\"",
+      "vi_old": "\"Toi duoc giao chuyen mot loi nhan.\" $HeOrShe nhin sang man hinh phu cua $hisOrHer.\n\n\"Giam doc Thu mua Dac biet cua Tri-Tachyon, Zunya Glamor-Rotanev, muon moi anh den gap mat. Tai Eochu Bres.\"\n\n$HeOrShe quay lai nhin ban. \"Trong nay ghi 'khi nao anh thuan tien nhat'. Kem ca chuyen thuong nua.\""
+    },
+    "TTpatrolWeirdMods5optA": {
+      "opts_en": [
+        "\"There's a reward, you say?\""
+      ],
+      "opts_vi_old": [
+        "\"Co thuong co a?\""
+      ]
+    },
+    "TTpatrolWeirdMods5optB": {
+      "opts_en": [
+        "\"Tell me, what does 'special acquisitions' entail?\""
+      ],
+      "opts_vi_old": [
+        "\"Noi xem, 'thu mua dac biet' la lam cai gi?\""
+      ]
+    },
+    "TTpatrolWeirdMods5a": {
+      "en": "$HeOrShe looks aside again. \"My apologies, I wasn't meant to tell you that part. The reward is for me.\"\n\nA smile breaks through $hisOrHer nervous demeanor. \"-For finding you. I should thank you, Captain $playerLastName.\"\n\n\"So... Thank you.\"",
+      "vi_old": "$HeOrShe lai ne mat sang ben. \"Xin loi, toi khong duoc phep noi phan do. Phan thuong la cho toi.\"\n\nMot nu cuoi thoang qua net mat cang thang cua $hisOrHer. \"-Vi da tim ra anh. Toi phai cam on anh, Thuyen truong $playerLastName.\"\n\n\"Nen... cam on nhe.\""
+    },
+    "TTpatrolWeirdMods5b": {
+      "en": "$HeOrShe looks skeptical. \"You don't... You haven't heard of Director Glamor-Rotanev? Hmm.\"\n\nThe $post takes a conflicted moment to think.\n\n\"Let's just say it's above my pay grade.\"",
+      "vi_old": "$HeOrShe nhin hoai nghi. \"Anh khong... anh chua tung nghe ten Giam doc Glamor-Rotanev sao? Hmm.\"\n\n$post do du mat mot choc.\n\n\"Cu hieu la chuyen do vuot tam cap bac cua toi di.\""
+    },
+    "TTpatrolWeirdMods6": {
+      "en": "$HeOrShe pretends to cough, then says \"I'll send you the attached address. Good luck.\"",
+      "vi_old": "$HeOrShe gia vo ho, roi noi \"Toi se gui anh dia chi dinh kem. Chuc may man.\"",
+      "opts_en": [
+        "\"Thanks. I think.\""
+      ],
+      "opts_vi_old": [
+        "\"Cam on. Chac vay.\""
+      ]
+    },
+    "greetingDiktatFriendly": {
+      "en": "\"Greetings friend, all is well? Good to hear it. Glory to the Lion of Sindria!\"\nOR\n\"Comms open, friendly. Course acknowledged; safe jumps. Victory to the Diktat!\"\nOR\n\"Line established, ID-confirmed. Hail and hoy, doing Saturn-Delta standard. If you run into any extremists out here, just send us their position and the Diktat will take care of it.\"",
+      "vi_old": "\"Chao ban, moi chuyen on ca chu? Tot lam. Vinh quang cho Su tu Sindria!\"\nOR\n\"Kenh mo, dong minh. Da ghi nhan lo trinh, nhay an toan nhe. Thang loi cho Diktat!\"\nOR\n\"Da ket noi, xac nhan danh tinh. Chao buoi sang, dang van hanh chuan Saturn-Delta. Neu gap phan tu cuc doan nao ngoai nay, cu gui toa do, Diktat se lo phan con lai.\""
+    },
+    "greetingDiktatHostileWeaker": {
+      "en": "\"We've linecast to system patrol craft and they've already been dispatched; reinforcements are en route. You are advised to disengage, hostile.\"\nOR\n\"You won't get away with this. You'll rot on Cruor with the rest of the degenerates.\"\nOR\nThe Diktat $personRank stares toward some unfocused point. \"Duty is sacrifice. I give my life for the Lion of Sindria.\"",
+      "vi_old": "\"Chung toi da bao ve doi tuan tra he sao, vien binh dang toi. Khuyen anh rut lui di, ke thu dich.\"\nOR\n\"Anh khong thoat duoc dau. Anh se muc rua tren Cruor cung lu suy doi kia.\"\nOR\n$personRank Diktat nhin vo dinh ve phia truoc. \"Nghia vu la hy sinh. Toi hien dang mang song vi Su tu Sindria.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDiktatHostileWeakerDefiant": {
+      "en": "The Diktat $personRank looks grim but defiant. \"We will fight you to the last,\" $heOrShe says, and cuts the transmission.\nOR\n\"The great work will go on, with or without me.\" $HisOrHer expression hardens. \"For the Lion!\" \n\nThe comm blinks off.",
+      "vi_old": "$personRank Diktat nghiem nghi nhung bat khuat. \"Chung toi se chien dau den cung,\" $heOrShe noi, roi ngat ket noi.\nOR\n\"Dai nghiep se tiep buoc, co hay khong co toi.\" Net mat $HisOrHer cung ran. \"Vi Su tu!\"\n\nKenh lien lac tat ngum.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDiktatHostileStronger": {
+      "en": "\"By authority of the Sindrian Diktat, you are ordered to take drives offline, disable weapons, and surrender. Failure to execute will be considered an act of aggression. Out.\"\n\nThe Diktat $personRank's gloating face is replaced by a Diktat crest before the image fades.\nOR\n\"There is no place for degenerate scum in our glorious future.\" $PersonRank $personName turns aside and says \"Lieutenant, do try to avoid taking prisoners this time.\"\n\nThe comm-line goes black.\nOR\nThe comms flicker into being. \n\n\"We'll cleanse the Persean Sector of your kind,\" the $post sneers. \"You will be lost to history.\"\nOR\nThe Diktat $personRank sneers, \"So are you a terrorist, a pirate, or a degenerate? No matter. If you're lucky, you'll die choking vacuum. If not, there's Cruor.\" ",
+      "vi_old": "\"Nhan danh Sindrian Diktat, yeu cau anh ngat dong co, tat vu khi va dau hang. Khong chap hanh se bi coi la hanh vi xam luoc. Het.\"\n\nKhuon mat dac y cua $personRank Diktat bien mat sau gia huy truoc khi man hinh tat.\nOR\n\"Khong co cho cho lu rac ruoi suy doi trong tuong lai huy hoang cua chung ta.\" $PersonRank $personName quay sang ben: \"Trung uy, lan nay co gang dung bat tu binh nhe.\"\n\nKenh lien lac toi den.\nOR\nMan hinh nhap nhay hien hinh.\n\n\"Chung ta se quet sach loai nhu anh khoi Persean Sector,\" $post cuoi khay. \"Anh se bi xoa khoi lich su.\"\nOR\n$personRank Diktat nhech mep: \"Vay anh la khung bo, hai tac hay ke suy doi? Chang quan trong. May thi chet ngat ngoai chan khong, xui thi xuong Cruor.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDiktatNeutral": {
+      "en": "\"You've been scanned, maintain distance. Interference in military affairs will be considered an act of insurrection.\"\n\nThe Diktat $personRank gives a perfunctory salute. \"Victory to the Diktat!\" $heOrShe says before motioning to cut the transmission.\nOR\nThe Diktat $personRank looks impatient. \"Is there a problem? No? Then move along, citizen.\"\nOR\n\"Comms on protocol Saturn-Delta established. If you have information leading to ARCists or ANTIs, submit to your local information officer for possible reward.\"",
+      "vi_old": "\"Da quet xong, giu khoang cach. Can thiep vao viec quan su se bi coi la phan loan.\"\n\n$personRank Diktat chao kieu qua loa. \"Thang loi cho Diktat!\" $heOrShe noi roi ra hieu ngat kenh.\nOR\n$personRank Diktat trong sot ruot. \"Co van de gi khong? Khong a? Vay di tiep di, cong dan.\"\nOR\n\"Da mo kenh theo giao thuc Saturn-Delta. Neu co thong tin ve bon ARC hay ANTI, hay bao cho si quan dia phuong de nhan thuong.\""
+    },
+    "greetingLCFriendly": {
+      "en": "\"The blessing of Ludd be upon you.\"\nOR\n\"Blessings of the stars and pneuma, friend.\"\nOR\n\"Safe travels, friend, and blessing of Ludd be upon you.\"",
+      "vi_old": "\"Nguyen phuoc lanh cua Ludd o ben anh.\"\nOR\n\"Phuoc lanh cua cac vi sao va linh hon den voi anh, ban hien.\"\nOR\n\"Thuong lo binh an, ban hien, cau Ludd ban phuoc cho anh.\""
+    },
+    "greetingLCHostileWeaker": {
+      "en": "\"We follow the way of Ludd. Though the righteous suffer the lash, our reward will be everlasting grace.\"\nOR\n\"Do your unholy work then, servant of Mammon. When it is our time, Ludd will guide our souls to peace.\"",
+      "vi_old": "\"Chung toi theo con duong cua Ludd. Du nguoi chinh truc phai chiu roi vot, phan thuong cua chung toi la an dien vinh hang.\"\nOR\n\"Cu lam viec o ue cua nguoi di, tay sai cua Mammon. Den gio, Ludd se dan linh hon chung ta ve noi yen nghi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingLCHostileWeakerDefiant": {
+      "en": "\"We follow the path of Ludd amidst persecution. Yea, the righteous will suffer the lash and our reward will be everlasting grace.\" The Luddic $personRank seems to be talking not to you anymore, but perhaps to $hisOrHer god.\nOR\n\"Are you so corrupted by the false machine gods? Choose wisely your course; there is still time for redemption.\"",
+      "vi_old": "\"Chung toi di theo duong Ludd giua con bach hai. Phai, nguoi ngay lanh se chiu roi vot nhung phan thuong la an dien vinh hang.\" $personRank Luddic nhu khong con noi voi ban nua, ma dang nguyen cau cung chua cua $hisOrHer.\nOR\n\"Nguoi da bi than may gia doi lam tha hoa den the sao? Chon huong di cho sang suot; van con kip de an nan.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingLCHostileStronger": {
+      "en": "\"Submit, repent, and your sinful technologies will be smashed; Resist, and only God's holy vacuum will show you mercy.\"\nOR\n\"Servant of the machine! Submit now, repent, and perhaps even you will find redemption. Otherwise the only mercy you shall find will be in God's holy vacuum.\"",
+      "vi_old": "\"Khuat phuc, sam hoi, roi cong nghe toi loi cua nguoi se bi dap nat; chong cu, thi chi co chan khong thieng lieng cua Chua moi to long thuong xot.\"\nOR\n\"No le cua may moc! Hay khuat phuc va sam hoi ngay, biet dau nguoi van duoc cuu chuoc. Khong thi su thuong xot duy nhat cho nguoi la chan khong cua Chua.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingLCNeutral": {
+      "en": "\"Contact; Do not interfere in our righteous mission.\"\nOR\n\"Contact - please maintain distance. Blessing of Ludd, traveler.\"",
+      "vi_old": "\"Da tiep xuc; dung can tro su menh chinh nghia cua chung toi.\"\nOR\n\"Da tiep xuc - xin giu khoang cach. Phuoc lanh cua Ludd den voi lu khach.\""
+    },
+    "greetingLPFriendly": {
+      "en": "\"Greetings fellow walker. Blessings of Ludd be upon you.\"",
+      "vi_old": "\"Chao nguoi ban dong hanh. Phuoc lanh cua Ludd o ben anh.\""
+    },
+    "greetingLPHostileWeaker": {
+      "en": "\"We follow the way of Ludd amidst persecution. Yea, the righteous will suffer the lash and our reward will be everlasting grace.\"",
+      "vi_old": "\"Chung toi di theo duong Ludd giua con bach hai. Phai, nguoi ngay lanh se chiu roi vot nhung phan thuong la an dien vinh hang.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingLPHostileWeakerDefiant": {
+      "en": "\"We follow the Path of Ludd amidst persecution. Yea, the righteous will suffer the lash and our reward will be everlasting grace.\"\nOR\n\"Slave of Mammon! You cannot stand in the Path of Ludd; we follow unwavering toward redemption in fated death.\"",
+      "vi_old": "\"Chung toi buoc tren Con Duong cua Ludd giua bao bach hai. Nguoi ngay lanh se chiu roi vot de nhan an dien vinh hang.\"\nOR\n\"No le cua Mammon! Nguoi khong the can duong Ludd dau; chung ta kien dinh tien toi su cuu chuoc trong cai chet dinh menh.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingLPHostileStronger": {
+      "en": "\"Submit, repent, and your sinful technologies will be smashed; Resist, and only God's holy vacuum will show you mercy.\"",
+      "vi_old": "\"Khuat phuc, sam hoi, roi cong nghe toi loi cua nguoi se bi dap nat; chong cu, thi chi co chan khong thieng lieng cua Chua moi to long thuong xot.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingLPNeutral": {
+      "en": "\"Do not interfere in our righteous mission, for we walk the Path of Ludd.\"",
+      "vi_old": "\"Dung can tro su menh chinh nghia cua chung toi, vi chung toi di tren Con Duong cua Ludd.\""
+    },
+    "LPTithePre": {
+      "en": "\"Submit and repent! Your use of sinful technologies may be forgiven, for a tithe of $entity.LP_titheDGS credits.\n\nResist, and only God's holy vacuum will show you mercy.\"\nOR\n\"Servant of Moloch! Redemption is not out of reach even for you. A tithe of $entity.LP_titheDGS credits may set you upon the first step of the Path of Ludd.\"\n\n\"Forswear this penance and be met with annihilation, cursed by Ludd in the next life. The choice is yours.\"",
+      "vi_old": "\"Khuat phuc va sam hoi! Toi loi dung cong nghe cam cua nguoi co the duoc tha thu, voi mot khoan le phi chuoc toi la $entity.LP_titheDGS Credits.\n\nChong cu, thi chi co chan khong thieng lieng cua Chua moi thuong xot nguoi.\"\nOR\n\"Ke hau cua Moloch! Su cuu chuoc chua han vuot tam voi ca nguoi. Mot khoan le phi $entity.LP_titheDGS Credits co the dat nguoi len buoc dau tien cua Con Duong Ludd.\"\n\n\"Choi bo su sam hoi nay thi hay cho huy diet va loi nguyen cua Ludd o kiep sau. Quyet dinh la o nguoi.\""
+    },
+    "LPTitheHasColonies": {
+      "opts_en": [
+        "\"Perhaps a larger tithe could inspire a broader arrangement.\""
+      ],
+      "opts_vi_old": [
+        "\"Biet dau mot khoan le phi lon hon se mo ra thoa thuan rong hon.\""
+      ]
+    },
+    "LPTitheNormal": {
+      "opts_en": [
+        "Pay the tithe"
+      ],
+      "opts_vi_old": [
+        "Nop tien chuoc toi"
+      ]
+    },
+    "LPTitheCutComms": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "payMegaTitheSel": {
+      "en": "The $rank's eyes light up at the suggestion of a larger 'tithe'. Struggling to maintain the fiction that this blackmail is a strictly religious matter, $heOrShe declares that $LP_megaTitheDGS credits could persuade Pather raiders to leave all of your colonies - but not fleets - alone for $LP_megaTitheDuration days.\n\n\"My brothers and sisters who have taken up arms are zealous, after all. Righteous passion drives them toward the field of battle, and credits are poor fare compared to the feast of divine justice,\" $heOrShe explains with the barest hint of apology.",
+      "vi_old": "Mat $rank sang ruc khi nghe de nghi 'le phi' lon hon. Co giu ve vo boc ton giao cho man tong tien nay, $heOrShe tuyen bo $LP_megaTitheDGS Credits co the thuyet phuc quan Pather tha cho moi thuoc dia cua ban - nhung khong gom ham doi - trong $LP_megaTitheDuration ngay.\n\n\"Anh chi em cam vu khi cua chung toi rat nhiet thanh ma. Dam me chinh nghia thuc giuc ho ra tran, con Credits thi nhat nheo so voi bua tiec cong ly thieng lieng,\" $heOrShe giai thich voi chut ngai ngung nhe nhe.",
+      "opts_en": [
+        "Pay the agreed-upon amount",
+        "\"Perhaps we could share a more permanent - and bountiful - Path together?\"",
+        "\"I'll need to consider this.\" (stall)"
+      ],
+      "opts_vi_old": [
+        "Tra so tien da thoa thuan",
+        "\"Biet dau chung ta co the dong hanh lau dai - va hau hinh hon?\"",
+        "\"Toi can suy nghi them.\" (cau gio)"
+      ]
+    },
+    "payMegaTitheOtherSel": {
+      "en": "\"My thanks to Providence!\" the $rank exclaims, then calls back to $hisOrHer bridge crew, \"Persecution proves our devotion! The unbelievers now beg us to share our blessings.\" $HeOrShe turns back, troubled, \"Um. However. My standing is... limited. It is not my place to welcome you to the fold under our hammer and sword, no matter the tithe you offer unto our holy war. You will have to speak with a shepherd of greater authority than I at one of our gathering-places in the fringe worlds.\" \n\n\"Of course,\" $heOrShe is abashed now, \"I cannot tell you where a station of the Luddic Path is located. I am pledged before Providence to secrecy and it would be a sin to swear false oath. That path must be yours to discover.\"\n\n\"I suggest you pray for revelation,\" $heOrShe says earnestly.",
+      "vi_old": "\"Ta on Quan Phong!\" $rank thot len, roi quay lai goi thuy thu tren cau tau $hisOrHer: \"Con bach hai chung minh long trung thanh! Den ca ke ngoai dao cung cau xin chia se phuoc lanh.\" $HeOrShe quay lai, hoi luong tu: \"Um. Nhung ma... dia vi toi... con thap. Toi khong co quyen don nguoi gia nhap duoi bua va kiem cua chung toi, du so le phi co lon den dau. Nguoi phai gap mot vi chan chien co uy quyen cao hon o mot trong nhung noi tu hop vung bien.\"\n\n\"Tat nhien,\" $heOrShe hoi ngung, \"toi khong the noi noi dat tram Luddic Path. Toi da the giu bi mat truoc Quan Phong, the gian la trong toi. Con duong do nguoi phai tu tim lay.\"\n\n\"Toi khuyen nguoi nen cau nguyen xin mac khai,\" $heOrShe noi day chan thanh."
+    },
+    "payMegaTitheConfirmSel": {
+      "en": "\"Perhaps your soul is not yet lost to the machine,\" $heOrShe says cheerfully. \"It is possible your sins may be forgiven without the purge of holy fire.\"\nOR\n\"Truly, Ludd's hand has guided you,\" the Pather says, wiping a tear from $hisOrHer eye.",
+      "vi_old": "\"Co le linh hon nguoi van chua mat han vao tay may moc,\" $heOrShe noi vui ve. \"Biet dau toi loi se duoc tha ma khong can ngon lua thieng thanh tay.\"\nOR\n\"Qua that, ban tay Ludd da dan loi cho nguoi,\" ten Pather lau giot nuoc mat khoe mi $hisOrHer."
+    }
+  }
+}

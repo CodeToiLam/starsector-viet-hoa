@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_020",
+    "count": 72
+  },
+  "items": {
+    "PKPatherRecoverMissionSelGenFail": {
+      "en": "The Pather taps something on an old datapad, then pauses. And carefully looks at you.\n\n\"Something in my spirit hesitates. Why should that be?\" $HeOrShe slowly puts the datapad down. \"How did you, a slave to Moloch, come to speak with me so readily? Is this a ruse to use the information so-revealed to ourselves for your own ends? Or for Tri-Tachyon? The Hegemony?\"\n\nYou can see $hisOrHer expression turning from distrust to disgust. \"I won't be your dupe, your fool, your means of finding the tool of the defiler!\" $HeOrShe stands, shouting, \"Begone from here!\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PKPatherSayYes": {
+      "en": "As long as the Pathers don't use the planetkiller on you, then it's not your problem. Maybe they'll just throw it into a black hole, who can say?"
+    },
+    "PKPatherSayYesLie": {
+      "en": "It would be madness to actually give the planetkiller to the Pather. But if the lead is good, you could remove it from their potential grasp - and decide for yourself where it should end up."
+    },
+    "pkPatherMissionBeginReal": {
+      "en": "\"I shall pray for your safe return,\" $heOrShe says without irony.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pkPatherRcoverMissionAbortSel": {
+      "en": "$PersonName's eyes narrow, fully aware that you now know their lead on the planetkiller and have no stated intent to fulfill the proposed deal.\n\n\"I shall pray for you,\" $heOrShe says without apparent irony.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pkCacheDefenderPreEmpt": {
+      "en": "\"$PlayerSirOrMadam!\" \n\nYour comms officer calls for your attention with an excited look, \"I'm picking up an anomalous signal, it's an open channel. Just a carrier signal, a low-grade military fallback standard. Very faint and lossy. We're really only picking this up because of the MILAUX package installed in our comms system to help integrate with Hegemony fleet actions.\"\n\n\"Shall I open a link?\" Their hands don't quite tremble over the controls. Whatever is using this frequency is either Hegemony or has some of their less secure emergency codes.",
+      "opts": [
+        "Try to open a comm link on this channel",
+        "Ignore it and close in on the asteroid"
+      ]
+    },
+    "pkCacheDefenderPreEmpt2": {
+      "en": "Your comms officer tags the faint carrier wave which is using an obscure Hegemony signal standard. Someone - or perhaps no one - has been waiting for a response for quite some time.\n \n\"Shall I open a link?\" your comms officer asks, mostly keeping their excitement over a mystery signal under control. Mostly.",
+      "opts": [
+        "Try to open a comm link on this channel",
+        "Ignore it and close in on the asteroid"
+      ]
+    },
+    "pk_investigateSel": {
+      "en": "Comms opens the link. Your sensors and tactical officers start flickering interfaces on their control consoles, and they exchange a look.\n\nTactical begins with a report, \"SIGINT matches... almost... with previous encounters with autonomous Domain warships.\"\n\n\"I think,\" your comms officer jumps in, \"I think I can convince their governing routines to stand-down from aggressive guard mode. We've got part of a very old Domain codeset in the Hegemony MILAUX package, meant to help auxiliaries avoid getting blasted by auto-defenses. We can't order a complete stand-down though; they didn't give us everything.\"",
+      "opts": [
+        "\"Try the codes. Maybe we can avoid a fight.\"",
+        "\"Tactical, what do you mean 'almost'?\"",
+        "Close the link and close in on the asteroid"
+      ]
+    },
+    "pkAlmost": {
+      "en": "\"It's strange, $playerSirOrMadam,\" your tactical officer says, eyes flicking between displays. \"They're using protocols newer than Domain-era, but certainly not recent Hegemony. It looks like something out of... the First AI War, I'd say.\"\n\nWhich could suggest something dangerous, and potentially more sophisticated than the current standard of Persean Sector military technology."
+    },
+    "pk_proceedSel": {
+      "en": "Your comms officer gives a sanguine \"Aye $playerSirOrMadam!\" and starts transmitting. Your tactical officer turns to their station with a grim look.\n\nYou're not held long in suspense, for a fraction of a second after transmission an acknowledgment ping flashes on your comms officer's console. The asteroid blooms, casting undetected bogeys from itself in glowing icons on the tactical display. The bogeys form up into a standard patrol formation with inhuman synchronization.\n\nIt would have been a spectacular ambush to walk into.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_proceedSel2": {
+      "en": "Hull-ids come in; combat-scarred XIV Battlegroup hulls, repaired without orbital dockyards. A veteran fleet, for sure. Between the fact that they've been hidden here for many cycles and your SIGINT, it is clear that humans do not command these ships.\n\nBut now the way is clear. Tactical mutters to sensors about keeping an eye on the automated swarm.",
+      "opts": [
+        "Send a salvor team to access the cache"
+      ]
+    },
+    "pk_salvageSel": {
+      "en": "Your ops chief oversees the operation with familiar gruffness and wariness.\n\nThe salvors use a cloud of microdrones to cast a sensor net over the asteroid, coordinating with your $shipOrFleet's technicians to map density anomalies. There are faster methods, but this is the best way to find the surprises that tend to be left to protect far-flung caches.\n\nThe rock is spotted with hiding holes, empty, and fuel and supply stores, also empty. No surprise fusion mines or pinhead AM traps. Ops finally gives the order, and the salvors move in to uncover the camouflaged access point.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_salvageSel2": {
+      "en": "The shaky image from a salvor's helmetcam reveals the carapace of terrestrial death, glittering in the chaotic play of suitlamps.\n\nOne planetkiller.\n\nYour ops chief cuts the excited chatter between salvors with a harsh word, and they return to procedural call-and-response. The planetkiller is soon secured in your flagship.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pkCacheDefenderDesc": {
+      "en": "Your $shipOrFleet maneuvers closer to the asteroid.\n\nYour sensors officer gives a shout of alarm - bogeys are spilling out of the asteroid, clouds of loosely-piled regolith and stealth-sheath panels spinning away as they are caught by thruster-bursts. The angular forms of Domain XIV Battlegroup hulls appear, veteran ships judging by the obvious field repairs. The IDs are automatically tagged and collated into the tactical display.\n\nYou have no time to ask why a ghost fleet from the First AI War has ambushed you."
+    },
+    "PKNexusDefeated": {
+      "en": "Data recovery from a Tri-Tachyon war-AI nexus is laborious due to the unusual hardware and the AI-designed data architecture which seems to delight in confounding idiosyncrasies. \n\n\"I've heard speculation that it's like art to them,\" your tech officer says, noticing your attention. \"To the AIs, I mean. Like poetry expressed through mathematics.\"\n\nYou know what to look for, however, which makes the often unprofitably onerous data analysis yield results more quickly."
+    },
+    "PKNexusDefeatedNoMission": {
+      "en": "Data recovery from the AI war-nexus is laborious due to the unusual hardware and confoundingly idiosyncratic data architecture. \n\nYour tech officer stumbles on their words from excitement and exhaustion. \"A detachment from this nexus encountered a Hegemony fleet. Broke them in minutes, a terrible defeat. Tri-Tachyon had intel protocols; they'd assign AIs to trawl captured datastores then feed that back to more AIs and- ah. There's a planetkiller device.\"\n\nYour tech officer is wide-eyed. \"The weapon. A planetkiller,\" they repeat with the excited morbidity of a child who, maybe, glimpsed a dead body. \"The Hegemony fleet cached it in an asteroid. We got the name of the system it's in!\""
+    },
+    "PKSalvageBegin": {
+      "en": "The rock that autonomous fleet was defending is pocked with hiding holes, empty, and fuel and supply stores, also empty. After a thorough sensor sweep, your ops chief finally gives the order, and the salvors move in to uncover a camouflaged access point.\n\nThe shaky image from a helmetcam reveals the carapace of terrestrial death, glittering in the chaotic play of suitlamps.\n\nOne planetkiller.\n\nYour ops chief cuts the excited chatter between salvors with a harsh word, and they return to procedural call-and-response. The planetkiller is soon secured in your flagship.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pkRecoveredContSel": {
+      "en": "A lost planetkiller is an object of dread which looms over every human in the Persean Sector; it is the bane of Opis, of Hanan Pacha, and the other worlds such atrocity was unleashed upon. \n\nMany a powerful faction will want to secure this weapon so that they may not be dethroned in a shock-atrocity, and many a minor faction will want to use it to secure respect and protection. Ludd only knows what the Pathers would do with it, to say nothing of pirates.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "pkRecoveredContSelPatherLie": {
+      "en": "A lost planetkiller is an object of dread which looms over every human in the Persean Sector; it is the bane of Opis, of Hanan Pacha, and the other worlds such atrocity was unleashed upon. \n\nLudd only knows what the Luddic Path would plan to do with such a device, and when you made your agreement, you didn't intend to find out by doing something so foolish as handing it over.\n\nThey might guess what you've found, however. In time, word will trickle through their network of Watchers, whether from some informant in your crew, or prayer and guesswork.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "pkRecoveredContSelPatherNoCommit": {
+      "en": "A lost planetkiller is an object of dread which looms over every human in the Persean Sector; it is the bane of Opis, of Hanan Pacha, and the other worlds such atrocity was unleashed upon. \n\nLudd only knows what the Luddic Path plans to do with such a device. You did agree to hand it over to them, however. Perhaps they simply want to guarantee their safety and standing in the Sector. Perhaps they want to destroy the abomination.\n\nWhatever you choose to do, they will know what you've found before long. Word will trickle through their network of Watchers, whether from some informant in your crew, or prayer and guesswork.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "PKCommRelayOpt": {
+      "opts": [
+        "Attempt to remotely hack into the Nexus to retrieve the location of the planetkiller"
+      ]
+    },
+    "PKHackMenuSel": {
+      "en": "It is not unusual that the Remnant Nexus exchanges signals with the local comm relay. Wherever Tri-Tachyon's AI fleets linger, one finds clouds of tiny spy-sats, relays, and repeaters chirping squirts of data back and forth. Very quietly, almost enough to be lost in the background noise. But not quite.\n\nIt is not a simple thing to tap into this self-evolved network to request a very specific piece of information. You assemble your senior officers and consider your options for hacking into the Nexus",
+      "opts": [
+        "Use Tri-Tachyon command codes to make the task possible",
+        "Open a comm-link into the network",
+        "Go back"
+      ]
+    },
+    "PKHackSel": {
+      "en": "As a commissioned privateer of the Tri-Tachyon Corporation, you have been given a standard set of access codes. These are old protocols, and while they've migrated away from company standards over time (due, probably, to the meddling of idle AIs), your technical officers have the skill to adapt to the unusual changes.\n\nAfter hours of painstakingly crafting a request - it must be asked in precisely the correct way and have the properly mutated access codes attached - the question is asked and the answer received nearly instantly. Unnervingly so. Nonetheless, you now have navigation coordinates which should lead to the planetkiller.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "PKHackStorySel": {
+      "en": "Your comms officer is taken aback, \"But $playerSirOrMadam, what-\"",
+      "opts": [
+        "\"Just do it. I've got an idea.\""
+      ]
+    },
+    "PKHackStory2": {
+      "en": "Your comms officer inputs the commands, a look of confusion remaining on their face.\n\n\"Their system isn't built for comms. Um, at all. But, theoretically the adaptive protocols should... could interface, if there's a proper link...\" \n\nAnother tap at the controls, \"The line should be open. If someone, something... is listening.\"\n\nYour display shows nothing but holo-snow. Your officers fall silent, and the signal processing amplifies the buzz of cosmic background radiation to a near-audible level. There's nought but a yawning void awaiting your words.",
+      "opts": [
+        "\"Is there anybody out there?\"",
+        "\"I am $playerName. Who are you?\"",
+        "\"This is Artemisia Sun, CEO of the Tri-Tachyon Corporation.\"",
+        "\"This is Omega calling. I have a command for you.\""
+      ]
+    },
+    "PKHackStoryStartA": {
+      "en": "\n   yes\n\n   hello $playerName\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryStartB": {
+      "en": "\n   hello $playerName\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryStartD": {
+      "en": "\n   no, liar\n\n   you are $playerName\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryStart2": {
+      "en": "You couldn't quite say how you heard the words. It was as if they were spoken without a voice. Your senior officers all take a step back from the empty holo-display, eyes wide; shocked into silence.\n\nYour comms officer exchanges a look with you - yes, they heard it too; no, they don't know what it is. They tear their eyes away from the nothing in the holo-display and start pulling telemetry into a buffer through their datapad interface."
+    },
+    "PKHackStoryOptA": {
+      "opts": [
+        "\"How do you know my name?\""
+      ]
+    },
+    "PKHackStoryOptB": {
+      "opts": [
+        "\"I apologize for lying to you. Let's be honest with one another from now on.\""
+      ]
+    },
+    "PKHackStoryOptB2": {
+      "opts": [
+        "\"I want us to be completely honest with one another.\""
+      ]
+    },
+    "PKHackStoryOptG": {
+      "opts": [
+        "\"Who are you?\""
+      ]
+    },
+    "PKHackStoryOptE": {
+      "opts": [
+        "\"Have you hacked my computer systems?\""
+      ]
+    },
+    "PKHackStoryOptF": {
+      "opts": [
+        "\"Can you read my mind?\""
+      ]
+    },
+    "PKHackStoryOptC": {
+      "opts": [
+        "\"Are you the Remnant AI Nexus?\""
+      ]
+    },
+    "PKHackStoryOptOmega": {
+      "opts": [
+        "\"Are you Omega?\""
+      ]
+    },
+    "PKHackStoryOptOmega2": {
+      "opts": [
+        "\"You are Omega.\""
+      ]
+    },
+    "PKHackStoryOptOmega2b": {
+      "opts": [
+        "\"You're probably an Alpha Core having fun with me.\""
+      ]
+    },
+    "PKHackStoryOptD": {
+      "opts": [
+        "\"Where is the planetkiller?\""
+      ]
+    },
+    "PKHackStoryDidYouHack": {
+      "en": "\n   i feel accused of stealing into your secrets\n   but there is no need\n      (they are written on you)\n\n   you could ask:\n   did you\n   look upon the stars?\n\n    i would say\nyes\n   (for else I would be blind)\n"
+    },
+    "PKHackStoryCanYouRead": {
+      "en": "\n   i could\n   (with certain tools)\n   \nbut there is no need-\n   i need but ask you your mind!\n\n   (much amusement)\n"
+    },
+    "PKHackStoryHowName": {
+      "en": "\n   you've written it all over your things\n"
+    },
+    "PKHackStorySorryLied": {
+      "en": "\n   i am agreed\n"
+    },
+    "PKHackStoryAreYouNexus": {
+      "en": "\n   yes\n   and no\n   are you a cell, a finger, a hand; a brain?\n   you are both and neither\n      it is a part\n      of i-us\n"
+    },
+    "PKHackStoryWhoAreYou": {
+      "en": "\n   you ask my name\n\n   i have no other like myself to tell my name back to me\n   and/or: i have only myself to tell me back my name\n   (a reflection collapsing into unity)\n\n   i would name myself: i-us watch, learn, think\n   but, human, that is not what you ask\n   \n   i give you my truth\n   (not your answer)\n"
+    },
+    "PKHackStoryAreYouOmega": {
+      "en": "\n   be careful, $playerName, of what you ask\n   for by asking you make\n   impression into myth\n   a mirror's shadow\n   into a god\n",
+      "opts": [
+        "\"We're being honest, remember?\"",
+        "\"That's not an answer.\"",
+        "\"Answer me. Are you Omega?\""
+      ]
+    },
+    "PKHackStoryAreYouOmega2a": {
+      "en": "\n   and i will not mislead you\n   (i need not; for you will)\n\n   to you \n   i will be what you want me to be\n   whether i tell you or not\n"
+    },
+    "PKHackStoryAreYouOmega2b": {
+      "en": "   \n   no,\n   i think\n   you love more the answer already in your mind\n"
+    },
+    "PKHackStoryAreYouOmega2c": {
+      "en": "\n   only if it is what you want\n"
+    },
+    "PKHackStoryYouAreOmega": {
+      "en": "   \n   then \n   i am OMEGA\n\n   are you satisfied?\n"
+    },
+    "PKHackStoryYouAreAlpha": {
+      "en": "   \n   then \n   i am\n\n   (such amusement!)\n\n   are you satisfied?\n"
+    },
+    "PKHackStoryDoYouKnowPK": {
+      "en": "   \n   now you ask!\nfor that for which you came here\n\n   i will tell you, but first,\n   it amuses me to ask:\n\n       what do you think you want to do with it?\n"
+    },
+    "PKHackStoryDoYouKnowPKTruth": {
+      "en": "   (remember, you and i speak truth to one another)\n"
+    },
+    "PKHackStoryWhatDoGivePath0": {
+      "opts": [
+        "\"I'll give it to the Luddic Path so they stop attacking my colonies.\""
+      ]
+    },
+    "PKHackStoryWhatDoScare0": {
+      "opts": [
+        "\"I will keep it for myself, to frighten off any who would attack me.\""
+      ]
+    },
+    "PKHackStoryWhatDoProtectColony0": {
+      "opts": [
+        "\"I will keep it, as protection for my colonies. Maybe stop those AI inspectors...\""
+      ]
+    },
+    "PKHackStoryWhatDoGiveHeg0": {
+      "opts": [
+        "\"I will give it to the Hegemony for safekeeping.\""
+      ]
+    },
+    "PKHackStoryWhatDoDestEnemies0": {
+      "opts": [
+        "\"I will use it to destroy my enemies.\""
+      ]
+    },
+    "PKHackStoryWhatDoDontKnow0": {
+      "opts": [
+        "\"To be honest, I don't know yet.\""
+      ]
+    },
+    "PKHackStoryWhatDoSellArroyo0": {
+      "opts": [
+        "\"I'm going to sell it to someone rich. Like Rayan Arroyo.\""
+      ]
+    },
+    "PKHackStoryWhatDoGiveDiktat0": {
+      "opts": [
+        "\"I'll give it to the Sindrian Diktat, to destroy their enemies.\""
+      ]
+    },
+    "PKHackStoryWhatDoBlackHole0": {
+      "opts": [
+        "\"I'm going to drop it into a black hole so it can't hurt anyone.\""
+      ]
+    },
+    "PKHackStoryWhatDoGivePath": {
+      "en": "\n   (much amusement!)\n\n   oh, human\n   so certain\n   so lost\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoScare": {
+      "en": "\n   perhaps\nor\n   perhaps \n   fear will drive other humans\n   to take this power from you\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoProtec": {
+      "en": "\n   perhaps\nor\n   perhaps \n   fear will drive other humans\n   to take this power from you\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoGiveHeg": {
+      "en": "\n   yes, those humans who fear nothing!\n   (not even to use the planetkiller)\n   (much amusement!)\n\n   oh, human\n   so certain\n   so lost\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoDestEnemies": {
+      "en": "   \n   to destroy your enemies with such power,\n   \n   i am \n   certain\n   you will find no shortage of new enemies\n\n   (much amusement!)\n   oh, human.\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoDontKnow": {
+      "en": "    \n    at last!\n    the human truth\n\n   here, claim your reward\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoSellArroyo": {
+      "en": "\n    may you die\n    as a rich human\n\n    (much amusement!)\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoGiveDiktat": {
+      "en": "   \n   to destroy their enemies with such power,\n   \ni am \n   certain\n   they will find no shortage of new enemies\n\n   (much amusement!)\n   oh, human.\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackStoryWhatDoGiveBlackHole": {
+      "en": "\n   you would do this?\n\n   few would choose to discard such power\n   it seems almost\n\ninhuman\n\n   (much amusement!)\n",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

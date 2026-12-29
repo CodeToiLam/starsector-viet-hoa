@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_151",
+    "count": 14
+  },
+  "items": {
+    "sellStuffToFleetSelSupport": {
+      "en": "\"I'd be more than pleased to, $playerSirOrMadam,\" says $personLastName.\n\n\"Considering you financed this operation, my overhead is low. I can offer more reasonable rates for extra cargo than your usual scavenger.\"",
+      "vi_old": "\"Toi rat san long, $playerSirOrMadam,\" $personLastName noi.\n\n\"Vi ngai tai tro cho chien dich nay nen chi phi van hanh cua toi thap. Toi co the dua ra muc gia hop ly cho hang hoa du thua hon han dam truc vot thong thuong.\"",
+      "opts_en": [
+        "Select goods to transfer",
+        "\"Perhaps another time.\""
+      ],
+      "opts_vi_old": [
+        "Chon hang hoa de chuyen",
+        "\"De dip khac vay.\""
+      ]
+    },
+    "sellStuffToFleetSelScav": {
+      "en": "\"Why, sure, sure. Always happy to help out a fellow spacer.\"\n\n$PersonLastName makes a very understanding expression, then adds \"You'll appreciate, I'm sure, that with the price of fuel and risk of piracy, I'm forced to offer somewhat lower than market rates...\"",
+      "vi_old": "\"O, duoc chu, duoc chu. Luc nao cung vui duoc giup do mot anh em vu tru.\"\n\n$PersonLastName ra ve vo cung thong cam, roi noi them: \"Chac anh cung hieu, voi gia nhien lieu va nguy co hai tac the nay, toi buoc phai tra gia thap hon thi truong mot chut...\"",
+      "opts_en": [
+        "Select goods to transfer",
+        "\"Perhaps another time.\""
+      ],
+      "opts_vi_old": [
+        "Chon hang hoa de chuyen",
+        "\"De dip khac vay.\""
+      ]
+    },
+    "sellStuffToFleetSelScavHostile": {
+      "en": "$HeOrShe sucks air between $hisOrHer teeth.\n\n\"Normally I would,\" $heOrShe says. \"But I hate your guts. So, no.\"",
+      "vi_old": "$HeOrShe rit nhe qua ke rang.\n\n\"Binh thuong thi toi dong y ngay,\" $heOrShe noi. \"Nhung toi ghet cay ghet dang anh. Nen, khong.\"",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "SellToFleetFinishedSupport": {
+      "en": "\"Pleasure doin' business, $playerSirOrMadam.\"\nOR\n\"Good dealings, $playerSirOrMadam.\"",
+      "vi_old": "\"Vui duoc lam an, $playerSirOrMadam.\"\nOR\n\"Giao dich tot dep, $playerSirOrMadam.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "SellToFleetFinishedScav": {
+      "en": "\"Pleasure doin' business, captain.\"\nOR\n\"Good dealings, captain.\"",
+      "vi_old": "\"Vui duoc lam an, thuyen truong.\"\nOR\n\"Giao dich tot dep, thuyen truong.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "taskForceOpenComms": {
+      "en": "\"Comms open, $playerSirOrMadam,\" says $Rank $PersonLastName says with a salute. \n\n\"My fleet is at your command.\"",
+      "vi_old": "\"Kenh lien lac da mo, $playerSirOrMadam,\" $Rank $PersonLastName chao dieu lenh.\n\n\"Ham doi cua toi san sang nhan lenh.\""
+    },
+    "taskForceOpenCommsReturn": {
+      "en": "\"Comms open, $playerSirOrMadam,\" says $Rank $PersonLastName with a salute. \n\n\"We've reached our operational limit, fleet is returning to base.\"",
+      "vi_old": "\"Kenh lien lac da mo, $playerSirOrMadam,\" $Rank $PersonLastName chao dieu lenh.\n\n\"Chung toi da cham gioi han hoat dong, ham doi dang quay ve can cu.\"",
+      "opts_en": [
+        "\"Burn bright, $rank.\""
+      ],
+      "opts_vi_old": [
+        "\"Thuan buom xuoi gio, $rank.\""
+      ]
+    },
+    "taskForceOptionsFollow": {
+      "opts_en": [
+        "\"I want you to follow my $shipOrFleet.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi muon anh di theo $shipOrFleet cua toi.\""
+      ]
+    },
+    "taskForceOptionsStay": {
+      "opts_en": [
+        "\"Hold position at this location.\""
+      ],
+      "opts_vi_old": [
+        "\"Giu nguyen vi tri tai day.\""
+      ]
+    },
+    "taskForceOptionsExtend": {
+      "opts_en": [
+        "Make arrangements for the fleet's operating time to be extended by 60 days"
+      ],
+      "opts_vi_old": [
+        "Sap xep keo dai thoi gian hoat dong cua ham doi them 60 ngay"
+      ]
+    },
+    "taskForceOptionsCutComms": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "csf_followMeSel": {
+      "en": "\"Affirmative, we'll match course.\"",
+      "vi_old": "\"Ro, chung toi se bam sat hanh trinh.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "csf_staySel": {
+      "en": "\"Understood, we'll maintain position.\"",
+      "vi_old": "\"Ro, chung toi se giu nguyen vi tri.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "csf_extendSel": {
+      "en": "\"Aye, captain,\" $heOrShe says. \"We'll have to ration some supplies and it'll be a tight burn back to base, but we should be able to maintain similar combat readiness for another 60 days.\"",
+      "vi_old": "\"Ro, thuyen truong,\" $heOrShe noi. \"Chung toi se phai tiet kiem mot it nhu yeu pham va duong quay ve can cu se kha cang, nhung chung toi van duy tri duoc do san sang chien dau tuong duong trong 60 ngay nua.\""
+    }
+  }
+}

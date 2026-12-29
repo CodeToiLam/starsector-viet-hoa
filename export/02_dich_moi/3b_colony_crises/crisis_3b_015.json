@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_015",
+    "count": 59
+  },
+  "items": {
+    "plReynardHannanJoinSelYes2": {
+      "en": "He explains that you must hold a League commission, and pay $plDuesPercent of gross colony income in dues. In turn, the Persean League will provide you with political protection from the sort of meddling major factions use to bully minor polities; Hegemony AI inspections, for instance. You will benefit from various League development programs for new member-polities which should increase colony accessibility by around 10%.\n\n\"Provide the League with dues and commercial access and you will be free to run your affairs as you wish,\" he concludes. \"Barring certain extremes which would embarrass the League, naturally.\" He gives you a look of self-aware pedantry, \"But any leader with sense knows how to keep their internal affairs... internal.\""
+    },
+    "plReynardHannanCommissionPL": {
+      "en": "\"You are already commissioned with the League,\" he says approvingly. \"This would do much to ease the membership process.\""
+    },
+    "plReynardHannanCommissionOther": {
+      "en": "\"You presently hold a $otherCommissionFaction commission,\" he says, frowning. \"A problem, but not insurmountable. Resign that commission and commit to the Persean League as part of the membership agreement.\"\n\n\"Certain members of the council may object, perhaps loudly. But they'll merely be seeking concessions.\" Reynard gives a small smile, \"Routine matters, easily managed.\""
+    },
+    "plReynardHannanCommissionNone": {
+      "en": "\"You hold no major faction's commission,\" he says, eyes focused on a subtle interface implant. \"Considering your... activities, you will need to commit to a Persean League commission as a part of the membership agreement; a standard arrangement.\""
+    },
+    "JoinLeagueOptions": {
+      "opts": [
+        "Try to negotiate to have the dues waived",
+        "Accept League membership on the given terms",
+        "Decline"
+      ]
+    },
+    "rh_betterDealSel": {
+      "en": "You explain that your main objection is the cost of the membership dues; paying for League membership simply won't do.\n\nAs you speak, Reynard's face is a display of muted conflict between skepticism and impatience.\n\nThis is going to take some industrial-grade convincing."
+    },
+    "PLDealARgumentsDefeatedSDF": {
+      "opts": [
+        "\"Your system defense fleet, the pride of Kazeron, broke upon me.\""
+      ]
+    },
+    "PLDealArgumentsDefeatedBlockade": {
+      "opts": [
+        "\"I defeated your blockade. You've tried to use force against me, and failed.\""
+      ]
+    },
+    "PLDealArgumentsDefeatedPunEx": {
+      "opts": [
+        "\"I defeated your punitive expedition. You've tried to use direct force against me and failed.\""
+      ]
+    },
+    "PLDealArgumentsHannanCut": {
+      "opts": [
+        "\"Perhaps a $hannanBribePercent fee directly to Gens Hannan accounts, for facilitating this agreement?\""
+      ]
+    },
+    "PLDealArgumentsHannanNanoforge": {
+      "opts": [
+        "\"Rumor is Kazeron's pristine nanoforge is... missing. I would donate a spare I happen to have.\""
+      ]
+    },
+    "PLDealArgumentsHannanDEV": {
+      "opts": [
+        "DEV just add the the argument counter vs Reynard"
+      ]
+    },
+    "PLDealArgumentsNeverMind": {
+      "opts": [
+        "\"Never mind.\""
+      ]
+    },
+    "RHdealArgumentDev": {
+      "en": "DEV added +1 to dealArgumentsMade, value is now: $dealArgumentsMade"
+    },
+    "rh_goBackSel": {
+      "en": "\"Well,\" Reynard's tone contains just a hint of impatience. \"The standard terms of Persean League membership stand, as I've explained.\"\n\nYou must hold a Persean League commission. You will be required to pay $plDuesPercent of gross colony income in dues. In turn, the Persean League will provide you with political protection from the meddling major factions use to bully minor polities such as the Hegemony AI inspections. League development programs for new member-polities should increase colony accessibility by around 10%.",
+      "opts": [
+        "Accept League membership on the given terms",
+        "Decline"
+      ]
+    },
+    "rh_defeatedSDF": {
+      "en": "\"Oh, that was you?\" Reynard's facade of carefree loftiness looks increasingly brittle.\n\n\"The forges will provide, no doubt. No doubt... \" His expression slackens as he ponders something. Then he quirks his lip, a sneer like a cornered wolf. \"The League Council will respect your demonstration, no doubt about it.\"\n\n\"I must admit you're not only clever, but lucky,\" he says, trying his best to concede very little. \"You've proven that to my satisfaction. Admirable qualities in... an associate.\""
+    },
+    "rh_defeatedBlockadeSel": {
+      "en": "\"An unfortunate business.\" He puts on an almost regretful look, \"And a waste of key resources. Naturally, I had to appear to follow the voice of the League Council on that matter.\"\n\n\"You've founded a powerful polity.\" His hands open wide, generous. \"I could see that from the start, of course. But what's important is that you proved it to the entire council. We can use this.\"\n\nHe smiles, conceding nothing."
+    },
+    "rh_hannanBribeSel": {
+      "en": "\"It is the relationships formed between the tiers of our civilization, the flow of loyalty and favor, that ties our interests together and benefits us all,\" Reynard muses. \n\nHe closes his eyes for a moment, holding his hands together against his chest, \"I would be honored to offer patronage to you on such terms.\"\n\n\"We'll have to spin this arrangement to the public, somehow, of course. Some lesser polity inevitably cries 'bribery' - such a crude word - in order to leverage unearned influence.\""
+    },
+    "rh_hannanBribeSelUntrustworthy": {
+      "en": "\"It is the relationships formed between the tiers of our civilization, the flow of loyalty and favor, that ties our interests together and benefits us all,\" Reynard muses. \n\nHe closes his eyes for a moment as he holds and slowly releases a deep breath. They open suddenly. \"Your reputation, however, precedes you, $playerName. You've made a habit of breaking your word, and I cannot offer my patronage to someone with no honor.\"\n\n\"I mean no insult, of course,\" he says, magnanimous in his own way. \"People of your, ah, ruthless quality have their use. Just not like this.\""
+    },
+    "rh_nanoforgeSel": {
+      "en": "A strained grimace appears on Reynard Hannan's face, showing new wrinkles where they aren't meant to appear.\n\n\"The... rumors, unfortunately, are true. An ugly business, the details of which we need not revisit.\" His impressive jawline clenches tightly for a moment.\n\n\"For your part in quietly returning the forge of Kazeron to its former glory, I would personally ensure that the League Council fully appreciates your... patriotism.\""
+    },
+    "PLCheckArgumentsEnoughA": {
+      "en": "Reynard is outwardly amenable, but not convinced. You feel that it will take one more strong argument to win this negotiation."
+    },
+    "PLCheckArgumentsEnough": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "rh_continueToGoodDealSel": {
+      "en": "\"I must admit, you've surprised me, $playerName,\" he says, \"and I surprise myself when I speak - as Prime Demarchon - that the League council will agree to waive the usual dues owed by member polities of the Persean League.\"\n\nReynard Hannan summons a glowing politician's smile, looking for all the worlds as if this was his plan all along.",
+      "opts": [
+        "\"I accept League membership on the amended terms.\"",
+        "Decline"
+      ]
+    },
+    "rh_continueToGoodDealSelWeary": {
+      "en": "\"I must admit, you've surprised me, $playerName,\" he says, \"and I surprise myself when I speak - as Prime Demarchon - that the League council will agree to waive the usual dues owed by member polities of the Persean League.\"\n\nReynard Hannan makes a strained attempt at an appeasing smile. It appears that his negotiations do not usually go so well for the other party.",
+      "opts": [
+        "\"I accept League membership on the amended terms.\"",
+        "Decline"
+      ]
+    },
+    "rh_handleHannanPaymentDetails": {
+      "en": "With a few taps of the comms interface, you exchange secure credit-transfer codes.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "rh_handleCommissionNoOther": {
+      "en": "You have your comms officer fire off a resignation order for your previous commission - an impersonal act sure to annoy and offend.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "rh_giveNanoforge": {
+      "en": "You give the order for your quartermaster to release the Pristine Nanoforge into Kazeronian custody. The receiving officer is, unsurprisingly, a mid-level Hannan gensfolk.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "rh_handleCommission": {
+      "en": "Meanwhile, you skim and certify the executive summary of the Persean League commission credentials.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "rh_joinLeague1": {
+      "en": "\"As Prime Demarchon, I attest that $player.theFactionName meets the membership requirements set out by the constitution of the Persean League. As the lead executive, your personal authorization of petition for membership is provisionally recognized and passed.\" He makes a conciliatory gesture, \"The council must officially vote approval, of course. But I shall see to that formality.\"\n\n\"Let me be the first, then, to welcome you to the Persean League, $playerName. Together we will build a worthy future for the Persean Sector and, one day, the galaxy itself.\"\n\nReynard Hannan smiles widely, flashing perfect teeth - nearly; his canines are slightly more prominent than ideal. An affectation of style, surely.",
+      "opts": [
+        "End the conversation"
+      ]
+    },
+    "plLeaveLeague": {
+      "opts": [
+        "\"My colony is leaving the Persean League. Consider this official notice.\""
+      ]
+    },
+    "plLeaveLeagueMulti": {
+      "opts": [
+        "\"I'm pulling my colonies out of the Persean League. Consider this official notice.\""
+      ]
+    },
+    "plLeaveLeagueRH": {
+      "opts": [
+        "\"My colony is leaving the Persean League. Consider this official notice.\""
+      ]
+    },
+    "plLeaveLeagueMultiRH": {
+      "opts": [
+        "\"I'm pulling my colonies out of the Persean League. Consider this official notice.\""
+      ]
+    },
+    "rh_leaveLeagueSelPermanent": {
+      "opts": [
+        "\"I meant what I said. I'm done with the League.\"",
+        "\"Never mind. I've, um, reconsidered.\""
+      ]
+    },
+    "rh_leaveLeagueSelCanRejoin": {
+      "opts": [
+        "\"You heard me the first time - I'm done with the League.\"",
+        "\"Never mind. I've... misspoke.\""
+      ]
+    },
+    "re_leaveConfirmSel1": {
+      "en": "\"Acknowledged,\" $heOrShe says, seemingly frozen.\n\nAt a loss for words, $heOrShe reaches for the comms cut-off.",
+      "opts": [
+        "End the conversation"
+      ]
+    },
+    "re_leaveConfirmSel2": {
+      "en": "\"Acknowledged,\" $heOrShe says, seemingly frozen.\n\nAt a loss for words, $heOrShe reaches for the comms cut-off.",
+      "opts": [
+        "End the conversation"
+      ]
+    },
+    "ReynardLeavePLconfirmSelA": {
+      "en": "\"Then you resign yourself to irrelevance,\" Reynard says with icy contempt.\n\nHe reaches for the comms cut-off without another word.",
+      "opts": [
+        "End the conversation"
+      ]
+    },
+    "ReynardLeavePLconfirmSelB": {
+      "en": "\"You resign yourself to irrelevance,\" Reynard spits.\n\nThe Prime Demarchon's face is frozen in a mask of contempt but for the barest twitch- and in it, somehow, the promise of revenge whether by nuclear fire or the cold of space.\n\nHe reaches for the comms cut-off without another word.",
+      "opts": [
+        "End the conversation"
+      ]
+    },
+    "LeavePLduringSDSEblurbGeneric": {
+      "en": "This means your arrangement with Reynard Hannan is unambiguously concluded. If you want help with the Askonia situation, you'll have to go elsewhere."
+    },
+    "LeavePLduringSDSEblurbReynard": {
+      "en": "Your arrangement with Reynard Hannan is unambiguously concluded. If you want help with the Askonia situation, you'll have to go elsewhere."
+    },
+    "ReynardLeavePLcheckSDSEb": {
+      "en": "The question now is, do you continue and contact Achilles Andrada, perhaps to pledge support for him?",
+      "opts": [
+        "Yes, I will speak to Achilles",
+        "No, I'm not doing that"
+      ]
+    },
+    "LeavePLcheckSDSEb2yes": {
+      "en": "You will speak to Achilles. Perhaps there is someone worthwhile to support in this conflict...",
+      "opts": [
+        "Close the comms interface"
+      ]
+    },
+    "LeavePLcheckSDSEb2no": {
+      "en": "You pledge to yourself to find your own way through this mess.",
+      "opts": [
+        "Close the comms interface"
+      ]
+    },
+    "PLLeaveGoodDealWarningA": {
+      "en": "The League $post's eyes go wide.\n\n\"$playerName. That is... this is a shock. You must understand that withdrawal from the League is permanent and irreversible. Though of course, technically any member polity may leave, as they wish. We all have that freedom. That's why we're the League.\"\n\n$HeOrShe shifts uncomfortably. \"I urge you to reconsider. Think of your people! I won't... your words won't leave my office.\""
+    },
+    "PLLeaveGoodDealWarningB": {
+      "en": "The League $post's eyes go wide.\n\n\"$playerName. That is... this is a shock. You must understand that withdrawal from the League is permanent and irreversible. Though of course, technically, any member polity may leave as they wish. We all have that freedom.\"\n\n$HeOrShe shifts uncomfortably, then speaks more quietly. \"...Technically. But one hears things. You have an arrangement with Gens Hannan, is that correct? You cannot break a client agreement with a gens of Kazeron! It simply isn't done; why, you'll end up... an outcast, a bandit, a pariah. I urge you to reconsider. Think of your people!\""
+    },
+    "PLLeaveThreatsA": {
+      "en": "The League $post's eyes narrow. \"Think of what you're saying, $playerName.\"\n\n\"Yes, while you technically have the right to withdraw from the League at any time - we all do - it simply isn't done. The council will take this poorly, to say nothing of the Prime Demarchon.\"\n\n$HeOrShe sighs, exasperated. \"Let me speak plainly so that you may understand: your industries will be razed, your fleets reduced to scrap. One does not simply walk away from the Persean League.\""
+    },
+    "PLLeaveThreatsB": {
+      "en": "The League $post's eyes narrow. \"Think of what you're saying, $playerName.\"\n\n\"Yes, while you technically have the right to withdraw from the League at any time - we all do - it simply isn't done. The council will take this poorly, to say nothing of the Prime Demarchon.\"\n\n$HeOrShe sighs, exasperated. \"Let me speak plainly so that you may understand: you will harried, captain. And yes, a captain is all you'll be in the end. It may take cycles, but if you do this, you will make... such enemies.\""
+    },
+    "PLLeaveThreatsC": {
+      "en": "\"Don't be an ingrate,\" the Persean League $post flushes with anger. \"You had a second chance! No one gets a second chance!\" \n\n\"Let me spell out for you the consequence of your barbarous words: your industries? They'll be razed to slag. Your people? Killed, and scattered to the stars to die in vacuum, or in the mines of some backwater gravity well.\"\n\n\"You'll never be allowed back into the League. You'll be scorned as an oathbreaker, a barbarian; an enemy of the free people of the League. Think on that.\""
+    },
+    "PLLeaveThreatsD": {
+      "en": "\"Don't be an ingrate,\" the Persean League $post flushes with anger. \"You had a second chance! No one gets a second chance!\" \n\n\"The League remembers such betrayal. We never forgot Mairaath, and never will,\" with its present capacity reduced, $heOrShe must fall back to the old scars and grudges of the League. \"Even if it takes a hundred cycles, there will be a reckoning.\"\n\n\"And you'll never be allowed back into the League. You'll be scorned as an oathbreaker, a barbarian; an enemy of the free people of the League. Think on that.\""
+    },
+    "PLLeaveNeverMind": {
+      "en": "$HeOrShe eyes you for a long moment.\n\n\"Don't throw such words around so thoughtlessly in the future, $playerName. In the League, your word means something.\""
+    },
+    "PLLeaveGoodDealWarningA2": {
+      "en": "\"These words come as a surprise, $playerName,\" Reynard Hannan says calmly. \"Would you throw away what we have built together so needlessly and so thoughtlessly?\"\n \nYou detect the anger boiling, deeply. \"You had such potential.\"\n\nHe pulls back suddenly, turning away with a dismissive flick. \"Tell me now that you misspoke. I will allow myself to forget your slip of the tongue.\""
+    },
+    "PLLeaveGoodDealWarningB2": {
+      "en": "\"These words come as a surprise, $playerName,\" Reynard Hannan says calmly. \"Would you violate the promise you made to me, and to Gens Hannan, so thoughtlessly? I imagined we would prosper together; build a new Persean Sector... together.\"\n \nYou detect the anger boiling, deeply. \"I never took you for an oathbreaker,\" he says soft, and deadly.\n\nHe pulls back suddenly, turning away with a dismissive flick. \"Tell me now that you misspoke. I will allow myself to forget your slip of the tongue.\""
+    },
+    "PLLeaveThreatsA2": {
+      "en": "\"Ingrate,\" Reynard Hannan spits the word. \"I would see my League punish your barbarism, your bloody-minded fickleness, your oathbreaking.\"\n\n\"I would see your fleets smashed; your legacy burned to ash,\" he hisses, eyes afire. \"Picture it, captain. You would be nothing but a dreary footnote in the history of the League, and minor embarrassment to Gens Hannan.\"\n\n\"If... you said such words, that would be your fate.\" He speaks very softly now, \"Total annihilation.\""
+    },
+    "PLLeaveThreatsB2": {
+      "en": "\"Ingrate,\" Reynard Hannan spits the word. \"My League remembers barbarism, bloody-minded fickleness, oathbreaking and lies. We remember Mairaath.\"\n\n\"One day,\" his eyes go cold as the space between the stars, \"You might be only dust. Annihilated, forgotten. You could be nothing but a dreary footnote in the glorious history of the League, a minor embarrassment to Gens Hannan.\"\n\n\"Picture it,\" he says softly. \"After such words, that would be your fate.\""
+    },
+    "PLLeaveThreatsC2": {
+      "en": "Reynard closes his eyes for a moment, \"You've made a series of terrible errors, $playerName,\" he says, voice filled with mock-sorrow. \"You had such potential. To be part of something greater; to build something lasting, something beautiful.\"\n\nThe calm breaks, \"Churl!\" he shouts, eyes afire. \"You're nothing but a barbarian, good for nothing but chaos! I'll grind your fleets to dust! I'll raze your industry to the ground! Your treasures will become as so much slag; your people scattered to the vacuum to pollute some other world, or die in the vacuum.\"\n\n\"When we come for you,\" his eyes are filled with hate, \"We will come with fire.\""
+    },
+    "PLLeaveThreatsD2": {
+      "en": "Reynard closes his eyes for a moment, \"You've made a series of terrible errors, $playerName,\" he says, voice filled with mock-sorrow. \"You had such potential. To be part of something greater; to build something lasting, something beautiful.\"\n\n\"Again and again you chose chaos. A barbarian-led rogue polity like yours... will never be allowed to rejoin the League.\"\n\n\"Don't worry about another blockade, captain,\" he spits the low title, his eyes shining like the frost of a cryopod. \"Someday, we will come for you. And when we come, we will come with fire.\""
+    },
+    "PLLeaveNeverMind2": {
+      "en": "\"Ah. That's what I thought,\" Reynard says with false grace. \"It sounds just like the sort of boorish faux pas you would make.\" "
+    },
+    "plNotReynardHannanJoinLeague": {
+      "opts": [
+        "\"I'd like to talk to you about joining the Persean League.\""
+      ]
+    }
+  }
+}

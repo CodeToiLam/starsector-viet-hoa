@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_015",
+    "count": 57
+  },
+  "items": {
+    "lkeChalcedonLookingRecruiterB": {
+      "en": "\"Are you looking to join the Luddic Path? It may be easier than you think.\" \n\n$HeOrShe gives an annoyed look, \"So I hear, I mean. This isn't the place to have such a discussion. There's a spacer bar on the surface, I'll give you the address. Go there. Someone there will be able to... help you.\"\n\n$HeOrShe smiles, \"I pray that your Path will be filled with righteous glory, captain.\"",
+      "opts": [
+        "\"Yours as well.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lkeChalcedonLookingRecruiterC": {
+      "en": "$HeOrShe gives a half-hearted chuckle. \"How am I to answer that? If I give you a name, am I signing a death-warrant? Will the Knights of Ludd come through their door to seize another 'heretic' for the noose?\"",
+      "opts": [
+        "\"I simply want to talk.\"",
+        "\"I promise, I mean no ill-will. You have friends in the Church.\"",
+        "\"I promise, I mean no ill-will. You have friends in the Church.\" (lie)"
+      ]
+    },
+    "lkeChalcedonLookingRecruiterC2a": {
+      "en": "\"Then talk!\" $heOrShe says, annoyed. \"But not to me. I have work to do, and you've distracted me enough.\"\n\n$HeOrShe turns away, and gives you a perfunctory \"Blessed day.\"\n\nThe link cuts from the other end."
+    },
+    "lkeChalcedonLookingRecruiterC2b": {
+      "en": "\"Yes,\" $heOrShe nods along to your words. \"It is true that many in the Church long for a truer expression of Ludd's teachings unhindered by that corrupt bureaucracy. You wouldn't believe-\"\n\n$PersonName catches $himOrHerself and gives a little cough. \"Regardless, this is not the place for such talk. There's a spacer bar on the surface, I'll give you the address. Go there. Someone there will be able to... help you.\"\n\n\"I pray that your Path will be filled with righteous glory, captain.\"",
+      "opts": [
+        "\"Yours as well.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lkeChalcedonVIPstartNeutral": {
+      "en": "\"Blessed is the day,\" $personName says, looking at you skeptically. \"What brings you to our humble world?\"\nOR\n\"Peace of Ludd upon you,\" $personName says, somewhat hastily. \"Why has Providence set our humble world on your Path?\"\nOR\n\"Blessings of Ludd,\" $personName says, examining you. \"Pray tell what brings you and your $shipOrFleet to Chalcedon?\"\nOR\n\"May Providence favor this day and peace see its end,\" $personName says, looking you over. \"What path brings you to our stormy home, captain?\"\nOR\n\"We thank Providence for this day and its peace,\" says $personName, holding $hisOrHer hands together piously. \"How may I be of help, captain?\""
+    },
+    "lkeChalcedonLookingSomeoneA": {
+      "en": "\"Ah.\" $HeOrShe keeps looking at you.\n\n\"If I am understanding your intention, that might not be so easy. The Path is joined with the heart, the immortal spirit, not some number or identification file.\"\nOR\n\"Someone?\" $HeOrShe smiles in not wholly sincere apology.\n\n\"There are many people who come to Chalcedon, some who stay, some who go. Some who find that for which they search, and many who do not.\""
+    },
+    "lkeChalcedonLookingRecruiterD": {
+      "en": "\"You may not like this, but I speak truly: the best recruiter for the Path is the Hegemony's brutality toward the Faithful, the Tri-Tachyon mercenary-assassins who cut down our children, the ravages of the Domain you can see all around us.\"\nOR\n\"The brutal suppression of our Faith recruits for the Path, captain. Those who ravage Creation and build false idols to assault God's domain - it is they recruit for the Path.\"",
+      "opts": [
+        "\"You know what I mean. I'm looking for a person. A recruiter.\"",
+        "\"I understand, but I'm looking for someone to talk to.\"",
+        "\"Are you being intentionally dense? Just give me a straight answer.\""
+      ]
+    },
+    "lkeChalcedonLookingRecruiterD2": {
+      "en": "The very ghost of a frown appears on $hisOrHer face.\n\n\"I'm afraid I don't know what you're talking about, captain. And if I did...\" $heOrShe shrugs, almost, but not quite apologetic.\nOR\n\"Surely I wouldn't know anything about that,\" $heOrShe says quickly.\n\nA new furrow appears in $hisOrHer brow, and $heOrShe adds, more quietly, \"Such an association could be... dangerous.\"",
+      "opts": [
+        "\"It is not my intention to cause you trouble, I'm simply looking for a man.\"",
+        "\"Perhaps a donation would help jog your memory?\""
+      ]
+    },
+    "lkeChalcedonLookingRecD2c": {
+      "en": "$PersonName folds $hisOrHer hands, a tense smile appearing on $hisOrHer face.\n\n\"What do you think of us, really. Ignorant fanatics, fearful of machines, fleeing before your might? Your arrogance astounds me.\"\n\nThe $personPost taps something on a control console.\nOR\n\"You may not see it, but I am trying to help you.\"\n\nSomething tenses in $hisOrHer expression. \"If your eyes were not shut to Ludd's light, you might understand. But the false flame of pride, of power, leads you astray.\"\n\nThe $personPost taps something on a control console.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonLookingRecMad1": {
+      "en": "\"Captain,\" the voice of your comms officer quietly speaks in your ear, \"They've sent some kind of coded signal. Nearby Pather fleets will be alerted to our position.\"\n\nYou acknowledge the report and turn your attention back to the Pather on the comms link - and find that the connection has been terminated.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "lkeChalcedonLookingRecOutA": {
+      "en": "$HisOrHer expression hardens noticeably. \"I'm very sorry, captain, but all the credits in the Sector won't save my soul.\"\n\n$HeOrShe turns away, giving you a perfunctory \"Blessed day,\" before cutting the comm-link.\nOR\nA deep frown grows on $hisOrHer face. \"I am not to be bought and sold like a cache of supplies, captain.\"\n\n$HeOrShe turns to cut the comms, added a \"Ludd save you,\" before hitting the termination command."
+    },
+    "lkeChalcedonLookingRecOutB": {
+      "en": "\"I'm very sorry, captain, but I have much work to do.\"\n\n$HeOrShe turns away, giving you a perfunctory \"Blessed day.\"\n\nThe link cuts from the other end."
+    },
+    "lkeChalcedonLookingBornanewA": {
+      "en": "\"I'm afraid that I know no one by that name, captain.\" $HeOrShe shrugs apologetically.\n\n\"If you are looking for a member of the Path, that will not be easy. It is, as I'm sure you know, a kinship of people, not numbers and indices. You must know someone who trusts you and knows the one for whom you look.\"\n\n\"So forgive me, but I do not have your answer. But... \" $heOrShe smiles coyly, \"I may know who to ask.\"\nOR\n\"I know not that name, $playerSirOrMadam,\" $heOrShe says. \"We do not believe in indexing people with the beast's number. To find someone, you must know someone, and you must build a bridge of trust. This is the Luddic way.\"\n\n\"So,\" $heOrShe nods, conceding something, \"while I have no answer for you, I may know someone who does.\""
+    },
+    "lkeChalcedonLookingBornanewA2a": {
+      "opts": [
+        "\"Who should I ask?\""
+      ]
+    },
+    "lkeChalcedonLookingBornanewA2b": {
+      "opts": [
+        "\"Who should I ask?\"",
+        "\"... Is it Brother Cotton?\""
+      ]
+    },
+    "lkeChalcedonLookingBornanewA3b": {
+      "en": "\"It is not. Please,\" $heOrShe says nervously, \"Be mindful of mentioning our brother so freely.\"",
+      "opts": [
+        "\"So who should I ask?\""
+      ]
+    },
+    "lkeChalcedonLookingBornanewA3": {
+      "en": "\"He will approach you at a spacer bar on the surface, if you are alone. I shall give you the address. He will be able to... help you.\"\n\n\"I pray that your Path will be filled with righteous glory, captain.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "lkeChalcedonLookingBornanewB": {
+      "en": "The very ghost of a frown appears on $hisOrHer face.\n\n\"I'm afraid that I know no one by that name, captain. And if I did...\" $heOrShe shrugs, almost but not quite apologetic.\n\nIt is clear that one should not simply ask about a potential member of the Path and expect to receive a straight answer."
+    },
+    "lkeChalcedonLookingBornanewC": {
+      "en": "The very ghost of a frown appears on $hisOrHer face.\n\n\"I'm afraid that I know no one by that name, captain. And if I did...\" $heOrShe shrugs, almost but not quite apologetic.\n\nIt is clear that one should not simply ask about a potential member of the Path and expect to receive a straight answer."
+    },
+    "lkeAskChalcedonBarPromptWaiting": {
+      "en": "You have a meeting scheduled with a Mammonite to talk with a third party who might know something about Jethro Bornanew, but it is not yet the agreed upon time."
+    },
+    "lkeAskChalcedonBarStartB": {
+      "en": "A simple, steaming cup of tea is placed before you with a subtle hint from the proprietor that you need but ask and something much stronger will arrive in a teapot.\n\nBefore you can make a proper assessment of the colorful figures who tend to populate this sort of establishment, a man sits next to you with casual self-assurance, takes your tea, and downs the entire cup in one go.",
+      "opts": [
+        "Continue",
+        "\"Hey, that was my tea!\""
+      ]
+    },
+    "lkeAskChalcedonBarStart": {
+      "en": "You take your time, drinking tea and asking around, eventually finding yourself at a table with a 'Mammon's man'; a free agent who interfaces between Pathers and the outside world while despised by both.\n\nWell aware that he will sell any useful information you let slip to Pathers or Pather-hunters, you say..."
+    },
+    "lkeChalcedonAskBarOptA": {
+      "opts": [
+        "\"I'm looking for someone who may have joined the Path.\""
+      ]
+    },
+    "lkeChalcedonAskBarOptB": {
+      "opts": [
+        "\"I'm looking for someone who recruits for the Path.\""
+      ]
+    },
+    "lkeChalcedonAskBarOptC": {
+      "opts": [
+        "\"I'm searching for a man called Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonAskBarOptD": {
+      "opts": [
+        "Thank him for his time and leave."
+      ]
+    },
+    "lkeChalcedonAskBarRespA": {
+      "en": "The Mammonite chuckles darkly, shaking his head. \"Captain $playerFirstName. This is Chalcedon; everyone maybe has joined the Path. You must be more specific, much more.\"\n\nAt your hesitation, he continues, \"You must trust me, just a little, yes? If you don't tell me what you need, then I cannot provide.\""
+    },
+    "lkeChalcedonAskBarRespB": {
+      "en": "\"Looking for.\" He raises his eyebrows. \"There are many ways of looking for a person, you know. Some look to talk; some to deal.\"\n\nHe pours another dram of a foul black market distillate into a teacup. The fumes shimmer as they evaporate.\n\n\"Some look to kill.\" He eyes you for a moment, holding the teacup, then pours it down his throat, coughs, and slams the cup back on the table. \"I mention because that? That would cost more.\"",
+      "opts": [
+        "\"I'm after information, not killing. It's just talk.\"",
+        "\"I'm searching for a man called Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonAskBarRespC": {
+      "en": "\"Jethro Bornanew,\" the Mammonite repeats as if writing it to permanent memory.\n\n\"A name is good. Very specific. I can make inquiries.\" He smiles, then holds up a finger for the proprietor's attention - another round - then points it at you - you're paying.\n\n\"I will set up a meeting with a... friend.\" He gives you a look, \"Not a good friend, not too close. Just a talking friend. Good business, you know.\"\n\n\"5,000 credits. You're a big captain, with a big $shipOrFleet. It's nothing, yes?\"",
+      "opts": [
+        "\"Agreed.\"",
+        "\"It's just talk, how about 1000?\"",
+        "Decline and leave"
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "lkeChalcedonAskBarRespD": {
+      "en": "\"Good, good!\" the Mammonite laughs and holds up a finger for the proprietor's attention - another round - then points it at you - you're paying.\n\n\"I can set up a meeting, you and... a friend.\" He gives you a look, \"Not a good friend, not too close. Just a talking friend. Good business, you know.\"\n\n\"5,000 credits. You're a big captain, with a big $shipOrFleet. It's nothing, yes?\"",
+      "opts": [
+        "\"Agreed.\"",
+        "\"It's just talk, how about 1000?\"",
+        "Decline and leave"
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "lkeChalcedonBarOffer1k": {
+      "en": "The Mammonite laughs, then stands up to shout for the whole teahouse, \"This one, tough negotiator! Watch out, credits are hidden behind Fortress Shield. No one gets in!\" \n\nOther spacers stare, some murmuring disapproval, others laughing.\n\nHe sits, rattling the tea-set, and grins at you. \"3,000 credits. Is spacelane robbery, but I like you.\"",
+      "opts": [
+        "\"Agreed.\"",
+        "Decline and leave"
+      ],
+      "highlights": [
+        "3,000"
+      ]
+    },
+    "lkeChalcedonBarBribeWalk": {
+      "en": "The Mammonite laughs, and calls out to you, almost pleading. \"Wait, wait! 2,000 credits. Final offer. It is charity, almost! Very Luddic!\"",
+      "opts": [
+        "\"Agreed.\"",
+        "Keep walking"
+      ],
+      "highlights": [
+        "2,000 credits"
+      ]
+    },
+    "lkeChalcedonBarBribeWalkB": {
+      "en": "The Mammonite laughs, and calls out to you. \"Wait, wait,\" and stands up to shout for the whole teahouse, \"This one, tough negotiator! Watch out, credits are hidden behind Fortress Shield. No one gets in!\" \n\nOther spaces stare, some murmuring disapproval, others laughing.\n\nThe Mammonite sits, rattling the tea-set, and grins at you. \"2,000 credits. Is spacelane robbery, but I like you.\"",
+      "opts": [
+        "\"Agreed.\"",
+        "Keep walking"
+      ],
+      "highlights": [
+        "2,000 credits"
+      ]
+    },
+    "lkeChalcedonBarBribe5k": {
+      "en": "You transfer the credits to the sticky datapad offered by your new friend."
+    },
+    "lkeChalcedonBarBribe3k": {
+      "en": "You transfer the credits to the sticky datapad offered by your new friend."
+    },
+    "lkeChalcedonBarBribe2k": {
+      "en": "You sit back down and transfer the credits."
+    },
+    "lkeChalcedonAskBarMeetingSet": {
+      "en": "\"I will make inquiries, and you will wait and come back after one day for a good answer.\"\n\nHe pounds a drumroll on the table and laughs as a pot of 'tea' arrives. \"Tonight, we drink and celebrate!\"",
+      "opts": [
+        "Keep the party going",
+        "Make some excuse and leave"
+      ]
+    },
+    "lkeChalcedonBarDrinkLots": {
+      "en": "You drink with the Mammonite, who indeed makes for a good drinking partner. He has many stories, and matches you for tales of scrapes with irate Pathers, pirates, and patrols.\n\nThe Mammonite raises a hand to summon the proprietor again. Another pot of 'tea'?",
+      "opts": [
+        "\"Why not?\"",
+        "Make some excuse and leave"
+      ]
+    },
+    "lkeChalcedonBarDrinkLotsMore": {
+      "en": "One pot turns into two, then three.\n\nThe night spins. A blur of sound and the light - another drink, bottoms of! - teahouse lanterns, doubling, tripling.",
+      "opts": [
+        "Need t'find the lav..."
+      ]
+    },
+    "lkeChalcedonBarDrinkLotsMore2": {
+      "en": "You're wrapping up your visit to the charmingly quaint facilities when you are grabbed from behind, a dark hood pulled over your head.\n\nYou're dragged through a doorway, somewhere with dank; close air; then out into cold night. There's a thrum of raindrops on awnings."
+    },
+    "lkeChalcedonBarDrinkLotsMore2bar": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarDrinkLotsMore2b": {
+      "en": "Sharp, low words are exchanged between your kidnappers - and muffled cursing from beside you. Sounds like the Mammonite.\n\nYou're pretty sure you're not as worse for the drink as he is. Pretty sure. Hard to tell with your head in a bag.",
+      "opts": [
+        "Continue",
+        "Draw your sarm. Side-arm, tha'sit. Draw your sidearm."
+      ]
+    },
+    "lkeChalcedonBarDrinkLotsMore3b": {
+      "en": "You fumble for your sidearm, and find your holster empty. They must have grabbed it."
+    },
+    "lkeChalcedonBarDrinkLotsMore3": {
+      "en": "A gunshot, barely muffled by the sack on your head, claps your eardrums.\n\nYou don't hear the Mammonite cursing anymore. The cold shock of dread sobers you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarDrinkLotsMore4": {
+      "en": "More low talking. You're dragged a short distance, then lifted to your feet.\n\n\"We should speak, face to face. You- let the good $playerBrotherOrSister see.\"\n\nThe hood comes off.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarDrinkLotsMore5": {
+      "en": "\"Been told you've been asking questions,\" the man says with a cheap smile. A tooth is missing, another cracked to a point. He smells of mildew, and sweat.\n\n\"I'm Sedge.\" He graciously waves a hand to show you the dismal alley you find yourself in, toward the slumped form sitting in a puddle of its own blood. \"Welcome to my Path.\""
+    },
+    "lkeChalcedonBarReturnNextDay1": {
+      "en": "It's the next day. You see the Mammonite as you walk in and he greets you from the bar - a little worse for the wear after a night of drinking, it seems. \n\n\"Yes, hello captain! You must come meet my friend!\"\n\nHe stands - unsteadily - and leads you through a door in the back of the bar.",
+      "opts": [
+        "Follow"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay2": {
+      "en": "You step into a storage room. Broken furniture is stacked in a corner. Dim light from a stick-on glowplate has decayed into a sickly yellow-green gradient.\n\n\"He's just through here. Come, come,\" the Mammonite says, beckoning, and steps through a door to the outside."
+    },
+    "lkeChalcedonBarReturnNextDay2bar": {
+      "opts": [
+        "Step through the door",
+        "Prepare your sidearm, then step through the door",
+        "Call your bodyguards, then step through the door"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay2b": {
+      "en": "You unholster your sidearm, check its status, and hold it close but readied.",
+      "opts": [
+        "Step through the door"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay2c": {
+      "en": "You give a quiet order to your bodyguards to circle around to your position, confident in their ability to take control of the situation with their specialized training and equipment.",
+      "opts": [
+        "Step through the door"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay3": {
+      "en": "You step through the door.\n\nDaylight, a rare gap in the storms, washes our your vision for a moment.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay4": {
+      "en": "A gunshot claps your eardrums.",
+      "opts": [
+        "React"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay5a": {
+      "en": "Almost without thinking, you fall to the side to remove yourself from a potential sweep of fire. Tactical chatter whispers in your ear; calm tones. No one is aiming a weapon at you, but your bodyguards can drop anyone nearby at a word.\n\nThe closest shape is a shadow; a figure; a man. Not aiming anything at you. Looking at you, hands open and raised part-way.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay5b": {
+      "en": "Almost without thinking, you fall to the side with your sidearm raised and ready at the closest shape - a shadow; a figure; a man. Not aiming at you. Looking at you, hands open and raised part-way.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay5c": {
+      "en": "Almost without thinking, you fall to the side to remove yourself from a potential sweep of fire. The closest shape before you is a shadow; a figure; a man. Not aiming at you. Looking at you, hands open and raised part-way.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lkeChalcedonBarReturnNextDay6": {
+      "en": "\"Been told you've been asking questions,\" the man says with a cheap smile. A tooth is missing, another cracked to a point. He smells of mildew, and sweat.\n\n\"I'm Sedge.\" He graciously waves a hand to show you the dismal alley you find yourself in, toward the slumped Mammonite sitting in a puddle of their own blood. \"Welcome to my Path.\""
+    }
+  }
+}

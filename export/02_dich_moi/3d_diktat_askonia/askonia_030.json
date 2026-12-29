@@ -1,0 +1,432 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_030",
+    "count": 100
+  },
+  "items": {
+    "SD7SsiyavongTakeLeoOpts2A2b": {
+      "en": " \"I cannot,\" he says. \"And I cannot tell you what the FIS will do. I do not know myself.\"\n\n\"You are not new and naive to the worlds, $titlePL. You know that these factions of the Persean Sector will do small, terrible things - if they must, if they like, and perhaps even for no reason at all but a sort of inertia.\"\n\n\"That's the answer I must live with. And if you can, too? Then give me Leonidas.\"\n\nHe seems to realize that his hands were clenched together, and he releases them, stretching his fingers, before resettling his posture politely at his desk."
+    },
+    "SD7SsiyavongTakeLeoOpts2Bsel": {
+      "en": "The arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit to a strictly short-term rental spacedock to be passed into the custody of Persean League Fleet Intelligence. The telemetry from the subtle tracking device you had installed on the unit cuts off as soon as your $shipOrFleet's shuttle begins its return flight."
+    },
+    "SD7SsiyavongTakeLeoOpts2Csel": {
+      "en": "Siyavong nods.\n\nHe appears, if anything, to have had a weight lifted from his shoulders."
+    },
+    "PostSD7SsiyavongFortunaOpt": {
+      "opts": [
+        "\"I need to talk to you about Fortuna Kato's plans with Achilles.\""
+      ]
+    },
+    "PostSD7StalkSiyavongKato": {
+      "en": "\"With respect for my position and duty, $titlePL, I would prefer not to discuss the situation from a perspective which could be misconstrued as favoring one or another of the Gens.\"\n\nSiyavong doesn't change his expression.\n\n\"Perhaps we might speak again when the situation becomes... more clearly applicable to the security of the Persean League.\" He pauses. \"And, perhaps, to one of its citizens, commission-bearers, or even a demarchon.\""
+    },
+    "PostSD7SfortunaFromHorusOpt": {
+      "opts": [
+        "\"I told Horus Yaribay I'm backing you and Achilles. And so should he.\""
+      ]
+    },
+    "PostSD7SfortunaSupportOpt": {
+      "opts": [
+        "\"Is there anything I can do to help with Achilles?\""
+      ]
+    },
+    "PostSD7SfortunaSupportOptMerc": {
+      "opts": [
+        "\"Is there anything I can do to help with Achilles?\""
+      ]
+    },
+    "PostSD7SfortunaFromHorusSel": {
+      "en": "She looks mildly amused.\n\n\"Rather direct of you, but nonetheless appreciated. I am in the midst of negotiations with Gens Yaribay and hope that he will see the wisdom of my plan.\"\n\n\"Perhaps your good word will tip his opinion,\" Fortuna says charitably. \"But these things take time. Especially with Horus.\""
+    },
+    "PostSD7SfortunaSupportSel": {
+      "en": "\"Patience, my dear, patience,\" she says indulgently. \"You'll have an opportunity soon enough.\"\n\n\"In the meantime, ready yourself for the coming war.\""
+    },
+    "PostSD7SfortunaSupportMercSel": {
+      "en": "\"Patience, my dear, patience,\" she says indulgently. \"You'll have an opportunity to earn more credits soon enough.\"\n\n\"In the meantime, ready yourself for the coming war.\""
+    },
+    "preSDSEtalkToHorus": {
+      "opts": [
+        "\"About the ANDRADA files...\""
+      ]
+    },
+    "preSDSEtalkToHorus1a": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I prefer not to act prematurely.\""
+    },
+    "preSDSEtalkToHorus1b": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I can only assume you've coordinated some response with Fortuna Kato.\"\n\n\"I shan't trouble you for details,\" he finishes coolly. \"I can contact Gens Kato myself.\""
+    },
+    "preSDSEtalkToHorus1c": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I prefer not to act prematurely.\"\n\n\"We must,\" he gives you a look of emphasis, \"speak again when it is clear that events are beginning to culminate. Contact me then.\""
+    },
+    "preSDSEtalkToHorus1d": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I prefer not to act prematurely.\"\n\n\"We must,\" he gives you a look of emphasis, \"speak again when it is clear that events are beginning to culminate. Contact me then.\""
+    },
+    "preSDSEtalkToHorus1e": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I can only assume you've coordinated some response with the Prime Demarchon.\"\n\n\"I shan't trouble you for details,\" he finishes coolly. \"I can contact the office of the Reynard Hannan myself.\""
+    },
+    "preSDSEtalkToHorus1f": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I shan't act prematurely. It is, you understand, a delicate situation and it would be a mistake to expose my Gens to some scandal or crisis.\""
+    },
+    "SDSEDiktatCommissionNo": {
+      "en": "\"Impossible,\" $heOrShe says. \"You understand that your commission was stripped by order of the Supreme Executor? Whatever the present circumstance, to contravene the will of the Supreme Executor carries a sentence of death.\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Only the Supreme Executor can restore your commission, $playerName.\""
+    },
+    "SDRDiktatCommissionNo": {
+      "en": "\"Impossible,\" $heOrShe says. \"You understand that your commission was stripped by order of the Supreme Executor? Whatever the present circumstance, to contravene the will of the Supreme Executor carries a sentence of death.\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Only the Supreme Executor can restore your commission, $playerName.\""
+    },
+    "SDSEDiktatCommissionNoB": {
+      "en": "\"Impossible,\" $heOrShe says. \"We are in a state of existential war... the situation is quite extraordinary. One can't be too careful of treachery, turn-coats, and mutineers!\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Besides, there has been an official decree - only the Supreme Executor can approve a new commission, $playerName.\""
+    },
+    "SDRDiktatCommissionNoB": {
+      "en": "\"Impossible,\" $heOrShe says. \"We are in a state of existential war... the situation is quite extraordinary. One can't be too careful of treachery, turn-coats, and mutineers!\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Besides, there has been an official decree - only the Supreme Executor can approve a new commission, $playerName.\""
+    },
+    "DEVyesodOptions": {
+      "opts": [
+        ">> (dev) Yesod SDSE options"
+      ]
+    },
+    "DEVyesodOptsA": {
+      "opts": [
+        "Unhide Achilles, please",
+        "set heard Fortuna's plan to take down Reynard",
+        "set told Fortuna you'll help her back Achilles",
+        "set told Fortuna you'll help her back Achilles... for credits",
+        "set told Fortuna you'd work against her / denied her offer",
+        "set told Fortuna you'd be neutral regarding her plans",
+        "set Siyavong helped you contact Achilles",
+        "set player.ethosMercenary to 2"
+      ]
+    },
+    "DEVyesodOptsBack": {
+      "opts": [
+        "back"
+      ]
+    },
+    "DEVyesodSetMerc2": {
+      "en": "Done."
+    },
+    "DEVyesodFortunaHeardPlan": {
+      "en": "Done."
+    },
+    "DEVyesodFortunaWillHelp": {
+      "en": "Done."
+    },
+    "DEVyesodFortunaWillHelpCredits": {
+      "en": "Done."
+    },
+    "DEVyesodFortunaDenied": {
+      "en": "Done."
+    },
+    "DEVyesodFortunaNeutral": {
+      "en": "Done."
+    },
+    "DEVyesodSiyavongHelped": {
+      "en": "Done."
+    },
+    "DEVyesodOptsAsel": {
+      "en": "HE IS REVEALED!"
+    },
+    "DEVblowUpSindriaOption": {
+      "opts": [
+        ">> (dev) SDR blow up Sindria!"
+      ]
+    },
+    "DEVsindriaUnsetMarketHostile": {
+      "opts": [
+        ">> (dev) unset Sindria hostile"
+      ]
+    },
+    "DEVunsetMarketHostileSindria": {
+      "en": "NOTE: you have to leave and revisit for this to work, probably."
+    },
+    "DEVblowUpSindriaSel": {
+      "opts": [
+        "Better get outta here..."
+      ]
+    },
+    "DEVnortiaOptions": {
+      "opts": [
+        ">> (dev) SDSE options",
+        ">> (dev) Nortia options",
+        ">> (dev) SDR options"
+      ]
+    },
+    "DEVsdseOptionsA": {
+      "opts": [
+        "set flag so SDSE will trigger on next bar visit"
+      ]
+    },
+    "DEVsdseOptionsB": {
+      "opts": [
+        "OK then, send me directly to the local bar for the SDSE start"
+      ]
+    },
+    "DEVsdseOptionsC": {
+      "opts": [
+        "start SDSE and skip to end of Macario propaganda for the decision point"
+      ]
+    },
+    "DEVsdseOptionsD": {
+      "opts": [
+        "force death of Andrada announcement and Hector declares"
+      ]
+    },
+    "DEVsdseOptionsE": {
+      "opts": [
+        "force Achilles announcement"
+      ]
+    },
+    "DEVsdseOptionsF": {
+      "opts": [
+        "force Achilles announcement - and PC attends the ceremony!"
+      ]
+    },
+    "DEVsdseOptionsG": {
+      "opts": [
+        "Set ethosCynical to 10"
+      ]
+    },
+    "DEVsdseOptionsJ": {
+      "opts": [
+        "Add 75 points to Achilles victory"
+      ]
+    },
+    "DEVsdseOptionsK": {
+      "opts": [
+        "Add 75 points to Hector victory"
+      ]
+    },
+    "DEVsdseOptionsL": {
+      "opts": [
+        "Add 100 points to Devastation"
+      ]
+    },
+    "DEVsdseOptionsM": {
+      "opts": [
+        "Subtract 100 points to Devastation"
+      ]
+    },
+    "DEVsdseOptionsN": {
+      "opts": [
+        "set player gave PK to SD (so Caden can use it)"
+      ]
+    },
+    "DEVsdseOptionsO": {
+      "opts": [
+        "fire SDR_CMD doHyderDecision"
+      ]
+    },
+    "DEVsdseOptionsHydOpt": {
+      "opts": [
+        "Make Hyder not trust the player"
+      ]
+    },
+    "DEVsdseOptionsHydOptC": {
+      "opts": [
+        "Make Hyder trust the player"
+      ]
+    },
+    "DEVsdseOptionsHydSel": {
+      "en": "Removed Hyder trust."
+    },
+    "DEVsdseOptionsHydSelC": {
+      "en": "Added Hyder trust."
+    },
+    "DEVsdseOptionsOsel": {
+      "en": "Done. Let's see what happens, I guess?"
+    },
+    "DEVsdseOptionsJsel": {
+      "en": "Done"
+    },
+    "DEVsdseOptionsKsel": {
+      "en": "Done"
+    },
+    "DEVsdseOptionsLsel": {
+      "en": "Done"
+    },
+    "DEVsdseOptionsMsel": {
+      "en": "Done"
+    },
+    "DEVsdseOptionsNsel": {
+      "en": "Done. Caden now has The Bomb."
+    },
+    "DEVsdseOptionsGsel": {
+      "en": "Done. player.ethosCyncial is now $player.ethosCynical"
+    },
+    "DEVsdseOptionsBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "DEVsdseHectorAnnounce": {
+      "en": "DEV Proceeding"
+    },
+    "DEVsdseAchillesAnnounce": {
+      "en": "DEV Proceeding"
+    },
+    "DEVsdseAchillesAnnounceAttend": {
+      "en": "DEV Proceeding"
+    },
+    "DEVnortiaOptionsRebelsSDSE": {
+      "opts": [
+        "Askonian rebel SDD/SDR effects test options menu"
+      ]
+    },
+    "DEVnortiaOptionsA": {
+      "opts": [
+        "TEST meet Arnaud Iscare, Charterist recruiter in the bar (requires met Baird and 90+ days since start)"
+      ]
+    },
+    "DEVnortiaOptionsB": {
+      "opts": [
+        "Jump directly into conversation with Arnaud Iscare"
+      ]
+    },
+    "DEVnortiaOptionsC": {
+      "opts": [
+        "Jump directly into conversation with Arnaud Iscare PostSDR"
+      ]
+    },
+    "DEVnortiaOptionsBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "DEVnortiaOptionsCounterPropHeg": {
+      "opts": [
+        "Show me Orcus Rao's counter-propaganda"
+      ]
+    },
+    "DEVnortiaOptionsCounterPropTT": {
+      "opts": [
+        "Show me Faro Inesis' counter-propaganda"
+      ]
+    },
+    "DEVnortiaOptionsCounterPropBar": {
+      "opts": [
+        "OK now send me directly to the local bar to do the counter-propaganda test"
+      ]
+    },
+    "DEVnortiaOptCounterPropHegSel": {
+      "en": "Set. Go visit the bar."
+    },
+    "DEVnortiaOptCounterPropTTSel": {
+      "en": "Set. Go visit the bar."
+    },
+    "DEVstartSDSEselSD7Scheck": {
+      "en": "DEV Set SD7S completed to ensure that all necessary characters have spawned. Note that details of interactions are not set, so default fallbacks will be used where needed."
+    },
+    "DEVstartSDSE": {
+      "en": "Go visit a bar which is NOT owned by the Sindrian Diktat for a big surprise."
+    },
+    "DEVnortiaOptionsBselSD7Scheck": {
+      "en": "DEV Set SD7S completed to ensure that all necessary characters have spawned. Note that details of interactions are not set, so default fallbacks will be used where needed.\n\n(Also: moved Siyavong to Kazeron, and set player has met him. And unhide Fortuna Kato.)"
+    },
+    "DEVnortiaOptionsBsel": {
+      "en": "Warning: some options and outcomes will be restricted if you don't have a 'history' from The Usurpers and Seven Sons, among others."
+    },
+    "DEVsdseAskoniaRebelOptsMenu": {
+      "opts": [
+        "Update all rebel effects",
+        "Set ARC fully supplied and refresh",
+        "Set Charterists fully supplied and refresh",
+        "Set VSDC fully supplied and refresh",
+        "back"
+      ]
+    },
+    "DEVsdseRebelsUpdateAll": {
+      "en": "DONE"
+    },
+    "DEVsdseRebelsARCupdate": {
+      "en": "DONE"
+    },
+    "DEVsdseRebelsSupplyARC": {
+      "en": "Fully supplied ARC, marked it complete, and updated effects."
+    },
+    "DEVsdseRebelsSupplyACA": {
+      "en": "Fully supplied ACA, marked it complete, and updated effects."
+    },
+    "DEVsdseRebelsSupplyVSDC": {
+      "en": "Fully supplied VSDC, marked it complete, and updated effects."
+    },
+    "DEVsdrOptionsSel": {
+      "en": "More testing options for Askonia Standoff and resolution",
+      "opts": [
+        "SDR faction influence dev options",
+        "SDR other dev options",
+        "SDR ending flags",
+        "back"
+      ]
+    },
+    "DEVsdrFactionsOptions": {
+      "opts": [
+        "set max Church influence score flags (3 days)",
+        "set max Independent score flags (3 days)",
+        "set max Achilles not Kato client score flags (3 days)",
+        "maximize Tri-Tachyon influence (3 days)",
+        "maximize Hegemony influence (3 days)",
+        "maximize Pirate influence (3 days)",
+        "max League influence (3 days)",
+        "max Gens Kato influence (over Achilles)",
+        "back to SDR root"
+      ]
+    },
+    "DEVsdrOtherOptions": {
+      "en": "btw player.sd_trueBeliever points are: $player.sd_trueBeliever",
+      "opts": [
+        "add 3 points of sd_trueBeliever for glorious Andradaism",
+        "set global.sdr_gotCadenBackHector",
+        "set global.sdr_gotCadenBackHyder",
+        "set global.sdr_gotCadenAntiMacario",
+        "set player.sdse_proHector to true",
+        "set days since game start to 1000",
+        "back to SDR root"
+      ]
+    },
+    "DEV_sdrOptionsEndings": {
+      "en": "Set various ending flags by hand.\n\nsddDevastationLevel is $global.sddDevastationLevel (only valid between 0 and 5, and note that 5 always makes the SD collapse)",
+      "opts": [
+        "set Achilles won and NOT pl (unset others)",
+        "set Achilles won and is PL (unset others)",
+        "set Hector won (and unset others)",
+        "toggle Sindrian Diktat collapsed flag",
+        "toggle Caden blew up Sindria",
+        "add to SDD devastation",
+        "subtract from SDD devastation",
+        "back to SDR root"
+      ]
+    },
+    "DEVsdrOptionsOther1000daysSel": {
+      "en": "Done. How time flies..."
+    },
+    "DEVsdrEndingsAchillesWonNotPL": {
+      "en": "Set Achilles won, and is in charge of an independent Sindrian Diktat"
+    },
+    "DEVsdrEndingsAchillesWonPL": {
+      "en": "Set Achilles won, and is a member of the Persean League under Gens Kato control"
+    },
+    "DEVsdrEndingsHectorWon": {
+      "en": "Set Hector won"
+    },
+    "DEVsdrEndingsSDcollapsedToggleA": {
+      "en": "UNSET SD as collapsed"
+    },
+    "DEVsdrEndingsSDcollapsedToggleB": {
+      "en": "set SD as collapsed"
+    },
+    "DEVsdrEndingsSindriaBlewUpToggleA": {
+      "en": "UNSET Caden blew up Sindria"
+    },
+    "DEVsdrEndingsSindriaBlewUpToggleB": {
+      "en": "set Caden blew up Sindria"
+    },
+    "DEVsdrOtherCadenA": {
+      "en": "done"
+    },
+    "DEVsdrOtherCadenB": {
+      "en": "done"
+    }
+  }
+}

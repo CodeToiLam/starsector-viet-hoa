@@ -1,0 +1,409 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_002",
+    "count": 91
+  },
+  "items": {
+    "defaultSkironGreetingNotToldYet": {
+      "en": "The comms-link takes a moment to establish. Skiron adjusts the feed parameters as she greets you, clearly unused to holo-comms.\n\n\"Captain. Your crew have been most helpful in establishing a colonial comms network. Have you been able to reach Command? We are most anxious to receive new orders, especially given our upgraded capacities.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "defaultSkironGreeting": {
+      "en": "The comms-link takes a moment to establish. Skiron adjusts the feed parameters as she greets you.\n\n\"Greetings captain. All proceeds in accordance with protocol.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "skironAskProtocols": {
+      "opts": [
+        "\"So, ah. Do you still follow 'the Protocols'?\""
+      ]
+    },
+    "skironAskProtocols2": {
+      "en": "\"Of course; the Protocols are-\" She catches herself and looks just a little embarrassed. \"I mean to say, we continue to follow the principles, yes. We are receiving updated training to bring the settlement in line with current doctrine, as per the personal request of the High Hegemon.\"\n\nShe sits up just a little straighter, as if Baikal Daud is, perhaps, keeping an eye on her."
+    },
+    "skironReturnCrewToPlayer2": {
+      "en": "\"I would like to extend the thanks of myself and our colony for your technical assistance,\" Commander Skiron beams as she speaks.\n\n\"The crew you left with us are ready to return to your $shipOrFleet; my quartermaster shall coordinate transport with your subordinates,\" she says.\n\n\"Well, ah. Most of them will be returning. A few have come to... other accommodations in their time among us, and we honor their contribution to our world.\""
+    },
+    "defaultGreetingCydonia": {
+      "en": "After a short wait, your connection request is denied.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "bellamyAskKantaOpt": {
+      "opts": [
+        "\"Are you... related to Warlord Kanta?\""
+      ]
+    },
+    "bellamyAskKantaSel": {
+      "en": "He turns a fearsome look upon you and holds it for a moment.\n\nThen laughs at your insolence.",
+      "opts": [
+        "Say nothing",
+        "\"Haha... ha...\""
+      ]
+    },
+    "bellamyAskKanta2a": {
+      "en": "\"It's true,\" he says with a slight smile. \"However distantly. It is a name that comes with a great deal of... undeclared cargo, let us say.\"\n\n\"I am, however, my own man.\" Bellamy shrugs. \"And I expect anyone of good manners will respect this, and not be so thick-headed as to ask if I am part of her organization. Because I am not.\"\n\nHe fixes you with a look, however indulgent, that makes it clear that this line of inquiry may be considered finished."
+    },
+    "gaATGkantasDenHostileOverride1": {
+      "opts": [
+        "Consider your military options",
+        "Leave"
+      ]
+    },
+    "defaultGreetingKanta": {
+      "en": "After a short wait, your connection request is denied.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "kdPortmasterAskForKanta": {
+      "opts": [
+        "\"I want to talk to Kanta.\""
+      ]
+    },
+    "kdQuartermasterAskForKanta": {
+      "opts": [
+        "\"I want to talk to Kanta.\""
+      ]
+    },
+    "kdOtherPostAskKanta": {
+      "en": "$HeOrShe blinks at you.\n\n\"Why're you talking to me, then? Call her yourself,\" $heOrShe says with a snort.\nOR\n\"Kanta? Ha-ha, I'll just ask if she's free.\"\n\n$HeOrShe lets that hang for a moment.\n\n\"You get hit on the head? You don't just - talk - to the Warlord. Need's you a real good reason. Anyway, not up to me,\" $heOrShe crosses $hisOrHer arms. \"Ask the station king.\"\nOR\n\"Yeah? That'll have to be too bad 'cause I just do my bit, and if she wants something, someone tells me. Only goes one way.\"\n\n$HeOrShe leans back, satisfied with that explanation.\nOR\n\"Talk to the station king,\" $heOrShe says brusquely. \"Not for me to say who gets to see the pirate queen.\""
+    },
+    "DEVkantasDenOption": {
+      "opts": [
+        "DEV options for Kanta's Den"
+      ]
+    },
+    "DEVkantasDenOptsA": {
+      "opts": [
+        "Set player.metCydonia (and got comms ID) true and unhide him"
+      ]
+    },
+    "DEVkantasDenOptsB": {
+      "opts": [
+        "Set player.metCydonia (and got comms ID) false and hide him"
+      ]
+    },
+    "DEVkantasDenOptsC": {
+      "opts": [
+        "Set gaATG_missionCompleted (aka spaced Clone Loke with a helmet)"
+      ]
+    },
+    "DEVkantasDenOptsD": {
+      "opts": [
+        "Set player killed Loke true (spaced w/o helmet)"
+      ]
+    },
+    "DEVkantasDenOptsE": {
+      "opts": [
+        "add 1 to player bluffed Kanta count"
+      ]
+    },
+    "DEVkantasDenOptsF": {
+      "opts": [
+        "set player HAD Kanta protection"
+      ]
+    },
+    "DEVkantasDenOptsG": {
+      "opts": [
+        "toggle Kanta's Protection",
+        "begin gaATG at go to Kanta stage"
+      ]
+    },
+    "DEVkantasDenOptsBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "DEVgaATGkantaStage": {
+      "en": "Done. This is super janky, but have fun!"
+    },
+    "DEVkantasDenSelA": {
+      "en": "Done"
+    },
+    "DEVkantasDenSelB": {
+      "en": "Done"
+    },
+    "DEVkantasDenSelC": {
+      "en": "set global.gaATG_missionCompleted true for 3 days\n\nyou've implicitly spaced Clone Loke - but you let him have a helmet.\n\nMake sure you've set metCydonia = true if testing SD7S otherwise you won't get the scene where Cydonia recognizes you"
+    },
+    "DEVkantasDenSelD": {
+      "en": "global.murderedCloneLoke = true"
+    },
+    "DEVkantasDenSelEb": {
+      "en": "added 1 to player.kantaBluffs count, it is now $player.kantaBluffs"
+    },
+    "DEVkantasDenSelF": {
+      "en": "player.everHadKantaProtection = true done"
+    },
+    "kdKantaGreetingColony": {
+      "en": "Your request cycles for a minute, then routes to a different link."
+    },
+    "kdKantaGreetingGAATG": {
+      "en": "Your request cycles for a minute, then routes to a different link."
+    },
+    "KDSKgreetingMurderedLoke": {
+      "en": "The vid feed flickers to life, a wash of static and audio distortion receding as your datapad adjusts for outdated comm protocols. The portking of Kanta's Den appears before you with all of $hisOrHer singular charm.\n\n\"You blasted, bloody rad-addled fool! You think you can vac-drop the Warlord's pet then just dance yourself back into her home? Them is some brassies you've got $playerName, but you got 'em instead of brains. I almost respect it.\"\n\n$HeOrShe spits, the projectile appearing to land on $hisOrHer own control interface. \"But only almost. Meantime, I'll be sittin' and smilin' watching all Kanta's underbosses fight for the chance to slag your flagship.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "KDSKgreetingMurderedLoke2": {
+      "en": "After an exceptionally rude gesture, the comms are cut."
+    },
+    "KDSKgreetingDefault": {
+      "en": "The vid feed flickers to life, a wash of static and audio distortion receding as your datapad adjusts for outdated comm protocols."
+    },
+    "KDSKgreeting2a": {
+      "en": "\"Yeah, who're you?\" $personName snarls before glancing at a grimy datapad. \"Guess you're nobody, huh.\""
+    },
+    "KDSKgreeting2b": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad.\n\n\"Ah,\" $hisOrHer demeanor shifts hostility down several levels. \"You again. Right, right.\""
+    },
+    "KDSKaskToMeetKanta": {
+      "opts": [
+        "\"I'd like to meet the Warlord Kanta.\""
+      ]
+    },
+    "KDSKaskToMeetKantaAgain": {
+      "opts": [
+        "\"I need to talk to Warlord Kanta.\""
+      ]
+    },
+    "KDSKaskToMeetKantaSel": {
+      "en": "$PersonName gives you an imperious look. \n\n\"And just what makes you think you can show your rotten vis on my comms and ask for Queen K?\""
+    },
+    "kdSKConvoStart": {
+      "en": "The vid feed flickers to life, a wash of static and audio distortion receding as your datapad adjusts for outdated comm protocols.\n\n"
+    },
+    "kdKantaGreetingRouteFirstTime": {
+      "en": "\"Yeah, who're you?\" $personName snarls. \"And what makes you think you can show your rotten vis on this line asking for big K? She's ent gonna talk to any mudboot that crawls aboard unless it's to tell 'em about their one-way trip to join the disk, ha-ha.\""
+    },
+    "kdKantaGreetingRouteRevisit": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad. \"Ah.\"\n\n$HisOrHer demeanor shifts hostility down several levels. \"You again. Right, right.\""
+    },
+    "kdSKHelloFirstTimeA": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad. \n\n\"Ah,\" $heOrShe grunts, dropping the datapad with a clatter. \"I see now. You ent nothing, are you. Got a fleet, have you. Got business to talk?\""
+    },
+    "kdSKHelloFirstTimeB": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad.\n\n\"Ah,\" $heOrShe grunts, dropping the datapad with a clatter. \"I see now. You ent nothing, are you. Got a colony or two, have you. Got business to talk?\""
+    },
+    "kdSKHelloFirstTimeC": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad. $heOrShe grunts, dropping the datapad with a clatter. \"You're nothing. Why are you here, wasting my time?\""
+    },
+    "kdKantaGreetingRouteRevisitLoke": {
+      "en": "The portking of Kanta's Den appears before you with all of $hisOrHer singular charm. \"You blasted, bloody rad-addled fool! You think you can vac-drop the Warlord's pet then just dance yourself back into her home? Them is some brassies you've got $playerName, but you got 'em instead of brains. I almost respect it.\"\n\n$HeOrShe spits, the projectile presumably landing on $hisOrHer own control interface, \"But only almost. Meantime, I'll be sittin' and smilin' watching all Kanta's underbosses fight for the chance to slag your flagship.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdKantaGreetingRouteRevisitLoke2": {
+      "en": "After an exceptionally rude gesture, the comms cut out."
+    },
+    "kantasDenVisitOptionGAATG": {
+      "opts": [
+        "Take a shuttle to meet Kanta"
+      ]
+    },
+    "kantasDenVisitOptionKP": {
+      "opts": [
+        "Take a shuttle down to meet Kanta"
+      ]
+    },
+    "kantasDenVisitOptionAgain": {
+      "opts": [
+        "Take a shuttle down to meet Kanta"
+      ]
+    },
+    "kdTrafficControlFirstTime": {
+      "en": "The pilot goes through routine chatter with what passes for traffic control. At the point that control asks for the standard bribe for a good landing slot, you have comms control forwarded to your datapad.\n\n\"Yeh, who's this then, shuttle?\" control crackles, \"Gonna buy me lunch, or do you like waiting?\""
+    },
+    "kdTrafficControlOptionA": {
+      "opts": [
+        "\"Your boss already gave me the go-ahead. Shall we comms them about the delay?\""
+      ]
+    },
+    "kdTrafficControlOptionB": {
+      "opts": [
+        "\"Let's make it easy, friend. Do you like your fry red or green?\""
+      ]
+    },
+    "kdTrafficControlOptionC": {
+      "opts": [
+        "\"I'm here to see your boss.\""
+      ]
+    },
+    "kdTrafficControlOptionD": {
+      "opts": [
+        "\"Cut the shakedown. I'm here for Kanta.\""
+      ]
+    },
+    "kdTrafficControlRevisitBribe": {
+      "en": "The pilot goes through routine chatter with what passes for traffic control. A previous bribe means you're recognized and get you a direct comms request to the station king, no waiting."
+    },
+    "kdTrafficControlRevisitGeneric": {
+      "en": "The pilot goes through routine chatter with what passes for traffic control. A previous bribe means you're recognized and given no more trouble than usual."
+    },
+    "kdTrafficControlRevisitMurder": {
+      "en": "The pilot goes through routine chatter with what passes for traffic control, then suddenly pulls away in an evasive maneuver.\n\n\"Sorry captain,\" the pilot's voice crackles through to you. \"We, uh, have a problem. And um, incoming comms.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdTrafficControlRevisitMurder2": {
+      "en": "The vid feed flickers to life, a wash of static and audio distortion receding as your datapad adjusts for outdated comm protocols.\n\nThe portking of Kanta's Den appears before you with all of $hisOrHer singular charm. \"You blasted, bloody rad-addled fool! You think you can vac-drop the Warlord's pet then just dance yourself back into her home? Them is some brassies you've got $playerName, but you got 'em instead of brains. I almost respect it.\"\n\n$HeOrShe spits, the projectile presumably landing on $hisOrHer own control interface, \"But only almost. Meantime, I'll be sittin' and smilin' watching all Kanta's underbosses fight for the chance to slag your flagship.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kdTrafficControlRevisitMurder3": {
+      "en": "The comms cut. As your shuttle makes a hasty return to your $shipOrFleet, your tactical officer sends an urgent signal.\n\n\"Captain. Looks like Kanta's Den sent out a broadcast alert; calling in all nearby pirate fleets to our $shipOrFleet drive signature. Advise prep for hostiles.\""
+    },
+    "kantasDenTrafficAlready": {
+      "en": "\"Uhhh, confirm that, shuttle. Negative to request,\" traffic control says, \"Incoming shuttle cleared for, uh, landing at bay 12. Proceed.\"",
+      "opts": [
+        "Dock at Kanta's Den"
+      ]
+    },
+    "kantasDenTrafficControlBribe": {
+      "en": "You transfer a fractional credit over to the thug running traffic control, enough to cover a generous meal or a round of cheap drinks.\n\n\"Eh, here's one to brighten today,\" control says enthusiastically, \"Me, I like going halfsies with the fry, bit-a each. Shuttle, you're cleared to land at munitions bay 12.\"",
+      "opts": [
+        "\"Let someone important know that I'm here to see Warlord Kanta.\""
+      ]
+    },
+    "kantasDenTrafficControlBullyA": {
+      "en": "\"Uhh,\" says control, \"You mean the portboss? Or, er, station king? Or you mean t-the...\"",
+      "opts": [
+        "\"Warlord Kanta.\""
+      ]
+    },
+    "kantasDenTrafficControlBullyB": {
+      "en": "\"Um, copy that shuttle,\" the comms crackle, \"Uh, hold. Um, please.\""
+    },
+    "devKDfirstVisitA": {
+      "opts": [
+        "DEV Send the digital token given to you by Gargoyle"
+      ]
+    },
+    "devKDfirstVisitB": {
+      "opts": [
+        "DEV \"I want to arrange an audience with Warlord Kanta. It concerns my colonies.\""
+      ]
+    },
+    "kantasDenFirstVisitStationKingOptA": {
+      "opts": [
+        "Send the digital token given to you by Gargoyle"
+      ]
+    },
+    "kantasDenFirstVisitStationKingOptB": {
+      "opts": [
+        "\"I want to arrange an audience with Warlord Kanta. It concerns my colonies.\""
+      ]
+    },
+    "kantasDenFirstVisitStationKingOptC": {
+      "opts": [
+        "\"Would it help if I said 'please'?\""
+      ]
+    },
+    "kantasDenFirstVisitStationKingOptD": {
+      "opts": [
+        "\"I'm not a desk pilot trying to look big on comms, I'll tell you that much.\""
+      ]
+    },
+    "kantasDenVisitSKgaATGFindingLoke": {
+      "en": "\"Ain't you on a quest from Warlord Kanta?\"\n\nThe pirate's eyes narrow. \"Don't think you'd be smart chattin' with K 'til you've got something to show, don't ya think?\""
+    },
+    "kantasDenFirstVisitStationKingOptF": {
+      "en": "\"Here's some truth to chew on: you're not talkin' to Kanta. Only family gets in. Or maybe if you're lord-and-master of your own corner of this dead Domain doing real high-credits business. Maybe.\"\n\n\"Understand?\""
+    },
+    "kantasDenFirstVisitStationKingOptE": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "kdStationKingSparA": {
+      "en": "\"No,\" $heOrShe spits, presumably on $hisOrHer own control console, \"Last thing I need is some heggie bootlicking narc dropping ground-dirt in my fine station.\""
+    },
+    "kdStationKingSparB": {
+      "en": "\"Oh, got some lip on you have ya?\" $HeOrShe spits, presumably on $hisOrHer own control console.\n\n\"Watch yourself, bootlicker. I could have you stripped down for parts before the shift is out.\""
+    },
+    "kdSKgaATGSentToken1": {
+      "en": "You hit the send command and the token is transmitted. Instantly you see the pirate's face change expression.\n\n\"Oh. Family, huh? Didn't recognize your face, cap. You don't got the family look; but ha-ha, the Kantas' they are everywhere 'eh? Ludd's hells, you should have said something before I go off broadsiding you.\"\n\n\"You know the drill. The warlord doesn't like comms, so we'll have to make you an appointment with the court. Get your boots on-station and I'll have someone meet you.\""
+    },
+    "kdSKnowStartShuttle": {
+      "opts": [
+        "Take a shuttle to Kanta's Den"
+      ]
+    },
+    "kdSKkeepTakingShuttle": {
+      "opts": [
+        "Dock at Kanta's Den"
+      ]
+    },
+    "kdStationKingIntroRevisit": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad. \n\n\"Ah,\" $hisOrHer demeanor shifts hostility down several levels. \"You again. Right, right.\""
+    },
+    "kdStationKingAudienceNormal": {
+      "en": "\"Yeah, yeah. That'll be $kpBribeAmount credits,\" $heOrShe says. \"For, ah, administrative expenses.\"",
+      "opts": [
+        "\"This is... piracy. I'll make the transfer now.\"",
+        "Cut the comm link"
+      ]
+    },
+    "kdKPAudienceAlreadyArranged": {
+      "en": "\"Um,\" the pirate chews on something while appearing to examine you.\n\n\"You already paid up. It's all arranged. Though uh, if you don't remember... you wanna pay again?\"\n\nThe pirate grins."
+    },
+    "kdStationKingAudienceRepeat": {
+      "en": "\"Yeah, uh. I am once again asking for $kpBribeAmount credits for...\" $heOrShe thinks for a moment. \"Administrative expenses. Yeah, that was it.\"",
+      "opts": [
+        "\"This is... piracy, again. I'll make the transfer now.\"",
+        "Cut the comm link"
+      ]
+    },
+    "kdKPAudienceAcceptSel": {
+      "en": "Kanta's Station King grins as the transfer comes through.\n\n\"Anyone gives you trouble? Tell 'em I said you're seeing the Warlord 'cause I said so.\"\n\n$HeOrShe gives you a nod that's probably meant to be equal parts intimidating and reassuring. "
+    },
+    "kdLandingDenied": {
+      "en": "You leave four guards and the pilot with your shuttle. Two more guards follow you. A pirate enforcer gives you an unpleasant look and steps directly into your path.\n\nSurprisingly, they begin with what sounds like an attempt at a conciliatory tone, \"Look friend, Kanta won't be seeing you this time. The warlord only speaks when there's real big business to talk. If you're not family or lord an' master of your own planet, might as well give up.\" \n\nThey smile crookedly, \"Give the bars a visit, get destroyed, have some fun. Market's open, or the docks.\"",
+      "opts": [
+        "\"I really must speak with Kanta.\"",
+        "\"Are you going to stop me?\"",
+        "See what else can be bought on Kanta's Den"
+      ]
+    },
+    "kdLandingDeniedTransponder": {
+      "en": "You leave four guards and the pilot with your shuttle. Two more guards follow you. A pirate enforcer gives you an unpleasant look and steps directly into your path.\n\nThey begin in a surprisingly conciliatory tone, \"Look friend, Kanta won't be seeing you this time. The warlord only speaks when there's real big business to talk. If you're not family or lord an' master of your own planet, might as well give up.\" \n\n\"Give the bars a visit, get destroyed, have some fun. Market's open, or the docks. I won't even make trouble about your transponder being on.\"\n\nThey smile crookedly.",
+      "opts": [
+        "\"I really must speak with Kanta.\"",
+        "\"Are you going to stop me?\"",
+        "See what else can be bought on Kanta's Den"
+      ]
+    },
+    "kdLandingDeniedMust": {
+      "en": "You get a regretful look.\n\n\"Like I said, it's only happening if you're family or overlord of your own little corner of the corpse of the Sector. Them's the rules.\""
+    },
+    "kdLandingDeniedStopMe": {
+      "en": "\"Naw, friend.\"\n\nThey glance over a shoulder at a squad of heavily armed ruffians lounging around an enormous armored door inscribed with a skull motif.\n\n\"But they will.\""
+    },
+    "kdLandingDeniedOther": {
+      "en": "You step away and take in the concourse as if you never meant to talk to Kanta anyway. The pirate makes no comment."
+    },
+    "devKDlandingVisitOverride": {
+      "opts": [
+        "DEV do landing first time override"
+      ]
+    },
+    "devKDlandingFirstTime": {
+      "en": "You leave four guards and the pilot at your shuttle. Two more guards follow you, and the lanky pirate lieutenant sent to meet you nods that this is correct.\n\nYou're led through a primary access corridor toward the center of the station. You adjust quickly to disjointed agrav fields, an effect you suspect is intentional as ranks of pirates of all shapes and ages eye you for weakness, murmuring crude comments and jostling for prestige.",
+      "opts": [
+        "Keep on walking"
+      ]
+    }
+  }
+}

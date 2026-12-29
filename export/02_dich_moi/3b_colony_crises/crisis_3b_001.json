@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_001",
+    "count": 73
+  },
+  "items": {
+    "defaultCoureuseGreeting": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Hello captain,\" Coureuse says, her attention on a flickering bank of holographic data tables. \"I'm sorry I'm so busy. What is it you need?\""
+    },
+    "defaultGargoyleGreeting": {
+      "en": "You enter the comms ID, hand hovering over a glowing 'confirm' sigil. Your comms officer nods, ready to respond to whatever surprises Gargoyle thinks would be amusing to send through the link this time.\n\nThe display resolves from a mesmerizing fractal battleground to a familiar face grinning impishly at you.\n\n\"Ah, $playerFirstName! Are you back to find something interesting to do? I've got all sorts of wonderful ideas.\""
+    },
+    "defaultOakGreeting": {
+      "en": "The Excubitor Orbis appears before you.\n\n\"Captain $playerName,\" he says by way of greeting, a stern gaze already fixed on you.\n\nThe moment draws longer. He seems determined to make you speak first.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "defaultJaspisGreeting": {
+      "en": "You speak first with some kind of secretary who politely persuades you to wait patiently.\n\nAfter a short time, the image of the Archcurate Jaspis appears. She makes little effort to look toward the comms feed as she putters around her office.\n\n\"We are blessed by the day,\" she says.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "defaultBornanewGreeting": {
+      "en": "The comms system provided by the Knights of Ludd for its members appears to be intentionally low-bandwidth. \n\n\"Good day, captain,\" he says, voice hollowed of its usual warmth. \n\nThe image of $global.jethroName Bornanew twitches occasionally before reforming based on the automation's best guess to fill the gaps in the feed.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "greetingStandfastDefault": {
+      "en": "The comms take some time to connect, and the transmission is patchy, as if sent through damaged or overloaded relays.\n\nNonetheless, Curate Sacraria Standfast appears. \n\n\"Look who's washed up on troubled shores,\" she says. \"How may a servant of Providence help you this day?\""
+    },
+    "greetingStandfastSDcom": {
+      "en": "The comms take some time to connect, and the transmission is patchy, as if sent through damaged or overloaded relays.\n\nNonetheless, Curate Sacraria Standfast appears. \n\n\"The true believer returns,\" she says coolly. \"Come to explain a new compromise?\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "DEVstandfastVSDCoffersReset": {
+      "opts": [
+        ">> (dev) reset VSDC offer timer"
+      ]
+    },
+    "DEVstandfastVSDCoffersReset2": {
+      "en": "DONE\n\nYou can now give more stuff to Standfast."
+    },
+    "DEVstandfastVSDCoffers": {
+      "opts": [
+        ">> (dev) fullfill all VSDC requests"
+      ]
+    },
+    "DEVstandfastVSDCCoffers2": {
+      "en": "DONE"
+    },
+    "standfastOfferSupport": {
+      "opts": [
+        "\"I'd like to contribute to your resistance movement.\""
+      ]
+    },
+    "standfastShrineLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "standfastShrineLeave2": {
+      "en": "A novice escorts you back up the lift and back into the rich sea-air of Volturn."
+    },
+    "standfastVSDCofferTooSoonA": {
+      "en": "\"The devotees of... our shrine appreciate your dedication,\" the curate says, \"but we must wait some time longer before your next contribution, perhaps a month since your last... offering. A prideful display so soon might be viewed as intemperate by certain higher powers.\"\n\n\"In the meantime,\" she looks up briefly, to the stars and heavens. \"We shall pray for you.\"",
+      "highlights": [
+        "some time"
+      ]
+    },
+    "standfastVSDCofferTooSoonB": {
+      "en": "\"The... devotees of our shrine appreciate your enthusiasm,\" the curate says, \"but we must wait at least one day or so before your next contribution. A prideful display so soon might be viewed as intemperate by certain higher powers.\"\n\n\"In the meantime,\" she looks up briefly, to the stars and heavens. \"We shall pray for you.\"",
+      "highlights": [
+        "one day"
+      ]
+    },
+    "standfastVSDCofferHelpFirst": {
+      "en": "\"And I would like to accept your help, with thanks and prayer.\" She dips her head for a moment.\n\n\"The Volturnian Self Defense Covenant has many needs,\" her look grows harder, more calculating. \"Though our cause is righteous, and the Faithful willing, empty hands and privation are the weapons of saints. The rest of us,\" she says wearily, \"have more worldly needs.\"\n\nShe taps at a battered datapad and a priority-sorted procurement table appears in your shared comms-space.\n\n\"Heavy weapons. Supplies. Credits.\" A smile. \"If the pneuma moves you to such charity, that is.\""
+    },
+    "standfastVSDCofferHelpFirstShrine": {
+      "en": "\"And I would like to accept your help, with thanks and prayer.\" She dips her head for a moment.\n\n\"The Volturnian Self Defense Covenant has many needs,\" her look grows harder, more calculating. \"Though our cause is righteous, and the Faithful willing, empty hands and privation are the weapons of saints. The rest of us,\" she says wearily, \"have more worldly needs.\"\n\nShe taps at a battered datapad and shows you a priority-sorted procurement table appears.\n\n\"Heavy weapons. Supplies. Credits.\" A smile. \"If the pneuma moves you to such charity, that is.\""
+    },
+    "standfastVSDCofferHelp": {
+      "en": "She dips her head. \"And I would like to accept your help, with thanks and prayer.\""
+    },
+    "standfastVSDCacknowledgeWeapons": {
+      "en": "\"The strongholds and war machines of the Diktat are no longer so inpenetrable as they once were thanks to the heavy weapons you've provided to the fighting Faithful.\""
+    },
+    "standfastVSDCacknowledgeCredits": {
+      "en": "\"The credits you've already provided allow us great flexibility in our operations. All and sundry must be purchased - and smuggled - to say nothing of bribing the faithless servants of Andrada."
+    },
+    "standfastVSDCacknowledgeSupplies": {
+      "en": "\"The supplies you've given to the Self Defense Covenant feed the hungry, heal the wounded, and... gives us time.\" She clasps her hands together. \"When the time is right, our righteous uprising will break open the darkness like the dawning of the sun.\""
+    },
+    "standfastVSDCackSuppliesDuring": {
+      "en": "\"The supplies you've given to the Self Defense Covenant will feed the hungry, heal the wounded, and give us time.\" She clasps her hands together. \"Our righteous uprising even now breaks open the darkness like the dawning of the sun.\""
+    },
+    "standfastVSDCofferWeapons": {
+      "opts": [
+        "Give 50 units of heavy armaments"
+      ]
+    },
+    "standfastVSDCofferFuel": {
+      "opts": [
+        "Give 100,000 credits"
+      ]
+    },
+    "standfastVSDCofferSupplies": {
+      "opts": [
+        "Give 250 units of supplies"
+      ]
+    },
+    "standfastVSDCofferBack": {
+      "opts": [
+        "\"Maybe another time.\""
+      ]
+    },
+    "standfastVSDCofferHelpCredits": {
+      "en": "\"You have my deepest graditude, $playerName,\" she says.\n\n\"These credits open great possibilities, for all and sundry must be purchased - and smuggled - to bolster our cause.\" She pauses. \"To say nothing of bribing the faithless servants of Andrada to free our walkers and whisper to us the Lion's secrets...\""
+    },
+    "standfastVSDCofferHelpCredits2": {
+      "en": "She looks down, frowning, at her battered datapad.\n\n\"It will, however, take some time to distribute these funds without attracting the attention of the Spider.\""
+    },
+    "standfastVSDCofferHelpCredits2b": {
+      "en": "She looks down, frowning, at her battered datapad.\n\nIt will take some effort, however, to distribute these funds without attracting the attention of the... new authorities.\" She sighs. \"Whatever they call one Diktat or the other, they are truly the sons of their father.\""
+    },
+    "standfastVSDCOfferHelpSupplies2": {
+      "en": "\"You are truly given by Providence,\" she says. \n\n\"These supplies will feed the hungry, heal the wounded, and... give us time.\" She clasps her hands together. \"When the time is right, our uprising will break open the darkness like the dawning of the sun. So I pray.\"\n\n\"And you, captain. Ware the Diktat patrols - a cargo transfer of this size is not easily hidden, despite the best efforts of the Faithful among the customs agents and dockworkers.\""
+    },
+    "standfastVSDCOfferHelpSupplies2b": {
+      "en": "\"You are truly a gift of Providence,\" she says. \n\n\"These supplies shall feed the hungry, heal the wounded, and give us time.\" She clasps her hands together. \"Our uprising shall break open the darkness like the dawning of the sun. So I pray.\"\n\n\"And you, captain. Ware the Diktat patrols - whether one Diktat or the other, a shipment of this size is not easily hidden despite the best efforts of the Faithful among the customs agents and dockworkers.\""
+    },
+    "standfastVSDCOfferHelpWeapons2": {
+      "en": "\"You give us hammer and sword alike, captain,\" she says. \"The strongholds and war machines of the Diktat shall prove less inpenetrable than the Lion might wish thanks to these heavy weapons.\"\n\n\"Take care for yourself also. A cargo transfer of this size is not easily hidden despite the best efforts of the Faithful among the customs agents and dockworkers.\""
+    },
+    "standfastVSDCOfferHelpWeapons2b": {
+      "en": "\"You provide us hammer and sword alike, captain,\" she says. \"The strongholds and war machines of the Diktat - whether by one name or another - shall prove themselves less inpenetrable than the Lion's cubs might wish thanks to these heavy weapons.\"\n\n\"Take care for yourself also. A cargo transfer of this size is not easily hidden despite the best efforts of the Faithful among the customs agents and dockworkers.\""
+    },
+    "standfastVSDCOfferDoneB": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "standfastVSDCOfferDone2": {
+      "en": "\"You have given us all we have asked. The United Front is pledged to a general uprising when the opportunity presents itself. There are dark rumors from Sindria, from the den of the beast himself...\"\n\nHer look is of weariness, of a burden long carried and not soon relieved.\n\n\"Now, we wait - and pray. And once more, you have my thanks.\""
+    },
+    "standfastVSDCOfferDone2during": {
+      "en": "\"You have given us all we have asked. The Faithful spill their blood daily for this uprising... and spend their lives, a currency too dear to long contemplate.\" \n\nHer look is of weariness, of a burden long carried and not soon relieved.\n\n\"But we fight,\" she straightens her posture, hands together. \"And pray. You you have my thanks and blessing, captain.\""
+    },
+    "greetingVirensDefault": {
+      "en": "After a short wait, your connection request is denied.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "defaultDaudGreeting": {
+      "en": "After an interminable time watching a Hegemony logo, the comm-link connects you with what appears to be a junior cadet. You suspect they haven't even graduated from the naval academy.\n\n\"Hello citizen,\" the cadet chirps at you brightly, \"You've reached the office of the High Hegemon. Tour bookings of the Hegemon Council campus are currently unavailable. If you'd like to know more about how you can assist the restoration of the Domain, please accept the informational packet upload now.\""
+    },
+    "defaultDaudHolo": {
+      "opts": [
+        "Download the holo experience"
+      ]
+    },
+    "defaultDaudInquiry": {
+      "opts": [
+        "\"I'd like to meet the High Hegemon.\""
+      ]
+    },
+    "defaultDaudInquirySee": {
+      "en": "\"I'm sorry, but the High Hegemon is unavailable.\" The cadet smiles blandly."
+    },
+    "defaultDaudHolo2": {
+      "en": "\"I hope you enjoy this tasteful celebration of the Hegemony's history,\" the cadet says, \"From the heroic flight of Admiral Molina to save the Persean Sector from collapse to the victory of High Hegemon Daud over the Tri-Tachyon and AI invaders.\""
+    },
+    "devChicoDevOption": {
+      "opts": [
+        ">> (dev) Chicomoztoc / Daud dev options"
+      ]
+    },
+    "devChicoDevOptionSel": {
+      "opts": [
+        "set metDaud to true",
+        "back"
+      ]
+    },
+    "DevTseenKeAppear": {
+      "opts": [
+        "DEV make Tseen Ke appear"
+      ]
+    },
+    "TseenKeAskRao": {
+      "opts": [
+        "\"What's your impression of Admiral Orcus Rao?\""
+      ]
+    },
+    "TseenKeAskDaud": {
+      "opts": [
+        "\"What do you think of the High Hegemon, Baikal Daud?\""
+      ]
+    },
+    "TseenKeAskRao2": {
+      "en": "\"Admiral Rao?\" Tseen Ke rubs his chin. \"He's a bit of a fancy lad, is Rao. Out of Eventide, did you know? Of course you do, it's right there in the name, ha-ha. They're rich, beyond rich. He's not a bad one though, not bad.\"\n\n\"He does things his own way to win, and he's won plenty.\" He lowers his voice - not that it particularly matters over the comms-link, which automatically compensates for volume.\n\n\"I tell you, if he weren't a Rao...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "TseenKeAskRao3": {
+      "en": "\"If he weren't a Rao, he wouldn't have got away with half of what he did. It'd be court martial, stripped of command and rank. If I tried what he did, my only command would be over disinfection duty for the next 10 cycles.\"\n\nHe shrugs. \"That's how it is though. Like I said, he's not bad.\""
+    },
+    "TseenKeAskDaud2": {
+      "en": "\"What is this question, did INTSEC send you to check my loyalty? Ha-ha.\" \n\nDoes the jocular affect cover an edge in his voice?"
+    },
+    "TseenKeAskDaudOptA": {
+      "opts": [
+        "\"Ha-ha, of course not.\" (stare intently)"
+      ]
+    },
+    "TseenKeAskDaudOptB": {
+      "opts": [
+        "\"Do they really send INTSEC to check on your loyalty?\""
+      ]
+    },
+    "TseenKeAskDaudOptC": {
+      "opts": [
+        "\"No, I'm really interested in your perspective on the man.\""
+      ]
+    },
+    "TseenKeAskDaudOptD": {
+      "en": "\"How about yourself, captain?\" He turns the question around with cheerful bluster.\n\n\"Are you up or down on the Old Man? Not like we get a vote on it, ha-ha.\"",
+      "opts": [
+        "\"It's not my place to judge.\"",
+        "\"He's practical. Knows how to keep his feet on the deck.\"",
+        "\"He should be bolder. The Hegemony has great power, he should use it!\"",
+        "\"I think he's in over his head. Maybe it's his background, maybe his character.\"",
+        "\"Honestly, I could do a better job as High Hegemon.\"",
+        "\"Someone like Orcus Rao should be in charge. He knows when to bend the rules.\""
+      ]
+    },
+    "TseenKeAskDaudOptF": {
+      "en": "\"Let's leave the old man alone,\" he says. \"He's got enough problems.\""
+    },
+    "TseenKeAskDaudSelA": {
+      "en": "\"Ha... ha.\"\n\nHis half-hearted chuckle dies into an awkward silence.\n\n\"Captain, you're not... no,\" he shakes his head. \"You were saying something about the Hegemon?\""
+    },
+    "TseenKeAskDaudSelB": {
+      "en": "\"They, uh...\" He glances to the side.\n\n\"Well, not like that. INTSEC does... I believe track certain queries, communications, and so on to combat, you know, the usual sort of thing. Terrorists, mutiny, treason...\"\n\nHe trails off with a distant look. Then shakes his head.\n\n\"They're a bunch of grim sticks, that's a truth for you. But they're not going to bother battering my hatch for making a joke or two. If they did, half the brass and all the hands'd be traitors, ha-ha.\""
+    },
+    "TseenKeAskDaudSelC": {
+      "en": "\"Ah, he's my Hegemon!\" He thumps his chest for emphasis.\n\n\"Old Man Daud came up from the bottom of Chicomoztoc and climbed all the way to the top. Didn't matter what the aristos on Eventide thought, there was a war on, and he went about winning it. Not on his lonesome, of course, but it was him that saved the big Mozzy. Without Mozzy, there's no Hegemony. Without Mozzy, there's no Persean Sector, no future at all. That's not something to shake your head at.\""
+    },
+    "TseenKeAskDaudOpA": {
+      "en": "\"Oh, ho- you're a diplomat now, are you? Suit yourself.\""
+    },
+    "TseenKeAskDaudOpB": {
+      "en": "\"Aye, that's right!\" Caliban thumps his console. \"That's why he's the old man! None of those flighty notions aristos and academicians love dreaming up.\""
+    },
+    "TseenKeAskDaudOpC": {
+      "en": "\"Well...\" Caliban rubs his head. \"You're right on that, the Hegemony- we've got the guns, the best minds to aim 'em, and the best hands to fire 'em!\"\n\n\"And,\" he grins, \"If they're not the best, no matter. We've got more of all of 'em than anyone else in the big Mozzy alone!\"\n\n\"As for the old man...\" He settles down a little as your subtle criticism of Daud sinks in. \"See, even if we've got more than anyone, he cares about us, right? He won't throw us away. The aristos might be inclined, but we're his people.\"",
+      "opts": [
+        "\"You don't think sacrifices are ever necessary?\""
+      ]
+    },
+    "TseenKeAskDaudOpC2": {
+      "en": "He sits back, puffs his cheeks out and blows air. As if to dispense with the heavy implications.\n\n\"That's above my pay-grade, captain. And I'm thankful for it.\" A grim look crosses his face. \"If Daud asks it, I'll do it. That much I'll say.\""
+    },
+    "TseenKeAskDaudOpD": {
+      "en": "\"Captain,\" Caliban shakes his head. \"I don't think that's fair to the old man.\"\n\n\"Now, you're entitled to your opinion on the matter, don't get me wrong. That's part of the Hegemony, we can have our own thoughts and our words- within reasonable limits considering the emergency of course.\"\n\n\"But Daud? He's given everything and made the best of a bad situation, and,\" he pre-emptively raises a hand to ward off any objections. \"He's done it under pressure.\""
+    },
+    "TseenKeAskDaudOpE": {
+      "en": "\"Ha-ha! Could you now? I've heard that said often enough in the mess over one thing or another.\"\n\n\"Those are easy words when there's a logistics mixup or you're on the short end of command policy,\" Caliban says, taking on a philosophical tone. \"But to be up there and have to make the call that's most right for all the millions? The higher you are, the more someone's always on the short end of your decision.\""
+    },
+    "TseenKeAskDaudOpE2": {
+      "en": " \"Lot of stress, that. No right decision, sometimes. It makes enemies no matter what you do, sometimes.\" He shakes his head. \"No, I'm best pleased where Command decides I should be. My problems are small and I can set 'em aside after a liter of beer and get a good sleep.\"\n\n\"Hear me, captain,\" he looks at you more seriously. \"You don't want that.\""
+    },
+    "TseenKeAskDaudOpF": {
+      "en": "\"Ohhh, well now...\" He rubs his chin. \"He's a bit of a fancy lad, is Admiral Rao. Though not a bad one, not bad.\"\n\n\"Maybe when it's the old man's time to step aside,\" Caliban speaks with a shrug. \"Rao wouldn't be so bad, maybe.\""
+    },
+    "defaultRaoGreeting": {
+      "en": "After a short wait spent watching propaganda blurbs scroll past the crest of the Hegemony navy, the comm-link connects you with the office of Admiral Rao.\n\n\"So,\" the hero of the Siege of Raesvelg looks you over. \"What's a freelancer doing at this insignificant outpost?\""
+    },
+    "defaultRaoGreetingAgreed": {
+      "en": "The comm-link only holds briefly on the crest of the Hegemony navy before Admiral Rao appears.\n\n\"$TitleHeg,\" he says. \"Back around Ragnar long? I hope not.\" The hint of a smile flickers."
+    },
+    "defaultRaoCommission": {
+      "opts": [
+        "\"I'd like to be commissioned by $theFaction\""
+      ]
+    },
+    "defaultRaoCommissionWillHelp": {
+      "opts": [
+        "\"I'd like to be commissioned by $theFaction\""
+      ]
+    },
+    "defaultRaoCommission2": {
+      "en": "\"Hmm,\" he looks you over through the comm-link.\n\n\"That's nice. Go talk to someone who wants to deal with the bureaucracy to make it happen.\""
+    },
+    "defaultRaoCommission2b": {
+      "en": "He looks you over through the comm-link."
+    }
+  }
+}

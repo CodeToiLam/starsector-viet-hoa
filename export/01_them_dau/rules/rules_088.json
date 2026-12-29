@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_088",
+    "count": 16
+  },
+  "items": {
+    "gaProbeMissionTextBasic2": {
+      "en": "\"So.\" You generally expect a pleading look at the end of the spiel, not the start.\n\n\"You're a professional. A space captain. Highly skilled! Leadership, command, initiative! These are all essential, because it's dangerous out there. Even if, uh. Well, $gaProbe_department needs the instrument package from a probe sent to the $gaProbe_starName system recovered. It's $gaProbe_dist light-years away. And I know what you're thinking, you're not a packet-minder who fetches packages.\"\n\n\"But this is science!\" Sebestyen slams his datapad down, surprising himself. \"It's important! It can save the Sector from a fall into, into, some kind of new dark age!\"\n\n\"Plus,\" he says, calming down now, \"the bursar has authorized payment of $gaProbe_reward credits.\"",
+      "vi_old": "\"The la...\" Thuong thi ban hay thay anh mat nai ni o cuoi bai dien thuyet, chu khong phai ngay tu dau.\n\n\"Thuyen truong la mot chuyen gia. Mot chi huy vu tru. Ky nang xuat sac! Kha nang lanh dao, chi huy, chu dong! Tat ca nhung thu do deu toi can thiet, vi ngoai kia day ray hiem nguy. Du la, u... thi nhom $gaProbe_department dang can thu hoi cum thiet bi do tu mot tau tham do duoc phong den he $gaProbe_starName. No cach day $gaProbe_dist nam anh sang. Va toi biet thuyen truong dang nghi gi, minh dau phai tay giao hang chuyen di gom kien.\"\n\n\"Nhung day la vi khoa hoc!\" Sebestyen dap manh chiec datapad xuong ban, khien chinh ong cung giat minh. \"Viec nay he trong lam! No co the cuu ca Sector khoi sa lay vao, vao... mot thoi ky den toi moi nao do!\"\n\n\"Voi lai,\" ong noi, luc nay da binh tinh hon, \"phong tai vu da duyet khoan chi tra $gaProbe_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaProbePrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, preventing you from sending an EVA team to examine the probe.",
+      "vi_old": "Mot ham doi thu dich gan do dang bam sat moi dong tinh cua ban, khien ban khong the trien khai doi EVA de kiem tra tau tham do.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaProbeObjectInteractionBasic": {
+      "en": "Your $shipOrFleet approaches the probe, finding it exactly where Academician Sebestyen's specifications told you it would be. \n\n\"Small power source, active,\" your sensors officer reports. \"No debris. Nav ping returns normal. Everything looks clean, $playerSirOrMadam.\"\n\nThe salvage team maneuvers to the probe and you watch the displays flare as a few clean cuts are made through the probe hull. Within minutes the job is done and the salvage team returned with the Academy's instrument package in tow.",
+      "vi_old": "$shipOrFleet cua ban tiep can tau tham do, no nam chinh xac tai toa do ma hoc gia Sebestyen da cung cap.\n\n\"Nguon nang luong nho, dang hoat dong,\" si quan cam bien bao cao. \"Khong co manh vo. Tin hieu dan duong phan hoi binh thuong. Moi thu deu sach se, $playerSirOrMadam.\"\n\nDoi truc vot co dong ve phia tau tham do, va ban nhin man hinh loe sang khi vai duong cat gon gang xuyen qua lop vo. Chi trong vai phut, cong viec hoan tat va doi truc vot quay ve cung cum thiet bi do cua Vien.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaProbeObjectInteractionScavenger": {
+      "en": "Your $shipOrFleet approaches the probe, finding it exactly where Academician Sebestyen's specifications told you it would be. \n\n\"$PlayerSirOrMadam,\" your sensors officer's tone tells you that it is not good news, \"The probe shell is empty. However...\" \n\nThe main bridge display lights up, showing temperature readings on cut-marks; a small spray of debris whose trajectory can be reversed to a point; slowly dissipating clouds of close-maneuvering propellant. The story these signs tell is clear: a scavenger was here, and very recently.\n\nYour nav officer speaks up, \"$PlayerSirOrMadam, if we burn now for the closest jump-point, we might be able to catch them.\"",
+      "vi_old": "$shipOrFleet cua ban tiep can tau tham do, no nam chinh xac tai toa do ma hoc gia Sebestyen da cung cap.\n\n\"$PlayerSirOrMadam,\" giong si quan cam bien cho ban biet day chang phai tin lanh, \"lop vo tau tham do da trong rong. Tuy nhien...\"\n\nMan hinh chinh tren dai chi huy sang len, hien thi thong so nhiet do tren cac vet cat; mot dam manh vo nho ma quy dao co the lan nguoc ve mot diem duy nhat; nhung dam may nhien lieu co dong tam gan dang tan dan. Dau vet da qua ro rang: mot tho nhat rac vua ghe qua day, rat gan day thoi.\n\nSi quan dan duong len tieng: \"$PlayerSirOrMadam, neu chung ta bung Burn toi jump-point gan nhat ngay bay gio, co khi van kip duoi theo chung.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp": {
+      "en": "Your $shipOrFleet approaches the probe, finding it exactly where Academician Sebestyen's mission specs told you it would be. What is odd, however, are the derelict ships and debris field surrounding the probe's position.\n\nSensor sweeps confirm that the derelicts are indeed derelict and that they are recent; well within the probe's mission operation period. You order all stations to alert, and order further active scans of the entire volume with all telemetry logged to the mission file.",
+      "vi_old": "$shipOrFleet cua ban tiep can tau tham do, no nam chinh xac tai toa do ma tai lieu nhiem vu cua hoc gia Sebestyen da chi dinh. Tuy nhien, dieu ky la la nhung xac tau va bai manh vo vay quanh vi tri cua no.\n\nCac dot quet cam bien xac nhan nhung xac tau nay deu la tau hoang va chi moi bi pha huy gan day, hoan toan nam trong thoi gian hoat dong cua tau tham do. Ban ra lenh dua tat ca cac vi tri vao trang thai bao dong, dong thoi quet chu dong toan bo khu vuc va luu toan bo du lieu do xa vao ho so nhiem vu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp1": {
+      "en": "Reports come in from your bridge crew; sensors, tactical, and ops- a small fleet seems to have been torn apart by highly energetic discharge. Weapons fire? Maybe. But maybe not. Did two groups of scavengers fight over right-of-recovery? Did one fleet turn on itself? It does happen.\n\nDid the probe defend itself with some Domain-era ultratech?\n\n\"$PlayerSirOrMadam,\" your ops chief draws your attention from the reports spread across your display, \"I recommend we pull the $shipOrFleet back to safe distance before EVA.\"",
+      "vi_old": "Bao cao tu to dai chi huy lan luot gui ve; cam bien, chien thuat va tac chien - mot ham doi nho duong nhu da bi xe toac boi mot luong xa nang luong cuc lon. Hoa luc vu khi u? Co the. Nhung cung co the khong phai. Hai nhom tho nhat rac da giao tranh de gianh quyen truc vot chang? Hay mot ham doi tu quay sung ban lan nhau? Chuyen do khong phai hiem.\n\nHay chinh tau tham do da tu ve bang thu sieu cong nghe nao do tu thoi Domain?\n\n\"$PlayerSirOrMadam,\" si quan tac chien keo su chu y cua ban khoi chong bao cao tren man hinh, \"toi de nghi chung ta rut $shipOrFleet ve khoang cach an toan truoc khi trien khai EVA.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp2": {
+      "en": "The salvage team maneuvers from a trio of carrier drones toward the probe, calling and confirming their approach as you follow their progress. Static crackles in waves across the feed displays on the bridge. Interference from the probe, probably.\n\n\"Report contact.\" The salvage team coordinates readings with your ops chief. Lines are secured to the probe's hull and equipment deployed.\n\n\"Torch ready, making the cut.\" Another wave of static. \n\nYour ops chief exchanges an expressionless look with you as the salvage team breaches the probe casing.",
+      "vi_old": "Doi truc vot co dong tu ba chiec drone chuyen cho ve phia tau tham do, lien tuc bao cao va xac nhan qua trinh tiep can khi ban theo doi ho. Nhieu song re len tung dot tren cac man hinh giam sat tai dai chi huy. Co le do song gay nhieu tu tau tham do.\n\n\"Bao cao tiep xuc.\" Doi truc vot doi chieu thong so voi si quan tac chien. Day neo duoc co dinh vao vo tau tham do va thiet bi bat dau duoc trien khai.\n\n\"Den cat san sang, tien hanh cat.\" Lai mot dot nhieu song nua.\n\nSi quan tac chien trao doi mot anh nhin lanh tanh voi ban ngay khi doi truc vot khoan thung lop vo ngoai.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp3": {
+      "en": "Your sensors officer cuts in suddenly, \"Advise ops, we see neutrino surge in target. Geometric rise, eight-k tick period.\" \n\nYour ops chief zooms a display into a holo of the instrument package, panning rapidly through a series of highlighted subsystems and annotated conduits. The chief overrides comms to give a precise set of technical instructions in short authoritative barks, receiving confirms as each step is carried out. \"Execute.\" \n\nThe comms roar with white noise, and the over-shoulder display feed flares to static.",
+      "vi_old": "Si quan cam bien dot ngot chen vao: \"Bao tac chien, phat hien xung neutrino tang vot tai muc tieu. Tang theo cap so nhan, chu ky tam-nghin nhip.\"\n\nSi quan tac chien phong to hinh chieu holo cua cum thiet bi do, luot nhanh qua hang loat phan he duoc danh dau va cac duong dan co chu thich. Ong chiem quyen kenh lien lac de phat ra mot loat chi thi ky thuat ngan gon, chuan xac va day uy quyen, nhan xac nhan sau tung buoc. \"Thuc thi.\"\n\nKenh lien lac gam len tieng nhieu trang, va man hinh hinh anh truyen tu vai linh truc vot loe sang roi chi con nhieu hat.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp4": {
+      "en": "The noise recedes. \"Report confirm.\" \n\nThe over-shoulder display feed re-focuses on the salvage team amid a small cloud of expanding volatiles. One figure is applying sealant to another as a damaged cutting torch drifts on an equipment line. \"Report blue-five minor suit damage. Integrity good.\"\n\nThe after-action report draws an unclear picture. The instrument package was building up some kind of energy discharge only to be interrupted when your salvors cut off main power. Damage was minimal. Nonetheless, you consider that the Galatia Academy could have given some - or indeed any - warning of this possibility. You make a note to bring up the matter of a hazard bonus with Academician Sebestyen.",
+      "vi_old": "Tieng on diu dan. \"Bao cao xac nhan.\"\n\nMan hinh truyen hinh tu vai linh truc vot lay net tro lai giua mot dam may chat bay hoi dang no rong. Mot nguoi dang dap keo bit kin cho nguoi kia, con mot chiec den cat bi hong troi lo lung tren day neo. \"Bao cao: xanh-nam hong nhe bo do bao ho. Do kin van tot.\"\n\nBan bao cao sau nhiem vu van con nhieu dieu mo ho. Cum thiet bi do dang tich tu mot dang xa nang luong nao do, nhung da bi ngat giua chung khi doi truc vot cat nguon dien chinh. Thiet hai khong dang ke. Tuy nhien, ban nghi rang Galatia Academy le ra phai dua ra mot vai - hoac it nhat la bat ky - canh bao nao ve nguy co nay. Ban ghi chu lai de ban ve khoan phu cap nguy hiem voi hoc gia Sebestyen.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaProbeObjectInteractionMissing": {
+      "en": "Your $shipOrFleet approaches the probe, finding it roughly where Sebestyen's specifications told you it should be. \n\n\"No power source detected. Mass lower than expected. No debris. Nav ping- no response,\" your sensors officer reports. \"Probe hull looks intact, captain.\" \n\nThe salvage team maneuvers toward the probe and you watch the displays flare as a few clean cuts open the casing. Confused chatter fills the comms.\n\n\"Zero that loose talk,\" barks your ops chief. \"EVA team lead, report!\"",
+      "vi_old": "$shipOrFleet cua ban tiep can tau tham do, no nam dai khai tai toa do ma hoc gia Sebestyen da cung cap.\n\n\"Khong phat hien nguon nang luong. Khoi luong thap hon du tinh. Khong co manh vo. Tin hieu dan duong - khong phan hoi,\" si quan cam bien bao cao. \"Lop vo tau tham do co ve con nguyen ven, thua thuyen truong.\"\n\nDoi truc vot co dong ve phia tau tham do va ban nhin man hinh loe sang khi vai duong cat gon gang mo toang lop vo. Nhung tieng xon xao day ngo ngang lap tuc tran ngap kenh lien lac.\n\n\"Cham dut noi chuyen linh tinh ngay,\" si quan tac chien quat lon. \"Doi truong EVA, bao cao!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeObjectInteractionMissing1": {
+      "en": "Over comms, the report comes in, \"It's empty, Chief. Conduits sheared off cleanly. No instrument package. Nothing.\"\n\nLater, after the salvage team returns, you review their findings with your bridge crew. It appears as though a perfect sphere has been scooped from the center of the probe, taking most of the Galatia Academy's precious instrument package with it.\n\nTheories are proposed. Black hole. Aliens; this prompts a round of polite laughter. Your tech officer steps up and explains that it is theoretically possible to bulk phase-shift matter at a distance, though the process was never considered economical even in the later cycles of the Domain. Your operations chief looks skeptical of the entire notion.",
+      "vi_old": "Qua kenh lien lac, bao cao truyen ve: \"Trong rong roi, thua si quan. Cac duong dan bi cat dut ngot xot. Khong co cum thiet bi do. Khong co gi ca.\"\n\nSau do, khi doi truc vot quay ve, ban xem xet phat hien cua ho cung to dai chi huy. Trong nhu the mot khoi cau hoan hao da bi khoet thang ra khoi trung tam tau tham do, mang di gan nhu toan bo cum thiet bi quy gia cua Galatia Academy.\n\nNhieu gia thuyet duoc dua ra. Ho den. Nguoi ngoai hanh tinh - cau nay khien ca dai chi huy cuoi xa giao mot luot. Si quan ky thuat buoc len giai thich rang ve mat ly thuyet, hoan toan co the dich chuyen Phase hang loat vat chat tu xa, du phuong phap do chua bao gio duoc coi la kinh te ngay ca vao nhung chu ky cuoi cua Domain. Si quan tac chien nhin co ve hoai nghi toan bo y tuong nay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeObjectInteractionMissing2": {
+      "en": "Whatever did this, it means you don't have an instrument package to return to the Galatia Academy. You order all telemetry and holo-feed from the encounter attached to the encrypted mission file. The academicians love data, the more the better. This should be enough to demonstrate that you did your job to the letter. Maybe the mystery at the heart of it will distract them long enough for you to get paid.",
+      "vi_old": "Du thu gi da gay ra chuyen nay, ket qua la ban chang con cum thiet bi do nao de mang ve Galatia Academy. Ban ra lenh dinh kem toan bo du lieu do xa va hinh anh holo cua cuoc cham tran vao ho so nhiem vu da ma hoa. Gioi hoc gia rat me du lieu, cang nhieu cang tot. Nhu vay la du de chung minh ban da lam tron trach nhiem. Biet dau bi an nay se khien ho mai me phan tich du lau de ban nhan duoc tien thuong.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaProbeMissionReturn": {
+      "en": "\"Wonderful! I've just confirmed that the $gaProbe_department team has received the instrument package and they're, oh. Um. I mean, they are very... happy? And um, they wanted me to... thank you for ensuring that it is almost completely intact.\" \n\nSebestyen has that look of trying to avoid telling the full story here. Probably best to let him off the hook with this one. He clears his throat to fill the growing silence as you maintain a strictly professional expression. \"I've confirmed with the finance office and your payment should be released now.\"\nOR\n\"Hello captain, I just got the news!\" Sebestyen pauses a moment, as if expecting you to know exactly what he's talking about. \"Um, from Logistics? They just received the instrument package from your $shipOrFleet. For $gaProbe_department?\"\n\nYou nod to acknowledge the transfer of material as per your mission requirements. \n\n\"Um, good job. No, great job! The finance department should release payment immediately.\" He seems a little disappointed that you aren't as excited as he is, but he shrugs and soldiers on.",
+      "vi_old": "\"Tuyet voi! Toi vua xac nhan rang nhom $gaProbe_department da nhan duoc cum thiet bi do va ho, o. Um. Y toi la, ho rat... vui? Va um, ho muon toi... cam on thuyen truong vi da dam bao no gan nhu con nguyen ven.\"\n\nSebestyen mang ve mat cua mot nguoi dang co ne tranh khong noi het su that. Co le tot nhat cu cho ong thoat khoi tinh huong nay. Ong hang giong de lap day khoang lang dang keo dai khi ban van giu ve mat hoan toan chuyen nghiep. \"Toi da xac nhan voi phong tai chinh va khoan thanh toan cua thuyen truong se duoc giai ngan ngay bay gio.\"\nOR\n\"Chao thuyen truong, toi vua nhan duoc tin!\" Sebestyen ngung lai mot lat, nhu the mong ban biet chinh xac ong dang noi ve chuyen gi. \"Um, tu ben Hau can do? Ho vua tiep nhan cum thiet bi do tu $shipOrFleet cua thuyen truong. Cho nhom $gaProbe_department do?\"\n\nBan gat dau xac nhan da ban giao vat tu dung theo yeu cau nhiem vu.\n\n\"Um, lam tot lam. Khong, tuyet voi moi dung! Phong tai chinh se giai ngan thanh toan ngay lap tuc.\" Ong co ve hoi that vong vi ban khong hao hung nhu ong, nhung van nhun vai roi noi tiep.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeMissionReturnFinish": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaProbeMissionReturnHazard": {
+      "en": "Sebestyen lights up as the comms channel opens, \"Captain, hello! Logistics just received the instrument package, and even despite minor damage they've decided... um, is something the matter?\"",
+      "vi_old": "Sebestyen rang ro ngay khi kenh lien lac mo ra: \"Thuyen truong, xin chao! Ben Hau can vua nhan duoc cum thiet bi do, va du co hu hai nhe nhung ho da quyet dinh... um, co chuyen gi sao?\"",
+      "opts_en": [
+        "Calmly explain the concept of a hazard bonus",
+        "\"It's nothing. You were saying?\""
+      ],
+      "opts_vi_old": [
+        "Binh tinh giai thich ve khai niem phu cap nguy hiem",
+        "\"Khong co gi. Ong dang noi do chuyen gi?\""
+      ]
+    },
+    "gaProbeMissionReturnHazardNothing": {
+      "en": "He clears his throat as you maintain a strictly professional expression, and continues \"I've confirmed with the finance office and your payment should be released now. Great work!\"",
+      "vi_old": "Ong hang giong truoc ve mat hoan toan chuyen nghiep cua ban, roi noi tiep: \"Toi da xac nhan voi phong tai chinh va khoan thanh toan cua thuyen truong se duoc giai ngan ngay bay gio. Lam tot lam!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

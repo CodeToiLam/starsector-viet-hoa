@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_082",
+    "count": 32
+  },
+  "items": {
+    "asebScholarshipPitchAgainSel": {
+      "en": "\"Of course, I'm more than happy to discuss a scholarship.\" Sebestyen starts tapping away at his terminal, pulling up the required forms.\n\n\"You have the chance to provide real opportunities to the up-and-coming minds of the next generation, a truly noble cause!\"\n\nHe clears his throat. \"So, um. It's only really worth doing if we can put at least 100,000 credits into a trust...\"\n\nYou have $player.creditsStrC available.",
+      "vi_old": "\"Tat nhien roi, toi rat san long ban ve mot quy hoc bong.\" Sebestyen bat dau go thoan thoat tren thiet bi dau cuoi, keo ra cac bieu mau can thiet.\n\n\"Ban dang co co hoi trao di nhung co hoi thuc su cho cac tri oc tre cua the he ke tiep, mot nghia cu that su cao quy!\"\n\nOng dang hang giong. \"Vay, u. Viec nay chi that su dang lam neu chung ta co the dua it nhat 100,000 Credits vao quy tin thac...\"\n\nBan hien co $player.creditsStrC kha dung.",
+      "opts_en": [
+        "\"I'll give 100,000 credits. For our future.\"",
+        "\"Double it, 200,000 credits.\"",
+        "\"Can you do 500,000 credits?\"",
+        "\"Ah, interesting. Perhaps another time?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi se gop 100,000 Credits. Vi tuong lai chung ta.\"",
+        "\"Gap doi len, 200,000 Credits.\"",
+        "\"Ong lam duoc muc 500,000 Credits khong?\"",
+        "\"A, thu vi day. Co le de luc khac nhe?\""
+      ]
+    },
+    "asebScholarship100k": {
+      "en": "\"Wonderful!\" Sebestyen says, unable to suppress  his smile. \"I'll just fill this out for you...\"",
+      "vi_old": "\"Tuyet voi!\" Sebestyen noi, khong kim duoc nu cuoi. \"Toi se dien ngay phan nay cho ban...\""
+    },
+    "asebScholarship200k": {
+      "en": "\"Fantastic!\" Sebestyen beams a smile at you. \"That's so, so... you're a very generous captain, um, captain. This will do so much to provide for our students who don't come from families of means...\"",
+      "vi_old": "\"Tuyet dinh!\" Sebestyen cuoi rang ro voi ban. \"That su, that su... ban la mot thuyen truong vo cung hao phong, u, thuyen truong a. Khoan nay se giup duoc biet bao sinh vien khong xuat than tu gia dinh kha gia...\""
+    },
+    "asebScholarship500k": {
+      "en": "\"I, I, I-\" Sebestyen gapes, at a loss for words at your generosity.\n\nYou patiently allow him a few moments to recover, because he needs them.\n\n\"I, of course, yes, absolutely captain. Wow! This is incredible! I don't know what to say.\" He looks around, smiling, and a bit dazed.",
+      "vi_old": "\"Toi, toi, toi-\" Sebestyen ha hoc mom, cung luoi truoc su hao phong cua ban.\n\nBan kien nhan de ong co vai giay binh tinh lai, vi ro rang ong rat can khoang lang do.\n\n\"Toi, tat nhien roi, chac chan roi thuyen truong. Cha! Dieu nay that khong the tin noi! Toi chang biet noi gi nua.\" Ong nhin quanh, mieng cuoi tuoi roi va mat hoi ngo ngang."
+    },
+    "asebScholarshipBack": {
+      "en": "\"Ah, I- of course, yes.\" Sebestyen taps a key, closing the work he already started. \"If you change your mind, just let me know at any time.\"",
+      "vi_old": "\"A, toi- tat nhien roi, vang.\" Sebestyen bam mot phim, dong lai phan ho so dang lam do. \"Neu luc nao ban doi y thi cu bao toi nhe.\""
+    },
+    "asebScholarshipCause": {
+      "en": "\"Oh!\" He looks at his terminal for a moment. \"You have an opportunity to, um, is there some particular cause you would like to promote through your scholarship trust? As the patron, it's up to you.\"",
+      "vi_old": "\"O!\" Ong nhin vao man hinh mot thoang. \"Ban co co hoi de, u, co linh vuc hay muc tieu cu the nao ma ban muon thuc day thong qua quy hoc bong nay khong? La nha tai tro, quyen quyet dinh la o ban.\""
+    },
+    "asebScholarshipCauseA": {
+      "opts_en": [
+        "\"I wish to help those who cannot afford to attend the Academy on their own.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi muon giup nhung ai khong du dieu kien tai chinh de tu minh theo hoc tai Hoc vien.\""
+      ]
+    },
+    "asebScholarshipCauseB": {
+      "opts_en": [
+        "\"Space exploration, to recover old knowledge and discover new.\""
+      ],
+      "opts_vi_old": [
+        "\"Tham hiem vu tru, nham khoi phuc tri thuc xua va kham pha nhung dieu moi.\""
+      ]
+    },
+    "asebScholarshipCauseC": {
+      "opts_en": [
+        "\"I want to promote AI research, as a powerful tool for humanity to use.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi muon thuc day nghien cuu AI, nhu mot cong cu manh me cho nhan loai su dung.\""
+      ]
+    },
+    "asebScholarshipCauseD": {
+      "opts_en": [
+        "\"I want to promote AI research, as a partnership between conscious minds.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi muon thuc day nghien cuu AI, nhu su hop tac giua cac tri thuc co y thuc.\""
+      ]
+    },
+    "asebScholarshipCauseE": {
+      "opts_en": [
+        "\"Study of the Luddic Word so students will remember their connection to Creation.\""
+      ],
+      "opts_vi_old": [
+        "\"Nghien cuu Giao Ly Luddic de sinh vien luon nho ve moi lien ket cua minh voi Su Sang Tao.\""
+      ]
+    },
+    "asebScholarshipCauseF": {
+      "opts_en": [
+        "\"The Gate system. We need to recover what was lost.\""
+      ],
+      "opts_vi_old": [
+        "\"He thong Gate. Chung ta can khoi phuc nhung gi da mat.\""
+      ]
+    },
+    "asebScholarshipCauseG": {
+      "opts_en": [
+        "\"Weapons research. And I want results I can exploit as soon as possible.\""
+      ],
+      "opts_vi_old": [
+        "\"Nghien cuu vu khi. Va toi muon ket qua co the khai thac ngay khi co the.\""
+      ]
+    },
+    "asebScholarshipCauseAsel": {
+      "en": "\"Oh, that's very good of you! ...Which I said, uh, already.\"\n\nHe's nearly flailing his hands. \"But, that is, I myself benefitted from just such a scholarship, so I know how it is to be... to be given this chance, and, um. Sorry captain, I uh,\" his voice cracks and he wipes his eyes. \n\n\"Must be... something in the atmo system. Sorry, um,\" he taps at his terminal, with a sniffle. \"There. All set.\"",
+      "vi_old": "\"O, ban that tot bung! ...Ma, u, toi da noi the roi thi phai.\"\n\nHai tay ong gan nhu hua loan ca len. \"Nhung, y toi la, chinh ban than toi cung tung duoc huong loi tu mot hoc bong y het nhu vay, nen toi hieu cam giac khi... khi duoc trao co hoi nay, va, u. Xin loi thuyen truong, toi a,\" giong ong lac di va ong dua tay lau mat.\n\n\"Chac la... do he thong dieu hoa khong khi co gi do. Xin loi, u,\" ong go phim tren thiet bi dau cuoi, khit mui mot cai. \"Xong roi. Tat ca da san sang.\""
+    },
+    "asebScholarshipCauseBsel": {
+      "en": "\"Oh, adventurous! I would expect nothing less from a dashing spacer captain,\" he says happily, tapping away at his terminal. \"Nothing easier. Um, except all the exploration work of course. Very difficult. And, oh, possibly dangerous. But you know what I... uh, what I mean is, you're all set!\"\n\nHe smiles.",
+      "vi_old": "\"O, day tinh phieu luu! Toi khong ngo gi it hon tu mot thuyen truong vu tru phong khoang nhu ban,\" ong vui ve noi, go thoan thoat tren man hinh. \"Chang co gi de hon. U, tru toan bo cong tac tham hiem ra tat nhien roi. Rat kho khan. Va, o, co the nguy hiem nua. Nhung ban hieu y toi... a, y toi la, moi thu da xong xuoi!\"\n\nOng mim cuoi."
+    },
+    "asebScholarshipCauseCsel": {
+      "en": "\"Oh, um, interesting,\" he says. \"We're going to have to, um. You understand that the Hegemony has certain...\"\n\nHe coughs; a transparent excuse to not finish his sentence.\n\n\"It all comes down to the wording, don't worry.\" He taps away at the terminal for a minute. \"There. That should make everyone happy.\" He smiles.",
+      "vi_old": "\"O, u, thu vi day,\" ong noi. \"Chung ta se phai, u. Ban hieu rang Hegemony co mot so...\"\n\nOng ho nhe; mot cai co lo lieu de khong phai noi het cau.\n\n\"Van de chu yeu nam o cach dien dat thoi, dung lo.\" Ong go len thiet bi dau cuoi mot luc. \"Xong. Nhu the chac la lam ai cung hai long.\" Ong mim cuoi."
+    },
+    "asebScholarshipCauseDsel": {
+      "en": "\"Oh, um, interesting,\" he says. \"We're going to have to, um. You understand that the Hegemony has certain...\"\n\nHe coughs; a transparent excuse to not finish his sentence.\n\n\"It all comes down to the wording, don't worry.\" He taps away at the terminal for a minute. \"There. That should make everyone happy.\" He smiles.",
+      "vi_old": "\"O, u, thu vi day,\" ong noi. \"Chung ta se phai, u. Ban hieu rang Hegemony co mot so...\"\n\nOng ho nhe; mot cai co lo lieu de khong phai noi het cau.\n\n\"Van de chu yeu nam o cach dien dat thoi, dung lo.\" Ong go len thiet bi dau cuoi mot luc. \"Xong. Nhu the chac la lam ai cung hai long.\" Ong mim cuoi."
+    },
+    "asebScholarshipCauseEsel": {
+      "en": "\"Luddic? Oh yes, of course. I just-\" He flashes an awkward smile, then drops it after he realizes it's not clear why he should be smiling so much.\n\n\"It's, that's just... unexpected. We can just, uh, there you go,\" he says, tapping at his terminal.",
+      "vi_old": "\"Luddic a? O vang, tat nhien roi. Toi chi-\" Ong loe len mot nu cuoi guong gao, roi tat ngum ngay khi nhan ra chang ro sao minh lai cuoi tuoi den the.\n\n\"Viec nay, chi la hoi... bat ngo thoi. Chung ta co the, a, xong cua ban roi day,\" ong noi, go len thiet bi dau cuoi."
+    },
+    "asebScholarshipCauseFsel": {
+      "en": "\"Oh! Um.\" Sebestyen's expression flutters away from... something. You can see him making a conscious effort to present a blandly pleasant countenance.\n\n\"What an interesting idea,\" he coughs, and clears his throat. \"I'll just... there, it's done.\"",
+      "vi_old": "\"O! U.\" Ve mat Sebestyen thoang bien sac khoi... mot cam xuc nao do. Ban thay ro ong dang co gang tao ra mot ve mat lich su de chiu vo hai.\n\n\"Mot y tuong that thu vi,\" ong ho mot tieng va dang hang giong. \"Toi se... xong roi, da lap xong.\""
+    },
+    "asebScholarshipCauseGsel": {
+      "en": "\"Oh,\" he hides his disappointment well. \"Um, of course. An interesting choice. I'll just... there. We're all set.\"\n\nHe forces a smile.",
+      "vi_old": "\"O,\" ong giau noi that vong kha kheo. \"U, tat nhien roi. Mot lua chon thu vi. Toi se... xong. Moi thu da san sang.\"\n\nOng guong no mot nu cuoi."
+    },
+    "asebScholarshipOutroA": {
+      "en": "\"On behalf of the Galatia Academy,\" Sebestyen says, \"-its faculty, students, and um, administrators, I wish to offer you my heartfelt thanks for your contribution to the future of humanity.\"",
+      "vi_old": "\"Thay mat cho Galatia Academy,\" Sebestyen noi, \"- doi ngu giang vien, sinh vien, va, u, ban quan tri, toi xin gui den ban loi cam on chan thanh nhat vi su dong gop cua ban cho tuong lai nhan loai.\""
+    },
+    "asebScholarshipOutroB": {
+      "en": "\"On behalf of the Galatia Academy,\" Sebestyen says, \"-its faculty, students, and um, administrators, I wish to offer you my heartfelt thanks for your contribution to the future of humanity.\"",
+      "vi_old": "\"Thay mat cho Galatia Academy,\" Sebestyen noi, \"- doi ngu giang vien, sinh vien, va, u, ban quan tri, toi xin gui den ban loi cam on chan thanh nhat vi su dong gop cua ban cho tuong lai nhan loai.\""
+    },
+    "asebScholarshipOutroC": {
+      "en": "\"On behalf of the Galatia Academy,\" Sebestyen says, \"-its faculty, students, and um, administrators, I wish to offer you my heartfelt thanks for your contribution to the future of humanity.\"",
+      "vi_old": "\"Thay mat cho Galatia Academy,\" Sebestyen noi, \"- doi ngu giang vien, sinh vien, va, u, ban quan tri, toi xin gui den ban loi cam on chan thanh nhat vi su dong gop cua ban cho tuong lai nhan loai.\""
+    },
+    "genericContactMissionReturn1": {
+      "en": "After a short wait, your connection request is accepted.",
+      "vi_old": "Sau mot khoang cho ngan, yeu cau ket noi cua ban duoc chap nhan."
+    },
+    "asebAskedForWorkBairdTalk": {
+      "en": "Academician Sebestyen taps at a datapad. \"Let me look at what we’ve got lined up for you today... Oh.\" He puts down the datapad and looks to you, confused. \n\n\"It's, the, um, Provost Baird wants to speak with you,\" he says. He picks up the datapad again, examines it, and puts it down.\n\n\"In person. Um. As soon as possible.\"",
+      "vi_old": "Hoc gia Sebestyen go nhe len chiec may tinh bang. \"De toi xem hom nay chung ta co gi danh cho ban nao... O.\" Ong dat may tinh bang xuong va nhin ban, boi roi.\n\n\"La, viec la, u, Vien truong Baird muon noi chuyen voi ban,\" ong noi. Ong lai cam may tinh bang len, xem xet mot hoi, roi dat xuong.\n\n\"Gap mat truc tiep. U. Cang som cang tot.\"",
+      "opts_en": [
+        "\"How about a mission?\"",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "\"Con nhiem vu nao khong?\"",
+        "Roi di"
+      ]
+    },
+    "asebAskedForWorkBairdTalk2": {
+      "en": "Academician Sebestyen taps at a datapad. \"Let me look at- Oh.\" He puts down the datapad.\n\n\"I'm sorry captain, you're blocked out of everything until you meet with Provost Baird. I'm, um. She can be... well, you should hear her out at least, right?\"\n\n\"Um.\" He clears his throat. \"I guess that's everything for now?\"",
+      "vi_old": "Hoc gia Sebestyen go nhe len chiec may tinh bang. \"De toi xem- O.\" Ong dat may tinh bang xuong.\n\n\"Toi xin loi thuyen truong, ban bi khoa khoi moi dau viec cho den khi gap Vien truong Baird. Toi, u. Ba ay co the hoi... thoi thi, it nhat ban cung nen nghe ba ay noi, dung khong?\"\n\n\"U.\" Ong dang hang giong. \"Toi doan luc nay chi co vay thoi?\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "asebHowAboutAMission": {
+      "en": "\"Oh no, that's quite impossible. I mean, she's ah- that is, I literally can't give you anything until the provost enables your contract code again.\" Sebestyen holds up his datapad which practically glows with a string of bright DENIED codes. \"See?\"\n\n\"So. Um. A landing slot has been cleared for whenever you're ready.\"",
+      "vi_old": "\"O khong, dieu do hoan toan khong the. Y toi la, ba ay da a- tuc la, toi thuc su khong the giao cho ban bat cu viec gi cho den khi vien truong mo khoa lai ma hop dong cua ban.\" Sebestyen gio chiec may tinh bang gan nhu phat sang voi mot loat dong ma DENIED ruc do. \"Thay chua?\"\n\n\"Vay nen. U. Mot vi tri ha canh da duoc don san cho bat cu khi nao ban san sang.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "asebNoMoreMissions": {
+      "en": "\"Ah,\" says Sebestyen. You can tell instantly that he has some kind of bad news. \"... Captain $playerName,\" he says, then fakes a small cough to delay the inevitable. \n\n\"It is good to see you. Um. It's always good to see you. The provost, however,\" he coughs again, then leans close. \"She's, um, put a... hold on your contract code.\" He turns his datapad for you to see; it's lit up with bright DENIED alerts.\n\n\"So.\" He taps his fingers on the console. \"Everything is going well for you?\"",
+      "vi_old": "\"A,\" Sebestyen cat tieng. Ban nhan ra ngay lap tuc rang ong dang mang theo tin xau nao do. \"... Thuyen truong $playerName,\" ong noi, roi gia vo ho nhe mot tieng de tri hoan dieu khong the tranh khoi.\n\n\"Rat vui duoc gap ban. U. Luc nao toi cung vui khi gap ban. Nhung ma vien truong thi,\" ong lai ho them lan nua, roi nghieng nguoi lai gan. \"Ba ay da, u, dat lenh... tam khoa ma hop dong cua ban.\" Ong xoay chiec may tinh bang lai cho ban xem; man hinh sang ruc nhung canh bao DENIED choi mat.\n\n\"Vay.\" Ong go nhe cac ngon tay len bang dieu khien. \"Moi thu ben ban van on ca chu?\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDataBlurb": {
+      "en": "\"The $gaData_department team has turned up records of a data cache on $gaData_planetName in the $gaData_systemName system; they just need someone to go find it and transmit the contents back to the Academy.\"",
+      "vi_old": "\"Nhom $gaData_department vua lan ra ho so ve mot kho du lieu tren $gaData_planetName trong he sao $gaData_systemName; ho chi can ai do toi tim va truyen noi dung ve cho Hoc vien.\""
+    },
+    "gaDataOfferOption": {
+      "opts_en": [
+        "Ask about data retrieval from the ruins on $gaData_planetName"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec thu thap du lieu tu tan tich tren $gaData_planetName"
+      ]
+    },
+    "gaDataMissionTextBasicOrPirates": {
+      "en": "\"So this is an easy one, right? All you have to do is get to $gaData_planetName, in the $gaData_systemName system, which is,\" $heOrShe checks a different datapad, \"about $gaData_dist light-years away. We'll provide the exact coordinates of the $gaData_target you need to, um, access.\"\n\nHe looks up at you optimistically.\n\n\"Once you're back in hypercomm range, send the encrypted contents back to the Academy and the finance office will pay you $gaData_reward credits.“",
+      "vi_old": "\"Vay thi vu nay de ma, dung khong? Tat ca nhung gi ban can lam la toi $gaData_planetName, trong he sao $gaData_systemName, cach day,\" vi hoc gia kiem tra mot chiec datapad khac, \"khoang $gaData_dist nam anh sang. Chung toi se cung cap toa do chinh xac cua $gaData_target ma ban can, u, truy cap.\"\n\nAnh ay nguoc len nhin ban day lac quan.\n\n\"Khi da quay lai trong tam lien lac sieu khong gian, hay gui noi dung da ma hoa ve Hoc vien va phong tai chinh se tra cho ban $gaData_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaDataMissionTextRemnants": {
+      "en": "Academician Sebestyen makes a series of small, odd noises as $heOrShe reads from his datapad. \"Ooh no. Oh. Hmm. Okay.\"\n\nHe turns to you, closes his eyes to brace for a moment, then puts on an impressive smile before proceeding. \"So this won't be a problem right? I mean, we have the exact coordinates of the $gaData_target for you. On $gaData_planetName, in the $gaData_systemName system, which is $gaData_dist light-years away. You get in, you get out, and once you're in hypercomm range, just send the encrypted contents back to the Academy and the finance office will pay you $gaData_reward credits. No problem!\"",
+      "vi_old": "Hoc gia Sebestyen phat ra mot loat tieng lam bam nho, ky quac khi doc datapad. \"Ui khong. O. Hmm. Duoc roi.\"\n\nAnh ay quay sang ban, nham mat lay tinh than trong choc lat, roi no mot nu cuoi rat chuyen nghiep truoc khi noi tiep. \"Vay thi se khong co van de gi dau nhi? Y toi la, chung toi da co toa do chinh xac cua $gaData_target cho ban. Tren $gaData_planetName, trong he sao $gaData_systemName, cach day $gaData_dist nam anh sang. Ban vao trong, lay du lieu roi rut ra, va khi tro lai trong tam lien lac sieu khong gian, chi can gui noi dung da ma hoa ve Hoc vien la phong tai chinh se tra cho ban $gaData_reward Credits. Khong thanh van de!\"",
+      "opts_en": [
+        "\"But?\""
+      ],
+      "opts_vi_old": [
+        "\"Nhung ma?\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_007",
+    "count": 79
+  },
+  "items": {
+    "inesisLeoScandal": {
+      "en": "\"Our mess?\" Inesis looks aside. \"What scandal?\"\n\n\"I've seen nothing on TriNews besmirching the good name of the Tri-Tachyon Corporation. Nor, I think, will you find any direct connection of your cryo-sleeper to the Tri-Tachyon brand.\"\n\nA hint of his smile returns.\n\n\"-Aside from standard hardware and software products available to anyone with credits, of course.\""
+    },
+    "inesisLeoHelpAIs": {
+      "en": "\"Do I 'need' anything? No one is sabotaging AIs, of course.\"\n\nHe looks at you meaningfully."
+    },
+    "inesisLeoUseAgainst": {
+      "en": "\"Captain.\" He gives you a look. \"What makes you think I want to use anything against anyone?\"",
+      "opts": [
+        "\"You work for Zunya Glamor-Rotanev, of course you'll use anything against anyone.\"",
+        "\"Then help someone out. There are cynical people out there who would exploit any weakness or mistake.\""
+      ]
+    },
+    "inesis_leoSelUseAgainst2a": {
+      "en": "His expression is indignant for a moment. Then he laughs.\n\n\"Fair enough, captain, fair enough.\"\n\nHe taps his chin twice, as if thinking.\n\n\"I'll give you 50,000 credits for Leonidas. Take it or leave it.\"",
+      "opts": [
+        "\"Deal.\"",
+        "\"I think a covert AI-powered brainwashing program is worth more. 100k.\"",
+        "\"You know what, never mind.\""
+      ]
+    },
+    "inesis_leoSelUseAgainst2b": {
+      "en": "\"A terrible thought,\" he says, looking grave - for only a moment.\n\nThen he laughs.\n\n\"I'll give you 50,000 credits for Leonidas. Take it or leave it.\"",
+      "opts": [
+        "\"Deal.\"",
+        "\"I think a covert AI-powered brainwashing program is worth more. 100k.\"",
+        "\"You know what, never mind.\""
+      ]
+    },
+    "inesisLeoToUseMore": {
+      "en": "\"Maybe,\" he says. Then looks directly at you.\n\n\"But it is, as you say, covert. Reputation is a funny thing in the shadows, and what do we have but your speculation and mine?\"\n\n\"There are many, many unknowns. So it's a risk, which is why I lower my bid accordingly. 50,000 credits, then?\"\n\nHe puts on his smile for you."
+    },
+    "inesisLeoSelHelp": {
+      "en": "\"Help...\" Inesis looks at you, confused. \"Why would we do that?\""
+    },
+    "inesisLeoSelHelpOptA": {
+      "opts": [
+        "\"Because it's your fault.\""
+      ]
+    },
+    "inesisLeoSelHelpOptB": {
+      "opts": [
+        "\"It's the right thing to do?\""
+      ]
+    },
+    "inesisLeoSelHelpOptC": {
+      "opts": [
+        "\"It's your mess and I'm helping clean it up.\""
+      ]
+    },
+    "inesisLeoSelHelpOptRao": {
+      "opts": [
+        "\"What if I brought Leonidas to Orcus Rao? Would that be preferable?\""
+      ]
+    },
+    "inesisLeoSelHelpOptD": {
+      "opts": [
+        "\"I'll pay you 50,000 credits if that's what it takes to do the right thing.\""
+      ]
+    },
+    "inesisLeoSelHelpOptE": {
+      "opts": [
+        "\"You know what? Never mind. You don't understand.\""
+      ]
+    },
+    "inesisLeoYourFaultSel": {
+      "en": "He closes his eyes. \"No, I don't think it is.\"\n\nNow he looks at you patiently. \"Where there's demand, there's a market. Tri-Tachyon cannot take responsibility for what buyers freely choose to do with our products.\""
+    },
+    "inesisLeoRightThingSel": {
+      "en": "\"I'm not sure I understand.\""
+    },
+    "inesisLeoYourMessSel": {
+      "en": "\"The Tri-Tachyon corporation doesn't see it that way, captain,\" he says blandly."
+    },
+    "inesisLeoPay50k": {
+      "en": "He raises an eyebrow.\n\n\"I'm interested in your credits, but I'm not sure what you're asking for. You'll have to explain- what is it you mean by doing 'the right thing'?\"",
+      "opts": [
+        "\"Provide Leonidas the treatment he needs to sucessfully live in the real world.\"",
+        "\"Never mind, I'm not sure this is a good idea.\""
+      ]
+    },
+    "inesisLeoPay50k2": {
+      "en": "Inesis sighs, closes his eyes, and you can almost see the calculations flash across his eyelids.\n\nHis eyes snap open.\n\n\"I could, personally, make certain arrangements with a top-line cybernetics-medical consultant for 100,000 credits, no less. Including discretion. And although I see no purpose for such a sentimental waste, if this is how you desire to spend your hard-earned wealth, I would be a poorer man not to take the opportunity.\"\n\nHe smiles, helpfully.",
+      "opts": [
+        "\"I accept.\" (make the arrangements)",
+        "\"The price is a bit much. Perhaps another time.\" ",
+        "\"Never mind, I'm not sure this is a good idea.\""
+      ],
+      "highlights": [
+        "100,000",
+        "waste"
+      ]
+    },
+    "inesisLeoPay100k": {
+      "en": "* * *\n\nThe arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit to Achaman Station. The telemetry from the subtle tracking device you had installed on the unit cuts off not long after the agents of Faro Inesis take possession. They're used to covertly moving unmarked goods without asking questions.\n\nLeonidas has a chance, at least. If Inesis' word is as good as his greed."
+    },
+    "inesisLeoPayTooMuch": {
+      "en": "\"Perhaps,\" he says, smile unwavering."
+    },
+    "inesisLeoOptsA": {
+      "opts": [
+        "\"So you reject my gift.\""
+      ]
+    },
+    "inesisLeoOptsB": {
+      "opts": [
+        "\"What if I sell Leonidas to Orcus Rao? Would that be preferable?\""
+      ]
+    },
+    "inesisLeoOptsDone": {
+      "opts": [
+        "\"We're done here.\""
+      ]
+    },
+    "inesisLeoReject": {
+      "en": "\"I am not in the business of 'gifts', captain,\" he says. \"I am in the business of deals. When you want to make a deal, come to me.\"\n\nAn automatic smile.\n\n\"Until then? Both Tri-Tachyon and I hope you have a very profitable day.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "inesisLeoToChurch": {
+      "en": "\"I'm sure they'd enjoy that. Very self-sacrificing and pious, the sort of thing Luddics claim to relish.\"\n\nHe waves dismissively.\n\n\"You'd be doing them a favor. Please! Go on.\""
+    },
+    "inesisLeoToRao": {
+      "en": "\"That's good, captain! Very good,\" he says, smile growing. \"Now we're negotiating.\"\n\nHe taps his chin twice, as if thinking.\n\n\"I'll give you 50,000 credits for Leonidas. Take it or leave it.\""
+    },
+    "inesisLeoToRaoOpts": {
+      "opts": [
+        "\"Deal.\"",
+        "\"I think one of the few remaining heirs to the Supreme Executor is worth more than 50k.\"",
+        "\"You know what, never mind.\""
+      ]
+    },
+    "inesisLeoToRaoOptsHelp": {
+      "opts": [
+        "\"And will you help Leonidas? Or will you keep him on ice or dump him in space?\"",
+        "\"Deal.\"",
+        "\"You know what, never mind.\""
+      ]
+    },
+    "inesisLeoToRaoWantHelp2": {
+      "en": "\"Dump him in... captain!\" Inesis is taken aback. \"I'm no monster.\"\n\n\"I'd keep him on ice, of course. The expense is not so great, and if nothing else comes of it, I'm sure a collector would be interested... I seem to recall one of the Yaribays was putting out feelers.\"\n\n\"Ah,\" he holds up a finger and smiles, as if at your cleverness. \"But I should say no more about my potential buyers.\"",
+      "opts": [
+        "\"You'd sell him to a collector? You ARE a monster!\"",
+        "\"Deal.\"",
+        "\"You know what, never mind.\""
+      ]
+    },
+    "inesisLeoToRaoWantHelp3": {
+      "en": "\"That's a very unkind thing to say, captain. I'm sorry this conversation has become such an emotional tax for you- I suggest we leave it here, and perhaps you'll be more considerate when next we meet.\" \n\nHe puts on a saintly look. \"I'll hold no hard feelings over some ill-considered words. Good day, captain.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "inesisLeoToRaoAccept": {
+      "en": "* * *\n\nThe arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit to Achaman Station. The telemetry from the subtle tracking device you had installed on the unit cuts off not long after the agents of Faro Inesis take possession. They're used to covertly moving unmarked goods without asking questions.\n\nIt's no longer your problem and you're 50,000 credits richer. As for Leonidas? You don't have to think about him at all ever again."
+    },
+    "inesisLeoToRaoMore": {
+      "en": "\"Maybe,\" he says. Then looks directly at you.\n\n\"But maybe the question he's an answer to has far more viable contenders, with far more influential backers.\"\n\n\"But I merely speculate. Who could say? It's a risk, which is why I lower my bid accordingly. 50,000 credits, then?\"\n\nHe puts on his smile for you."
+    },
+    "SD7SinesisDecryptOpt": {
+      "opts": [
+        "\"I'm told you can help me decrypt some sensitive files.\""
+      ]
+    },
+    "SD7SinesisDecryptDirectOpt": {
+      "opts": [
+        "\"I need your help to decrypt some sensitive files.\""
+      ]
+    },
+    "SD7SinesisDecryptOptSel": {
+      "en": "An automatic smile.\n\n\"It would be my pleasure to provide that service for a reasonable fee. May I perform a cursory analysis of the files in order to determine the charge?\"\n\nAn upload prompt appears. His hands didn't move."
+    },
+    "SD7SinesisDiscussAndrada": {
+      "opts": [
+        "\"Let's talk about the ANDRADA files.\""
+      ]
+    },
+    "SD7SinesisHubStart": {
+      "en": "\"What would you like to discuss, captain?\"\n\nHe speaks with a pleasant blandness that feels out of place with his occupation."
+    },
+    "SD7SinesisHubFee": {
+      "opts": [
+        "\"You'd be gaining a copy of very valuable intel. I should like a fee from you.\""
+      ]
+    },
+    "SD7SinesisHubA": {
+      "opts": [
+        "\"May I be assured of your discretion concerning these files?\""
+      ]
+    },
+    "SD7SinesisHubAskBlackSiteOpt": {
+      "opts": [
+        "\"Will you be using AI cores to decrypt these files?\""
+      ]
+    },
+    "SD7SinesisHubUpload": {
+      "opts": [
+        "Upload the ANDRADA files"
+      ]
+    },
+    "SD7SinesisDecryptOptSelAgain": {
+      "en": "\"I have access to top-level expertise in decryption. I would have to perform a cursory analysis, but it is likely I can have your files for you with little delay.\""
+    },
+    "SD7SinesisDiscussValuable": {
+      "en": "He laughs, delighted.\n\n\"I applaud your enterprise, $playerSirOrMadam! Nonetheless, I must confirm the value of these files before I would be authorized to transfer you a payment.\"\n\n\"And before you ask - look at it like this,\" he says. \"I won't simply take the files. I'm invested in you, and I'm invested in you because you discover and create opportunities for long-term profit. I anticipate being rewarded for being trustworthy and friendly in my dealings with you, so that is how I act.\"\n\nA warm smile appears on his face.",
+      "opts": [
+        "\"I understand. Now about the files...\"",
+        "\"So you're just being nice because I can make you credits?\"",
+        "\"A few credits would be a good start to your... investment.\""
+      ]
+    },
+    "SD7SinesisDiscussValuableA": {
+      "en": "\"Of course. Nothing wrong with that.\" He resumes the smile with practiced perfection. \"You see? I imagined you'd appreciate my honesty in saying so.\"\n\nHe folds his hands together, neatly."
+    },
+    "SD7SinesisDiscussValuableB": {
+      "en": "\"Your focus on financial gain is laudable, but have patience- there is a world to earn!\"\n\nHe folds his hands together, neatly."
+    },
+    "SD7SinesisDecryptDiscretion": {
+      "en": "\"Please, captain.\" He produces an expression which looks almost embarrassed for you while maintaining a customer-reassuring warmth.\n\nHe definitely practices this.\n\n\"As an agent of the company, a key indicator of the value I create for Tri-Tachyon is your satisfaction with my work.\""
+    },
+    "SD7SinesisAskBlackSite": {
+      "en": "He gives you a stern look.\n\n\"I assure you, captain, that the Tri-Tachyon corporation is fully compliant with the terms of the treaty of Crom Cruach.\"\n\n\"We take our dedication to operating within the Persean Sector legal consensus very seriously, which is why Tri-Tachyon donates to several foundations pursuing the study of ethical dynamics involved in the complex challenges faced by post-Domain corporate leadership.\"\n\nYou could swear he just winked, but he didn't."
+    },
+    "SD7SinesisDecryptUpload": {
+      "en": "\"Received.\" His eyes twitch. \"Ah. Of course.\"",
+      "opts": [
+        "\"You recognize the files?\""
+      ]
+    },
+    "SD7SinesisDecryptUpload2": {
+      "en": "\"I recognize the encryption.\"\n\nHe produces his pleasant smile again. \"And the implications of the file headers are... well, this may take a couple days.\"\n\n\"We should have an answer for you within 48 hours.\"",
+      "opts": [
+        "\"And what's this going to cost?\""
+      ]
+    },
+    "SD7SinesisDecryptUpload3": {
+      "en": "\"Let's discuss the fee after 48 hours,\" he says as if it's perfectly routine for the Tri-Tachyon corporation to defer payment."
+    },
+    "SD7SinesisDecryptWait": {
+      "en": "The comms snap crisply open.\n\n\"We haven't forgotten about your files,\" Inesis says without bothering with a greeting. \"I'll have them for you very soon.\"\n\nHis smile is uncannily reassuring."
+    },
+    "SD7SinesisTrigger": {
+      "en": "The comm-link instantly connects you with Faro Inesis.\n\n\"Your files are ready for you, captain.\" He smiles pleasantly. \"You will find the contents fascinating, I think.\""
+    },
+    "SD7SinesisDecryptHubA": {
+      "opts": [
+        "\"So what's this cost?\""
+      ]
+    },
+    "SD7SinesisDecryptHubC": {
+      "opts": [
+        "\"You read the files? What happened to discretion?\""
+      ]
+    },
+    "SD7SinesisDecryptHubD": {
+      "opts": [
+        "\"Wait, are you working with Macario?\""
+      ]
+    },
+    "SD7SinesisDecryptDidYou": {
+      "en": "\"Not as such, $playerSirOrMadam,\" he says. \"I am, however, incidentally aware of the general essence of the contents.\""
+    },
+    "SD7SinesisDecryptWorkingMacario": {
+      "en": "\"No, captain,\" he says, smiling reassuringly. \"I am not working for Dolos Macario. I am honored to be a loyal employee of the Tri-Tachyon corporation, and shareholder as well.\"\n\n\"I suggest you read your files, then we may speak further.\""
+    },
+    "SD7SinesisDecryptWhatCost": {
+      "en": "\"The fee has been waived,\" Inesis says warmly, making a little brush-away motion.",
+      "opts": [
+        "\"Why would you waive the fee?\"",
+        "\"Good, thank you.\""
+      ]
+    },
+    "SD7SinesisDecryptWhatCost2": {
+      "en": "\"It was decided that your investigation of the contents of the files will be sufficient.\"",
+      "opts": [
+        "\"I haven't yet agreed to do anything, much less a job for Tri-Tachyon.\"",
+        "\"And what if I choose not to 'investigate' these files further?\"",
+        "\"If you think I'm going to do something worth credits, then I want an advance.\""
+      ]
+    },
+    "SD7SinesisDecryptWhatCost2b": {
+      "en": "He smiles.\n\n\"It was decided that your investigation of the contents of the files will be sufficient.\"",
+      "opts": [
+        "\"I haven't yet agreed to do anything, much less a job for Tri-Tachyon.\"",
+        "\"And what if I choose not to 'investigate' these files further?\"",
+        "\"If you think I'm going to do something worth credits, then I want an advance.\""
+      ]
+    },
+    "SD7SinesisDecryptWhatCost3a": {
+      "en": "\"Of course not,\" he says. \"But if you'd like to keep in contact, I may be able to arrange some well-compensated opportunities to create value.\""
+    },
+    "SD7SinesisDecryptWhatCost3b": {
+      "en": "\"As an official representative of the Tri-Tachyon corporation, I hold the utmost respect for your personal choice.\""
+    },
+    "SD7SinesisDecryptWhatCost3c": {
+      "en": "He laughs.\n\n\"I like how you think, captain. Let's keep in contact. I'd like to arrange for more specific opportunities for you to earn those credits.\""
+    },
+    "SD7SinesisDecryptWhatCost4": {
+      "en": "\"In the meantime, you may wish to do some reading. If not, I recommend using the algorithmic agent built into your TriPad TriOS Executive Suite to create a summary of the files. Tri-Tachyon software is proven to increase the efficiency of common tasks which is why more than nine out of ten executive officers throughout the Persean Sector choose Tri-Tachyon.\"\n\nHe sets his client-facing smile firmly in place.",
+      "opts": [
+        "Accept the file transfer request in your comms interface"
+      ]
+    },
+    "SD7SinesisDecryptFinish": {
+      "en": "You transfer the files to a secure workspace accessible via your TriPad, and Inesis closes the comms with a couple polite words."
+    },
+    "SD7SinesisFindHub": {
+      "opts": [
+        "\"Let's talk about the ANDRADA files.\""
+      ]
+    },
+    "SD7SinesisFindHubStart": {
+      "en": "\"Of course. What would you like to discuss?\""
+    },
+    "SD7inesisFindHubOptAa": {
+      "opts": [
+        "\"How much do you know about the contents of these files?\""
+      ]
+    },
+    "SD7inesisFindHubOptAb": {
+      "opts": [
+        "\"If you're not working with Macario, how do you know the contents of these files?\""
+      ]
+    },
+    "SD7inesisFindHubHectorOpt": {
+      "opts": [
+        "\"I found Hector Andrada in the Hybrasil system...\" (explain)"
+      ]
+    },
+    "SD7inesisFindHubAchillesOpt": {
+      "opts": [
+        "\"I found Achilles Andrada. He's working with Gens Kato...\" (explain)"
+      ]
+    },
+    "SD7inesisFindHubLeonidasOpt": {
+      "opts": [
+        "\"I found Leonidas Andrada. And two AI cores...\" (explain)"
+      ]
+    },
+    "SD7inesisFindHubHelpingSDOpt": {
+      "opts": [
+        "\"I'm getting the impression that Tri-Tachyon has been assisting the Sindrian Diktat.\""
+      ]
+    },
+    "SD7inesisFindHubOptBack": {
+      "opts": [
+        "\"I'd like to talk about something else.\""
+      ]
+    },
+    "SD7SinesisFindHubHowKnow": {
+      "en": "\"Tri-Tachyon does business with every faction in the Persean Sector, captain. And it is my business to... how to put it.\" He puts a finger on his chin, looking thoughtful.\n\n\"Watch the big picture. I facilitate the evaluation of the sum of business dealings with various factions to take a guess, if you will, at their intentions and future actions. This allows Tri-Tachyon to anticipate upcoming market conditions as well as customer needs as well as what we might call 'unexpected business-impacting events'.\"\n\nHe gives you a quick look to check in. You get the impression that he is genuinely enthusiastic about the subject.",
+      "opts": [
+        "\"So how does economic forecasting mean you know about the Diktat's secret plots?\""
+      ]
+    },
+    "SD7SinesisFindHubHowKnow2": {
+      "en": "He chuckles. There's no other word for it.\n\n\"Our economy is a web of relationships, of supply chains, the bringing together of parts and pieces and skills to enable specific tasks which add value - or are believed to add value - to one's enterprise.\"\n\n\"There are few secrets in the Persean Sector if you pay enough attention. Does the Sindrian Diktat directly contract with Tri-Tachyon and wholly owned subsidiaries? Of course! But inferring aims and intentions goes well beyond any direct relationship held by certain subsections of Tri-Tachyon have with various ministries of the Sindrian Diktat.\"",
+      "opts": [
+        "\"You're saying a lot without giving me a direct answer.\""
+      ]
+    },
+    "SD7SinesisFindHubHowKnow3": {
+      "en": "He nods, conceding your point. It's almost as if he's pleased you've called him out.\n\n\"I'm afraid, captain, that this will have to suffice. I am paid very well for my loyalty, and in more than mere credits.\"\n\nHe wears a glowing smile."
+    },
+    "SD7SinesisFindHectorSel": {
+      "en": "You summarize the situation you discovered and its result.\n\nInesis wears a look of concern as he speaks. \"I am pleased, of course, that you came out of this relatively unharmed, captain. It is upsetting, of course, that you would have such an experience in the Hybrasil system. This Hector Andrada- it sounds like Macario has turned his opinion against you?\"\n\nHe shakes his head at the injustice of it.",
+      "opts": [
+        "\"I must ask, is Tri-Tachyon connected to this?\"",
+        "\"And right in Tri-Tachyon's backyard. I feel like Macario must have had official approval.\""
+      ]
+    },
+    "SD7SinesisFindAchillesSel": {
+      "en": "Inesis nods along as you explain. He doesn't look surprised to hear any of this.\n\n\"Yes,\" he says once you're finished, \"Market analysis of Gens Kato assets which would suggest such a move. I've adjusted my own investment portfolio, of course,\" he says with a quick smile."
+    }
+  }
+}

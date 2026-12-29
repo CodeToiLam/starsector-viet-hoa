@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Starsector Việt Hóa — Kho dữ liệu ngôn ngữ JSON</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: "Segoe UI", system-ui, sans-serif;
+      background: #0b1020; color: #dbe7ff; line-height: 1.55;
+    }
+    main { max-width: 880px; margin: 40px auto; padding: 0 20px; }
+    h1 { color: #67d4ff; margin-bottom: 6px; }
+    .sub { color: #8fa6c9; margin-top: 0; }
+    .card {
+      background: #121a30; border: 1px solid #24355e; border-radius: 10px;
+      padding: 18px 20px; margin: 18px 0;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #1f2e52; }
+    th { color: #9ec5ff; }
+    code { color: #ffd479; font-family: ui-monospace, Consolas, monospace; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .stat { background: #0e1529; border: 1px solid #223257; border-radius: 8px; padding: 12px; }
+    .stat strong { display: block; font-size: 22px; color: #7ef0c1; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Starsector Việt Hóa (0.98.5a-RC10)</h1>
+    <p class="sub">Kho dữ liệu JSON chia nhỏ phục vụ dịch thuật bằng Cloud AI / Google AI Studio Build — chuẩn <strong>UTF-8 không BOM, Unicode NFC</strong>.</p>
+
+    <div class="grid">
+      <div class="stat"><strong>382</strong>File JSON chia nhỏ</div>
+      <div class="stat"><strong>8,065</strong>Mục thêm dấu (<code>01_them_dau</code>)</div>
+      <div class="stat"><strong>10,630</strong>Mục dịch mới (<code>02_dich_moi</code>)</div>
+    </div>
+
+    <div class="card">
+      <h2>Cấu trúc thư mục</h2>
+      <ul>
+        <li><code>export/01_them_dau/</code> — Dữ liệu v2.4.0 không dấu kèm <code>en</code> gốc để thêm dấu / rà soát.</li>
+        <li><code>export/02_dich_moi/</code> — Toàn bộ nội dung chưa dịch còn lại (Đợt 3B, 3C, 3D <code>askoniaCrisis2.csv</code>, Gói 4 <code>CUSTOM</code>/<code>GALLERY</code>).</li>
+        <li><code>import/</code> — Thư mục trống cùng cấu trúc để Cloud AI ghi kết quả tối giản (<code>id -&gt; tiếng Việt mới</code>).</li>
+        <li><code>PROMPT_FOR_CLOUD_AI.md</code> — Cẩm nang xưng hô, từ điển, quy tắc kỹ thuật &amp; 2 mẫu prompt chạy nhanh.</li>
+        <li><code>INDEX.json</code> — Mục lục toàn bộ file JSON và số mục từng phần.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Thống kê từng phần</h2>
+      <table>
+        <thead><tr><th>Thư mục</th><th>Số file</th><th>Số mục</th><th>Tổng ký tự</th></tr></thead>
+        <tbody>
+        <tr><td><code>export/01_them_dau/codex</code></td><td>1</td><td>58</td><td>19,552</td></tr>
+        <tr><td><code>export/01_them_dau/csv_data</code></td><td>16</td><td>918</td><td>229,569</td></tr>
+        <tr><td><code>export/01_them_dau/descriptions</code></td><td>26</td><td>756</td><td>495,864</td></tr>
+        <tr><td><code>export/01_them_dau/java_text_vi</code></td><td>16</td><td>906</td><td>310,979</td></tr>
+        <tr><td><code>export/01_them_dau/json_data</code></td><td>9</td><td>358</td><td>100,494</td></tr>
+        <tr><td><code>export/01_them_dau/rules</code></td><td>151</td><td>4,117</td><td>3,014,950</td></tr>
+        <tr><td><code>export/01_them_dau/ui_vi</code></td><td>11</td><td>952</td><td>84,697</td></tr>
+        <tr><td><code>export/02_dich_moi/3b_colony_crises</code></td><td>24</td><td>1,704</td><td>499,905</td></tr>
+        <tr><td><code>export/02_dich_moi/3c_luddic_endgame_misc</code></td><td>41</td><td>2,651</td><td>851,778</td></tr>
+        <tr><td><code>export/02_dich_moi/3d_diktat_askonia</code></td><td>79</td><td>5,823</td><td>1,637,290</td></tr>
+        <tr><td><code>export/02_dich_moi/4_descriptions_lore</code></td><td>8</td><td>452</td><td>146,904</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="sub">Vỏ web tĩnh siêu nhẹ: không import trực tiếp các file JSON trong <code>export/</code> hay <code>import/</code>.</p>
+  </main>
+</body>
+</html>

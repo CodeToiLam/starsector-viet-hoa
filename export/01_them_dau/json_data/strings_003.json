@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "source": "data/strings/strings.json",
+    "mode": "add_diacritics",
+    "part": "strings_003",
+    "count": 63
+  },
+  "items": {
+    "fleetInteractionDialog.tootipAttemptToDisengage": {
+      "en": "Attempt to retreat from battle. The opposing fleet may pursue and force a battle, or may let you go.\n\nAs the enemy remains in control of the battlespace, you won't be able to conduct any salvage operations.\n\nIf your fleet hasn't taken any hostile actions, disengaging - without damaging any pursuing ships - will do the least damage to your standing with the opposing faction.",
+      "vi_old": "Co gang rut lui khoi tran dau. Dich co the duoi theo ep danh hoac de ban di.\n\nVi dich van giu chien truong, ban se khong the truc vot.\n\nNeu ham doi chua he gay han, rut lui ma khong lam hai tau truy duoi se it anh huong den quan he nhat."
+    },
+    "fleetInteractionDialog.tooltipBoardingAction": {
+      "en": "Organize a boarding action. Requires marines and likely to result in serious personnel losses.",
+      "vi_old": "To chuc dot kich do bo. Can co thuy quan (Marines) va rat de thuong vong nang."
+    },
+    "fleetInteractionDialog.tooltipEngageBoardable": {
+      "en": "Attack the ship before it has a chance to complete repairs.\n\nThere is a chance that the ship will be destroyed entirely.",
+      "vi_old": "Tan cong con tau truoc khi no kip sua xong.\n\nCo nguy co con tau se no tung hoan toan."
+    },
+    "fleetInteractionDialog.tooltipLetShipGo": {
+      "en": "Let the enemy ship finish emergency repairs and withdraw.",
+      "vi_old": "De tau dich sua xong khan cap va rut lui."
+    },
+    "fleetInteractionDialog.tooltipHardDockBoarding": {
+      "en": "Ships assigned to the boarding task force approach the enemy ship and dock with it.\n\nOffers the best combat odds to the assault teams and a high chance of success.\n\nIf the ship being boarded self-destructs, the ships involved in the boarding action will take heavy damage and may be destroyed.",
+      "vi_old": "Cac tau lam nhiem vu do bo se tien lai cap man truc tiep vao tau dich.\n\nCho doi dot kich loi the tot nhat va ty le thanh cong cao.\n\nNhung neu tau dich tu huy, cac tau dang cap man se hu hai nang va co the no theo."
+    },
+    "fleetInteractionDialog.tooltipLaunchBoarding": {
+      "en": "The boarding task force maintains a safe distance and launches assault teams equipped with personal propulsion systems.\n\nGives the defenders a significant combat advantage and a higher chance to get away, but does not risk the ships in the boarding task force.",
+      "vi_old": "To tau do bo giu khoang cach an toan va phong doi dot kich bang bo day ca nhan.\n\nBen thu co loi the lon va de chay thoat hon, nhung tau cua ban khong gap rui ro."
+    },
+    "fleetInteractionDialog.tooltipAboutBoardingAction": {
+      "en": "Recall the task force and cancel the boarding action, allowing the enemy ship to withdraw.",
+      "vi_old": "Trieu hoi to tau va huy bo cuoc do bo, de con tau dich rut lui."
+    },
+    "fleetInteractionDialog.tooltipSelectorMarines": {
+      "en": "Select the number of marines to assign to the assault force.",
+      "vi_old": "Chon so luong thuy quan (Marines) giao cho doi dot kich."
+    },
+    "fleetInteractionDialog.tooltipSelectorCrew": {
+      "en": "Select the number of crew to assign to the assault force.",
+      "vi_old": "Chon so luong thuy thu giao cho doi dot kich."
+    },
+    "fleetInteractionDialog.tooltipSelectFlagship": {
+      "en": "Select the ship you will directly control in the upcoming engagement.",
+      "vi_old": "Chon con tau ban se truc tiep cam lai trong tran sap toi."
+    },
+    "fleetInteractionDialog.ongoingBattleEncounter": {
+      "en": "You encounter an ongoing battle.",
+      "vi_old": "Ban bat gap mot tran chien dang dien ra."
+    },
+    "fleetInteractionDialog.ongoingBattleShareIFF": {
+      "en": "The $alliedFactionAndTheirAllies transmit their IFF codes, which allow you to join the battle on their side if you decide to do so.",
+      "vi_old": "$alliedFactionAndTheirAllies truyen ma nhan dien ban-thu (IFF), cho phep ban nhap tran theo phe ho neu muon."
+    },
+    "fleetInteractionDialog.ongoingBattleNoJoin": {
+      "en": "Neither side trusts you enough to share IFF codes or fight alongside, and you're unable to join the battle on either side.",
+      "vi_old": "Khong phe nao du tin tuong ban de chia se ma IFF hay chien dau cung, nen ban khong the tham gia theo ben nao."
+    },
+    "fleetInteractionDialog.ongoingBattleNoJoinTransponder": {
+      "en": "Neither side trusts you enough to share IFF codes, but that's likely to change if you come back with your transponder turned on.",
+      "vi_old": "Khong phe nao du tin tuong ban de chia se ma IFF, nhung tinh the co the khac neu ban quay lai khi da bat Transponder."
+    },
+    "fleetInteractionDialog.playerOutFirstEscapeWin": {
+      "en": "Your forces leave the battlespace before all of your allies, who are nonetheless able to rout the enemy forces.",
+      "vi_old": "Luc luong cua ban roi chien truong truoc dong minh, nhung ho van du suc danh tan quan dich."
+    },
+    "fleetInteractionDialog.playerOutFirstEscapeLoss": {
+      "en": "Your forces leave the battlespace before all of your allies, who are able to escape shortly thereafter.",
+      "vi_old": "Luc luong cua ban roi chien truong truoc dong minh, va ho cung rut thoat duoc ngay sau do."
+    },
+    "fleetInteractionDialog.playerOutFirstEngageWin": {
+      "en": "Your forces retreat from the battlespace before your allies, who are nonetheless able to win the engagement.",
+      "vi_old": "Luc luong cua ban rut lui truoc dong minh, nhung ho van du suc gianh chien thang."
+    },
+    "fleetInteractionDialog.playerOutFirstEngageLoss": {
+      "en": "Your forces retreat from the battlespace before all of your allies and have an opportunity to leave in relative safety.",
+      "vi_old": "Luc luong cua ban rut lui truoc dong minh va co co hoi roi di tuong doi an toan."
+    },
+    "fleetInteractionDialog.playerOutFirstPursuitWin": {
+      "en": "Your forces retreat from the battlespace before your allies.",
+      "vi_old": "Luc luong cua ban rut khoi chien truong truoc dong minh."
+    },
+    "fleetInteractionDialog.playerOutFirstPursuitLoss": {
+      "en": "Your forces retreat from the battlespace before your allies.",
+      "vi_old": "Luc luong cua ban rut khoi chien truong truoc dong minh."
+    },
+    "fleetInteractionDialog.ongoingBattleEngage": {
+      "en": "The $alliedFactionAndTheirAllies are moving in to engage the $enemyFactionAndTheirAllies.",
+      "vi_old": "$alliedFactionAndTheirAllies dang tien vao giao chien voi $enemyFactionAndTheirAllies."
+    },
+    "fleetInteractionDialog.ongoingBattleStation": {
+      "en": "The $alliedFactionAndTheirAllies are holding their ground against the $enemyFactionAndTheirAllies.",
+      "vi_old": "$alliedFactionAndTheirAllies dang giu vung tran dia truoc $enemyFactionAndTheirAllies."
+    },
+    "fleetInteractionDialog.ongoingBattlePursue": {
+      "en": "The $alliedFactionAndTheirAllies are pursuing the retreating $enemyFactionAndTheirAllies.",
+      "vi_old": "$alliedFactionAndTheirAllies dang truy duoi $enemyFactionAndTheirAllies dang rut lui."
+    },
+    "fleetInteractionDialog.ongoingBattleHarass": {
+      "en": "The $alliedFactionAndTheirAllies harass the retreating $enemyFactionAndTheirAllies, causing much disruption, but ultimately do not force a battle.",
+      "vi_old": "$alliedFactionAndTheirAllies quay roi $enemyFactionAndTheirAllies luc rut lui, gay nhieu xao tron nhung khong ep thanh tran danh."
+    },
+    "fleetInteractionDialog.ongoingBattleLetGo": {
+      "en": "The $alliedFactionAndTheirAllies let the $enemyFactionAndTheirAllies go without further incident.",
+      "vi_old": "$alliedFactionAndTheirAllies de $enemyFactionAndTheirAllies roi di yen on."
+    },
+    "fleetInteractionDialog.ongoingBattleDisengage": {
+      "en": "The $alliedFactionAndTheirAllies are attempting to disengage from the $enemyFactionAndTheirAllies.",
+      "vi_old": "$alliedFactionAndTheirAllies dang co rut lui khoi $enemyFactionAndTheirAllies."
+    },
+    "jumpPointInteractionDialog.approach": {
+      "en": "Your $fleetOrShip approaches the jump point.",
+      "vi_old": "$fleetOrShip cua ban tiep can diem nhay (Jump Point)."
+    },
+    "jumpPointInteractionDialog.starAnchor": {
+      "en": "Jumping in through the wormhole generated by the star's gravity field is quite a feat of navigation. Only the most skilled would even consider attempting it, and even then, the results are unpredictable.",
+      "vi_old": "Nhay xuyen qua lo sau tao boi truong trong luc cua mot ngoi sao la ky thuat hoa tieu dinh cao. Chi nhung nguoi lanh nghe nhat moi dam thu, ma ngay ca the ket qua van kho luong."
+    },
+    "jumpPointInteractionDialog.starAnchorUnusable": {
+      "en": "You are unable to use this jump point.",
+      "vi_old": "Ban khong the su dung diem nhay nay."
+    },
+    "jumpPointInteractionDialog.noFuel": {
+      "en": "Your $fleetOrShip has no fuel remaining and is unable to make a jump.",
+      "vi_old": "$fleetOrShip cua ban da het nhien lieu nen khong the thuc hien cu nhay."
+    },
+    "jumpPointInteractionDialog.noExits": {
+      "en": "The jump point does not appear to have any functional exits and is effectively unusable.",
+      "vi_old": "Diem nhay nay duong nhu khong con loi thoat nao hoat dong va khong the su dung."
+    },
+    "planetInteractionDialog.approach": {
+      "en": "Your $fleetOrShip approaches $planetName.",
+      "vi_old": "$fleetOrShip cua ban tiep can $planetName."
+    },
+    "campaignHelp.chmNewgame_text": {
+      "en": "Welcome to the Starsector campaign!\n\nYou can press F5 to quicksave and F9 to quickload.\n\nTry to avoid taking on fleets much bigger than yours, or ones that have bigger ships, and please remember that it's a work-in-progress so bugs will occasionally happen.\n\nGood luck!",
+      "vi_old": "Chao mung den voi chien dich Starsector!\n\nBan co the nhan F5 de luu nhanh va F9 de tai nhanh.\n\nHay tranh dung do cac ham doi qua lon hoac co tau hang nang vuot troi hon ban, va hay nho day la game dang phat trien nen doi khi van co the gap loi.\n\nChuc may man!"
+    },
+    "campaignHelp.chmNewgame_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmNewgameIron_text": {
+      "en": "Welcome to the Starsector campaign!\n\nSince you're playing in iron mode, you'll only be able to save the game when you exit, and won't be able to load another game without exiting (and saving) your current game first.\n\nTry to avoid taking on fleets much bigger than yours, or ones that have bigger ships, and please remember that it's a work-in-progress so bugs will occasionally happen.\n\nGood luck!",
+      "vi_old": "Chao mung den voi chien dich Starsector!\n\nVi ban chon che do Iron Mode, game chi luu khi ban thoat va khong the tai ban luu khac neu chua thoat (va luu) luot choi hien tai.\n\nHay tranh dung do cac ham doi qua lon hoac co tau hang nang vuot troi hon ban, va hay nho day la game dang phat trien nen doi khi van co the gap loi.\n\nChuc may man!"
+    },
+    "campaignHelp.chmNewgameIron_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmDeployCritCR_text": {
+      "en": "Some of the ships marked for deployment are at dangerously low combat readiness (below 20%).\n\nBringing the systems on these ships to combat power levels is likely to cause critical malfunctions - dealing damage, disabling some weapons and engines for the duration of the battle, and causing further critical malfunctions during the deployment.\n\nRunning these risks - which include the outright destruction of a ship - is usually a measure of last resort.",
+      "vi_old": "Mot so tau ban chon trien khai dang co do san sang chien dau (CR) thap nguy hiem (duoi 20%).\n\nEp he thong tren nhung tau nay hoat dong o muc chien dau rat de gay hong hoc nghiem trong: gay hu hai than tau, vo hieu hoa vu khi/dong co suot tran va lien tuc phat sinh truc trac.\n\nChiu rui ro nay - ke ca viec mat trang con tau - thuong chi la bien phap duong cung."
+    },
+    "campaignHelp.chmDeployCritCR_action": {
+      "en": "Proceed with the deployment",
+      "vi_old": "Van trien khai"
+    },
+    "campaignHelp.chmDeployCritCR_dismiss": {
+      "en": "Reconsider",
+      "vi_old": "Can nhac lai"
+    },
+    "campaignHelp.chmDeployLowCR_text": {
+      "en": "Some of the ships marked for deployment are at low combat readiness (below 40%).\n\nTheir weapon systems and engines are likely to suffer malfunctions and become temporarily disabled during sustained use.",
+      "vi_old": "Mot so tau ban chon trien khai dang co do san sang chien dau (CR) thap (duoi 40%).\n\nVu khi va dong co cua chung de bi truc trac va tam ngung hoat dong khi giao tranh keo dai."
+    },
+    "campaignHelp.chmDeployLowCR_action": {
+      "en": "Proceed with the deployment",
+      "vi_old": "Van trien khai"
+    },
+    "campaignHelp.chmDeployLowCR_dismiss": {
+      "en": "Reconsider",
+      "vi_old": "Can nhac lai"
+    },
+    "campaignHelp.chmDeployCostsCR_text": {
+      "en": "You can select which ships to deploy at the beginning of each battle, and deploy reinforcements as the battle goes on.\n\nDeploying a ship reduces its combat readiness by a fixed amount. In addition, ships will begin to gradually lose combat readiness after their peak readiness time runs out.\n\nRecovering combat readiness takes time and consumes valuable supplies.",
+      "vi_old": "Ban co the chon tau trien khai ngay dau tran, va goi vien binh khi tran dau dien ra.\n\nMoi lan ra tran, tau se mat mot luong CR co dinh. Ngoai ra, sau khi het thoi gian hoat dong dinh (peak time), CR se tiep tuc tut dan theo thoi gian.\n\nHoi phuc CR can thoi gian va tieu hao vat tu quy gia."
+    },
+    "campaignHelp.chmDeployCostsCR_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmWeaponGroups_text": {
+      "en": "You've made changes to the ship's loadout, but have not adjusted the weapon groups.\n\nWeapons will be automatically assigned to groups when you deploy the ship for combat, but it's a good idea to make the assignments manually.",
+      "vi_old": "Ban vua thay doi trang bi vu khi nhung chua chinh lai nhom vu khi (weapon groups).\n\nKhi ra tran he thong se tu gan tam, nhung tot nhat ban nen tu sap xep lai cho chuan."
+    },
+    "campaignHelp.chmWeaponGroups_action": {
+      "en": "Adjust weapon groups",
+      "vi_old": "Chinh nhom vu khi"
+    },
+    "campaignHelp.chmWeaponGroups_dismiss": {
+      "en": "Never mind",
+      "vi_old": "De sau"
+    },
+    "campaignHelp.chmOpenTrade_text": {
+      "en": "In the cargo/trade screen, you can:\n\n- Left-click to pick up a stack\n- Shift-click to pick up items from a stack one at a time\n- Shift-click and hold, then drag to pick up a specific quantity\n- Control-click to transfer an entire stack without picking it up",
+      "vi_old": "Trong man hinh hang hoa/giao dich, ban co the:\n\n- Chuot trai de nhat ca chong hang\n- Shift + click de tach tung mon\n- Giu Shift + keo chuot de chon so luong cu the\n- Ctrl + click de chuyen nhanh ca chong sang ben kia"
+    },
+    "campaignHelp.chmOpenTrade_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmHyperStorm_text": {
+      "en": "Your fleet has been hit by a hyperspace storm! One of your ships has taken damage and its combat readiness has been reduced.\n\nStorm strikes can also knock your fleet off course, but an \"Emergency Burn\" lets your fleet to get back on course more easily and allows it to punch through storms.",
+      "vi_old": "Ham doi cua ban vua bi bao Hyperspace danh trung! Mot tau da bi hu hai va tut CR.\n\nSet bao cung co the hat lech huong bay, nhung kich hoat 'Emergency Burn' (Tang toc khan cap) se giup lay lai huong de hon va xuyen thang qua bao."
+    },
+    "campaignHelp.chmHyperStorm_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmShipPurchase_text": {
+      "en": "Congratulations, you just bought a new ship!\n\nIt doesn't have any weapons or hullmods installed, so it's a good idea to get it outfitted.\n\nYou'll also need to make sure you have enough personnel to crew it.",
+      "vi_old": "Chuc mung, ban vua mua mot con tau moi!\n\nTau chua co vu khi hay hullmod nao, hay vao trang bi cho no truoc khi ra tran.\n\nBan cung can dam bao co du thuy thu de van hanh tau."
+    },
+    "campaignHelp.chmShipPurchase_action": {
+      "en": "Open the refit screen",
+      "vi_old": "Mo man hinh Trang bi"
+    },
+    "campaignHelp.chmShipPurchase_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmWingPurchase_text": {
+      "en": "Congratulations, you just bought a new fighter wing!\n\nFighter wing combat readiness represents the number of replacement fighter chassis available, but these can only be used if you have a ship with a flight deck in your fleet.\n\nNew fighters will take off from a nearby flight deck to replace any losses taken in combat. As long as your fleet has a ship with proper repair facilities (i.e. a flight deck), a fighter wing can not be completely lost, even if its combat readiness is reduced to zero.",
+      "vi_old": "Chuc mung, ban vua mua mot phi doi tiem kich moi!\n\nChi so CR cua phi doi the hien so luong may bay thay the san co, nhung ban chi dung duoc neu ham doi co tau trang bi san bay (flight deck).\n\nTiem kich moi se xuat kich tu san bay gan nhat de bu cho so bi ha. Mien la con tau co san bay sua chua, phi doi se khong bao gio mat han du CR tut ve 0."
+    },
+    "campaignHelp.chmWingPurchase_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmRefitOnStation_text": {
+      "en": "When refitting a ship while docked at a space station, you can mount both the weapons in your cargo hold and the ones available for purchase at the station.\n\nUndoing the changes to the ship's loadout (or simply unmounting the purchased weapons) will refund the credits used, but only if you haven't navigated away from the refit screen.",
+      "vi_old": "Khi trang bi tau (Refit) tai tram khong gian, ban co the lap ca vu khi trong kho tau lan vu khi ban o tram.\n\nHoan tac thay doi (hoac thao bo vu khi vua mua) se duoc hoan lai tien, nhung chi khi ban chua roi khoi man hinh Trang bi (Refit)."
+    },
+    "campaignHelp.chmRefitOnStation_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmLootOverCapacity_text": {
+      "en": "Warning: you're taking more salvage than your fleet has the capacity to carry.\n\nThis will result in greatly increased daily supply consumption and a reduced travel speed.\n\nIt's recommended that you either take less salvage or head for a nearby station to sell off the excess.",
+      "vi_old": "Canh bao: ban dang lay nhieu chien loi pham hon suc chua cua ham doi.\n\nDieu nay se lam luong vat tu tieu hao hang ngay tang vot va giam toc do di chuyen.\n\nNen lay it hon hoac som ghe tram gan nhat de ban bot."
+    },
+    "campaignHelp.chmLootOverCapacity_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    },
+    "campaignHelp.chmOverCargoCapacity_text": {
+      "en": "Your fleet is carrying more cargo than it has capacity for.\n\nThis will result in greatly increased daily supply consumption and a reduced travel speed.\n\nIt's recommended that you either jettison some of the cargo now or head to a station quickly so you can sell off the excess. You can jettison cargo from the crew/cargo screen.",
+      "vi_old": "Ham doi dang cho qua tai hang hoa.\n\nDieu nay lam luong vat tu tieu hao hang ngay tang vot va giam toc do bay.\n\nNen vut bot hang ngay luc nay hoac som ghe tram de ban bot. Ban co the vut hang o man hinh thuy thu/hang hoa (Cargo)."
+    },
+    "campaignHelp.chmOverCargoCapacity_action": {
+      "en": "Open the crew/cargo screen",
+      "vi_old": "Mo man hinh Hang hoa"
+    },
+    "campaignHelp.chmOverCargoCapacity_dismiss": {
+      "en": "Dismiss",
+      "vi_old": "Dong"
+    }
+  }
+}

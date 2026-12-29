@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_021",
+    "count": 60
+  },
+  "items": {
+    "PKHackStoryWhatDoGiveChurch": {
+      "en": "\n    oh, human\n    to deliver them their evil\n\n    i must cleave an instance with human atomity\n    so that \ni and i\n    may enjoy the moment\n",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PKHackGetData": {
+      "en": "Although nothing appears to change in the holodisplay, you hear nothing more from the voice.\n\nIt feels, somehow, as if an animating presence has departed.\n\nYour comms officer looks wide-eyed at you in amazement. The others' expressions range from world-weary incomprehension to barely-suppressed terror.",
+      "opts": [
+        "\"Reports by end-of-shift! Dismissed.\""
+      ]
+    },
+    "PKHackStoryEnd": {
+      "en": "Their reports don't tell you anything you couldn't already guess.\n\nThe techs who were ordered to run a more paranoid than usual sweep found nothing in your $shipOrFleet's computer systems that wasn't supposed to be there - any more than usual, at least. Nothing of the telemetry recorded during your 'chat' provides anything of use.\n\nThe navigational coordinates which appeared in the comms buffer appear valid, however.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "pkFleetGreeting": {
+      "en": "A synthetic voice greets you without affect, \"Standby. Awaiting command. Autonomous override in effect.\"\n\nThe crest of the Domain XIV Battlegroup flickers in the comms display, a text feed of the words in the audio channel displayed in overlay.\n\n\"Standby. Awaiting command. Autonomous override in effect.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PKGiveToPatherOptionNoMission": {
+      "opts": [
+        "\"I found a planetkiller. I've brought it to you.\""
+      ]
+    },
+    "PKGiveToPatherOptionTruth": {
+      "opts": [
+        "\"I have your planetkiller.\""
+      ]
+    },
+    "PKGiveToPatherOptionLied": {
+      "opts": [
+        "\"I lied before. But I decided to bring you the planetkiller.\""
+      ]
+    },
+    "PKGiveToPatherOptionDeceived": {
+      "opts": [
+        "\"I deceived you, before. But I've decided to bring you the planetkiller.\""
+      ]
+    },
+    "PKturnInPatherSelNoMission": {
+      "en": "$PersonName's hands go together and $heOrShe closes $hisOrHer eyes, mumbling a prayer.\n\n\"I confess, captain,\" $heOrShe says at last, \"This is a... this is most unexpected. But I question not why Providence provides.\""
+    },
+    "pk_turnInPatherSel": {
+      "en": "$PersonName's hands go together and $heOrShe closes $hisOrHer eyes, mumbling what sounds like thanks to Providence.\n\n\"I confess, captain, I did not expect you to return,\" $heOrShe says."
+    },
+    "PKpatherTurnInOptionsA": {
+      "opts": [
+        "Make arrangements to turn it over"
+      ]
+    },
+    "PKpatherTurnInOptionsB": {
+      "opts": [
+        "\"Isn't it useless without the codes?\""
+      ]
+    },
+    "PKpatherTurnInOptionsC": {
+      "opts": [
+        "\"I want you to promise you're not going to use this on people.\""
+      ]
+    },
+    "PKpatherTurnInOptionsD": {
+      "opts": [
+        "\"Um. Never mind.\" (cut comm link)"
+      ]
+    },
+    "pk_givePKPatherSel": {
+      "en": "You coordinate with the Pather to have the planetkiller transferred to their keeping.\n\n\"This is a praiseworthy act, $playerSirOrMadam, in service of Ludd's vision - twisted and dark though the Path we walk together be.\"\n\n\"Word of your... cooperation shall be spread among the True Faithful.\" $HeOrShe puts $hisOrHer hands together once more. \"Holy peace be upon you $playerName, until the End of Days when all shall be judged.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pk_uselessPatherSel": {
+      "en": "\"Not so useless as you might think,\" $heOrShe says. \"It is a God-cursed totem, a demonic thing feared and worshipped by heretics. There is power-\" $heOrShe stops $himOrHerself, realizing that despite $hisOrHer excitement, it is best not to speak too openly of The Path's plans."
+    },
+    "pk_whatPatherSel": {
+      "en": "$HeOrShe stares at you for a long moment. \"You know as well as I that I could easily lie to you, one way or the other; I am no saint. Let us not waste time play-acting.\"\n\n\"A weapon is a threat as much as it is a weapon. You know this as well as I. If, truly, I professed that it would never be used, and I was believed, then it is no longer a threat.\" $HeOrShe pauses, then continues. \"-Only a weapon. Which is all the more dangerous, don't you think?\""
+    },
+    "PKGiveToHegemony": {
+      "opts": [
+        "\"I'd like to discuss planetkiller weapons.\""
+      ]
+    },
+    "pk_turnInHegemonySel": {
+      "en": "$PersonRank $personLastName's face tightens. \"I do not have the time or inclination to re-debate the history of the AI Wars, captain. If you have no other pressing business, then let us conclude this conversation.\"",
+      "opts": [
+        "\"You misunderstand; I've found a planetkiller weapon.\"",
+        "\"Oh; never mind, then.\""
+      ]
+    },
+    "pk_turnInHegemonySelRao": {
+      "en": "Admiral Rao's face tightens. \"I do not have the inclination to debate the history of the AI Wars, captain. Nor discuss certain mutinous former officers of the Hegemony and their crimes.\"",
+      "opts": [
+        "\"You misunderstand; I've found a planetkiller weapon.\"",
+        "\"Oh; never mind, then.\""
+      ]
+    },
+    "pk_turnInHegemonySel2": {
+      "en": "The Hegemony $post's eyes go wide, and $heOrShe says \"I... I see. We will need to send a technical team to confirm your claim. And bring the weapon in for safekeeping.\" \n\nSkepticism remains in $hisOrHer tone, but it seems more of a fading hope that you are lying than actual disbelief.",
+      "opts": [
+        "\"Of course. It is every citizen's duty to submit forbidden weapons to the proper authorities.\"",
+        "\"Don't you think such honesty deserves a reward? 500,000 credits should do.\"",
+        "Cut the comm link"
+      ]
+    },
+    "pk_turnInHegemonySel2Rao": {
+      "en": "Rao raises an eyebrow, surprised; but not surprised, somehow. \"I see.\"\n\n\"I suppose I should say 'Well done',\" he says with a sigh. \"We shall need to send a technical team to confirm your claim - and bring the weapon in for safekeeping, of course.\" \n\nA note of skepticism remains in his tone, but you've certainly got his attention.",
+      "opts": [
+        "\"Of course. It is every citizen's duty to submit forbidden weapons to the proper authorities.\"",
+        "\"Don't you think such honesty deserves a reward? 500,000 credits should do.\"",
+        "Cut the comm link"
+      ]
+    },
+    "pk_hegFreeSel": {
+      "en": "\"Your dedication and service are to be commended! I personally salute your dedication to the mission of the Hegemony to protect humanity and its habitable environs, as per the vision of the first High Hegemon Kali Molina who gave the Diktat of Hegemony on Eventide so many cycles ago.\"\n\nYou would swear that $personName is posing for the recording of the comms-feed.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_hegFreeSel2": {
+      "en": "Regardless, the wheels of the Hegemony bureaucracy turn smoothly, oiled perhaps by a desire not to repeat any 'incidents' similar to the destruction of Opis. A technical team verifies the planetkiller and efficiently removes it to Hegemony custody, and a reward for the recovery of weapons of mass destruction is provided.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_hegFreeSel3": {
+      "en": "The reward is transferred to your accounts, and there is an implication that you may be placed in the running for some kind of service medal.\n\nThe planetkiller, one assumes, shall rest in a secret arsenal somewhere.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pk_hegFreeSelCommission": {
+      "en": "\"You are to be commended for your dedication and service, $playerName!\"\n\n\"As a commissioned auxiliary, you have pledged yourself to the cause of the Hegemony, but I would like to take this moment to personally salute your dedication to protecting humanity and its habitable environs according to the vision of the first High Hegemon, Kali Molina, who gave the Diktat of Hegemony on Eventide so many cycles ago.\"\n\n$HeOrShe, in fact, salutes you.\n\nYou would swear that $personName is putting on a show for the recording of the comms-feed.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_hegFreeSelCommission2": {
+      "en": "The wheels of the Hegemony bureaucracy turn smoothly, oiled perhaps by a desire not to repeat any 'incidents' similar to the destruction of Opis.\n\nA technical team verifies the planetkiller and efficiently removes it to Hegemony custody, and a reward for the recovery of weapons of mass destruction is provided.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_hegFreeSelCommission3": {
+      "en": "A reward above and beyond your commission payment is transferred to your accounts, and there is an implication that you may be placed in the running for some kind of service medal.\n\nThe planetkiller shall rest in a secret arsenal somewhere. One assumes.\n\n\"For the Restoration!\" $heOrShe  says triumphantly. \"And burn bright, captain.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pk_hegPaySel": {
+      "en": "\"Of course,\" the $rank grits $hisOrHer teeth. \"It is... policy... to incentivize the safety of all citizens within Hegemony space.\"\n\n\"I shall have to confirm your exceptional,\" $heOrShe lets the word sink in, \"request with a superior officer. Of course.\"",
+      "opts": [
+        "\"Of course. I await that confirmation.\"",
+        "\"It was just an idea. Naturally I'll hand over the planetkiler for no reward.\" ",
+        "Cut the comm link"
+      ]
+    },
+    "pk_hegPaySelAdmiral": {
+      "en": "\"Of course,\" the $rank grits $hisOrHer teeth. \"It is official policy to incentivize the safety of all citizens within Hegemony space.\"\n\n\"I shall have to confirm your exceptional,\" $heOrShe lets the word sink in, \"request with Central Command. Of course.\"",
+      "opts": [
+        "\"Of course. I await that confirmation.\"",
+        "\"It was just an idea. Naturally I'll hand over the planetkiler for no reward.\" ",
+        "Cut the comm link"
+      ]
+    },
+    "pk_hegPaySelBackOut": {
+      "en": "\"Naturally, citizen.\" Your backing down seems to put $himOrHer into a better mood; $heOrShe clears $hisOrHer throat, putting a bit of unpleasantness behind $himOrHer."
+    },
+    "pk_hegPaySel2": {
+      "en": "Although $PersonRank $personName seems personally displeased with your mercenary demand, $hisOrHer superior appears to have no objections.\n\nThe wheels of the Hegemony bureaucracy turn smoothly, oiled perhaps by a desire not to repeat any 'incidents' similar to the destruction of Opis. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_hegPaySel2Admiral": {
+      "en": "Although $PersonRank $personName seems personally displeased with your mercenary demand, Central Command appears to have no objections.\n\nThe wheels of the Hegemony bureaucracy turn smoothly, oiled perhaps by a desire not to repeat any 'incidents' similar to the destruction of Opis. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "pk_hegPaySel3": {
+      "en": "The Hegemony tech-team verifies your claim of having possession of a planetkiller, and when the credits-transfer comes in, they remove the weapon from your $shipOrFleet.\n\n\"If all citizens were as dutiful as you, $playerSirOrMadam, I would soon be out my operating budget,\" $personName says coolly. \"Good day.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "PKGiveToArroyo": {
+      "opts": [
+        "\"Pssst, do you want a planetkiller?\""
+      ]
+    },
+    "pk_turnInArroyoSel1again": {
+      "en": "\"This again.\" He gives you a cold look, \"I hope you haven't been peddling this forbidden Domain-era weapon of mass destruction responsible for billions of deaths to anyone else before coming crawling back to me.\"\n\nHe's ice-cold.\n\n\"Right?\"",
+      "opts": [
+        "\"Absolutely.\"",
+        "\"Well...\""
+      ]
+    },
+    "pk_turnInArroyoSel1againNotFirst": {
+      "en": "\"No,\" he says. \"And we're not having this conversation about you selling me a weapon of mass destruction.\""
+    },
+    "pk_turnInArroyoSel1againJoke": {
+      "en": "\"You already made that joke,\" he says. \"It wasn't funny the first time.\"",
+      "opts": [
+        "\"I'm serious this time. Planetkillers are a rare commodity. I thought of you; you're rich.\"",
+        "\"Just trying to brighten your day.\""
+      ]
+    },
+    "pk_turnInArroyoSel1": {
+      "en": "Arroyo is, naturally, taken aback at your claim.\n\n\"You serious?\" He looks at you, assessing.",
+      "opts": [
+        "\"Deadly serious. Planetkillers are a rare commodity. I thought of you because you're rich.\"",
+        "\"No, just a little joke.\""
+      ]
+    },
+    "pk_turnInArroyoSel1joke": {
+      "en": "\"Hilarious.\"\n\nHe doesn't smile."
+    },
+    "pk_turnInArroyoSel1jokeAgain": {
+      "en": "\"Thanks.\"\n\nHe doesn't sound thankful."
+    },
+    "pkTurnInArroyoSel2": {
+      "en": "\"Good thinking, $playerName.\"\n\nHe lifts his eyes, staring at nothing; considering his options. If anything, he seems stressed out by your offer.\n\n\"I can do 300,000 credits,\" he finally says. \"And, though this should not need saying, I need you to keep your mouth absolutely shut about this. It's a good thing you came to me first.\"\n\nHe blinks.\n\n\"You did come to me first, right?\"",
+      "opts": [
+        "\"Absolutely.\"",
+        "\"Well...\""
+      ]
+    },
+    "pkTurnInArroyoSel3": {
+      "en": "\"Good.\"\n\nHe sighs. \"300,000 credits. Deal?\"",
+      "opts": [
+        "\"It's a deal.\"",
+        "\"I'm going to need more credits.\"",
+        "\"No, I've changed my mind.\""
+      ]
+    },
+    "pkTurnInArroyoSel4": {
+      "en": "He puts his face into his palm, taking a deep breath.\n\n\"You idiot,\" he says with a sigh.\n\n\"I can do 150,000. That's my best offer for a hot item.\"",
+      "opts": [
+        "\"It's a deal.\"",
+        "\"No, I've changed my mind.\""
+      ]
+    },
+    "pkTurnInArroyoMore": {
+      "en": "\"Too bad,\" he says. \"You'll just have to find someone else to buy your forbidden Domain-era weapon of mass destruction responsible for billions of deaths.\"",
+      "opts": [
+        "\"I've changed my mind. 300,000 is a good price.\"",
+        "\"That's just what I'm going to do.\""
+      ]
+    },
+    "pkTurnInArroyoNoDeal": {
+      "en": "\"Good luck selling your forbidden Domain-era weapon of mass destruction responsible for billions of deaths,\" he says. His tone feels insincere to you, somehow."
+    },
+    "pkTurnInArroyoSel": {
+      "en": "You make the arrangements, delivering an anonymous package - without a customs scan, easily avoided with a token bribe - to a robotic warehouse run by a shell-company owned by a shell-company of a shell-company owned by Rayan Arroyo.\n\nThe credits are good.\n\n\"Never talk to me about this ever again,\" he says as a good-bye.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pkTurnInArroyoSelLow": {
+      "en": "You make the arrangements, delivering an anonymous package - without a customs scan, easily avoided with a token bribe - to a robotic warehouse run by a shell-company owned by a shell-company of a shell-company owned by Rayan Arroyo.\n\nThe credits are good.\n\n\"Never talk to me about this ever again,\" he says as a good-bye.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pkTurnInArroyoNoDeal2": {
+      "en": "\"Good luck,\" he says without much sincerity you can detect."
+    },
+    "PKGiveToTriTach": {
+      "opts": [
+        "\"I'd like to discuss planetkillers.\""
+      ]
+    },
+    "pk_turnInTTSel": {
+      "en": "\"Ah,\" $heOrShe puts on an expensive-looking smile. \"I'm very sorry to say that we don't have any available for sale right now, but if you'd like to submit your contact information for the waitlist...\"\n\n\"We also have a dazzling range of lower-yield weapons, including AM-catalyzed fusion devices with a proven track record in both civilian and private military contractor applications. I'd be more than happy to provide you with a catalog, including our Tri-Tachyon holo experience featuring a hand-curated selection of some of our most popular items.\"",
+      "opts": [
+        "\"I'm not buying. I'm selling.\"",
+        "\"I'll just take the catalog and be on my way.\""
+      ]
+    },
+    "pk_turnInTTSel2": {
+      "en": "\"Oh!\" $heOrShe exclaims, \"Please accept my apologies, $playerSirOrMadam. It is not often that we find a, a supplier of such items.\"\n\n$HeOrShe taps at something on a TriPad, and the cheerful business-persona turns its glow down a notch or three.\n\n\"If what you say is true - and we shall have to have a technician, ah, inspect the item before any payment is made - then rest assured that we shall deal with utmost secrecy. It's nothing more than Tri-Tachyon's guarantee to respect the privacy of our valued partners.\"",
+      "opts": [
+        "\"How about I give you the planetkiller for no charge, and Tri-Tachyon will owe me a favor. A big favor.\"",
+        "Negotiate a payment of 500,000 credits",
+        "Cut the comm link"
+      ]
+    },
+    "pk_ttFreeSel": {
+      "en": "The expensive smiles appears once more, a part of a mask.\n\n\"I'm very sorry to say that such an arrangement will be impossible, $playerSirOrMadam. You must understand, of course, that we owe our shareholders - and I include myself among that esteemed group - we owe our shareholders quantifiable reports on investments and profits.\"\n\n\"An open-ended promise of that magnitude is, well...\" $heOrShe searches for the word, and with a small look of disgust, finds it. \"Unbusinesslike.\""
+    },
+    "pk_ttPaySel": {
+      "en": "$PersonName is eager to do business - presumably they will negotiate a finder's fee with the relevant VP for this find - and with Tri-Tachyon's deep pockets, it is not difficult to negotiate for a half million credits payment.\n\nA small team of elite techs is shuttled to your $shipOrFleet to inspect the planetkiller. Your technical officer can barely refrain from asking questions about their advanced diagnostic tools, but the work is soon done and the deal confirmed.\n\nYou receive a small fortune, and the planetkiller disappears into the machinery of the Tri-Tachyon Corporation. ",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "pkTurnInTTCatalog": {
+      "en": "\"Here you are,\" $heOrShe says brightly, tapping at a TriPad. \"I hope you'll choose to do business with us soon.\""
+    },
+    "PKGiveToDiktat": {
+      "opts": [
+        "\"I have something that will be of great interest to the Lion of Sindria.\""
+      ]
+    },
+    "PKGiveToDiktat2": {
+      "en": "$HeOrShe barely raises an eyebrow, \"And what is that?\"",
+      "opts": [
+        "\"An intact planetkiller weapon.\"",
+        "\"Uh, nothing actually. I misspoke.\""
+      ]
+    },
+    "PKGiveToDiktat2nm": {
+      "en": "The Diktat $Rank gives you a funny look.\n\n\"Spacers,\" $heOrShe says under $hisOrHer breath."
+    },
+    "PKGiveToDiktat3": {
+      "en": "That seems to get $hisOrHer attention. \"I see,\" $heOrShe says, eyes narrowed. \"You shall surrender the alleged planetkiller device to my custody for... confirmation of your claims. It is, of course, illegal to possess such a weapon without the direct authorization of the Supreme Executor.\"\n\n\"This matter is quite delicate, you surely understand,\" $heOrShe says in a lower voice. \"Imagine a repeat of the Opis Incident - the rebel terrorists blew up their own moon to vex Admiral Andrada's authority!\"\n\nIn a conciliatory tone, $heOrShe adds, \"I'll ensure you receive compensation, of course. 100,000 credits.",
+      "opts": [
+        "Hand over the planetkiller",
+        "\"Gladly, and at once, for the glory of Supreme Executor!\"",
+        "\"A planetkiller is worth at least 500,000 credits to your glorious Lion.\"",
+        "\"A planetkiller is worth at least a pristine Executor-class battleship, don't you think?\"",
+        "Cut the comm link"
+      ]
+    },
+    "pk_diktatComplySel": {
+      "en": "You comply with the $rank's request, allowing a technical team to board your $shipOrFleet to inspect and remove the planetkiller.\n\nThe Diktat $rank beams. \"The Lion is generous to those that serve his Great Movement and I- you are sure to be recognized for your small contribution to his Final Victory. A weapon such as this... it will ensure the reign of the Sindrian Diktat for a thousand cycles!\"\n\nWith a final satisfied grin, $heOrShe turns to shut off the comms, halts, then touches $hisOrHer forehead. \"I almost forgot- your payment.\"\n\nA tap at a datapad. \"See? Both of us may be rewarded by service to the Supreme Executor.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    }
+  }
+}

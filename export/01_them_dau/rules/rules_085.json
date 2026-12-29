@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_085",
+    "count": 17
+  },
+  "items": {
+    "gaDAPirateOpenComm": {
+      "en": "The comms open and before you stands the pirate leader. \"What do you want, scavenger?\" $heOrShe says with contempt.\n\n\"This is our cache and if you know what's best you'll be burning along to find some shiny bits out elsewhere to grub at.\"",
+      "vi_old": "Kenh lien lac mo ra, thu linh hai tac hien ra truoc mat ban. \"Muon gi day, thang moi xac?\" han gam giong khinh bi.\n\n\"Day la kho giau cua bon tao. Biet dieu thi burn thang di cho khac ma boi moc vai mon do bong bay.\"",
+      "opts_en": [
+        "Offer to buy what they found in the derelict",
+        "Threaten to attack if they don't surrender the mission target",
+        "\"Kanta sent me. She wants her prize.\""
+      ],
+      "opts_vi_old": [
+        "De nghi mua lai thu chung tim duoc trong xac tau",
+        "De doa tan cong neu chung khong giao nop muc tieu nhiem vu",
+        "\"Kanta cu toi den. Ba ta muon chien loi pham cua minh.\""
+      ]
+    },
+    "gaDAPirateOfferToBuy": {
+      "en": "You explain to the pirate captain that you know exactly what they've found, and it's only really useful to a bunch of bookish academics. Despite being useless dirt-worms, they'll give good credits for certain pieces of garbage that you find in a long-standing arrangement. If the Pirates sell it to you now it'll save them a long trip to the core worlds. And having to deal with the most condescending fools in the entire Sector.\n\n$HeOrShe considers your words, then says \"You make some good points, captain. I do hate it when worthless mud-boots try to talk down to me. And,\" $heOrShe gives you a fierce look, \"I don't need another mass murder charge on my bounty just for some piece of junk.\" \n\nAfter some additional implied threats and a bit of negotiation on your part,  the pirate captain offers to sell you what they found for $gaDA_piratePayment credits.",
+      "vi_old": "Ban giai thich voi ten thuyen truong hai tac rang ban biet chinh xac thu chung tim duoc, va no chi thuc su huu ich voi mot dam hoc gia mot sach. Du chi la lu sau bo vo dung, bon ho san sang tra gia hau hinh cho mot so mon rac nhat dinh theo thoa thuan lau dai. Neu dam Pirates ban lai cho ban ngay bay gio, chung se do phai chay mot chuyen dai ve cac hanh tinh loi, lai con tranh duoc canh phai tiep chuyen dam ngu xuan kieu ngao nhat ca Sector.\n\nTen hai tac suy nghi ve loi ban noi roi len tieng: \"Nghe cung co ly day, thuyen truong. Ta cung ghet nhat cai kieu may ten bun dat vo dung nhin ta bang nua con mat. Va lai,\" han lieu ban mot cai nhin du ton, \"ta khong can them mot toi danh tham sat nua tren lenh truy na chi vi mot cuc sat vun.\"\n\nSau vai loi de doa ngam va mot man mac ca qua lai, ten thuyen truong hai tac ra gia $gaDA_piratePayment Credits cho mon do chung tim duoc.",
+      "opts_en": [
+        "Agree to their price",
+        "Decline, it’s simply not worth it",
+        "\"I've decided to take it from you by force.\""
+      ],
+      "opts_vi_old": [
+        "Dong y muc gia do",
+        "Tu choi, cai gia do khong dang",
+        "\"Toi quyet dinh dung vu luc de lay no tu tay nguoi.\""
+      ]
+    },
+    "gaDAPirateBuyDeclinePolite": {
+      "en": "You cut the comm link after explaining to the pirate captain that you wouldn't make enough on the deal to cover your expenses. The rapport you've established during the negotiation seems to incline $himOrHer to let you go, at least for the moment.",
+      "vi_old": "Ban ngat kenh lien lac sau khi giai thich voi ten thuyen truong hai tac rang thuong vu nay khong du bu chi phi. Su an y xay dung duoc trong luc dam phan co ve khien han chiu de ban di, it nhat la luc nay."
+    },
+    "gaDADeclineBuyAggro": {
+      "en": "\"Oh, I see how it is,\" the pirate captain snarls, raising a gauntleted fist. \"If you were going to make me kill you anyway, why'd you waste precious atmo with all that chum talk?\"\n\nThe comms snap to static; you speculate that you don't hear the fist slam on the pirate's console because the link cut out just before the shock reverberated to the pickups. Yes, that explains it. You turn to find that your tactical officer has just finished sending a combat alert to the $shipOrFleet.",
+      "vi_old": "\"A, hoa ra la the,\" ten thuyen truong hai tac gam len, gio mot nam dam boc gang tay. \"Neu dang nao cung dinh ep tao giet may, sao con phi khong khi quy gia cho cai tro bat chuyen lam quen lam gi?\"\n\nKenh lien lac tat phut thanh tieng re nhieu; ban tu nhu so di minh khong nghe thay tieng nam dam dap xuong ban dieu khien cua ten hai tac la vi duong truyen bi ngat ngay truoc khi chan dong truyen toi micro. Phai, chac chan la the roi. Ban quay lai va thay si quan tac chien vua gui xong canh bao chien dau toi toan $shipOrFleet.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDADeclineBuyAggroStronger": {
+      "en": "The pirate captain cries out in a panic, $hisOrHer contemptuous airs dispelled in a moment. \"Wait! We’re just doing business here, I can compromise!\" $HeOrShe sweats, visibly calculating for a moment, \"How about $gaDA_piratePaymentLow credits for this piece of junk? Be reasonable, captain, we can make this work for both of us.\"",
+      "vi_old": "Ten thuyen truong hai tac het len hoang loan, ve khinh khi luc nay bay bien chi trong tich tac. \"Khoan da! Chung ta chi dang lam an thoi ma, toi co the nhuong buoc!\" Mo hoi va ra, anh mat dao lien hoi tinh toan, \"Hay la $gaDA_piratePaymentLow Credits cho cai dong sat vun nay? Lam nguoi thuc te di, thuyen truong, hai ben deu co loi ma.\"",
+      "opts_en": [
+        "Accept the new price",
+        "Decline. Snap comms off and power up battle-systems."
+      ],
+      "opts_vi_old": [
+        "Chap nhan muc gia moi",
+        "Tu choi. Ngat lien lac va kich hoat he thong chien dau."
+      ]
+    },
+    "gaDAThreatenToAttack": {
+      "en": "The pirate captain laughs heartily, but you detect just a note of panic underlying the bravado. \"Oh, well done. I thought we were the pirates here, but no it is you. I admire you, captain.\"\n\nA pause for drama, \"And I admire your powerful fleet even more. Some of my comrades-of-the-void,\" $heOrShe looks around, appearing to address $hisOrHer crew, \"would consider surrendering our loot a cowardly act. But I'll be the coward who lives every time over a fight I know I can't win. Unless we have any volunteers who would like to suit up and take them on? No?\"\n\nWith this, $heOrShe smiles then strikes a bow as the comms close. A moment later your tactical officer reports that a cargo drone has been dispatched from the pirate fleet.",
+      "vi_old": "Ten thuyen truong hai tac bat cuoi sang khoai, nhung ban van nhan ra thoang chut hoang loan an sau ve huong noi. \"O, kha lam. Tuong bon toi moi la hai tac o day, ai ngo lai la ban. Toi ne ban day, thuyen truong.\"\n\nHan ngung lai mot nhip day kich tinh, \"Va toi con ne ham doi hung manh cua ban hon nua. Vai anh em noi hu khong cua toi,\" han dao mat quanh, nhu the dang noi voi thuy thu doan cua minh, \"se coi viec giao nop chien loi pham la hanh dong hen nhat. Nhung toi tha lam ke hen ma con song, chu nhat quyet khong lao vao mot tran danh nam chac phan thua. Tru khi o day co ai tinh nguyen mac do bay ra nghinh chien? Khong co a?\"\n\nNoi xong, han mim cuoi roi cui chao kieu cach truoc khi kenh lien lac dong lai. Mot lat sau, si quan tac chien bao cao co mot drone van tai da duoc phong ra tu ham doi hai tac.",
+      "opts_en": [
+        "Collect the mission target"
+      ],
+      "opts_vi_old": [
+        "Thu hoi muc tieu nhiem vu"
+      ]
+    },
+    "gaDAThreatenToAttackFail": {
+      "en": "The pirate captain laughs heartily with unfeigned bravado. \"Oh, well done. I thought we were the pirates here, but no, I think it must be you. I admire your spirit, captain.\" A pause for drama, \"May it haunt the stars only briefly.\"\n\n$HeOrShe executes a half spin, raises $hisOrHer arm like a conductor, and brings it down. The connection terminates.\n\nYour tactical officer reports, \"Hostiles closing, sir.\"",
+      "vi_old": "Ten thuyen truong hai tac cuoi vang day ngang tang. \"O, kha lam. Tuong bon toi moi la hai tac o day, ai ngo lai la ban. Toi ne chi khi cua ban day, thuyen truong.\" Han ngung lai mot nhip day kich tinh, \"Chuc no som tan bien giua ngan sao.\"\n\nHan xoay nua vong nguoi, gio canh tay len nhu mot nhac truong roi ha xuong. Ket noi bi ngat.\n\nSi quan tac chien bao cao: \"Dich dang ap sat, thua thuyen truong.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDAKantaSentMe": {
+      "en": "The blood drains from the pirate captain's face. \"She ... did? But she said ... all was forgiven. She said it was balanced out, she said I made it up to her.\" $HeOrShe seems really worried. Better lay it on.",
+      "vi_old": "Sac mat ten thuyen truong hai tac cat khong con mot giot mau. \"Ba ta ... sai that sao? Nhung ba ta bao ... chuyen cu bo qua roi ma. Ba ta noi no xong roi, toi da chuoc loi roi ma.\" Trong han thuc su hoang so. Den luc don ep them roi.",
+      "opts_en": [
+        "\"Kanta never forgets. But if she hasn't killed you yet...\"",
+        "\"I could tell her I killed you. Change your name. Change your face. Stay far away.\""
+      ],
+      "opts_vi_old": [
+        "\"Kanta khong bao gio quen. Nhung neu ba ta chua giet nguoi...\"",
+        "\"Toi co the bao ba ta la toi giet nguoi roi. Doi ten di. Doi mat di. Bien di that xa.\""
+      ]
+    },
+    "gaDAKantaSentMe1": {
+      "en": "\"... Then,\" the pirate, almost in tears, completes your sentence, \"... she must want me alive for some reason. And I'm only useful to her if I'm alive, right?\" A deep breath. \"That makes sense. I owe her still. I always will. But she'll see how loyal I am, right? You'll tell her I'm loyal?\" The pirate looks to you, pleading.",
+      "vi_old": "\"... Thi,\" ten hai tac gan nhu roi nuoc mat, noi tiep cau cua ban, \"... han ba ta van con can toi song vi ly do nao do. Ma toi chi co ich voi ba ta khi con song, phai khong?\" Han hit mot hoi sau. \"Nghe hop ly. Toi van mac no ba ta. Mai mai nhu vay. Nhung ba ta se thay toi trung thanh the nao, phai khong? Ban se noi voi ba ta la toi trung thanh chu?\" Ten hai tac nhin ban, day van nai.",
+      "opts_en": [
+        "\"Absolutely loyal.\""
+      ],
+      "opts_vi_old": [
+        "\"Tuyet doi trung thanh.\""
+      ]
+    },
+    "gaDAKantaSentMe1a": {
+      "en": "You manage to extricate yourself from comms link-up with the blubbering pirate captain just as your operations chief confirms that a cargo drone has delivered a package from the lead pirate ship.",
+      "vi_old": "Ban co gang rut lui khoi kenh lien lac voi ten thuyen truong hai tac dang khoc loc tham thiet dung luc truong ban tac chien xac nhan mot drone van tai da giao goi hang tu con tau chi huy cua chung.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDAKantaSentMe2": {
+      "en": "\"Yes, yes. Yes yes yes. That might work. And- yes, if I give you whatever this stupid thing is, you’ll do this? Tell her you saw me die?\" The pirate captain looks to you, pleading.",
+      "vi_old": "\"Phai, phai. Phai roi, phai roi. Cach do co khi duoc day. Ma - phai, neu toi dua ban cai thu ngu ngoc do, ban se lam that chu? Bao voi ba ta la ban da tan mat thay toi chet?\" Ten hai tac nhin ban, day van nai.",
+      "opts_en": [
+        "\"I'm picturing it right now.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi dang hinh dung ra canh do ngay luc nay day.\""
+      ]
+    },
+    "gaDAKantaSentMe2a": {
+      "en": "\"Wonderful!\" $HeOrShe looks as though an enormous weight has lifted off $hisOrHer shoulders. \"Thank you for ... for this opportunity. Freedom! At last!\"\n\nOnly the promise that you'll make up a good story about how they went out guns ablaze gets the pirate captain off the comms. You sigh, and just then your operations chief pings your attention to note that a cargo drone has delivered a package from the lead pirate ship.",
+      "vi_old": "\"Tuyet voi!\" Trong nhu mot ganh nang khong lo vua duoc trut khoi vai ten hai tac. \"Cam on ban vi ... vi co hoi nay. Tu do! Cuoi cung cung duoc tu do!\"\n\nPhai hua rang ban se bia ra mot cau chuyen that oach ve viec han da nga xuong voi nong sung ruc lua thi ten thuyen truong hai tac moi chiu ngat may. Ban tho dai, dung luc truong ban tac chien bao hieu mot drone van tai da giao goi hang tu con tau chi huy cua chung.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDAScavFleetEncounter": {
+      "en": "You've caught up with the scavengers who took the $gaDA_widgetNoArticle. You glance at the tactical report in the tense moments before comms link-up. They're an armed fleet, but not heavily, and you're far from the core worlds. If you were to attack this fleet and prevail, you are unlikely to face serious repercussions from any major faction, or even the independent polities. \n\nStill. No matter how tight the infosec or how loyal the crew, dark rumors always swirl in the wake of bloodthirsty captains. The incoming comms request light blinks at you.",
+      "vi_old": "Ban da duoi kip dam nhat xac lay di $gaDA_widgetNoArticle. Ban luot mat qua bao cao tac chien trong khoanh khac cang thang truoc khi ket noi lien lac. Do la mot ham doi co vu trang, nhung khong qua manh, va ban dang o rat xa cac hanh tinh loi. Neu tan cong va thang tran, ban kho long phai chiu hau qua nghiem trong tu bat ky phe lon nao, tham chi ca cac chinh the Independents.\n\nDu vay. Bat ke bao mat thong tin chat che hay thuy thu doan trung thanh den dau, nhung tin don den toi van luon deo bam phia sau nhung thuyen truong khat mau. Den bao yeu cau lien lac dang nhap nhay truoc mat ban."
+    },
+    "gaDAScavOpenComm": {
+      "en": "An image of $personName, commander of the independent scavenger fleet, coalesces before you. In just a look, you can see in $hisOrHer eyes that you both understand the stakes in meeting a stranger in the dark volume outside the core worlds. \n\n\"Bright stars, captain,\" $heOrShe says in greeting. \"What brings you to this humble orbit?\"",
+      "vi_old": "Hinh anh cua $personName, chi huy ham doi nhat xac doc lap, dan hien ra truoc mat ban. Chi qua mot anh nhin, ca hai deu hieu ro muc do rui ro khi cham mat mot ke la giua vung khong gian toi tam ben ngoai cac hanh tinh loi.\n\n\"Anh sao sang choi, thuyen truong,\" nguoi do len tieng chao. \"Gio nao dua ban den quy dao khiem ton nay the?\"",
+      "opts_en": [
+        "\"You found something I need. Let's make a deal.\"",
+        "\"I want what you found. Send it over. Those are my only terms.\"",
+        "\"Say, aren't you $personName?\" (bluff)"
+      ],
+      "opts_vi_old": [
+        "\"Ban tim thay thu toi can. Hay thoa thuan di.\"",
+        "\"Toi muon thu ban tim duoc. Chuyen no qua day. Do la dieu kien duy nhat.\"",
+        "\"Khoan da, khong phai ban la $personName sao?\" (lua bip)"
+      ]
+    },
+    "gaDAScavBuy": {
+      "en": "You begin to negotiate, a game you both know, and argue that if they sell this item of unknown provenance to you now, you can help them avoid a long trip back to the core worlds, at which point they'd only have to waste more time and fuel shopping around to find the right buyer. Captain $personLastName counters, \"It is clear that you have a buyer in mind. Why not divulge their comms ID for a cash payment?\" You shake your head, and explain that the exclusive relationship you have is worth more than the one job. \n\nThe negotiation goes back and forth, both parties acknowledging the commercial interest of the other by various points, until the independent captain comes to a price for the $gaDA_widgetNoArticle.\n\n\"I think $gaDA_scavPayment credits is more than fair,\" $heOrShe says with that touch of finality which signals that this negotiation is at its end.",
+      "vi_old": "Ban bat dau dam phan - tro choi ma ca hai deu ranh re - va lap luan rang neu ban mon do khong ro nguon goc nay cho ban ngay bay gio, ho se do duoc chuyen di dai ve cac hanh tinh loi, roi lai ton them thoi gian va nhien lieu chay rong tim dung nguoi mua. Thuyen truong $personLastName phan bac: \"Ro rang ban da co san khach mua. Sao khong tiet lo ID lien lac cua ho de doi lay tien mat?\" Ban lac dau, giai thich rang moi quan he doc quyen cua ban con gia tri hon nhieu so voi mot phi vu le te.\n\nCuoc thuong luong dien ra qua lai, ca hai ben deu cong nhan loi ich thuong mai cua nhau qua tung luan diem, cho toi khi vi thuyen truong doc lap chot gia cho $gaDA_widgetNoArticle.\n\n\"Toi nghi $gaDA_scavPayment Credits la qua cong bang,\" nguoi do noi voi giong dieu dut khoat, bao hieu man mac ca da den hoi ket.",
+      "opts_en": [
+        "Agree to their price",
+        "Decline, it’s simply not worth it"
+      ],
+      "opts_vi_old": [
+        "Dong y muc gia do",
+        "Tu choi, cai gia do khong dang"
+      ]
+    },
+    "gaDAScavThreatenScavStronger": {
+      "en": "The scavenger captain folds $hisOrHer arms and gives the smallest of nods to someone off-screen. \"I see,\" $heOrShe says, \"We're going to do it like that. Well, let's not waste time. Time is money, and fighting is a good way for everyone to lose a lot of both.\"\n\n\"You can pay me $gaDA_scavPaymentHigh credits for my work, and then I will surrender to you this 'thing'. Or you can try to attack my fleet and waste a lot more money than that sum. My tactical projections do not estimate a great chance of victory for your $shipOrFleet.\"\n\n\"So, how's it going to be?\"",
+      "vi_old": "Thuyen truong nhat xac khoanh tay, khe gat dau voi mot nguoi dung ngoai khung hinh. \"Hieu roi,\" nguoi do noi, \"Chung ta se choi theo kieu do. Duoc thoi, dung lang phi thoi gian. Thoi gian la tien bac, con danh nhau la cach tot nhat de ca hai ben cung mat trang ca hai thu.\"\n\n\"Ban co the tra toi $gaDA_scavPaymentHigh Credits cho cong suc cua toi, roi toi se giao cho ban cai 'thu do'. Hoac ban co the thu tan cong ham doi cua toi va nung chay nhieu tien hon the gap boi. Mo phong tac chien cua toi khong danh gia cao co hoi thang cua $shipOrFleet ban dau.\"\n\n\"Vay, chot the nao day?\"",
+      "opts_en": [
+        "Pay $gaDA_scavPaymentHigh credits to receive the mission target",
+        "Refuse and prepare to attack"
+      ],
+      "opts_vi_old": [
+        "Tra $gaDA_scavPaymentHigh Credits de nhan muc tieu nhiem vu",
+        "Tu choi va chuan bi tan cong"
+      ]
+    },
+    "gaDAScavThreatenScavSame": {
+      "en": "The scavenger captain folds $hisOrHer arms and gives the smallest of nods to someone off-screen. \"I see,\" $heOrShe says, \"We're going to do it like that. Well, let's not waste time. Time is money, and fighting is a good way for everyone to lose a lot of both.\"\n\n\"You can pay me $gaDA_scavPaymentHigh credits for my work, and then I will surrender to you this 'thing'. Or you can try to attack my fleet and waste a lot more money than that sum. My tactical projections do not estimate a great chance of victory for your $shipOrFleet.\"\n\n\"So, how's it going to be?\"",
+      "vi_old": "Thuyen truong nhat xac khoanh tay, khe gat dau voi mot nguoi dung ngoai khung hinh. \"Hieu roi,\" nguoi do noi, \"Chung ta se choi theo kieu do. Duoc thoi, dung lang phi thoi gian. Thoi gian la tien bac, con danh nhau la cach tot nhat de ca hai ben cung mat trang ca hai thu.\"\n\n\"Ban co the tra toi $gaDA_scavPaymentHigh Credits cho cong suc cua toi, roi toi se giao cho ban cai 'thu do'. Hoac ban co the thu tan cong ham doi cua toi va nung chay nhieu tien hon the gap boi. Mo phong tac chien cua toi khong danh gia cao co hoi thang cua $shipOrFleet ban dau.\"\n\n\"Vay, chot the nao day?\"",
+      "opts_en": [
+        "Pay $gaDA_scavPaymentHigh credits to receive the mission target",
+        "Refuse and prepare to attack"
+      ],
+      "opts_vi_old": [
+        "Tra $gaDA_scavPaymentHigh Credits de nhan muc tieu nhiem vu",
+        "Tu choi va chuan bi tan cong"
+      ]
+    }
+  }
+}

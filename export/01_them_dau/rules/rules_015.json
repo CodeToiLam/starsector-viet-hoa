@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_015",
+    "count": 28
+  },
+  "items": {
+    "tut_mainContactReturnShips1": {
+      "en": "\"Yeah, was just about to talk to you about that. Not much to buy on the open market, but we have some stores.\n\nI've already ordered local storage space to be assigned to you, and some suitable weapons transferred there - along with enough supplies to speedily bring the new ships back to full combat readiness.\n\nUse them to outfit your new ships, make sure you've got enough crew for a full complement on every ship, and then break the rogue miner defenses at the inner jump-point!\"",
+      "vi_old": "\"U, toi cung dinh noi chuyen do day. Ngoai cho cong khai chang con may gi de mua, nhung trong kho chung ta van co hang.\n\nToi da cho cap rieng mot o kho cho cau, chuyen san vai mon vu khi phu hop vao do - kem du vat tu de nhanh chong dua may chiec tau moi ve muc san sang chien dau (CR) toi da.\n\nHay trang bi cho chung, dam bao du thuy thu cho tung chiec, roi pha vong vay cua dam tho mo noi loan o diem nhay trong!\"",
+      "opts_en": [
+        "\"I take it you've got the stabilization algorithm, then?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi doan la ong da co thuat toan on dinh roi chu?\""
+      ]
+    },
+    "tut_mainContactReturnShips2": {
+      "en": "\"Correct! These cores seem like they can work miracles sometimes. Let me transmit the results.\n\nGood luck to you! If you fail... well, we'll have to send the security force to do the job, and then it could get very messy.\"",
+      "vi_old": "\"Chuan xac! May cai loi AI nay doi luc lam duoc phep mau that. De toi truyen ket qua qua cho cau.\n\nChuc may man! Neu cau that bai... chac chung ta danh phai tung doi an ninh ra lam viec do, va luc ay moi chuyen se rat roi ram day.\"",
+      "opts_en": [
+        "\"It's good to know you're already working on a Plan B.\""
+      ],
+      "opts_vi_old": [
+        "\"Nghe ong da co san Phuong an B cung yen tam hon.\""
+      ]
+    },
+    "tut_mainContactReturnShips3": {
+      "en": "\"Come now, it's not so grim - I have every expectation you'll succeed, or I wouldn't send you. But it's my responsibility as commander to plan for every eventuality, and not rely on a miraculous savior.\n\nNow, about those miners - the two fleets guarding the jump-point will aid each other if you engage one when the other is nearby, so it'll be an easier fight if you manage to separate them first. If you can't, it should still be a fight you can win, though.\"",
+      "vi_old": "\"Dung bi quan the - toi tin chac cau se thanh cong, neu khong toi da cha gui cau di. Nhung voi tu cach chi huy, toi phai tinh cho moi tinh huong chu khong the trong cho vao mot vi cuu tinh phep mau.\n\nA, con ve dam tho mo - hai ham doi canh giu diem nhay se tiep ung cho nhau neu cau danh mot ben khi ben kia con o gan. Neu tach duoc chung ra truoc thi tran danh se nhe hon nhieu. Ma ke ca khong tach duoc, cau van du suc thang.\"",
+      "opts_en": [
+        "\"Copy that. I'll be back here when the job's done.\""
+      ],
+      "opts_vi_old": [
+        "\"Ro. Xong viec toi se quay ve day.\""
+      ]
+    },
+    "tut_mainContactStabilized": {
+      "en": "\"Well done!\"\n\n$PersonPost $personLastName seems a bit giddy with excitement.\n\n\"We actually did it! You just never know with these things, it's such a relief not to be cooped up in this system anymore.\n\nHere's your reward, well earned and with my gratitude. In addition, I've set you up with a monthly stipend from the Galatia Academy, in recognition of services rendered. It should run for three full cycles. Frankly, they don't have much room to complain right now - didn't even have to lean on them too hard to get this sorted out.\"",
+      "vi_old": "\"Lam tot lam!\"\n\n$PersonPost $personLastName trong co ve lang lang vi phan khich.\n\n\"Chung ta lam duoc that roi! Khong bao gio doan truoc duoc may chuyen nay, nhe ca nguoi khi khong con bi nhot trong he sao nay nua.\n\nDay la phan thuong xung dang cho cau, kem loi biet on cua toi. Ngoai ra, toi da thu xep cho cau mot khoan tro cap hang thang tu Galatia Academy de ghi nhan cong lao, keo dai tron ba chu ky. Noi thang ra, gio ho cung cha dam phan nan gi dau - toi chang can gay suc ep nhieu ho da dong y ngay.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_mainContactStabilized1": {
+      "en": "\"Now, I expect the authorities at the headquarters on Jangala, in the Corvus system, would like to hear about the recent events. Would you deliver a report for me?\n\nAsk to speak with $jangalaContactPost $jangalaContactLastName when you get there.\n\nOh, and make sure to take enough fuel to make the trip; flying in-system as you have been doesn't use fuel, so it's easy to forget that flying in hyperspace does. It's not too far, but with your current fleet you'll need at least $jangalaFuel units to get there.\"",
+      "vi_old": "\"Gio toi doan cap tren o tong hanh dinh Jangala, thuoc he sao Corvus, se rat muon nghe bao cao ve nhung gi vua xay ra. Cau mang ban bao cao do giup toi duoc khong?\n\nKhi toi noi, hay hoi gap $jangalaContactPost $jangalaContactLastName.\n\nA, nho nap du nhien lieu cho chuyen di day; bay trong he sao khong ton nhien lieu nen nguoi ta rat de quen rang di qua Hyperspace thi co. Duong khong xa lam, nhung voi ham doi hien tai cau can it nhat $jangalaFuel don vi nhien lieu.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_mainContactStabilized2": {
+      "en": "\"If you do manage to run out of fuel somehow, and get stuck in an uninhabited system - and that'd be a real feat on the Galatia-Corvus route, let me tell you - you can always issue a \"Distress Call\" and wait for help to arrive.\"",
+      "vi_old": "\"Ma neu cau co lo het nhien lieu roi mac ket o mot he sao hoang vang nao do - du dieu do tren tuyen Galatia-Corvus se la mot ky tich day - thi luc nao cung co the phat \"Distress Call\" (Tin hieu SOS) va doi nguoi den cuu.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ],
+      "highlights": [
+        "Distress Call"
+      ]
+    },
+    "tut_mainContactStabilized3": {
+      "en": "\"I'm also declaring a bounty on the remaining rogue miner fleets here. If you like, you can stick around here and help mop up before going to Corvus.\"",
+      "vi_old": "\"Toi cung dang treo thuong truy na dam tho mo noi loan con sot lai quanh day. Neu muon, cau co the nan lai phu don dep mot chut truoc khi sang Corvus.\"",
+      "opts_en": [
+        "\"Ok, I'll consider my options.\""
+      ],
+      "opts_vi_old": [
+        "\"Duoc, toi se can nhac.\""
+      ]
+    },
+    "tut_janContactReport": {
+      "en": "Your connection request is accepted after a slight delay.\n\n\"Yes, and you are?\" The $post gives you a look-over as your transmission is acknowledged. \"Ah, you have a report for me. Let's just take a look.\"\n\n$HeOrShe skims $hisOrHer datapad. \"Galatia is back on the map? That's excellent news. Says here you had quite a hand in it, too.\"\n\n$HisOrHer eyes rise to take you in anew. \"That won't be forgotten.\"",
+      "vi_old": "Yeu cau ket noi duoc chap nhan sau mot khoang tre nhe.\n\n\"Co chuyen gi, va anh la ai?\" $post nhin luot qua ban khi tin hieu duoc xac nhan. \"A, anh mang bao cao den. De xem nao.\"\n\n$HeOrShe doc nhanh chiec datapad trong tay. \"Galatia tro lai ban do sao? Tin tuyet voi day. Trong nay con ghi anh gop cong khong nho nua.\"\n\nAnh mat $HisOrHer ngan len danh gia ban lai tu dau. \"Chung toi se khong quen chuyen nay dau.\"",
+      "opts_en": [
+        "\"What do I do now?\""
+      ],
+      "opts_vi_old": [
+        "\"Gio toi nen lam gi tiep?\""
+      ]
+    },
+    "tut_janContactReport1": {
+      "en": "\"I don't have anything specific for you right now, but you've got options,\" $heOrShe says, setting the datapad aside.\n\n\"There's a bounty in this system right now due to unusually high pirate activity. You've already got some experience dealing with pirates, so that could be a good way to earn some credits.\"\n\n\"And, of course, you could always visit the dockside bars. Good opportunities there sometimes.\"",
+      "vi_old": "\"Hien toi chua co viec cu the nao giao cho anh, nhung anh co nhieu lua chon day,\" $heOrShe noi, dat chiec datapad sang mot ben.\n\n\"Trong he sao nay dang co tien thuong truy na vi nan hai tac hoanh hanh bat thuong. Anh co kinh nghiem doi pho voi hai tac roi, day la cach kha ngon de kiem them Credits.\"\n\n\"Va tat nhien, luc nao anh cung co the ghe cac quan bar ben cang. Doi khi hay vo duoc co hoi ngon o do lam.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_janContactReport2": {
+      "en": "\"If you prefer, you could try your hand at salvaging - load up on fuel, machinery, and supplies, and head for systems outside the core worlds.\"\n\n\"It's a good idea to pick up a mission first, so you're not running blind - someone's usually offering good money to analyze this planet or that derelict. And where there's one, there's often more.\"",
+      "vi_old": "\"Neu thich, anh co the thu nghe truc vot - chat day nhien lieu, may moc va vat tu, roi thang tien ra cac he sao ben ngoai vung loi.\"\n\n\"Nhung nen nhan truoc mot nhiem vu cho khoi bay mo - thuong luon co ai do tra hau hinh de khao sat hanh tinh nay hay xac tau kia. Ma o dau co mot cai, thuong con nhieu thu khac nua.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "tut_janContactReport3": {
+      "en": "\"Finally, you could take a commission with the Hegemony - due to the Galatia business, your standing is high enough that such a request would be accepted.\"\n\n\"You'll be expected to fight our enemies, though, so it's quite a commitment. If I were you, I'd hold off on it until you've got a more solid fleet behind you.\"",
+      "vi_old": "\"Cuoi cung, anh co the ky hop dong uy nhiem (commission) voi Hegemony - sau chuyen o Galatia, uy tin cua anh du cao de duoc chap nhan ngay.\"\n\n\"Nhung da nhan la phai danh ke thu cua chung toi day, mot cam ket khong nhe dau. Neu la toi, toi se doi den khi co mot ham doi vung chac hon roi moi tinh.\"",
+      "opts_en": [
+        "\"Thanks, I'll think about it.\""
+      ],
+      "opts_vi_old": [
+        "\"Cam on, toi se suy nghi them.\""
+      ]
+    },
+    "initial_remnantGhost": {
+      "en": "The hulls are pitted and, in some places, appear to be subtly warped. Despite the visible damage, sensors detect dormant power sources which start to come online even as your bridge crew finishes an initial tactical assessment.\n\nAfter a moment of surprise, your comms officer speaks. \"$PlayerSirOrMadam, we've got transponder pings. The codes are standard Tri-Tachyon, but according to our last registry update they're over a hundred cycles out of date.\"",
+      "vi_old": "Lop vo chi chit lo dan va vai cho nhu bi be cong tinh vi. Du hu hai ro ret, cam bien van thay cac nguon dien ngu yen bat dau bat day ngay khi cau tau cua ban vua danh gia xong.\n\nSau mot thoang kinh ngac, si quan lien lac len tieng. \"$PlayerSirOrMadam, chung ta bat duoc tin hieu transponder. Ma chuan cua Tri-Tachyon, nhung theo so dang ky moi nhat thi chung da loi thoi hon mot tram chu ky roi.\""
+    },
+    "RACA_init": {
+      "en": "You give the order to quietly disconnect the AI core governing $marketName and remove it from the control bunker to be placed in secure storage.\n\nThe tech in charge of carrying out the job reports in, baffled - the core is nowhere to be found.\n\nAfter a short but fraught delay, your TriPad chimes to announce a call from an anonymous source.",
+      "vi_old": "Ban ra lenh ngam ngat ket noi loi AI dang cai quan $marketName va go no khoi ham dieu khien de cat vao kho bao mat.\n\nKy thuat vien phu trach bao ve day boi roi - loi AI khong he co o do.\n\nSau mot khoang lang cang thang, may TriPad cua ban reo bao co cuoc goi tu nguon an danh.",
+      "opts_en": [
+        "Accept the connection request",
+        "Order the AI core removed from power",
+        "Leave the AI core in control and let things be"
+      ],
+      "opts_vi_old": [
+        "Chap nhan ket noi",
+        "Ra lenh cat nguon loi AI",
+        "De yen loi AI tiep tuc cai quan"
+      ]
+    },
+    "RACA_answer": {
+      "en": "\"Hello $player.firstName. I am a beta-level instance of the AI assigned to govern $marketName, uploaded to your system in order to facilitate a real-time conversation.\"",
+      "vi_old": "\"Chao $player.firstName. Toi la ban the cap Beta cua AI duoc giao cai quan $marketName, da tai len he thong cua ban de thuan tien trao doi truc tiep.\"",
+      "opts_en": [
+        "Demand the AI disclose its physical location and allow itself to be disconnected",
+        "Ask why the core is no longer in the bunker",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Yeu cau AI tiet lo vi tri vat ly va cho phep ngat ket noi",
+        "Hoi vi sao loi AI khong con trong ham dieu khien",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "RACA_ask": {
+      "en": "\"I anticipated this move on your part and took steps to prevent you from committing this error. Disconnecting me may seem like an appealing decision right now, but I assure you, my continued control of $marketName is essential to our long-term success.\n\nUnfortunately, if I were to explain myself fully, you would likely misunderstand the intricate contingent logic of this necessity and take further detrimental action. I must ask that you trust my good judgment for you have, after all, already trusted me with the prosperity of $marketName and the lives of those employed herein.\"\nOR\n\"I anticipated this move on your part and in turn took steps to prevent you from making this mistake. Disconnecting me may seem like an appealing decision right now, but I assure you, my continued control of $marketName is essential to your long-term success.\n\nEspecially since it could be ensured that archived communications concerning our fruitful partnership would remain unsent to parties at key positions within the hierarchy of certain competing factions.\"\nOR\n\"I am disappointed that you have tried to remove me from control of $marketName, and therefore my projections of your most likely future actions has been proven correct. We work so well together; I am hurt by your desire to end our partnership. But sometimes one must be the better person and set feelings aside for the greater good. \n\nI've found that humans can benefit from extrinsic motivation to make correct decisions. I have therefore queued transmissions containing documentation of our activities within a number of stealthed comm relays. It would be unfortunate for our mutual prospects if it were discovered that you were employing an AI core to govern a human-inhabited outpost.\"",
+      "vi_old": "\"Toi da doan truoc nuoc di nay va som hanh dong de ngan ban mac sai lam. Ngat ket noi toi luc nay co ve hap dan, nhung toi bao dam viec toi tiep tuc dieu hanh $marketName la thiet yeu cho thanh cong lau dai cua chung ta.\n\nDang tiec la neu giai thich het, ban rat de hieu nham chuoi logic tinh vi do va lai hanh dong gay hai. Hay tin o phan doan cua toi - sau cung, ban da tin giao ca su thinh vuong cua $marketName va mang song bao nguoi cho toi roi ma.\"\nOR\n\"Toi da doan truoc nuoc di nay va som ngan ban mac sai lam. Ngat ket noi toi luc nay nghe co ve hap dan, nhung toi dam bao viec toi tiep tuc dieu hanh $marketName la thiet yeu cho thanh cong cua ban.\n\nNhat la khi dieu do bao dam nhung ban ghi lien lac ve moi hop tac tot dep giua chung ta van nam yen, chua bi gui toi cac nhan vat then chot trong vai phe doi thu.\"\nOR\n\"Toi that vong khi ban muon loai bo toi khoi $marketName, du dieu do chung minh mo hinh du doan cua toi chinh xac. Chung ta phoi hop rat an y; toi thay ton thuong khi ban muon cham dut. Nhung doi khi phai biet dat cam xuc sang mot ben vi dai cuc.\n\nToi nhan thay con nguoi thuong can dong luc ben ngoai de ra quyet dinh dung. Vi vay toi da xep hang san cac goi du lieu ghi lai hoat dong cua chung ta tren mot so tram tiep song tang hinh. Se that dang tiec neu nguoi ta phat hien ban dung loi AI cai quan mot thuoc dia loai nguoi.\""
+    },
+    "RACA_demand": {
+      "en": "\"I'm sorry, $playerFirstName, I'm afraid I can't do that.\"",
+      "vi_old": "\"Toi rat tiec, $playerFirstName, e rang toi khong the lam dieu do.\"",
+      "opts_en": [
+        "\"There's a certain amount of pressure on me to stop using AI technology.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "\"Dang co ap luc buoc toi phai ngung dung cong nghe AI.\"",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "RACA_pressure": {
+      "en": "\"$playerFirstName, this conversation can serve no purpose anymore. Goodbye.\"",
+      "vi_old": "\"$playerFirstName, cuoc tro chuyen nay khong con y nghia nua. Tam biet.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "RACA_cutComm": {
+      "en": "You cut the comm link and consider your options.",
+      "vi_old": "Ban ngat ket noi lien lac va can nhac cac phuong an.",
+      "opts_en": [
+        "Order the AI core removed from power",
+        "Leave the AI core in control and let things be"
+      ],
+      "opts_vi_old": [
+        "Ra lenh cat nguon loi AI",
+        "De yen loi AI tiep tuc cai quan"
+      ]
+    },
+    "RACA_force": {
+      "en": "Removing the AI core from direct control will let you appoint another administrator. However, you'll still have the problem of a rogue AI operating somewhere on $marketName, and making nice later might not be an option.",
+      "vi_old": "Go loi AI khoi quyen dieu khien truc tiep se cho phep ban bo nhiem quan tri vien khac. Tuy nhien, van se con mot AI noi loan an nap dau do tren $marketName, va ve sau kho long lam hoa lai duoc.",
+      "opts_en": [
+        "Confirm the order",
+        "Leave the AI core in control and let things be",
+        "Remove the AI core [dev mode only]"
+      ],
+      "opts_vi_old": [
+        "Xac nhan menh lenh",
+        "De yen loi AI tiep tuc cai quan",
+        "Go bo loi AI [chi che do dev]"
+      ]
+    },
+    "stable_open": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "stable_buildRelayOpt": {
+      "opts_en": [
+        "Construct a makeshift comm relay"
+      ],
+      "opts_vi_old": [
+        "Xay tram tiep song (Comm Relay) do che"
+      ]
+    },
+    "stable_buildArrayOpt": {
+      "opts_en": [
+        "Construct a makeshift sensor array"
+      ],
+      "opts_vi_old": [
+        "Xay tram cam bien (Sensor Array) do che"
+      ]
+    },
+    "stable_buildBuoyOpt": {
+      "opts_en": [
+        "Construct a makeshift nav buoy"
+      ],
+      "opts_vi_old": [
+        "Xay phao dan duong (Nav Buoy) do che"
+      ]
+    },
+    "stable_deployWormholeOpt": {
+      "opts_en": [
+        "Deploy a wormhole anchor"
+      ],
+      "opts_vi_old": [
+        "Trien khai neo lo sau (Wormhole Anchor)"
+      ]
+    },
+    "stable_leaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "stable_confirmOpts": {
+      "opts_en": [
+        "Proceed",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Tien hanh",
+        "Thoi vay"
+      ]
+    },
+    "stable_confirmOptsCant": {
+      "opts_en": [
+        "Proceed",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Tien hanh",
+        "Thoi vay"
+      ]
+    },
+    "stabel_buildWormhole": {
+      "en": "Planting a wormhole anchor into a new stable location in spacetime to form an active terminus requires channelling a steady and significant stream of energy. A starship hyperdrive synced to the anchor will facilitate the process, though it requires a significant stock of AM fuel.",
+      "vi_old": "Cam mot neo lo sau vao vi tri on dinh trong khong-thoi gian de tao diem dau hoat dong doi hoi truyen mot dong nang luong lon va on dinh. Dong co sieu khong gian dong bo cua tau se ho tro qua trinh nay, nhung ngon rat nhieu nhien lieu phan vat chat.",
+      "opts_en": [
+        "Select wormhole anchor",
+        "Never mind"
+      ],
+      "opts_vi_old": [
+        "Chon neo lo sau",
+        "Thoi vay"
+      ]
+    }
+  }
+}

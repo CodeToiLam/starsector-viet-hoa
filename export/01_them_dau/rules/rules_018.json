@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_018",
+    "count": 16
+  },
+  "items": {
+    "saic_openDialog": {
+      "opts_en": [
+        "Place the Tri-Tachyon case into the shielded crate and send it off as soon as possible",
+        "Take the AI core for yourself",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Dat chiec hop Tri-Tachyon vao thung chan nhieu va gui di som nhat co the",
+        "Lay AI Core do cho rieng minh",
+        "Roi di"
+      ]
+    },
+    "saic_initialText": {
+      "en": "Your $shipOrFleet arrives at the coordinates provided by the scientist $saic_marketOnOrAt $saic_marketName, and just as $saic_heOrShe said, there is an impressive bounty of Domain-era goods and technology in nearly pristine condition. And in the middle of it all your salvage crew reports a cargo case bearing a Tri-Tachyon logo. It's emitting a bizarre, dynamic magnetic field extending two meters beyond the casing.\n\nIt's amazing that no one found this cache before, but then the long-range sensors did read it as a worthless debris cloud at first. The question is now, do you close the AI core into the shielded crate and send it off from your next port stop, or do you keep it for yourself? That scientist was surely no one important.",
+      "vi_old": "$shipOrFleet cua ban toi dung toa do ma nha khoa hoc $saic_marketOnOrAt $saic_marketName da cung cap, va dung nhu loi $saic_heOrShe noi, o day co mot kho hang hoa va cong nghe thoi Domain rat an tuong, gan nhu con nguyen ven. Nam ngay chinh giua la mot chiec thung hang mang logo Tri-Tachyon ma doi truc vot bao cao ve. No dang phat ra mot tu truong bien thien ky la vuon xa toi hai met ra ngoai lop vo.\n\nThat kho tin la chua tung co ai tim thay kho giau nay truoc do, nhung ma ngay ca he thong cam bien tam xa luc dau cung doc nham no thanh mot dam manh vun vo gia tri. Cau hoi dat ra luc nay la: ban se khoa AI Core nay vao thung chan nhieu roi gui di o tram cap cang tiep theo, hay giu lai cho rieng minh? Nha khoa hoc kia chac han chang phai nhan vat quan trong gi dau."
+    },
+    "saic_giveCoreSel": {
+      "en": "The shielded crate shuts with the sound of powered bolts sliding home. It sends off a one-time coded hyperwave burst. Confirmation, you suppose. It would have been good of that scientist to warn you about this little trick; hopefully no pirates - or anything else - was listening nearby.",
+      "vi_old": "Chiec thung chan nhieu dong sap lai cung tieng chot khoa dien tu truot vao vi tri. No lap tuc phat di mot xung hyperwave ma hoa dung mot lan. Tin hieu xac nhan, ban doan vay. Phai chi tay nha khoa hoc do canh bao truoc cho ban ve manh khoe nho nay; chi mong khong co hai tac - hay thu gi khac - dang lang nghe quanh day.",
+      "opts_en": [
+        "Loot the rest of the cache"
+      ],
+      "opts_vi_old": [
+        "Vet sach phan con lai cua kho giau"
+      ]
+    },
+    "saic_takeCoreSel": {
+      "en": "You open the Tri-Tachyon case and retrieve a single Alpha Core. It pulses with activity, and your smile is underlit by the cold, alien thoughts of the core. You order the scientist's shielded crate tossed out the airlock. If you want something done in this world, you'd best do it yourself.",
+      "vi_old": "Ban mo chiec hop Tri-Tachyon va lay ra mot Alpha Core. No dap nhip hoat dong, va nu cuoi cua ban duoc hat sang boi nhung suy nghi lanh leo, xa la cua loi tri tue do. Ban ra lenh nem chiec thung chan nhieu cua nha khoa hoc ra ngoai cua giam ap. O cai the gioi nay, muon viec gi duoc lam cho ra hon thi tot nhat tu tay minh lam lay.",
+      "opts_en": [
+        "Loot the rest of the cache"
+      ],
+      "opts_vi_old": [
+        "Vet sach phan con lai cua kho giau"
+      ]
+    },
+    "cryo_infoText": {
+      "en": "The long-haul cryosystems were built to last for centuries of interstellar travel so it's no surprise that most of the pod-support machinery reads as functional. While safe sleeper revival is beyond the capability of your fleet, a colony established within 10 light-years of this location could benefit from a huge influx in population if it built facilities to awaken long-haul sleepers.\n\nYour executive officer cautions that it's unknown whether having sleepers make up a large percentage of a colony's population would cause any physical or psychological issues down the line.",
+      "vi_old": "He thong bao quan dong lanh duong dai duoc che tao de ton tai hang the ky vuot khong gian giua cac vi sao, nen chang co gi la khi phan lon may moc nuoi buong ngu van bao hoat dong tot. Du viec danh thuc nguoi ngu an toan nam ngoai kha nang cua ham doi ban, mot thuoc dia thanh lap trong pham vi 10 nam anh sang tinh tu day co the don nhan mot lan song dan cu khong lo neu xay dung co so phuc hoi nguoi ngu duong dai.\n\nPho thuyen truong cua ban canh bao rang chua ai biet lieu viec de nguoi ngu chiem ti le qua lon trong dan so thuoc dia co gay ra van de the chat hay tam ly nao ve lau dai hay khong.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "cTap_defenderDesc": {
+      "en": "As your $shipOrFleet moves into a close holding orbit, an executive summary of the hypershunt's specifications is helpfully presented by your TriPad's pseudo-AI assistant.\n\nThe bridge sounds an alert as several previously undifferentiated shapes detach themselves from the superstructure and smoothly accelerate towards your fleet just as you finish reading, \"-and for reasons of safety, automated defense drones are no longer a standard feature.\"\n\nYour tactical officer waves for your attention, \"We're close enough to the magfield generated by the megastructure that the anticipated combat volume should be unaffected by the star's corona. Mostly. However,\" they examine their console, \"The hostiles, they're... unknown profile. Incoming fast.\" They are starting to look concerned, and in a brittle voice say, \"This might be something new, captain.\"",
+      "vi_old": "Khi $shipOrFleet cua ban di chuyen vao quy dao cho gan, tro ly gia-AI tren TriPad lich su hien thi ban tom tat thong so ky thuat cua tram hypershunt.\n\nDai chi huy vang len tieng bao dong khi mot vai hinh khoi truoc do hoa lan vao kien truc bat ngo tach khoi sieu cau truc va tang toc muot ma ve phia ham doi ban, dung luc ban vua doc toi dong: \"-va vi ly do an toan, drone phong thu tu dong khong con la trang bi tieu chuan nua.\"\n\nSi quan chien thuat vay tay goi su chu y cua ban: \"Chung ta o du gan tu truong do sieu cau truc tao ra nen vung giao tranh du kien se khong bi anh huong boi vanh nhat hoa cua ngoi sao. Phan lon la vay. Nhung ma,\" ho cui xuong bang dieu khien, \"muc tieu dich... cau hinh khong xac dinh. Dang lao toi rat nhanh.\" Guong mat ho bat dau hien ve lo ngai, roi bang giong cang cung noi: \"Co khi day la thu gi do hoan toan moi day, thuyen truong.\""
+    },
+    "cTap_defenderDesc2": {
+      "en": "As your $shipOrFleet moves into a close holding orbit, an executive summary of the hypershunt's specifications is helpfully presented by your TriPad's pseudo-AI assistant.\n\nThe bridge sounds an alert as a swarm of previously undifferentiated shapes detach themselves from the superstructure and begin to accelerate towards your fleet just as you finish reading, \"-and for reasons of safety, automated defense drones are no longer a standard feature.\"\n\nYour tactical officer waves for your attention, \"We're close enough to the magfield generated by the megastructure that the anticipated combat volume should be unaffected by the star's corona. Mostly. However,\" they examine their console, \"The hostiles, picking up AI War remnants, and...\" a brittleness enters their voice, \"Unknown... a couple unknown profiles. Incoming fast.\"",
+      "vi_old": "Khi $shipOrFleet cua ban di chuyen vao quy dao cho gan, tro ly gia-AI tren TriPad lich su hien thi ban tom tat thong so ky thuat cua tram hypershunt.\n\nDai chi huy vang len tieng bao dong khi ca mot bay hinh khoi truoc do hoa lan vao kien truc bat ngo tach khoi sieu cau truc va bat dau tang toc ve phia ham doi ban, dung luc ban vua doc toi dong: \"-va vi ly do an toan, drone phong thu tu dong khong con la trang bi tieu chuan nua.\"\n\nSi quan chien thuat vay tay goi su chu y cua ban: \"Chung ta o du gan tu truong do sieu cau truc tao ra nen vung giao tranh du kien se khong bi anh huong boi vanh nhat hoa cua ngoi sao. Phan lon la vay. Nhung ma,\" ho cui xuong bang dieu khien, \"muc tieu dich, bat duoc tin hieu tan du AI War, va...\" giong ho tro nen dut gay, \"Khong xac dinh... vai cau hinh hoan toan khong xac dinh. Dang lao toi rat nhanh.\""
+    },
+    "cTap_infoText": {
+      "en": "Salvage crews board the structure at key points and soon reports come in of extensive wear and damage. It is difficult to assess the entire structure in detail, but it is clear that it is not operable in its current state.\n\nHowever, as with most mega-scale Domain technology from the late pre-Collapse era, the $nameInText features fantastic self-repair capabilities which requires only sufficient resources to be made available.",
+      "vi_old": "Cac doi truc vot do bo len nhung diem then chot cua cau truc va som bao ve tinh trang hao mon, hu hai nghiem trong. Kho co the danh gia chi tiet toan bo cau truc, nhung ro rang no khong the van hanh o trang thai hien tai.\n\nTuy nhien, cung nhu hau het sieu cong nghe thoi Domain vao giai doan cuoi truoc Collapse, $nameInText so huu kha nang tu sua chua dang kinh ngac, chi can duoc cung cap du nguyen lieu la xong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "cTap_infoTextRepaired": {
+      "en": "This structure appears to be fully functional.",
+      "vi_old": "Cau truc nay co ve da hoat dong day du.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "cTap_infoTextBeingRepaired": {
+      "en": "This structure is currently undergoing automated self-repair which should be completed in short order.",
+      "vi_old": "Cau truc nay hien dang trong qua trinh tu sua chua tu dong va se som hoan tat.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "cTap_printEffect": {
+      "en": "Your TriPad chimes in with a helpful analysis: if brought online, this structure allows a colony within 10 light-years to establish 1 additional industry, provided it has a hypershunt tap installed and can maintain a healthy supply of transplutonics.\n\nAncient schematics in the TriPad's memory indicate a particular cargo area dedicated to storing these \"taps\", but salvage crews report that it is empty.\n\nThat Tri-Tachyon would have this information so readily available in their standard orbital works expert system database gives you just a moment of pause.",
+      "vi_old": "TriPad cua ban re len mot tieng bao kem phan tich huu ich: neu duoc kich hoat, cau truc nay cho phep mot thuoc dia trong pham vi 10 nam anh sang xay them 1 nganh cong nghiep nua, voi dieu kien thuoc dia do co lap dat hypershunt tap va duy tri duoc nguon cung transplutonics on dinh.\n\nBan ve co xua trong bo nho TriPad chi ra mot khoang hang dac biet dung de chua cac \"tap\" nay, nhung doi truc vot bao cao rang ben trong hoan toan trong rong.\n\nViec Tri-Tachyon co san thong tin nay trong co so du lieu he thong chuyen gia ve cong trinh quy dao tieu chuan khien ban khong khoi khung lai suy ngam mot thoang.",
+      "opts_en": [
+        "Offload sufficient resources to repair the structure",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Chuyen du nguyen lieu de sua chua cau truc",
+        "Roi di"
+      ],
+      "highlights": [
+        "hypershunt tap"
+      ]
+    },
+    "cTapRepairSel": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "cTapRepairInitText": {
+      "en": "Your crews finish offloading the raw materials and you send an activation signal to the structure's distributed repair nodes.\n\nThere's barely any reaction at first, just a smattering of previously undetected relays pinging one another through the superstructure. Your science officer assures you that the repair rate will increase exponentially, pulling up a display showing the relay pings expanding outward and the energy transmission curve steadily rising. After only minutes, despite little visual change, the overall heat output on sensors has increased dramatically. Whatever is quickening in the heart of this celestial machine...  \n\n\"Captain,\" your science officer interrupts your thoughts hesitantly, \"We may wish to pull the fleet back by a hundred klicks or so.\" You nod and give the order.\n\nThe $nameInText should be online in short order.",
+      "vi_old": "Thuy thu doan cua ban hoan tat viec do nguyen lieu tho, va ban gui tin hieu kich hoat toi cac nut sua chua phan tan cua cau truc.\n\nBan dau hau nhu chang co phan ung gi, chi co vai bo chuyen tiep chua tung duoc phat hien bat dau gui tin hieu qua lai khap sieu cau truc. Si quan khoa hoc tran an ban rang toc do sua chua se tang theo cap so nhan, dong thoi mo man hinh cho thay cac xung tin hieu dang lan rong ra ngoai va duong cong truyen tai nang luong tang deu dan. Chi sau vai phut, du be ngoai gan nhu chua thay doi gi, tong luong nhiet tren cam bien da tang vot mot cach khung khiep. Du thu gi dang tinh giac trong trai tim co may thien the nay...\n\n\"Thuyen truong,\" si quan khoa hoc ngap ngung cat ngang dong suy nghi cua ban, \"Co le ta nen lui ham doi lai khoang mot tram cay so.\" Ban gat dau va phat lenh.\n\n$nameInText se som di vao hoat dong."
+    },
+    "oc_check": {
+      "en": "Your comm link buzzes angrily - it's a priority message from one of your fleet officers.",
+      "vi_old": "Bo lien lac reo len gay gat - mot tin nhan khan tu mot trong cac si quan ham doi cua ban.",
+      "opts_en": [
+        "Accept the comm request"
+      ],
+      "opts_vi_old": [
+        "Chap nhan ket noi"
+      ]
+    },
+    "oc_officerAnswerSelFirstComplaint": {
+      "en": "\"$PlayerSirOrMadam,\" $heOrShe begins with a stern look, \"I must respectfully inquire if you've lost confidence in my command ability.\"\n\n\"You've revoked my assignment to $reassignedShipName for a fleet action, then placed me back in command of the same vessel. This undermines my authority with subordinate officers and crew alike.\"\nOR\n\"I thank you for taking the time to personally discuss this matter,\" $heOrShe begins. \"You assigned me to $reassignedShipName, pulled me from command during battle, then re-assigned me to that same ship.\"\n\n\"$PlayerSirOrMadam, if I've let you down, I accept judgement and will take appropriate corrective action. But I cannot commit to your standards of excellence if you cannot commit me to a command.\"\nOR\n\"I wish only to serve with distinction, $playerSirOrMadam,\" $heOrShe says. \"But I cannot commit to the discipline and consistency required for successful command if you pull me from $reassignedShipName for combat, then place me back in command after it is concluded.\"\n\n\"With all due respect,\" $heOrShe says with a tone of self-justified affront, \"it makes me look bad. I am sure we both understand the importance of building a culture of respect in one's subordinates. I cannot do that if I am ordered absent for the most critical periods of leadership.\"\nOR\n\"$PlayerSirOrMadam, thank you for taking the time,\" $heOrShe begins.\n\n\"I wish to, respectfully, bring complaint regarding your order to assign me away from $reassignedShipName during an important combat action. I've put a great deal of effort into building a rapport with my junior officers and crew, and to appear to abandon them... $playerSirOrMadam, it has a negative impact on morale and readiness which does not meet my professional standards.\"",
+      "vi_old": "\"$PlayerSirOrMadam,\" $heOrShe mo loi voi ve mat nghiem nghi, \"toi xin phep hoi thang lieu ngai co mat niem tin vao nang luc chi huy cua toi khong.\"\n\n\"Ngai vua tuoc quyen chi huy con $reassignedShipName cua toi ngay truoc tran, roi lai giao tra sau do. Dieu nay lam suy giam uy tin cua toi truoc si quan cap duoi va thuy thu doan.\"\nOR\n\"Cam on ngai da danh thoi gian trao doi truc tiep,\" $heOrShe noi. \"Ngai giao toi chi huy $reassignedShipName, keo toi ra giua luc danh nhau, roi lai xep ve dung con tau do.\"\n\n\"$PlayerSirOrMadam, neu toi lam ngai that vong thi toi xin chiu ky luat. Nhung toi khong the giu chuan muc xuat sac neu chinh ngai khong kien dinh voi bo tri chi huy.\"\nOR\n\"Toi chi muon phuc vu xuat sac, $playerSirOrMadam,\" $heOrShe noi. \"Nhung toi khong the duy tri ky luat neu cu den tran danh la ngai keo toi khoi $reassignedShipName roi xong tran lai dat ve cho cu.\"\n\n\"Noi thang ra,\" giong $heOrShe day tu ai, \"chuyen do lam toi mat mat lam. Toi nghi ca hai deu hieu su ton trong tu cap duoi quan trong the nao - ma toi khong co duoc neu bi vang mat o giay phut then chot nhat.\"\nOR\n\"$PlayerSirOrMadam, cam on da nghe may,\" $heOrShe mo loi.\n\n\"Toi xin phep kien nghi ve viec ngai dieu toi khoi $reassignedShipName trong tran danh quan trong vua roi. Toi da bo nhieu cong suc gan ket voi anh em, de roi trong nhu bo roi ho... $playerSirOrMadam, chuyen do danh guc si khi va khong dung chuan muc nghe nghiep cua toi.\"",
+      "opts_en": [
+        "\"Acknowledged. I'll avoid unnecessary re-assignments in the future.\"",
+        "\"Look, I was just trying to save a bit on combat pay.\""
+      ],
+      "opts_vi_old": [
+        "\"Da ro. Toi se tranh thay doi nhan su khong can thiet nua.\"",
+        "\"Thoi nao, toi chi dinh tiet kiem chut tien phu cap chien dau thoi.\""
+      ]
+    },
+    "oc_officerAnswerSelComplainAgain": {
+      "en": "\"Look, $playerSirOrMadam. This has happened before and I can't do my job if you won't let me,\" $heOrShe says.\n\n\"It's not just a matter of credits, it's a matter of pride... and respect. If you can't respect me enough to lead in combat, then perhaps your organization is not the right place for my expertise.\"\nOR\n\"$PlayerSirOrMadam,\" $hisOrHer look is more than skeptical. \"I want to believe you, but I value actions over words. And with all due respect, I've heard these words from you before.\"\nOR\n\"I'm not in the business of making excuses, $playerSirOrMadam. What am I supposed to tell my subordinates? That you don't have confidence in my ability to lead them in combat?\"\n\n$HeOrShe shakes $hisOrHer head dismissively. \"I'm a professional. I cannot do my work if I am not treated as such.\"",
+      "vi_old": "\"Nghe nay, $playerSirOrMadam. Chuyen nay tung xay ra roi, va toi khong lam viec duoc neu ngai khong cho,\" $heOrShe noi.\n\n\"Khong chi la chuyen Credits, ma la long tu trong... va su ton trong. Neu ngai khong du tin tuong de toi chi huy ra tran, co le toi khong hop voi to chuc nay.\"\nOR\n\"$PlayerSirOrMadam,\" anh mat $hisOrHer day hoai nghi. \"Toi muon tin ngai lam, nhung toi tin hanh dong hon loi noi. Va noi that, toi nghe cau nay tu ngai roi.\"\nOR\n\"Toi khong quen vien co, $playerSirOrMadam. Toi biet noi gi voi thuoc ha day? Rang ngai khong tin toi du suc dan ho ra tran a?\"\n\n$HeOrShe lac dau ngan ngam $hisOrHer. \"Toi la nguoi chuyen nghiep. Khong the lam viec neu khong duoc doi xu dung muc.\"",
+      "opts_en": [
+        "\"Look, we're going to figure out how to make this work...\"",
+        "Accept the resignation with grace"
+      ],
+      "opts_vi_old": [
+        "\"Thoi nao, chung ta se tim cach de moi viec em xuoi...\"",
+        "Lich su chap nhan don xin nghi"
+      ]
+    }
+  }
+}

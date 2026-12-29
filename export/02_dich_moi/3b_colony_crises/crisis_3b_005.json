@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_005",
+    "count": 89
+  },
+  "items": {
+    "defaultSunGreeting": {
+      "en": "After an interminable wait watching volatiles futures scroll past the crest of the Tri-Tachyon corporation, the comm-link connects you with a perfectly coiffed junior secretary from the office of CEO Artemisia Sun.\n\n\"The Tri-Tachyon Corporation welcomes you to Eochu Bres. How can we help you today?\" \n\nNo human would be this cheerful. You realize that this is some kind of sub-delta holo-simulacrum interface.",
+      "opts": [
+        "\"I want to talk to Artemisia Sun.\"",
+        "\"Let me speak to a human.\"",
+        "Cut the comm link"
+      ]
+    },
+    "sunOfficeTalk": {
+      "en": "\"I'm sorry, captain.\" The sim produces a brilliant smile which conveys just enough guilt and self-doubt that you feel yourself feeling - no, you catch yourself. The sim has no emotions.\n\n\"I'm afraid I can't do that,\" it says pleasantly. Behind its words you sense a wall of cold machine intelligence. You could beg for days and the sim would not budge a centimeter.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "sunOfficeHuman": {
+      "en": "\"I'm sorry, captain.\" The sim produces a brilliant smile which conveys just enough guilt and self-doubt that you feel yourself feeling - no, you catch yourself. The sim has no emotions.\n\n\"I'm afraid I can't do that,\" it says pleasantly. Behind its words you sense a wall of cold machine intelligence. You could beg for days and the sim would not budge a centimeter.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "RayanArroyoDefaultGreeting": {
+      "en": "Your comms connect. \n\n\"Arroyo here. Who's talking?\"\n\nRayan Arroyo looks you over disapprovingly, as if examining a luxury starship hull for scratches.\nOR\n\"This better be good.\"\n\nRayan Arroyo looks you over disapprovingly, then says \"Remind me to take you shopping for a proper suit. I know a guy who can do wonders.\"\nOR\nThe animated logo of some Tri-Tachyon sub-department makes half of a rotation before the call is answered. \n\n\"Arroyo. Make it quick.\"\n\nHe looks you over, with a frown. \"Oh. You. What is it?"
+    },
+    "RayanArroyoDefaultBack": {
+      "en": "\"Okay.\" $heOrShe says, giving you a skeptical look. \"Perhaps there's a more profitable discussion we could have.\"\nOR\n$HeOrShe frowns. \"My time isn't cheap, you know.\"\nOR\n\"I should be charging by the minute,\" he says to himself.\nOR\n\"Sure,\" he says, with a skeptical look. \"What's your next pitch?\"\nOR\nHe simply sighs."
+    },
+    "ArroyoAskAboutInesis": {
+      "opts": [
+        "\"I'd like to ask you about Faro Inesis.\""
+      ]
+    },
+    "ArroyoAskAboutInesis1": {
+      "en": "He sighs.\n\n\"Isn't that nice. I suppose you won't let up until I tell you all about how I feel about him, is that right?\"",
+      "opts": [
+        "\"I just want to know if he can be trusted.\"",
+        "\"Correct. So how do you feel about him?\"",
+        "\"If it bothers you, I won't ask. Please accept my apologies.\""
+      ]
+    },
+    "ArroyoAskAboutInesis2a": {
+      "en": "He thinks for a moment.\n\n\"Yes and no. He'll uphold contracts and agreements, and he will tell you the truth. To the letter, at least. Maybe not the full picture, if you don't ask very carefully.\"\n\nArroyo frowns and looks away.\n\n\"But I'm not sure he... likes anything. For himself. He follows the trends and fashions, the popular holos. But it's other people's words, not his own. It's like...\"\n\nHe shakes his head.",
+      "opts": [
+        "\"It's like what?\""
+      ]
+    },
+    "ArroyoAskAboutInesis2b": {
+      "en": "\"Fine.\" He crosses his arms and looks away.\n\n\"Runs a tight operation. Efficient. Fantastic profit margins.\"\n\n\"But I'm not sure he... likes anything. For himself, I mean. He follows the trends and fashions, the popular holos. But it's other people's words, not his own. It's like...\"\n\nHe shakes his head.",
+      "opts": [
+        "\"It's like what?\""
+      ]
+    },
+    "ArroyoAskAboutInesis2b2": {
+      "en": "Arroyo looks back at you, through the link. Uneasy.\n\nThe silence draws out.\n\n\"I don't want to talk about Inesis. Running any good schemes? You owe me at least a commodity futures tip-off, I swear.\""
+    },
+    "ArroyoAskAboutInesis2c": {
+      "en": "Arroyo stares. The moment draws out.\n\n\"What are you doing?\"",
+      "opts": [
+        "\"Apologizing. I'm sorry to have upset you.\""
+      ]
+    },
+    "ArroyoAskAboutInesis3": {
+      "en": "He leans back, into shadow. His expression is hard to parse.\n\n\"Don't. I... don't like apologies.\"\n\nHe looks away, perhaps out his window at a gorgeous landscape.\n\n\"I don't want to talk about Inesis. Running any good schemes? You owe me at least a commodity futures tip-off, I swear.\""
+    },
+    "RayanArroyoAskAboutZGRoptB": {
+      "opts": [
+        "\"Have you had any dealing with Zunya Glamor-Rotanev?\""
+      ]
+    },
+    "RayanArroyoAskAboutZGRopt": {
+      "opts": [
+        "\"Have you had any dealing with Zunya Glamor-Rotanev?\""
+      ]
+    },
+    "RayanArroyoAskAboutZGR1": {
+      "en": "\"The Director of Special Acquisitions.\"\n\nHis eyes narrow.\n\n\"What'd you get into? You didn't agree to anything she offered, did you?\""
+    },
+    "ArroyoAskAboutZGRoptE": {
+      "opts": [
+        "\"I found a dead ship. Full of recordings of hatred for this Glamor-Rotanev.\""
+      ]
+    },
+    "ArroyoAskAboutZGRoptB": {
+      "opts": [
+        "\"She told me you didn't have the 'killer instinct for senior leadership'.\""
+      ]
+    },
+    "ArroyoAskAboutZGRoptA": {
+      "opts": [
+        "\"Not... exactly.\""
+      ]
+    },
+    "ArroyoAskAboutZGRoptC": {
+      "opts": [
+        "\"I, uh, couldn't say. I was interested in your impression of her.\""
+      ]
+    },
+    "ArroyoAskAboutZGRoptD": {
+      "opts": [
+        "\"You know what? Never mind.\""
+      ]
+    },
+    "ArroyoAskAboutZGRoptAresp": {
+      "en": "\"You did, didn't you.\" He glares. Then makes an exasperated sigh."
+    },
+    "ArroyoAskAboutZGRoptArespB": {
+      "en": "He glares at you for a moment. Then sighs, looking away."
+    },
+    "ArroyoAskAboutZGRoptEresp": {
+      "en": "\"Of course!\" Arroyo says with a laugh. \"Oh, that's our Zunya alright.\"\n\nHe takes a deep breath and rubs his forehead, suddenly somber. \"Let me tell you about her.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGRoptBresp": {
+      "en": "\"She would,\" he says.\n\n\"What I know is that business is about people. Business is deals, and people make deals. I'm a people person. That's why I'm looking out for you, $playerFirstName. Remember that.\"\n\nThen makes an exasperated sigh.\n\n\"Now. Glamor-Rotanev,\" he frowns and puts his hands together.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGRoptCresp": {
+      "en": "He glares at you for a moment. Then sighs, exasperated."
+    },
+    "ArroyoAskAboutZGRoptDresp": {
+      "en": "\"No, you can't just back out of this,\" he says with a glare. \"You need to know who you're dealing with.\"\n\nHe pauses for moment, considering you.\n\nThen sighs, exasperated.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGR2": {
+      "en": "\"What she believes is that if she makes a show of how much she doesn't care about anything, anyone, it'll look like she's the most ruthless and focused executive in the Company. Just see how much she's willing to destroy to succeed! There must be something to it, right?\"\n\nHe sits back, fists clenched. \"It's a waste of capital! Human resources, too. Do you know how expensive it is to train good techs, competent management? Of course loyalty can be bought, but then her performance gets attached to the Company brand and makes buying it more expensive for the rest of us. So now I'm paying higher labor premiums? To boost HER career?\""
+    },
+    "ArroyoAskAboutZGR2optC": {
+      "opts": [
+        "\"So her plan was to get those mercs killed?\""
+      ]
+    },
+    "ArroyoAskAboutZGR2optA": {
+      "opts": [
+        "\"I had no idea you were such a humanitarian.\""
+      ]
+    },
+    "ArroyoAskAboutZGR2optD": {
+      "opts": [
+        "\"Surely you can use this against her.\""
+      ]
+    },
+    "ArroyoAskAboutZGR2optB": {
+      "opts": [
+        "\"So her plan is to get me killed?\""
+      ]
+    },
+    "ArroyoAskAboutZGR3a": {
+      "en": "He gives you a look.\n\n\"Don't even start.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGR3b": {
+      "en": "\"Probably not.\" He gives you a look.\n\n\"But she'll use your death if she finds a way to make it useful. And she will.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGR3c": {
+      "en": "\"Probably not.\" He gives you a look.\n\n\"But she'll use their death if she finds a way to make it useful to her. And she will.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGR3d": {
+      "en": "He gives you a look.\n\n\"We'll see.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ArroyoAskAboutZGR4found": {
+      "en": "\"My advice is, if you get involved? Watch your back. Mind yourself. Don't trust her.\"\n\nHe looks away, thinking. His hands held together in front of his mouth, not quite the form of Luddic prayer.\n\n\"Seen a few fleet operators fall right off the map. She's looking for something. Big risk. I'd bet if I knew what it was I'd say it wasn't worth it.\"",
+      "opts": [
+        "\"We'll just have to find out.\"",
+        "\"Thank you for your warning.\"",
+        "\"She wants me to find something called the 'Threat'.\""
+      ]
+    },
+    "ArroyoAskAboutZGR4noOMKI": {
+      "en": "\"My advice is, if you get involved? Watch your back. Mind yourself. Don't trust her.\"\n\nHe looks away, thinking. His hands held together in front of his mouth, not quite the form of Luddic prayer.\n\n\"Seen a few fleet operators fall right off the map. She's looking for something. Big risk. I'd bet if I knew what it was I'd say it wasn't worth it.\"",
+      "opts": [
+        "\"We'll just have to find out.\"",
+        "\"Thank you for your warning.\"",
+        "\"She wants me to find something called the 'Threat'.\""
+      ]
+    },
+    "ArroyoAskAboutZGR4b": {
+      "en": "\"My advice is don't get involved. And you're not going to listen, are you.\"\n\nHe looks away, thinking. His hands held together in front of his mouth, not quite the form of Luddic prayer.\n\n\"Seen a few fleet operators fall right off the map. She's looking for something. Big risk. I'd bet if I knew what it was I'd say it wasn't worth it.\"",
+      "opts": [
+        "\"I'm going to find out.\"",
+        "\"I'll stay away.\" (lie)",
+        "\"...Thanks for the warning.\""
+      ]
+    },
+    "ArroyoAskAboutZGR5a": {
+      "en": "His eyes meet yours through the link.\n\n\"We won't. I'm going to be rich, get richer, and enjoy my splendid home. You can go do something very stupid if you have to. Just hope it doesn't get us all killed.\""
+    },
+    "ArroyoAskAboutZGR5c": {
+      "en": "His eyes meet yours through the link.\n\n\"That sounds like the third worst idea I've ever heard.\"",
+      "opts": [
+        "\"What are the first two?\"",
+        "Let it go"
+      ]
+    },
+    "ArroyoAskAboutZGR6b": {
+      "en": "He falls back in his chair with an unhappy sound.\n\n\"Not now.\""
+    },
+    "ArroyoAskAboutZGR6c": {
+      "en": "He leans back in his chair.\n\n\"Sure.\""
+    },
+    "ArroyoAskAboutZGR6d": {
+      "en": "He leans back in his chair.\n\n\"Sure.\""
+    },
+    "InesisGreetingDefault": {
+      "en": "The comms snap into focus.\n\n\"Let's deal,\" Inesis says without hesitation. You get the unnerving impression that he was expecting you."
+    },
+    "InesisGreetingDefaultAgain": {
+      "en": "The comms snap open.\n\n\"Back so soon,\" Inesis says with a hint of a smile."
+    },
+    "InesisZGRstartOpt": {
+      "opts": [
+        "\"Zunya Glamor-Rotanev told me to speak with you...\""
+      ]
+    },
+    "InesisZGRdiscussOpt": {
+      "opts": [
+        "\"I'd like to discuss items of interest to Director Glamor-Rotanev.\""
+      ]
+    },
+    "InesisAskWhatDoOpt": {
+      "opts": [
+        "\"What exactly is it you do? For Tri-Tachyon, I mean.\""
+      ]
+    },
+    "InesisOfferContactStart": {
+      "en": "\"Captain $PlayerName.\" \n\nInesis watches you with a customer-pleasing half smile. Waiting for you to respond, apparently.",
+      "opts": [
+        "\"Yes?\"",
+        "\"Um. Yes?\"",
+        "\"No.\""
+      ]
+    },
+    "InesisOfferContactStartA": {
+      "en": "\"I've been thinking,\" he says."
+    },
+    "InesisOfferContactStartB": {
+      "en": "\"I've been thinking,\" he says."
+    },
+    "InesisOfferContactStartC": {
+      "en": "The smile strains the exact same percent as the prime rate of the Investment Bank of Eochu Bres (IBEB). If you had to guess.\n\n\"I've been thinking,\" he says. \"And you should consider my thought before you say 'no'.\""
+    },
+    "InesisOfferContactStart2": {
+      "en": "\"We could work together, you and I. I could provide you with opportunities appropriate to your core competencies. I would pay well.\"\n\nHis smile creaks upward a step.\n\n\"I believe you will find that I will be able to open certain doors for you, in the future. If certain investments... mature.\"\n\nHe blinks, once. \"Consider it. That is all.\""
+    },
+    "InesisZGRhubStart": {
+      "en": "\"I'm always eager to discuss high-return initiatives,\" he says with a smile."
+    },
+    "InesisZGRhubTurnIn": {
+      "opts": [
+        "Select specimens to turn in"
+      ]
+    },
+    "InesisZGRhubBack": {
+      "opts": [
+        "\"Maybe later.\""
+      ]
+    },
+    "InesisZGRhubAutoExit": {
+      "en": "\"But if you have nothing for me... perhaps another time?\""
+    },
+    "InesisZGRstartOptSel": {
+      "en": "\"Indeed she has,\" he says with a smile.\n\n\"I am authorized to engage in limited discussion of certain key initiatives and I may offer payment in exchange for samples and artifacts of interest to Director Glamor-Rotanev.\"\n\n\"Do you have any samples or artifacts you wish to transfer to my care?\""
+    },
+    "InesisAskWhatDoSel": {
+      "en": "\"What is it I do? First, let me state that I welcome your engagement with the skillset I bring to our collaboration,\" he says. \"Such understanding is key to profitable utilization of human resources.\"\n\n\"I solve problems by developing solutions.\" A quick smile; he knows this means nothing.\n\n\"I anticipate operational inefficiencies and facilitate their aversion before negative contingencies harm the financial aims of the Tri-Tachyon corporation. My position requires the mindful application of creativity, initiative, and partnership-building.\"",
+      "opts": [
+        "\"I still have no idea what you do.\"",
+        "\"Are you... some kind of spy?\""
+      ]
+    },
+    "InesisAskWhatDo2a": {
+      "en": "\"Nonetheless, I consistently demonstrate a value-add to Director Glamor-Rotanev's section. So long as she is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through his salesman's persona."
+    },
+    "InesisAskWhatDo2b": {
+      "en": "He rubs his chin, making a show of thinking this over.\n\n\"I'll tell you this.\" He raises a confident finger. \"I consistently demonstrate value-add to Director Glamor-Rotanev's section. So long as she is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through."
+    },
+    "InesisAskWhatDo2aNoZGR": {
+      "en": "\"Nonetheless, I consistently demonstrate a value-add to the Special Acquisitions section. So long as my direct superior is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through his salesman's persona."
+    },
+    "InesisAskWhatDo2bNoZGR": {
+      "en": "He rubs his chin, making a show of thinking this over.\n\n\"I'll tell you this.\" He raises a confident finger. \"I consistently demonstrate value-add to the Special Acquisitions section. So long as my direct superior is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through."
+    },
+    "InesisTechTurnInResponseFirst": {
+      "en": "\"Excellent, excellent,\" his eyes flick rapidly.\n\n\"Director Glamor-Rotanev will be pleased, I'm sure of it.\""
+    },
+    "InesisTechTurnInResponseDefault": {
+      "en": "\"Excellent! I'm sure we can spin up several new initiatives based on this material,\" he says.\nOR\n\"Another excellent find, captain,\" he says with a smile. \"I can't wait to tell R&D.\"\nOR\n\"Wonderful! I'm sure the analysis projections will be even more exciting than the last set.\"\nOR\n\"Excellent! R&D is eager for more samples. More than eager- desperate!\"\n\nHe produces a laugh.\nOR\n\"Fantastic! You wouldn't believe how the project-leaders in R&D fight over sample access scheduling.\" He shakes his head, smiling.\n\n\"Well, this should calm them down a bit. For a little while, anyway.\"\nOR\n\"You'll be pleased to know that we've come up with new containment procedures for delivering the samples to R&D after the little accident last time.\"\n\nSeeing your expression, he adds, \"Don't worry, despite the breach in the hab-volume, all the samples were recovered. Eventually.\"\n\nHis confident smile re-asserts itself.\nOR\n\"With more samples like this,\" he says, \"we can expect that the next quarterly status report is going to show some very exciting projections.\"\n\nHe looks up and away for a moment, smiling to himself."
+    },
+    "InesisTechTurnInResponseThreat": {
+      "en": "\"A marvelous find, captain,\" he says. \"This is exactly what the Director has been searching for! She'll be so pleased, I'm sure of it.\"\n\nHis eyes beam with unnatural warmth."
+    },
+    "InesisTechTurnInResponseMonster": {
+      "en": "\"Oh, these samples are quite unique, aren't they,\" he says, quite pleased. \"The containment requirements are unusual! I can't wait to see what R&D makes of it all.\"\n\nHis habitual smile is untroubled."
+    },
+    "DEVzgrDevOption": {
+      "opts": [
+        "DEV zgr testing options"
+      ]
+    },
+    "DEVzgrDevOpts": {
+      "opts": [
+        "DEV give some special junk and set encountered weirdness",
+        "unset saidPitchElek",
+        "unset gaDHO_didEarlyElekConfront",
+        "unset did early Elek confront",
+        "toggle found Oneslaught",
+        "toggle elek mentioned patron",
+        "toggle elek revealed ZGR",
+        "back"
+      ]
+    },
+    "DEVzgrUnsetPitchElek": {
+      "en": "Done."
+    },
+    "DEVzgrUnsetDidTalk": {
+      "en": "Done."
+    },
+    "DEVzgrUnsetEarlyConfront": {
+      "en": "Done."
+    },
+    "DEVzgrToggleFoundOneslaughtOff": {
+      "en": "Done. UNSET"
+    },
+    "DEVzgrToggleFoundOneslaughtOn": {
+      "en": "Done. set TRUE"
+    },
+    "DEVzgrToggleElekMentionedOn": {
+      "en": "Done. set TRUE"
+    },
+    "DEVzgrToggleElekMentionedOff": {
+      "en": "Done. UNSET"
+    },
+    "DEVzgrToggleElekRevealedOn": {
+      "en": "Done. set TRUE"
+    },
+    "DEVzgrToggleElekRevealedOff": {
+      "en": "Done. UNSET"
+    },
+    "ZGRgreetingDefault": {
+      "en": "Your comms are routed through a secretary, either a holosim or product of uncanny cosmetic and behavior tuning, then, after a brief wait, the link blinks to Director Glamor-Rotanev.\n\n\"Captain $playerLastName,\" she says with diminishing breeziness."
+    },
+    "ZGRpostGADHOconfrontOpt": {
+      "opts": [
+        "\"I understand you've been funding Cornelius Elek. Giving him ideas.\""
+      ]
+    },
+    "ZGRtalkPostGADHOreturnOpt": {
+      "opts": [
+        "\"Academician Elek. You funded his research. And directed it.\""
+      ]
+    },
+    "ZGRtalkPostGADHOimplyOpt": {
+      "opts": [
+        "\"An Academician Elek said something funny- that he was being funded by Tri-Tachyon.\""
+      ]
+    },
+    "ZGRpostGADHOconfrontStart": {
+      "en": "The Director's face creates a smile.\n\n\"If that were true, I cannot imagine he was supposed to tell anyone.\"\n\nHer face, and tone, go blank again.\n\n\"You have something more to say about Academician Elek. Proceed.\""
+    },
+    "ZGRpostGADHOconfrontStartOptsA": {
+      "opts": [
+        "\"He was looking into an old sensor array. It found the Onslaught Mk.I.\""
+      ]
+    },
+    "ZGRpostGADHOconfrontStartOptsB": {
+      "opts": [
+        "\"He was looking into an old sensor array. He says it found something odd out there.\""
+      ]
+    },
+    "ZGRpostGADHOimplyStart": {
+      "en": "\"Oh?\" The Director's face is immobile.",
+      "opts": [
+        "\"Yes. I thought you might be involved.\""
+      ]
+    },
+    "ZGRpostGADHOimplyStartAlt": {
+      "en": "The Director's face is immobile.",
+      "opts": [
+        "\"You knew where it was. But did you know what it was?\""
+      ]
+    },
+    "ZGRpostGADHOimply2": {
+      "en": "\"What made you think that, I wonder,\" she says.",
+      "opts": [
+        "\"Because you're Tri-Tachyon's Director of 'Special Acquisitions'.\""
+      ]
+    },
+    "ZGRpostGADHOimply2heTold": {
+      "en": "\"What made you think that, I wonder,\" she says.",
+      "opts": [
+        "\"He pretty much just told me you were his secret patron.\""
+      ]
+    }
+  }
+}

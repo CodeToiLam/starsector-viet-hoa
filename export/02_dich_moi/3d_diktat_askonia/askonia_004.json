@@ -1,0 +1,417 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_004",
+    "count": 93
+  },
+  "items": {
+    "SD7SintelRao3a": {
+      "en": "\"Huh,\" he says, then stares off for a moment, thinking."
+    },
+    "SD7SintelRao3b": {
+      "en": "\"Huh,\" he says, then stares off for a moment, thinking.\n\n\"Huh.\" He looks back at you. \"Of course. I see. Nice work.\""
+    },
+    "SD7SintelRao3c": {
+      "en": "\"$TitleHeg.\" He sounds disappointed.\n\n\"Let me be solid with you for just a moment - I'm not asking the question because I don't know the answer, or have a pretty good idea what it is, anyway. I'm asking as an exercise in trust.\"\n\n\"If you want to do this,\" he waves his hand, taking in the Hegemony itself, perhaps. Or at least this particular scheme involving his work against the Sindrian Diktat. \"If you want to do this, you're going to have to be solid with me.\""
+    },
+    "SD7SintelRao2b": {
+      "en": "You watch as Rao takes in the file headers.\n\n\"All or nothing, huh,\" he mutters. Then looks back up at you. \"Where'd you get these?\""
+    },
+    "SD7SintelRaoOut": {
+      "en": "\"We should have results within ten shifts or so,\" he says, then looks up. \"Three days.\"\n\n\"Return to me soon. If these are what I think they are, Askonia is going to get interesting.\""
+    },
+    "SD7SintelOrcusRaoWait": {
+      "en": "\"And don't worry, $titleHeg,\" he says. \"My... people are still working on that Sindrian intel.\""
+    },
+    "SD7SintelOrcusRaoTrigger": {
+      "en": "After a short wait spent watching propaganda blurbs scroll past the crest of the Hegemony navy, the comm-link connects you with the office of Admiral Rao.\n\n\"$TitleHeg,\" he says. \"We have some intel to discuss.\"",
+      "opts": [
+        "\"The ANDRADA files.\""
+      ]
+    },
+    "SD7SraoDecrypt": {
+      "en": "\"Yes.\" A slow smile appears.\n\n\"I would like you to confirm these reports. Personally.\"\n\n\"The Hegemony is a blunt instrument, intelligence services included. If we started an official investigation, everyone will soon know why.\""
+    },
+    "SD7SraoDecrypt2b": {
+      "en": "\"It'd be convenient if you held a Hegemony commission, and may soon become necessary. Makes it easier to pay you, too. Consider it. I'll even help with the paperwork.\""
+    },
+    "SD7SraoDecrypt3": {
+      "en": "\"Before I get ahead of myself,\" he says, \"you should review the reports.\"\n\nHe taps an interface and your comms pings a file transfer.",
+      "opts": [
+        "Close the comms then open the files"
+      ]
+    },
+    "SD7SraoDecryptFinish": {
+      "en": "You transfer the files to a secure workspace accessible via your TriPad."
+    },
+    "SD7SraoFindOption": {
+      "opts": [
+        "\"I'd like to discuss the ANDRADA files.\""
+      ]
+    },
+    "SD7SraoPostFindOption": {
+      "opts": [
+        "\"I'd like to discuss the ANDRADA files.\""
+      ]
+    },
+    "SD7SraoDiscussFortunaOpt": {
+      "opts": [
+        "\"Fortuna Kato told me to give you her compliments.\""
+      ]
+    },
+    "SD7SraoDiscussFortunaNope": {
+      "en": "\"Did she,\" he says, not particularly pleased. \"How nice. Be sure to return them if you can be bothered.\""
+    },
+    "SD7SraoDiscussFortuna1": {
+      "en": "\"Did she,\" he says, not particularly pleased.",
+      "opts": [
+        "\"Is that strange?\"",
+        "\"So you know her?\"",
+        "\"I can only assume she knows your role here.\""
+      ]
+    },
+    "SD7SraoDiscussFortuna2a": {
+      "en": "\"No. She's telling me she's watching me,\" he says. \"Which she should be, of course.\""
+    },
+    "SD7SraoDiscussFortuna2b": {
+      "en": "\"We've met.\" He pauses, making it clear he does not intend to elaborate on this point."
+    },
+    "SD7SraoDiscussFortuna2c": {
+      "en": "\"Of course,\" he says, \"because she's not a fool, and Gens Kato has a relatively effective spy network.\""
+    },
+    "SD7SraoDiscussFortuna3": {
+      "en": "He grunts, dismissive.\n\n\"I'm sure she enjoys getting you to do her bidding. This changes nothing.\""
+    },
+    "SD7SraoDiscussNoCom": {
+      "en": "\"I don't have a reputation for being stickler for regulations, but I need you to hold a Hegemony commission before we have operational discussions concerning these matters.\"\n\nHe lets a hand drop on his desk.\n\n\"No exceptions.\""
+    },
+    "SD7SraoDiscussFirst": {
+      "en": "Orcus Rao sets down his datapad and puts his hands together.\n\n\"What about them?\""
+    },
+    "SD7SraoDiscussFirst2a": {
+      "opts": [
+        "\"What should I do?\""
+      ]
+    },
+    "SD7SraoDiscussFirst2b": {
+      "opts": [
+        "\"I've done some investigating. They're real.\""
+      ]
+    },
+    "SD7SraoDiscussFirst2c": {
+      "opts": [
+        "\"I've already confirmed all entries. They're real.\""
+      ]
+    },
+    "SD7SraoDiscussFirst3a": {
+      "en": "\"Find them,\" he says.\n\n\"I don't think this is the usual pack of lies from Dolos Macario. Not this time. But we need confirmation, and I'd prefer it be done with more subtlety than the Hegemony's usual 'finest' poking around in,\" he picks up the datapad and gives it a distasteful look, \"this list of backwaters.\"\n\nHe looks you over with a lingering look of disapproval.\n\n\"We should make sure you're prepared.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SraoDiscussFirst3b": {
+      "en": "He nods.\n\n\"Then we should make sure you're outfitted.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SraoDiscussFirst3c": {
+      "en": "\"Good initiative, $titleHeg,\" he says, allowing himself to produce a surprised look. \"Maybe I've grown to used to the Hegemony speed of doing things.\"\n\n\"Which, speaking of, brings me to the matter of some outfitting I had intended you receive to assist you in your investigation of the clones\" ",
+      "opts": [
+        "\"Outfitting?\""
+      ]
+    },
+    "SD7SraoGiveStartSupplies": {
+      "en": "Rao glances at his datapad, taps out some commands.\n\n\"My quartermaster will provide you with fuel and supplies. They're in a bay on Ragnar Complex I've assigned to you.\"\n\nHe puts the datapad down. \"That's it. Find all those clones, sons, whatever they are.\""
+    },
+    "SD7SraoGiveStartSuppliesB": {
+      "en": "Rao glances at his datapad, taps out some commands.\n\n\"My quartermaster will provide you with fuel and supplies. They're in a bay on Ragnar Complex I've assigned to you.\"\n\nHe puts the datapad down. \"Now about the clones.\""
+    },
+    "SD7SraoDiscuss": {
+      "en": "Orcus Rao sets down his datapad and puts his hands together.\n\n\"What about them?\""
+    },
+    "SD7SraoFindHubOptsDoneCheck": {
+      "en": "He considers for a moment, then says \"I believe we've discussed everything. For now.\""
+    },
+    "SD7SraoDiscussWhatDoOpt": {
+      "opts": [
+        "\"What should I do?\""
+      ]
+    },
+    "SD7SraoDiscussWhatDoOpt2": {
+      "opts": [
+        "\"Isn't... Ragnar Station a bit of a backwater?\""
+      ]
+    },
+    "SD7SraoDiscussHectorOpt": {
+      "opts": [
+        "\"I found Hector. Irkalla was a trap.\" (explain)"
+      ]
+    },
+    "SD7SraoDiscussAchillesOpt": {
+      "opts": [
+        "\"Achilles could be a problem. He's smart; navy-trained. And he keeps a cool head.\""
+      ]
+    },
+    "SD7SraoDiscussAchillesOptB": {
+      "opts": [
+        "\"Achilles could be a reformer. He'd be better for the Sector than Philip ever was.\""
+      ]
+    },
+    "SD7SraoDiscussJasonOpt": {
+      "opts": [
+        "\"Jason Andrada was on Qaras. He was dead when I arrived.\""
+      ]
+    },
+    "SD7SraoDiscussPericlesOpt": {
+      "opts": [
+        "\"I found Pericles. Someone shot him.\""
+      ]
+    },
+    "SD7SraoFindHubOptsBack": {
+      "opts": [
+        "\"Let's talk about something else.\" (back)"
+      ]
+    },
+    "SD7SraoFindHubOptsFinished": {
+      "en": "He consider for a moment, then says \"I believe we've discussed everything. For now.\""
+    },
+    "SD7SraoFindHubOptsDoneCheck2": {
+      "en": "\"You've done good work for the Hegemony,\" he says, and taps at his datapad. \"For your trouble.\"\n\n\"And you're going to see a lot more trouble before this is over, $TitleHeg $PlayerLastName. Watch your back.\""
+    },
+    "SD7SraoFindHubOptsDoneCheck2b": {
+      "en": "\"You've served the Hegemony,\" he says, and taps the datapad. \"For your trouble.\"\n\n\"You're going to see a lot more trouble before this is over, $TitleHeg $PlayerLastName. Watch your back.\""
+    },
+    "SD7SraoDiscussHector": {
+      "en": "You explain about the automated defenses and the personalized, pre-recorded messages. Your name could have been subbed into his speeches by an algorithm, but you suspect this was meant for you.\n\nRao nods, listening.\n\n\"Think he's Macario's pick?\"",
+      "opts": [
+        "\"Probably. Hector seems to believe everything Macario told him.\"",
+        "\"I'm not sure. Hector talks like a true believer in Andradism.\"",
+        "\"I don't think so. Hector seems sheltered. How could he lead an empire?\""
+      ]
+    },
+    "SD7SraoDiscussHector2a": {
+      "en": "\"Just imagine,\" he says, then shakes his head."
+    },
+    "SD7SraoDiscussHector2b": {
+      "en": "\"Would that not serve?\" His tone is rhetorical. "
+    },
+    "SD7SraoDiscussHector2c": {
+      "en": "\"With the help of Dolos Macario, I expect,\" he says."
+    },
+    "SD7SraoDiscussHector3": {
+      "en": "\"If Macario had direct control over every aspect of his upbringing, and ensured that everything he knows is what Macario wishes for him to know... and never more than Macario himself.\"\n\nRao returns his speculative look to meet yours.\n\n\"This is good. We'll work with it.\"",
+      "opts": [
+        "\"How is this good?\""
+      ]
+    },
+    "SD7SraoDiscussHector4": {
+      "en": "\"Put some kid raised in an asteroid eating nothing but Andradaism in charge of an empire?\"\n\nHe smiles. Like someone who's seen their opponent's force disposition - and has a plan.\n\n\"Good work, $titleHeg.\""
+    },
+    "SD7SraoDiscussPericlesDefault": {
+      "en": "\"Someone,\" Rao says, not quite asking a question. \"Did you find out who?\"",
+      "opts": [
+        "\"No. His... adoptive father, Maeus Moroz, didn't either.\""
+      ]
+    },
+    "SD7SraoDiscussPericlesDefault2": {
+      "en": "Rao nods, and glances at his datapad. Unconcerned.",
+      "opts": [
+        "Continue",
+        "\"Did you have Pericles killed?\""
+      ]
+    },
+    "SD7SraoDiscussPericlesA": {
+      "en": "\"Then,\" Rao says, unsurprised, \"for some reason, you tried to shoot Maeus Moroz.\"\n\nHe glances at his datapad.\n\n\"I'd prefer that you hadn't. He is,\" his look shifts to you for a moment, \"or was, useful.\""
+    },
+    "SD7SraoDiscussPericlesB": {
+      "en": "\"Then,\" Rao says, unsurprised, \"you shot Maeus.\"\n\nHe glances at his datapad.\n\n\"I'd prefer that you hadn't. He was useful.\""
+    },
+    "SD7SraoDiscussPericlesC": {
+      "en": "\"Then,\" Rao says, unsurprised, \"you destroyed the fleet of Maeus Moroz in space.\"\n\nHe glances at his datapad.\n\n\"I'd prefer that you hadn't. He was useful.\""
+    },
+    "SD7SraoDiscussPericlesDrink": {
+      "en": "\"Yes,\" Rao says, unsurprised.\n\n\"Then you sat at the bar and had a drink with Maeus Moroz.\"\n\nHis eyes lock on to you. The question is all in his look.",
+      "opts": [
+        "\"He blames Dolos Macario for the death of... his son.\""
+      ]
+    },
+    "SD7SraoDiscussPericlesDrink2": {
+      "en": "\"Good,\" says Rao.",
+      "opts": [
+        "Continue",
+        "\"Why is that good?\""
+      ]
+    },
+    "SD7SraoDiscussPericlesDrink3": {
+      "en": "\"Because Dolos Macario is the enemy,\" he says. \"And Maeus is not the forgiving type.\"",
+      "opts": [
+        "Continue",
+        "\"Did you have Pericles killed?\""
+      ]
+    },
+    "SD7SraoDiscussPericlesDrink4": {
+      "en": "His look hardens into a warning.\n\n\"You're asking a dangerous question, $titleHeg. In this business I should think you would know better than that.\"",
+      "opts": [
+        "\"I understand.\"",
+        "\"I just need to know what you're doing so I can do my job.\"",
+        "\"I'm not here to act as your assassin, Orcus.\""
+      ]
+    },
+    "SD7SraoDiscussPericlesDrink5a": {
+      "en": "\"Good. We'll speak no more of it.\""
+    },
+    "SD7SraoDiscussPericlesDrink5b": {
+      "en": "\"You 'need to know' enough to do your part, $titleHeg,\" he says. \"And no more. This is the Hegemony and that is how this works here.\"\n\n\"Take a shift to cool off,\" he says, dismissing you as he reaches for the comms cut-off. \"The discussion is over. We will not speak of it again.\"\n\nThe link snaps to a Hegemony crest.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SraoDiscussPericlesDrink5c": {
+      "en": "\"Admiral Rao,\" he says, correcting you. \"And no, I never asked that particular service of you.\"\n\n\"Take a shift to cool off,\" he says, dismissing you as he reaches for the comms cut-off. \"The discussion is over. We will not speak of it again.\"\n\nThe link snaps to a Hegemony crest.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SraoDiscussJason": {
+      "en": "\"Dead.\" Rao's expression doesn't change. \"How?\"",
+      "opts": [
+        "\"Looks like an accidental shooting.\""
+      ]
+    },
+    "SD7SraoDiscussJason2": {
+      "en": "\"Looks like?\"",
+      "opts": [
+        "\"It does. But there were... others trying to track down Jason.\" (explain)"
+      ]
+    },
+    "SD7SraoDiscussJason3a": {
+      "en": "You explain how someone paid to have you questioned, and perhaps killed, by a local goon. It did not go well for said goon.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SraoDiscussJason3b": {
+      "en": "A Diktat agent, or what appears to be one, paid for the job. You found their apartment, and a comms log of them paying for documents that confirm Jason's death. The agent then fled the planet."
+    },
+    "SD7SraoDiscussJason3c": {
+      "en": "You managed to catch their shuttle, you explain. And you explain about the hidden poison capsule, and their Sindrian Diktat uniform."
+    },
+    "SD7SraoDiscussJason4a": {
+      "en": "\"So who hired the hitman?\"",
+      "opts": [
+        "\"I don't know.\""
+      ]
+    },
+    "SD7SraoDiscussJason5": {
+      "en": "He blinks, giving you a questioning look.\n\n\"I'd think you would want to know who was trying to kill you, $titleHeg.\" Rao shrugs. \"And I'd be interested in why.\"\n\n\"At least the kid is off the board. Probably wasn't leadership material anyway.\""
+    },
+    "SD7SraoDiscussJason4b": {
+      "en": "\"Could be the right hand doesn't know what the left is hiding.\"\n\nRao rubs his chin.\n\n\"At least he's off the board. Probably wasn't leadership material anyway.\""
+    },
+    "SD7SraoDiscussJason4c": {
+      "en": "\"An inside job, huh.\" Rao smirks, rubbing his chin. \"Or maybe an attempt at one. Could be the right hand doesn't know what the left was hiding.\"\n\n\"At least he's off the board.\""
+    },
+    "SD7SraoDiscussWhatDo": {
+      "en": "\"Find them,\" he says. \"Didn't I say that already?\"\n\n\"I don't think this is a pack of lies from Dolos Macario, not this time. But confirmation doesn't hurt. And I'd prefer it if someone with a little more subtlety than the Hegemony's usual 'finest' poking around in,\" he picks up the datapad and gives it a distasteful look, \"this list of backwaters.\""
+    },
+    "SD7SraoDiscussBackwater": {
+      "en": "\"Ragnar Complex,\" he corrects you. \"I'm not posted here to enjoy myself, captain.\"\n\n\"This place,\" he gestures toward his surroundings, \"has certain advantages. Foremost being that none of my former contingent from the Eventide class are particularly interested in taking this dishonorable post, nor are they asking to be invited for an official inspection of a fleet of mildly radioactive hulks.\"\n\nHe stares off into what you assume is a bulkhead, for a moment. Considering his alternatives, perhaps.\n\n\"Enough about me,\" he says finally."
+    },
+    "SD7SraoDiscussAchillesProb1": {
+      "en": "Rao grunts acknowledgement.\n\n\"From the sounds of it they've had that one in their pocket for a great many cycles. Fortuna Kato might have had Fleet Intel help at the start, might have not... It's not the worst case we anticipated, but it's close.\"\n\nHe idly squeezes one hand into a fist.\n\n\"Remember, $titleHeg, we don't want any Andrada on any throne. No Supreme Executor, no Sindrian Diktat. We are going to wipe the mutineer from history.\"",
+      "opts": [
+        "\"I understand and agree.\"",
+        "\"I understand and agree.\" (lie)",
+        "\"You may have to compromise at some point, admiral...\""
+      ]
+    },
+    "SD7SraoDiscussAchilles1": {
+      "en": "Orcus gives you a baleful look. \"I need not remind you of our position.\"\n\n\"We - the Hegemony - don't want any Andrada on any throne. No Supreme Executor, no Sindrian Diktat. We are going to wipe the mutineer from history.\"",
+      "opts": [
+        "\"I understand and agree.\"",
+        "\"I understand and agree.\" (lie)",
+        "\"You may have to compromise at some point, admiral.\""
+      ]
+    },
+    "SD7SraoDiscussAchilles2A": {
+      "en": "He gives you a quick look, then nods, satisfied."
+    },
+    "SD7SraoDiscussAchilles2B": {
+      "en": "He gives you a long look, then nods, unsatisfied somehow."
+    },
+    "SD7SraoDiscussAchilles2C": {
+      "en": "\"I'll leave this business of 'compromise' to the diplomats, $titleHeg.\" He says, emphasizing your presumed rank.\n\n\"This is not a matter open to discussion,\" he growls."
+    },
+    "SD7SsiyavongGreetingDecrypted": {
+      "en": "The comms link holds for a moment on the understated crest of Persean League Fleet Intelligence before connecting.\n\n\"Greetings, $TitlePL $playerLastName,\" Siyavong says. \"We have some fascinating topics to discuss. But first,\" he taps at a datapad.",
+      "opts": [
+        "Receive the decrypted files"
+      ]
+    },
+    "SD7SsiyavongDecryptOpt": {
+      "opts": [
+        "\"I'm told you can help me crack some encrypted files.\""
+      ]
+    },
+    "SD7SsiyavongDecryptOptDirect": {
+      "opts": [
+        "\"I believe you can help me crack some encrypted files.\""
+      ]
+    },
+    "SD7SsiyavongDecrypt1noCom": {
+      "en": "\"Is that so?\" He looks upon you indulgently.\n\n\"I'm afraid I couldn't even begin to discuss matters of factional security with someone who is not a member of the Persean League, nor even bears a commission in its good name.\"\n\nHe folds his hands together.",
+      "highlights": [
+        "bears a commission"
+      ]
+    },
+    "SD7SsiyavongDecrypt1": {
+      "en": "\"Is that so?\" He looks upon you indulgently.\n\n\"For me to begin an official investigation with FIS resources these files would have to contain information of great concern to the interfactional security interests of the Persean League.\"\n\nYou'd swear his half-smile has intensified somehow, despite looking exactly the same.",
+      "opts": [
+        "\"They concern the Sindrian Diktat. Dolos Macario... misplaced them.\" (explain)"
+      ]
+    },
+    "SD7SsiyavongDecrypt2": {
+      "en": "You explain the situation; your recovery of the data, the file headers, the dates.\n\nHe blinks, not allowing any look of surprise to cross his face."
+    },
+    "SD7SsiyavongDecrypt2horus": {
+      "en": "\"Interesting,\" he says after a moment. \"The office of Horus Yaribay told me to expect you, of course. And if all of this is what it looks like, then I expect you've met my conditions.\""
+    },
+    "SD7SsiyavongDecrypt2reynard": {
+      "en": "\"Interesting,\" he says after a moment. \"The office of the Prime Demarchon told me to expect you, of course. And if all of this is what it looks like, then I expect you've met my conditions.\""
+    },
+    "SD7SsiyavongDecrypt2a": {
+      "en": "\"Interesting,\" he says after a moment. \"If what you say is true, then I expect these files fulfill the conditions I've laid out.\""
+    },
+    "SD7SsiyavongDecrypt2b": {
+      "en": "He taps something, and an upload prompt appears in your comms interface.\n\n\"If you please.\""
+    },
+    "SD7SsiyavongDecryptHubA": {
+      "opts": [
+        "\"The files are heavily encrypted. Do you have access to AI cores?\""
+      ]
+    },
+    "SD7SsiyavongDecryptHubB": {
+      "opts": [
+        "\"If I provide these to you, I will require a decrypted copy.\""
+      ]
+    },
+    "SD7SsiyavongDecryptHubC": {
+      "opts": [
+        "\"And how does Fleet Intelligence view covert League support for the Sindrian Diktat?\""
+      ]
+    },
+    "SD7SsiyavongDecryptHubUpload": {
+      "opts": [
+        "Upload the ANDRADA files to Siyavong"
+      ]
+    },
+    "SD7SsiyavongDecryptAI": {
+      "en": "Siyavong raises an eyebrow.\n\n\"I wouldn't worry about about that if I were you, captain.\""
+    },
+    "SD7SsiyavongDecryptCopy": {
+      "en": "\"You'll have it.\"\n\nHe puts his hands together. A pledge.\n\n\"It is the least we can do to ensure you don't imagine you would need to take a copy of these elsewhere, you see.\""
+    }
+  }
+}

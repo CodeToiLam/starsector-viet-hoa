@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_109",
+    "count": 23
+  },
+  "items": {
+    "proComTextRemoteUnderworld": {
+      "en": "\"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName - that's $proCom_dist light-years away. I don't care who you have to shoot to make it happen so long as it gets there.\"\n\n\"Call it $proCom_pricePerUnit per unit. That makes $proCom_totalPrice total, because I know that you'll do what it takes to get it done. You'll need to talk to my, ah, associate, $proCom_personPost $proCom_personName to make the delivery and receive payment. And there's no need to mention my name.\"",
+      "vi_old": "\"Toi can $proCom_quantity don vi $proCom_commodityName giao den $proCom_marketName - cach day $proCom_dist nam anh sang. Ngai phai ban ai de hang toi noi toi khong mang, mien la no den dung cho.\"\n\n\"Cu tinh $proCom_pricePerUnit moi don vi, tong cong $proCom_totalPrice, vi toi biet ngai du cung ran de lo tron viec. Ngai se can gap, a, cong su cua toi la $proCom_personPost $proCom_personName de ban giao va nhan tien. Va khong can nhac ten toi dau.\""
+    },
+    "proComTextLocalBar": {
+      "en": "$HeOrShe looks up with a flicker of hope as you approach, \"You're a starship captain, right?\"\n\n$HeOrShe sighs, and taps at a TriPad, \"I need to get $proCom_quantity units of $proCom_commodityName delivered here as soon as possible. It's very important. I'll even pay above market rates, $proCom_pricePerUnit credits per unit. Is this something you could do?\"\nOR\n$HeOrShe looks up from $hisOrHer TriPad, brow creased. \"Perhaps you can help. Your $shipOrFleet just arrived, did it not?\" $HeOrShe holds up a hand, \"Hear me out, it'll just be a moment. I need $proCom_quantity units of $proCom_commodityName as soon as possible, and I'll pay above market price, $proCom_pricePerUnit credits per unit. Are you interested?\"\nOR\n$HeOrShe interrupts your attempt at a greeting with a quick wave, \"I'm sorry, captain, is it? I don't mean to be abrupt, but I really need to secure a delivery of $proCom_quantity units of $proCom_commodityName as soon as possible.\" \n\n$HeOrShe hesitates, sighs, then says \"I'm willing to pay above market value, $proCom_pricePerUnit per unit. If you're interested.\"",
+      "vi_old": "$HeOrShe nguoc nhin voi tia hy vong khi ban buoc toi, \"Ngai la thuyen truong tau vu tru, dung khong?\"\n\n$HeOrShe tho dai, cham vao chiec TriPad, \"Toi can $proCom_quantity don vi $proCom_commodityName giao den day cang som cang tot. Chuyen nay rat quan trong. Toi se tra cao hon gia thi truong, $proCom_pricePerUnit Credits moi don vi. Ngai nhan duoc khong?\"\nOR\n$HeOrShe nguoc khoi chiec TriPad, chan may nhan lai. \"Co le ngai giup duoc. Don vi $shipOrFleet cua ngai vua cap ben phai khong?\" $HeOrShe gio tay len, \"Nghe toi noi da, nhanh thoi. Toi can $proCom_quantity don vi $proCom_commodityName cang som cang tot, va toi tra cao hon gia thi truong, $proCom_pricePerUnit Credits moi don vi. Ngai co hung thu khong?\"\nOR\n$HeOrShe ngat loi chao cua ban bang mot cai phay tay voi va, \"Xin loi, thuyen truong, phai khong? Khong co y that le, nhung toi thuc su can mot chuyen giao $proCom_quantity don vi $proCom_commodityName cang som cang tot.\"\n\n$HeOrShe ngap ngung, tho dai roi noi, \"Toi san long tra cao hon gia thi truong, $proCom_pricePerUnit moi don vi. Neu ngai thay duoc.\""
+    },
+    "proComTextLocalBarUnderworld": {
+      "en": "$HeOrShe brushes off $hisOrHer coat, muttering \"They don't know who they've-\" then smiles suddenly as you approach. \n\n\"Finally, someone reasonable.\" $HeOrShe pulls you aside as if you're old business partners, and says quietly \"I'm looking for $proCom_quantity units of $proCom_commodityName. Delivered here, as soon as possible, don't care how it gets done so long as it gets done, understand? I'm willing to pay $proCom_pricePerUnit per unit, isn't that generous? It's because I respect what you're capable of.\" \n\n$HeOrShe rolls $hisOrHer eyes at the group nearby, shrugging with one shoulder \"Some people, they have no respect. They'll learn. What do you say?\"",
+      "vi_old": "$HeOrShe phui ao khoac, lam bam \"Chung no khong biet minh vua-\" roi dot ngot mim cuoi khi thay ban tien lai.\n\n\"Cuoi cung cung co nguoi biet dieu.\" $HeOrShe keo ban sang mot ben nhu the hai ban la doi tac cu lau nam, noi khe: \"Toi dang tim $proCom_quantity don vi $proCom_commodityName. Giao tai day, cang som cang tot, cach nao cung duoc mien la xong viec, hieu chu? Toi chiu chi $proCom_pricePerUnit moi don vi, rong rai qua con gi? Vi toi ton trong ban linh cua ngai day.\"\n\n$HeOrShe dao mat sang nhom nguoi gan do, nhun mot ben vai: \"Vai ke chang biet dieu chut nao. Roi chung se sang mat ra thoi. Ngai thay sao?\""
+    },
+    "proComTextRemoteBar": {
+      "en": "$HeOrShe looks up with a flicker of hope as you approach, \"You're a starship captain, right?\"\n\n$HeOrShe taps at a TriPad, \"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName, $proCom_dist light-years away. You'd be paid above market rates, $proCom_pricePerUnit per unit for $proCom_totalPrice total on delivery to $proCom_personPost $proCom_personName. Are you interested?\"",
+      "vi_old": "$HeOrShe nguoc nhin voi tia hy vong khi ban buoc toi, \"Ngai la thuyen truong tau vu tru, dung khong?\"\n\n$HeOrShe cham vao chiec TriPad, \"Toi can $proCom_quantity don vi $proCom_commodityName giao den $proCom_marketName, cach day $proCom_dist nam anh sang. Ngai se duoc tra cao hon gia thi truong, $proCom_pricePerUnit moi don vi, tong cong $proCom_totalPrice khi giao hang cho $proCom_personPost $proCom_personName. Ngai co hung thu khong?\""
+    },
+    "proComTextRemoteBarUnderworld": {
+      "en": "You approach the $manOrWoman as $heOrShe glares icily, muttering \"-big mistake,\" then turns to you with a cool smile. \"Ah, captain.\" $HisOrHer eye twitches, the tell of a black market ocular implant, \"Your $shipOrFleet just arrived, yes? Let's talk.\" \n\n$HeOrShe raises two fingers at the bartender, \"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName. $proCom_dist light-years away. I won't ask or answer any questions. It's full payment above market rate- $proCom_pricePerUnit per unit, for $proCom_totalPrice total on delivery to the contact,  $proCom_personName. They'll pay. And don't mention my name.\"\n\n$HisOrHer cool smile returns just as the bartender arrives with two small, potent drinks. \"Do we have a deal?\"",
+      "vi_old": "Ban buoc toi khi nguoi ($manOrWoman) kia dang trum anh nhin lanh leo, lam bam \"-sai lam lon roi,\" roi quay sang ban voi mot nu cuoi diem tinh. \"A, thuyen truong.\" Khoen mat khe giat - dau hieu cua mot mo cay ghep thi giac cho den - \"Don vi $shipOrFleet cua ngai vua cap ben phai khong? Noi chuyen chut nao.\"\n\n$HeOrShe gio hai ngon tay ra hieu cho nguoi pha che: \"Toi can $proCom_quantity don vi $proCom_commodityName giao den $proCom_marketName, cach day $proCom_dist nam anh sang. Toi se khong hoi han hay tra loi bat ky cau hoi nao. Thanh toan day du tren gia thi truong - $proCom_pricePerUnit moi don vi, tong cong $proCom_totalPrice khi giao cho dau moi la $proCom_personName. Ben do se tra tien. Va dung nhac den ten toi.\"\n\nNu cuoi lanh lung tro lai dung luc nhan vien pha che dat xuong hai ly ruou nho nhung nang do. \"Chot giao keo chu?\""
+    },
+    "proComDeliverGreetingNotEnough": {
+      "en": "\"Yes, hello.\" $HeOrShe appears to be busy browsing a shipping manifest on an adjacent display, \"I'm expecting a cargo of $proCom_quantity units of $proCom_commodityName. To be paid for,\" $hisOrHer eyes turn to you. \"Upon delivery. In full.\"\nOR\n\"I'm expecting a delivery of $proCom_commodityName, $proCom_quantity units, exact.\" $HeOrShe idly reads from a datapad. \"That's the deal.\"",
+      "vi_old": "\"Vang, chao ngai.\" $HeOrShe co ve ban xem bang ke khai van chuyen tren man hinh ben canh, \"Toi dang cho lo hang $proCom_quantity don vi $proCom_commodityName. Thanh toan,\" anh mat quay sang ban, \"Khi giao hang. Day du.\"\nOR\n\"Toi dang cho chuyen giao $proCom_commodityName, dung $proCom_quantity don vi khong sai mot ly.\" $HeOrShe liec qua chiec datapad. \"Thoa thuan la vay.\""
+    },
+    "proComDeliverGreetingNotEnoughUW": {
+      "en": "\"You're here to deliver $proCom_quantity units of $proCom_commodityName? This manifest says you can't fulfill the shipment.\"\n\n$HeOrShe drops the datapad to $hisOrHer desk with, you sense, more force than necessary. \n\n\"So why are you here?\" $heOrShe asks.\nOR\n\"I'm expecting a cargo of exactly $proCom_quantity units of $proCom_commodityName.\" $HeOrShe says, reading from a datapad. \"Delivery in full.\" $HeOrShe looks up, finally, \"That's the deal.\"",
+      "vi_old": "\"Ngai den giao $proCom_quantity don vi $proCom_commodityName a? Ban ke khai nay bao ngai chua du hang dau.\"\n\n$HeOrShe dat manh chiec datapad xuong ban, duong nhu co phan nang tay hon can thiet.\n\n\"Vay ngai den day lam gi?\" $heOrShe hoi.\nOR\n\"Toi dang cho lo hang dung $proCom_quantity don vi $proCom_commodityName.\" $HeOrShe doc tu datapad. \"Giao du mot luot.\" Cuoi cung doi phuong nguoc mat len, \"Luat la the.\""
+    },
+    "proComDeliverGreeting": {
+      "en": "\"Ah, you must be $playerName. We've been expecting you.\" $personName reads a datapad, \"And I believe- yes, it says here you're delivering $proCom_quantity units of $proCom_commodityName. Is that correct?\"",
+      "vi_old": "\"A, han ngai la $playerName. Chung toi da cho ngai.\" $personName xem lai datapad. \"Va toi thay - dung roi, o day ghi ngai den giao $proCom_quantity don vi $proCom_commodityName. Co dung vay khong?\"",
+      "opts_en": [
+        "Deliver the $proCom_commodityName",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Giao lo hang $proCom_commodityName",
+        "Ngat kenh lien lac"
+      ]
+    },
+    "proComDeliverGreetingUnderworld": {
+      "en": "$personName looks you over nervously. \"You have the goods. And they're ready to be offloaded - as agreed, $proCom_quantity units at $proCom_pricePerUnit per?\"\nOR\n$personName eyes you suspiciously, \"You're $playerName? I thought you'd look different.\" $HisOrHer eyes flick over to a secondary display, \"It says here you've got the cargo, all $proCom_quantity units. We'll go ahead with the agreed $proCom_pricePerUnit per unit. I'll provide you with a drop-off point.\"",
+      "vi_old": "$personName liec nhin ban day lo lang. \"Ngai co hang roi. Va san sang boc do - nhu da chot, $proCom_quantity don vi voi gia $proCom_pricePerUnit moi don vi chu?\"\nOR\n$personName soi xet ban day ngo vuc, \"Ngai la $playerName? Toi tuong trong se khac co.\" Anh mat dao sang man hinh phu, \"O day ghi ngai co du ca $proCom_quantity don vi. Chung ta cu theo gia da thoa thuan $proCom_pricePerUnit moi don vi. Toi se gui toa do diem giao hang cho ngai.\"",
+      "opts_en": [
+        "Deliver the $proCom_commodityName",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Giao lo hang $proCom_commodityName",
+        "Ngat kenh lien lac"
+      ]
+    },
+    "proComDeliverCompleted": {
+      "en": "\"Thank you, this cargo of $proCom_commodityName is more important than you might think.\"\nOR\n\"I knew we could count on you. Thank you for the shipment.\"\nOR\n\"Good work, you've really saved us a lot of trouble.\"\nOR\n\"This was handled perfectly, captain. I'll be sure to put in a good word for you.\"",
+      "vi_old": "\"Cam on ngai, lo hang $proCom_commodityName nay quan trong hon ngai nghi nhieu day.\"\nOR\n\"Toi biet co the trong cay vao ngai ma. Cam on vi chuyen hang.\"\nOR\n\"Lam tot lam, ngai vua cuu chung toi khoi mot phen khon don day.\"\nOR\n\"Xu ly tron ven lam, thuyen truong. Toi nhat dinh se noi tot cho ngai.\""
+    },
+    "proComDeliverCompletedUnderworld": {
+      "en": "$HeOrShe nods, \"The boss will be pleased.\"\nOR\n\"Good. Very good,\" $heOrShe looks more relieved than the situation calls for. \"You have no idea how important this was.\"\nOR\n\"Okay, it's done.\" $HeOrShe seems to key in some kind of confirmation on an off-brand datapad, then looks back up at you. \"This never happened.\"",
+      "vi_old": "$HeOrShe gat dau, \"Ong trum se hai long day.\"\nOR\n\"Tot. Rat tot,\" ve nhe nhom tren mat co phan qua muc can thiet. \"Ngai khong biet chuyen nay quan trong den muc nao dau.\"\nOR\n\"Xong xuoi.\" $HeOrShe bam mot ma xac nhan nao do tren chiec datapad troi noi, roi nguoc nhin ban. \"Chuyen nay chua tung xay ra.\""
+    },
+    "PROCOMPirateHail": {
+      "en": "\"Oh, captain,\" the pirate $personRank looks almost apologetic. \"It's about the $proCom_commodityName procurement you've taken on. A minor matter,\" $heOrShe waggles a hand as if it's not quite important enough to explain, but $heOrShe will indulge you, \"But there is a competitor who hired me to send a message about the risks of doing business with that particular individual.\"",
+      "vi_old": "\"O, thuyen truong,\" ten hai tac mang cap bac $personRank to ve gan nhu hoi loi. \"Chuyen nay lien quan den hop dong thu mua $proCom_commodityName ma ngai vua nhan. Chuyen nho thoi,\" $heOrShe phay tay nhu the chang dang giai thich, nhung van san long noi ro cho ban nghe: \"Co mot doi thu da thue toi gui mot thong diep ve rui ro khi lam an voi rieng nhan vat do.\"",
+      "opts_en": [
+        "\"This isn't personal? That's a relief.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Khong phai thu han ca nhan a? The thi nhe ca nguoi.\"",
+        "Im lang"
+      ]
+    },
+    "hmdfBlurb": {
+      "en": "\"I have an old freighter that's just taking up hangar space. Perhaps you could use it.\"",
+      "vi_old": "\"Toi co mot chiec tau cho hang cu chi toan chiem cho trong khoang dau. Biet dau ban lai can den no.\""
+    },
+    "hmdfBlurbAristo": {
+      "en": "\"I've an old freighter taking up precious volume in the family hangar which I'd much rather fill with a new purchase. Perhaps you'd like it?\"",
+      "vi_old": "\"Toi co mot chiec tau cho hang cu dang chiem cho quy gia trong khoang dau cua gia toc, ma toi lai muon danh cho do de tau mot chiec moi hon. Co khi nao ban lai ung no chang?\""
+    },
+    "hmdfOfferOption": {
+      "opts_en": [
+        "Ask about the old freighter"
+      ],
+      "opts_vi_old": [
+        "Hoi ve chiec tau cho hang cu"
+      ]
+    },
+    "hmdfBlurbBar": {
+      "en": "At a corner table a spacer in a dirty uniform is quietly drowning $hmdf_hisOrHer sorrows.",
+      "vi_old": "O mot ban goc, mot tho vu tru mac bo dong phuc ca ban dang lang le uong ruou de nhan chim noi buon cua $hmdf_hisOrHer."
+    },
+    "hmdfOfferOptionBar": {
+      "opts_en": [
+        "Talk to the hard-drinking spacer"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi tho vu tru dang uong nhu dien"
+      ]
+    },
+    "hmdfOfferTextBar": {
+      "en": "\"I've got a $hmdf_hullClass freighter. I won't... I won't be needing it any more.\" $HeOrShe looks at you with reddened eyes that suggest sorrows which require quite a lot of drowning.\n\n\"I can sell it to you for $hmdf_price credits,\" $heOrShe says, then looks down at $hisOrHer half-empty drink. \"It was good to me, once.\"",
+      "vi_old": "\"Toi co mot chiec tau cho hang $hmdf_hullClass. Toi khong... toi se khong con can den no nua.\" Ho nhin ban bang doi mat do ngau, lo ro noi buon ma chac phai do rat nhieu ruou moi tran duoc.\n\n\"Toi co the ban lai cho ban voi gia $hmdf_price credits,\" ho noi, roi cui nhin coc ruou voi nua. \"Co mot thoi, no tung rat trung thanh voi toi.\"",
+      "opts_en": [
+        "Ask for detailed info on the freighter",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Hoi thong tin chi tiet ve chiec tau cho hang",
+        "Tu choi"
+      ]
+    },
+    "hmdfOfferTextContactAristo": {
+      "en": "\"It's a vintage $hmdf_hullClass freighter, and I was told by the seller that it'd seen some real adventures. Terribly exciting, I feel, and would have made a fabulous conversation piece had I got around to fixing it up. With my schedule, however...\"\n\n\"I suppose I ought to charge a fair price - I understand you have your pride, captain, and you would hardly accept charity. $hmdf_price credits, perhaps?\"",
+      "vi_old": "\"Day la mot chiec tau cho hang $hmdf_hullClass co dien; nguoi ban bao voi toi rang no tung trai qua khong it chuyen phieu luu ngoan muc. Thu vi den tuyet voi, va han se la mot de tai tan gau ra tro neu toi ranh roi dem di tan trang. Co dieu lich trinh cua toi lai...\"\n\n\"Toi nghi minh cung nen lay mot cai gia phai chang - toi hieu thuyen truong nhu ban co long tu trong, dau de gi nhan do bo thi. $hmdf_price credits, duoc chu?\"",
+      "opts_en": [
+        "Ask for detailed info on the freighter",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Hoi thong tin chi tiet ve chiec tau cho hang",
+        "Tu choi"
+      ]
+    },
+    "hmdfOfferTextContact": {
+      "en": "\"This $hmdf_hullClass freighter has seen some light-years, but it'll fly. Would be a waste to simply scrap it. I can sell it to you for $hmdf_price credits.\"",
+      "vi_old": "\"Chiec tau cho hang $hmdf_hullClass nay da cay kha nhieu nam anh sang roi, nhung van bay tot. Dem ra phe lieu thi phi qua. Toi co the de lai cho ban voi gia $hmdf_price credits.\"",
+      "opts_en": [
+        "Ask for detailed info on the freighter",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Hoi thong tin chi tiet ve chiec tau cho hang",
+        "Tu choi"
+      ]
+    },
+    "hmdfBarLookAtFreighter": {
+      "en": "The spacer taps a few buttons on a greasy TriPad so you can see the freighter's schematics. \n\n\"Got a few light-years on 'er, for sure. But it'll burn bright and true,\" $heOrShe says wistfully.",
+      "vi_old": "Tho vu tru cham vai phim tren chiec TriPad dinh day dau mo de hien ban ve ky thuat cua con tau.\n\n\"Chay duoc kha nhieu nam anh sang roi day. Nhung dong co van Burn sang va chuan lam,\" ho noi, giong day tiec nuoi.",
+      "opts_en": [
+        "Buy the freighter for $hmdf_price credits",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua tau cho hang voi gia $hmdf_price credits",
+        "Tu choi"
+      ]
+    },
+    "hmdfLookAtFreighterAristo": {
+      "en": "$personName taps a few buttons to pull up the freighter schematics for your examination.\n\n\"I was thinking to augment the engines and install black market safety overrides to achieve a truly impressive burn. What do you make of it?\"",
+      "vi_old": "$personName cham vai phim de mo ban ve ky thuat chiec tau cho hang len cho ban xem.\n\n\"Toi tung dinh nang cap dong co va lap them bo bo qua an toan tu cho den de co duoc toc do Burn that an tuong. Ban thay sao?\"",
+      "opts_en": [
+        "Buy the freighter for $hmdf_price credits",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua tau cho hang voi gia $hmdf_price credits",
+        "Tu choi"
+      ]
+    },
+    "hmdfLookAtFreighter": {
+      "en": "$personName taps a few buttons to pull up the freighter schematics for your examination. \"For me, it's just taking up space, which is why I'm offering a reasonable price.\"",
+      "vi_old": "$personName cham vai phim de mo ban ve ky thuat chiec tau cho hang len cho ban xem. \"Voi toi thi no chi chiem cho thoi, nen toi moi ra mot cai gia hop ly nhu vay.\"",
+      "opts_en": [
+        "Buy the freighter for $hmdf_price credits",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Mua tau cho hang voi gia $hmdf_price credits",
+        "Tu choi"
+      ]
+    }
+  }
+}

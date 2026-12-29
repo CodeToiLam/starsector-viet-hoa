@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_003",
+    "count": 30
+  },
+  "items": {
+    "TTmarketPostWeirdHMbegin": {
+      "en": "Your comms officer forwards the link to your personal interface and with a flicker the $post appears before you.\n\n\"Captain.\" $HisOrHer eyes dart to another display, \"... $playerLastName. I would like to personally welcome you to $marketName.\"\n\nTheir too-quick smile comes across as nervous.",
+      "vi_old": "Si quan lien lac chuyen kenh sang giao dien ca nhan cua ban va sau mot nhip nhap nhay, $post hien ra truoc mat.\n\n\"Thuyen truong.\" Anh mat $HisOrHer lieu nhanh sang mot man hinh khac, \"... $playerLastName. Toi xin dich than chao don ngai den voi $marketName.\"\n\nNu cuoi guong gao qua nhanh cua ho de lo ve cang thang.",
+      "opts_en": [
+        "\"Thank you. May I dock?\"",
+        "\"What's this about?\"",
+        "\"Is this about a bribe? Just tell me how much.\""
+      ],
+      "opts_vi_old": [
+        "\"Cam on. Toi cap cang duoc chu?\"",
+        "\"Co chuyen gi the?\"",
+        "\"Chuyen tien lot tay a? Cu noi thang bao nhieu di.\""
+      ]
+    },
+    "TTmarketWeirdMods1a": {
+      "en": "\"Ha-ha. Of course, of course. But before- just one little thing. Not a problem, just a...\"\n\n$HeOrShe pauses, then begins again.",
+      "vi_old": "\"Ha-ha. Tat nhien, tat nhien roi. Nhung truoc do - chi mot chuyen nho thoi. Khong phai van de gi dau, chi la mot...\"\n\n$HeOrShe ngung lai mot nhip roi bat dau noi tiep."
+    },
+    "TTmarketWeirdMods1b": {
+      "en": "\"Ha-ha. Well... it's not a problem. Well. Not really a- it's just...\"\n\n$HeOrShe licks $hisOrHer lips, then begins again.",
+      "vi_old": "\"Ha-ha. Cha... khong phai van de gi dau. Thi cung khong han la mot - chi la...\"\n\n$HeOrShe liem moi roi bat dau noi tiep."
+    },
+    "TTmarketWeirdMods1c": {
+      "en": "\"Ha-ha. Of course not, nothing of the sort. You're very funny.\"\n\n$HeOrShe pauses, then begins again.",
+      "vi_old": "\"Ha-ha. Tat nhien la khong, lam gi co chuyen do. Ngai vui tinh that day.\"\n\n$HeOrShe ngung lai mot nhip roi bat dau noi tiep."
+    },
+    "TTmarketWeirdMods2": {
+      "en": "\"You see, we couldn't help but notice certain... unique features of your $shipOrFleet. It's unusual... very unusual.\"\n\n\"Look,\" $heOrShe blinks rapidly, \"You tripped something in the Welcome Analysis Algorithm and I've got a directive I've never seen before.\"",
+      "vi_old": "\"Ngai thay day, chung toi khong the khong chu y den mot vai... dac diem doc dao tren $shipOrFleet cua ngai. That bat thuong... cuc ky bat thuong.\"\n\n\"Nghe nay,\" $heOrShe chop mat lien hoi, \"Ngai da kich hoat mot co che nao do trong Thuat Toan Phan Tich Chao Don va toi nhan duoc mot chi thi chua tung thay bao gio.\"",
+      "opts_en": [
+        "\"Oh?\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi_old": [
+        "\"O?\"",
+        "\"Lieu co rac roi gi sap xay ra khong?\""
+      ]
+    },
+    "TTmarketWeirdMods2OMKI": {
+      "en": "\"We couldn't help but notice a certain... unique hull in your $shipOrFleet. It's unusual... very unusual.\"\n\n$HeOrShe leans in, \"Is it really what I think it is? Stars beyond, I...\"\n\nAn impatient chime prompts $himOrHer. \n\n\"Ah,\" $heOrShe clears $hisOrHer throat. \"You tripped something in the Welcome Analysis Algorithm and I've got a directive I've never seen before.\"",
+      "vi_old": "\"Chung toi khong the khong chu y den mot... khung than tau het suc doc dao trong $shipOrFleet cua ngai. That bat thuong... cuc ky bat thuong.\"\n\n$HeOrShe nho nguoi sat lai man hinh, \"Co dung la thu toi dang nghi khong vay? Troi cao oi, toi...\"\n\nMot tieng chuong bao sot ruot thuc giuc $himOrHer.\n\n\"A,\" $heOrShe dang hang. \"Ngai da kich hoat mot co che nao do trong Thuat Toan Phan Tich Chao Don va toi nhan duoc mot chi thi chua tung thay bao gio.\"",
+      "opts_en": [
+        "\"The Onslaught Mk.I would do that, wouldn't it.\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi_old": [
+        "\"Mot chiec Onslaught Mk.I thi tat nhien gay chu y roi.\"",
+        "\"Lieu co rac roi gi sap xay ra khong?\""
+      ]
+    },
+    "TTmarketWeirdMods3a": {
+      "en": "\"Yes.\"",
+      "vi_old": "\"Vang.\""
+    },
+    "TTmarketWeirdMods3b": {
+      "en": "\"N- no, I don't think so,\" $heOrShe says unreassuringly.",
+      "vi_old": "\"K- khong, toi khong nghi vay dau,\" $heOrShe noi ma chang lay gi lam tran an."
+    },
+    "TTmarketWeirdMods3c": {
+      "en": "\"I- yes,\" $heOrShe says, wide-eyed. \"I suppose it would,\" ",
+      "vi_old": "\"T- vang,\" $heOrShe noi, mat tron xoe. \"Toi cung doan la the,\""
+    },
+    "TTmarketWeirdMods4": {
+      "en": "$HeOrShe looks down at the TriPad in $hisOrHer hands.\n\n\"Tri-Tachyon's Director of Special Acquisitions, Zunya Glamor-Rotanev, would like to invite you to a meeting. On Eochu Bres.\"\n\n$HisOrHer eyes raise back up to the comm-link, to stare into your own. \"At your earliest convenience.\"\n\n$HeOrShe looks to see that you understand what this means.",
+      "vi_old": "$HeOrShe cui xuong nhin chiec TriPad tren tay $hisOrHer.\n\n\"Giam Doc Thu Thap Dac Biet cua Tri-Tachyon, Zunya Glamor-Rotanev, muon moi ngai den du mot buoi gap mat. Tai Eochu Bres.\"\n\nAnh mat $HisOrHer lai nguoc len man hinh lien lac, nhin xuyen thang vao mat ban. \"Trong thoi gian som nhat co the.\"\n\n$HeOrShe do xet xem ban co hieu y nghia cua loi moi nay khong."
+    },
+    "TTmarketWeirdMods4eochuBres": {
+      "en": "$HeOrShe looks down at the TriPad in $hisOrHer hands.\n\n\"Tri-Tachyon's Director of Special Acquisitions, Zunya Glamor-Rotanev, would like to invite you to a meeting. On Eochu Bres. Her office.\"\n\n$HisOrHer eyes raise back up to the comm-link, to stare into your own. \"At your earliest convenience.\"\n\n$HeOrShe looks to see that you understand what this means.",
+      "vi_old": "$HeOrShe cui xuong nhin chiec TriPad tren tay $hisOrHer.\n\n\"Giam Doc Thu Thap Dac Biet cua Tri-Tachyon, Zunya Glamor-Rotanev, muon moi ngai den du mot buoi gap mat. Tai Eochu Bres. Van phong cua ba ay.\"\n\nAnh mat $HisOrHer lai nguoc len man hinh lien lac, nhin xuyen thang vao mat ban. \"Trong thoi gian som nhat co the.\"\n\n$HeOrShe do xet xem ban co hieu y nghia cua loi moi nay khong."
+    },
+    "TTmarketWeirdMods5": {
+      "opts_en": [
+        "\"I'd be delighted to meet the Director.\"",
+        "\"Sounds pretty important.\"",
+        "\"What's this, uh, Zunya person do?\""
+      ],
+      "opts_vi_old": [
+        "\"Toi rat han hanh duoc gap ba Giam Doc.\"",
+        "\"Nghe co ve kha quan trong day.\"",
+        "\"Cai vi Zunya nay lam nghe gi the?\""
+      ]
+    },
+    "TTmarketWeirdMods6a": {
+      "en": "The $post stares at you for a moment.\n\n\"You-\" $HeOrShe looks taken aback. \"You're aware of... never mind. Forget I said anything. Transmitting the address now.\"\n\n$HeOrShe taps $hisOrHer TriPad.",
+      "vi_old": "Vi $post nhin ban cham cham mot lat.\n\n\"Ngai-\" $HeOrShe trong hoi sung sot. \"Ngai biet ro ve... ma thoi bo di. Quen nhung gi toi vua noi nhe. Dang chuyen dia chi ngay day.\"\n\n$HeOrShe cham tay len chiec TriPad cua minh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "TTmarketWeirdMods6b": {
+      "en": "The $post stares at you for a moment.\n\n\"Yes, she-\" $HeOrShe looks taken aback. \"You're aware of... never mind. Forget I said anything. Transmitting the address now.\"\n\n$HeOrShe taps $hisOrHer TriPad.",
+      "vi_old": "Vi $post nhin ban cham cham mot lat.\n\n\"Vang, ba ay-\" $HeOrShe trong hoi sung sot. \"Ngai biet ro ve... ma thoi bo di. Quen nhung gi toi vua noi nhe. Dang chuyen dia chi ngay day.\"\n\n$HeOrShe cham tay len chiec TriPad cua minh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "TTmarketWeirdMods6c": {
+      "en": "The $post stares at you for a moment.\n\n\"You don't-\" $HeOrShe looks taken aback. \"You're aware of... Special Acquisitions? Never mind. Forget I said anything. Transmitting the address now.\"\n\n$HeOrShe taps $hisOrHer TriPad.",
+      "vi_old": "Vi $post nhin ban cham cham mot lat.\n\n\"Ngai khong-\" $HeOrShe trong hoi sung sot. \"Ngai biet ve... Bo phan Thu Thap Dac Biet chu? Ma thoi bo di. Quen nhung gi toi vua noi nhe. Dang chuyen dia chi ngay day.\"\n\n$HeOrShe cham tay len chiec TriPad cua minh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "TTmarketWeirdModsOutro": {
+      "opts_en": [
+        "\"Thank you. I'll be sure to mention your name to the Director.\"",
+        "\"I don't believe you told me what 'special acquisitions' entails...\""
+      ],
+      "opts_vi_old": [
+        "\"Cam on. Toi nhat dinh se nhac ten ngai voi ba Giam Doc.\"",
+        "\"Hinh nhu ngai chua noi ro 'thu thap dac biet' cu the la lam gi nhi...\""
+      ]
+    },
+    "TTmarketWeirdModsOutro2a": {
+      "en": "\"Ha-ha, that won't be necessary. At all,\" $heOrShe says quickly. \"Thank you captain.\" \n\n\"Let me welcome you once again to the port of $marketName, the Tri-Tachyon Corporation will be pleased to enjoy your business partnership during your stay, I'm sure.\"\n\n\"Keep it in the black, captain.\"\n\n$HeOrShe smiles unconvincingly and cuts the link.",
+      "vi_old": "\"Ha-ha, khong can dau. Tuyet doi khong can,\" $heOrShe voi va dap. \"Cam on thuyen truong.\"\n\n\"Cho phep toi chao don ngai mot lan nua den voi cang $marketName, toi tin chac Tap doan Tri-Tachyon se rat hai long voi moi quan he doi tac cua ngai trong thoi gian luu lai day.\"\n\n\"Giu so sach luon duong nhe, thuyen truong.\"\n\n$HeOrShe mim cuoi guong gao roi ngat kenh lien lac.",
+      "opts_en": [
+        "Cut the link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "TTmarketWeirdModsOutro2b": {
+      "en": "\"Welcome once again to the port of $marketName, the Tri-Tachyon Corporation will be pleased to enjoy your business partnership during your stay.\"\n\n\"Keep it in the black, captain.\"\n\n$HeOrShe smiles unconvincingly, pretending $heOrShe didn't hear your implied question, then cuts the link.",
+      "vi_old": "\"Chao don ngai mot lan nua den voi cang $marketName, Tap doan Tri-Tachyon se rat hai long voi moi quan he doi tac cua ngai trong thoi gian luu lai day.\"\n\n\"Giu so sach luon duong nhe, thuyen truong.\"\n\n$HeOrShe mim cuoi guong gao, gia vo nhu $heOrShe khong nghe thay cau hoi ngam cua ban, roi ngat kenh lien lac.",
+      "opts_en": [
+        "Cut the link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "TTmarketWeirdModsOutro2aX": {
+      "en": "\"Ha-ha, that won't be necessary. At all,\" $heOrShe says quickly. \"Thank you captain.\" \n\n\"Let me welcome you once again, the Tri-Tachyon Corporation will be pleased to enjoy your business partnership during your stay, I'm sure.\"\n\n\"Keep it in the black, captain.\"",
+      "vi_old": "\"Ha-ha, khong can dau. Tuyet doi khong can,\" $heOrShe voi va dap. \"Cam on thuyen truong.\"\n\n\"Cho phep toi chao don ngai mot lan nua, toi tin chac Tap doan Tri-Tachyon se rat hai long voi moi quan he doi tac cua ngai trong thoi gian luu lai day.\"\n\n\"Giu so sach luon duong nhe, thuyen truong.\""
+    },
+    "TTmarketWeirdModsOutro2bX": {
+      "en": "\"Welcome once again, the Tri-Tachyon Corporation will be pleased to enjoy your business partnership during your stay.\"\n\n\"Keep it in the black, captain.\"",
+      "vi_old": "\"Chao don ngai mot lan nua, Tap doan Tri-Tachyon se rat hai long voi moi quan he doi tac cua ngai trong thoi gian luu lai day.\"\n\n\"Giu so sach luon duong nhe, thuyen truong.\""
+    },
+    "TTmarketWeirdModsOutro2c": {
+      "en": "$HeOrShe quickly cuts the link before you can ask any more questions.",
+      "vi_old": "$HeOrShe voi vang ngat kenh lien lac truoc khi ban kip hoi them bat cu cau nao.",
+      "opts_en": [
+        "Cut the link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "CGRmarketWeirdHullmods4": {
+      "en": "Your comms officer calls for your attention.\n\n\"$PlayerSirOrMadam. There's an incoming comms request, marked urgent, from the portwatcher. They want to speak with you personally.\"",
+      "vi_old": "Si quan lien lac goi ban.\n\n\"$PlayerSirOrMadam. Co mot yeu cau lien lac khan cap tu nguoi canh cang. Ho muon noi chuyen dich than voi ngai.\"",
+      "opts_en": [
+        "\"Put them through.\""
+      ],
+      "opts_vi_old": [
+        "\"Noi may vao.\""
+      ]
+    },
+    "CGRmarketWeird1": {
+      "en": "The $post looks like they've seen a ghost.\n\n\"Captain $playerLastName, by the grace of holy Ludd and all that is blessed, what unholy creation have you brought here? What have you done to your $shipOrFleet?\"\n\nThe questions are rhetorical, judging by the chimes and pings from your tactical officer's console- targeting alerts from defense batteries.",
+      "vi_old": "Vi $post trong nhu vua nhin thay ma.\n\n\"Thuyen truong $playerLastName, nhan danh Ludd thieng lieng va moi dieu duoc ban phuoc, nguoi da mang thu tao vat ta ac nao den day vay? Nguoi da lam gi voi $shipOrFleet cua minh the nay?\"\n\nMay cau hoi do chi la tu tu thoi, cu xet theo tieng chuong va tieng bao vang len tu bang dieu khien cua si quan chien thuat - canh bao khoa muc tieu tu cac khau phao phong thu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "CGRmarketWeirdOutro": {
+      "en": "\"The curates technologia have already passed judgement on your... your unholy combination of human craft and demonic 'technology',\" $heOrShe says.\n\n\"Go now from this place and never return! Take your technological abominations and be accursed in the eyes of God and the Church. You are henceforth an abomination to be destroyed on sight!\"\n\n$HeOrShe clasps $hisOrHer hands together, mumbling some prayer.",
+      "vi_old": "\"Cac giao si ky thuat da tuyen an cho... cho su ket hop ta ac giua ky nghe con nguoi va thu 'cong nghe' ma quy cua nguoi,\" $heOrShe noi.\n\n\"Hay cut khoi noi nay ngay va dung bao gio quay lai! Mang nhung quai thai cong nghe cua nguoi di va chiu nguyen rua truoc mat Chua cung Giao Hoi. Tu nay nguoi la mot thu ghe tom phai bi tieu diet ngay khi phat hien!\"\n\n$HeOrShe chap hai tay lai, lam bam doc mot loi cau nguyen nao do.",
+      "opts_en": [
+        "Cut the link and take evasive action"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac va thuc hien co dong tranh ne"
+      ]
+    },
+    "CGRmarketWeirdOutroCom": {
+      "en": "\"The curates technologia have already passed judgement on your... your unholy combination of human craft and demonic 'technology',\" $heOrShe says. \"Your commission is revoked.\"\n\n\"Go now from this place and never return! Take your technological abominations and be accursed in the eyes of God and the Church. You are henceforth an abomination to be destroyed on sight!\"\n\n$HeOrShe clasps $hisOrHer hands together, mumbling some prayer.",
+      "vi_old": "\"Cac giao si ky thuat da tuyen an cho... cho su ket hop ta ac giua ky nghe con nguoi va thu 'cong nghe' ma quy cua nguoi,\" $heOrShe noi. \"Giay uy nhiem cua nguoi bi tuoc bo.\"\n\n\"Hay cut khoi noi nay ngay va dung bao gio quay lai! Mang nhung quai thai cong nghe cua nguoi di va chiu nguyen rua truoc mat Chua cung Giao Hoi. Tu nay nguoi la mot thu ghe tom phai bi tieu diet ngay khi phat hien!\"\n\n$HeOrShe chap hai tay lai, lam bam doc mot loi cau nguyen nao do.",
+      "opts_en": [
+        "Cut the link and take evasive action"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac va thuc hien co dong tranh ne"
+      ]
+    },
+    "CGRmarketWeirdOutroFaith": {
+      "en": "\"The curates technologia have already passed judgement on your... your unholy combination of human craft and demonic 'technology',\" $heOrShe says. \"You are excommunicated, declared outlaw and enemy of the Faith.\"\n\n\"Go now from this place and never return! Take your technological abominations and be accursed in the eyes of God and the Church. You are henceforth an abomination to be destroyed on sight!\"\n\n$HeOrShe clasps $hisOrHer hands together, mumbling some prayer.",
+      "vi_old": "\"Cac giao si ky thuat da tuyen an cho... cho su ket hop ta ac giua ky nghe con nguoi va thu 'cong nghe' ma quy cua nguoi,\" $heOrShe noi. \"Nguoi bi rut phep thong cong, bi tuyen la ke ngoai vong phap luat va ke thu cua Duc Tin.\"\n\n\"Hay cut khoi noi nay ngay va dung bao gio quay lai! Mang nhung quai thai cong nghe cua nguoi di va chiu nguyen rua truoc mat Chua cung Giao Hoi. Tu nay nguoi la mot thu ghe tom phai bi tieu diet ngay khi phat hien!\"\n\n$HeOrShe chap hai tay lai, lam bam doc mot loi cau nguyen nao do.",
+      "opts_en": [
+        "Cut the link and take evasive action"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac va thuc hien co dong tranh ne"
+      ]
+    },
+    "CGRmarketWeirdOutroComFaith": {
+      "en": "\"The curates technologia have already passed judgement on your... your unholy combination of human craft and demonic 'technology',\" $heOrShe says. \"Your commission is revoked. You are excommunicated, declared outlaw and enemy of the Faith.\"\n\n\"Go now from this place and never return! Take your technological abominations and be accursed in the eyes of God and the Church. You are henceforth an abomination to be destroyed on sight!\"\n\n$HeOrShe clasps $hisOrHer hands together, mumbling some prayer.",
+      "vi_old": "\"Cac giao si ky thuat da tuyen an cho... cho su ket hop ta ac giua ky nghe con nguoi va thu 'cong nghe' ma quy cua nguoi,\" $heOrShe noi. \"Giay uy nhiem cua nguoi bi tuoc bo. Nguoi bi rut phep thong cong, bi tuyen la ke ngoai vong phap luat va ke thu cua Duc Tin.\"\n\n\"Hay cut khoi noi nay ngay va dung bao gio quay lai! Mang nhung quai thai cong nghe cua nguoi di va chiu nguyen rua truoc mat Chua cung Giao Hoi. Tu nay nguoi la mot thu ghe tom phai bi tieu diet ngay khi phat hien!\"\n\n$HeOrShe chap hai tay lai, lam bam doc mot loi cau nguyen nao do.",
+      "opts_en": [
+        "Cut the link and take evasive action"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac va thuc hien co dong tranh ne"
+      ]
+    },
+    "CGRpatrolWeirdMods0unknown": {
+      "en": "\"The blessing of Ludd be upon-\" The $post's eyes go suddenly wide at a red flash from a secondary display.\n\n\"By the holy pneuma,\" $heOrShe gasps.",
+      "vi_old": "\"Phuoc lanh cua Ludd o ben-\" Mat vi $post dot ngot tron xoe truoc tia sang do loe len tu man hinh phu.\n\n\"Lay thanh linh,\" $heOrShe tho gap.",
+      "opts_en": [
+        "\"Is there a problem, $post?\""
+      ],
+      "opts_vi_old": [
+        "\"Co van de gi sao, $post?\""
+      ]
+    },
+    "CGRpatrolWeirdModsUnknownEnd": {
+      "en": "\"An abomination, a devil-$shipOrFleet from Hell itself is before us! We pray to Providence to pass this test which has been given unto our unworthy-\"\n\nThe $post's words are for $hisOrHer crew, not you, and the link shudders into static. The last image you see are hands clasped in prayer.",
+      "vi_old": "\"Mot thu quai thai, mot $shipOrFleet ma quy tu chinh dia nguc dang o ngay truoc mat chung ta! Chung con cau nguyen len Thien Menh de vuot qua thu thach giang xuong nhung ke bat xung-\"\n\nNhung loi do cua vi $post la noi voi thuy thu doan cua minh chu khong phai ban, va kenh lien lac rung giat roi chim vao nhieu song. Hinh anh cuoi cung ban thay la doi ban tay chap lai cau nguyen."
+    },
+    "CGRpatrolWeirdModsUnknownEndWeaker": {
+      "en": "\"An abomination, a devil-$shipOrFleet from Hell itself is before us! We pray to Providence to pass this test which has been given unto our unworthy-\"\n\nThe $post's words are for $hisOrHer crew, not you, and the link shudders into static. The last image you see are hands clasped in prayer.",
+      "vi_old": "\"Mot thu quai thai, mot $shipOrFleet ma quy tu chinh dia nguc dang o ngay truoc mat chung ta! Chung con cau nguyen len Thien Menh de vuot qua thu thach giang xuong nhung ke bat xung-\"\n\nNhung loi do cua vi $post la noi voi thuy thu doan cua minh chu khong phai ban, va kenh lien lac rung giat roi chim vao nhieu song. Hinh anh cuoi cung ban thay la doi ban tay chap lai cau nguyen."
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_040",
+    "count": 59
+  },
+  "items": {
+    "bqfsAskedForSuppliesFirstNo": {
+      "en": "$HeOrShe glances at a secondary display, checking your $shipOrFleet ID.\n\n\"This isn't a charity, spacer,\" $heOrShe says, turning back to you. \"I'd only even consider your request if you held a $faction commission. And you don't. So don't waste my time.\""
+    },
+    "bqfsAskedForSuppliesFirstNoLuddic": {
+      "en": "$HeOrShe glances at a secondary display, checking your $shipOrFleet ID.\n\n\"Charity may be a virtue, spacer,\" $heOrShe says, \"but I'd only even consider your request if you were actually in need - and commissioned in service of the Church of Galactic Redemption.\"\n\n\"Mind you that greed is a vice, so pray on that as you move along.\""
+    },
+    "bqfsAskedForSupplies": {
+      "en": "\"Hmm,\" the $post looks over a secondary display, casually tapping through a few reports."
+    },
+    "bqfsAskedForSuppliesB": {
+      "en": "\"Hmm,\" the $post looks over a secondary display, casually tapping through a few reports."
+    },
+    "bqfsAskedForSuppliesHostile": {
+      "en": "The $post gives you a strange look, then glances at a secondary display. Then, looking slightly alarmed, back at you.\n\n\"Wait, are you-\" $HisOrHer eyes dart to the display. \"You're $playerName! Get yourself off of my comm-link.\"\n\n$HeOrShe mashes at the cut-off button."
+    },
+    "bqfsAskedForSuppliesScam": {
+      "en": "Something comes up, $hisOrHer eyes narrow, expression growing harder. More tapping. Then $heOrShe turns to you, frowning."
+    },
+    "bqfsAskedForSuppliesScam2generic": {
+      "en": "Something comes up, $hisOrHer eyes narrow, expression growing harder. More tapping. Then $heOrShe turns to you, frowning.\n\n\"You don't become the $post without having seen a few tricks over the cycles. I just didn't expect a captain bearing a $faction commission to attempt the old cargo dump on me.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\""
+    },
+    "bqfsAskedForSuppliesScamHeg": {
+      "en": "\"I'm a $post for the Hegemony, not some two-credit League world. I've seen the old dump-the-cargo done by an upstart who thinks they're more clever than the system before, and I will again. You should be hauled before a court martial. But lucky you, I've got enough bureaucratic make-work, so I'm going to pretend this was one big, stupid mistake.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\""
+    },
+    "bqfsAskedForSuppliesScamTT": {
+      "en": "\"I see your trick, captain, and while I admire your drive to maximize profit, I cannot respect that you're too incompetent to dump your supplies further afield before requesting assistance. You understand that if I was found misappropriating Tri-Tachyon property, they'd bond me into debt-service? I've got wealth, but not much. It'd be life.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\""
+    },
+    "bqfsAskedForSuppliesScamChurch": {
+      "en": "\"I may walk with Ludd, but you don't become the $post by taking every spacer's word on faith alone. I'd hoped a captain commissioned by the Church would never attempt a cargo dump scam on me, but here you are.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission for a cycle, that you might reflect and pray for forgiveness. Now remove your sinning face from my comms.\""
+    },
+    "bqfsAskedForSuppliesScamLeague": {
+      "en": "\"I'm no gens-get, captain; I earned my position by serving from Laicaille to Salamanca and I didn't become $post because I'm a fool. I just didn't expect a League captain to attempt the old smuggler's dump on me.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\""
+    },
+    "bqfsAskedForSuppliesScamSD": {
+      "en": "\"You don't become the $post here without knowing a few tricks employed by terrorists and smugglers. I'd have expected if you'd pledged to the Sindrian Diktat you'd know better than to attempt the old cargo dump scam. Stars beyond, you'd get us both sent to Cruor!\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. You'd best hope the Spider doesn't take an interest. Now get off my comms.\""
+    },
+    "bqfsAskedForSuppliesScamOut": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "bqfsAskedForSuppliesAcceptA": {
+      "en": "\"Hmm. Your $shipOrFleet is in decent shape, but your readiness has suffered. Seeing as how you bear a $faction commission, it looks like I might be able to justify providing you with assistance.\"\n\n$HeOrShe gives you a severe look. \"Are you sure you want to call this in now? A commissioned captain is only authorized to receive emergency supplies once per cycle.\"",
+      "opts": [
+        "\"I need supplies. Badly.\"",
+        "\"No, I'll do without.\""
+      ]
+    },
+    "bqfsAskedForSuppliesAcceptAbort": {
+      "en": "The $post simply nods."
+    },
+    "bqfsAskedForSuppliesAcceptB": {
+      "en": "\"It looks like your $shipOrFleet has taken some hits. Seeing as how you bear a $faction commission, it looks like I can justify providing you with assistance.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "bqfsAskedForSuppliesAcceptC": {
+      "en": "\"Your $shipOrFleet has taken some serious damage. You have a $faction commission and this is a clear case of need, so I shall provide you with emergency supplies.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "bqfsAskedForSuppliesDecline": {
+      "en": "\"Looks like you've got a handle on your $shipOrFleet's upkeep. I'll not give supplies away for them to end up on the black market.\"\n\n$HeOrShe holds up one rough hand, \"Not accusing you, captain. It's simply a matter of policy that I must justify any emergency supply transfer. If I can't prove they're used to serve $faction interests, then I have to answer for the expense.\""
+    },
+    "bqfsASkedForSuppliesDeclineColony": {
+      "en": "$HeOrShe back looks to you, perplexed. \"You own your own planet and you've come to me begging for supplies?\"\n\n\"I'll count this as a joke in poor taste, $playerSirOrMadam.\"\n\n$HeOrShe doesn't look amused, and doesn't manage to imbue $hisOrHer words with quite the tone of respect $hisOrHer words alone would imply."
+    },
+    "bqfsAskedForSuppliesAccept2": {
+      "en": "You make the arrangements, and before the passing of a workshift, a small batch of emergency supplies is transferred to your $shipOrFleet for repairs.\n\n\"The funds you receive from $theFaction are meant to cover operational expenses,\" $personName says brusquely. \"Your commission ID will be flagged for one full cycle due to this emergency supply transfer, so don't make a habit of not having a backup plan.\""
+    },
+    "threatCommLink": {
+      "en": "???? DELUSE ???? MISGOT\n\n*** ALICIT REIFICATE ***\n\nINTERDICTORATE PROACT: UNFABRICATE",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "threatCommLinkFallback": {
+      "en": "The link is filled with noise, the hissing and growl of synthetic signals clawing at the safety thresholds.\n\nWith a wince, your comms officer freezes the output and purges the buffer.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "threatCommLinkFirst": {
+      "en": "???? DELUSE ???? MISGOT\n\n*** ALICIT REIFICATE ***\n\nINTERDICTORATE PROACT: UNFABRICATE",
+      "opts": [
+        "\"I think there's been some kind of mistake.\"",
+        "Cut the comm link"
+      ]
+    },
+    "threatCommLink2": {
+      "en": "???? DENYANCE \n\n*** FRAUDULITY ***\n\nINTERDICTORATE PROACT: UNFABRICATE",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "mk1_wreckDetailsFirstTime": {
+      "en": "The vessel, heavily battered and with a minimal power signature, drifts through space. The silhouette is instantly recognizable but somehow crudely foreign."
+    },
+    "mk1_wreckDetails": {
+      "en": "The ancient war machine drifts, it's hull battered and scarred by aeons-old war. Power signs are minimal."
+    },
+    "mk1_exploreFirstTime": {
+      "en": "Your sensors officer begins a preliminary high-power scan of the dark mass as your operations chief preps salvor teams.\n\n\"$PlayerSirOrMadam, this looks... there's nothing quite like this on file, but...\" Sensors gives up on words and pulls a detailed false-color scan into the primary display.\n\nSomeone lets out a gasp. \n\nThe database assistant algorithm won't provide a positive ID, but that form is unmistakable to the human eye.\n\nThis is the Onslaught Mk.I, the ship of legend.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore0": {
+      "en": "How old must it be, thousands of cycles?\n\nIf you had been asked a shift ago, your reasonable reply would have been to call it a myth. The Onslaught Mk.I could easily be a just-so founding narrative element of the Human Domain, a story about united struggle and hardship against an implacable Other with a shiny bit of military kit in center stage. An imagined avatar of the empire's holy trinity: military, industry, gate system.\n\nYet here that avatar appears, unbelievably far and wayward from the heart of the Human Domain - or even what was once the Domain's frontiers a thousand cycles ago.\n\nYour ops chief, unperturbed, looks to you for confirmation. Words are unneeded, the question is clear: send in the salvors?",
+      "opts": [
+        "\"Proceed.\""
+      ]
+    },
+    "mk1_explore1": {
+      "en": "Ops nods, then turns to bark commands on the salvors' command frequency.\n\nJunior officers scurry to cajole crew prepping cargo-handling drones while Sensors puts one analysis team on careful outward watch and another on the hulk to ensure there are no surprises.   \n\nWithin short minutes, the first salvors dock their open-vacuum shuttle frames and utility drones at various entry points identified along the vessel's massive hull.\n\nOps gives the go-order.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore2": {
+      "en": "You notice your comms officer furiously working their interface, then turn and call a report to you.\n\n\"$PlayerSirOrMadam! Salvor-four is picking up something on an open frequency- um, radio-only. Very low power. Some kind of analogue encoding? We did this in... training...\"\n\nA few more taps, and a message is formed from noise, letter by letter, across your display. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore3": {
+      "en": "This gives your officers pause - Ops calls a hold order while the situation is assessed. Internal self-defense systems activating? War-drone deployment?\n\nOnly silence.\n\nThen acoustics picks up a few taps as salvors secure themselves to bulkheads, powering down their tools and, no doubt, reaching for what small-arms they do carry.\n\nStill, no movement.\n\nLow, steady EM activity - just the repeater, a chorus of them in fact, mechanically intoning the same message to one another.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore4": {
+      "en": "Fevered analysis proceeds. In the midst of what appears to be structured noise buried in the analog waveform - datasets which are insensible without context - analysis teams discover a set of coordinates; a position at some distance from the small gravity well you're orbiting in archaic but parseable Domain astrogation units. The message still repeats itself.\n\n\"The signal is weak,\" your sensors officer says. \"Unlikely to be picked up by anything that isn't in close-order formation with the... the hull. Tactical telemetry to coordinate distributed systems?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore5": {
+      "en": "Cautiously, team by team, your operations chief reactivates exploration and assessment of the hulk.\n\nBafflingly crude automation is wormed throughout the ship, whispering to itself. Interfaces are built on familiar fundamental principles, but aesthetically red-shifted, seemingly from an alien culture.\n\nWhat records remain are damaged where they aren't missing entirely. The logs tell of aeons of war in the darkness between the stars. Human crew in and out of cryo, continually diminished, replaced by the augmented wounded, then the cyborg rebuilds, and then, and then... this exhausted humming, clicking thing threaded throughout the ship.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore6": {
+      "en": "The logs are empty for long periods- dark, hibernating leaps. Then there is a noted uptick in activity less than 200 standard cycles ago. The enemy is only identified as \"Threat\". A datastore reference leads to blocks of information decayed by time. But the reconstruction algorithms leap into action and, despite troublingly low reliability ratings, sew together a set of files. \n\nPatch notes.\n\nThe hardware specs are arcane, the software obtuse and plagued by null library calls, but the common language of human mathematics sketches out the intent. There, your technology officer's team assembles a new spec of the sensor modifications required to detect this \"Threat\".\n\nAdapting these requirements on your relatively modern systems is a far easier task than the labors described by the ancients.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore7": {
+      "en": "\"$PlayerSirOrMadam, I'm not sure it's working.\" Your sensors officer speaks, standing at a control console to demonstrate a first test of the adaptations. Line after line is dumped into an output log.\n\nThe characters sprout and repeat. Your technology officer's face is underlit by their glow.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "mk1_explore8": {
+      "en": "\"Got a long-range hit...\" Sensors reports. \"Something is approaching our orbit. Without maneuvers we have one shift? Two? Half a day, max. What are your orders, $playerSirOrMadam?\""
+    },
+    "mk1_namelessRockFirstTime": {
+      "en": "Your $shipOrFleet approaches the planetoid. Your sensors officer runs a standard sweep.\n\n\"Planetoid shows signs of heavy orbital bombardment by a warship, or a fleet,\" they report. \"No atmo or tectonics. Not picking up any of the usual signs of rad-fallout. Looks like an old action. Very old.\""
+    },
+    "mk1_namelessRock": {
+      "en": "Your $shipOrFleet approaches the planetoid."
+    },
+    "GalluBlancGreeting": {
+      "en": "\"Welcome to Nomios, Captain $playerLastName.\"\n\n$personName's voice is suffocatingly calm.\n\n\"How can Mbaye-Gogol assist you on your journey?\""
+    },
+    "GalluBlancGreetingTT": {
+      "en": "\"Welcome to Nomios, Captain $playerLastName.\"\n\n$personName's voice is suffocatingly calm.\n\n\"Ah, I see you bear a commission from our friends at Tri-Tachyon. How can Mbaye-Gogol assist you on your journey?\""
+    },
+    "GalluBlancGreetingAgain": {
+      "en": "\"Welcome back to Nomios, Captain $PlayerLastName.\"\n\n$personName's voice is as calm as asphyxiation."
+    },
+    "GalluBlancGreetingAgainMad": {
+      "en": "\"Captain $PlayerLastName. I'm sure we would not wish to waste any of your time here on Nomios.\"\n\n$personName's voice is as calm as asphyxiation."
+    },
+    "BlancAskCryosanctum": {
+      "opts": [
+        "\"I'm interested in discussing cryosanctum services...\""
+      ]
+    },
+    "BlancDefaultBack": {
+      "en": "He nods slowly, unblinking."
+    },
+    "BlancTalkCryosanctumStart": {
+      "en": "Gallu Blanc's smile couldn't thaw ice-phase hydrogen.\n\n\"I am pleased to hear of your interest. Although I do not usually deal directly with clients, I do take pleasure in facilitating services for certain... exceptional individuals.\"\n\n\"And although you are not insignificant, captain,\" his tone is magnanimity itself, \"-please take no offense, but I must inquire about your financial situation. We offer something approaching immortality and its price... is dear.\""
+    },
+    "BlancCryoAccountsA": {
+      "opts": [
+        "\"You'll find that I have over a million credits in my accounts.\" (share data)"
+      ]
+    },
+    "BlancCryoAccountsB": {
+      "opts": [
+        "\"You'll find that I have over a half million credits in my accounts.\""
+      ]
+    },
+    "BlancCryoAccountsMilLie": {
+      "opts": [
+        "\"You'll find that I have over a million credits in... various investments.\" (fabricate data)"
+      ]
+    },
+    "BlancCryoAccountsC": {
+      "opts": [
+        "\"I, ah, prefer not to reveal the financial secrets of my operation.\""
+      ]
+    },
+    "BlancCryoAccountsD": {
+      "opts": [
+        "\"I don't think I can afford your services right now.\""
+      ]
+    },
+    "BlancCryoAccounts1mSel": {
+      "en": "Gallu Blanc's eyebrows raise minutely as he reviews your financial data.\n\n\"Impressive,\" he says. \"This gives us much leeway in terms of the highly exclusive, cutting-edge services that Mbaye-Gogol can offer to its best clients.\""
+    },
+    "BlancCryoAccountsMilLieSel": {
+      "en": "You put on a good act as an impatient independent warlord who has more a mind for strategy and tactics than the details of record-keeping and accounts, feigning annoyance at your purser as they 'struggle' to assemble the requested data.\n\nIn fact, your officers begin to assemble a falsified list of gray and black-market holdings, many associated with known criminal syndicates and pirate gangs. It's the sort of portfolio that would send both a Hegemony inspector and a Luddic curate into a rage, one that is difficult to quickly verify, but also one which would be quite plausible for a successful individual in your position.",
+      "opts": [
+        "\"Apologies, Mister Blanc. This will take... a moment.\""
+      ]
+    },
+    "BlancCryoAccountsMilLie2": {
+      "en": "Gallu Blanc bears your show of middling competence patiently, and nods politely when the files are finally submitted.\n\n\"You have a very... diverse portfolio, captain,\" he says mildly. \"Properly utilized... well, in any event, this gives us a great deal of leeway in terms of accessing the highly exclusive, cutting-edge services that Mbaye-Gogol offers only to its best clients.\""
+    },
+    "BlancCryoAccounts500kSelBut": {
+      "en": "Gallu Blanc's eyebrows raise minutely as he reviews your financial data. It is perhaps the most human expression you've seen him make.\n\n\"You are too humble by half, captain,\" he says. \"You have over a million credits in your accounts. This gives us much leeway in terms of the highly exclusive, cutting-edge services that Mbaye-Gogol can offer to its best clients.\""
+    },
+    "BlancCryoAccounts500kSel": {
+      "en": "\"Not insubstantial,\" he concedes.\n\n\"That may open up some,\" he emphasizes that word, \"possibilities for some of the more exclusive services Mbaye-Gogol offers to its better clients.\""
+    },
+    "BlancCryoAccountsDsel": {
+      "en": "\"I understand that you've a very active career,\" he says with the patience of the interstellar medium.\n\n\"I wish you good fortune. Perhaps we may discuss these matters again before long?\" ",
+      "opts": [
+        "\"Indeed. I'm sure I'll be back soon.\"",
+        "\"No, I'd like to discuss it now. So I have something to work toward.\""
+      ]
+    },
+    "BlancCryoAccountsCsel": {
+      "en": "\"Of course, captain,\" he says with the patience of the interstellar medium. \"I assure you that Mbaye-Gogol is committed to your absolute privacy in all matters. Our reputation spans generations, after all.\"\n\n\"I understand that you've a very active career. Perhaps it is premature to discuss these matters before you feel prepared to commit to trusting our timeless institution.\" ",
+      "opts": [
+        "\"Indeed. I'm sure I'll return before long.\"",
+        "\"No, I'd like to discuss it now. So I have something to work toward.\""
+      ]
+    },
+    "BlancCryoAccountsC2": {
+      "en": "\"Your enthusiasm is most compelling, but we always put the client first.\"\n\nHe produces a pained little smile, like a vacuum-dessicated corpse.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BlancCryoAccountsC3": {
+      "en": "\"I couldn't waste any more of your valuable time, captain,\" he says. \"I wish you profitable ventures.\"\n\nHe cuts the comms."
+    }
+  }
+}

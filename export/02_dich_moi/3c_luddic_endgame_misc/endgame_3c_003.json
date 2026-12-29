@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_003",
+    "count": 49
+  },
+  "items": {
+    "GS_ACADEMY_cont1Sel": {
+      "en": "This hull is damaged, but through the scars of impacts and stripped armor your sensors officer recognizes the crest of the Galatia Academy. This expedition was lightly and inconspicuously armed, enough to discourage casual piracy while not offending the official neutrality of the Academy.\n\nPerhaps this was not enough.\n\nSalvage repeaters - a common feature of high-risk Academy probes and expeditions which promise a reward for return of data - are all dead. Manually disabled, overloaded and fused or even smashed with hand-tools, from the looks of it. Clearly someone did not want them transmitting their message, or any message, in this place.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GS_ACADEMY_cont2Sel": {
+      "en": "The expedition's equipment is not the best money can buy, but the sensor suites and detector arrays were obviously lovingly modified and maintained - what's left of them, anyway. They're torn apart, twisted and burnt into jagged black filaments.\n\nShielded datacores are recovered by salvor teams and returned for analysis in a signal-quarantined vault kept for this purpose. It does not take long for your tech officer to report results.",
+      "opts": [
+        "\"Report.\""
+      ]
+    },
+    "GS_ACADEMY_cont2Selb": {
+      "en": "\"Judging from logs and fabrication tags, the expedition dates to circa cycle 176,\" your tech officer says. \"This was the flagship of a small flotilla. The rest were... lost.\"\n\n\"Someone... tried to erase all records. Forge-reset.\"",
+      "opts": [
+        "\"So there's nothing?\""
+      ]
+    },
+    "GS_ACADEMY_cont3Sel": {
+      "en": "\"Not quite,\" your tech officer suppresses a sly grin.\n\nThere's simple deletion and there's systemic erasure done to ensure that data recovery is effectively impossible. Whoever did this was not proficient enough to do the latter.",
+      "opts": [
+        "Find out what happened to the expedition"
+      ]
+    },
+    "GS_ACADEMY_cont4Sel": {
+      "en": "Datastreams are painstakingly recovered, the high-interest combat logs prioritized by your techs. The data is lossy, and the gaps must be filled by algorithms which, used improperly, have a reputation for confidently asserting false results.\n\nNonetheless.\n\nYou see the black of the abyss, and the cluster of lights and icons signifying the Galatia Expedition's flotilla. The view is highly abstract, a reconstruction of a visualization necessary in not only hyperspace but the uncertain depths of the Abyss.\n\nYou speed the stream forward to the point where everything goes wrong.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GS_ACADEMY_cont4SelB": {
+      "en": "The fleet approaches an Abyssal Light. A glow in the simulated display, a foggy illumination which somehow captures the cold and solipsistic loneliness of the veil beyond deep space.\n\nThe flagship comms hum with excited academicians eager to finally perform their experiments after long weeks of boredom.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "GS_ACADEMY_cont5Sel": {
+      "en": "The flotilla's hyperspace bubble ripples, then strains under an impossible force. Anomalous sensor readings are tagged, then...\n\nAn error pops up from your own software. \nEXTREME UNRELIABILITY. Output may not reflect accurate reconstruction of data. Continue?",
+      "opts": [
+        "Hit 'continue'"
+      ]
+    },
+    "GS_ACADEMY_cont6Sel": {
+      "en": "The display is full of red icons, jagged warnings vectoring toward elements of the flotilla.\n\nThe chief Academician orders a full sensor burst, max power, using the integrated suite of the entire flotilla. There is a flash as EM surges; and gravimetrics pulse, hyperwave doppler, Atherton resonators...\n\nAnother error.\nINTERRUPT: INSUFFICIENT DATA. Continue to next viable reconstruction?",
+      "opts": [
+        "Hit 'continue'"
+      ]
+    },
+    "GS_ACADEMY_cont7Sel": {
+      "en": "The feed is degraded, patchy. The flotilla is gone; only the flagship remains, panicked voices on ship comms, in retreat from its previous course. The timeline shows a halting record of desperate damage repairs and the crews' slow realization that they cannot make it back to civilized space.\n\nIt is a death-spiral known and feared by all spacer crews.\n\nSystems break down, fuel and supplies dwindle. Morale breaks down. Then discipline. It unravels faster than usual with so many civilians.\n\nYou shut it off.",
+      "opts": [
+        "Assess the ship's salvage value",
+        "Leave"
+      ]
+    },
+    "GS_VAMBRACE_open": {
+      "en": "Your $shipOrFleet approaches $aOrAn $nameInText."
+    },
+    "gsVambOptHubDescriptionA": {
+      "en": "A starship-sized metal structure spins slowly before your $shipOrFleet. It is no ship, but a regular form of asymmetric proportions with a trough-like interior. It appears to have sustained tremendous battle-damage on its convex face, which is riven with gaping holes.\n\nA cloud of debris, presumably from the structure, hangs in the blackness like flies around a corpse."
+    },
+    "gsVambOptHubDescriptionB": {
+      "en": "A starship-sized metal structure spins slowly before your $shipOrFleet. It is no ship, but a modular armor section from the Onslaught Mk.I which your sensors officer readily matches to your records despite the tremendous battle-damage.\n\nSmaller pieces of debris, presumably from the structure, hang in the blackness like flies around a corpse."
+    },
+    "gsVambOptHubDescriptionC": {
+      "en": "A starship-sized metal structure spins slowly before your $shipOrFleet. It is no ship, but a modular armor section which, despite tremendous battle-damage, matches the armored vambrace of the Onslaught Mk.I.\n\nYour sensors officer builds a scan of the structure from your $shipOrFleet's sensor suite then overlays it onto the 'arm' of your own Onslaught Mk.I. The visual match is obvious despite the violence which has torn and warped the structure.\n\nSmaller pieces of debris, presumably from the vambrace, hang in the blackness like flies around a corpse."
+    },
+    "gsVambOptHubA": {
+      "opts": [
+        "Run a detailed scan"
+      ]
+    },
+    "gsVambOptHubB": {
+      "opts": [
+        "Send salvors in for a closer look"
+      ]
+    },
+    "gsVambOptHubC": {
+      "opts": [
+        "Take samples for Oya Tanaica, the nanoforge engineer on Asher"
+      ]
+    },
+    "gsVambOptHubLeave": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "gsVambraceSample": {
+      "en": "You order material samples taken from representative sections of the structure. It is possible that something more might be learned about its provenance."
+    },
+    "gsVambraceExplore1": {
+      "en": "\"Spectra and mass returns are consistent, mostly, with ship armor,\" your sensors officer reports. \"No active power systems, no atmo, no habitable volumes. Temperature approaching background.\"\n\nThey look over their shoulder at you. \"It's dead. And it's been dead for a very long time.\"\n\nSensors gives you an apologetic look. \"Conditions are strange out here, $playerSirOrMadam. We'll need a closer look to find out more.\""
+    },
+    "gsVambraceExplore1b": {
+      "en": "\"Spectra and mass returns are consistent with original armor composition from our, ah, matching specimen,\" your sensors officer reports. \"No active power systems, no atmo, no habitable volumes. Temperature approaching background.\"\n\nThey look over their shoulder at you. \"It's dead, and it's been dead for a very long time.\"\n\nSensors gives you an apologetic look. \"Conditions are strange out here, $playerSirOrMadam. We'll need a closer look to find out more.\""
+    },
+    "gsVambraceSalvors1": {
+      "en": "You give the word.\n\nYour operations chief nods, then barks out deployment orders to the waiting salvor teams.\n\nThe investigation proceeds smoothly. The derelict structure and its attendant debris are truly cold and dead. Such battle-damage is familiar to your salvors, and this survey even easier due to the apparent lack of live munitions and none of the usual frozen or fried vacuum-desiccated remains.\n\nSensing a laxity in the crews, your ops chief growls admonitions over the general comms then orders a more detailed adherence to procedure.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "gsVambraceSalvors2": {
+      "en": "As reports and scans come in, a picture emerges - both a detailed holographic mapping and an understanding of what this structure is.\n\nIt is a piece of modular armor with structural attachment points, flux vent ports, and even an auxiliary sensor network, though no internal power sources.\n\nThe engineering is all recognizable as related to Domain standards, but as if from a crude half-foreign culture. Power connectors, for instance, are robustly built but oddly shaped and accompanied by an odd drift in signage iconography. It's nothing your salvors can't understand or adapt, but it is technology unlike even the oldest nanofabricated hulls and hardware designs used in the Persean Sector.",
+      "opts": [
+        "\"Tech, what are we looking at here?\""
+      ]
+    },
+    "gsVambraceSalvors3": {
+      "en": "Your technology officer jumps at your words; they were apparently quite lost in thought.\n\n\"Um, $playerSirOrMadam. If I had to... in short, it's...\" \n\nYour ops chief maintains an even expression, pointedly unreactive to this stuttering.\n\n\"It's ancient,\" Tech finally settles on a word. \"It can only be a product of the Early Domain.\"",
+      "opts": [
+        "\"Why is it here?\""
+      ]
+    },
+    "gsVambraceSalvors4": {
+      "en": "\"Judging by the battle damage...\" Your technology officer looks back at the specs, struggling. \"There was a battle.\"\n\nA look of concern grows. \"It has been here for a long time, but from the debris cloud... the conditions are strange enough, but I would speculate that this is not an untouched site. It's nothing like salvagers or scrappers, they've got distinctive patterns. I couldn't say who, or what, but I suspect the site has been disturbed, or moved.\"\n\n\"If only it had datacores, buffers, something to analyze!\" Tech looks at your ops chief, who gives a single shake of their head."
+    },
+    "gsVambraceSalvors1b": {
+      "en": "You give the word.\n\nYour operations chief nods, then barks out deployment orders to the waiting salvor teams.\n\nThe investigation proceeds smoothly. The structure and its attendant debris are truly cold and dead. Such battle-damage is familiar to your salvors, and this survey even easier due to the apparent lack of live munitions and none of the usual frozen or fried vacuum-desiccated remains.\n\nSensing a laxity in the crews, your ops chief growls admonitions over the general comms then orders a more detailed adherence to procedure.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "gsVambraceSalvors2b": {
+      "en": "Reports and scans come in, a detailed holographic mapping forms in your primary display, and all data confirms with certainty that this is an Onslaught Mk.I vambrace.\n\nThe modular armor features structural attachment points, flux vent ports, and even an auxiliary sensor network, though no internal power sources.\n\nThe engineering is all recognizable as related to Domain standards, but as if from a crude half-foreign culture. Power connectors, for instance, are robustly built but oddly shaped and accompanied by an odd drift in signage iconography. Your salvors have understood and adapted to these oddities before. Nonetheless, it is technology unlike even the oldest nanofabricated hulls and hardware designs used in the Persean Sector.",
+      "opts": [
+        "\"Tech, what are we looking at here?\""
+      ]
+    },
+    "gsVambraceSalvors3b": {
+      "en": "\"Judging by the battle damage...\" Your technology officer looks back at the specs, struggling. \"There was a battle.\"\n\nA look of concern grows. \"It has been here for a long time, but from the debris cloud... and just one vambrace, abandoned here? The conditions are strange enough, but I would speculate that this is not an untouched site. It doesn't look like salvagers or scrappers, they've got distinctive patterns. I couldn't say who, or what, but I suspect the site has been disturbed. Or moved.\"\n\n\"If only it had datacores, buffers, something to analyze!\" Tech looks at your ops chief, who gives a single shake of their head."
+    },
+    "DEVnanoforgeEngineerOption": {
+      "opts": [
+        "DEV talk to nanoforge engineer about samples",
+        "DEV do BFFI_TALK_TO_ENGINEER convo (janky)"
+      ]
+    },
+    "oyaTanaicaAskSampleOption": {
+      "opts": [
+        "\"I'd like you to look at a material sample. I'll pay.\""
+      ]
+    },
+    "oyaTanaicaAskSampleResp": {
+      "en": "\"Hmm,\" she gives you a renewed look of interest. \"You're the one who had the glove. Right.\" \n\n\"Well you had me at 'pay', captain. Come on down and we'll have a look at... what did you say you had?\""
+    },
+    "oyaTanaicaAskSampleVambraceOpt": {
+      "opts": [
+        "\"A piece of modular armor found in the Abyss.\""
+      ]
+    },
+    "oyaTanaicaAskSampleBack": {
+      "opts": [
+        "\"Never mind.\""
+      ]
+    },
+    "oyaTanaicaAskSampleBack2": {
+      "en": "She shrugs. \"It's your credits.\""
+    },
+    "oyaTanaicaAskSampleVambrace": {
+      "en": "\"The Abyss?\" Her eyes widen. \"You're braver than you look. Or stupider.\"\n\n\"Anyway, come on down. I'll feed some excuse to traffic control.\"",
+      "opts": [
+        "Shuttle down with the armor sample",
+        "\"Never mind.\""
+      ]
+    },
+    "oyaTanaicaAskNeverMind": {
+      "en": "\"Alright.\"\n\nShe glances aside, not bothering to hide that she's checking the time."
+    },
+    "oyaTanaicaAskSampleShuttle": {
+      "en": "Descending to Asher, you glance out the viewport of your shuttle.\n\nStars disappear from the black tapestry of space as it begins to glow with a deep violet-blue before sinking into dim, ruddy brown.\n\nThe thick clouds of suspended fines are whipped away by the shuttle's flight through cold winds, and the shadow is replaced by the generalized sandy murk of Asher.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "oyaTanaicaVambrace0": {
+      "en": "* * *\n\n\"Doesn't look like much, does it,\" says Senior Engineer Tanaica as she takes the sample from you - a block of armor composite, edges rough from the salvors' plasma cutters.\n\nShe places the sample onto a shelf which retracts into the towering white casing of the analysis suite. Transparent panes reveal the machine's arcane inner workings.\n\n\"You found it in the Abyss, you said?\"\n\nA containment shield drops over the sample port with a satisfying clunk.",
+      "opts": [
+        "\"A planetoid in the Abyss. Some nameless rock.\""
+      ]
+    },
+    "oyaTanaicaVambrace1": {
+      "en": "\"Most of 'em are, aren't they.\"\n\nShe manipulates the controls, evacuating the atmo from the sample container. Then she stops to look at you.\n\n\"If this is just a chunk of starship armor, I can tell you that for free. Saves you 10,000 credits.\"\n\n\"But if you want me to look real close and do some professional speculation,\" she holds out her datapad, ready to receive payment.",
+      "opts": [
+        "Pay 10,000 credits",
+        "\"It's a piece of armor. I'll take it and go.\""
+      ],
+      "highlights": [
+        "10,000"
+      ]
+    },
+    "oyaTanaicaVambraceEarlyOut": {
+      "en": "She shrugs, and reverses the sample insertion procedure. \n\nSenior Engineer Tanaica sends you on your way back to orbit with no more farewell than a succinct \"Right then.\""
+    },
+    "oyaTanaicaVambrace2": {
+      "en": "Your TriPad pings confirmation, and hers responds cheerfully.\n\n\"Right then,\" she says, equally cheerful.\n\nTanaica's datapad disappears as she turns back to the controls. A loud humming grows - it feels almost ticklish in your teeth for a moment as she adjusts power levels.\n\nDisplays bloom with readouts, cheerful greens abounding. A holo of the sample flickers into being.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "oyaTanaicaVambrace3": {
+      "en": "The machine's hum drops an octave, and loses some of its urgency.\n\n\"Huh,\" she says. She wears a look of blank unease.\n\n\"Weird.\"",
+      "opts": [
+        "\"What's weird?\""
+      ]
+    },
+    "oyaTanaicaVambrace4": {
+      "en": "Tanaica manipulates her controls and a small cutaway pulls out of the rough block of armor. It scales to fill the volume of the holo.\n\nAnother segmentation of scale iterates, then another as Tanaica brings the resolution to the nearly-atomic. Patterns of false colour flash highlighting pseudo-crystals, various regular - and irregular - structures, as well as flaws.\n\n\"It's the damnedest thing, isn't it,\" she says, attention focused on the display.",
+      "opts": [
+        "\"Is it?\"",
+        "\"Definitely. Wow. Look at that. The... ah...\""
+      ]
+    },
+    "oyaTanaicaVambrace5a": {
+      "en": "She turns to look at you, raising an eyebrow."
+    },
+    "oyaTanaicaVambrace5": {
+      "en": "\"Sorry, cap,\" she says. \"I should be thinking out loud, you paid good credits for this after all.\"\n\nShe licks her lips, then releases a breath.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "oyaTanaicaVambrace5b": {
+      "en": "\"It's nanoforged. Obvious stuff, look at that drift,\" she taps something and a distortion in the material structure becomes exaggerated.\n\n\"Crude, relatively speaking. Modern forges won't do it like this. Hm. 'Modern' meaning anything from the last thousand cycles. Seems like you found a genuine museum piece. Not unheard of 'course. Scavengers pull in bits of old sporeships and Explorarium junk often enough. Saw a bit of cryosleeper scanned when I was in training. Fascinating stuff.\"\n\nShe taps not the controls, but the casing of the analysis suite. \"So it's old, but that's not what's strange.\"",
+      "opts": [
+        "\"You like drawing this out for maximum drama, don't you.\"",
+        "\"So what makes it strange?\""
+      ]
+    },
+    "oyaTanaicaVambrace6a": {
+      "en": "\"Ha!\" She smiles, if uneasily. \"Got me. It's boring as dirt here in Luddie-land, gotta make my own fun.\"\n\n\"Still, this really is interesting... There's no embedded fabrication-rights!\"\n\nShe looks at you significantly, as if this means something important.",
+      "opts": [
+        "\"So? A hacked pirate forge will strip out the FRM.\""
+      ]
+    },
+    "oyaTanaicaVambrace6b": {
+      "en": "\"There are no embedded fabrication-rights!\"\n\nShe looks at you as if this means something important, and you're supposed to respond.",
+      "opts": [
+        "\"So? A hacked pirate forge will strip out the FRM.\""
+      ]
+    },
+    "oyaTanaicaVambrace7": {
+      "en": "\"Sure. And they've been churning out garbage for 200 cycles. But what we see here is that this was made by a very old, very large forge. Probably top of the line for the time. And your sample has been exposed to space for a long, long time. And no FRM.\"\n\n\"Haven't seen this before.\" She rubs her fingers together, thinking. \"Either someone was running a starsystem polity-level illicit forge a couple thousand cycles ago and you found the results, or... hm, you found something really weird.\"\n\nShe turns to you. \"Where'd you find this? Some rock in the Abyss?\"",
+      "opts": [
+        "\"Some rock. Why can't it have been legally forged with no FRM?\""
+      ]
+    },
+    "oyaTanaicaVambrace8": {
+      "en": "\"That's... that'd be insane. The whole point of the Domain was to control this stuff! Well,\" she concedes to herself, \"Maybe the Gate Network was point number one.\"\n\n\"But regulating the nanoforges would have been two. Maybe three. Definitely important. Everything is stamped and tracked, that way you know who made what, where it ends up, when to collect forge-taxes, and who to blame when things go wrong.\"\n\n\"It was...\" She shakes her hands at the analysis suite in an odd gesture, emphasizing the size of the concept. \"It was the basis for interstellar civilization itself!\"",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

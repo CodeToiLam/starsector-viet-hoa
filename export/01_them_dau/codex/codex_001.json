@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "source": "data/codex/*.txt",
+    "mode": "add_diacritics",
+    "part": "codex_001",
+    "count": 58
+  },
+  "items": {
+    "spacers_manual_ui.txt::L1::title": {
+      "en": "manual_ui|UI|game_mechanics",
+      "vi_old": "manual_ui|Giao dien|game_mechanics"
+    },
+    "spacers_manual_ui.txt::L5::title": {
+      "en": "Getting to know your TriPad",
+      "vi_old": "Lam quen voi may TriPad"
+    },
+    "spacers_manual_ui.txt::L7": {
+      "en": "==Scrolling lists==",
+      "vi_old": "==Cuon danh sach=="
+    },
+    "spacers_manual_ui.txt::L8": {
+      "en": "The scrollbar becomes larger as your mouse gets near it to make it easier to click. You can also hold {{Shift}} while using the mousewheel to scroll faster.",
+      "vi_old": "Thanh cuon se tu phinh to khi ban re chuot lai gan de de bam hon. Ban cung co the giu {{Shift}} trong luc lan chuot de cuon nhanh hon."
+    },
+    "spacers_manual_ui.txt::L10": {
+      "en": " ==Input fields==",
+      "vi_old": "==O nhap lieu=="
+    },
+    "spacers_manual_ui.txt::L11": {
+      "en": "You can press {{Ctrl-Backspace}} to delete a word, and {{Shift-Backspace}} to clear the entire input field.",
+      "vi_old": "Nhan {{Ctrl-Backspace}} de xoa mot tu, va {{Shift-Backspace}} de xoa sach toan bo noi dung trong o."
+    },
+    "spacers_manual_ui.txt::L13": {
+      "en": "==Tags==",
+      "vi_old": "==The (Tag)=="
+    },
+    "spacers_manual_ui.txt::L14": {
+      "en": "You can {{Ctrl-Click}} to select multiple tags, or to deselect one tag without affecting the rest of the selection.",
+      "vi_old": "Giu {{Ctrl-Click}} de chon nhieu the cung luc, hoac bo chon mot the ma khong anh huong toi cac the con lai."
+    },
+    "spacers_manual_ui.txt::L16": {
+      "en": "==Intel==",
+      "vi_old": "==Tin tuc (Intel)=="
+    },
+    "spacers_manual_ui.txt::L17": {
+      "en": "You can press {{Ctrl-S}} to save the current set of tags, and {{Q}} to re-select them. You can also press {{Shift-Q}} to add the saved set of tags to your current selection. This only works for the tags on the {{Intel}} screen.",
+      "vi_old": "Nhan {{Ctrl-S}} de luu lai bo the dang chon, va nhan {{Q}} de chon lai bo the do. Ban cung co the nhan {{Shift-Q}} de gop bo the da luu vao lua chon hien tai. Tinh nang nay chi ap dung cho cac the tren man hinh {{Intel}}."
+    },
+    "spacers_manual_ui.txt::L20": {
+      "en": "You can press {{F2}} anywhere to bring up the Codex. In many cases, such as in the refit screen, or when looking at a tooltip, the Codex will automatically open to the right entry.",
+      "vi_old": "Nhan {{F2}} o bat cu dau de mo bach khoa toan thu (Codex). Trong nhieu truong hop, chang han o man hinh Trang bi (Refit) hoac khi dang xem tooltip, Codex se tu dong mo dung muc lien quan."
+    },
+    "spacers_manual_combat.txt::L1::title": {
+      "en": "manual_combat|Combat|game_mechanics",
+      "vi_old": "manual_combat|Chien dau|game_mechanics"
+    },
+    "spacers_manual_combat.txt::L5::title": {
+      "en": "Damage types",
+      "vi_old": "Cac loai sat thuong"
+    },
+    "spacers_manual_combat.txt::L6": {
+      "en": "All damage types deal {{100%}} damage against hull, subject to the residual armor value. In addition:",
+      "vi_old": "Moi loai sat thuong deu gay {{100%}} sat thuong len than tau (van tinh theo giap du). Ngoai ra:"
+    },
+    "spacers_manual_combat.txt::L8": {
+      "en": "{{High Explosive}} damage deals {{200%}} vs armor, and {{50%}} vs shields. The shots tend to be yellow.",
+      "vi_old": "Sat thuong no ({{High Explosive}}) gay {{200%}} len giap va {{50%}} len khien. Dan thuong co mau vang."
+    },
+    "spacers_manual_combat.txt::L10": {
+      "en": "{{Kinetic}} damage deals {{200%}} vs shields, and {{50%}} vs armor. The shots tend to be white.",
+      "vi_old": "Sat thuong dong nang ({{Kinetic}}) gay {{200%}} len khien va {{50%}} len giap. Dan thuong co mau trang."
+    },
+    "spacers_manual_combat.txt::L12": {
+      "en": "{{Energy}} damage deals {{100%}} vs both shields and armor. Weapons with a higher hit strength tend to be flux-inefficient.",
+      "vi_old": "Sat thuong nang luong ({{Energy}}) gay {{100%}} len ca khien lan giap. Nhung vu khi co luc danh moi phat lon thuong ton nhieu Flux."
+    },
+    "spacers_manual_combat.txt::L14": {
+      "en": "{{Fragmentation}} damage deals {{25%}} vs shields and armor. Weapons dealing this type of damage often have high DPS and flux efficiency. The shots tend to be red.",
+      "vi_old": "Sat thuong manh vo ({{Fragmentation}}) chi gay {{25%}} len ca khien lan giap. Bu lai, vu khi loai nay thuong co DPS cao va rat tiet kiem Flux. Dan thuong co mau do."
+    },
+    "spacers_manual_combat.txt::L17::title": {
+      "en": "Armor",
+      "vi_old": "Giap (Armor)"
+    },
+    "spacers_manual_combat.txt::L20": {
+      "en": "Armor reduces the damage taken from all hits and beam attacks, based on the armor remaining in the cell that is hit and in the nearby armor cells, and on the {{hit strength}} of the attack. The maximum damage reduction from armor is {{85%}}.",
+      "vi_old": "Giap giam sat thuong tu moi phat dan va tia beam, dua tren luong giap con lai o o trung dan, cac o lan can, va {{luc danh (hit strength)}} cua don danh. Muc giam sat thuong toi da tu giap la {{85%}}."
+    },
+    "spacers_manual_combat.txt::L22": {
+      "en": "A ship can have its armor destroyed in one location, but still have full armor in another. Rotating the ship to take damage on intact armor is often effective.",
+      "vi_old": "Mot con tau co the bi boc sach giap o mot ben nhung ben kia van con nguyen. Xoay tau de lay mat giap lanh lan hung dan thuong rat hieu qua."
+    },
+    "spacers_manual_combat.txt::L23": {
+      "en": "==Hit strength==",
+      "vi_old": "==Luc danh (Hit strength)=="
+    },
+    "spacers_manual_combat.txt::L24": {
+      "en": "Weapons with a higher per-shot damage deal more damage vs armor. The {{rel:gm_damage_types|high explosive}} damage type is particularly helpful, but high-damage energy weapons can easily destroy armor as well. The hit strength of beam weapons is based on their DPS.",
+      "vi_old": "Vu khi co sat thuong moi phat cang cao thi xuyen giap cang manh. Loai {{rel:gm_damage_types|no (High Explosive)}} dac biet hieu qua, nhung vu khi nang luong sat thuong cao cung pha giap rat nhanh. Voi vu khi beam, luc danh duoc tinh dua tren DPS."
+    },
+    "spacers_manual_combat.txt::L25": {
+      "en": "==Residual armor==",
+      "vi_old": "==Giap du (Residual armor)=="
+    },
+    "spacers_manual_combat.txt::L26": {
+      "en": "Even after armor is completely stripped away, {{5%}} of it still applies to the damage taken by the hull for the purpose of damage reduction. This makes ships with high base armor less vulnerable to low-damage, rapid fire weapons, even after their armor is breached.",
+      "vi_old": "Ngay ca khi giap bi pha tan tanh, {{5%}} gia tri giap goc van tiep tuc giam sat thuong cho than tau. Nho vay, tau giap day van li don truoc cac vu khi ban nhanh nhung sat thuong nho du da thung giap."
+    },
+    "spacers_manual_combat.txt::L29::title": {
+      "en": "Shields",
+      "vi_old": "Khien (Shields)"
+    },
+    "spacers_manual_combat.txt::L32": {
+      "en": "Damage taken by shields raises the ship's {{rel:gm_flux|hard flux}} level, and will cause the ship to {{rel:gm_venting|overload}} if the flux level maxes out. The hard flux level is indicated by a small notch on the ship's flux bar. Hard flux does not dissipate while the shields are up.",
+      "vi_old": "Sat thuong trung khien se day muc {{rel:gm_flux|hard Flux}} cua tau len, va neu binh Flux day tran, tau se bi {{rel:gm_venting|qua tai (Overload)}}. Muc hard Flux duoc danh dau bang mot vach nho tren thanh Flux. Hard Flux khong the tu xa khi khien con dang bat."
+    },
+    "spacers_manual_combat.txt::L34": {
+      "en": "Just keeping shields on has a flux cost equal to a fraction of the ship's base flux dissipation rate. The flux level won't actually increase from it alone, but it reduces the ship's ability to dissipate the {{rel:gm_flux|soft flux}} generated by firing weapons. Lowering shields {{increases the ship's firepower}} in the long term.",
+      "vi_old": "Chi rieng viec giu khien bat cung ton mot luong Flux bang mot phan toc do xa Flux goc cua tau. Dieu nay khong lam Flux tang len, nhung no an bot kha nang xa {{rel:gm_flux|soft Flux}} sinh ra khi ban sung. Ha khien dung luc se {{tang hoa luc duy tri}} cua tau trong tran danh dai."
+    },
+    "spacers_manual_combat.txt::L38::title": {
+      "en": "Flux",
+      "vi_old": "Flux"
+    },
+    "spacers_manual_combat.txt::L41": {
+      "en": "Firing weapons or taking damage on shields raises the ship's flux level. If flux maxes out, the ship will be unable to fire its weapons, and taking more damage on the shields will {{rel:gm_venting|overload}} the ship. Flux dissipates continually at the ship's flux dissipation rate, and a ship can actively {{rel:gm_venting|vent}} flux to speed up the process.",
+      "vi_old": "Ban vu khi hay hung dan bang khien deu lam tang muc Flux. Neu Flux cham tran, tau se khong the ban nua, va neu khien van trung them dan, tau se bi {{rel:gm_venting|qua tai (Overload)}}. Flux tu xa lien tuc theo toc do xa cua tau, va ban co the chu dong {{rel:gm_venting|xa Flux (Vent)}} de ha nhanh hon."
+    },
+    "spacers_manual_combat.txt::L43": {
+      "en": "==Hard flux==",
+      "vi_old": "==Hard Flux=="
+    },
+    "spacers_manual_combat.txt::L44": {
+      "en": "Damage taken by {{rel:gm_shields|shields}} raises the ship's {{rel:gm_flux|hard flux}} level. The hard flux level is indicated by a small notch on the ship's flux bar. Hard flux does not dissipate while the shields are up.",
+      "vi_old": "Sat thuong trung {{rel:gm_shields|khien}} sinh ra {{rel:gm_flux|hard Flux}}, duoc danh dau bang mot vach nho tren thanh Flux. Hard Flux khong giam khi khien dang bat."
+    },
+    "spacers_manual_combat.txt::L46": {
+      "en": "Regular flux is sometimes called {{soft flux}}, to differentiate it from hard flux.",
+      "vi_old": "Loai Flux thong thuong duoc goi la {{soft Flux}} de phan biet voi hard Flux."
+    },
+    "spacers_manual_combat.txt::L49::title": {
+      "en": "Venting and overloading",
+      "vi_old": "Xa Flux (Vent) va Qua tai (Overload)"
+    },
+    "spacers_manual_combat.txt::L51": {
+      "en": "==Venting==",
+      "vi_old": "==Xa Flux (Venting)=="
+    },
+    "spacers_manual_combat.txt::L52": {
+      "en": "A venting ship dissipates {{rel:gm_flux|flux}} at twice the normal rate. The ship is unable to fire weapons or use its shields or other defenses, but can still move normally.",
+      "vi_old": "Tau dang chu dong xa {{rel:gm_flux|Flux}} se tan nhiet nhanh gap doi binh thuong. Trong luc nay tau khong the ban hay bat khien/phong thu khac, nhung van di chuyen duoc."
+    },
+    "spacers_manual_combat.txt::L54": {
+      "en": "Venting makes a ship vulnerable, and ships will usually only vent while they are relatively safe, unless the situation is desperate. Heavily armored ships are often willing to take some armor damage while venting.",
+      "vi_old": "Viec xa Flux (Vent) khien tau bi phoi minh, vi vay tau thuong chi chon luc tuong doi an toan de xa - tru khi tinh the qua cap bach. Tau giap day thuong san sang hung it sat thuong giap trong luc xa Flux."
+    },
+    "spacers_manual_combat.txt::L56": {
+      "en": "==Overloading==",
+      "vi_old": "==Qua tai (Overloading)=="
+    },
+    "spacers_manual_combat.txt::L57": {
+      "en": "An overloaded ship is unable to fire weapons or use its shields or other defenses, but can still move normally. Flux dissipates at half the normal rate while the ship is overloaded.",
+      "vi_old": "Tau bi qua tai se mat hoan toan vu khi, khien va he thong phong thu, nhung van di chuyen duoc. Trong thoi gian qua tai, Flux chi xa voi mot nua toc do binh thuong."
+    },
+    "spacers_manual_combat.txt::L59": {
+      "en": "The duration of an overload depends on the amount of damage taken by shields that made the ship exceed its maximum flux capacity.",
+      "vi_old": "Thoi gian qua tai dai hay ngan tuy thuoc vao luong sat thuong ma khien phai chiu vuot qua nguong Flux toi da."
+    },
+    "spacers_manual_combat.txt::L61": {
+      "en": "Overloaded ships usually try to back off to safety, and are a common target for salvoes of finisher missiles such as Harpoons.",
+      "vi_old": "Tau qua tai thuong co lui ve sau cho an toan, va la con moi ly tuong cho cac loat ten lua ket lieu nhu Harpoon."
+    },
+    "spacers_manual_combat.txt::L65::title": {
+      "en": "Ballistic weapons",
+      "vi_old": "Vu khi vat ly (Ballistic)"
+    },
+    "spacers_manual_combat.txt::L67": {
+      "en": "Ballistic weapons tend to be longer ranged than their energy counterparts, and generally do {{rel:gm_damage_types|Kinetic}} or {{rel:gm_damage_types|High Explosive}} damage, allowing for specialization against {{rel:gm_shields|shields}} and {{rel:gm_armor|armor}}.",
+      "vi_old": "Vu khi vat ly thuong co tam ban xa hon vu khi nang luong, va chu yeu gay sat thuong {{rel:gm_damage_types|dong nang (Kinetic)}} hoac {{rel:gm_damage_types|no (High Explosive)}}, rat thuan tien de chuyen biet hoa doi pho voi {{rel:gm_shields|khien}} va {{rel:gm_armor|giap}}."
+    },
+    "spacers_manual_combat.txt::L70::title": {
+      "en": "Energy weapons",
+      "vi_old": "Vu khi nang luong (Energy)"
+    },
+    "spacers_manual_combat.txt::L72": {
+      "en": "{{color:text|Energy}} weapons tend to be shorter ranged than their ballistic counterparts, and generally do {{rel:gm_damage_types|Energy}} damage, which is equally effective against all defenses but does not counter any of them very well. There is some variety in damage types, however, and higher hit strength energy weapons are still highly effective against {{rel:gm_armor|armor}}.",
+      "vi_old": "{{color:text|Vu khi nang luong}} thuong co tam ban ngan hon vu khi vat ly, va chu yeu gay sat thuong {{rel:gm_damage_types|nang luong (Energy)}} - deu tay truoc moi lop phong thu nhung khong vuot troi han o mot mat nao. Tuy nhien, van co nhieu bien the khac nhau, va cac vu khi nang luong luc danh manh van pha {{rel:gm_armor|giap}} cuc tot."
+    },
+    "spacers_manual_combat.txt::L74": {
+      "en": "==Beam weapons==",
+      "vi_old": "==Vu khi tia (Beam)=="
+    },
+    "spacers_manual_combat.txt::L75": {
+      "en": "Beam weapons are often very long-ranged - exceeding even the typical ranges of {{rel:gm_ballistics|ballistic}} weapons - but only deal {{rel:gm_flux|soft flux}} damage to {{rel:gm_shields|shields}}.",
+      "vi_old": "Vu khi tia thuong ban rat xa - tham chi vuot tam {{rel:gm_ballistics|vu khi vat ly}} - nhung chi gay {{rel:gm_flux|soft Flux}} len {{rel:gm_shields|khien}}."
+    },
+    "spacers_manual_combat.txt::L77": {
+      "en": "Despite this, they are still very useful; they're just not going to defeat shields on their own unless employed in overwhelming numbers.",
+      "vi_old": "Du vay, chung van rat huu ich; chi la chung kho tu minh pha vo khien dich neu khong gom du so luong ap dao."
+    },
+    "spacers_manual_combat.txt::L80::title": {
+      "en": "Missile weapons",
+      "vi_old": "Vu khi ten lua (Missile)"
+    },
+    "spacers_manual_combat.txt::L82": {
+      "en": "Missiles tend to have limited ammo, but there are many options that fill different roles. A ship with more missile slots offers more versatility in its loadouts and has more freedom to specialize or shore up its weaknesses.",
+      "vi_old": "Ten lua thuong co so luong dan gioi han, nhung lai rat da dang de dam nhiem du moi vai tro. Con tau co nhieu khe ten lua se cuc ky linh hoat trong viec phoi do, de chuyen biet hoa hoac lap vao diem yeu."
+    },
+    "spacers_manual_combat.txt::L84": {
+      "en": "Some missiles, such as {{rel:codex_weapon_reaper|Reaper}} torpedo, allow small ships to be a major threat to larger ships - until their ammo runs out!",
+      "vi_old": "Mot so loai nhu ngu loi {{rel:codex_weapon_reaper|Reaper}} tham chi giup mot chiec tau nho tro thanh moi de doa kinh hoang voi ca tau Capital - mien la chua het dan!"
+    },
+    "spacers_manual_other.txt::L1::title": {
+      "en": "generic|Other|game_mechanics",
+      "vi_old": "generic|Khac|game_mechanics"
+    },
+    "spacers_manual_other.txt::L5::title": {
+      "en": "Tech types",
+      "vi_old": "Cac truong phai cong nghe"
+    },
+    "spacers_manual_other.txt::L6": {
+      "en": "The tech levels of certain ships - {{Low Tech}}, {{Midline}}, and {{High Tech}} - are not a progression of quality. Rather, they are just different design approaches to combat, and one is not better than the others. More powerful ships usually have a higher deployment point cost.",
+      "vi_old": "Phan loai cong nghe tau - {{Low Tech}}, {{Midline}}, va {{High Tech}} - khong phai la bac thang chat luong tu kem den xin. Day chi la nhung triet ly thiet ke chien dau khac nhau, va khong truong phai nao mac dinh vuot troi hon truong phai nao. Tau manh hon thuong co chi phi diem trien khai (DP) cao hon."
+    },
+    "spacers_manual_other.txt::L11": {
+      "en": "Heavily armored, slow, using a mix of ballistic and missile weapons. Weaker shields. {{rel:codex_system_burndrive|Burn Drive}}, a common low-tech ship system, provides only forward mobility and allows the ships to chase down and punish faster enemies, but is not much help in pulling back from a bad situation. Larger ships are often vulnerable to being flanked and require support to be effective.",
+      "vi_old": "Giap day, toc do cham, dung hon hop vu khi vat ly va ten lua. Khien tuong doi yeu. He thong tau pho bien cua nhom nay la {{rel:codex_system_burndrive|Burn Drive}}, chi day manh ve phia truoc - giup duoi kip va trung phat ke dich nhanh hon, nhung kho lui ve khi roi vao the bat loi. Tau lon thuong de bi danh thoc suon va can dong doi yem tro."
+    },
+    "spacers_manual_other.txt::L16": {
+      "en": "Generally average armor, shields, and mobility. Using a mix of ballistic, energy, and missile weapons. The energy weapons are mostly limited to beams - while the ships can mount other energy weapons, they usually lack the flux dissipation required to make good use of them. Often depend on specialized ships working together to maximize their effectiveness.",
+      "vi_old": "Giap, khien va do co dong deu o muc can bang. Ket hop vu khi vat ly, nang luong va ten lua. Vu khi nang luong chu yeu la tia beam - du tau van lap duoc loai khac nhung thuong thieu toc do xa Flux de phat huy het cong suat. Truong phai nay thuong can nhieu tau chuyen biet phoi hop voi nhau moi dat hieu qua toi da."
+    },
+    "spacers_manual_other.txt::L21": {
+      "en": "Fast, with strong shields and weaker armor. Using a mix of energy and missile weapons, with sufficient flux dissipation to support a wider range of energies. The energy weapons tend to have shorter range, which is compensated by the higher top speed of the ships. Often rely on hit and run tactics and in general thrive in a more chaotic battle environment.",
+      "vi_old": "Toc do cao, khien cuc manh nhung giap mong hon. Dung hon hop vu khi nang luong va ten lua, di kem toc do xa Flux doi dao de nuoi hoa luc nang luong. Vu khi nang luong hay co tam ngan hon, nhung duoc bu dap bang toc do toi da cao cua tau. Thuong ua loi danh nhanh rut gon va rat manh trong cac tran chien hon loan."
+    },
+    "spacers_manual_other.txt::L23": {
+      "en": "All of these are generalizations, and exceptions exist.  ",
+      "vi_old": "Tat ca deu la xu huong chung; van luon co nhung ngoai le."
+    }
+  }
+}

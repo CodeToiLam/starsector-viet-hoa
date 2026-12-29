@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_084",
+    "count": 15
+  },
+  "items": {
+    "gaDAMissionTextBasic": {
+      "en": "\"The $gaDA_department team needs you to pop on over to the $gaDA_systemName, that’s $gaDA_dist light-years away, to retrieve, um,\" he squints at a datapad, \"'$gaDA_widget' from a derelict ship.\"\n\n\"I guess it’s in the ship? Or maybe the cargo? It says here they have a pretty good idea of exactly where it is within the hull itself, anyway. This should be simple, right?\"\n\nHe pauses briefly. \"Oh, the payment! Once you return the $gaDA_widgetNoArticle to the Academy, the finance office will pay you $gaDA_reward credits.\"",
+      "vi_old": "\"Nhom $gaDA_department can ban ghe qua he sao $gaDA_systemName, cach day $gaDA_dist nam anh sang, de thu hoi, a...\" vi hoc gia nheo mat nhin vao datapad, \"'$gaDA_widget' tu mot xac tau troi dat.\"\n\n\"Toi doan no nam trong con tau? Hay trong khoang hang? Du sao thi o day ghi ho nam kha ro vi tri cua no ngay trong than tau roi. Viec nay chac don gian thoi, dung khong?\"\n\nVi hoc gia ngung lai mot chut. \"O, tien thu lao! Khi ban mang $gaDA_widgetNoArticle ve Academy, phong tai chinh se tra ban $gaDA_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "gaDAMissionTextRemnants": {
+      "en": "Academician Sebestyen's eyes go wide as he reads over the datapad, then he quickly looks back to you. \n\nHe puts on a bright smile. \"This will be simple, they know exactly where to find the, um,\" $heOrShe looks back to the datapad, brow creased, \"'$gaDA_widgetNoArticle' in the target’s hull. Just send a salvage crew, get the thing, and off you go! And that’s in the $gaDA_systemName, just $gaDA_dist light-years, there and back with,” a few taps on a different datapad, \"around $gaDA_fuel units of fuel for your fleet.\" The academician shifts uncomfortably, as if $heOrShe doesn’t want to deliver bad news.",
+      "vi_old": "Mat Hoc gia Sebestyen mo tron khi doc luot qua chiec datapad, roi voi vang nguoc nhin ban.\n\nVi hoc gia no mot nu cuoi tuoi roi. \"Viec nay se don gian thoi, ho biet chinh xac cho de tim, a,\" anh mat lai cuoi xuong datapad, may nhi lai, \"'$gaDA_widgetNoArticle' ben trong than tau muc tieu. Chi can cu mot doi truc vot xuong, lay mon do ra, roi ve thoi! No nam o he sao $gaDA_systemName, chi cach $gaDA_dist nam anh sang, ca di lan ve het khoang,\" vai cu cham vao chiec datapad khac, \"$gaDA_fuel don vi nhien lieu cho ham doi cua ban.\" Vi hoc gia nhuc nhich day boi roi, nhu the khong muon bao tin xau.",
+      "opts_en": [
+        "\"And?\""
+      ],
+      "opts_vi_old": [
+        "\"Con gi nua?\""
+      ]
+    },
+    "gaDAMissionTextRemnants2": {
+      "en": "\"And. Well, the last expedition they sent. Um. The last transmission said something about 'hostile AI warships'. Maybe.\" $HeOrShe drops $hisOrHer voice, \"We're not supposed to talk about it. Officially, I mean. But it could be ... maybe dangerous? That’s why this one pays more than usual - $gaDA_reward credits. You can handle it, right?\" Academician $personLastName resumes $hisOrHer previous volume \"- And everything will be fine! Just get in, retrieve the object, and return it to the Academy.\"",
+      "vi_old": "\"Thi la. Chuyen tham hiem truoc do ho cu di. A. Ban tin cuoi cung co nhac gi do ve 'tau chien AI thu dich'. Co le vay.\" Giong noi ha thap xuong, \"Chung toi khong duoc phep ban tan chuyen do. Y toi la ve mat chinh thuc. Nhung no co the ... hoi nguy hiem chang? Chinh vi the ma vu nay tra cao hon binh thuong - $gaDA_reward Credits. Ban lo duoc ma, phai khong?\" Hoc gia $personLastName lay lai giong dieu binh thuong \"- Va moi thu se on ca thoi! Chi can tien vao, thu hoi vat the, roi mang ve cho Academy.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "gaDAMissionReturn": {
+      "en": "\"Oh, you found that thing the $gaDA_department Department was so worried about, um- '$gaDA_widget', of course.\"\n\n$HeOrShe rolls $hisOrHer eyes, \"You wouldn't believe how bothersome they've been about it. This is wonderful, I'll get your payment transferred immediately.\"\nOR\nAcademician $personLastName glances between the two datapads he's holding, one in each hand.\n\n\"Captain, you have no idea how worried $gaDA_department was about this, um.\" He considers for a moment, \"'$gaDA_widget', that's what it was! They'll be absolutely delighted when I let them know you found it!\"\n\n\"First though, I'll let the finance office know to release your payment.\" ",
+      "vi_old": "\"O, ban tim thay cai thu ma Khoa $gaDA_department lo sot vo roi a, a - '$gaDA_widget', tat nhien roi.\"\n\nVi hoc gia dao mat, \"Ban khong tin noi ho da lam phien toi the nao dau. Tuyet voi qua, toi se cho chuyen tien cong cho ban ngay lap tuc.\"\nOR\nHoc gia $personLastName lieu qua lieu lai giua hai chiec datapad tren tay, moi tay mot chiec.\n\n\"Thuyen truong, ban khong hinh dung noi $gaDA_department da lo lang den muc nao ve cai, a...\" Ngung lai nghi mot lat, \"'$gaDA_widget', dung roi, no day! Ho se mung phat dien len khi toi bao tin ban da tim thay no!\"\n\n\"Nhung truoc tien, toi se bao phong tai chinh giai ngan tien cong cho ban.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDADerelictHostilesNear": {
+      "en": "Your $shipOrFleet makes a pass by the derelict, allowing your sensors officer to give it a cursory scan. Identity of target is verified positive, but with hostiles nearby you can't safely run a deep scan or dispatch salvage teams to investigate and find $gaDA_widget.",
+      "vi_old": "$shipOrFleet cua ban luot ngang qua xac tau vo chu, de si quan cam bien quet so bo. Danh tinh muc tieu da duoc xac nhan chinh xac, nhung khi dich con lan van gan day, ban khong the an toan quet sau hay cu doi truc vot tham do de tim $gaDA_widget.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDADerelictBasic1": {
+      "en": "Your $shipOrFleet intercepts the derelict. Your sensors officer runs a full-spectrum active scan, noting outgassing and signs of residual heat. This is a fresh hulk, as derelicts go. You order telemetry logged to the mission report file for the Academy; they love extra data, and it'll prove you've done the job.\n\nYour operations chief oversees the dispatch of salvage teams as they perform a clean, efficient breach and survey of the hulk. The mission target is missing from its position in the experiment team's project spec, but a young, green spacer follows signs of elevated radiation and soon discovers the $gaDA_widgetNoArticle in a secondary lab space.\n\nYour ops chief meets your eyes and gives a gruff nod. Success. The target is packaged and extracted in record time; all that remains is to return it to the Galatia Academy.",
+      "vi_old": "$shipOrFleet cua ban tiep can xac tau vo chu. Si quan cam bien chay mot luot quet chu dong toan pho, ghi nhan dau hieu ro khi va nhiet du. Tinh theo mat bang xac tau thi con nay con kha moi. Ban ra lenh luu du lieu do xa vao ho so bao cao cho Academy; ho rat thich du lieu bo sung, va no cung la bang chung ban da hoan thanh cong viec.\n\nTruong ban tac chien giam sat cac doi truc vot thuc hien pha vo va khao sat xac tau gon gang, hieu qua. Muc tieu nhiem vu khong con o vi tri ghi trong ho so du an cua nhom thi nghiem, nhung mot thuy thu tre non kinh nghiem da lan theo dau vet buc xa tang cao va som tim thay $gaDA_widgetNoArticle trong mot phong thi nghiem phu.\n\nTruong ban tac chien cham mat ban roi khe gat dau. Thanh cong. Muc tieu duoc dong goi va dua ra trong thoi gian ky luc; viec con lai chi la mang no ve Galatia Academy.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDADerelictBasic2": {
+      "en": "Your $shipOrFleet intercepts the derelict. Your sensors officer runs a deep active-scan, noting rad-hot volumes and structure damage. This is a fresh, warm hulk, as derelicts go. Your ops chief sees the look you are about to give and orders the salvage teams to bring extra work-drones for the hot sectors.\n\nYou follow the sweep of salvage teams through the hulk, flicking through display feeds of dead passageways clouded by ghostly debris. The mission target is exactly where it was supposed to be, but you suspect the glaze of carbon-silica on the facing wall was not an intended byproduct of the experiment. The $gaDA_widgetNoArticle appears to be largely intact.\n\nYour ops chief personally oversees packaging and extraction of the target. All that remains is to return it to the Galatia Academy.",
+      "vi_old": "$shipOrFleet cua ban tiep can xac tau vo chu. Si quan cam bien thuc hien quet chu dong sau, ghi nhan nhieu khu vuc nhiem xa cao va hu hai ket cau. So voi cac xac tau khac, con nay con moi va van am nhiet. Truong ban tac chien bat duoc anh mat ban sap dua ra lien lenh cho doi truc vot mang them drone lao dong de vao cac khu vuc nhiem xa.\n\nBan theo doi cac doi truc vot can quet xac tau qua luong hinh anh truyen ve tu nhung hanh lang chet phu day manh vo mo ao. Muc tieu nhiem vu nam dung vi tri du kien, nhung ban nghi lop men carbon-silica bam tren buc vach doi dien khong phai san pham phu nam trong ke hoach cua thi nghiem. $gaDA_widgetNoArticle co ve van con kha nguyen ven.\n\nTruong ban tac chien dich than giam sat viec dong goi va thu hoi muc tieu. Viec con lai chi la mang no ve Galatia Academy.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDADerelictPiratesTookItStart": {
+      "en": "As you approach the derelict your sensors officer points out signs that you're not the first to visit. Outgassing and debris around the target’s hull match the profile of a recent salvage operation.\n\n\"More like a smash and grab,\" growls your ops chief. Whoever got here first was not a professional judging by the slipshod breaching cuts and tangle of discarded equipment.\n\nYou send out a salvage team, and they perform a sweep with cautious efficiency. Your mission target is missing, but they do find something unexpected: a leaky suit crudely bolted to a bulkhead, occupant unconscious. The victim of some punishment, evidently. They’re cut free then placed in a quarantined bulkhead while a medic attempts to revive them.",
+      "vi_old": "Khi ban tiep can xac tau vo chu, si quan cam bien chi ra nhung dau hieu cho thay ban khong phai nguoi dau tien ghe tham. Luong khi ro ri va manh vo quanh than tau muc tieu trung khop voi dau vet cua mot vu truc vot gan day.\n\n\"Giong mot vu dap pha cuop giat hon,\" truong ban tac chien gam gu. Bat ke ke nao den truoc cung chang phai dan chuyen nghiep, cu nhin nhung vet cat pha cau tha va dong thiet bi vut bua bai la biet.\n\nBan cu mot doi truc vot xuong de can quet than trong va hieu qua. Muc tieu nhiem vu da bien mat, nhung ho tim thay mot thu ngoai du tinh: mot bo do bao ho bi ro khi duoc bat vit so sai vao vach ngan, ben trong la mot nguoi dang bat tinh. Hien nhien la nan nhan cua mot kieu trung phat nao do. Ho cat day giai thoat roi dua nan nhan vao khoang cach ly de nhan vien y te tim cach cuu tinh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDADerelictContPirates": {
+      "en": "The victim is thankful and eager to talk- and definitely a pirate. You watch through a holofeed as a story comes out about being left behind due to a perceived transgression which, \"-the others got talking and decided just 'cause they didn't like me much that I was the one to blame. I didn't do a thing to deserve it!\"\n\nAll of your questions are answered at the cost of only breathable air, a hot meal, and a bulb of spirits.\n\nIt becomes clear that these pirates knew something special was on the derelict and came here looking for it. They were also caching supplies nearby, so it's likely they'll head there before trying to sell their treasure. If your fleet travels at high speed, you might just catch the pirates before they get away.",
+      "vi_old": "Nan nhan to ra biet on va rat nong long muon ke le - va chac chan la mot ten hai tac. Ban theo doi qua man hinh hologram khi cau chuyen dan he lo: han bi bo lai vi mot toi loi nao do bi quy chup, ma \"- may dua kia ban tan voi nhau roi quyet dinh chi vi chung khong ua toi lam nen do het len dau toi. Toi dau co lam gi nen toi!\"\n\nMoi cau hoi cua ban deu duoc giai dap chi voi cai gia la chut khong khi tho duoc, mot bua an nong va mot binh ruou.\n\nRo rang dam Pirates nay biet co thu gi do dac biet tren xac tau va tim den de lay. Chung cung dang giau tiep te gan day, nen nhieu kha nang se ghe do truoc khi dem ban chien loi pham. Neu ham doi cua ban di chuyen toc do cao, ban co the bat kip chung truoc khi chung cao chay xa bay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDADerelictContPirates2": {
+      "en": "All that remains is what is to be done with the unfortunate pirate who seems grateful and claims to have been wronged, but is any pirate out here really innocent? Could they be a security risk?",
+      "vi_old": "Dieu duy nhat con lai la nen xu ly the nao voi ten hai tac xui xeo nay - ke trong co ve biet on va mot muc keu oan. Nhung giua vung bien sao nay lieu co ten hai tac nao thuc su vo toi? Lieu han co phai la moi de doa an ninh?",
+      "opts_en": [
+        "Pirates can't be trusted. Return them to the leaky ship.",
+        "Give them a chance to prove themselves. (+1 crew)"
+      ],
+      "opts_vi_old": [
+        "Khong the tin hai tac. Tra han ve con tau ro khi do.",
+        "Cho han mot co hoi chung minh ban than. (+1 thuy thu)"
+      ]
+    },
+    "gaDADerelictTakeInPirate": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDADerelictScavengerStart": {
+      "en": "You approach the derelict. Your sensors officer quickly points out signs that you're not the first to have found it: Outgassing and debris around the target’s hull match the profile of a recent salvage operation. \"... And they were professionals,\" growls your ops chief with more than a hint of respect. Whoever got here first made efficient breaching cuts at key access points, leaving only a neat net of lines secured to borer-pitons favored by deep-space salvage rats.\n\nYou send out a salvage team knowing what they'll find, and they perform their sweep with cautious efficiency. Your mission target is missing; you order the team's telemetry and holo feeds to be attached to the mission file as proof that you performed this job for the Academy to the best of your ability.",
+      "vi_old": "Ban tiep can xac tau vo chu. Si quan cam bien nhanh chong chi ra dau hieu cho thay ban khong phai nguoi dau tien tim thay no: luong khi ro ri va manh vo quanh than tau muc tieu trung khop voi mot cuoc truc vot gan day. \"... Va chung la dan chuyen nghiep,\" truong ban tac chien gam gu, giong thoang chut ne trong. Ke den truoc da cat mo cac diem tiep can then chot rat gon gang, chi de lai mot mang luoi day cap neo chat vao nhung chiec chot khoan ma dan dao xoi tau vu tru ua dung.\n\nBan cu doi truc vot xuong du da doan truoc ket qua, va ho can quet con tau mot cach than trong, hieu qua. Muc tieu nhiem vu da mat; ban ra lenh dinh kem du lieu do xa va hinh anh hologram cua doi vao ho so de chung minh minh da co gang het suc cho nhiem vu cua Academy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaDADerelictScavengerCont": {
+      "en": "\"Captain.\" Your operations chief calls attention to an active screen displaying the residual heat around the breaching cuts. \"They're still hot. We might be able to catch the scavengers who made these cuts.\"\n\nYour mind races, putting a plan together. If you burn fast toward the closest jump-point - their logical destination, possibly after spending more time in-system - you might just catch the scavengers before they jump for hyperspace. Perhaps they can be persuaded to give up the piece you're looking for.",
+      "vi_old": "\"Thuyen truong.\" Truong ban tac chien goi su chu y cua ban toi mot man hinh dang hien thi nhiet du quanh cac vet cat pha. \"Chung van con nong. Chung ta co the duoi kip dam nhat xac da tao ra nhung vet cat nay.\"\n\nDau ban nay so ke hoach that nhanh. Neu tang toc burn ve phia jump-point gan nhat - dich den hop ly cua chung, co the sau khi nan lai them chut trong he sao - ban co the tom duoc dam nhat xac truoc khi chung nhay vao Hyperspace. Biet dau co the thuyet phuc chung giao nop mon do ban dang tim.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDADerelictRemnantStart": {
+      "en": "The bridge crew is muted; they fear the alien power of the Remnants of the First AI War. You'll want to pull off this operation quickly, before you set off some half-functioning threat algorithm in unseen watchers.\n\nYour operations chief dispatches salvage teams. They perform an efficient breach and survey of the hulk. Battle damage and agrav failure has made a riotous mess of the internal volumes, but your experienced crews have dealt with this situation on countless occasions. They spread out, setting temporary cargo nets to contain and sort the slowly drifting clouds of salvage. Using search parameters based on the specs provided by the Galatia Academy experiment team, the $gaDA_widgetNoArticle is located and secured.\n\nThe chief notes the mission time elapsed and gives a gruff word of approval over the comms. The teams return, nervous but in good spirits, with their treasure in tow. You need not linger in this place.",
+      "vi_old": "Thuy thu doan tren dai chi huy im ang; ho khiep so suc manh xa la cua Remnant tu Cuoc chien AI Thu nhat. Ban can hoan tat chien dich nay that nhanh, truoc khi vo tinh kich hoat mot thuat toan nhan dien moi de doa nua voi nao do tu nhung ke canh gac vo hinh.\n\nTruong ban tac chien trien khai cac doi truc vot. Ho pha vo va khao sat xac tau mot cach hieu qua. Thiet hai chien tran cung he thong trong luc nhan tao hong hoc da bien khoang ben trong thanh mot dong hon don, nhung doi ngu day dan kinh nghiem cua ban da xu ly tinh huong nay vo so lan. Ho tan ra, giang cac luoi hang tam de gom va phan loai nhung dam may phe lieu dang troi cham rai. Dua theo thong so tim kiem tu nhom thi nghiem cua Galatia Academy, $gaDA_widgetNoArticle nhanh chong duoc dinh vi va thu giu.\n\nTruong ban xem thoi gian nhiem vu roi buong mot loi khen coc loc qua kenh lien lac. Cac doi quay ve, lo au nhung phan khoi, keo theo kho bau cua minh. Ban khong can nan lai noi nay them nua.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaDAFleetWithWidgetDefeated": {
+      "en": "Your sensors officer reports that an ejected cargo pod floating in a spray of post-battle debris contains something that matches the mission target specifications. A salvage team quickly secures the object in your hold.",
+      "vi_old": "Si quan cam bien bao cao rang mot khoang hang bi phong ra, dang troi giua dam manh vo sau tran chien, co chua vat the trung khop voi thong so muc tieu nhiem vu. Mot doi truc vot nhanh chong dua no vao khoang chua cua ban."
+    }
+  }
+}

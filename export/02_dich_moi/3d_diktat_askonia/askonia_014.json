@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_014",
+    "count": 60
+  },
+  "items": {
+    "SD7SqarasAskPermKanta": {
+      "opts": [
+        "\"You must recall that I have an... arrangement with Warlord Kanta.\""
+      ]
+    },
+    "SD7SqarasAskPermKantaCant": {
+      "opts": [
+        "\"You must recall that I have an... arrangement with Warlord Kanta.\""
+      ]
+    },
+    "SD7SqarasAskPermThreaten": {
+      "opts": [
+        "\"Have you appreciated my $shipOrFleet?\""
+      ]
+    },
+    "SD7SqarasAskPermBribe": {
+      "opts": [
+        "\"Would 10,000 credits buy your support?\""
+      ]
+    },
+    "SD7SqarasAskPermBribeCant": {
+      "opts": [
+        "\"Would 10,000 credits buy your support?\""
+      ],
+      "highlights": [
+        "10,000"
+      ]
+    },
+    "SD7SqarasAskPermKantaLie": {
+      "opts": [
+        "\"You must recall that I have... an arrangement with Warlord Kanta.\" (lie)"
+      ]
+    },
+    "SD7SqarasAskPermBack": {
+      "opts": [
+        "\"Let me ask about something else...\" (back)"
+      ]
+    },
+    "SD7SqarasAskPermBackSel": {
+      "en": "\"Alright,\" $heOrShe says, giving you a funny look."
+    },
+    "SD7SqarasAskPermBackSelSpa": {
+      "en": "\"Aye then,\" $heOrShe says, giving you a funny look."
+    },
+    "SD7SqarasAskPermBackSelSol": {
+      "en": "\"Acknowledged,\" $heOrShe says, giving you a funny look."
+    },
+    "SD7SqarasAskPermKantaSel": {
+      "en": "The pirate squints, then picks up a datapad, taps it, and sets it down.\n\n\"Ah, so you're that $playerName.\"\n\n$HeOrShe clears $hisOrHer throat. \"It would be my honor to sponsor your imposition of, ah, justice upon your attacker.\""
+    },
+    "SD7SqarasAskPermThreatenSel": {
+      "en": "The pirate picks up a datapad and taps at it. $HisOrHer eyebrows raise appreciatively.\n\n\"I see... yes. That'll do.\" $HeOrShe smiles. \"You see, with a $shipOrFleet like that, no one can call me a coward for, ah, offering my full assistance with your pursuit of justice.\""
+    },
+    "SD7SqarasAskPermBribeSel": {
+      "en": "The pirate places a finger on $hisOrHer chin, taking a fraction of a second to consider your offer.\n\n\"Yes. Yes it would.\"",
+      "opts": [
+        "Transfer 10,000 credits",
+        "\"Let's discuss alternatives.\""
+      ]
+    },
+    "SD7SqarasAskPermBribeAccept": {
+      "en": "\"Received,\" $heOrShe says, pleased. \"I would honored to assist you in pursuing justice for this... this outrageous assault upon an upstanding merchant-captain of good reputation!\"\n\n$HeOrShe winks."
+    },
+    "SD7SqarasAskPermBribeBack": {
+      "en": "$HeOrShe looks disappointed, but nods."
+    },
+    "SD7SqarasAskPermKantaLieSel": {
+      "en": "\"You? An arrangement? I haven't heard of any such...\"\n\n$HeOrShe picks up a datapad and starts to taps at it.",
+      "opts": [
+        "\"I suppose you weren't told. That's not a good sign, is it.\""
+      ]
+    },
+    "SD7SqarasAskPermKantaLie2": {
+      "en": "\"What do you mean?\"\n\nThere it is. A worried look.\n\n\"Maybe it's news to you,\" $PersonName sits up a little straighter, \"but I'm pretty important here on Qaras. I have contacts in Kanta's court. Anyone who matters does. Nothing happens without my knowing it!\"",
+      "opts": [
+        "\"But if someone wanted to empty your seat, how would they do it?\""
+      ]
+    },
+    "SD7SqarasAskPermKantaLie3": {
+      "en": "You explain where they'd attack first if they were too weak for a frontal assault: $hisOrHer sources of information.\n\nThis malefactor would cut key pieces of intel out of the loop, bribe or threaten or simply deceive certain low-level informants, and in doing so contrive a misunderstanding between $personName, the $Post of Qaras, and the mighty Warlord Kanta.\n\nA misunderstanding which can easily turn into a conflict.\n\nAnd a conflict with Kanta? That's a very dangerous place to find oneself. Especially if one doesn't even know it.\n\nThe pirate looks at you, ashen. Datapad forgotten. \"Who would do this? I've treated my people well. I've rewarded success.\"",
+      "opts": [
+        "\"...It's often said that the warmest smile conceals the coldest betrayal.\""
+      ]
+    },
+    "SD7SqarasAskPermKantaLie4": {
+      "en": "$HisOrHer brow furrows. \"I haven't heard that one before.\"\n\n\"But it's not wrong.\" $HeOrShe looks away, silently assessing contacts and allies.\n\n\"Rads and blood,\" $heOrShe whispers to $himOrHerself. \"Could it be...\"  ",
+      "opts": [
+        "\"Don't act too quickly; first, cover for yourself. I could put in a good word...\""
+      ]
+    },
+    "SD7SqarasAskPermKantaLie5": {
+      "en": "\"...at Kanta's court,\" $heOrShe finishes for you.\n\n\"If not directly to Herself. Yes,\" $heOrShe nods. \"I'll need to play this smart to draw them out. Counter every the move - first, ensure that Kanta knows I'm loyal.\"",
+      "opts": [
+        "\"You know, you're quite the tactician.\""
+      ]
+    },
+    "SD7SqarasAskJovePermGivenLie": {
+      "en": "$HeOrShe nods, accepting the compliment graciously.\n\n\"With Kanta's blessing - and my support - go to Qaras and investigate... take out, whatever is necessary, whoever wronged you. I'll ensure no one interferes.\"\n\n\"I appreciate your insights, captain. I guess it's true what they say about you.\" $HeOrShe gives a small salute. \"Good hunting.\" ",
+      "opts": [
+        "\"You as well.\" (cut comms)"
+      ]
+    },
+    "SD7SqarasAskJovePermGiven": {
+      "en": "\"I assume you'll be 'taking out' the party and-or individual who wronged you. Worth making a little example to uphold our policy of armed politeness, isn't it? Poor bastard.\"\n\n\"I'll make sure no one interferes.\" $HeOrShe gives a little salute. \"Have fun.\" "
+    },
+    "SD7SqarasAskJovePermOpt": {
+      "opts": [
+        "\"I need to run a little operation on Qaras. I'd like to keep it quiet.\""
+      ]
+    },
+    "SD7SqarasAskJovePermSel": {
+      "en": "\"This is about the goon who shoved a gun in your face outside the bar.\" He places his hands together. \"Yes, I heard about it. No, he wasn't mine.\"\n\n\"Now tell me a story about why I ought to help you navigate our tangled little web of protection agreements.\""
+    },
+    "SD7SqarasAskJovePermBribe": {
+      "opts": [
+        "\"Would 10,000 credits buy your support?\""
+      ],
+      "highlights": [
+        "10,000"
+      ]
+    },
+    "SD7SqarasAskJovePermBribeCant": {
+      "opts": [
+        "\"Would 10,000 credits buy your support?\""
+      ],
+      "highlights": [
+        "10,000"
+      ]
+    },
+    "SD7SqarasAskJovePermBribe15": {
+      "opts": [
+        "\"How about 15,000 credits.\""
+      ],
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasAskJovePermBribe15no": {
+      "opts": [
+        "\"How about 15,000 credits.\""
+      ],
+      "highlights": [
+        "15,000"
+      ]
+    },
+    "SD7SqarasAskJovePermSP": {
+      "opts": [
+        "\"You already have an answer. You just want me to say it.\""
+      ]
+    },
+    "SD7SqarasAskJovePermBack": {
+      "opts": [
+        "\"Maybe later...\" (back)"
+      ]
+    },
+    "SD7SqarasAskJovePermBackSel": {
+      "en": "He gives you a look of patience which is anything but."
+    },
+    "SD7SqarasAskJovePermBribeSel": {
+      "en": "\"You already know it'll be 15,000,\" he says, seemingly disinterested. "
+    },
+    "SD7SqarasAskJovePermBribeB": {
+      "en": "\"Boring,\" he says. \"It'll be 15,000. And no, I won't budget on the price, so don't bother with the 'meeting you halfway' with 12,500. I'm not interested.\""
+    },
+    "SD7SqarasAskJovePBribe15sel": {
+      "en": "He holds his wrist to his ear, theatrical, and nods when it gives a soft chime.\n\n\"No one will interfere with your little revenge plot.\" $HeOrShe gives an ironic salute. \"Have fun.\" "
+    },
+    "SD7SqarasAskJovePermFellow": {
+      "en": "\"Oh, fine. Yes, I'll back you. No charge.\" Jove gives you an indulgent look. \"We can't just allow goons to shove guns in the face of a 'fellow corsair', especially not after a meeting with myself.\"\n\n\"Yes, of course I heard about it. No, the goon wasn't mine. And yes, I assume you got everything you needed from a bit of interrogation.\"\n\n\"Anyway, the worst part of all of this,\" he examines a fingernail, \"it sullies the integrity of my hospitality.\"",
+      "opts": [
+        "\"Threatening me with a gun was the worst part, I'd say.\""
+      ]
+    },
+    "SD7SqarasAskJovePermSelLike": {
+      "en": "\"Oh... fine. Yes, I'll back you - no charge.\" Jove gives you an indulgent look. \"We can't just allow goons to shove guns in people's faces, especially not after a meeting with myself.\"\n\n\"Yes, of course I heard about it. No, the goon wasn't mine. And yes, I assume you got everything you needed from a bit of interrogation.\"\n\n\"Anyway, the worst part of all of this,\" he examines a fingernail, \"it sullies the integrity of my hospitality.\"",
+      "opts": [
+        "\"Threatening me with a gun was the worst part, I'd say.\""
+      ]
+    },
+    "SD7SqarasAskJovePermSelLike2": {
+      "en": "\"Sure, sure. Matter of perspective,\" he says. \"Anyway, I'll make sure no one interferes with your revenge plot.\"\n\n$HeOrShe gives an ironic little salute. \"Have fun.\" "
+    },
+    "SD7SqarasJovePermWords": {
+      "en": "\"Is that so?\" He looks genuinely intrigued.\n\n\"Prove yourself. What is it?\"",
+      "opts": [
+        "\"In truth, it's several points which reinforce one another.\""
+      ]
+    },
+    "SD7SqarasJovePermWords1": {
+      "en": "He makes a rolling hand motion - get on with it.",
+      "opts": [
+        "\"You're an information broker. You must have integrity.\""
+      ]
+    },
+    "SD7SqarasJovePermWords2": {
+      "en": "To sell information at a top price, you explain, his clients must believe that he is trustworthy. And not only that - they must believe that his judgement is solid. Jove himself must know who to trust in order to separate good information from bad. Or he must know precisely how little to trust the untrustworthy to turn bad information into good.\n\nHe nods, evidently enjoying your explanation.\n\nYou continue: a client attacked in public immediately after meeting with him does not project the image of a trustworthy enterprise. It raises uncomfortable, unprofitable questions. And if the attack was not carried out on his order, it's only worse, because that means a third party sees him as weak. An opportunity to exploit. This would mean that K-O Jove does not have the judgement necessary to handle his own affairs.",
+      "opts": [
+        "\"You see, my problem is your problem.\""
+      ]
+    },
+    "SD7SqarasJovePermWords3": {
+      "en": "\"I suppose.\" Jove watches you carefully.\n\n\"What you ask is not trivial. Favors must be called, bribes paid. Qaras is built on relationships and not all are so... trusting... as that between you and I.\"",
+      "opts": [
+        "\"Exactly. When you are indebted to another, your problems become theirs...\""
+      ]
+    },
+    "SD7SqarasJovePermWords4": {
+      "en": "You elaborate: if K-O Jove owes some other gang, syndicate, cell, boss, or clade, it ties their interests into alignment. None profits from annihilation of the other. Indeed, when Jove owes a debt of credits or favor, it will profit his creditor when he thrives.\n\nJove closes his eyes, not shaking his head, no; his subtle smile remains.\n\n\"Enough, captain. Enough. If I listen to more of this I'll be a poor man indeed, despite my many interested friends.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasJovePermWords5": {
+      "en": "\"I'll make sure no one interferes with your revenge plot. One supposes all of Qaras will be better for it, somehow - I'll hold you to that.\"\n\n$HeOrShe gives an ironic little salute. \"Have fun.\" "
+    },
+    "SD7SqarasRaidStart": {
+      "en": "You convene your officers to discuss how to breach the defenses of Qaras in order to obtain intel from a minor gang leader.\n\nThe target gang is lightly armed and you have reasonable intel about their defenses and capabilities. The problem is the loose alliance of heavily armed groups pledged to defend Qaras from unauthorized incursions by outsiders - like yourself. Even the civilian population is notoriously well-armed, with more than its fair share of pirates, criminals, and deserters.\n\nThe decentralized nature of the opposition is a weakness and a strength. While they will have difficulty coordinating their efforts, there is no central command to target, no one tactical mode to anticipate and counter. The key will be not to defeat the enemy - that would require nightmarish protracted subsurface urban combat - but to sow confusion between various armed bodies so that the objective may be achieved by rapid, targeted infiltration.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasRaidFinishedA": {
+      "en": "The raid hinges on maintaining chaos in the opposition. Feints are initiated along multiple axes, from infiltration squads to seeming external attacks against the Qaras metroplex. All bear different IFF codes or the signs and sigils of local organization's crews in order to maximize confusion.\n\nThe EM comms explode with panic and rumor. Your own $shipOrFleet's electronic warfare efforts only add to the operational turmoil.\n\nNo one knows if this is an internal coup gone hot, a black-ops strike from an external power, or simply a new pirate warlord attempting to sign their name alongside Leonis and Loke in one bold, swift conquest of the largest 'free' pirate-aligned world."
+    },
+    "SD7SqarasRaidFinishedB": {
+      "en": "You watch as the point-squad approaches its ingress through ancient terraforming infrastructure, a trench of roughly fused rock melted from orbit to channel what was once a vast river. The channel was built over and largely forgotten.\n\nThe target gang has fortified their compound and deployed unusually heavy anti-armor weapons due to the general alarm. To no avail, however - breaching-charges crumble the floor beneath their weapon-positions and darkly carapaced marines rise from the smoke and darkness below like demons of the underworld.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitGangLeaderOpt": {
+      "opts": [
+        "Prepare a 'visit' to the gang leader who ordered a goon to attack you"
+      ]
+    },
+    "SD7SqarasVisitGangLeaderStartA": {
+      "opts": [
+        "Give the order to proceed",
+        "Stand down, for now",
+        "Prepare a full raid against the gang that attacked you"
+      ]
+    },
+    "SD7SqarasVisitGangNeedMarines": {
+      "en": "Although your bodyguards are capable, they're not trained or equipped to assault semi-fortified urban strongholds. \n\nYou need at least 12 marines to ensure your 'visit' is both safe (for you) and sufficiently persuasive.",
+      "highlights": [
+        "12"
+      ]
+    },
+    "SD7SqarasVisitGangMarines": {
+      "en": "Your armorer meets you along with a dozen marines equipped for urban infiltration.\n\nThey're more lightly armed and armored than they would be for a full assault, but they have more than enough firepower to take on any minor gang of Qaras."
+    },
+    "SD7SqarasVisitGangNeedPerm": {
+      "en": "You have not received permission from any figure of local influence on Qaras to perform an operation. As an outsider imposing on their home turf, however chaotic, you are likely to set off the defensive alliance of the various gangs, crews, corps, and mercs that protect Qaras from outsiders.\n\nOnly a full military raid can overcome them.",
+      "highlights": [
+        "military raid",
+        "local permission"
+      ]
+    },
+    "SD7SqarasVisitGangPerm": {
+      "en": "With the blessing of a local leader of influence, the 'official' enforcers of what passes for order around here should not give you any trouble."
+    },
+    "SD7SqarasVisitGangStart2": {
+      "en": "Each party of local enforcers, variously affiliated, stationed at strategic points of the main metroplex of Qaras makes no acknowledgement that a squad of power-armored space marines is marching through their territory.\n\nSome bystanders stare. The wiser flee.\n\nShopkeepers shut their storefronts with practiced efficiency. They know what to do when a turf war breaks out, and this looks like a serious one.",
+      "opts": [
+        "Storm the gang's compound"
+      ]
+    },
+    "SD7SqarasVisitGangStart2no": {
+      "en": "Groups of local enforcers, variously affiliated, are stationed at strategic points throughout the main metroplex of Qaras. Those you can avoid, you avoid. Those who force a confrontation in the name of this-or-that local gang boss are forced to stand aside by the threat of military-grade firepower.\n\nAs a rule, bystanders flee on sight.\n\nShopkeepers shut their storefronts with practiced speed; they know what to do when a turf war breaks out, and this looks like a serious one.\n\nIt doesn't take long for word to spread. The corridors are cleared of civilians well before you arrive at your target.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitGangStart2no2": {
+      "en": "No serious firefights broke out during your intrusion through the territory of a dozen minor gangs - you're an unknown bearing heavy firepower, so they satisfy themselves with threats, taunts, and displays of bravado. It would be expensive to force a conflict with uncertain goals and definite losses; evolutionary pressure has compelled a reasonably practical level of strategic thought among the gangs of Qaras.\n\nYou've made no friends here, of course.",
+      "opts": [
+        "Storm the gang's compound"
+      ]
+    },
+    "SD7SqarasVisitGang1": {
+      "en": "It is not a real fight.\n\nAfter a few overwhelming acts of force which lead to minor to moderate injury (and one messy death) on the part of the opposition, the conflict is definitively resolved.\n\nThis gang's surviving enforcers have either fled or been subdued by nominally less-than-lethal means.\n\nTheir leader is brought before you, a blood-spattered chair set back upright, and he is placed in it by the huge black gauntlets of a power-armored marine.\n\nHe's had better days.",
+      "opts": [
+        "\"I was attacked and threatened by your associate.\"",
+        "\"You were so eager to ask me questions I figured I'd drop by.\""
+      ]
+    },
+    "SD7SqarasVisitGang1B": {
+      "en": "Inside the compound, the fight is already over.\n\nAfter a few overwhelming acts of force which lead to minor to moderate injuries (and one messy death), the conflict is definitively resolved.\n\nThis minor gang's surviving enforcers have either fled or been subdued by various means generally considered to be less-than-lethal.\n\nTheir leader is brought to a blood-spattered chair set back upright, and he is placed in it by the huge black gauntlets of a power-armored marine. A portable comms projector is activated.\n\nHe looks like he's not had a worse day.",
+      "opts": [
+        "\"I was assaulted by your associate. Threatened with a deadly weapon.\"",
+        "\"Why so quiet? You were so eager to ask me questions before.\""
+      ]
+    },
+    "SD7SqarasVisitGang2": {
+      "en": "He grins desperately.\n\n\"You didn't have to go through all the trouble, I- I'm quite satisfied with- And actually I regret- I apologize profusely. I had no idea who you were. Truth!\"\n\nHe takes a deep breath, assessing if this line of rhetoric is finding traction.\n\n\"I was given to think you were a, some kind of... let me make it up to you! The credits I accepted for the job deposit are yours, of course, to cover damages, and to apologize, and...\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SqarasVisitGang2b": {
+      "en": "* * *\n\nLike his underling before him, he spills everything.\n\nHe describes his contact, the agent who paid him to try to rough you up, and every detail he can remember.\n\nAskonian by the accent. Military or intelligence by bearing.\nMaybe. A professional, anyway.\n\nHe volunteers the location of the apartment-safehouse his people tracked this agent to - in case of the need for 'debt collection', of course.\n\nDebts are taken very seriously on Qaras.",
+      "opts": [
+        "Visit the Askonian agent"
+      ]
+    },
+    "SD7SqarasVisitGang2bRaid": {
+      "en": "* * *\n\nLike his goon before him, he spills everything.\n\nHe describes his contact, the agent who paid him to try to rough you up, and every detail he can remember.\n\nAskonian by the accent. Military or intelligence by bearing.\nMaybe.\n\nHe volunteers the location of the apartment-safehouse his people tracked this agent to - just in case of the need for 'debt collection'. They take credits-owing very seriously on Qaras.",
+      "opts": [
+        "Visit the Askonian agent"
+      ]
+    }
+  }
+}

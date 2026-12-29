@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_025",
+    "count": 73
+  },
+  "items": {
+    "SD7SnomiosSOaskMeat1aSel": {
+      "en": "\"Sure.\" $HeOrShe sounds only a little unsure.\n\n\"There's very reasonable cryo-care packages. You know, for the masses. See, a client can offset the cost of cryosanctuary with all the bits they're not going to be needing for a few hundred cycles. Or a few thousand, who knows?\"\n\n\"Like Mister Blanc says, it's very equi... equo... it's a good deal, is what he says. Efficient, too. Just,\" $hisOrHer hand does a horizontal chop through the air.\n\n\"That's all you really need to save. Tell me I'm wrong!\""
+    },
+    "SD7SnomiosSOaskMeat1bSel": {
+      "en": "\"Mister Blanc? Oh,\" $heOrShe thinks about this. \"Probably.\"\n\n\"You know how his type are. So high-up, they focus on the big picture. People like me? We sort out how things get done.\""
+    },
+    "SD7SnomiosSOaskMeat1cSel": {
+      "en": "\"You know how people get. Especially Luddies. Squeamish.\"\n\n\"But in the end, we're all made of meat,\" $heOrShe says, matter-of-fact."
+    },
+    "SD7SnomiosSOaskMeat1backSel": {
+      "en": "\"Sure,\" $heOrShe says. \"Not much else going on here.\""
+    },
+    "SD7SnomiosSOaskIce1": {
+      "en": "\"Not personally, no. Mbaye-Gogol is very strict about that. But certain systems, archives, yes. I need to make allocations for maintenance and new construction. Supplies for new clients.\"\n\n\"And uh, for when they leave too, of course,\" $heOrShe adds."
+    },
+    "SD7SnomiosSOaskIceOptsA": {
+      "opts": [
+        "\"I'd like you to look up 'Perseus Saturnian'.\""
+      ]
+    },
+    "SD7SnomiosSOaskIceOptsBack": {
+      "opts": [
+        "\"Let's talk about something else.\""
+      ]
+    },
+    "SD7SnomiosSOlookUpPerseusNo": {
+      "en": "\"Sorry, captain,\" $heOrShe says. \"The Mbaye-Gogol Cryosanctum holds the privacy of our guests as a, um, core principle.\""
+    },
+    "SD7SnomiosSOlookUpPerseus": {
+      "en": "\"Can do, buddy,\" $heOrShe says. \"A little information never hurt anyone, did it?\"\n\nWith that, the $post begins tapping at $hisOrHer interface.\n\nYou note that $heOrShe is not a truly adept user - perhaps $hisOrHer skills are more in the 'people' department.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosSOlookUpPer2": {
+      "en": "After a minute or two, $heOrShe says \"Huh,\" and stares at the display.",
+      "opts": [
+        "\"Yes?\""
+      ]
+    },
+    "SD7SnomiosSOlookUpPer3": {
+      "en": "\"Someone paid a lot of credits, a LOT of credits. That's the cost of a prime cryosanctuary package - priority storage, full body stasis upgrade, extra shielding, multi-thousand cycle insurance guarantee...\"\n\n\"Only his choice cuts got shipped out like he was one of the cheap packages. And,\" a couple taps, \"the Welcome Room records - these are very strict. I see a Doctor Cydonia attending. Most of this is locked, but the cleaning bots... biowaste mass removed post-op and sent to the processing chamber makes me think the whole caboodle got tipped.\"",
+      "opts": [
+        "\"What is a 'caboodle' in this context?\""
+      ]
+    },
+    "SD7SnomiosSOlookUpPer4": {
+      "en": "The $post looks up at you.\n\n\"Body plus head, the whole package. Minus those cuts harvested for market; the rest is sent to bioprocessing.\"\n\n\"That's where they separate the mineralized bits from the leftover meat,\" $heOrShe says, helpfully. \"'Waste not, want not', like you spacers say.\"",
+      "opts": [
+        "\"So organs harvested from Perseus were sold on the black market?\"",
+        "\"Does it say what Cydonia trying to do with Perseus?\""
+      ]
+    },
+    "SD7SnomiosSOlookUpPer5b": {
+      "en": "\"Yup,\" $heOrShe says."
+    },
+    "SD7SnomiosSOlookUpPer5": {
+      "en": "$HeOrShe taps at the controls. A look of frustration flashes across $hisOrHer face.\n\n\"Well, no. Don't got access to client operations, just facility.\"",
+      "opts": [
+        "\"I knew Perseus was dead. This isn't exactly new information.\""
+      ]
+    },
+    "SD7SnomiosSOlookUpPer6": {
+      "en": "\"Sorry, captain,\" $heOrShe says. \"That's all I can do. Only Doctor Cydonia and whoever paid him knows what they were up to. And Mister Blanc, no doubt. Whatever it was, I'm guessing it went bad in a bad way 'cause Cydonia hasn't been welcome back to Nomios since.\"\n\nAn awkward pause.\n\n\"And maybe Perseus knew? But he's dead, of course. Dust and slurry. At least his useful bits are warm and happy in their new homes, if that makes you feel any better...\"\n\n$HeOrShe coughs, awkwardly."
+    },
+    "SD7SnomiosSOaskPerseus1": {
+      "en": "\"What 'happened', huh. Let me guess, friend went missing? And respecting client's privacy is a core pillar of Mbaye-Gogol.\"\n\n$HeOrShe crosses $hisOrHer arms.\n\n\"Yeah, we get that from time to time. Not my department.\""
+    },
+    "SD7SnomiosSOaskBribeAgain": {
+      "en": "\"A bribe, aye,\" $heOrShe says shamelessly. \"5,000 credits would do me fine.\"",
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOaskPerOptA": {
+      "opts": [
+        "\"He wasn't exactly a friend...\""
+      ]
+    },
+    "SD7SnomiosSOaskPerOptC": {
+      "opts": [
+        "\"What use do the dead have for privacy?\""
+      ]
+    },
+    "SD7SnomiosSOaskPerOptLuddic": {
+      "opts": [
+        "\"Aside from the last part, I heard a similar sentiment on Killa...\""
+      ]
+    },
+    "SD7SnomiosSOaskPerOptD": {
+      "opts": [
+        "\"Am I to understand that you're asking for a bribe?\""
+      ]
+    },
+    "SD7SnomiosSOaskPerOptE": {
+      "opts": [
+        "Transfer a bribe of 5,000 credits"
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOaskPerOptEno": {
+      "opts": [
+        "Transfer a bribe of 5,000 credits"
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOaskPerOptLater": {
+      "opts": [
+        "\"I'll... consider what you've said.\""
+      ]
+    },
+    "SD7SnomiosSOkilla": {
+      "en": "You explain about the numberless dead, and those who remember them.\n\nA look of mild distress appears, and grows on $PersonName's face as you relate your experience.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosSOkilla2": {
+      "en": "\"Look, captain,\" $heOrShe says. \"I didn't speak meaning any disrespect for, um, your faith.\""
+    },
+    "SD7SnomiosSOaskPerAsel": {
+      "en": "\"Oh.\" A quick smile. \"Glad to hear it.\"\n\n\"Anyway. Policy.\"\n\n$HeOrShe looks passably apologetic."
+    },
+    "SD7SnomiosSOaskPerCsel": {
+      "en": "\"Funny you should ask. Me, I've had the time to cook up some philosophy on the question. Not a lot of excitement on Nomios you know, ha-ha.\"\n\n$HeOrShe coughs, then puts on a serious look.\n\n\"There's dignity and all that which Mister Blanc likes to talk about. But it's more about the living what got left behind, isn't it? Otherwise there'd be none to care about those that's dead. So putting it like that, you've got to weigh whose needs are served and,\" $heOrShe winks, \"What's it's worth.\""
+    },
+    "SD7SnomiosSOaskPerDsel": {
+      "en": "\"Yep,\" $heOrShe says.\n\n\"Can't promise the world and a moon thrown in, but I've got some access. Maybe I can answer some questions, maybe I can put you on the right track. A round 5,000 credits would please me, thank-you.\"\n\n\"And, you know. Can think of it as a gift toward the memory and dignity of your friend,\" $heOrShe adds.",
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOaskCydonia2": {
+      "en": "\"Now there's a name I haven't heard in a couple shifts.\"\n\n\"Let me ask you one, captain. Putting that name on the table as you are - do you know what you're digging for?\""
+    },
+    "SD7SnomiosSOaskCydoniaOptA": {
+      "opts": [
+        "\"I've met him. He's Kanta's minister, mascot, or punching bag.\""
+      ]
+    },
+    "SD7SnomiosSOaskCydoniaOptB": {
+      "opts": [
+        "\"I know about a certain operation in which the subject died.\""
+      ]
+    },
+    "SD7SnomiosSOaskCydoniaOptC": {
+      "opts": [
+        "\"Just answer the question.\""
+      ]
+    },
+    "SD7SnomiosSOaskCydoniaOptCbribe": {
+      "en": "\"Well, I know if Cydonia was involved, it was an ugly job. I'm amazed he's ever had a patient who lived.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptAsel": {
+      "en": "$HeOrShe looks impressed.\n\n\"I see you're in the biz. Didn't figure you were at first look. Welly well, good to know I don't have to play pretend with you.\"",
+      "opts": [
+        "\"He performed an operation here. The subject died.\""
+      ]
+    },
+    "SD7SnomiosSOaskCydoniaOptBsel": {
+      "en": "$HeOrShe snorts, not quite a laugh.\n\n\"Yeah, that's Cydonia. What's amazing is he's ever had a patient who lived.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptB2a": {
+      "en": "A pause.\n\n\"Sorry if it was a friend of yours, ya'know. That died.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptB2b": {
+      "en": "A pause.\n\n\"Good thing the one he got his hands on wasn't your friend. Wouldn't wish a taste of Cydonia on, well... not a lot of people.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptB2c": {
+      "en": "A pause. \"Sorry if it was a friend of yours, ya'know. That died.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptB2d": {
+      "en": "A pause. \"You know someone he worked on? Hope they weren't your friend.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptB3": {
+      "opts": [
+        "\"He wasn't. But I need to know what Cydonia was trying to do.\"",
+        "\"A very close friend. I am on a quest for vengeance, you see.\" (lie)",
+        "\"He was a clone of Philip Andrada. Perhaps meant to be his heir.\""
+      ]
+    },
+    "SD7SnomiosSOaskCydoniaOptB3b": {
+      "opts": [
+        "\"I need to find out what Cydonia was trying to do.\"",
+        "\"He was a clone of Philip Andrada. Perhaps meant to be his heir.\""
+      ]
+    },
+    "SD7SnomiosSOfriendA": {
+      "en": "\"Well, I'd figure he was doing extraction. You know, choice meat.\" $HeOrShe makes a cutting motion.\n\n$PersonLastName eyes your reaction. \"You don't think that was it?\"",
+      "opts": [
+        "\"No. I think this was must have been something... special.\"",
+        "\"No. He was a clone of Philip Andrada. Perhaps meant to be his heir.\""
+      ]
+    },
+    "SD7SnomiosSOfriendB": {
+      "en": "$HeOrShe nods.\n\n\"I respect that. Can't let them live that's done you and yours so wrong.\""
+    },
+    "SD7SnomiosSOcydoniaSpecial": {
+      "en": "\"Ugh. The man, if you can call him that... he's got a strange reputation. Breaks all manner of laws.\"\n\n$HeOrShe shakes $hisOrHer head grimly.\n\n\"And before you make some smart comment, there's laws made by the taxman and the customs officer, and then there's Laws. Of life and... and maybe the sorts of things the Luddies go on about, but not exactly. Taboo, like. Laws that are wrong to break. That's the kind of laws Cydonia doesn't even think about when he starts cutting.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosSOfriendB2a": {
+      "en": "\"If you're looking to find Cydonia and do some justice, that's a high call. You know he's with the Warlord Kanta, in her court? Hard to say exactly what he is to her, but he's hers. 'Kanta's Protection', they call it.\"\n\n\"And you don't take one from under Kanta's protection easy. Not if you don't want your meats finding a new home on three different Core Worlds and a bit for the fringe as well, if you follow.\"",
+      "opts": [
+        "\"You're saying Doctor Cydonia is with Kanta. Kanta's Den, Magec system.\""
+      ]
+    },
+    "SD7SnomiosSOfriendB2b": {
+      "en": "\"You know how it is, though. Cydonia is Kanta's. And taking from Kanta won't go easy. And if. If you got away with it, you'll not want your meats finding a new home on three different of the Core Worlds, if you follow.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosSOfriendB3": {
+      "en": "\"I am. And best of luck to you.\"\n\nA look of concern flashes on $hisOrHer face, and $heOrShe quickly adds, \"Which is to say I'm not advocating the particulars of vengeance or what-have-you against anyone with Kanta's protection. It's more a general statement of good will toward your wellbeing, physical and emotional.\"\n\nThis seems to satisfy the $post's dock-lawyer's instinct.\n\n\"Now, is there any other business I can help you with?\""
+    },
+    "SD7SnomiosSOfriendLuck": {
+      "en": "\"Best of luck, is all I can say.\" $HeOrShe looks concerned for a moment.\n\n\"Which is to say, I'm not advocating the particulars of vengeance against anyone with Kanta's protection. It's more a general statement toward your well-being.\"\n\nThis statement seems to satisfy the $post's lawyerly instinct.\n\n\"Now, is there any other business I can help you with?\""
+    },
+    "SD7SnomiosSOfriendC": {
+      "en": "Taken aback, $heOrShe is at a loss for words for a moment.\n\nThen, finally, \"You've got a straight face, huh. I'll not be calling you a liar, but a big story... it needs a thorough telling.\"\n\n$HeOrShe squints. \"And if what you're telling is truth, then maybe the rads are too high for my ambitions. So,\" $heOrShe holds up a hand. \"Kindly tell no more.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosSOfriendC2": {
+      "en": "\"Now. When Cydonia was on Nomios, I did not make his acquaintance. All I know is he's not welcome back, and all I do is make sure the meat stays fresh. Not my concern where it comes from, or how.\"\n\n\"Don't much matter now though, because Doctor Cydonia is Kanta's being now. Under her protection. So any who's got blood with him's got to make a deal with Kanta. That's the beginning and end of it.\""
+    },
+    "SD7SnomiosSOfriendC2biz": {
+      "en": "\"When Cydonia was on Nomios I did not have the pleasure of his acquaintance. All I do is make sure the meat stays fresh. Not my concern where it comes from, or how.\"\n\n\"You know as well as I that he isn't here now, he's Kanta's now. Under her protection. So if you've got blood with him, you'll need to make a deal with her. That's the beginning the end of it.\" "
+    },
+    "SD7SnomiosSOaskCydoniaOptCsel": {
+      "en": "\"I don't think I will,\" $heOrShe snaps.\n\n\"You think you're some kind of MuniSec coming in here like you make anyone answer whatever you've got bubblin' in your head? This is Mbaye-Gogol's world, my friend, and they've got the big guns to prove it.\"\n\n\"Now, if you've proper business, then we can have a conversation. If not, then burn yourself bright right away from here, copy?\"",
+      "opts": [
+        "\"I apologize for my directness. It's a... sensitive matter.\"",
+        "\"I'll think about it.\" (back)"
+      ]
+    },
+    "SD7SnomiosSOapology": {
+      "en": "\"That right?\" $HeOrShe crosses $hisOrHer arms. \"Forgiveness don't come cheap. I can think of 5,000 reasons you should go burn off somewhere else.\"",
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOapologyYes": {
+      "opts": [
+        "Transfer 5,000 credits to smooth things over",
+        "\"I'll consider what you've said.\""
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOapologyNo": {
+      "opts": [
+        "Transfer 5,000 credits to smooth things over",
+        "\"I'll consider what you've said.\""
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOapologyBack": {
+      "en": "\"Don't hurt your head, hear,\" $heOrShe says."
+    },
+    "SD7SnomiosSObribe": {
+      "en": "You hear a soft, cheerful ping from the $post's TriPad. $HeOrShe gives it a satisfied look then nods to you.\n\n\"Got a way with words, you do. Let's call us a sight better than a clean slate.\"\n\n\"So what's the deal, you looking for some choice meat? Or got a runner to the ice kingdom you want tracked?\""
+    },
+    "SD7SnomiosSObribeB": {
+      "en": "You hear a soft, cheerful ping from the $post's TriPad. $HeOrShe gives it a satisfied look then nods to you.\n\n\"Now I'll level with you, I always thought Mbaye-Gogol's number one pillar should be customer satisfaction.\"\n\n\"So what's the deal, you looking for some choice meat? Or got a runner to the ice kingdom you want tracked?\""
+    },
+    "SD7SaskNomiosBarCyd1": {
+      "en": "As you put the question to your first target, a technician in a well-worn Mbaye-Gogol jumpsuit, they simply push their seat back with a scrape and leave the bar without a word.\n\nTheir drink was almost, but not quite, finished.",
+      "opts": [
+        "Try asking another group of employees"
+      ]
+    },
+    "SD7SaskNomiosBarCyd2": {
+      "en": "One of them just shakes her head, not meeting your eyes.\n\nThe second, the friendliest-looking, says \"Look captain - it's captain, isn't it? - it's against company policy to discuss work with outsiders. Mbaye-Gogol pays good, and besides...\" their eyes dart up, then back to yours.\n\nThe third gives you a suspicious glare as he takes a long draught, then sets his glass down heavily. He silently waits for you to leave.",
+      "opts": [
+        "\"I see. You've all been... helpful.\""
+      ]
+    },
+    "SD7SaskNomiosBarCyd3": {
+      "en": "You sit for a moment to rally after that disappointing foray. What looks like a small independent owner-operator sits beside you, sliding a small, cheap drink over.\n\n\"Buncha icecubes, aren't they.\" He glances at the M-B employees. \"I hear they do a psych test to get ones who won't talk. I'd fail like that,\" he snaps his fingers and grins.\n\n\"So what's your business? Meat trade? Or you lookin' to, ya'know-\" he plinks an icecube with a finger."
+    },
+    "SD7SaskNomiosBarOptA": {
+      "opts": [
+        "\"Do you know anything about a Doctor Cydonia?\""
+      ]
+    },
+    "SD7SaskNomiosBarOptAme": {
+      "opts": [
+        "\"Do you know about Doctor Cydonia's involvement here?\""
+      ]
+    },
+    "SD7SaskNomiosBarOptB": {
+      "opts": [
+        "\"I'm looking for someone who died here. Something went wrong.\""
+      ]
+    },
+    "SD7SaskNomiosBarOptMeat": {
+      "opts": [
+        "\"What's the 'meat trade'?\""
+      ]
+    },
+    "SD7SaskNomiosBarOptLeave": {
+      "opts": [
+        "Thank him for the drink and look back around the bar"
+      ]
+    },
+    "SD7SaskNomiosBarOptLeaveAuto": {
+      "en": "The independent captain takes one last, long draw from his drink.\n\n\"Welp.\" He leverages himself off the bar and to a standing position. \"Got a sleep shift to catch. Good luck with the, uh, I guess you didn't say. Good luck with it, anyway.\"",
+      "opts": [
+        "Wipe the crumbs off your uniform and look around the bar"
+      ]
+    },
+    "SD7SaskNomiosBarLeave": {
+      "en": "The independent captain takes your snub in stride and has one last, long draw from his drink.\n\nHe leverages himself off the bar and to a standing position. \"Got a sleep shift to catch. Good luck with the, uh, I guess you didn't say. Good luck with it, anyway.\""
+    },
+    "SD7SaskNomiosBarCyd4": {
+      "en": "You have a lovely but uninformative chat with the independent captain who is, if nothing else, thankful for some more talkative company before heading back to his ship to catch a sleep shift.",
+      "opts": [
+        "Return to the bar"
+      ]
+    },
+    "SD7SaskNomiosBarKnowCyd": {
+      "en": "\"Cydonia.\" He sits back. \"Yeah, I've heard of 'im.\"\n\n\"That's Warlord Kanta's new... not sure what to call it, exactly. Cydonia talks for her when she holds court, like she does.\"\n\nHe gives you a nervous glance.\n\n\"So I hear. Not personally witnessed, mind. Heard from another captain what was big in the meat trade; smuggling, you know. Anyway, maybe Cydonia's working on keeping her - Kanta, that is - alive for another hundred cycles. Cybernetics, augments, fringe stuff.\"",
+      "opts": [
+        "\"Fringe stuff?\""
+      ]
+    },
+    "SD7SaskNomiosBarKnowCyd2": {
+      "en": "\"Non-ethical, you might say,\" he says, waggling his eyebrows evocatively. \"Live specimens, it's said. Taken apart, hooked up to tubes and machines, injected with nanos and what-not. Testing theories, treatments.\"\n\nHe grabs a handful of salty snacks and puts them in his mouth, crunching away unselfconsciously."
+    },
+    "SD7SaskNomiosBarKnowCydMet": {
+      "en": "\"Cydonia, here?\" He looks taken aback. \"I know of a Doctor Cydonia - everyone hears stories, you know. But he's over with Kanta, maybe working on keeping her alive another hundred cycles. Cybernetics, augments, fringe stuff.\"\n\n\"Non-ethical, you might say,\" he says, waggling his eyebrows evocatively. \"Live specimens, it's said. Taken apart, hooked up to tubes and machines, injected with nanos and what-not. Meat trade makes good money selling to his agents, but... it ain't clean.\"\n\nHe grabs a handful of salty snacks and puts them in his mouth, crunching away unselfconsciously.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

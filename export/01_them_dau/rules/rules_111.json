@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_111",
+    "count": 28
+  },
+  "items": {
+    "CPMPirateHail": {
+      "en": "\"Captain $playerName.\" The pirate $personRank looks almost apologetic on the comm display. \"This is about the big $cpm_commodityName transport operation you're involved in. An anonymous competitor wants to send a message. Not to you, of course. You'll be dead. To the individual who hired you. I just figured I should let you know why out of professional courtesy.\"\n\n\"I mean, it's not all bad news,\" $heOrShe shrugs, \"I'm going to be paid very, very well. Enough to retire somewhere nice.\" $HeOrShe sighs wistfully, then interrupts $himOrHerself to raise a scolding finger, \"Paid on completion, mind you. So don't even think of trying to buy me off.\"",
+      "vi_old": "\"Thuyen truong $playerName.\" Vien hai tac $personRank tren man hinh lien lac trong gan nhu co ve ai ngay. \"Chuyen nay lien quan den phi vu van chuyen $cpm_commodityName co lon ma ban dang tham gia. Mot doi thu an danh muon gui mot thong diep. Tat nhien khong phai gui cho ban - ban se chet thoi. Ma la cho nguoi da thue ban. Toi chi nghi minh nen bao ro ly do vi phep lich su nghe nghiep.\"\n\n\"Noi sao nhi, cung khong han toan la tin xau,\" ho nhun vai, \"toi se duoc tra hau hinh lam, rat hau hinh. Du de nghi huu o mot noi nao do de chiu.\" Ho tho dai day tiec nuoi, roi tu ngat loi cua $himOrHerself, gio ngon tay len canh bao: \"Nhung tien chi ve khi xong viec thoi. Nen dung nghi den chuyen mua chuoc toi.\"",
+      "opts_en": [
+        "\"I'm happy for you, truly.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Toi thuc su mung cho ban day.\"",
+        "Im lang"
+      ]
+    },
+    "cpcBlurb1": {
+      "en": "\"I have a few nanoforge slots opening up due to a canceled order. You could arrange for a custom production job; ships, weapons, you name it.\"",
+      "vi_old": "\"Toi dang co vai suat nanoforge trong vi mot don hang bi huy. Ban co the dat gia cong theo yeu cau; tau chien, vu khi, gi cung duoc.\""
+    },
+    "cpcOfferOption1": {
+      "opts_en": [
+        "Ask about the surplus nanoforge production opportunity."
+      ],
+      "opts_vi_old": [
+        "Hoi ve co hoi dat san xuat nanoforge du thua"
+      ]
+    },
+    "cpcBlurb2": {
+      "en": "\"Due to a shift in strategic outlook, the navy has been left with some canceled nanoforge production slots- and a hole to fill in the budget. We could arrange a custom order of military-grade products, provided you cover the fees.\"",
+      "vi_old": "\"Do thay doi ve dinh huong chien luoc, hai quan dang bi du lai vai suat san xuat nanoforge bi huy - va mot lo hong ngan sach can lap. Chung toi co the nhan gia cong trang bi chuan quan su theo don, mien la ban chiu chi phi.\""
+    },
+    "cpcOfferOption2": {
+      "opts_en": [
+        "Ask about the surplus military-grade nanoforge production opportunity"
+      ],
+      "opts_vi_old": [
+        "Hoi ve co hoi dat san xuat nanoforge chuan quan su du thua"
+      ]
+    },
+    "cpcBlurb4": {
+      "en": "\"Some, ah, friends of mine have procured access to a supply of military-grade ships and weapons. I could cut you in on a deal.\"",
+      "vi_old": "\"Vai, a, nguoi ban cua toi vua kiem duoc duong tiep can mot lo tau va vu khi chuan quan su. Toi co the de ban tham gia mot phan.\""
+    },
+    "cpcOfferOption4": {
+      "opts_en": [
+        "Ask about the military-grade arms procurement opportunity"
+      ],
+      "opts_vi_old": [
+        "Hoi ve co hoi mua sam vu khi chuan quan su"
+      ]
+    },
+    "cpcBlurbBar1": {
+      "en": "A well-dressed $cpc_manOrWoman seems to be arguing with a TriPad about a canceled nanoforge order and the need to fill some production slots as soon as possible.",
+      "vi_old": "Mot $cpc_manOrWoman an mac lich su duong nhu dang cai va voi mot chiec TriPad ve mot don hang nanoforge bi huy va nhu cau lap day cac suat san xuat cang som cang tot."
+    },
+    "cpcOfferOptionBar1": {
+      "opts_en": [
+        "Talk to the well-dressed $cpc_manOrWoman who needs to sell production slots"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $cpc_manOrWoman an mac lich su dang can ban suat san xuat"
+      ]
+    },
+    "cpcBlurbBar2": {
+      "en": "At a private table, a $cpc_manOrWoman in uniform complains to another patron about how the ordnance department left them with unfilled nanoforge production slots- and a hole in the budget.",
+      "vi_old": "O mot ban rieng, mot $cpc_manOrWoman mac quan phuc dang phan nan voi mot vi khach khac ve viec cuc quan gioi de lai cho ho mot dong suat san xuat nanoforge trong - kem mot lo hong ngan sach."
+    },
+    "cpcOfferOptionBar2": {
+      "opts_en": [
+        "Talk to the $cpc_manOrWoman in uniform about selling you those military nanoforge production slots"
+      ],
+      "opts_vi_old": [
+        "Bat chuyen voi $cpc_manOrWoman mac quan phuc ve viec mua lai cac suat san xuat nanoforge quan su"
+      ]
+    },
+    "cpcBlurbBar4": {
+      "en": "In a smoky booth flanked by bodyguards sits a $cpc_manOrWoman who you recognize as a notorious black market arms dealer.",
+      "vi_old": "Trong mot buong day khoi thuoc, hai ben la ve si, co mot $cpc_manOrWoman ma ban nhan ra ngay la mot tay lai sung cho den khet tieng."
+    },
+    "cpcOfferOptionBar4": {
+      "opts_en": [
+        "Talk to the arms dealer about buying illegal weapons"
+      ],
+      "opts_vi_old": [
+        "Noi chuyen voi tay lai sung ve viec mua vu khi lau"
+      ]
+    },
+    "cpcOfferTextContact1": {
+      "en": "\"The slots are valid for up to $cpc_maxCapacity credits worth of industrial production capacity, and I'll let you use them for a very reasonable $cpc_costPercent of base cost. You would have to provide your own blueprints, of course.\"\n\n$HeOrShe gives you a million-credit smile and says, \"It's a good opportunity, captain.\"",
+      "vi_old": "\"Cac suat nay cho phep san xuat cong nghiep toi da tri gia $cpc_maxCapacity credits, va toi se de ban dung voi muc gia rat hop ly la $cpc_costPercent chi phi goc. Tat nhien ban phai tu cung cap ban ve thiet ke.\"\n\nHo no mot nu cuoi dang gia ca trieu credits roi noi: \"Co hoi tot day, thuyen truong.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chon tu cac ban ve thiet ke cua ban",
+        "Tu choi"
+      ]
+    },
+    "cpcOfferTextBar1": {
+      "en": "As you approach, the well-dressed $manOrWoman abruptly concludes their comms-call, and sensing your approach, looks you over with an assessor's eye.\n\n\"Captain, I presume,\" $heOrShe says, offering the next seat. \"And I presume you overheard my conversation so let me waste no time in laying out terms.\"\n\n\"You have needs; starships, weapons, and so on. I can provide access to $cpc_maxCapacity credits worth of nanoforge production and I'm willing to input your orders at $cpc_costPercent of base cost. You would have to provide your own blueprints, of course.\"",
+      "vi_old": "Khi ban buoc toi, $manOrWoman an mac lich su do dot ngot ket thuc cuoc goi lien lac, nhan thay su hien dien cua ban roi danh gia tu tren xuong duoi bang anh mat cua mot tay tham dinh.\n\n\"Chac la thuyen truong nhi,\" ho noi, chi ghe ben canh. \"Va toi doan ban da lo nghe thay cuoc noi chuyen cua toi, nen toi se di thang vao dieu khoan cho do mat thoi gian.\"\n\n\"Ban co nhu cau; tau vu tru, vu khi, va nhieu thu khac. Toi co the cung cap quyen su dung $cpc_maxCapacity credits cong suat nanoforge va san sang nhap don dat hang cua ban voi muc $cpc_costPercent chi phi goc. Tat nhien ban se phai tu cung cap ban ve thiet ke.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chon tu cac ban ve thiet ke cua ban",
+        "Tu choi"
+      ]
+    },
+    "cpcOfferTextContact2": {
+      "en": "\"I'm not here to make a sales pitch, captain, so I shall simply state the terms then let you decide. $cpc_maxCapacity credits worth of military-grade nanoforge production at $cpc_costPercent of base cost with delivery of product within $cpc_days days. You can take the slots and provide your own blueprints, or we can input the order under my authority, in which case you would use mine. One or the other.\"",
+      "vi_old": "\"Toi khong o day de chao hang, thuyen truong, nen toi se neu thang dieu khoan roi de ban tu quyet. $cpc_maxCapacity credits cong suat san xuat nanoforge chuan quan su voi muc $cpc_costPercent chi phi goc, giao hang trong vong $cpc_days ngay. Ban co the lay cac suat do va tu nop ban ve thiet ke, hoac chung toi nhap don duoi tham quyen cua toi - khi do ban dung ban ve cua toi. Mot trong hai.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "See what blueprints they have available",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chon tu cac ban ve thiet ke cua ban",
+        "Xem cac ban ve ho dang co san",
+        "Tu choi"
+      ]
+    },
+    "cpcOfferTextBar2": {
+      "en": "\"The other patron shakes their head and stands as you approach, making a civilian attempt at a salute as they leave.\n\nThe $personRank rolls $hisOrHer eyes then offers you a place at the table. \"You're interested in the production slots, captain\" $heOrShe says without greeting.\n\n\"It's beneath my dignity to make a sales pitch, so I shall simply state the terms. $cpc_maxCapacity credits worth of military-grade nanoforge production at $cpc_costPercent of base cost. Delivery of product within $cpc_days days. You can take the slots and provide your own blueprints, or we can input the order under my authority, in which case you would use mine. One or the other.\"",
+      "vi_old": "Vi khach kia lac dau dung day khi ban buoc toi, co gang chao kieu quan doi theo cach dan su truoc khi roi di.\n\nVien $personRank dao mat mot cai roi moi ban ngoi vao ban. \"Ban dang quan tam den may suat san xuat do ha, thuyen truong,\" ho noi chang buon chao hoi.\n\n\"Chao hang khong phai phong cach cua toi, nen toi chi neu thang dieu khoan. $cpc_maxCapacity credits cong suat san xuat nanoforge chuan quan su voi muc $cpc_costPercent chi phi goc. Giao hang trong vong $cpc_days ngay. Ban co the lay cac suat nay va dung ban ve cua rieng ban, hoac chung toi nhap don duoi tham quyen cua toi va dung ban ve cua toi. Mot trong hai.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "See what blueprints they have available",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chon tu cac ban ve thiet ke cua ban",
+        "Xem cac ban ve ho dang co san",
+        "Tu choi"
+      ]
+    },
+    "cpcOfferTextContact4": {
+      "en": "\"My supplier can provide access to custom production of up to $cpc_maxCapacity credits worth of rare ships and weapons of great interest to a collector such as yourself. Discretion doesn't come cheap of course, and there's the matter of finders' fees and certain bureaucrats to... \" $heOrShe pauses, considering, \"...encourage to mind their other duties, let's say. Oh, and delivery of product is guaranteed within $cpc_days days.\"\n\n\"I can get you a good deal here - let's call it a mere $cpc_costPercent of base cost. Just say the word and I can give you a little manifest we've put together.\"",
+      "vi_old": "\"Nha cung cap cua toi co the nhan gia cong toi da $cpc_maxCapacity credits cac mau tau va vu khi hiem ma mot nha suu tam nhu ban han se rat thich thu. Tat nhien su kin dao khong he re, lai con phi moi gioi va mot so quan chuc can phai...\" ho ngung lai can nhac, \"...duoc khich le de tap trung vao nhiem vu khac, cu coi nhu vay di. A, hang duoc cam ket giao trong vong $cpc_days ngay.\"\n\n\"Toi co the cho ban mot gia hoi day - cu tinh la $cpc_costPercent chi phi goc thoi. Chi can gat dau, toi se dua ban xem danh muc nho ma chung toi da tong hop.\"",
+      "opts_en": [
+        "Make a selection",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chon mot muc",
+        "Tu choi"
+      ]
+    },
+    "cpcOfferTextBar4": {
+      "en": "As you approach, the bodyguards' attention focuses like the sweep of a capship targeting array- the arms dealer stands them down with a flick of $hisOrHer hand.\n\n\"You must know who I am, and I know why you're here,\" $heOrShe says. \"Let us talk, like friends.\" The arms dealer leans in, and a privacy field blurs around the booth, muffling outside sound. The smoke of a trendy drug-stick starts to fill the bubble due to dampened atmospheric motion.\n \n\"I can supply custom construction of up to $cpc_maxCapacity credits worth of rare ships and weapons, at a very reasonable $cpc_costPercent of base cost. I guarantee delivery of product within $cpc_days days, and absolute discretion.\"\n\n$HeOrShe slides a battered TriPad over the table, \"It never hurt to look.\" ",
+      "vi_old": "Khi ban tien toi, anh mat dam ve si khoa chat vao ban nhu cum radar ngam ban cua mot chiec Capital - tay lai sung phat tay nhe bao ho lui lai.\n\n\"Ban chac biet toi la ai, va toi cung biet sao ban toi day,\" ho noi. \"Nhu nhung nguoi ban, hay noi chuyen nhe.\" Tay lai sung nhoai nguoi toi, mot truong bao mat lap tuc lam mo khung canh quanh buong, bop nghet moi am thanh tu ben ngoai. Khoi tu mot dieu thuoc kich thich thoi thuong bat dau dong dac lai trong vom truong vi khong khi bi han che luu thong.\n\n\"Toi co the nhan gia cong cac mau tau va vu khi hiem tri gia toi da $cpc_maxCapacity credits, voi muc gia rat phai chang la $cpc_costPercent chi phi goc. Toi dam bao giao hang trong vong $cpc_days ngay, va kin dao tuyet doi.\"\n\nHo truot mot chiec TriPad cu ky qua mat ban: \"Xem qua cung dau mat gi.\"",
+      "opts_en": [
+        "Examine the TriPad",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Xem chiec TriPad",
+        "Tu choi"
+      ]
+    },
+    "cpcOfferTextBarCoilGun": {
+      "en": "As you approach, the  $manOrWoman slams down a datapad just a bit too abruptly and produces a long, drawn-out sigh of frustration.\n\n\"Idiots,\" $heOrShe mutters.",
+      "vi_old": "Khi ban buoc toi, $manOrWoman do dap manh chiec datapad xuong ban hoi qua tay roi tho dai mot hoi dai day buc boi.\n\n\"Lu ngo ngoc,\" ho lam bam.",
+      "opts_en": [
+        "\"Is this a bad time?\"",
+        "\"Idiots. Me? Can't stand 'em.\"",
+        "\"Have a moment to discuss business?\"",
+        "Take a step back, and look around again"
+      ],
+      "opts_vi_old": [
+        "\"Toi den khong dung luc a?\"",
+        "\"Lu ngo ngoc a? Toi cung ghet cay ghet dang.\"",
+        "\"Co ranh chut nao de ban chuyen lam an khong?\"",
+        "Lui lai mot buoc va dao mat nhin quanh lan nua"
+      ]
+    },
+    "cpcOfferTextBarCoilGun1a": {
+      "en": "$HeOrShe looks up. \"Always, with these people.\"",
+      "vi_old": "Ho nguoc len. \"Luc nao cha vay, voi dam nguoi nay.\""
+    },
+    "cpcOfferTextBarCoilGun1b": {
+      "en": "$HeOrShe manages an insincere smile at your remark.",
+      "vi_old": "Ho guong nhe mot nu cuoi thieu chan thanh truoc cau noi cua ban."
+    },
+    "cpcOfferTextBarCoilGun1c": {
+      "en": "A deep breath, and then the rant comes out.\n\n\"It's a coilgun! You can see the coils! Some absolute idiot Domain procurement committee asked for a magnetically-accelerated slug cannon and slapped the name 'railgun' on the thing when they were delivered a coilgun. It's a simple fix, but now we're stuck with this... scientifically, physically, totally inaccurate name. Forever!\"\n\n\"I swear, this is why the Gate System failed. Know-nothing bureaucrats who wouldn't correct a simple error because they don't think it's important. But. This. Is. Important.\"\n\nThese last words are punctuated by $hisOrHer finger striking the table like metallic slugs accelerated by a series of magnetic coils.",
+      "vi_old": "Mot hoi tho sau, va roi mot trang xa gian tuon ra.\n\n\"No la coilgun! Nhin bang mat thuong cung thay may cuon day! Mot uy ban mua sam Domain ngu xuon nao do doi mot khau phao ban dan tang toc bang tu truong, roi khi nhan hang coilgun lai dan thang cai nhan 'railgun' len do. Sua lai de ot thoi, nhung gio ca dam cu bi dinh chat voi cai ten... sai khoa hoc, sai vat ly, sai toet toet nay. Mai mai!\"\n\n\"Toi the day, chinh vi may chuyen nay ma Gate System moi sup do. Mot lu quan chuc mu tit khong chiu sua mot loi don gian vi nghi no khong quan trong. Nhung. Chuyen. Nay. Quan. Trong.\"\n\nNhung tu cuoi duoc nhan bang ngon tay go xuong mat ban manh nhu vien dan kim loai bi tang toc qua mot chuoi cuon day tu truong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "cpcOfferTextBarCoilGun2": {
+      "en": "\"Coil!\" one hand slaps down on the table, \"Rail!\" the other, on the other side. \"Circle! Line! It's not difficult!\" $HeOrShe is shouting now, earning looks from across the bar.\n\n\"Apart from, yes yes, certain classes of hybrid, alternative and exotic design-classes, it is as clear as night and day! Am I not right?!\" $HeOrShe fixes you with $hisOrHer eyes bright with righteous anger.",
+      "vi_old": "\"Coil!\" mot ban tay dap xuong ban, \"Rail!\" tay kia dap phia doi dien. \"Hinh tron! Duong thang! Kho hieu lam sao!\" Gio ho da het toang len, khien may ban khac khap quan ruou phai ngoai lai nhin.\n\n\"Tru may cai thiet ke lai, bien the hay ky di ra, thi no ro nhu ban ngay! Toi noi co dung khong ha?!\" Ho nhin ban cham cham, doi mat sang ruc ngon lua chinh nghia.",
+      "opts_en": [
+        "\"Sure. So are you selling any ra- coilguns?\"",
+        "\"Absolutely! It's vital to correct people about these things.\"",
+        "\"I, uh, prefer to let the experts sort it out.\""
+      ],
+      "opts_vi_old": [
+        "\"Phai roi. The ban co ban khau ra- a khong, coilgun nao khong?\"",
+        "\"Hoan toan dung! Chinh ly nhung chuyen nay la cuc ky can thiet.\"",
+        "\"A, toi thi thich de cac chuyen gia tu giai quyet voi nhau hon.\""
+      ]
+    },
+    "cpcOfferTextBarCoilGun3a": {
+      "en": "$HeOrShe gives you a look, then retrieves and unlocks $hisOrHer datapad. It seems undamaged.",
+      "vi_old": "Ho lieu ban mot cai, roi cam lai va mo khoa chiec datapad. Co ve no van chua hong."
+    },
+    "cpcOfferTextBarCoilGun3b": {
+      "en": "$HeOrShe nods heartily to a fellow appreciator of the important things in life then retrieves $hisOrHer datapad. It seems undamaged.",
+      "vi_old": "Ho gat dau hao sang voi mot nguoi dong dieu hieu duoc gia tri cua nhung dieu cot loi trong cuoc doi, roi cam lay chiec datapad. Co ve no van chua hong."
+    },
+    "cpcOfferTextBarCoilGun3c": {
+      "en": "$HeOrShe shakes $hisOrHer head at the ignorance of the world, then retrieves and unlocks $hisOrHer datapad. It seems undamaged.",
+      "vi_old": "Ho lac dau ngao ngan truoc su dot nat cua the gioi, roi cam lai va mo khoa chiec datapad. Co ve no van chua hong."
+    },
+    "cpcOfferTextBarCoilGun4": {
+      "en": "The arms dealer taps a command and a privacy field blurs the rest of the bar, muffling its murmur.\n \n\"Right. I can supply custom construction of up to $cpc_maxCapacity credits worth of rare ships and weapons, at a very reasonable $cpc_costPercent of base cost. I guarantee delivery of product within $cpc_days days, and absolute discretion.\" $HeOrShe glances up to give you a hard look, \"I'm also very exacting about technical details.\"\n\n$HeOrShe sighs one more time, some degree of tension leaving $hisOrHer body, then slides the battered datapad over, \"See if there is anything to your taste.\"",
+      "vi_old": "Tay lai sung bam mot lenh, va mot truong bao mat lap tuc lam mo ca phan con lai cua quan ruou, bop nghet tieng ri ram xung quanh.\n\n\"Duoc roi. Toi co the nhan gia cong cac mau tau va vu khi hiem tri gia toi da $cpc_maxCapacity credits, voi muc gia rat phai chang la $cpc_costPercent chi phi goc. Toi dam bao giao hang trong vong $cpc_days ngay, va kin dao tuyet doi.\" Ho nguoc len nhin ban sac lem: \"Toi cung rat khat khe ve chi tiet ky thuat day.\"\n\nHo tho dai them mot cai nua, vai co ve do cang thang, roi truot chiec datapad cu ky qua ban: \"Xem co mon nao vua mat khong.\"",
+      "opts_en": [
+        "Examine the TriPad",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Xem chiec TriPad",
+        "Tu choi"
+      ]
+    }
+  }
+}

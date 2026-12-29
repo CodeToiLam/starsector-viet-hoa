@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "source": "ui_vi.json:patterns",
+    "mode": "add_diacritics",
+    "part": "ui_pat_001",
+    "count": 29
+  },
+  "items": {
+    "up001": {
+      "en": "^Ordnance points:\\s*(.+)$",
+      "vi_old": "Diem OP: $1",
+      "note": "regex_replacement"
+    },
+    "up002": {
+      "en": "^Battle size:\\s*(.+)$",
+      "vi_old": "Quy mo tran dau: $1",
+      "note": "regex_replacement"
+    },
+    "up003": {
+      "en": "^Level\\s+(\\d+)$",
+      "vi_old": "Cap $1",
+      "note": "regex_replacement"
+    },
+    "up004": {
+      "en": "^Day\\s+(\\d+)$",
+      "vi_old": "Ngay $1",
+      "note": "regex_replacement"
+    },
+    "up005": {
+      "en": "^Cycle\\s+(\\d+),\\s*(.+)$",
+      "vi_old": "Chu ky $1, $2",
+      "note": "regex_replacement"
+    },
+    "up006": {
+      "en": "^Hazard rating:\\s*(.+)$",
+      "vi_old": "Muc nguy hiem: $1",
+      "note": "regex_replacement"
+    },
+    "up007": {
+      "en": "^Stability:\\s*(.+)$",
+      "vi_old": "Do on dinh: $1",
+      "note": "regex_replacement"
+    },
+    "up008": {
+      "en": "^Accessibility:\\s*(.+)$",
+      "vi_old": "Do tiep can: $1",
+      "note": "regex_replacement"
+    },
+    "up009": {
+      "en": "^Combat time:\\s*(.+)$",
+      "vi_old": "Thoi gian danh: $1",
+      "note": "regex_replacement"
+    },
+    "up010": {
+      "en": "^Maximum burn level:\\s*(.+)$",
+      "vi_old": "Burn toi da: $1",
+      "note": "regex_replacement"
+    },
+    "up011": {
+      "en": "^Fleet size:\\s*(.+)$",
+      "vi_old": "Co ham doi: $1",
+      "note": "regex_replacement"
+    },
+    "up012": {
+      "en": "^Fleet points:\\s*(.+)$",
+      "vi_old": "Diem ham doi: $1",
+      "note": "regex_replacement"
+    },
+    "up013": {
+      "en": "^Monthly salary:\\s*(.+)$",
+      "vi_old": "Luong thang: $1",
+      "note": "regex_replacement"
+    },
+    "up014": {
+      "en": "^Base value:\\s*(.+)$",
+      "vi_old": "Gia goc: $1",
+      "note": "regex_replacement"
+    },
+    "up015": {
+      "en": "^Score:\\s*(\\d+%)$",
+      "vi_old": "Diem: $1",
+      "note": "regex_replacement"
+    },
+    "up016": {
+      "en": "^Best score:\\s*(\\d+%)$",
+      "vi_old": "Diem cao nhat: $1",
+      "note": "regex_replacement"
+    },
+    "up017": {
+      "en": "^Current level:\\s*(.+)$",
+      "vi_old": "Cap hien tai: $1",
+      "note": "regex_replacement"
+    },
+    "up018": {
+      "en": "^Mission:\\s*(.+)$",
+      "vi_old": "Nhiem vu: $1",
+      "note": "regex_replacement"
+    },
+    "up019": {
+      "en": "^Comm Directory -\\s*(.+)$",
+      "vi_old": "Danh ba - $1",
+      "note": "regex_replacement"
+    },
+    "up020": {
+      "en": "^Missions -\\s*(.+)$",
+      "vi_old": "Nhiem vu - $1",
+      "note": "regex_replacement"
+    },
+    "up021": {
+      "en": "^(\\d+)\\s*/\\s*(\\d+)\\s*DP$",
+      "vi_old": "$1 / $2 DP",
+      "note": "regex_replacement"
+    },
+    "up022": {
+      "en": "^(?i)resume course\\s*\\[(.+)\\]$",
+      "vi_old": "Tiep tuc [$1]",
+      "note": "regex_replacement"
+    },
+    "up023": {
+      "en": "^(?i)cancel\\s*\\[(.+)\\]$",
+      "vi_old": "Huy [$1]",
+      "note": "regex_replacement"
+    },
+    "up024": {
+      "en": "^([+-]?\\d+(?:\\.\\d+)?)\\s*/\\s*day$",
+      "vi_old": "$1 / ngay",
+      "note": "regex_replacement"
+    },
+    "up025": {
+      "en": "^(.+?)\\s+Star System$",
+      "vi_old": "He sao $1",
+      "note": "regex_replacement"
+    },
+    "up026": {
+      "en": "^(\\d+)\\s+skill points? available$",
+      "vi_old": "Con $1 diem ky nang",
+      "note": "regex_replacement"
+    },
+    "up027": {
+      "en": "^(\\d+)\\s+story points?$",
+      "vi_old": "$1 Story Point",
+      "note": "regex_replacement"
+    },
+    "up028": {
+      "en": "^(\\d+)\\s+ordnance points? left$",
+      "vi_old": "Con $1 diem OP",
+      "note": "regex_replacement"
+    },
+    "up029": {
+      "en": "^Additional Options\\s*\\((\\d+)\\)$",
+      "vi_old": "Tuy chon them ($1)",
+      "note": "regex_replacement"
+    }
+  }
+}

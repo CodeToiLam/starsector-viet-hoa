@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_113",
+    "count": 24
+  },
+  "items": {
+    "ssatObjectScan": {
+      "en": "The bay doors open, and the spysat is released from its cradle. You watch the display feed as built-in maneuvering thrusters puff softly, guiding it away from your flagship. The image flickers.\n\nYour sensors officer looks up in alarm, \"$PlayerSirOrMadam, I don't have a track on the sat. It's just... gone.\"",
+      "vi_old": "Cua khoang mo ra, ve tinh do tham tach khoi gia do. Ban doi theo man hinh giam sat khi cac ong day dieu huong tich hop xi nhe, day no troi xa khoi soai ham. Hinh anh chop tat.\n\nSi quan cam bien ngung len voi ve hoang hot: \"Thua $PlayerSirOrMadam, toi mat tin hieu ve tinh roi. No cu nhu... bien mat vay.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "extrBlurb1": {
+      "en": "\"Command has assigned me a somewhat atypical extraction mission. Due to, ah, public-political implications, it is best performed by a mixed-capability independent unit such as yours.\"",
+      "vi_old": "\"Bo chi huy giao cho toi mot nhiem vu giai cuu hoi khac thuong. Vi vai he luy, a, chinh tri - cong luan, viec nay tot nhat nen giao cho mot don vi doc lap da nang luc nhu cua anh.\""
+    },
+    "extrOfferOption1": {
+      "opts_en": [
+        "Ask about the 'atypical extraction' mission involving a major faction"
+      ],
+      "opts_vi_old": [
+        "Hoi ve nhiem vu 'giai cuu khac thuong' lien quan den mot phe lon"
+      ]
+    },
+    "extrBlurb2": {
+      "en": "\"Command has given me an unconventional extraction mission; a mixed-capability unit with experience interacting with, ah, non-aligned militants may be most appropriate for the situation.\"",
+      "vi_old": "\"Bo chi huy giao toi mot nhiem vu giai cuu phi quy uoc; mot don vi da nang luc co kinh nghiem cham tran voi, a, nhung luc luong vu trang khong chinh quy se thich hop nhat cho tinh huong nay.\""
+    },
+    "extrOfferOption2": {
+      "opts_en": [
+        "Ask about the 'unconventional extraction' mission involving pirates"
+      ],
+      "opts_vi_old": [
+        "Hoi ve nhiem vu 'giai cuu phi quy uoc' lien quan den Pirates"
+      ]
+    },
+    "extrBlurb3": {
+      "en": "\"Command has given me a sensitive mission. Your independent, mixed-capability unit would be best suited to carrying it out due to... religious elements.\"",
+      "vi_old": "\"Bo chi huy giao cho toi mot nhiem vu nhay cam. Don vi doc lap da nang luc cua anh la lua chon phu hop nhat do lien quan den... nhung yeu to ton giao.\""
+    },
+    "extrOfferOption3": {
+      "opts_en": [
+        "Ask about the 'unconventional extraction' mission involving Pathers"
+      ],
+      "opts_vi_old": [
+        "Hoi ve nhiem vu 'giai cuu phi quy uoc' lien quan den Pathers"
+      ]
+    },
+    "extrBlurbBar1": {
+      "en": "A nervous cadet holding a drink approaches you, \"Um, captain. My uh- I mean, the $extr_manOrWoman over there wants a word.\" The cadet glances at a dark corner of the bar.",
+      "vi_old": "Mot hoc vien si quan ve mat cang thang cam ly ruou tien lai gan ban: \"A, thua thuyen truong. Chi huy c- y toi la, $extr_manOrWoman ngoi dang kia muon noi vai loi.\" Cau hoc vien liec ve mot goc toi cua quan bar."
+    },
+    "extrOfferOptionBar1": {
+      "opts_en": [
+        "Talk to the $extr_manOrWoman who ordered the cadet to apprehend you"
+      ],
+      "opts_vi_old": [
+        "Tro chuyen voi $extr_manOrWoman da sai cau hoc vien chan ban lai"
+      ]
+    },
+    "extrBlurbBar2": {
+      "en": "A nervous cadet holding a drink approaches you, \"Um, captain. My uh- I mean, the $extr_manOrWoman over there wants a word.\" The cadet glances at a dark corner of the bar.",
+      "vi_old": "Mot hoc vien si quan ve mat cang thang cam ly ruou tien lai gan ban: \"A, thua thuyen truong. Chi huy c- y toi la, $extr_manOrWoman ngoi dang kia muon noi vai loi.\" Cau hoc vien liec ve mot goc toi cua quan bar."
+    },
+    "extrOfferOptionBar2": {
+      "opts_en": [
+        "Talk to the $extr_manOrWoman who ordered the cadet to apprehend you"
+      ],
+      "opts_vi_old": [
+        "Tro chuyen voi $extr_manOrWoman da sai cau hoc vien chan ban lai"
+      ]
+    },
+    "extrBlurbBar3": {
+      "en": "A nervous cadet holding a drink approaches you, \"Um, captain. My uh- I mean, the $extr_manOrWoman over there wants a word.\" The cadet glances at a dark corner of the bar.",
+      "vi_old": "Mot hoc vien si quan ve mat cang thang cam ly ruou tien lai gan ban: \"A, thua thuyen truong. Chi huy c- y toi la, $extr_manOrWoman ngoi dang kia muon noi vai loi.\" Cau hoc vien liec ve mot goc toi cua quan bar."
+    },
+    "extrOfferOptionBar3": {
+      "opts_en": [
+        "Talk to the $extr_manOrWoman who ordered the cadet to apprehend you"
+      ],
+      "opts_vi_old": [
+        "Tro chuyen voi $extr_manOrWoman da sai cau hoc vien chan ban lai"
+      ]
+    },
+    "extrOfferTextBar1": {
+      "en": "The $manOrWoman sits in the dark. $HeOrShe is dressed as a common tech, but speaks as though $heOrShe holds, or has held, command.\n\n\"Captain $playerName,\" $heOrShe says. \"My superiors recognize that your unique talents could serve our faction.\" There is no drink on the table, and no invitation to sit. \"We need an agent extracted from $extr_marketFactionArticle $extr_marketFaction colony $extr_marketOnOrAt $extr_marketName. A flagged taskforce cannot do this due to... political considerations. Our offer is $extr_reward credits.\"\n\n\"The oppo may be expecting you. We have intel on their defenses,\" the $manOrWoman places a datapad on the table for your inspection.\n\nYou quickly review the contents and estimate that you'd need around $extr_marines marines to carry off the operation.",
+      "vi_old": "$manOrWoman kia ngoi chim trong bong toi. $HeOrShe mac do tho ky thuat binh thuong, nhung giong noi lai mang uy quyen cua nguoi dang - hoac tung - nam quyen chi huy.\n\n\"Thuyen truong $playerName,\" $heOrShe cat tieng. \"Cap tren cua toi nhan thay tai nang dac thu cua anh co the phuc vu phe chung toi.\" Tren ban khong he co do uong, cung chang co loi moi ngoi. \"Chung toi can giai cuu mot dac vu khoi thuoc dia cua $extr_marketFactionArticle $extr_marketFaction, $extr_marketOnOrAt $extr_marketName. Mot bien doi chinh quy khong the ra mat vi nhung... can nhac chinh tri. Chung toi tra anh $extr_reward Credits.\"\n\n\"Doi phuong co the dang doi san anh. Chung toi co tinh bao ve he thong phong thu cua ho,\" $manOrWoman kia dat mot chiec datapad len ban de ban kiem tra.\n\nBan xem nhanh noi dung va uoc tinh can khoang $extr_marines linh thuy danh bo de thuc hien phi vu.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "extrOfferTextContact1": {
+      "en": "\"Captain $playerName,\" $heOrShe says. \"As I said, we need the agent extracted from $extr_marketName. Command has authorized a payment of $extr_reward credits for a successful mission.\"\n\n\"The oppo may be expecting you. I suggest you go in quiet because, as you know, it's $extr_marketFactionArticle $extr_marketFaction colony. The situation is enough of a mess as it is.\" \n\n$HeOrShe pauses a moment. Some hidden frustration? \"We do, however, have a fair piece of intel on their defensive capabilities,\" $personLastName says, fingers moving rapidly to transfer a datafile for your inspection - a detailed tactical report.\n\nYou quickly review the contents and estimate that you'd need around $extr_marines marines to carry off the operation.",
+      "vi_old": "\"Thuyen truong $playerName,\" $heOrShe noi. \"Nhu toi da trinh bay, chung toi can dua dac vu do thoat khoi $extr_marketName. Bo chi huy da phe duyet khoan thanh toan $extr_reward Credits neu nhiem vu thanh cong.\"\n\n\"Doi phuong co the dang cho san. Toi khuyen anh nen ra tay em tham vi nhu anh biet day, do la thuoc dia cua $extr_marketFactionArticle $extr_marketFaction. Tinh hinh hien tai von da du roi ren roi.\"\n\n$HeOrShe ngung lai mot giay. Mot net buc boi bi kim nen? \"Dau sao chung toi van nam duoc kha nhieu thong tin ve nang luc phong thu cua ho,\" $personLastName noi, ngon tay go thoan thoat de truyen mot goi du lieu sang cho ban - mot ban bao cao chien thuat chi tiet.\n\nBan luot nhanh va uoc tinh se can khoang $extr_marines linh thuy danh bo cho chien dich nay.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "extrOfferTextBar2": {
+      "en": "The $manOrWoman sits in the dark at a table with no drink. $HeOrShe is dressed as a common tech, but speaks as though $heOrShe holds, or has held, command.\n\n\"Captain $playerName,\" $heOrShe says. \"One of our top agents infiltrated the retinue of a pirate warlord $extr_marketOnOrAt $extr_marketName. They have been apprehended. Extraction by any means is now our mission objective, though political considerations make use of the flagged navy in this operation... awkward. Our offer to you is $extr_reward credits for successful return of our agent.\"\n\n\"The pirates will be expecting you, but we have intel on their defenses,\" the $manOrWoman places a datapad on the table.\n\nYou quickly review the contents and estimate that around $extr_marines marines are needed to execute the operation.",
+      "vi_old": "$manOrWoman kia ngoi trong bong toi truoc chiec ban trong tron. $HeOrShe mac do tho ky thuat binh dan, nhung cung cach noi chuyen toat len khi chat cua mot nguoi chi huy.\n\n\"Thuyen truong $playerName,\" $heOrShe noi. \"Mot trong nhung dac vu hang dau cua chung toi da tham nhap vao doi can ve cua mot trum hai tac $extr_marketOnOrAt $extr_marketName. Nguoi do da bi bat giu. Muc tieu hien tai la giai cuu bang moi gia, du yeu to chinh tri khien viec dieu ham doi chinh quy vao day tro nen... bat tien. Chung toi de nghi $extr_reward Credits neu anh dua duoc dac vu cua chung toi tro ve an toan.\"\n\n\"Bon Pirates chac han dang cho don anh, nhung chung toi co thong tin ve phong tuyen cua chung,\" $manOrWoman kia dat mot chiec datapad len ban.\n\nBan luot nhanh du lieu va uoc luong can khoang $extr_marines linh thuy danh bo cho dot dot kich nay.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "extrOfferTextContact2": {
+      "en": "\"One of our agents infiltrated the retinue of a pirate warlord $extr_marketOnOrAt $extr_marketName. We know that they have been apprehended. Extraction by any means necessary is now our mission objective, and I believe you are best suited to carry out this mission.\" $HeOrShe sighs, \"We cannot use the flagged navy in this operation due to... politics. So we come to you. Retrieve the agent and we will pay you $extr_reward credits.\"\n\nWith a few taps at $hisOrHer console you receive an incoming data stream, \"Intel on the pirates' defenses. We won't be sending you in blind, at least.\"\n\nYou quickly review the intel and estimate that you'd need around $extr_marines marines to carry off this operation.",
+      "vi_old": "\"Mot dac vu cua chung toi da tham nhap vao tuy tung cua mot lanh chua hai tac $extr_marketOnOrAt $extr_marketName. Chung toi biet nguoi do da bi bat. Muc tieu luc nay la giai cuu bang bat cu gia nao, va toi tin anh la nguoi thich hop nhat cho nhiem vu nay.\" $HeOrShe tho dai. \"Chung toi khong the dua hai quan chinh quy vao vi... chuyen chinh tri. Nen chung toi tim den anh. Giai cuu duoc dac vu va anh se nhan $extr_reward Credits.\"\n\nSau vai cu cham len bang dieu khien, mot luong du lieu do ve may ban: \"Tinh bao ve he thong phong thu cua bon Pirates. It nhat chung toi khong de anh nhao vo trong tinh trang mu tit.\"\n\nBan xem nhanh ban tinh bao va uoc tinh can khoang $extr_marines linh thuy danh bo de thuc thi chien dich.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "extrOfferTextBar3": {
+      "en": "The $manOrWoman sits in the dark at a table with no drink. $HeOrShe is dressed as a common tech, but speaks as though $heOrShe holds, or has held, command.\n\n\"Captain $playerName,\" $heOrShe says. \"One of our top agents infiltrated a militant Luddic sect $extr_marketOnOrAt $extr_marketName. They have been apprehended. Extraction by any means is now our mission objective, though religious considerations make use of the flagged navy in this operation... awkward. Our offer to you is $extr_reward credits for successful return of our agent.\"\n\n\"The Pathers will be expecting you, but we have intel on their defenses,\" the $manOrWoman places a datapad on the table.\n\nYou quickly review the contents and estimate that around $extr_marines marines are needed to execute the operation.",
+      "vi_old": "$manOrWoman kia ngoi trong bong toi truoc chiec ban khong mot ly ruou. $HeOrShe mac do tho ky thuat binh thuong, nhung giong noi lai nhu nguoi dang hoac da tung nam quyen chi huy.\n\n\"Thuyen truong $playerName,\" $heOrShe noi. \"Mot trong nhung dac vu hang dau cua chung toi da cai cam vao mot giao phai Luddic cuc doan $extr_marketOnOrAt $extr_marketName. Nguoi do da bi bat giu. Muc tieu luc nay la giai cuu bang moi gia, du nhung nhay cam ton giao khien viec dieu hai quan chinh quy vao day tro nen... bat tien. Chung toi tra $extr_reward Credits neu anh dua dac vu ve nguyen ven.\"\n\n\"Bon Pathers chac chan se de phong anh, nhung chung toi co tinh bao ve phong tuyen cua chung,\" $manOrWoman kia dat mot chiec datapad len ban.\n\nBan xem nhanh va uoc tinh can khoang $extr_marines linh thuy danh bo de trien khai chien dich.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "extrOfferTextContact3": {
+      "en": "\"One of our agents infiltrated a militant Luddic sect $extr_marketOnOrAt $extr_marketName.\" $HeOrShe meets your eyes, \"Yes, Pathers. We know our agent was apprehended. Extraction by any means necessary is now our mission objective, and I believe you are best suited to carry out this mission.\" $HeOrShe sighs, \"We cannot use the flagged navy in this operation due to... religious considerations. So we come to you. Retrieve the agent and we will pay you $extr_reward credits.\"\n\nWith a few taps at $hisOrHer console you receive an incoming data stream, \"Intel on the Pathers' defenses. We won't be sending you in blind, at least.\"\n\nYou quickly review the intel and estimate that you'd need around $extr_marines marines to carry off this operation.",
+      "vi_old": "\"Mot dac vu cua chung toi da cai cam vao mot giao phai Luddic vu trang $extr_marketOnOrAt $extr_marketName.\" $HeOrShe nhin thang vao mat ban. \"Dung vay, Pathers. Chung toi biet dac vu cua minh da sa luoi. Muc tieu bay gio la giai cuu bang moi gia, va toi tin anh la nguoi phu hop nhat de lo viec nay.\" $HeOrShe tho dai. \"Chung toi khong the su dung hai quan chinh quy vi... cac can nhac ton giao. Vi vay chung toi tim den anh. Cuu duoc dac vu, chung toi tra $extr_reward Credits.\"\n\nSau vai thao tac tren bang dieu khien, mot luong du lieu gui toi may ban: \"Tinh bao ve phong thu cua bon Pathers. It nhat chung toi se khong day anh vao trong tinh trang mu tit.\"\n\nBan luot nhanh ban tinh bao va uoc tinh se can khoang $extr_marines linh thuy danh bo cho phi vu nay.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "extrRaidFinished1": {
+      "en": "You feel a twitch through the agrav plates as the assault shuttle docks. You nod your approval to the medic and marines escorting the rescued agent - they return a salute. The agent is too dazed to recognize you as their savior. \n\nNo matter.",
+      "vi_old": "Ban cam nhan mot cu giat nhe qua tam phan trong luc khi tau do bo cap ben. Ban gat dau tan thuong voi nhan vien quan y va nhom linh thuy danh bo ap giai dac vu vua duoc giai cuu - ho lap tuc chao nghiem dap le. Vi dac vu con qua choang vang de nhan ra ban la an nhan cua minh.\n\nCung chang sao."
+    },
+    "extrRaidFinished2": {
+      "en": "The extracted agent, bloodied but alive, is escorted to secure quarters by a medic and two guards. \n\nCurses and impotent oaths of vengeance come in over the comms. You nod to your comms officer, who terminates the open channel.",
+      "vi_old": "Vi dac vu duoc giai cuu, nguoi day mau nhung van con song, duoc mot nhan vien y te va hai linh gac dua thang vao phong an ninh.\n\nNhung loi nguyen rua va the thot tra thu bat luc doi toi qua kenh lien lac. Ban ra hieu cho si quan thong tin, nguoi do lap tuc cat dut kenh mo."
+    },
+    "extrRaidFinished3": {
+      "en": "The extracted agent, exhausted, alive, and in need of a long shower is escorted to secure quarters by a medic and two guards. \n\nCurses and impotent oaths of vengeance come in over the comms. You nod to your comms officer, who terminates the open channel.",
+      "vi_old": "Vi dac vu duoc giai cuu, kiet suc, van con tho va rat can mot tran tam rua sach se, duoc nhan vien y te cung hai linh gac ho tong vao khoang an ninh.\n\nNhung loi chui rua va loi the bao thu bat luc vang len tren kenh lien lac. Ban gat dau ra hieu, si quan thong tin lap tuc tat han kenh mo."
+    },
+    "extr_barIntercept": {
+      "en": "The shuttle makes its final approach to the port district, the pilot overseeing small pings of attitude thrusters.\n\nYour comm link chimes. An incoming request appears - an encrypted voice-only connection from source unknown.",
+      "vi_old": "Chiec phi thuyen bat dau tiep can khu cang, phi cong khe cham vao cac ong day dieu chinh tu the.\n\nThiet bi lien lac cua ban reng chuong. Mot yeu cau ket noi den - duong truyen thoai ma hoa khong ro nguon goc.",
+      "opts_en": [
+        "Accept the connection request",
+        "Ignore it and head to the bar"
+      ],
+      "opts_vi_old": [
+        "Chap nhan yeu cau ket noi",
+        "Bo qua va di thang toi quan bar"
+      ]
+    },
+    "extr_barPickUp": {
+      "en": "You accept the comm request. A voice crackles from the staticy display of your TriPad.\n\n\"Captain $playerName. I know why you're really here. I believe you and I can resolve this situation personally, though I must remain anonymous due to political considerations.\"\n\n\"I recognize that your capability to employ deadly force is not insignificant. I wish to propose a path of least bloodshed.\"\n\n\"You will have to trust me, captain. And, naturally, I cannot simply give you what you want; it will come at the price of $extr_storyCost credits. I hope you find this an acceptable compromise, given the alternative.\"",
+      "vi_old": "Ban mo ket noi. Mot giong noi re re vang len tu man hinh day nhieu cua chiec TriPad.\n\n\"Thuyen truong $playerName. Toi biet ly do thuc su anh den day. Toi tin anh va toi co the tu giai quyet viec nay giua hai chung ta, du toi phai giu an danh vi nhung can nhac chinh tri.\"\n\n\"Toi hieu kha nang dung vu luc sat thuong cua anh khong he tam thuong. Nhung toi muon de xuat mot loi di it do mau nhat.\"\n\n\"Anh se phai tin toi, thuyen truong. Va tat nhien, toi khong the trao khong thu anh muon; cai gia la $extr_storyCost Credits. Hy vong anh thay day la mot su thoa hiep chap nhan duoc so voi lua chon con lai.\"",
+      "opts_en": [
+        "Cooperate with the voice and pay the credits",
+        "Close the connection and head to the bar"
+      ],
+      "opts_vi_old": [
+        "Hop tac voi giong noi va chuyen tien",
+        "Ngat ket noi va tien ve quan bar"
+      ]
+    }
+  }
+}

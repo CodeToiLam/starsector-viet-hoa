@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "add_diacritics",
+    "part": "hull_mods_004",
+    "count": 89
+  },
+  "items": {
+    "hull_mods.csv::rugged::name": {
+      "en": "Rugged Construction",
+      "vi_old": "Ket Cau Ben Bi"
+    },
+    "hull_mods.csv::rugged::desc": {
+      "en": "Reduces most negative effects of d-mods by %s. If disabled or destroyed in combat, the ship has a %s chance to avoid new d-mods, and is almost always recoverable after the battle.\r\n\r\nIn addition, the supply cost to recover from deployment - and to effect repairs if the ship is disabled - is reduced by %s.",
+      "vi_old": "Giam %s hau het tac hai cua D-mod. Khi bi ha trong tran, co %s co hoi tranh dinh D-mod moi va gan nhu luon truc vot duoc.\r\n\r\nGiam them %s vat tu hoi phuc sau tran va sua chua."
+    },
+    "hull_mods.csv::rugged::short": {
+      "en": "Reduces impact of d-mods; ship almost always recoverable if lost.",
+      "vi_old": "Giam tac hai D-mod; tau bi ha gan nhu luon truc vot duoc."
+    },
+    "hull_mods.csv::automated::name": {
+      "en": "Automated Ship",
+      "vi_old": "Tau Tu Dong"
+    },
+    "hull_mods.csv::automated::desc": {
+      "en": "This ship is fully automated, and does not require - and cannot take on - any human crew.",
+      "vi_old": "Tau tu dong 100%, khong can va khong cho phep mang thuy thu."
+    },
+    "hull_mods.csv::automated::short": {
+      "en": "Does not require and can not support crew.",
+      "vi_old": "Khong can va khong mang thuy thu."
+    },
+    "hull_mods.csv::advancedcore::name": {
+      "en": "Advanced Targeting Core",
+      "vi_old": "Loi Ngam Cao Cap"
+    },
+    "hull_mods.csv::advancedcore::desc": {
+      "en": "Extends the range of ballistic and energy weapons by %s. The range of point-defense weapons is only extended by %s.\r\n\r\nPrecludes the installation of a Dedicated Targeting Core or an Integrated Targeting Unit.",
+      "vi_old": "Tang %s tam ban vu khi vat ly va nang luong (vu khi phong thu (PD) chi tang %s).\r\n\r\nKhong dung chung voi Dedicated Targeting Core hay Integrated Targeting Unit."
+    },
+    "hull_mods.csv::advancedcore::short": {
+      "en": "Greatly extends non-missile weapon range.",
+      "vi_old": "Tang manh tam ban vu khi (tru ten lua)."
+    },
+    "hull_mods.csv::supercomputer::name": {
+      "en": "Targeting Supercomputer",
+      "vi_old": "Sieu May Tinh Ngam"
+    },
+    "hull_mods.csv::supercomputer::desc": {
+      "en": "Extends the range of ballistic and energy weapons by %s. The range of point-defense weapons is only extended by %s.\r\n\r\nAlso increases target-leading accuracy and greatly increases in-combat sensor range.",
+      "vi_old": "Tang %s tam ban vu khi vat ly va nang luong (vu khi phong thu (PD) chi tang %s).\r\n\r\nTang do chinh xac don dau va tam radar trong tran."
+    },
+    "hull_mods.csv::supercomputer::short": {
+      "en": "Greatly extends non-missile weapon range.",
+      "vi_old": "Tang manh tam ban vu khi (tru ten lua)."
+    },
+    "hull_mods.csv::ex_phase_coils::name": {
+      "en": "Experimental Phase Coils",
+      "vi_old": "Cuon Phase Thu Nghiem"
+    },
+    "hull_mods.csv::ex_phase_coils::desc": {
+      "en": "Reduces phase cloak cooldown by %s.",
+      "vi_old": "Giam %s hoi chieu (cooldown) cua phase cloak."
+    },
+    "hull_mods.csv::ex_phase_coils::short": {
+      "en": "Greatly reduces phase cloak cooldown.",
+      "vi_old": "Giam manh cooldown phase cloak."
+    },
+    "hull_mods.csv::high_frequency_attractor::name": {
+      "en": "High Volition Attractor",
+      "vi_old": "Bo Hut Y Chi Cao"
+    },
+    "hull_mods.csv::high_frequency_attractor::desc": {
+      "en": "An experimental modification allowing high-frequency motes to be warped in by the rift core on board the ship.",
+      "vi_old": "Cho phep loi rift tren tau tao hat mote tan so cao manh hon."
+    },
+    "hull_mods.csv::high_frequency_attractor::short": {
+      "en": "Launches more powerful high-frequency motes.",
+      "vi_old": "Tha hat mote tan so cao manh hon."
+    },
+    "hull_mods.csv::ablative_armor::name": {
+      "en": "Ablative Armor",
+      "vi_old": "Giap Hao Mon"
+    },
+    "hull_mods.csv::ablative_armor::desc": {
+      "en": "An ancient design intended to stop micro-meteorites through sheer volume of material in place, before the advent of \"spaced\" armor.\r\n\r\nReduces the effective armor strength for the damage reduction calculation to %s of its actual value. However, ships of this design tend to carry extremely heavy armor.",
+      "vi_old": "Giap kieu cu: hieu qua giap khi tinh giam sat thuong chi con %s. Bu lai cac tau nay thuong dap giap cuc day."
+    },
+    "hull_mods.csv::ablative_armor::short": {
+      "en": "Reduces damage reduction by armor.",
+      "vi_old": "Giam hieu qua giam sat thuong cua giap."
+    },
+    "hull_mods.csv::distributed_fire_control::name": {
+      "en": "Distributed Fire Control",
+      "vi_old": "Hoa Luc Phan Tan"
+    },
+    "hull_mods.csv::distributed_fire_control::desc": {
+      "en": "Much of the damage that takes weapons offline is to external control runs and power conduits. This ship's weapons are engineered to operate more independently, reducing their exposure to damage by %s and reducing the EMP damage taken by the ship overall by %s.",
+      "vi_old": "Vu khi hoat dong doc lap hon: giam %s sat thuong len vu khi va giam %s sat thuong EMP cho ca tau."
+    },
+    "hull_mods.csv::distributed_fire_control::short": {
+      "en": "Increases weapon durability and reduces EMP damage taken.",
+      "vi_old": "Vu khi ben hon va giam sat thuong EMP."
+    },
+    "hull_mods.csv::converted_bay::name": {
+      "en": "Converted Cargo Bay",
+      "vi_old": "Khoang Hang Hoan Cai"
+    },
+    "hull_mods.csv::converted_bay::desc": {
+      "en": "This ship's cargo hold has been converted to house a pair of fighter bays. The improvised manufactory that produces fighter chassis is unreliable, and most components have minor defects. Fighter speed reduced by %s, and damage taken increased by %s.",
+      "vi_old": "Khoang hang do lai thanh 2 khoang tiem kich. Day chuyen kem on dinh: giam %s toc do tiem kich va tang %s sat thuong tiem kich nhan vao."
+    },
+    "hull_mods.csv::converted_bay::short": {
+      "en": "Pair of improvised fighter bays.",
+      "vi_old": "2 khoang tiem kich do che."
+    },
+    "hull_mods.csv::andrada_mods::name": {
+      "en": "Special Modifications",
+      "vi_old": "Cai Tien Dac Biet"
+    },
+    "hull_mods.csv::andrada_mods::desc": {
+      "en": "During an inspection of an early prototype, the Supreme Executor was heard to comment unfavorably on exposed conduits running along the passageways, and the danger these must pose to the brave and loyal crew under combat conditions. \r\n\r\nThe new chief designer, a loyal officer appointed by the Supreme Executor himself, instructed the forge-programmers to make accommodations for the installation of special blast-proof insulated paneling produced by Sindria itself.\r\n\r\nIf the passages are a bit narrower, conduits prone to overheating, and flush-set panels somewhat unwieldy to access, the official readiness reports include no criticism of the changes. Everyone agrees in both public and - as the Internal Security Ministry can attest - in private, that the stark grandeur of the Lion's Guard fleet is breathtaking.\r\n\r\nCrew casualties in combat are increased by %s. The base flux dissipation rate is reduced by %s, and the repair rate for disabled weapons and engines is reduced by %s.",
+      "vi_old": "Tam op chong no kieu Sindria khien loi di chat hep va day dien de nong.\r\n\r\nTang %s thuong vong thuy thu, giam %s toc do xa Flux goc va giam %s toc do sua vu khi/dong co."
+    },
+    "hull_mods.csv::andrada_mods::short": {
+      "en": "Reduces the ship's performance.",
+      "vi_old": "Giam hieu suat hoat dong cua tau."
+    },
+    "hull_mods.csv::vastbulk::name": {
+      "en": "Vast Bulk",
+      "vi_old": "Kich Thuoc Khong Lo"
+    },
+    "hull_mods.csv::vastbulk::desc": {
+      "en": "The main body of this structure is vast and is, for practical purposes, capable of absorbing any amount of damage from conventional weapons without being destroyed.",
+      "vi_old": "Than chinh qua khong lo, chiu duoc gan nhu moi hoa luc thuong ma khong no."
+    },
+    "hull_mods.csv::axialrotation::name": {
+      "en": "Axial Rotation",
+      "vi_old": "Xoay Truc"
+    },
+    "hull_mods.csv::axialrotation::desc": {
+      "en": "This structure constantly rotates around its axis.",
+      "vi_old": "Cong trinh lien tuc xoay quanh truc."
+    },
+    "hull_mods.csv::anchorrotation::name": {
+      "en": "Anchor Rotation",
+      "vi_old": "Xoay Neo"
+    },
+    "hull_mods.csv::anchorrotation::desc": {
+      "en": "This structure rotates around its anchor attachment point. For station modules only.",
+      "vi_old": "Module tram xoay quanh diem neo gan ket."
+    },
+    "hull_mods.csv::reduced_explosion::name": {
+      "en": "Reduced Explosion",
+      "vi_old": "Giam Vu No"
+    },
+    "hull_mods.csv::reduced_explosion::desc": {
+      "en": "Reduced explosion radius and damage.",
+      "vi_old": "Giam ban kinh va sat thuong no khi vo."
+    },
+    "hull_mods.csv::always_detaches::name": {
+      "en": "Always Detaches",
+      "vi_old": "Luon Tach Roi"
+    },
+    "hull_mods.csv::always_detaches::desc": {
+      "en": "Always detaches from parent structure when destroyed.",
+      "vi_old": "Luon tach khoi cong trinh chinh khi bi pha."
+    },
+    "hull_mods.csv::never_detaches::name": {
+      "en": "Never Detaches",
+      "vi_old": "Khong Bao Gio Tach"
+    },
+    "hull_mods.csv::never_detaches::desc": {
+      "en": "Never detaches from parent structure when destroyed.",
+      "vi_old": "Khong bao gio tach khoi cong trinh chinh khi bi pha."
+    },
+    "hull_mods.csv::no_weapon_flux::name": {
+      "en": "No Weapon Flux",
+      "vi_old": "Vu Khi Khong Flux"
+    },
+    "hull_mods.csv::no_weapon_flux::desc": {
+      "en": "Weapon fire costs no flux. Used on fighters for fine-grained control of effective shield hitpoints.",
+      "vi_old": "Ban vu khi khong ton Flux. Dung tren tiem kich de can chinh do ben khien."
+    },
+    "hull_mods.csv::do_not_fire_through::name": {
+      "en": "Do Not Fire Through",
+      "vi_old": "Khong Ban Xuyen Qua"
+    },
+    "hull_mods.csv::do_not_fire_through::desc": {
+      "en": "Weapons on other modules of a station will avoid firing through this module, even though the shots would go over it and not hit.",
+      "vi_old": "Cac module khac tren tram se tranh ban xuyen qua module nay."
+    },
+    "hull_mods.csv::shard_spawner::name": {
+      "en": "Shard Spawner",
+      "vi_old": "Bo Tao Manh"
+    },
+    "hull_mods.csv::shard_spawner::desc": {
+      "en": "Spawns shard ships when ship is disabled/destroyed.",
+      "vi_old": "Tach ra cac tau shard khi bi ha."
+    },
+    "hull_mods.csv::do_not_back_off::name": {
+      "en": "Do Not Back Off",
+      "vi_old": "Khong Rut Lui"
+    },
+    "hull_mods.csv::do_not_back_off::desc": {
+      "en": "Sets DO_NOT_BACK_OFF AIFlag",
+      "vi_old": "Bat co AI DO_NOT_BACK_OFF (khong rut lui)."
+    },
+    "hull_mods.csv::threat_hullmod::name": {
+      "en": "Threat Hull",
+      "vi_old": "Than Tau Threat"
+    },
+    "hull_mods.csv::threat_hullmod::desc": {
+      "en": "Hidden hullmod for managing the special properties of Threat ships. Description created in script.",
+      "vi_old": "Hullmod an quan ly co che rieng cua tau Threat (mo ta tao bang script)."
+    },
+    "hull_mods.csv::fragment_swarm::name": {
+      "en": "Fragment Swarm",
+      "vi_old": "Bay Manh Vo"
+    },
+    "hull_mods.csv::fragment_swarm::desc": {
+      "en": "A swarm of Threat fragments roils around the ship, providing a regenerating supply of fragments for fragment-based weapons.\r\n\r\nThe base number of fragments is %s/%s/%s/%s, and replacement fragments are launched %s/%s/%s/%s times a second, depending on hull size.\r\n\r\nThis hullmod is required for fragment weapons to function, if the hullmod is not present or there are not enough fragments in the swarm, fragment weapons will be disabled.",
+      "vi_old": "Bay manh Threat quay quanh tau, tu tai tao dan cho vu khi fragment.\r\n\r\nSo manh goc: %s/%s/%s/%s; toc do thay the: %s/%s/%s/%s manh/giay tuy co than tau.\r\n\r\nBat buoc phai co hullmod nay; thieu manh thi vu khi fragment se bi tat."
+    },
+    "hull_mods.csv::fragment_swarm::short": {
+      "en": "A swarm of Threat fragments roils around the ship.",
+      "vi_old": "Bay manh Threat quay quanh tau."
+    },
+    "hull_mods.csv::fragment_swarm::sModDesc": {
+      "en": "Reduces maximum combat readiness by %s and increases the maintenance cost by %s.",
+      "vi_old": "Giam %s do san sang chien dau (CR) toi da va tang %s chi phi bao tri."
+    },
+    "hull_mods.csv::secondary_fabricator::name": {
+      "en": "Secondary Fabricator",
+      "vi_old": "May Che Tao Phu"
+    },
+    "hull_mods.csv::secondary_fabricator::desc": {
+      "en": "Increases the rate at which replacement fragments are launched by %s.",
+      "vi_old": "Tang %s toc do tao manh fragment thay the."
+    },
+    "hull_mods.csv::secondary_fabricator::short": {
+      "en": "Increases the fragment replacement rate.",
+      "vi_old": "Tang toc do thay the manh fragment."
+    },
+    "hull_mods.csv::secondary_fabricator::sModDesc": {
+      "en": "Increases the fragment replacement rate by a further %s.",
+      "vi_old": "Tang them %s toc do thay the manh fragment."
+    },
+    "hull_mods.csv::fragment_coordinator::name": {
+      "en": "Fragment Coordinator",
+      "vi_old": "Bo Dieu Phoi Manh"
+    },
+    "hull_mods.csv::fragment_coordinator::desc": {
+      "en": "Increases the maximum number of fragments in the ship's fragment swarm by %s.",
+      "vi_old": "Tang %s so manh fragment toi da trong bay."
+    },
+    "hull_mods.csv::fragment_coordinator::short": {
+      "en": "Increases the size of the fragment swarm around the ship.",
+      "vi_old": "Tang so manh fragment toi da."
+    },
+    "hull_mods.csv::fragment_coordinator::sModDesc": {
+      "en": "Increases the size of the fragment swarm by a further %s.",
+      "vi_old": "Tang them %s kich thuoc bay manh fragment."
+    },
+    "hull_mods.csv::dweller_hullmod::name": {
+      "en": "Dweller Hullmod",
+      "vi_old": "Hullmod Dweller"
+    },
+    "hull_mods.csv::dweller_hullmod::desc": {
+      "en": "Adds Shrouded Dweller visuals and any custom mechanics. Not visible to the player.",
+      "vi_old": "Them hieu ung va co che rieng cho Shrouded Dweller (an voi nguoi choi)."
+    },
+    "hull_mods.csv::shrouded_mantle::name": {
+      "en": "Shrouded Mantle",
+      "vi_old": "Ao Choang Shrouded"
+    },
+    "hull_mods.csv::shrouded_mantle::desc": {
+      "en": "The ship will attempt to recoil (hopefully) away from danger when taking substantial hull damage.\r\n\r\nIncreases the ship's hull integrity by %s. Crew casualties in combat are increased by %s.",
+      "vi_old": "Tu giat lui khoi nguy hiem khi mat nhieu than tau.\r\n\r\nTang %s than tau, tang %s thuong vong thuy thu."
+    },
+    "hull_mods.csv::shrouded_mantle::short": {
+      "en": "The ship recoils away from damage.",
+      "vi_old": "Tu giat lui khi chiu sat thuong lon."
+    },
+    "hull_mods.csv::shrouded_mantle::sModDesc": {
+      "en": "The ship benefits from %s of the healing provided by Hungering Rift.",
+      "vi_old": "Tau duoc huong %s luong hoi mau tu Hungering Rift."
+    },
+    "hull_mods.csv::shrouded_thunderhead::name": {
+      "en": "Shrouded Thunderhead",
+      "vi_old": "May Sam Shrouded"
+    },
+    "hull_mods.csv::shrouded_thunderhead::short": {
+      "en": "The ship fires Rift Lightning bolts at recent targets of its weapons.",
+      "vi_old": "Tu ban tia Rift Lightning vao muc tieu vua trung don."
+    },
+    "hull_mods.csv::shrouded_lens::name": {
+      "en": "Shrouded Lens",
+      "vi_old": "Thau Kinh Shrouded"
+    },
+    "hull_mods.csv::shrouded_lens::short": {
+      "en": "The Lens automatically focuses on nearby targets, dealing damage in an area.",
+      "vi_old": "Lens tu khoa muc tieu gan, gay sat thuong dien rong."
+    },
+    "hull_mods.csv::shrouded_lens::sModDesc": {
+      "en": "Increases the rate of fire of the Lens by %s.",
+      "vi_old": "Tang %s toc do ban cua Lens."
+    },
+    "hull_mods.csv::fourteenth::name": {
+      "en": "Fourteenth Battlegroup",
+      "vi_old": "Ham Doi Muoi Bon"
+    },
+    "hull_mods.csv::fourteenth::desc": {
+      "en": "This ship is a survivor of the original 14th Domain Battlegroup which founded the Hegemony. It is a prime specimen of the Domain Navy's \"decisive battle\" doctrine, particularly exhibited by a series of radical structural modifications (performed with pre-Collapse industrial methods) which allow the mounting of heavier armor plating by a flat increase of %s standard units, with only a %s reduction in speed and maneuverability. Exceptionally well-tuned energy systems increase flux throughput and capacity by %s over standard examples of this hull.",
+      "vi_old": "Cuu binh tu Fourteenth Domain Battlegroup (tien than Hegemony). Gia co khung giup cong thang %s giap ma chi giam %s toc do/co dong. He thong dien tinh chinh giup tang %s suc chua Flux va toc do xa Flux."
+    },
+    "hull_mods.csv::heg_militarized::name": {
+      "en": "Militarized Hegemony Auxiliary",
+      "vi_old": "Phu Tro Hegemony Quan Su"
+    },
+    "hull_mods.csv::heg_militarized::desc": {
+      "en": "This ship is - or was - on the Hegemony auxiliary list. Uparmour kits applied at Hegemony Naval yards resulting in no loss of performance for a %s/%s/%s/%s increase in armor strength, depending on hull size. Core power systems have been upgraded to military standards resulting in a %s improvement in overall handling, %s increase in flux capacity, a %s increase in flux dissipation, and an increase of maximum burn level by %s.",
+      "vi_old": "Tau phu tro Hegemony: cong %s/%s/%s/%s giap (tuy co than tau) khong mat toc do. He thong chuan quan su tang %s co dong, %s suc chua Flux, %s toc do xa Flux va %s toc do bay (Burn) toi da."
+    },
+    "hull_mods.csv::comp_armor::name": {
+      "en": "Compromised Armor",
+      "vi_old": "Giap Hu Hai"
+    },
+    "hull_mods.csv::comp_armor::desc": {
+      "en": "This ship's armor has taken major and irreparable damage at some point in the past, or suffered from major errors in the manufacturing process. Armor rating reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Giap hong nang hoac loi duc: giam %s giap.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::comp_hull::name": {
+      "en": "Compromised Hull",
+      "vi_old": "Than Tau Hu Hai"
+    },
+    "hull_mods.csv::comp_hull::desc": {
+      "en": "This ship's hull has taken major and irreparable damage at some point in the past, or suffered from major errors in the manufacturing process. Hull integrity reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Than tau hong nang hoac loi duc: giam %s than tau.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::degraded_engines::name": {
+      "en": "Degraded Engines",
+      "vi_old": "Dong Co Xuong Cap"
+    },
+    "hull_mods.csv::degraded_engines::desc": {
+      "en": "Whether due to battle damage, manufacturing defects, or cycles of poor maintenance, this ship's engines are suffering from permanently degraded combat performance. \r\n\r\nTop speed and maneuverability in combat reduced by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Dong co xuong cap vinh vien: giam %s toc do toi da va co dong trong tran.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::degraded_drive_field::name": {
+      "en": "Degraded Drive Field",
+      "vi_old": "Truong Dong Co Yeu"
+    },
+    "hull_mods.csv::degraded_drive_field::desc": {
+      "en": "Whether due to battle damage, manufacturing defects, or cycles of poor maintenance, this ship's drive field is suffering from permanently degraded performance. \r\n\r\nMaximum burn level decreased by %s. Sensor profile increased by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Truong bay xuong cap: giam %s toc do bay (Burn) toi da, tang %s do lo radar.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    },
+    "hull_mods.csv::faulty_grid::name": {
+      "en": "Faulty Power Grid",
+      "vi_old": "Luoi Dien Hong"
+    },
+    "hull_mods.csv::faulty_grid::desc": {
+      "en": "Whether due to battle damage, manufacturing defects, or cycles of poor maintenance, this ship's power grid will never be capable of achieving peak performance.\r\n\r\nFlux capacity reduced by %s. Flux dissipation rate reduced by %s. Sensor profile increased by %s.\r\n\r\nSupply cost to recover from deployment reduced by %s.",
+      "vi_old": "Luoi dien loi: giam %s suc chua Flux, giam %s toc do xa Flux va tang %s do lo radar.\r\n\r\nGiam %s vat tu hoi phuc sau tran."
+    }
+  }
+}

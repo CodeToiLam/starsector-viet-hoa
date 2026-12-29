@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_006",
+    "count": 61
+  },
+  "items": {
+    "lppBeholderShrineVisit": {
+      "en": "The attendant receives your request with only the subtlest disapproval. To your surprise, a subcurate approaches to escort you to the shrine's viewing chamber.\n\nA vast, dim gallery opens upon a hundred-meter diamond plate window allowing a full view of the glory of Kumari Aru. Here, pilgrims quietly contemplate the miracle of Creation, taking in the sublime and terrible beauty of the gas giant looming below. Storm systems the size of a standard terrestrial world churn with slow majesty, inner-lit with green-violet sheet lightning, teeming with xenolife.\n\nDoes something incomprehensible look up from the lee of a dark cloudbank at the bright point in that alien sky?",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppBeholderShrineLeave1": {
+      "en": "You exit the sanctum, still pondering what you saw and, perhaps, felt."
+    },
+    "lppBeholderShrineOfferingAlreadyMade": {
+      "en": "You've made a contribution recently so providing another at this time might be viewed as an unseemly act of pride."
+    },
+    "lppBeholderShrineOfferingEnough": {
+      "en": "You inquire with the subcurate about the possibility of contributing to the maintenance of this holy site. With a warm smile, the subcurate explains that an offering of 10 units of supplies would do much to assist the Church in its observance of sacred duties.",
+      "opts": [
+        "Give 10 supplies",
+        "Never mind"
+      ]
+    },
+    "lppBeholderShrineOfferingNotEnough": {
+      "en": "You inquire with the subcurate about the possibility of contributing to the maintenance of this holy site. An offering of 10 units of supplies would do much to assist the Church in its observance of sacred duties. Unfortunately you do not have enough supplies on hand.\n\nThe subcurate gives a sad smile. \"I see that your intent is good. Perhaps you would like to partake of the charity meal we offer each shift?\""
+    },
+    "lppGileadMissionEndDevA": {
+      "opts": [
+        "Add Faithful playerAttitude"
+      ]
+    },
+    "lppGileadMissionEndDevB": {
+      "opts": [
+        "Add Agnostic playerAttitude"
+      ]
+    },
+    "lppGileadMissionEndDevC": {
+      "opts": [
+        "Add Atheistic playerAttitude"
+      ]
+    },
+    "lppGileadMissionEndDevD": {
+      "opts": [
+        "Add Cynical playerAttitude"
+      ]
+    },
+    "lppGileadMissionEndDevE": {
+      "opts": [
+        "Add Pather playerAttitude"
+      ]
+    },
+    "lppGileadMissionEndDevF": {
+      "opts": [
+        "Player put Cotton's holy book on shrine to true"
+      ]
+    },
+    "lppGileadMissionEndDevG": {
+      "opts": [
+        "Set player metBaird true"
+      ]
+    },
+    "lppGileadMissionEndDevA2": {
+      "en": "$player.luddicAttitudeFaithful"
+    },
+    "lppGileadMissionEndDevB2": {
+      "en": "$player.luddicAttitudeAgnostic"
+    },
+    "lppGileadMissionEndDevC2": {
+      "en": "$player.luddicAttitudeAtheistic"
+    },
+    "lppGileadMissionEndDevD2": {
+      "en": "$player.luddicAttitudeCynical"
+    },
+    "lppGileadMissionEndDevE2": {
+      "en": "$player.luddicAttitudePather"
+    },
+    "lppGileadMissionEndDevH": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineVisitFirstTime": {
+      "en": "It is well known that pilgrims of the Luddic faith travel here from across the Persean Sector to visit the holy shrine of Gilead. The shrine is said to be built where Ludd kissed the ground after first stepping onto the surface of the planet."
+    },
+    "lppGileadShrineVisitOption": {
+      "opts": [
+        "Join the pilgrims visiting the Luddic shrine"
+      ]
+    },
+    "lppGileadPilgrimageEndOption": {
+      "opts": [
+        "Shuttle down to complete the pilgrimage"
+      ]
+    },
+    "lppGileadShrineVisitStart": {
+      "en": "Deorbiting to the surface of Gilead is strictly overseen by the Knights of Ludd; your shuttle must queue behind a flotilla of lumbering transports and haulers filled with approved industrial goods.\n\nThis provides you with time to contemplate the face of Gilead; its continents, once fringed only by alien algae-equivalents, were seeded with Earth-life by a far-roving sporeship of the second wave of human expansion. The Eridani-Utopia Terraforming megacorp followed and its vast machines stabilized the climate and ecological processes. Ludd came then, pulled down the machines, and the believers who followed maintained the world as a garden-wilderness of astounding richness. Truly, it is a gem of the Persean Sector.\n\nYour shuttle receives a ping from traffic control: permission to descend.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineStartHub": {
+      "en": "The landing bay, one of a score or so allocated to outsiders, is packed with parties of Luddic pilgrims dressed in traditional handweave led by robed attendants."
+    },
+    "lppGileadShrineVisitAgain": {
+      "en": "Deorbiting to the surface of Gilead is overseen by the Knights of Ludd, and their traffic control is characteristically strict. Your shuttle queues behind a flotilla of lumbering transports and haulers.\n\nThe face of Gilead is filled with green continents, seeded with Earth-life by sporeship and climate-stabilized by Eridani Utopia's vast terraforming machines. Then Ludd came and the Faithful turned the world into a garden-wilderness of astounding richness; it is a gem of the Persean Sector.\n\nYour shuttle receives a ping from traffic control: permission to descend.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineVisitAgainEnd": {
+      "en": "Deorbiting to the surface of Gilead is overseen by the Knights of Ludd, and their traffic control is typically strict. Your shuttle queues behind a flotilla of lumbering transports and hauler"
+    },
+    "lppGileadShrineVisitAgainEndB1": {
+      "en": "The face of Gilead is painted with fragile green continents and glittering blue oceans. Ludd came here and the original Faithful, undiluted by the Church hierarchy, liberated the world from Eridani Utopia's terraforming machines. In place of a sprawl of private fortress-plantations and crowded resort playgrounds for the rich, a garden-wilderness of astounding richness bloomed. It is a gem of the Persean Sector."
+    },
+    "lppGileadShrineVisitAgainEndB2": {
+      "en": "The face of Gilead is painted with fragile green continents and glittering blue oceans. Ludd came here, saw Eridani Utopia's vast terraforming machines and designs for profit, and led the first Faithful to liberate the world. In place of sprawling private fortress-plantations and crowded resort compounds, a garden-wilderness of astounding richness was cultivated. It is a gem of the Persean Sector."
+    },
+    "lppGileadShrineVisitAgainEndB3": {
+      "en": "The face of Gilead bears startlingly green continents and glittering blue oceans. First seeded by sporeships, the terraforming contract was granted by the Domain colonial authorities to the Eridani Utopia Terraforming megacorporation. Their vast machines tamed the world, and just as the project was on the cusp of fruition, Ludd came. From a certain perspective, the followers of Ludd stole the world to create their own vision of paradise: a rustic garden-wilderness. Despite the hypocrisy, or perhaps for it, Gilead is a gem of the Persean Sector."
+    },
+    "lppGileadShrineVisitAgainEndB4": {
+      "en": "The face of Gilead is filled with green continents, seeded with Earth-life by sporeship and climate-stabilized by Eridani-Utopia's vast terraforming machines. Then Ludd came and the Faithful turned the world into a rustic garden-wilderness of astounding richness; it is a gem of the Persean Sector."
+    },
+    "lppGileadShrineVisitAgainEndB5": {
+      "en": "The face of Gilead is filled with green continents, seeded with Earth-life by sporeship and climate-stabilized by Eridani Utopia's vast terraforming machines. Then Ludd came and turned the world into a rustic garden-wilderness of astounding richness; it is a gem of the Persean Sector."
+    },
+    "lppGileadShrineVisitAgainEndC": {
+      "en": "Your shuttle receives a ping from traffic control: permission to descend.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineStartHubTextB": {
+      "en": "One such stony-faced attendant, flanked by Knights of Ludd in gleaming powered armor, meets your shuttle on the pad.\n\n\"We do not welcome those who have done what you have done, Captain $playerName,\" the attendant says. \"Please leave now.\"\n\nThey appear unyielding and perhaps even consider standing up to you a righteous test of their devotion.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppGileadShrineStartHubTextC": {
+      "en": "One such stony-faced attendant, flanked by Knights of Ludd in gleaming powered armor, meets your shuttle on the pad.\n\n\"We do not welcome those who so willfully scorn the Faith, Captain $playerName,\" the attendant says. \"Please leave now.\"\n\nThey appear unyielding and perhaps even consider standing up to you a righteous test of their devotion.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppGileadShrineJaspisRetryA": {
+      "en": "Deorbiting to the surface of Gilead is strictly overseen by the Knights of Ludd; your shuttle must queue behind a not insignificant flotilla of lumbering transports and haulers filled with approved industrial goods.\n\nAs your shuttle inserts into a holding orbit, an override comes in from traffic control. Your pilot forwards the nav instructions to you for approval: immediate permission to descend on a non-standard route to a site which is not the usual pilgrimage transport complex. Instead, you are being directed to a pad serving a sprawling monastic compound.\n\nThe local datasphere, such as it is, is not forthcoming on details.",
+      "opts": [
+        "Follow the route",
+        "Return to your $shipOrFleet instead"
+      ]
+    },
+    "lppGileadShrineJaspisRetryB": {
+      "en": "Deorbiting to the surface of Gilead is strictly overseen by the Knights of Ludd; your shuttle must queue behind a not insignificant flotilla of lumbering transports and haulers filled with approved industrial goods.\n\nAs your shuttle inserts into a holding orbit, an override comes in from traffic control. Your pilot forwards the nav instructions to you for approval: immediate permission to descend on a non-standard route to a site which is not the usual pilgrimage transport complex. Instead, you are being directed to a pad serving a sprawling monastic compound.\n\nThe local datasphere, such as it is, is not forthcoming on details. You can only assume that Archcurate Jaspis is insisting on meeting with you.",
+      "opts": [
+        "Follow the route",
+        "Return to your $shipOrFleet instead"
+      ]
+    },
+    "lppGileadShrineStartEndingAbort": {
+      "en": "You order the pilot to abort your descent rather than follow the unusual nav plan. There is no objection from traffic control or any kind of follow-up comms request as you return to your $shipOrFleet."
+    },
+    "lppGileadMissionEndLeaveAttempt": {
+      "en": "You return to your shuttle, taking a final breath of air rich with the exhalations of both the greenery and the mass of humanity.\n\nAs your pilot swaps take-off pings with traffic control, they pause at an unusual set of nav instructions which are forwarded to your (now retrieved) datapad: you are being directed to a landing which serves a huge monastic complex, some sort of Church administrative center.\n\nThe local datasphere is not forthcoming on details. It's difficult to say if this is a security measure or pious neglect.",
+      "opts": [
+        "Follow the route",
+        "Return to your $shipOrFleet instead"
+      ]
+    },
+    "lppGileadShrineStartEndingAbortB": {
+      "en": "You order the pilot to follow the original ascent rather than follow the unusual navigation instructions.\n\nThere is no objection from traffic control or any kind of follow-up comms request as you return to your $shipOrFleet."
+    },
+    "lppEnding1": {
+      "en": "At the landing pad, you are met by a solemn Luddic Knight. A Knight Initiate stands a few paces behind, trying to match the ease and calm of their superior.\n\n\"Captain $PlayerName,\" the Knight says, \"Let me speak welcome on behalf of the Church of Galactic Redemption. I extend to you an invitation from the Reverend Archcurate Jaspis to meet and share refreshment.\"\n\nThe Knight stands aside, motioning with gauntlet to invite you to walk toward the administrative structures.",
+      "opts": [
+        "Walk with the Knight",
+        "\"What's this about?\"",
+        "\"Am I allowed to decline?\"",
+        "\"I decline the invitation.\""
+      ]
+    },
+    "lppEnding1redux": {
+      "en": "At the landing pad, you are met by a solemn Luddic Knight. A Knight Initiate stands a few paces behind, trying to match the ease and calm of their superior.\n\n\"Captain $PlayerName,\" the Knight says, \"Let me once again speak welcome on behalf of the Church of Galactic Redemption. I extend to you an invitation from the Reverend Archcurate Jaspis to meet and share refreshment.\"\n\nThe knight stands aside, motioning with gauntlet to invite you to walk toward the administrative structures.",
+      "opts": [
+        "Walk with the Knight",
+        "\"Jaspis is insistent, isn't she.\"",
+        "\"What's this about?\"",
+        "\"Am I allowed to decline?\"",
+        "\"I decline the invitation.\""
+      ]
+    },
+    "lppGileadShrineStartHubTextA": {
+      "en": "One such stony-faced attendant meets your shuttle on the pad and, wasting no time, firmly but politely inquires about your business here."
+    },
+    "lppGileadShrineStartHubResponse1": {
+      "opts": [
+        "Visit the shrine"
+      ]
+    },
+    "lppGileadShrineStartHubResponse2": {
+      "opts": [
+        "Ask about the shrine"
+      ]
+    },
+    "lppGileadShrineStartHubResponse3": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppGileadShrineInfo1": {
+      "en": "The attendant dutifully explains that the shrine commemorates the holy site where Ludd first stepped onto Gilead and was brought prostrate, to the shock of non-believers, to kiss the earth itself, so overcome was Ludd by the rapturous touch of Divinity.\n\nLudd's influence spread by its own evident virtue, the attendant explains, and the industrial terraforming machines were brought down and flowers bloomed in the rubble. There is no mention of strikes, global storms, sabotage, apocalyptic flooding and heatwaves, or corporate terror squads in this narrative. Nor does the attendant mention that, technically, an entire planet owned by the Eridani Utopia Terraforming megacorporation was illegally occupied by a radical cult. Rather, the unbelievers wept as Ludd revealed their sins and told them forgiveness was within reach on this garden-world.\n\nIt is an appealing morality tale delivered earnestly."
+    },
+    "lppGileadShrineVisit1": {
+      "en": "The attendant nods, explaining that you must leave your guards behind because this is a place of peace, and all are equal on the Pilgrim's Path. \n\nThe request is an implied request for keeping up appearances: a couple of your guards, unarmed and trained for situations requiring this degree of subtlety, attend to your safety as per matter of course. You note other unusually small parties of \"pilgrims\", plainly but clearly wealthy by their cut and carriage, led by their own shrine-attendants and accompanied by unusually muscled 'distant cousins'.\n\nNonetheless, the crowds filing out of the transport complex, on a wide highway of beaten earth and cobble, are enormous. Those that cannot walk are carried; no powered transport is provided.",
+      "opts": [
+        "Walk the path"
+      ]
+    },
+    "lppGileadShrineVisit2": {
+      "en": "The path of the pilgrims leads up a slope covered in trees more enormous than any you've seen before. Though small in scale compared to the celestial phenomena that is your daily bread, their living architecture forms a natural cathedral.\n\nDispassionate Knights of Ludd watch as attendants shuttle you through a cordoned path in an arc through a final grove of mighty sequoia-analogs atop the promontory at the terminus of the ridge - it is a temple, struts and spars intertwined with the trees. Golden sunlight filters through heavy branches, and as the breeze lifts a whispering chorus of foliage, you catch an earthy scent over the mass of humanity surrounding you.",
+      "opts": [
+        "Approach the shrine"
+      ]
+    },
+    "lppGileadShrineVisit3": {
+      "en": "You have only a brief moment before the high altar of living wood. Small tokens and offerings are piled high amongst low, cheap candles."
+    },
+    "lppGileadShrineVisit3bookCheck1": {
+      "opts": [
+        "Offer Brother Cotton's copy of the Book of Ludd",
+        "Continue"
+      ]
+    },
+    "lppGileadShrineVisit3bookCheck2": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineVisit3bookCheck3": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineVisit4BookOffer": {
+      "en": "Thinking quickly, you place Brother Cotton's small book on the pile of offerings. It settles into the scrimshaw, trinkets, and cheap photo-prints like it belongs there.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineVisit4": {
+      "en": "And in a moment, it passes.\n\nIt is hot, and you are in a large and sweaty crowd full of pilgrims all wrapped up away from you, lost in their own worship.\n\nThe attendants do their best to herd the masses along the main pathway. You must push through groups calling and crying and singing and praying.",
+      "opts": [
+        "Return to your $shipOrFleet"
+      ]
+    },
+    "lppGileadShrineEarlyLeave": {
+      "en": "You return to your shuttle, taking a final breath of air rich with the exhalations of greenery.\n\nThe flight in your return shuttle is uneventful."
+    },
+    "lppGileadShrineStartHubTextA0": {
+      "en": "One such stony-faced attendant meets your shuttle on the pad and with a double-glance at a discreet datapad, rapidly stowed in voluminous robes, invites you to follow them.\n\n\"I am blessed, captain $PlayerName,\" the attendant says, \"to invite you to complete the Pilgrim's Path on this day.\"",
+      "opts": [
+        "Continue",
+        "\"How do you know of this?\""
+      ]
+    },
+    "lppGileadPilgrimageEndHowKnow": {
+      "en": "\"The faithful must know to keep watch for what is coming,\" the attendant says with a strange look, then almost - but not quite - smiles.\n\n\"I mean not to sound so arcane; it is merely that our Church has endured hard times, and may yet again.\"",
+      "opts": [
+        "Continue",
+        "\"You think hard times will come?\""
+      ]
+    },
+    "lppGileadPilgrimageEndHowKnow2": {
+      "en": "\"I pray that they do not,\" the attendant says. \"We prepare for if they do.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadPilgrimageEnd1": {
+      "en": "It is a smaller path you are led down; not the highway of humanity for the main shrine, this is a smaller, secondary shrine in the lee of a crag dominated by the immense forest.\n\nPilgrims are offered tea, and water, and ritual washing. The air is filled with sweat, incense, and the scent of pine. A thrum of odd chanting distorted by the breeze lifts and wanes by the whims of the air currents.\n\nYou see shrine curates blessing pilgrims. Soon it is your turn. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppGileadShrineLeaveEnd": {
+      "en": "The curate casts scented drops and says the words, though it is almost a blur. It is strange to have come so far, for this."
+    },
+    "lppGileadShrineLeaveEndPather": {
+      "en": "All around you see despair and decadence in equal measure channelled into the elaborate rituals of the Luddic Church. Made safe, made convenient; an insulating layer that allows people to live without truly walking Ludd's Path.\n\nIt is easy to forget here in the proud edifice of the Church that Ludd held a hammer, too, and was unafraid to use it without hesitation in the face of evil."
+    },
+    "lppGileadShrineLeaveEndFaithful": {
+      "en": "Around you flows a river of faith and ritual. Your fellow pilgrims have chosen their purpose to pursue, that of Ludd's message. In the collective hardship of life in the Persean Sector, as in the collective hardship of the pilgrimage, they find a kind of peace and meaning that is absent in the hollow left by the Collapse."
+    }
+  }
+}

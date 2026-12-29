@@ -1,0 +1,441 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_021",
+    "count": 97
+  },
+  "items": {
+    "LKEvirensRaidCotton": {
+      "en": "This he didn't expect. He looks at you, searching, now.\n\n\"I know of him,\" he says. \"I would not say I know him. If you are looking for him, I will not be of much use. We... follow different Paths.\""
+    },
+    "LKEvirensRaidCotton2a": {
+      "en": "Virens shrugs awkwardly, the cuffs restraining his movement.\n\n\"As I said, Livewell Cotton is no associate of mine, nor am I a packet-carrier. I have ways of sending him messages, and I can do so if that is what you demand.\""
+    },
+    "LKEvirensRaidCotton2b": {
+      "en": "Virens shrugs.\n\n\"As I said, Livewell Cotton is no associate of mine. Nor am I a packet-carrier. I do have ways of sending him messages, and I can do so if that is what you demand.\""
+    },
+    "LKEvirensRaidCotton3": {
+      "en": "\"It shall bring me great pleasure to do so,\" Virens says, the bilious undercurrent impossible to miss, \"upon my return to what is left of my home.\""
+    },
+    "LKEvirensRaidJethro2": {
+      "en": "\"I believe I can answer your questions,\" Virens says, \"If you would allow me to explain the situation.\"\n\nHe clears his throat, ending in an uncomfortable cough, then begins. \"Bornanew came to this world asking about the Luddic Path. He had asked similar questions on Chalcedon.\"",
+      "opts": [
+        "\"He met with Sedge.\"",
+        "Let him tell it"
+      ]
+    },
+    "LKEvirensRaidJethro2a": {
+      "en": "He raises an eyebrow. \"Yes. He met with Sedge. I did not know this when he came here, but it was soon confirmed by my people.\""
+    },
+    "LKEvirensRaidJethro2b": {
+      "en": "He raises an eyebrow. \"Yes. He met with Sedge. The man you shot in the back, in a teahouse catering to spacers.\"\n\nVirens doesn't seem to infuse his last words with any particular judgment."
+    },
+    "LKEvirensRaidJethro2c": {
+      "en": "He raises an eyebrow. \"Yes. He met with Sedge. The man you... saw dead in the alley behind a teahouse catering to spacers.\"\n\nVirens doesn't seem to infuse his last words with any particular judgment."
+    },
+    "LKEvirensRaidJethro3a": {
+      "en": "\"I invited Bornanew for tea.\" He pauses, \"You could learn much from the hospitality of the Luddic Faithful.\""
+    },
+    "LKEvirensRaidJethro3b": {
+      "en": "\"I invited Bornanew for tea.\" He pauses, \"My hospitality was not quite like yours. We do things differently among the Faithful.\""
+    },
+    "LKEvirensRaidJethro3c": {
+      "en": "\"I invited Bornanew for tea.\" He pauses, \"Much like you have invited me, though I must confess that my 'invitation' was gentler by far.\""
+    },
+    "LKEvirensRaidJethro4": {
+      "en": "\"Anyway; we spoke. He told me why he came to Mazalot - the real reason - and who sent him.\" He gives you a moment to take that in. \"I did not offer him employment in any respect. Nor, as it happens, did he want it.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEvirensRaidJethro5": {
+      "en": "\"We come now to the crux of our dealing, captain. I know where Bornanew went next. I am willing to tell you, provided you give me my freedom.\"",
+      "opts": [
+        "\"Agreed. Bornanew for your freedom.\" (truth)",
+        "\"Agreed. Bornanew for your freedom.\" (lie)"
+      ]
+    },
+    "LKEvirensRaidJethroFreeA": {
+      "en": "In response, Virens drops his cuffed hands on the table with a clunk. He looks to you expectantly.",
+      "opts": [
+        "\"Guard, uncuff him.\""
+      ]
+    },
+    "LKEvirensRaidJethroFreeB": {
+      "en": "He nods slowly, watching your face.\n\nHe rubs his bruised wrists. \"I don't know the coordinates by heart. I shall need a datapad and a standard map of Mazalot.\"",
+      "opts": [
+        "\"Guard, get a datapad.\"",
+        "Pull out your personal datapad"
+      ]
+    },
+    "LKEvirensRaidJethroLie": {
+      "en": "You tell him he'll go free, and he is a fool to trust you."
+    },
+    "LKEvirensRaidJethroFree2b": {
+      "en": "He takes the datapad and manipulates the digital map with skill born of familiarity.\n\nAfter but a moment, he pushes the datapad back across the table to you. A marker has been set on a blur outside of a minor settlement in the southern hemisphere; some homestead. The Luddic settlers did not see fit to submit their names to the Mazalot Unification Authority's survey, so it is named only by a code assigned by a software interpreter.\n\n\"That is where he went after we spoke. My watchers in the transport hub have not seen him leave the municipality,\" he shrugs at this; there are other modes of transport, of course.\n\n\"You should speak with Bornanew.\""
+    },
+    "LKEvirensRaidJethroFree3a": {
+      "opts": [
+        "\"Guard, take Virens to a shuttle.\"",
+        "\"Thank you.\"",
+        "\"For a Pather, you turn remarkably easily.\"",
+        "\"That wasn't so hard.\""
+      ]
+    },
+    "LKEvirensRaidJethroEndThanks": {
+      "en": "He simply stares at you as if this isn't worth a response."
+    },
+    "LKEvirensRaidJethroNotSoBad": {
+      "en": "He sighs impatiently. \"Your vision is narrow, I'm afraid. And I shall not be the man to correct it.\""
+    },
+    "LKEvirensRaidJethroForAPather": {
+      "en": "He crosses his arms. \"I am no use to my people dead.\""
+    },
+    "LKEvirensRaidJethroFree3b": {
+      "opts": [
+        "Leave"
+      ]
+    },
+    "LKEvirensRaidJethroLie2": {
+      "en": "\"Wait!\" Virens tries to stand, \"We had a deal.\"",
+      "opts": [
+        "Shoot him",
+        "\"You're going free... into the custody of the MUA. Guard, take Virens to a shuttle.\"",
+        "Reconsider your lie"
+      ]
+    },
+    "LKEvirensRaidJethroLie2a": {
+      "en": "He sees your weapon and relaxes. Like he understands what you're doing, and accepts it.\n\nIt's over in a moment.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "LKEvirensRaidJethroLie2c": {
+      "en": "It might be useful to have a Pather that understands both your power and your mercy.",
+      "opts": [
+        "\"Guard, take Virens to a shuttle.\"",
+        "\"For a Pather, you turn remarkably easily.\"",
+        "\"That wasn't so hard.\"",
+        "\"You're going free... into the custody of the MUA. Guard, take Virens to a shuttle.\"",
+        "No. Draw your sidearm and shoot him."
+      ]
+    },
+    "LKEvirensRaidJethroLie2b": {
+      "en": "He looks confused for a moment, and then suppresses a smile.",
+      "opts": [
+        "\"What's so funny?\"",
+        "Leave"
+      ]
+    },
+    "LKEvirensRaidJethroLie2b1b": {
+      "en": "\"I apologize, captain. I should not make light of your mercy.\" \n\nHe clears his throat, \"It is a strange Path that I have been given. That is all.\"",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "LKEvirensRaidJethroLie2b1": {
+      "en": "\"I apologize, captain. I should not make light of your mercy.\"\n\nHe pauses, then \"But as your guest... the MUA cannot charge me, and cannot hold me. It would cause such chaos. They will release me.\"\n\n\"But it doesn't end there.\"",
+      "opts": [
+        "Let him speak",
+        "Leave"
+      ]
+    },
+    "LKEvirensRaidJethroLie2b2": {
+      "en": "\"I will thank them for their mercy; they will extend the hand of compromise. You'll be the great enemy, they the peacemakers.\"\n\nHe looks apologetic, \"It won't happen for sure, but when Providence provides, those who truly love God leap to seize it. By the end of this, it is I who might be thanking you.\"",
+      "opts": [
+        "\"I shall await the day.\""
+      ]
+    },
+    "LKEvirensRaidJethroLieMUA": {
+      "en": "Virens is escorted to a shuttle with orders that he handed over to the highest ranking officer of the MUA that can be found. He'll be their problem now.\n\nYou return to your command center."
+    },
+    "LKEvirensRaidJethroFreeEnd3": {
+      "en": "Virens is escorted to a shuttle with orders that he be released on the landing pad of wherever they happen to end up. He can figure it out from there; you're certain of it.\n\nYou return to your command center."
+    },
+    "LKEvirensRaidFinished3": {
+      "en": "You leave the brig and return to your command center."
+    },
+    "LKEbornanewVisitOption": {
+      "opts": [
+        "Take a shuttle to Bornanew's coordinates"
+      ]
+    },
+    "LKEbornanewVisitScan2": {
+      "en": "Your sensors officer and analysis team perform a thorough scan of the coordinates given to you by Nile Virens.\n\nThe location is a lightly populated, poorly developed rural zone on the far fringe of one of the more unremarkable Luddic-majority settlements. The land is nearly barren and bereft of valuable mineral deposits.\n\nOrbital imaging shows a small, struggling farmstead close to the coordinates given. An individual human appears to be present, though it would require observation over a greater time period to fully establish an accurate count of inhabitants. There are also what appear to be a collection of burial sites near the farmstead.\n\n\"At least,\" your sensors officer reports, \"that's what it appears to be. Weapons, people; many things can be hidden. Especially with the interference caused by this magnetic field...\""
+    },
+    "LKEbornanewVisitPlan": {
+      "en": "You order a shuttle prepared for descent to the coordinates provided to you by Nile Virens.",
+      "opts": [
+        "Take the shuttle to the surface",
+        "Order a scan of Bornanew's coordinates",
+        "Bring a squad of marines as backup",
+        "Scrub the launch and consider your options"
+      ]
+    },
+    "LKEbornanewPrepMarines": {
+      "en": "You order a half-dozen of your most experienced marines to don surface warfare stealth-op gear.\n\nTheir outer suits shimmer and rustle, and six sleek black marines in light armor transform before you into a dusty haze, like a fiery, killing wind of divine vengeance out of some ancient Luddic myth.\n\nYou have to but whisper the code-phrase and they will perform a rapid assault to secure your position from most forms of military equipment available on Mazalot."
+    },
+    "LKEbornanewShuttleDown": {
+      "en": "The spectra of charged particles interacting with Mazalot's atmosphere flare and break like ocean waves.\n\nYour shuttle's descent is smooth, your pilot interfacing with the lackadaisical local traffic control and receiving only token objection to landing near a Luddic-majority settlement.\n\n\"Near\" is a relative term, of course; you're well over the horizon from all but a half-dozen of the prefab hab units that have been dragged out here and modified by their inhabitants. Half of those appear to be abandoned, the surrounding fields rippled with dust.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEbornanewShuttleDown2": {
+      "en": "Your shuttle lands, kicking up a cloud that wafts outward in a diminishing wave over a desolation of erratic boulders and ashy-looking trees."
+    },
+    "LKEbornanewShuttleDown2b": {
+      "en": "Your shuttle lands, and in a blur your marine squad fans out into the surrounding plain, a desolation of erratic boulders and ashy-looking trees."
+    },
+    "LKEbornanewShuttleDown3": {
+      "en": "Before you is a modified prefab hab. A corroded, leaking irrigation system shudders unsteadily as it tends to an unhealthy-looking garden grid. The adjacent crop field is quite dead.\n\nOn the flight in, the shuttle sensors tagged a living human figure in the sheltered grove nearby.",
+      "opts": [
+        "Approach the grove"
+      ]
+    },
+    "LKEbornanewShuttle4a": {
+      "en": "You follow a path toward the grove. Protected from the parching winds by a low rise, it seems that the trees planted here collect almost enough moisture to survive.\n\nA new run of ceramolith pipe follows the trail to the grove. Like someone wanted to water the trees.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEbornanewShuttle4b": {
+      "en": "You follow a path toward the grove. Sheltered from the dry winds by a low rise, it seems that the trees planted here collect almost enough moisture to survive. But not quite.\n\nYour marines whisper tactical call-and-response in your ear. \"$PlayerSirOrMadam,\" the squad leader addresses you personally, \"Target ID confirmed; visual match with Bornanew. Appears unarmed.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEbornanewShuttle5": {
+      "en": "The shade of the grove is speckled by light filtering through thin leaves.\n\nYou find a large man in a long, dusty hooded coat, almost a robe. His back is to you.\n\nThere are a handful of Luddic grave-markers here; brightly painted with natural pigments. These look well maintained. \n\nThe man's head is bowed, his hands clasped in prayer."
+    },
+    "LKEjethroOptionA": {
+      "opts": [
+        "\"Jethro Bornanew, I presume.\""
+      ]
+    },
+    "LKEjethroOptionB": {
+      "opts": [
+        "\"Did you lose someone?\""
+      ]
+    },
+    "LKEjethroOptionC": {
+      "opts": [
+        "\"I'm taking you back to Gilead.\""
+      ]
+    },
+    "LKEjethroOptionD": {
+      "opts": [
+        "\"Come on then, let's go.\" (leave)"
+      ]
+    },
+    "LKEjethroOptionF": {
+      "opts": [
+        "\"Can I call you 'Jeff'?\""
+      ]
+    },
+    "LKEjethroOptionMission": {
+      "opts": [
+        "\"What happened with infiltrating the Path? You had a mission.\""
+      ]
+    },
+    "LKEjethroOptionJaspis": {
+      "opts": [
+        "\"Why does Jaspis want you back so badly?"
+      ]
+    },
+    "LKEjethroOptionFarm": {
+      "opts": [
+        "\"Is that your farm?\""
+      ]
+    },
+    "LKEjethroOptionDead": {
+      "opts": [
+        "\"If you like, I can have found you dead here.\""
+      ]
+    },
+    "LKEjethroOptionAngels": {
+      "opts": [
+        "\"Wait- what was that about the 'song of angels'?\""
+      ]
+    },
+    "LKEjethroAngels": {
+      "en": "\"Oh, um.\" He looks at you to see if you're really asking this, now. You are.\n\n\"There are... writings around Ludd. From the early disciplines, recorded later. They tend to be heavily, ah, corrected toward the Church's rulings in accordance with Ludd's wishes. Or what is known of them. Others, unofficial copies, have been created by con-artists and heretics to prove their own schemes and cults. These, the Knights purge. Some are kept as examples. For teaching; heretic-finding.\"\n\nHe shakes his head, \"Anyway. The song of angels.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "LKEjethroAngels2": {
+      "en": "\"To put it crudely, in some accounts it is said that God spoke to the Prophet Ludd through... through singing only Ludd could hear.\""
+    },
+    "LKEjethroAngelsTalkA1": {
+      "opts": [
+        "\"Ludd was thus blessed.\""
+      ]
+    },
+    "LKEjethroAngelsTalkA2": {
+      "opts": [
+        "\"It sounds like a neurological issue.\""
+      ]
+    },
+    "LKEjethroAngelsTalkA3": {
+      "opts": [
+        "\"I see.\""
+      ]
+    },
+    "LKEjethroAngelsTalkB": {
+      "opts": [
+        "\"There was a time I heard... distant music. Like a choir.\""
+      ]
+    },
+    "LKEjethroAngelsTalkB2": {
+      "opts": [
+        "\"I have heard... distant music. Like a choir. Wasn't in telemetry.\""
+      ]
+    },
+    "LKEjethroAngelsTalkC": {
+      "opts": [
+        "\"It's been said that Brother Livewell Cotton hears music. 'A choir of angels', those were the words.\""
+      ]
+    },
+    "LKEjethroAngelsTalkD": {
+      "opts": [
+        "\"Brother Livewell Cotton told me he has heard music. A 'choir of angels', he said.\""
+      ]
+    },
+    "LKEjethroAngelsTalkA1-1": {
+      "en": "\"To be so blessed must be a burden beyond all knowing,\" Bornanew says grimly."
+    },
+    "LKEjethroAngelsTalkA2-1": {
+      "en": "\"It could,\" Bornanew says, and looks to you. \"Where between madness and the divine stands a prophet?\"\n\n\"-On uneasy ground,\" he finishes; quoting something with a hint of a smile."
+    },
+    "LKEjethroAngelsTalkA3-1": {
+      "en": "\"It is not the time for theology,\" Bornanew says agreeably."
+    },
+    "LKEjethroAngelsTalkB1": {
+      "en": "He raises an eyebrow at you."
+    },
+    "LKEjethroAngelsTalkB2a": {
+      "opts": [
+        "\"I heard the music when we encountered a strange ship. It used exotic technologies unknown to even the Domain.\""
+      ]
+    },
+    "LKEjethroAngelsTalkB2b": {
+      "opts": [
+        "\"I heard the music when we scanned the Gates, the Domain Gates, using a new method.\""
+      ]
+    },
+    "LKEjethroAngelsTalkTellZigOrbit": {
+      "opts": [
+        "\"That ship, the Ziggurat, is in orbit. In my fleet.\""
+      ]
+    },
+    "LKEjethroAngelsTalkTellZigOmen": {
+      "opts": [
+        "\"What am I supposed to do with a 'fearful omen'?\""
+      ]
+    },
+    "LKEjethroAngelsTalkTellZigPoL1": {
+      "opts": [
+        "\"Walk the Path of Light? That doesn't help.\" "
+      ]
+    },
+    "LKEjethroAngelsTalkTellZigPoL2": {
+      "opts": [
+        "\"I will try to walk the path of light. When the time comes.\""
+      ]
+    },
+    "LKEjethroAngelsTalkTellZigPoL3": {
+      "opts": [
+        "\"'Path of light'? Brother Cotton told me the same thing.\""
+      ]
+    },
+    "LKEjethroAngelsTalkOut2": {
+      "opts": [
+        "\"Let us speak of other things.\""
+      ]
+    },
+    "LKEjethroAngelsTalkB2c": {
+      "opts": [
+        "\"Never mind. It's not important now.\""
+      ]
+    },
+    "LKEjethroAngelsPOLa": {
+      "en": "\"I apologize,\" he says. \"After you came all this way, I have only the words of a novice to offer you. No great secrets or wisdom.\""
+    },
+    "LKEjethroAngelsPOLb": {
+      "en": "\"I pray for your strength,\" he says."
+    },
+    "LKEjethroAngelsPOLc": {
+      "en": "\"Truly?\" Bornanew shakes his head, \"Now it is I who is tested by a fearful omen.\""
+    },
+    "LKEjethroAngelsTalkTellZig": {
+      "en": "\"That sounds like a fearful omen,\" Bornanew says earnestly."
+    },
+    "LKEjethroAngelsTalkTellZigOrbit2": {
+      "en": "Almost unconsciously he looks up to the sky, and says \"Ludd's grace preserve us.\""
+    },
+    "LKEjethroAngelsTalkOmen": {
+      "en": "He lets out a sigh.\n\n\"Reason as well as life are gifts of the Creator. We are tested by confrontation with divine mystery. We must decide if we follow the highest path, or merely the most convenient.\"\n\nHe speaks more quietly, \"It is a test. When the time comes, will you walk the path of light?\""
+    },
+    "LKEjethroAngelsTalkTellGates": {
+      "en": "\"The doctrine of the Church tells us the Gates are a product of technological sin. I'm sure you know this,\" Bornanew says, watching you carefully. \"Ludd's words, as far as we know them, do not put it quite so simply.\""
+    },
+    "LKEjethroAngelsTalkTellGatesA": {
+      "opts": [
+        "\"I have traversed the Gates. A lesser crossing, but I have the technology.\"",
+        "\"The Gates are a gift, Bornanew. We should use them.\"",
+        "\"The Gates are dangerous. They must be studied carefully.\"",
+        "\"Just as well, because I intend to avoid them.\"",
+        "\"Just as well, because I intend to avoid them.\" (lie)"
+      ]
+    },
+    "LKEjethroAngelsTalkTellGatesA2": {
+      "en": "\"Then I beg Providence save us,\" Bornanew almost whispers. \"I know not what door you have opened.\""
+    },
+    "LKEjethroAngelsTalkTellGatesB": {
+      "opts": [
+        "\"The Gates are a gift, Bornanew. We should use them.\"",
+        "\"The Gates are dangerous. They must be studied carefully.\"",
+        "\"Just as well, because I intend to avoid them.\"",
+        "\"Just as well, because I intend to avoid them.\" (lie)"
+      ]
+    },
+    "LKEjethroAngelsTalkTellGatesB-A": {
+      "en": "\"I admit, captain, that I cannot but look upon this gift with suspicion when the bones of the Domain lie moldering around us.\""
+    },
+    "LKEjethroAngelsTalkTellGatesB-B": {
+      "en": "\"One must be careful around great and terrible works such as the Gates. Even your science suggests that observation may change both subject and observer.\""
+    },
+    "LKEjethroAngelsTalkTellGatesB-C": {
+      "en": "\"Just as well, then. But I suspect few of the great factions share your intent.\""
+    },
+    "LKEjethroAngelsTalkTellGatesB-D": {
+      "en": "\"Just as well, then,\" Bornanew says, as if you've both just agreed to not discuss something. \"I suspect the great factions will do little to avoid them.\""
+    },
+    "LKEjethroAngelsTalkOut": {
+      "en": "\"Of course. It is not now the time for theology,\" Bornanew says, watching you carefully."
+    },
+    "LKEjethroAngelsTalkD1": {
+      "en": "\"He would not be the first to make that claim,\" Bornanew says. \"Nor the last, I am sure. God save us if Cotton were a prophet.\""
+    },
+    "LKEjethroA": {
+      "en": "He unclasps his hands and turns to you. \"Yes. I am Jethro Bornanew.\""
+    },
+    "LKEjethroB": {
+      "en": "He unclasps his hands and turns to you. \"No,\" he says. He glances back at the graves. \"This farm - what's left of it - they built it. So I was told.\""
+    },
+    "LKEjethroBb": {
+      "en": "\"No,\" he says, looking at the graves. \"I never met them. Not when they were alive, I mean.\"\n\n\"This farm - what's left of it - they built it. So I was told.\""
+    },
+    "LKEjethroC": {
+      "en": "He unclasps his hands and turns to you, a hint of concern on his face. \"I see. The Reverend Archcurate. Of course.\""
+    },
+    "LKEjethroCc": {
+      "en": "He unclasps his hands and turns to you. \"Of course.\""
+    },
+    "LKEjethroCb": {
+      "en": "He unclasps his hands and turns to you, a hint of concern on his face. \"I see. Jaspis, of course.\""
+    }
+  }
+}

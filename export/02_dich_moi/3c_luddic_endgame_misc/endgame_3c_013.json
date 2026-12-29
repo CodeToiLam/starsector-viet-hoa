@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_013",
+    "count": 65
+  },
+  "items": {
+    "lppHesperusExcubitorCrime": {
+      "en": "That wrinkle again, the Sector's smallest smile. \n\n\"Yes, I am quite certain that you have committed many crimes. Secular justice is only part of my purview however,\" he says gravely.\n\n\"Today I am more concerned with your spirit.\""
+    },
+    "lppHesperusExcubitorBribe": {
+      "en": "That wrinkle again, the Sector's smallest smile.\n\n\"How debased is our devotion that you would think saying those words would open the path before you.\"\n\n\"And,\" he continues, \"How debased is your spiritual being that you would think to indulge it.\""
+    },
+    "lppHesperusExcubitorJudge1": {
+      "en": "He drops a heavy hand like a gavel on his desk. \"I am uninterested in more words. Listen well now, for I speak my judgment on this matter.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusExcubitorDenyAccess": {
+      "en": "\"Your reputation is suspect, captain. I cannot in good conscience allow you access to our shrine,\" the Excubitor Orbis says. \"Find yourself redemption. If you manage to find some degree of it, then we may discuss the matter again.\"\n\n\"Seek virtue, captain,\" he says by way of farewell.",
+      "opts": [
+        "\"How about we talk about redemption now.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppHesperusExcubitorEndAllow": {
+      "en": "A long pause.\n\n\"I shall order traffic control to give you permission to land, captain,\" the Excubitor Orbis says finally. \"May your spirit find that for which it searches.\"",
+      "opts": [
+        "\"Wait, that's it?\"",
+        "\"Thank you, Excubitor Orbis.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppHesperusExcubitorEndAllowWait": {
+      "en": "\"I shall review your request in seven days,\" the Excubitor Orbis says. \"If that is enough for Creation, it will be enough for you to learn patience.\" \n\nThat wrinkle again.\n\n\"Blessings be, captain.\"",
+      "opts": [
+        "\"Why make me wait?\"",
+        "\"And upon you, Excubitor Orbis.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppHesperusExcubitorAllowEndCutoff": {
+      "en": "You try to speak but he's already terminated his end of the link.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "lppHesperusExcubitorAllowEndNice": {
+      "en": "He nods acknowledgement, nothing more, then terminates his end of the commlink.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "lppExcubitorResponseAsk": {
+      "opts": [
+        "\"I have come to ask for permission to visit the shrine.\""
+      ]
+    },
+    "lppExcubitorResponseWhy": {
+      "opts": [
+        "\"Why are you denying me access to the shrine?\""
+      ]
+    },
+    "lppExcubitorResponseWhy2": {
+      "opts": [
+        "\"Why are you denying me access to the shrine?\""
+      ]
+    },
+    "lppExcubitorResponseSevenDays": {
+      "opts": [
+        "\"I have waited seven days.\""
+      ]
+    },
+    "lppExcubitorResponseRedemption": {
+      "opts": [
+        "\"You told me to find redemption...\""
+      ]
+    },
+    "lppExcubitorDidWait": {
+      "en": "\"Yes,\" he says, and the wrinkle of the smallest smile in the Persean Sector appears by his mouth.\n\nA long pause.\n\n\"I shall order traffic control to give you permission to land, captain,\" the Excubitor Orbis says finally. \"May your spirit find that for which it searches.\"",
+      "opts": [
+        "\"Wait, that's it?\"",
+        "\"And upon you, Excubitor Orbis.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppExcubitorAllowAccess": {
+      "en": "A long pause.\n\n\"I shall order traffic control to give you permission to land, captain,\" the Excubitor Orbis says finally. \"May your spirit find that for which it searches.\"",
+      "opts": [
+        "\"Wait, that's it?\"",
+        "\"And upon you, Excubitor Orbis.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppExcubitorDenyAccessWait": {
+      "en": "A long pause.\n\nExcubitor Orbis Oak sighs. \"I shall review your request in seven days,\" he says, \"Starting from now.\"\n\nHe lifts a stylus and scratches something on a sheet of nondigital medium, his gaze now elsewhere. \"Remember that Patience is the child of Humility.\"\n\n\"Blessings be, captain,\" he finishes.",
+      "opts": [
+        "\"What about the time I've already waited?\"",
+        "\"And upon you, Excubitor Orbis.\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppExcubitorWhyDenyFallback": {
+      "en": "\"Because I have judged it so,\" he says, his tone of long-held authority which suggests that this is all that is required to settle the matter."
+    },
+    "lppExcubitorWhyDenyB1": {
+      "en": "\"Because you are an unacceptable risk; you choose sin after sin, and your bestrayed path will lead to sin sixfold once again.\"\n\n\"Ludd declared that none are beyond redemption,\" he says, \"So I give thanks that it is the all-forgiving Creator who is to judge your soul, not I.\""
+    },
+    "lppExcubitorWhyDeny1": {
+      "en": "His dark eyes examine yours via the comm-link for a long moment before he speaks.\n\n\"Firstly, so that you may improve yourself,\" he says. \"The virtue of patience is oft spake but little held.\"\n\n\"Secondly, for the general betterment. All who live and pass here benefit by orderly and virtuous conduct. Even I in my own self become bettered for upholding discipline in good faith.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppExcubitorWhyDeny2": {
+      "en": "\"Thirdly and directly - because I shall not lie even by omission to your honest inquiry - it provides my staff with time to investigate your background and character. To determine as best we can your intentions.\"\n\nThere it is: a background check. Do the Knights actually use paper records? Is that why it takes so long? Incredible.",
+      "opts": [
+        "\"And how's that going?\"",
+        "\"I await your decision.\""
+      ]
+    },
+    "lppExcubitorWhyDenyHowGoingB": {
+      "en": "\"Poorly,\" he says."
+    },
+    "lppExcubitorWhyDenyHowGoingC": {
+      "en": "\"Well enough,\" he says begrudgingly. \"Despite your impetuous disposition.\""
+    },
+    "lppExcubitorRedemptionCheckYes": {
+      "en": "\"Yes,\" he says, and the wrinkle of the smallest smile in the Persean Sector appears by his mouth.\n\nA long pause.\n\n\"I shall order traffic control to give you permission to land, captain,\" the Excubitor Orbis says finally. \"May your spirit find that for which it searches.\"",
+      "opts": [
+        "\"Thank you.\"",
+        "\"Wait, that's it?\"",
+        "Cut the comm link"
+      ]
+    },
+    "lppExcubitorRedemptionCheckNo": {
+      "en": "\"Yes,\" he says, his frown deepening.\n\n\"And I see no indication that you have found it.\""
+    },
+    "lppHesperusBarEventSel": {
+      "en": "You work your way through the spacers, buying drinks and talking shop. Dropping some good-natured but pointed complaints about the humorless Church-operated customs regime gets you on the right path, and soon enough you find yourself in a smoky escape shaft behind the bar talking to a tech in the local port bureaucracy.",
+      "opts": [
+        "Feel out the possibility of a bribe"
+      ]
+    },
+    "lppHesperusBarEventSel2": {
+      "en": "\"People like us, just gotta keep our heads down. Pray in public, yeah, live your own life on the quiet, you know?\" \n\nThey take a drag from a black market drug stick. \"Say what you will about the Excubitor Orbis, at least he takes mercy and forgiveness as seriously as he takes all those other 'knightly virtues'.\"\n\nBetween complaints about Luddic society you get the understanding that for 2,000 credits an unauthorized shuttle flight to the shrine of Hesperus could be tagged by a helpful nonbeliever as a regular pilgrim transport.",
+      "opts": [
+        "Pay the bribe",
+        "Go back to the bar"
+      ]
+    },
+    "lppHesperusShrineSneakBribeReturn": {
+      "en": "You make the arrangements and transfer the credits.\n\nTrue to their word, the nonbeliever tags your shuttle with the ID for a regular pilgrim transport service.\n\nYour shuttle begins its descent to the cold and unforgiving surface of Hesperus.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineVisitFirst1sneak": {
+      "en": "A well-timed plume of radiation from nearby Daedaleon gives your shuttle cover to sneak through the local traffic control's sensor net.\n\nYour shuttle begins its descent to the cold and unforgiving surface of Hesperus.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineVisitFirst1": {
+      "en": "Traffic control gives you its blessing, so to speak, and your shuttle begins its descent to the cold and unforgiving surface of Hesperus.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineVisitFirst2": {
+      "en": "The planet is riven by glaciers like a network of scars on the battered hide of a fossilized monster.\n\nThe flight path takes your shuttle into a great canyon of canyons filled with a chaos of ice and stone. The shuttle banks into an off-branch; the ridges of dark rock loom larger.\n\nNow and again you spot the crumbling remains of industry, and among them the occasional lights of a Knight-chartered enterprise or monastic community.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineVisitFirst3": {
+      "en": "Around one last turn of the canyon, the shrine complex appears, a bright spire of habitats, towers, and masts rising from the misty remains of a titanic atmospheric processing plant.\n\nYour trained eye spots the likely positions of heavy weapon emplacements: too-clean cliff-faces at convenient angles, the suspiciously level floors of certain hanging valleys.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineOptions": {
+      "en": "The landing bay antechamber is a baroque gothic-militant display of post-industrial salvage. Dead suits of power armor stand at attention, weapons proudly displayed. Glowing between rivet-encrusted arches are scenes of battle and martyrdom done up in mosaic panes formed of fractured gems; structural diamond and colorful lenses recovered from mining lasers or reactor inspection ports.\n\nThe gallery is filled with parties of Luddic pilgrims dressed in traditional handweave meeting with shrine attendants."
+    },
+    "lppHesperusShrineVisitAgain1": {
+      "en": "Traffic control gives you its blessing and your shuttle descends toward the unforgiving surface of Hesperus.\n\nThe planet is riven by glaciers like a network of scars on the battered hide of some ancient beast. Your flight path takes you toward one great canyon filled with a chaos of ice and stone, then a child-branch over which walls of dark rock loom. Now and again you spot the crumbling remains of industry, and among them the occasional lights of Knight-chartered enterprises and monastic communities.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineOptionVisit": {
+      "opts": [
+        "Ask to visit the shrine"
+      ]
+    },
+    "lppHesperusShrineOptionLeave": {
+      "opts": [
+        "Leave now"
+      ]
+    },
+    "lppHesperusShrineDoVisit": {
+      "en": "At your request, the attending subcurate leads you through a brief ceremonial hand-washing, then down a long gallery.\n\nThe flow of the curate's robe doesn't quite touch the floor, a welded field of armored plates weathered into intricate patterns by the varied atmospheres of a score of worlds on which the Knights have fought and died. Niches along the walls are occupied by empty helmets.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineVisit1": {
+      "en": "The shrine is a grand tomb set in an enormous airshaft. The industrial viscera has been transformed into a baroque sculpture of thousands of edged weapons aligned like feathers of a wing, rays of gleaming serrated metal boldly thrust in killing arcs through the vast space.\n\nIn the center, surrounded by a galaxy of flickering candles, lie the lead-lined caskets of a squad of martyred Knights. The manner of their deaths, the subcurate explains in reverent whispers, left their bodies unidentifiable and infused with radioactive material which would kill a direct observer even to this day.\n\nYou are left in a prayer-niche to contemplate the horror.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineVisit2": {
+      "en": "In the next niche over, a young knight-initiate gives you a challenging look. His head is freshly shaved; he must be very new to the order.\n\n\"You're not a Knight,\" he says quietly, making a show of looking over your uniform. \"Nor one of us. Not really. Why are you here, spacer?\""
+    },
+    "lppHesperusInitiateResponseAgnostic": {
+      "opts": [
+        "\"I came here to perhaps find that out.\""
+      ]
+    },
+    "lppHesperusInitiateResponseAtheistic": {
+      "opts": [
+        "\"I am here only to see what is to be seen.\""
+      ]
+    },
+    "lppHesperusInitiateResponseFaithful": {
+      "opts": [
+        "\"Despite appearances, I am a pilgrim, young knight.\""
+      ]
+    },
+    "lppHesperusInitiateResponseCynical": {
+      "opts": [
+        "\"So quick to start a fight? You've only just signed up.\""
+      ]
+    },
+    "lppHesperusInitiateResponsePather": {
+      "opts": [
+        "\"I seek a Path not so different from yours.\""
+      ]
+    },
+    "lppHesperusInitiateReplyAgnostic": {
+      "en": "Your introspection seems to throw the initiate off. You can see the thought work across his face- are you making fun of me? But it is quickly dismissed, and you are filed under 'not a threat'."
+    },
+    "lppHesperusInitiateReplyFaithful": {
+      "en": "\"Right,\" he sticks his chest out a little more, categorizing you safely within his teleology. \"I'm sworn to protect your lot, you know.\""
+    },
+    "lppHesperusInitiateReplyAtheistic": {
+      "en": "He takes a moment to parse your response. You can see it work across his face- are you making fun of me? But the thought is dismissed, and you are filed under 'not a threat'."
+    },
+    "lppHesperusInitiateReplyCynical": {
+      "en": "\"I'm a knight, sworn and-\" he catches himself raising his voice, looks nervously to check for shrine attendants, \"-and a member of the order. I'll die in service of my sacred duty.\"\n\nHe nods brusquely at the trio of lead-lined coffins at the center of the shrine. \"Like they did, if I have to. I'm not scared.\"",
+      "opts": [
+        "Nod and make an appropriately serious face",
+        "\"I can tell.\"",
+        "\"You should be. That death is hell I would not wish upon my worst enemy.\""
+      ]
+    },
+    "lppHesperusInitiateReplyCynicalA": {
+      "en": "He seems satisfied, just, with your apparent acceptance of his declaration. Out of the corner of your eye you see him turn back toward the center of the shrine, sigh, and resume what you assume to be an initiation-vigil.\n\nTime will have to test him and tell if he will actually be any good as a Knight of Ludd.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusInitiateReplyCynicalB": {
+      "en": "You see his jaw clench, and quick anger rise in his posture. You wonder briefly at how the shrine attendants would react to a Knight-initiate assaulting a visitor, but out of the corner of your eye you can see the young man steady himself, then turn and lock his gaze toward the center of the shrine, maintaining control and mumbling prayer.\n\nHe may actually have what it takes to become a good Knight of Ludd one day.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusInitiateReplyCynicalD": {
+      "en": "Your grim delivery sinks the thought into the young man. You can see it in his eyes, and his pale scalp; yes, fear.\n\nIn that fear, he seems to forget trying to get a rise out of you and locks his gaze toward the center of the shrine, mumbling a prayer.\n\nHe might actually have what it takes to become a good Knight of Ludd one day.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusInitiateReplyPather": {
+      "en": "The thought disrupts his expectations, and you can see it in his sudden squint. He looks around, making sure no subcurate is watching, then leans closer.\n\n\"What like ...the Path?\" he whispers in horrified fascination, \"Do you know Brother Cotton?\""
+    },
+    "lppHesperusInitiateReplyPatherA": {
+      "opts": [
+        "\"I've met him. His views are... unique.\"",
+        "\"I've met him. Brother Cotton is a true visionary.\"",
+        "\"Yes. He's a snake that puts on a polite mask to charm people.\""
+      ]
+    },
+    "lppHesperusInitiateReplyPatherB": {
+      "opts": [
+        "\"No. But I'd like to.\"",
+        "\"No. But I'd like to. Then do what must be done.\"",
+        "\"No. I have my own Path to follow.\""
+      ]
+    },
+    "lppHesperusInitiateCottonMaybe": {
+      "en": "The initiate's eyes are wide; he's clearly impressed. \"Don't tell anyone, but... I mean, you have to admit what Cotton has done is cunning and brave. The... the Creator gave him gifts, and he uses them.\""
+    },
+    "lppHesperusInitiateMetCottonYes": {
+      "en": "The initiate's eyes are wide; he's clearly impressed. \"Don't tell anyone, but... I would like to meet him too. Maybe join him.\" \n\nHe glances guiltily toward the shrine-attendants. \"Maybe.\""
+    },
+    "lppHesperusInitiateNotMetCottonYes": {
+      "en": "The initiate's eyes are wide; he's clearly impressed. \"Don't tell anyone, but... I would like to meet him. Hear what he had to say. Maybe join up.\""
+    },
+    "lppHesperusInitiateMetCottonNo": {
+      "en": "The initiate's eyes are wide; he's clearly impressed. And troubled. \n\n\"But... the things he does, I mean,\" the young man visibly struggles between what he feels and what he has been told. \"Maybe he goes too far, but at least he tries, you know?\""
+    },
+    "lppHesperusInitiateNotMetCottonNo": {
+      "en": "The initiate nods in response, but is unsure now of your outlook.\n\n\"I mean, say what you will about Cotton,\" he glances guiltily toward the shrine attendants, \"He fights for what he believes. At least.\""
+    },
+    "lppHesperusInitiateCottonOut": {
+      "en": "A troubled look passes over his face. \"The Knights, sometimes it seems like they are more interested in making rules for the sake of rules instead of fighting evil.\"\n\nWith a sigh, the initiate returns his gaze toward the radioactive martyrs.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusInitiateContinue1": {
+      "en": "He nods brusquely, then returns his gaze to the lead coffins. \"I'm supposed to contemplate their sacrifice. Horrible way to die, like that. You're a,\" he glances at your garb again, \"spacer, right? Ever seen that happen to anyone?\" ",
+      "opts": [
+        "\"Yes.\"",
+        "\"No.\" (lie)"
+      ]
+    },
+    "lppHesperusInitiateContinue2a": {
+      "en": "He stares at you for a moment, then slowly returns his gaze to the radioactive martyrs.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusInitiateContinue2b": {
+      "en": "He nods, satisfied with the belief that it is he who will shield people like you from such horrors, then returns his gaze to the radioactive martyrs.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineWrapUp": {
+      "en": "Subdued chanting, warped by the strange geometry of this cultic industrial space, blends with the air-cyclers. The candles burn clean and bright, gleaming off the multitude of bladed facets adorning every surface of the shrine's interior, a monument to sacral bloodshed.",
+      "opts": [
+        "Leave the shrine"
+      ]
+    },
+    "lppHesperusShrineDoVisitAgain": {
+      "en": "At your request, the attending subcurate leads you through a brief ceremonial hand-washing, then down the gallery floored by welded armored plates. Niches along the walls are occupied by empty helmets.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppHesperusShrineDoVisitAgain2": {
+      "en": "The shrine is a grand tomb set in an enormous airshaft. The industrial viscera has been transformed into a baroque sculpture of thousands of edged weapons aligned like feathers of a wing, rays of gleaming serrated metal boldly thrust in killing arcs through the vast space.\n\nIn the middle, surrounded by a galaxy of flickering candles, lie the lead-lined caskets of a squad of martyred Knights. The manner of their deaths, the subcurate explains in reverent whispers, left their bodies unidentifiable and infused with radioactive material which would kill a direct observer even to this day.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_002",
+    "count": 71
+  },
+  "items": {
+    "SD7SstartHackHubHeg2": {
+      "en": "The Hegemony is touchy about the subject of AI cores due to the living memory of the AI Wars as well as the need to secure support from the Faithful of the Luddic Church."
+    },
+    "SD7SstartHackHubHegCom": {
+      "en": "You bear a commission with the Hegemony and would expect to be taken seriously if you were to bring in intel of such supreme importance concerning the Sindrian Diktat."
+    },
+    "SD7SstartHackHubHegComNo": {
+      "en": "You do not bear a commission with the Hegemony. Considering the sensitive nature of the intel, and what would be required to decrypt it, you will need an advocate inside their organization."
+    },
+    "SD7SstartHackHubHegComNoSD": {
+      "en": "In any event, you bear a commission of the Sindrian Diktat and are considered an adherent to Philip Andrada, reviled as arch-traitor in the Hegemony's telling of history.\nThey would never help you."
+    },
+    "SD7SstartHackHubHegRaoAlt": {
+      "en": "You've heard implications that one Admiral Orcus Rao is involved in the Hegemony's response to the Sindrian Diktat. Perhaps it's time to pay a visit to Ragnar Station and see if it's true.",
+      "opts": [
+        "Take the files to Orcus Rao"
+      ]
+    },
+    "SD7SstartHackHubHegRaoAltB": {
+      "en": "You've heard that one Admiral Orcus Rao is involved in the Hegemony's response to the Sindrian Diktat. Perhaps it's time to pay a visit to Ragnar Station and see if you can help out.",
+      "opts": [
+        "Take the files to Orcus Rao"
+      ]
+    },
+    "SD7SstartHackHubHegRao": {
+      "en": "Orcus Rao is ideally placed to act upon this intel. He has the authority to circumvent regulations and a burning desire to strike at the Sindrian Diktat.",
+      "opts": [
+        "Take the files to Orcus Rao"
+      ]
+    },
+    "SD7SstartHackHubHegDaud": {
+      "en": "You've personally met the High Hegemon, Baikal Daud. He is a practical man, though you have no way of knowing if he trusts you - or could ever trust someone in your position.",
+      "opts": [
+        "Take the files to Baikal Daud"
+      ]
+    },
+    "SD7SstartHackHubHegContact": {
+      "opts": [
+        "Take the files to your Hegemony contact"
+      ]
+    },
+    "SD7SstartHackHubHegVIP": {
+      "opts": [
+        "Take the files to a high-level Hegemony officer"
+      ]
+    },
+    "SD7SstartHackHubHegBack": {
+      "opts": [
+        "Consider your other options"
+      ]
+    },
+    "SD7SstartHackHubTT2": {
+      "en": "Is there anyone in Tri-Tachyon you could trust? They're almost certain to use the information for their own game. Perhaps it is worth the risk."
+    },
+    "SD7SstartHackHubTTcom": {
+      "en": "You bear a commission of the Tri-Tachyon Corporation. This should provide an 'in' to corporate officers of influence, perhaps with access to unique black-site resources."
+    },
+    "SD7SstartHackHubTTcomNo": {
+      "en": "You do not bear a commission with the Tri-Tachyon Corporation, though this is no great barrier - credits and loyalty are generally considered fungible to Tri-Tachyon executives. You would need to leverage a relationship with a well-connected contact on the 'inside' to have any hope of gaining access to the Company's black-site capabilities."
+    },
+    "SD7SstartHackHubTTcontact": {
+      "en": "You have a contact in The Company who may be able to help. Anyone with ambition in Tri-Tachyon - and that ought to be everyone - will leap at an opportunity to get an edge on the competition, whether inside the company or out.",
+      "opts": [
+        "Take the files to your Tri-Tachyon contact"
+      ]
+    },
+    "SD7SstartHackHubTTvip": {
+      "opts": [
+        "Take the files to a senior Tri-Tachyon executive"
+      ]
+    },
+    "SD7SstartHackHubTTzgr": {
+      "en": "This matter could be of interest to Director Zunya Glamor-Rotanev. She has credits to throw around, after all, and this might be an opportunity to earn a few more.",
+      "opts": [
+        "Take the files to Director Glamor-Rotanev"
+      ]
+    },
+    "SD7SstartHackHubTTinesis": {
+      "en": "Faro Inesis is a consummate spymaster. He might be just the man for a job involving decryption and exploitation.",
+      "opts": [
+        "Take the files to Faro Inesis"
+      ]
+    },
+    "SD7SstartHackHubTTarroyo": {
+      "en": "Rayan Arroyo might be persuaded of the financial benefits of decrypting key intel concerning what appears to be an increasing unstable Sindrian Diktat.",
+      "opts": [
+        "Take the files to Rayan Arroyo"
+      ]
+    },
+    "SD7SstartHackHubTTback": {
+      "opts": [
+        "Consider your other options"
+      ]
+    },
+    "SD7SstartHackHubGargoyleDevSel": {
+      "en": "The hacker is mercurial, but Gargoyle's curiosity can be counted on, to say nothing of the opportunity to disgrace and annoy one or more powerful factions by revealing secrets.\n\nIt is clear, then, that you must take the ANDRADA files to Gargoyle at the Galatia Academy.\n\n(DEV or maybe Tse Franchise Station)",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartHackHubGargoyleSel": {
+      "en": "The hacker is mercurial, but Gargoyle's curiosity can be counted on - to say nothing of the opportunity to disgrace and annoy one or more powerful factions by revealing their secrets.\n\nIt is clear, then, that you must take the ANDRADA files to Gargoyle.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartHackArroyoSel": {
+      "en": "Rayan Arroyo would know how to exploit an intelligence breakthrough concerning the Sindrian Diktat. Shorting volatiles futures, stockpiling fuel; one way or another he'll take his cut without getting caught up in any mess.\n\nThe trick will be convincing him to pull the strings necessary to access Tri-Tachyon's AI assets. They must exist, though the Company keeps them very, very quiet in the aftermath of the two AI Wars.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartHackZGRSel": {
+      "en": "Director Glamor-Rotanev seems to have set her sights higher than factional politics, but perhaps the opportunity to exploit knowledge about Macario's scheming could pique her interest.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartHackInesisSel": {
+      "en": "Besides, Inesis' operations must be very well-funded by Director Glamor-Rotanev - and well-protected from the Company itself. If anyone can do this, Inesis can.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartHackTTcontactSel": {
+      "en": "Your contact will know what to do with such important intel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartHackTTvipSel": {
+      "en": "A high-level executive or administrator will know how to access the resources required to decrypt such important intel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubPLreynard": {
+      "en": "You will place your trust in the ambitions of Reynard Hannan. If he knows what's good for him he'll recognize your value.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubPLhorus": {
+      "en": "You will take these files to Horus Yaribay and place your trust in him as he placed his trust in you.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubPLcontact": {
+      "en": "Your contact will know what to do with such important intel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubPLsiyavong": {
+      "en": "You will take these files to Finlay Siyavong and place your trust in him to do the best thing for the Persean League.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubPLvip": {
+      "en": "A high-level officer or administrator will know what to do with such important intel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubHegOrcus": {
+      "en": "If this intel is legitimate and as important as Dolos Macario acts like it is, it should prove to be an invaluable weapon to Admiral Rao.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubHegDaud": {
+      "en": "High Hegemon Daud must recognize the value of what you'll bring him. Key intel from the heart of the Sindrian Diktat can only help his position.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubHegContact": {
+      "en": "Your contact will know what to do with such important intel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubHegVIP": {
+      "en": "A high-level officer or administrator will know what to do with such important intel.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShackHubOwnAIsel": {
+      "en": "Your colony of $sd7s_aiColonyName, in the $sd7s_aiColonySystemName, has an Alpha Core safely and securely optimizing many key functions.\n\nThe 'executive consultant team' that oversees interfacing between the core and colonial operations could insert the task of analyzing the ANDRADA files into the AI's usual work queue.\n\nPerhaps it would even 'enjoy' solving this unique problem."
+    },
+    "SD7SstartFinish1": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SstartFinish2conv": {
+      "en": "\"Captain?\" $PersonName looks almost concerned.\n\n\"Captain $playerLastName, is this signal good? I'm getting received-confirm but... can you hear me now?\"",
+      "opts": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ]
+    },
+    "SD7SstartFinish2convEnd": {
+      "en": "\"Glad that's resolved,\" $heOrShe says impatiently. \"You were about to say something?\""
+    },
+    "SD7SstartFinish2convInesis": {
+      "en": "\"Captain?\" Inesis looks perfectly patient.\n\n\"Captain $playerLastName. Checking signal.\" His eye twitches. \"Got received-confirm... can you hear me now?\"",
+      "opts": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ]
+    },
+    "SD7SstartFinish2convEndInesis": {
+      "en": "\"I'm glad that's been resolved,\" $heOrShe says pleasantly. \"You were about to say something?\""
+    },
+    "SD7SstartFinish2convArroyo": {
+      "en": "\"Captain?\" Arroyo looks annoyed.\n\n\"Captain $playerLastName, is this signal good? I got a received-confirm from this stupid thing... can you hear me now?\"",
+      "opts": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ]
+    },
+    "SD7SstartFinish2convEndArroyo": {
+      "en": "\"Okay,\" $heOrShe says impatiently. \"You were about to say something?\""
+    },
+    "SD7SstartFinish2convSiyavong": {
+      "en": "\"Captain?\" Siyavong looks concerned.\n\n\"Captain $playerLastName, is this signal good? I got a received-confirm. Can you hear me now?\"",
+      "opts": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ]
+    },
+    "SD7SstartFinish2convEndSiyavong": {
+      "en": "\"I see,\" $heOrShe says with more than a tinge of skepticism. \"You were about to say... ?\""
+    },
+    "SD7SstartFinish2convRao": {
+      "en": "\"Captain?\" Rao looks annoyed.\n\n\"Captain $playerLastName. Is this signal good? Got received-confirm... can you hear me now?\"",
+      "opts": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ]
+    },
+    "SD7SstartFinish2convEndRao": {
+      "en": "\"Acknowledged,\" $heOrShe says impatiently. \"You were about to say something. Speak.\""
+    },
+    "SD7SendingCheck": {
+      "en": "You've discovered the fate of each of the seven sons of Philip Andrada.\n\nScattered to the small worlds of the Persean Sector, some died by the hand of assassins, others never truly lived.\n\nBut enough survived. The blood of Andrada lives on.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1mystery": {
+      "en": "You've discovered the seven Andradas and found Macario's contingency plan for control of the Sindrian Diktat in the form of Hector Andrada. It is clear, too, that he does not fully control the situation and perhaps never did. He would have never allowed Achilles to live.\n\nHistory waits in fine balance as each presumptive heir builds strength.\n\nIt will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1macario": {
+      "en": "You've discovered what so troubled Macario, and discovered his contingency plan for control of the Sindrian Diktat in the form of Hector Andrada. It is clear, too, that he does not fully control the situation and perhaps never did. He would have never allowed Achilles to live.\n\nHistory waits in fine balance as each presumptive heir builds strength.\n\nIt will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1downfall": {
+      "en": "You've discovered what so troubled Macario, and found his contingency plan for control of the Sindrian Diktat in the form of Hector Andrada. It is clear, too, that he does not fully control the situation and perhaps never did. He would have never allowed Achilles to live.\n\nHistory waits in fine balance as each presumptive heir builds strength. Macario will soon gamble everything; he will be exposed.\n\nAnd it will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1self": {
+      "en": "Whatever the schemes of the Andrada's divided old guard, two of Philip's sons have moved into the foremost positions to succeed as Supreme Executor of their clone-father's empire: Hector and Achilles. Two of seven.\n\nHistory waits in fine balance as each builds strength, as each prepares to gamble everything.\n\nIt will take very little for the conflict to ignite openly. And soon. They will be vulnerable. They will see rivals only in one another.\n\nThat will be the time to strike.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1selfSD": {
+      "en": "Whatever the schemes of the Andrada's divided old guard, two of Philip's heirs have moved into the foremost positions to succeed as Supreme Executor of their clone-father's empire: Hector and Achilles. Two of seven. One made weak by Macario's corrupting influence, the other made weak by the League's. \n\nHistory waits in fine balance as each builds strength and prepares to gamble everything.\n\nIt will take very little for the conflict to ignite openly. And soon. They will be vulnerable. They will see rivals only in one another.\n\nThat will be the time to strike.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1selfSDbeliever": {
+      "en": "Whatever the schemes of the Andrada's divided old guard, two of Philip's heirs - his true blood - have moved into the foremost positions to succeed as Supreme Executor of their father's empire: Hector and Achilles. Two viable heirs of the original seven. But are they made weak by corrupting influence - one by Macario's scheming, the other by the League's? Can Andrada's blood, can his transcendent philosophy, overcome such setback?\n\nHistory waits in fine balance as each builds strength and prepares to gamble everything.\n\nIt will take very little for the conflict to ignite openly. And soon. They will be vulnerable. They will see rivals only in one another.\n\nOne thing is clear: you must choose.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7Sending1default": {
+      "en": "Whatever the schemes of the Andrada's divided old guard, two of Philip's sons have moved into the foremost positions to succeed as Supreme Executor of their clone-father's empire: Hector and Achilles.\n\nHistory waits in fine balance as each builds strength.\n\nIt will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SownAIstartOpt": {
+      "opts": [
+        "Contact the 'executive consultant team' overseeing the Alpha Core administrator"
+      ]
+    },
+    "SD7SownAIstart": {
+      "en": "The executive consultant team - a group of AI security experts and analysts - have already been briefed on the plan.\n\n* * *\n\n\"We're ready when you are,\" the team leader reports. Their enthusiasm for the task is obvious but respectably suppressed. \n\nThe link is open.",
+      "opts": [
+        "Transfer the files"
+      ]
+    },
+    "SD7SownAI1": {
+      "en": "\"Received, $playerSirOrMadam. We'll input this into the analysis queue now. This should take about-\"\n\nThe team leader trails off with a worried look on their face, then taps rapidly at an input device, eyes flickering from an implant-interface.\n\n\"Um. $PlayerSirOrMadam. It's done. We just need to check the output for excursion attempts. This... will take some time.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SownAI2": {
+      "en": "* * *\n\nIt's not difficult to pass a shift or two. You have no shortage of small decisions to review concerning the colonial operations of $name.\n\nIt is tedious work, however. The AI has anticipated and improved upon every minor directive you might have thought to propose. It's somewhere between humbling and irritating, like reviewing a better version of your own command logs.\n\nThe ping of an incoming comms link is a relief.",
+      "opts": [
+        "Open the comms"
+      ]
+    },
+    "SD7SownAI3": {
+      "en": "\"Looks clean, $playerSirOrMadam,\" the team leader reports. \"All yours.\"\n\nTheir tone is that of mild, well-compensated professional enthusiasm tempered by an undercurrent of anxiety.\n\n\"Per your orders we anonymized the data and quarantined the review process. Even I couldn't tell you what's in those files, but I assure you it ought to be human-readable. Good luck with, um, whatever it is.\"\n\nThey sign off the comms-link.",
+      "opts": [
+        "Access the files"
+      ]
+    },
+    "SD7SownAIFinish": {
+      "en": "You open the updated ANDRADA workspace."
+    },
+    "SD7SgargOption": {
+      "opts": [
+        "\"I need you to decrypt something for me. It's important.\""
+      ]
+    },
+    "SD7SgargAsk1": {
+      "en": "\"Mm.\" Gargoyle looks distractedly off somewhere while making a complex motion with one hand, using some kind of implanted interface.\n\nBut there - a quick little glance, an unmistakeably piercing look for just a moment.\n\nYou can tell the hacker is already intrigued, but doesn't want to show it.",
+      "opts": [
+        "Transfer the files",
+        "\"You know what, never mind. You wouldn't be interested.\""
+      ]
+    },
+    "SD7SgargAsk2nm": {
+      "en": "\"Oh,\" the hacker's brow furrows for just an instant.\n\n\"But I'm sooo bored with this.\" A flick and half of the hovering displays fade away.\n\nGargoyle turns and props their head on their hands, looking at you. \"You might as well tell me about it.\"",
+      "opts": [
+        "\"Are you sure? I wouldn't want to waste your time.\"",
+        "\"Seriously. Never mind.\""
+      ]
+    },
+    "SD7SgargAsk2nm2a": {
+      "en": "A smile develops. \"You're so thoughtful, captain. That's why I like you.\"\n\nA quick twirl and twitch - then an eager datalink awaits your upload.\n\n\"I'm ever so curious,\" Gargoyle says, fingers twitching. Looking hungry.",
+      "opts": [
+        "Transfer the files",
+        "\"No. For real. I'm cutting the comms. Bye.\""
+      ]
+    },
+    "SD7SgargAsk2nm2b": {
+      "en": "\"Too late.\" A smile develops. \"I'm piqued. So let's have it, here's a linky-link. You know what to do.\"\n\nA twirl and a twitch and then an eager datalink awaits your upload.\n\nGargoyle puts on an uncharistaristically gracious expression.",
+      "opts": [
+        "Transfer the files",
+        "\"No. For real. I'm cutting the comms now. Bye.\""
+      ]
+    },
+    "SD7SgargAsk3": {
+      "en": "\"Got 'em,\" the hacker says, turning away.\n\nA cloud of glowing glyphs grows alarmingly at their odd hand and eye movements.\n\nThe link crackles with visual static, then suddenly terminates."
+    },
+    "SD7SgargStart2": {
+      "en": "You enter the comms ID, hand hovering over a glowing 'confirm' sigil.\n\nYour comms officer nods, ready to respond to whatever surprises might come through the link.\n\nThe link did terminate abruptly and unexpectedly.\n\nYou wonder if even Gargoyle could deal with a surprise digital attack of the sort Macario's contacts might cook up to punish untoward curiousity.",
+      "opts": [
+        "Confirm comms request"
+      ]
+    },
+    "SD7SgargDecrypt1": {
+      "en": "You execute the command.\n\nGargoyle appears.\n\n\"Oh, there you are,\" the hacker says with a smirk. \"I thought you'd lost interest in your fascinating little archive.\"",
+      "opts": [
+        "\"What did you find?\"",
+        "\"I thought you got hacked!\"",
+        "\"You gave no indication of voluntarily ending the comm-link.\""
+      ]
+    },
+    "SD7SgargDecrypt2a": {
+      "en": "\"This is a hot one! Spicy with rads, yum yum. Names, locations, records... Seven Andradas now? Well, eight. Well. Maybe six or so. Actually, you'll want to confirm that...\"",
+      "opts": [
+        "\"Would you please transfer the decrypted files to me?\""
+      ]
+    }
+  }
+}

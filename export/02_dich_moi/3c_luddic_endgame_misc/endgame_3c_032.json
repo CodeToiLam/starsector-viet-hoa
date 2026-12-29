@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_032",
+    "count": 59
+  },
+  "items": {
+    "BFFIpondNoSedgeOutro2dealA": {
+      "en": "Bornanew looks at you, then to Pond. His expression softens, just a little.\n\n\"Captain,\" he says. \"They will kill him for his failure. And not well. Let me turn him over to the Knights. They will offer him a path to redemption, harsh though it may be.\"",
+      "opts": [
+        "\"As you like, $global.jethroName. Pond is your responsibility.\"",
+        "\"No. Pond earned his own fate and I'll have it no other way.\""
+      ]
+    },
+    "BFFIpondNoSedgeOutro2dealB": {
+      "en": "Bornanew looks at you, then to Pond.\n\nThere's an edge in his expression that you had not seen before.",
+      "opts": [
+        "\"We're done.\" (leave)"
+      ]
+    },
+    "BFFIpondNoSedgeOutro2badEb": {
+      "en": "Bornanew places his hands together, and turns back to Pond.",
+      "opts": [
+        "\"We're done.\" (leave)"
+      ]
+    },
+    "BFFIulmusNoSedgeOutro2": {
+      "en": "Pond nods, tears streaming down his face. He seems not to know what to do, and simply sits there slumped like a ragdoll, his mouth half-open.\n\nYou leave him in his cheap apartment, stepping over the ruined door. Bornanew pauses a moment to lean it against the hollow door frame like an insufficient apology.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIulmusNoSedgeOutro2menes": {
+      "en": "Pond nods, tears streaming down his face. He sits slumped like a ragdoll, mouth half-open, until Bornanew pulls him to his feet.\n\n\"Move, walker.\" Bornanew's voice is his own again. \"The path of redemption is not easy, but it is as Ludd would ask.\"\n\nYou follow Pond from his cheap apartment, stepping over the ruined door. He gives you and Bornanew one last look, his face drained of emotion, then disappears down one of the labyrinthine alleyways of the settlement.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIulmusNoSedgeOutro2knights": {
+      "en": "Pond nods, tears streaming down his face. He sits slumped like a ragdoll, mouth half-open, until Bornanew pulls him to his feet.\n\n\"Move, walker.\" Bornanew's voice is his own again. \"The path of redemption is not easy, but it is as Ludd would ask.\"\n\nYou follow Pond from his cheap apartment, stepping over the ruined door. Bornanew makes a brief comms request, and soon a pair of furtive, hooded figures collect Pond from your custody.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "BFFIulmusNoSedgeOutro3": {
+      "en": "Bornanew watches him go, then stands with you for a quiet moment. Water drips, and the wind moans a low keen through the top of the settlement. \n\nHe taps at his datapad, and yours pings with incoming coordinates.\n\n\"I suspect this sect of the Path will not surrender their secrets without a fight,\" he says. \"They have invested much in this conspiracy.\""
+    },
+    "BFFIulmusNoSedgeOutro3b": {
+      "en": "Bornanew watches him go, then stands with you for a quiet moment. Water drips, and the wind moans a low keen through the top of the settlement. \n\nHe taps at his datapad, and yours pings with incoming coordinates.\n\n\"I suspect this sect of the Path will not surrender their secrets without a fight,\" he says. \"They have invested much in this conspiracy.\""
+    },
+    "BFFIulmusNoSedgeOutro4": {
+      "en": "You look at your TriPad, reading the coordinates given up by Ulmus Pond.",
+      "opts": [
+        "\"We're going to the $bffi_patherStationSystem.\""
+      ]
+    },
+    "BFFIulmusNoSedgeOutro5": {
+      "en": "\"I pray we find our answers,\" Bornanew says as you return to the shuttle. \"And I fear now that the Pathers know that we know their aims.\"\n\nYou secure yourself in your seat as the access hatch seals itself. The shuttle begins to lift toward orbit.",
+      "opts": [
+        "\"Fear not, $global.jethroName. My $shipOrFleet will be ready.\"",
+        "\"When I end this, $global.jethroName, it is the Path that shall fear me.\""
+      ]
+    },
+    "BFFIulmusNoSedgeOutro6a": {
+      "en": "Bornanew does not reply."
+    },
+    "BFFIulmusNoSedgeOutro6b": {
+      "en": "Bornanew does not reply."
+    },
+    "BFFIstationApproach": {
+      "en": "Your sensors' officer runs a continuous passive sweep. A certain voluminous and outwardly nondescript station section is putting out a great deal of waste heat. It's not confirmation, but it could suggest an industrial size nanoforge operating at low throughput."
+    },
+    "BFFIpsApproachConsultStart": {
+      "en": "Bornanew joins you on your flagship's bridge. Tactical gives him a skeptical look.",
+      "opts": [
+        "Nod acknowledgement",
+        "\"$global.jethroName. I welcome your counsel.\"",
+        "\"We're going to break these Pathers wide open.\""
+      ]
+    },
+    "BFFIpsApproachConsultStartA": {
+      "en": "He bows his head, hands clasped."
+    },
+    "BFFIpsApproachConsultStartB": {
+      "en": "He raises an eyebrow, then takes in your bridge crew."
+    },
+    "BFFIpsApproachConsultStartC": {
+      "en": "\"Captain,\" he says. \"We are here to find out who gave the Luddic Path a detailed scan of the original glove.\" He nods toward the display of the station, \"There will be comms buffers and, somewhere, a datacore of the glove scan - with metadata.\" The display bristles with weapons emplacements highlighted by tactical overlays.\n\n\"And we are here to eliminate their ability to produce another false relic.\" He looks distant, and speaks \"'Hammer in one hand, sword in the other, I pray to see it done.'\""
+    },
+    "BFFIpsaConHubOptA0": {
+      "opts": [
+        "\"So, how do you think we should approach this one?\""
+      ]
+    },
+    "BFFIpsaConHubOptA1": {
+      "opts": [
+        "\"Shall we ask nicely how they did it?\""
+      ]
+    },
+    "BFFIpsaConHubOptA2": {
+      "opts": [
+        "\"These are fanatics. They'd sooner die than talk.\""
+      ]
+    },
+    "BFFIpsaConHubOptRespA1": {
+      "en": "\"Carefully,\" Bornanew says, turning to you. \"As ever. Violence is among the tools of the Knight, but it must be that: a tool, not an end unto itself, 'lest it fill my heart with wrath, my soul with hate, to thereafter leave no home for love of the Creator, nor the Word.'\"\n\nIs that part of a credo of the Knights of Ludd? It isn't one you've heard before."
+    },
+    "BFFIpsaConHubOptRespA1bb": {
+      "en": "\"Decisively,\" Bornanew says, turning to you. \"You have taught me that much. Violence is among a Knight's tools, and I must not cower from its use.\"\n\n\"A marine raid to seize datastores, comms buffers, and prisoners. Then the nanoforge and all of its support equipment should be destroyed.\""
+    },
+    "BFFIpsaConHubOptRespA2bb": {
+      "en": "Bornanew gives you a weary look.\n\n\"You may jest, and I understand your need.\" He turns back to the tactical display. \"However I shan't close my eyes to the nature of my duty; you have taught me that much. Violence is among a Knight's tools, and I must not cower from its use.\"\n\n\"Consider: a marine raid to seize datastores, comms buffers, and prisoners. Then, you have demolitions experts? The nanoforge and all of its support equipment must be destroyed.\" "
+    },
+    "BFFIpsaConHubOptRespA2": {
+      "en": "\"You cannot truly know until you ask,\" says Bornanew, choosing to entertain your presumed levity. \"The Creator gave even the Path free will, and I would accept peaceable surrender if given.\"\n\nHe turns to you. \"And violence is among the tools of a Knight, but it must be that: a tool, not an end unto itself, 'lest it fill my heart with wrath, my soul with hate, to thereafter leave no home for love of the Creator, nor the Word.'\"\n\n\"Consider: a marine raid to seize datastores and comms buffers. Then,\" he examines the tactical display, \"you have demolitions experts? The nanoforge and all of its support equipment must be destroyed.\""
+    },
+    "BFFIpsaConHubOptRespA3": {
+      "en": "\"Perhaps,\" says Bornanew. \"But do not let the fearsome reputation sown by the Luddic Path blind you to what they truly are - human. Fearful and fallible as you or I.\"\n\n\"They might be convinced to reveal something. Or if you can acquire comms buffers, they may prove illuminating.\" He looks at you, \"I believe there is a mole, an agent loyal to the Path within the Holy Cathedral of Exodus with access to the vaults. I need to narrow down my list of suspects.\"\n\n\"To say nothing of destroying this nanoforge and any data on the glove held in datacores.\" He considers a moment, then says \"Metadata from the scan of the glove may be useful, also.\""
+    },
+    "BFFIpsaConHubOptRespA3bb": {
+      "en": "\"Of that I admit I have little doubt.\" Bornanew gives you a weary look.\n\nHe turns back to the tactical display. \"I shan't close my eyes to the nature of my duty; you have taught me that much. Violence is among a Knight's tools, and I must not cower from its use.\"\n\n\"Consider: a marine raid to seize datastores, comms buffers, and prisoners. Then... you have demolitions experts? The nanoforge and all of its support equipment must be destroyed.\""
+    },
+    "BFFIpsaConHubOptCarefully": {
+      "opts": [
+        "\"'Carefully,\" isn't enough. You suggest we talk to them?\""
+      ]
+    },
+    "BFFIpsaConHubOptE": {
+      "opts": [
+        "\"I shall proceed with the operation.\""
+      ]
+    },
+    "BFFIpsaConHubOptC": {
+      "opts": [
+        "\"We could simply blast this station apart and sift the wreckage for datastores and prisoners.\""
+      ]
+    },
+    "BFFIpsaConHubRespCarefully": {
+      "en": "\"I apologize for dissembling,\" he looks down for a moment, then back to you. \"Talk? Perhaps,\" he says.\n\n\"Don't let the fearsome reputation of the Luddic Path blind you to what they are - as human and fallible as you or I. We were given free will, and I would accept peaceable surrender if it were given.\"\n\n\"That is unlikely, however. Consider: a marine raid to seize datastores and comms buffers. Then... you have demolitions experts? The nanoforge itself must be destroyed.\" "
+    },
+    "BFFIpsaConHubTalk": {
+      "en": "He thinks for a moment.\n\n\"I pray it is so. It would require some exceptional ruse or the charisma of a pr- no, let me not blaspheme by saying it. But you understand that it is, as I believe spacers say, 'a long shot'.\""
+    },
+    "BFFIpsaConHubTalkB": {
+      "en": "He thinks for a moment, a dark look threatening to grow.\n\n\"I pray it is so. But these are heretics, poisoned by a false Word and a dark Path. It would require some exceptional ruse or the charisma of a pr- no, let me not blaspheme by saying it. But you understand that it is, as I believe spacers say, 'a long shot'.\"\n\nHe contemplates the tactical display for a moment. \"As well, there is something to be said for the element of surprise.\""
+    },
+    "BFFIpsaConHubBlast": {
+      "en": "Bornanew lets out a breath.\n\n\"You must not,\" he looks worried. \"Setting aside... objections of the heart, complete destruction would almost certainly destroy the evidence required to identify the agent of the Path who has infiltrated the Cathedral of Holy Exodus.\"",
+      "opts": [
+        "\"You've given me a lot to think about.\"",
+        "\"You suggest that leniency will prompt cooperation? From Pathers?\"",
+        "\"Archcurate Jaspis seems less forgiving of Pathers than you.\"",
+        "\"If I do not prove absolute domination of my enemy, they will not fear me.\""
+      ]
+    },
+    "BFFIpsaConHubBlastbb": {
+      "en": "Bornanew takes a long breath. His eyes are dark, reflecting red pinpoints from the display.\n\n\"Doubtless such destruction would send an uncompromising message to these heretics who attempt to sew schism in the fields of the Mother Church. But.\" He raises his hand as if to grasp at his argument. \"Total obliteration poses a serious risk of destroying the evidence needed to track down the agent of the Path who has infiltrated the Cathedral of Holy Exodus. We need those data stores.\"\n\nHe pauses, then turns to you. \"Find the data first, through a marine raid, or some subterfuge. Then destroy the station. All would be served justice thus.\"",
+      "opts": [
+        "\"I shall consider this.\"",
+        "\"I expected more talk of leniency from you, $global.jethroName.\"",
+        "\"I believe that Archcurate Jaspis would approve of this 'message'.\""
+      ]
+    },
+    "BFFIpsaConHubBlastLen": {
+      "en": "\"Did you?\" he asks.\n\n\"You have made virtue of using a swift and strong hand in such matters. A Knight must learn to harden his heart when the situation calls for such... efficacy.\""
+    },
+    "BFFIpsaConHubBlastBBjasp": {
+      "en": "\"Indeed.\" He casts his gaze up and far away. \"I thought her harsh, before. Cynicism of age. But I see now with the eyes of a man.\"\n\n\"And I, for my part, made the choice to trust you.\" He looks to you.\n\n\"So, captain, the path is yours. I shall follow.\" He clasps his hands together, bowing his head slightly."
+    },
+    "BFFIpsaConHubBlastA": {
+      "en": "He raises an eyebrow at your noncommittal response, but nods acceptance, hands clasped."
+    },
+    "BFFIpsaConHubBlastB": {
+      "en": "\"I do,\" he says. \"They are merely human, as are we all. Despite a history written in blood, I do not find that our species thrives on hatred.\"",
+      "opts": [
+        "\"You've given me a lot to think about.\"",
+        "\"I shall do as you ask - so far as is possible.\"",
+        "\"If they force me to, I will do what is necessary.\"",
+        "\"Archcurate Jaspis seems less forgiving of Pathers than you.\""
+      ]
+    },
+    "BFFIpsaConHubBlastBa": {
+      "en": "He nods acceptance, thankful, with hands clasped."
+    },
+    "BFFIpsaConHubBlastC": {
+      "en": "\"Perhaps. Though alongside their fear, you will earn their hate, and confirm in their minds all they say of you,\" he says. \"You may well leave eternal enemies in your wake.\"\n\n\"Or corpses, I suppose,\" he adds grimly.",
+      "opts": [
+        "\"You've given me a lot to think about.\"",
+        "\"Archcurate Jaspis seems less forgiving of Pathers than you.\"",
+        "\"I'll just win the battle without hurting anyone, is that what you want?\"",
+        "\"If they force me to, I will do what is necessary.\""
+      ]
+    },
+    "BFFIpsaConHubBlastCa": {
+      "en": "\"Indeed.\" He casts his gaze up and far away. \"Let not the sins of our mothers...\" he says quietly, then looks back to you.\n\n\"Take my words not as judgment, but as a personal... a prayer, I suppose. Whatever her words, whatever her actions, she did choose to entrust her support to me in this, my task. And I, for my part, chose to trust you.\"\n\n\"So, captain, the path is yours.\" He drops his gaze and clasps his hands together."
+    },
+    "BFFIpsaConHubBlastCb": {
+      "en": "He raises a skeptical eyebrow at you, but nods, hands clasped.\n\n\"I'd like nothing more, captain. Truly.\""
+    },
+    "BFFIpsaConHubBlastCb-bb": {
+      "en": "\"In truth, it is not,\" he says. \"I shan't ask the impossible.\" \n\nHe clasps his hands together. \"I trust you will achieve what you must, how you must.\""
+    },
+    "BFFIpsaConHubBlastCc": {
+      "en": "He raises a skeptical eyebrow at you, but nods, hands clasped."
+    },
+    "BFFIpsaConHubOptEResp": {
+      "en": "Bornanew lowers his head for just a moment, mumbling a short prayer to himself, then leaves the bridge to you and your officers."
+    },
+    "BFFIpsApproachBornMedbay": {
+      "en": "Bornanew is conscious, you are told. You chief medical officer warns you against unnecessary stress; the healing process is fragile.",
+      "opts": [
+        "Consult with $global.jethroName",
+        "Handle this one yourself"
+      ]
+    },
+    "BFFIpsApproachYourself": {
+      "en": "You decide to let Bornanew rest. You've got this.\n\nAll you need to do is beg, trick, or force the Pathers to reveal the source of their scan of the original glove. That glove has somehow remained, presumably untouched, in the vault of the Holy Cathedral of Exodus back on Tartessus this whole time.\n\nPathers are not known for keeping good digital records, but to nanoforge a copy of the glove, they would have had to. There may be metadata still in the computer systems connected to the nanoforge.\n\nOr someone who simply knows the answers which you seek."
+    },
+    "BFFIstationMedConsultStart": {
+      "en": "The attending medtech gives you a stern look as you step into the medbay despite the fact that you are the captain of the $shipOrFleet.\n\nBornanew's face is pale and bloated. His abdomen is covered in bandages and trailing tubes connected to a suite of murmuring autodocs.\n\n\"$playerFirstName,\" he says. \"I appear to live.\" He takes a breath. \"And to you I owe thanks. Captain, I mean. Apologies.\""
+    },
+    "BFFIstationMedConsultOptA": {
+      "opts": [
+        "\"$global.jethroName. That was a brave thing you did on Chalcedon.\""
+      ]
+    },
+    "BFFIstationMedConsultOptB": {
+      "opts": [
+        "\"$global.jethroName. That was a stupid thing you did on Chalcedon.\""
+      ]
+    },
+    "BFFIstationMedConsultOptC": {
+      "opts": [
+        "\"You should thank the medical team, they're the ones that saved you.\""
+      ]
+    },
+    "BFFIstationMedConsultOptD": {
+      "opts": [
+        "\"We're in the $bffi_patherStationSystem. There's a Pather base.\""
+      ]
+    },
+    "BFFIstationMedConPain": {
+      "en": "It looks like he tries to shrug, and fails.\n\n\"It was... it was...\" he trails off, and closes his eyes. \"I was terrified, captain. A coward. And yet, what else could be done?\"\n\nHe opens his eyes. \"It may be that is enough for a Knight.\" He shifts slightly, under the bandages and tubes. \"The machines, drugs. They take the pain away. It still hurts.\""
+    },
+    "BFFIstationMedConThank": {
+      "en": "\"I have,\" he says. \"And shall again, 'til they tire of it.\""
+    },
+    "BFFIstationMedConWhatDo1": {
+      "en": "\"Ah. Then Ulmus told us true.\" A flicker of a smile crosses Bornanew's face.\n\n\"We must... destroy the nanoforge. And find out who the mole is, in the cathedral. Tartessus.\" He closes his eyes and takes a slow breath.",
+      "opts": [
+        "\"I intend to negotiate with the Pather in charge here.\"",
+        "\"I intend to send a marine raid. Seize datastores, destroy the forge.\"",
+        "\"I intend to attack directly. Destroy the station.\""
+      ]
+    },
+    "BFFIstationMedConIntendA": {
+      "en": "\"They are... as human and fallible as any of us. To convince them, would be a miracle.\" He looks at you skeptically.\n\n\"If... that fails. Acquire hard data. The scan of the original glove, the metadata may tell us. Comms buffers. Archives. All useful.\" He looks at you, \"I have a list of suspects. A mole in the Holy Cathedral of Exodus. Need evidence. Who to... put to inquisition.\" \n\nDefensive, he adds, \"The rumors... slander. Mostly.\" His eyes are closed, his breathing shallow. \"And... destroy the forge. Must be destroyed.\""
+    },
+    "BFFIstationMedConIntendB": {
+      "en": "\"The Pathers' reputation... they are as human as any. Not all heretical zealots. Fallible, fearful.\" He looks at you skeptically.\n\n\"I have a list of suspects. A mole in the Holy Cathedral of Exodus. Need evidence. Who to... put to inquisition. Acquire hard data. The scan of the original glove, the metadata may tell us. Comms buffers. Archives. All useful.\" \n\nHe looks at you. \"Inquisition... the rumors. Slander. Mostly.\" His eyes are closed, his breathing shallow. \"And... destroy the forge. Must be destroyed.\""
+    },
+    "BFFIstationMedConIntendC": {
+      "en": "\"No!\" He speaks a little too forcefully; a blinking light turns yellow.\n\n\"Risky... need acquire hard data. Scan of the original glove, the metadata. Comms buffers. Archives.\" He takes a deep breath then looks at you, \"I have a list of suspects. A mole in the Holy Cathedral of Exodus. Need evidence. Who to... put to inquisition.\" \n\nHe pauses, then says, \"Inquisitors. The rumors... slander. Mostly.\" His eyes are closed, his breathing shallow. \"And... destroy the forge. Must be destroyed.\""
+    },
+    "BFFIstationMedConOutro1": {
+      "en": "\"$PlayerSirOrMadam.\" Your chief medical officer appears behind you. \"The patient needs rest. I must insist.\"",
+      "opts": [
+        "\"Of course.\"",
+        "\"I will decide when he needs rest, doctor.\""
+      ]
+    }
+  }
+}

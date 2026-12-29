@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_060",
+    "count": 21
+  },
+  "items": {
+    "gaPZ_diktatComAcceptAfterRefuse": {
+      "en": "Once you signal agreement, the Diktat officer's anger cools into loathing. $HeOrShe accepts the command codes of the Ziggurat-class hull with curt acknowledgement.\n\n\"That was the first smart move you've made today.\" The Diktat $rank turns their back to you and exclaims, \"Let this be an example to you all! Never let your faith in our great leader waver. We pledge our blood to the Lion and his great movement, forever!\"\n\nThe comm link closes on their cheers, leaving you with the crest of the Sindrian Diktat.",
+      "vi_old": "Ngay khi ban phat tin hieu dong y, con thinh no cua vien si quan Diktat ha xuong thanh ve khinh bi. Nguoi do nhan lay ma quyen chi huy con tau lop Ziggurat bang mot cai gat dau cuc loc.\n\n\"Do la nuoc di thong minh dau tien nguoi lam duoc hom nay.\" $rank phe Diktat quay lung lai voi ban va gao len: \"Hay de chuyen nay lam guong cho tat ca cac nguoi! Dung bao gio de duc tin vao lanh tu vi dai cua chung ta lung lay. Chung ta nguyen do mau vi Su tu va phong trao vi dai cua Ngai, mai mai!\"\n\nKenh lien lac dong lai trong tieng reo ho cua ho, chi con gia huy cua Sindrian Diktat.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_diktatComComp": {
+      "en": "The Diktat $rank's tone goes ice-cold. \"You are demanding credits in return for doing your duty? Pathetic.\" \n\n\"I hereby rescind your commission, effective immediately. Yours is the blood of a traitor, not worthy to be spilled in the name of the Lion.\"\n\n\"You have one last chance to live. Accept once and for all that all you possess may be forfeit to the great cause if Supreme Executor Admiral Andrada declares it. Surrender the Ziggurat-class hull immediately or I shall give the order to open fire on your $shipOrFleet.\"",
+      "vi_old": "Giong cua $rank phe Diktat tro nen lanh buot nhu bang. \"Nguoi dam doi hoi Credits de doi lay viec lam tron bon phan a? Dang thuong thay.\"\n\n\"Ta chinh thuc tuc bo giay uy nhiem cua nguoi, co hieu luc ngay lap tuc. Dong mau chay trong nguoi nguoi la mau cua ke phan boi, khong xung dang duoc do xuong nhan danh Su tu.\"\n\n\"Nguoi con mot co hoi cuoi cung de song. Hay chap nhan mot lan va mai mai rang moi thu nguoi so huu deu co the bi thu hoi cho dai nghiep neu Tong Chap hanh Do doc Andrada tuyen bo. Giao nop ngay con tau lop Ziggurat, neu khong ta se ra lenh khai hoa vao $shipOrFleet cua nguoi.\"",
+      "opts_en": [
+        "Accept",
+        "Refuse"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaPZ_diktatIfRefuse": {
+      "en": "\"You may not refuse an order given by the Lion of Sindria,\" the Diktat $rank sneers. \"We will take your ship one way or another. It belongs to the Supreme Executor, Admiral Andrada, now.\"\n\nThis demand is somewhat extraordinary and would certainly not hold atmo under the laws of interfactional commerce. If you defended yourself from the unwarranted seizure of a starship, the Sindrian Diktat would be on shaky grounds declaring you a pirate.\n\n\"Transfer command protocols to my flagship,\" $HeOrShe demands again.",
+      "vi_old": "\"Nguoi khong co quyen tu choi menh lenh do Su tu cua Sindria ban ra,\" $rank phe Diktat nhech mep khinh bi. \"Chung ta se lay con tau cua nguoi bang cach nay hay cach khac. Gio day no thuoc ve Tong Chap hanh, Do doc Andrada.\"\n\nYeu sach nay kha bat thuong va chac chan se khong dung vung truoc luat giao thuong lien phe. Neu ban tu ve truoc hanh vi cuong doat tau vu tru trai phep, Sindrian Diktat se kho ma co co so vung chac de quy ket ban la hai tac.\n\n\"Chuyen giao giao thuc chi huy sang soai ham cua ta,\" nguoi do lai lon tieng ra lenh."
+    },
+    "gaPZ_diktatDefend": {
+      "en": "\"Are you refusing an order given by the Lion of Sindria?\" The Diktat $rank looks at you coldly. \"Disobedience is death.\"\n\n\"Transfer command protocols to my flagship,\" $HeOrShe demands again.",
+      "vi_old": "\"Nguoi dang tu choi menh lenh cua Su tu Sindria sao?\" $rank phe Diktat nhin ban lanh lung. \"Bat tuan la chet.\"\n\n\"Chuyen giao giao thuc chi huy sang soai ham cua ta,\" nguoi do lai lon tieng ra lenh.",
+      "opts_en": [
+        "\"Death it is.\"",
+        "\"Let's talk about this.\""
+      ],
+      "opts_vi_old": [
+        "\"Vay thi chet cung duoc.\"",
+        "\"Hay ngoi xuong noi chuyen da.\""
+      ]
+    },
+    "gaPZ_diktatDisobedience": {
+      "en": "\"You are an agitator and a terrorist,\" declares the $rank. \"For disobeying Supreme Executor Admiral Andrada, I sentence you to death! You have no chance to survive. Treasure your last moments alive.\"\n\nThe comm are cut, leaving you with the crest of the Sindrian Diktat. Your tactical officer's console has lit up with red alerts.",
+      "vi_old": "\"Nguoi la mot ke kich dong va la mot ten khung bo,\" $rank tuyen bo. \"Vi toi bat tuan Tong Chap hanh Do doc Andrada, ta ket an tu hinh nguoi! Nguoi khong co co hoi song sot dau. Hay tan huong nhung giay phut cuoi cung cua cuoc doi minh di.\"\n\nKenh lien lac bi ngat, chi de lai gia huy cua Sindrian Diktat. Bang dieu khien cua si quan tac chien ben canh ban bat len hang loat canh bao do ruc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_diktatVanish": {
+      "en": "You order your Ziggurat-class ship to shift into phase-space, dumping passive flux into extra dimensions via whatever strange principle the Mote inducers influence.\n\nSuch a maneuver is only possible outside of combat as it requires most systems, including life support, to be operated at only the barely survivable minimum. ",
+      "vi_old": "Ban ra lenh cho chiec tau lop Ziggurat chuyen vao khong gian Phase, xa luong Flux thu dong sang cac chieu khong gian khac thong qua bat ky nguyen ly ky la nao ma bo cam ung Mote tac dong.\n\nThao tac nay chi co the thuc hien ngoai giao tranh vi no doi hoi hau het cac he thong, ke ca he thong duy tri su song, phai chay o muc toi thieu chi du giu mang.",
+      "opts_en": [
+        "Ask for clarification on which ship you are to surrender"
+      ],
+      "opts_vi_old": [
+        "Hoi lai cho ro xem minh phai giao nop con tau nao"
+      ]
+    },
+    "gaPZ_diktatVanish1": {
+      "en": "A look of irritation and distress crosses the Diktat $rank's face.\n\n$HeOrShe crosses $hisOrHer arms, \"Our MILINT is well aware of phase capabilities, captain. Order that ship out of phase and surrender its command codes. Immediately!\"\n\n$HeOrShe takes a deep breath, and says in a lower voice, \"We can wait you out. A ship can't stay phased for more than a few minutes.\"",
+      "vi_old": "Mot ve buc boi va hoang mang thoang qua tren khuon mat $rank phe Diktat.\n\nNguoi do khoanh tay lai: \"MILINT cua chung ta nam rat ro kha nang Phase, thuyen truong. Ra lenh cho con tau do thoat khoi Phase va giao nop ma quyen chi huy. Ngay lap tuc!\"\n\nNguoi do hit mot hoi sau, roi ha giong noi: \"Chung ta co the cho duoc. Mot con tau khong the o trong Phase qua vai phut dau.\"",
+      "opts_en": [
+        "Wait it out"
+      ],
+      "opts_vi_old": [
+        "Cho xem ai kien nhan hon"
+      ]
+    },
+    "gaPZ_diktatVanish2": {
+      "en": "The Diktat $rank is both right and wrong. The Ziggurat-class cannot remain in phase space like this forever. But it can last a while, far longer than most phase-hulls. And you know that the Diktat $rank has little idea of the extent of its capabilities.\n\nAfter nearly an hour, the Diktat $rank re-opens the comm channel.",
+      "vi_old": "$rank phe Diktat vua dung ma cung vua sai. Con tau lop Ziggurat khong the o mai trong khong gian Phase nhu the nay. Nhung no co the tru duoc kha lau, lau hon rat nhieu so voi hau het cac tau Phase thong thuong. Va ban biet $rank phe Diktat chang he hieu het gioi han kha nang cua no.\n\nSau gan mot gio dong ho, $rank phe Diktat mo lai kenh lien lac.",
+      "opts_en": [
+        "\"Are we finished here?\""
+      ],
+      "opts_vi_old": [
+        "\"Chung ta xong chuyen o day chua?\""
+      ]
+    },
+    "gaPZ_diktatVanish3": {
+      "en": "$HeOrShe looks agitated, \"You, you cannot simply disappear and expect the orders of the Lion of Sindria to go away, Captain $playerName. I know the ship is still out there,\" a worried twitch of $hisOrHer eyes upward tells you $heOrShe is unsure of this. \"We will be watching you. Very closely.\"\n\nThe comm link closes with a brief flash of the crest of the Lion's Guard.",
+      "vi_old": "Nguoi do trong day kich dong: \"Nguoi, nguoi khong the cu bien mat roi mong menh lenh cua Su tu Sindria tu tan bien duoc, Thuyen truong $playerName. Ta biet con tau van con lo lung ngoai kia,\" mot cai liec mat lo au huong len tren cho ban thay ro nguoi do chang he chac chan ve dieu nay. \"Chung ta se theo doi nguoi. Rat sat sao.\"\n\nKenh lien lac dong lai cung anh chop ngan ngui cua gia huy Ve binh Su tu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_diktatComp": {
+      "en": "The Diktat $rank's tone goes cold. \"You are demanding credits for following orders? Pathetic. And entirely expected of the degenerate so-called civilization that has fallen outside the light of the Lion of Sindria.\" \n\n\"There will be no compensation. You have one last chance to survive: accept once and for all that all you possess may be forfeit to the great cause if Supreme Executor Admiral Andrada declares it. Surrender the Ziggurat-class hull immediately or I shall give the order to open fire on your $shipOrFleet.\"",
+      "vi_old": "Giong cua $rank phe Diktat tro nen lanh buot. \"Nguoi dam doi hoi Credits de tuan lenh a? Dang thuong thay. Va hoan toan dung voi ban chat cua cai goi la nen van minh suy doi nam ngoai anh sang cua Su tu Sindria.\"\n\n\"Se khong co bat ky khoan boi thuong nao het. Nguoi con mot co hoi cuoi cung de song - hay chap nhan mot lan va mai mai rang moi thu nguoi so huu deu co the bi thu hoi cho dai nghiep neu Tong Chap hanh Do doc Andrada tuyen bo. Giao nop ngay con tau lop Ziggurat, neu khong ta se ra lenh khai hoa vao $shipOrFleet cua nguoi.\"",
+      "opts_en": [
+        "Accept",
+        "Refuse"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi"
+      ]
+    },
+    "gaPZ_diktatSurrender": {
+      "en": "You order command codes surrendered to the Diktat $rank. Your personnel and cargo are evacuated in short order as a Diktat skeleton crew - and Lion's Guard marines, and technicians, and intelligence officers - shuttle in to take control of the Ziggurat-class ship.\n\nThe Diktat $rank nods, not quite a salute. \"Your loyalty to the Sindrian Diktat will not go unnoticed. After I personally deliver this unique hull to the Lion Andrada, I will be sure to mention your cooperation in the affair. May this achievement bring final victory to our great struggle!\"\n\nThe comms cut, leaving you with only a Diktat holding signal.",
+      "vi_old": "Ban ra lenh giao nop ma quyen chi huy cho $rank phe Diktat. Nhan su va hang hoa cua ban nhanh chong duoc so tan khi mot doi tiep quan mong cua Diktat - cung linh thuy danh bo Ve binh Su tu, ky thuat vien va si quan tinh bao - do bo sang de chiem quyen kiem soat con tau lop Ziggurat.\n\n$rank phe Diktat gat dau, khong han la mot cu chao quan doi. \"Long trung thanh cua nguoi voi Sindrian Diktat se khong bi quen lang. Sau khi dich than ban giao con tau doc nhat nay cho Su tu Andrada, ta nhat dinh se nhac toi su hop tac cua nguoi. Cau mong thanh tuu nay se dem lai chien thang cuoi cung cho cuoc dau tranh vi dai cua chung ta!\"\n\nKenh lien lac bi ngat, chi de lai cho ban mot tin hieu cho cua Diktat.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZDiktatEncounterComm2": {
+      "en": "The Diktat $rank appears in your comm display, outwardly calm.\n\n\"Captain $playerName. I hope I find you well? I understand you've been involved in a, ah, misunderstanding recently.\" The $rank straightens $hisOrHer uniform, clearly uncomfortable. \"I have been ordered to make a statement.\" \n\n$HeOrShe lifts a datapad from out of view and begins reading.\n\n\"From the office of the Chief High Inspector, the Sindrian Diktat would like to acknowledge that your previous encounter with our special self-defense forces over the matter of a, hmm, starship expropriation order was, ah...\"\n\n$HeOrShe looks away, speaking, \"The officer in question acted rashly, without clarifying their orders with High Command. The Sindrian Diktat considers the incident to be the rogue action of a deep-cover terrorist sympathizer whose goal was to undermine the authority and glory of our leader, Supreme Executor Admiral Andrada.\"",
+      "vi_old": "$rank phe Diktat xuat hien tren man hinh lien lac, be ngoai binh than.\n\n\"Thuyen truong $playerName. Hy vong ngai van khoe? Toi nghe noi gan day ngai da vuong vao mot, a, hieu lam.\" $rank chinh lai quan phuc, ro rang khong may thoai mai. \"Toi duoc lenh phai dua ra mot tuyen bo.\"\n\nNguoi do nhac mot chiec datapad tu ngoai khung hinh len va bat dau doc.\n\n\"Tu van phong Chanh Thanh tra Toi cao, Sindrian Diktat xin ghi nhan rang cuoc cham tran truoc day cua ngai voi luc luong tu ve dac biet cua chung toi lien quan den mot, hmm, lenh trung dung tau vu tru da la, a...\"\n\nNguoi do ngoanh mat di, doc tiep: \"Vien si quan lien quan da hanh dong nong noi, khong xac minh menh lenh voi Bo Tu lenh Toi cao. Sindrian Diktat coi su co nay la hanh vi tu tien cua mot phan tu cam tinh khung bo cai cam sau nham pha hoai uy quyen va vinh quang cua lanh tu chung toi, Tong Chap hanh Do doc Andrada.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_diktatSecondCont": {
+      "en": "The Diktat $rank looks back up at you.\n\n\"Rest assured captain, the conspirators of this officer have been found, tried, and executed by our fine intelligence services. Order is restored to the Sindrian Diktat. Glory to Andrada, Lion of Sindria!\" \n\n$HeOrShe clears $hisOrHer throat after the speech, then says, \"You and your $shipOrFleet are free to go now, captain. The Sindrian Diktat will ensure order and stability so that no other such incidents disrupt the flow of trade in this volume.\"\n\n\"Good day, captain. Your discretion in this matter is acknowledged.\" The comms cut out to the crest of the Sindrian Diktat.",
+      "vi_old": "$rank phe Diktat ngoanh lai nhin ban.\n\n\"Ngai cu yen tam, thuyen truong, nhung ke dong loa cua vien si quan do da bi co quan tinh bao tinh nhue cua chung toi truy tim, xet xu va hanh quyet. Trat tu da duoc lap lai tren Sindrian Diktat. Vinh quang cho Andrada, Su tu cua Sindria!\"\n\nNguoi do dang hang nhe sau bai dien van, roi noi: \"Ngai va $shipOrFleet cua minh co the tu do roi di ngay bay gio, thuyen truong. Sindrian Diktat se bao dam trat tu va su on dinh de khong con su co nao tuong tu lam gian doan giao thuong trong vung khong gian nay.\"\n\n\"Chao ngai, thuyen truong. Su kin dao cua ngai trong chuyen nay da duoc ghi nhan.\" Kenh lien lac ngat phut, chi con gia huy cua Sindrian Diktat.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaPZ_cotton": {
+      "opts_en": [
+        "Follow",
+        "Don't follow"
+      ],
+      "opts_vi_old": [
+        "Di theo",
+        "Khong di theo"
+      ]
+    },
+    "gaKA_cotton2": {
+      "en": "You are led to a dark place behind the bar.\n\nIn the neon twilight of blinking atmo duct monitor status lights you make out at least two large armed guards by the door.\n\nYour guide has disappeared. One of the guards taps at the door, and after a moment, opens it and holds out a hand indicating that you should enter.",
+      "vi_old": "Ban duoc dan toi mot goc toi phia sau quan bar.\n\nTrong anh sang neon lo mo cua nhung den bao trang thai ong dan khi quyen nhap nhay, ban nhan ra it nhat hai ten linh gac cao lon co vu trang dung ben canh cua.\n\nNguoi dan duong da bien mat tu luc nao. Mot trong hai ten linh gac go nhe len canh cua, cho mot lat roi mo ra, dua tay ra hieu cho ban buoc vao.",
+      "opts_en": [
+        "Enter",
+        "Return to the bar instead "
+      ],
+      "opts_vi_old": [
+        "Buoc vao",
+        "Quay lai quan bar"
+      ]
+    },
+    "GAPZCottonConvMet": {
+      "en": "It is a storage room. A couple folding chairs are set at a drooping table. Bright patterns crawl across an old lighting tube. A pot of tea steams between two simple cups.\n\nYou recognize the Pather terrorist sitting in one of the chairs.",
+      "vi_old": "Do la mot phong chua do. Vai chiec ghe gap ke canh mot cai ban xieu veo. Nhung dai sang choi mat bo doc mot bong den tuyp cu ky. Mot am tra boc khoi nghi ngut giua hai cai tach don so.\n\nBan nhan ra ten khung bo Pather dang ngoi tren mot trong nhung chiec ghe ay."
+    },
+    "GAPZCottonConvNotMet": {
+      "en": "It is a storage room. A couple folding chairs are set at a drooping table. Bright patterns crawl across an old lighting tube. A pot of tea steams between two simple cups.\n\nA Pather terrorist sits in one of the chairs.",
+      "vi_old": "Do la mot phong kho. Vai chiec ghe xep duoc ke ben mot cai ban cong venh. Nhung dai sang chap chon truot dai tren mot ong den cu. Mot am tra nghi ngut khoi giua hai chiec coc don so.\n\nMot ten khung bo Pather dang ngoi tren mot trong hai chiec ghe."
+    },
+    "GAPZCottonGreet1": {
+      "en": "\"Well if it isn't Captain $playername.\" Brother Livewell Cotton beams a smile at you, \"I am so glad to see you again in good health by the grace of sweet Ludd.\" \n\nWith a small motion he offers you his hand to shake in greeting.",
+      "vi_old": "\"Chao oi, chang phai Thuyen truong $playername day sao.\" Su huynh Livewell Cotton no nu cuoi rang ro nhin ban, \"Ta mung lam khi thay ngai van binh an khoe manh nho an dien cua Ludd hien tu.\"\n\nVoi mot cu chi nhe, ong ta dua tay ra moi ban bat tay chao hoi.",
+      "opts_en": [
+        "Shake his hand",
+        "Dont shake his hand"
+      ],
+      "opts_vi_old": [
+        "Bat tay ong ta",
+        "Khong bat tay"
+      ]
+    },
+    "GAPZCottonGreet2": {
+      "en": "\"Brother Livewell Cotton, at your service and pleased to meet you, Captain $playername. With blessings of Ludd and all that naturally.\"\n\nHe winks at this, then offers a hand for you to shake.",
+      "vi_old": "\"Su huynh Livewell Cotton, xin duoc phuc vu va rat han hanh gap go Thuyen truong $playername. Duong nhien la voi phuoc lanh cua Ludd va moi le thuong khac.\"\n\nOng ta nhay mat khi noi cau do, roi dua tay ra moi ban bat tay.",
+      "opts_en": [
+        "Shake his hand",
+        "Dont shake his hand"
+      ],
+      "opts_vi_old": [
+        "Bat tay ong ta",
+        "Khong bat tay"
+      ]
+    },
+    "gaPZ_cottonShake": {
+      "en": "His smile widens slightly as you shake his hand, \"A pleasure. Call me Livewell if you like, and I'll thank you for the sentiment.\"",
+      "vi_old": "Nu cuoi cua ong ta rong hon mot chut khi ban bat tay, \"That han hanh. Cu goi ta la Livewell neu ngai thich, va cam on thien y cua ngai.\""
+    },
+    "gaPZ_cottonNoShake": {
+      "en": "He maintains his smile as he shrugs, \"Have it your way. Whatever blood's between us, never hurt anyone to be kind.\" He points with his untaken hand, \"Ludd said that last bit once, you know, blessings be.\"",
+      "vi_old": "Ong ta van giu nguyen nu cuoi va nhun vai, \"Tuy ngai thoi. Du giua chung ta co an oan xuong mau gi, doi xu tu te cung chang hai den ai.\" Ong ta chi ban tay khong duoc bat, \"Ludd tung day cau cuoi do day, ngai biet chu, phuoc lanh cho Ngai.\""
+    }
+  }
+}

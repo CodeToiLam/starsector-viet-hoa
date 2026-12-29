@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_096",
+    "count": 20
+  },
+  "items": {
+    "gaBAPirateBluff1": {
+      "en": "\"We, of course, are different animals,\" you explain as you smile ruthlessly back at the pirate.\n\n$HeOrShe quickly comes around to the idea that you're an up-and-coming force, and if they want to stay relevant they're going to have to foster a good working relationship to ensure... viability.\n\nThe first step toward a brighter future is, naturally, reducing the proposed ransom to something more reasonable, like $gaBA_costVeryLow credits. It's important that money exchanges hands to signal a willingness to do business, but to ask too much would be a poor investment \"In our future as business partners,\" you explain.",
+      "vi_old": "\"Chung ta, di nhien, la hang khac,\" ban giai thich, no mot nu cuoi lanh lung nhin thang vao ten hai tac.\n\nNguoi do nhanh chong tiep thu y tuong rang ban la mot the luc dang len, va neu muon giu vung vi the thi ho phai vun dap moi quan he hop tac tot de dam bao... kha nang ton tai.\n\nBuoc dau tien huong toi tuong lai tuoi sang, hien nhien, la ha muc tien chuoc xuong con so hop ly hon, nhu $gaBA_costVeryLow Credits. Viec tien trao chao muc la can thiet de the hien thien chi lam an, nhung doi qua cao se la mot khoan dau tu toi te \"Cho tuong lai doi tac cua chung ta,\" ban giai thich.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaBAPirateBluff2": {
+      "en": "You order the much smaller payment of $gaBA_costVeryLow credits transferred to the bewildered pirate boss. Your logistics officer gets the ping from the local merchants' concourse for a crate ready for pick-up, and the technology package for the Galatia Academy is soon on board your flagship.\n\n\"I'm, uh, I thank you for this opportunity, captain,\" the pirate says, now unsure of $himOrHerself. \"I'm... sure taking a bit of a loss here will pay off. In the end.\"",
+      "vi_old": "Ban ra lenh chuyen khoan thanh toan nho hon nhieu la $gaBA_costVeryLow Credits cho ten trum hai tac dang ngo ngac. Si quan hau can nhan duoc tin hieu tu khu thuong nhan dia phuong bao thung hang da san sang de nhan, va goi cong nghe cho Galatia Academy chang may choc da nam tren ky ham cua ban.\n\n\"Ta, a, ta cam on ngai vi co hoi nay, thuyen truong,\" ten hai tac noi, gio da khong con chac chan ve ban than minh nua. \"Ta... chac la chiu lo mot chut o day roi se sinh loi ve sau thoi. Den cuoi cung.\"",
+      "opts_en": [
+        "\"Absolutely.\" (lie)",
+        "\"I imagine you'll receive the reward you deserve.\" (truth)",
+        "Shrug and order your comms officer to close the call"
+      ],
+      "opts_vi_old": [
+        "\"Chac chan roi.\" (noi doi)",
+        "\"Toi tin la nguoi se nhan duoc phan thuong xung dang voi minh.\" (noi that)",
+        "Nhun vai va ra lenh si quan lien lac ngat cuoc goi"
+      ]
+    },
+    "gaBAPirateBluff3c": {
+      "en": "You terminate the signal. The flakey comms line glitches and fades to black.",
+      "vi_old": "Ban ngat tin hieu. Duong truyen chap chon giat nhieu roi mo dan vao bong toi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaBAMissionReturn": {
+      "en": "Sebestyen points excitedly at a datapad in his hand, \"Captain! I've just got word from Logistics that your crew has delivered the $gaBA_item - intact! They're going to be so excited in $gaBA_department, they never expected to get it back.\"",
+      "vi_old": "Sebestyen phan khich chi vao chiec datapad tren tay, \"Thuyen truong! Toi vua nhan duoc tin tu ben Hau can bao rang thuy thu doan cua ban da giao $gaBA_item - nguyen ven! Ben $gaBA_department se mung phat dien mat, ho chang bao gio ngo se lay lai duoc no dau.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaBAMissionReturnPlayerOwes": {
+      "en": "\"Ah, uh, captain.\" Sebestyen stammers awkwardly at you for a moment.\n\n\"The, um, bursar's office contacted me. And um, they're taking back the credits allocated to you for the purchase payment for the $global.gaBA_failedItem. They tell me that the situation has been resolved by... alternative means?\"",
+      "vi_old": "\"A, u, thuyen truong.\" Sebestyen ap ung lung tung truoc mat ban mot lat.\n\n\"Ben, um, van phong thu quy co lien lac voi toi. Va um, ho dang thu hoi so Credits da cap cho ban de chi tra cho $global.gaBA_failedItem. Ho bao voi toi la van de da duoc giai quyet bang... bien phap thay the?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwiOpenComm": {
+      "en": "The comms-link crackles to life and the pirate captain swaggers before you. \"Greetings, starfarer. A little bird told me you have something very valuable to some people who think they're smarter than the rest of us.\" \n\n$HeOrShe pretends to be pondering deeply, \"Now, 'way I see it is, are you gonna make the smart decision to give us this pretty trinket, or are you gonna suck vacuum after I blow your $shipOrFleet out of the sky? Think, now.\"",
+      "vi_old": "Kenh lien lac re len xao xac roi ten thuyen truong hai tac uon eo xuat hien truoc man hinh. \"Chao nhe, ke phieu luu vi sao. Co con chim nho mach toi rang nguoi dang giu mot thu cuc ky gia tri voi may ke tu cho la minh khon hon thien ha.\"\n\n$HeOrShe lam bo tram ngam sau sac, \"Gio the nay di - nguoi se khon ngoan giao cai mon do choi xinh xan do ra day, hay muon hit chan khong sau khi ta ban no tung $shipOrFleet cua nguoi khoi quy dao? Nghi ky di.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Bluff to get rid of the pirate",
+        "Accept, and eject the technology package"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh lien lac",
+        "Lua bip de duoi ten hai tac",
+        "Dong y, tha goi cong nghe ra ngoai"
+      ]
+    },
+    "pwiBluff": {
+      "en": "Your stare bores into the pirate like twin tachyon lances, and you say \"No. It belongs to Warlord Kanta.\"\n\nThe blood drains from the pirate captain's face. \"She... but... stars and blood. Captain, please accept my apologies. I would never impede our, our patron and better and- please, accept a token of $entity.pwi_credits credits for the delay.\"\n\n$HeOrShe is almost pleading now, \"And, and perhaps there's no need to mention this little incident, yes?\"",
+      "vi_old": "Anh mat ban xoang xoc xuyen thang vao ten hai tac nhu cap tia tachyon, roi ban buong loi: \"Khong. No thuoc ve Lanh chua Kanta.\"\n\nMau tren mat ten thuyen truong hai tac rut sach. \"Ba ay... nhung... troi dat oi, mau me oi. Thuyen truong, xin hay chap nhan loi xin loi cua toi. Toi chang bao gio dam can duong, can duong quy nhan be tren cua chung toi - xin hay nhan chut lo phi $entity.pwi_credits credits coi nhu den bu su cham tre.\"\n\n$HeOrShe gan nhu dang van xin, \"Va, va co le khong can phai nhac toi chuyen nho nhat nay dau, phai khong?\"",
+      "opts_en": [
+        "\"We'll see.\""
+      ],
+      "opts_vi_old": [
+        "\"De xem da.\""
+      ]
+    },
+    "pwiBluff1": {
+      "en": "The pirate nods grimly, staring into the middle distance as if contemplating some horror that will be performed upon $himOrHer for crossing the will of Kanta. You take this cue to terminate the comms and roll your eyes at the whole obsequious performance.",
+      "vi_old": "Ten hai tac gat dau nang ne, mat dan vao khoang khong nhu dang hinh dung ra cuc hinh kinh khung nao do se giang xuong $himOrHer vi dam trai y Kanta. Ban tranh thu thoi co ngat kenh lien lac, dao mat ngao ngan truoc man kich ninh bo tha hoa ay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwiBluff1gaba": {
+      "en": "The pirate nods grimly, staring into the middle distance as if contemplating some horror that will be performed upon $himOrHer for crossing the will of Kanta. You take this cue to terminate the comms and roll your eyes at the whole obsequious performance.",
+      "vi_old": "Ten hai tac gat dau nang ne, mat dan vao khoang khong nhu dang hinh dung ra cuc hinh kinh khung nao do se giang xuong $himOrHer vi dam trai y Kanta. Ban tranh thu thoi co ngat kenh lien lac, dao mat ngao ngan truoc man kich ninh bo tha hoa ay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwi_accept": {
+      "en": "The Pirate captain looks more than a little surprised that you accepted $hisOrHer terms. $HeOrShe confirms that you have ejected the technology package via a battered datapad, and looks a bit- let down, perhaps. But also a little relieved.\n\n\"Well. So you're just giving it to me? I guess- good, uh... \" $HeOrShe seems unsure of what to say at this point, and just goes with the first thing that comes to mind. \"So let that be a lesson to ya. Don't no one can mess with the fearsome pirate $personName!\" \n\nThe comms snap off. You roll your eyes and consider your next move.",
+      "vi_old": "Ten thuyen truong hai tac co ve ngac nhien hon du kien khi ban chap nhan dieu kien. $HeOrShe xac nhan ban da tha goi cong nghe qua chiec datapad te tua, trong co chut hut hang - nhung cung nhe nhom phan nao.\n\n\"Chao oi. Nguoi cu the ma giao cho ta sao? Cha, du sao cung - tot, u...\" $HeOrShe loay hoay khong biet noi gi tiep, danh tuon ra cau dau tien nghi toi. \"Lay do lam bai hoc di! Chang ai duoc phep lon xon voi ten hai tac khet tieng $personName dau!\"\n\nKenh lien lac tat phut. Ban dao mat roi tinh nuoc di tiep theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwi2OpenComm": {
+      "en": "\"O, what is this- a servant of Moloch before me?\" says the Pather in sing-song cadence, \"Repent, repent and eject this daemonic technological horror you carry to do evil in far stars!\"\n\n\"Yes, we know what you have. And we will destroy it, either in your cargo hold, or in Holy Vacuum. Choose now.\"",
+      "vi_old": "\"O, gi the nay - mot tay sai cua Moloch ngay truoc mat ta sao?\" ten tin do Pather ngan nga bang giong tung kinh, \"Hay sam hoi di, hay sam hoi va vut bo thu cong nghe ma quy nguoi dang mang theo de gieo rac tai uong noi nhung vi sao xa xoi!\"\n\n\"Phai, chung ta biet nguoi dang giu gi. Va chung ta se huy diet no - hoac trong khoang hang cua nguoi, hoac giua Chan Khong Thieng Lieng. Chon ngay di.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Bluff to get rid of the Pather",
+        "Accept, and eject the technology package"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh lien lac",
+        "Lua bip de duoi ten Pather",
+        "Dong y, tha goi cong nghe ra ngoai"
+      ]
+    },
+    "pwi2Bluff": {
+      "en": "You put on a look of grave concern, “$BrotherOrSister, I fear you have misunderstood the situation completely. I walk the Path, as you do, but I?\" You lower your voice to a whisper, \"In the shadow.\"\n\nConfusion grows on the Pather's face as $heOrShe tries to process your meaning.\n\n\"Remember Mairaath,\" you growl like a prophet-hermit of Old Earth, your head lowered but not bowed, your eyes burning with holy vengeance. \"There are works in motion among the inner circles of our organization that you cannot conceive. You will leave me to my mission, but first-\"",
+      "vi_old": "Ban ra ve tram trong day lo au: \"$BrotherOrSister, toi e rang nguoi da hieu nham hoan toan tinh hinh roi. Toi cung buoc di tren Con Duong, nhu nguoi vay, nhung toi?\" Ban ha giong thi tham, \"Trong bong toi.\"\n\nSu boi roi lan dan tren khuon mat ten Pather khi $heOrShe co gang tieu hoa y ban.\n\n\"Hay nho den Mairaath,\" ban gam ghe nhu mot nha tien tri an dat tu Trai Dat Co, dau cui thap nhung khong he khuat phuc, doi mat ruc chay ngon lua bao thu thieng lieng. \"Co nhung dai su dang van hanh trong tang lop loi cua to chuc chung ta ma nguoi khong the hinh dung noi dau. Hay de toi tiep tuc su menh cua minh, nhung truoc het-\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwi2Bluff1": {
+      "en": "You clasp hands together dramatically, and recite as if to the congregation: \"I pray for you, $brotherOrSister, to follow my lead on this Path given to us by Holy Ludd.\"\n\nYou lead a classic Luddic prayer without missing a word, then dismiss the Pather captain from the comms-line. After you close the channel, you stop a moment to find your bridge crew looking at you with a combination of awe and confusion.",
+      "vi_old": "Ban chap tay day kich tinh va doc vang nhu dang hanh le truoc giao doan: \"Toi cau nguyen cho nguoi, $brotherOrSister, hay di theo su dan dat cua toi tren Con Duong do Ludd Thieng Lieng ban tang.\"\n\nBan doc tron mot bai cau nguyen Luddic kinh dien khong sai mot chu, roi ra lenh cho ten thuyen truong Pather ngat kenh lien lac. Sau khi dong kenh, ban khang lai mot nhip va bat gap ca doi tau truong dang nhin minh voi anh mat nua kinh ngac nua ngo ngac.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwi2Bluff1gaBA": {
+      "en": "You clasp hands together dramatically, and recite as if to the congregation: \"I pray for you, $brotherOrSister, to follow my lead on this Path given to us by Holy Ludd.\"\n\nYou lead a classic Luddic prayer without missing a word, then dismiss the Pather captain from the comms-line. After you close the channel, you stop a moment to find your bridge crew looking at you with a combination of awe and confusion.",
+      "vi_old": "Ban chap tay day kich tinh va doc vang nhu dang hanh le truoc giao doan: \"Toi cau nguyen cho nguoi, $brotherOrSister, hay di theo su dan dat cua toi tren Con Duong do Ludd Thieng Lieng ban tang.\"\n\nBan doc tron mot bai cau nguyen Luddic kinh dien khong sai mot chu, roi ra lenh cho ten thuyen truong Pather ngat kenh lien lac. Sau khi dong kenh, ban khang lai mot nhip va bat gap ca doi tau truong dang nhin minh voi anh mat nua kinh ngac nua ngo ngac.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwi2_accept": {
+      "en": "The Pather captain looks more than a little surprised that you accepted $hisOrHer terms. $HeOrShe confirms that you have ejected the technology package via a battered datapad, and looks a bit- let down, perhaps. But also relieved.\n\n\"Now,\" $heOrShe intones, \"together we pray.\"\n\nThe Pather captain leads you through a classic Luddic prayer, begging forgiveness and doing least-harm to holy Creation. You make a show of mumbling along because it seems to make the Pather happy. $HeOrShe seems content with your effort.",
+      "vi_old": "Ten thuyen truong Pather trong kha ngac nhien khi ban chap nhan dieu kien. $HeOrShe kiem tra xac nhan ban da tha goi cong nghe qua chiec datapad cu nat, ve mat co chut hut hang - nhung cung nhe nhom phan nao.\n\n\"Gio day,\" $heOrShe tram giong, \"chung ta cung cau nguyen.\"\n\nTen Pather dan ban qua mot bai kinh Luddic kinh dien, xin tha thu va nguyen it gay hai nhat cho Cong Trinh Sang Tao thieng lieng. Ban lam bo lam bam theo cho vui long ga. $HeOrShe co ve hai long voi no luc cua ban.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "pwi2_accept1": {
+      "en": "\"It is a long path to redemption,\" the Pather captain tells you, finally, \"And this is but the first step in your atonement. Blessings of Ludd be upon you, starfarer.\"\n\nYou cut the comms, roll your eyes, and consider your next move.",
+      "vi_old": "\"Con duong chuoc toi con dai lam,\" ten thuyen truong Pather cuoi cung cung noi, \"Va day moi chi la buoc dau tien. Cau mong phuoc lanh cua Ludd o ben nguoi, ke du hanh vi sao.\"\n\nBan ngat kenh lien lac, dao mat ngao ngan roi tinh nuoc di tiep theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ttwiOpenComm": {
+      "en": "The comms-link plays a catchy Tri-Tachyon jingle before the logo fades to show the finely-dressed Tri-Tachyon captain before you.\n\n\"Greetings, starfarer. Might I interest you in a little business proposal?\" $HeOrShe holds up a hand covered in tastefully minimalist yet glittering rings, \"Now I know you are carrying a very particular technological device in your cargo hold. Who's to say if it went missing before you even got here?\" \n\n$HeOrShe smiles, perfectly.  \n\n\"Let me offer you $entity.ttwi_credits credits to transfer it to my ship, and we'll all go home enriched.\"",
+      "vi_old": "Kenh lien lac phat len mot doan nhac hieu Tri-Tachyon bat tai truoc khi logo mo dan, de lo vi thuyen truong Tri-Tachyon an van sang trong truoc mat ban.\n\n\"Chao nguoi ban du hanh. Toi co the moi ngai nghe qua mot loi de nghi kinh doanh nho khong?\" $HeOrShe gio mot ban tay deo day nhung chiec nhan toi gian nhung lap lanh tinh te, \"Toi biet ngai dang cho mot thiet bi cong nghe het suc dac biet trong khoang hang. Ai ma dam chac no khong mat tich truoc ca khi ngai dat chan toi day chu?\"\n\n$HeOrShe mim cuoi hoan hao.\n\n\"De toi tra ngai $entity.ttwi_credits credits de chuyen no sang tau toi, roi ai nay deu ve nha rung rinh tien bac.\"",
+      "opts_en": [
+        "Accept the deal",
+        "Decline the deal"
+      ],
+      "opts_vi_old": [
+        "Dong y giao dich",
+        "Tu choi giao dich"
+      ]
+    },
+    "ttwi_accept": {
+      "en": "The Tri-Tach captain's face lights up, \"Wonderful- let me transfer the credits immediately.\" A tap on the latest model TriPad, and you hear the soft tone of incoming credits. At your signal, your logistics officer oversees the transfer of the technology package via cargo drone.\n\n\"I am certain that we will have even more fruitful dealings in the future, aren't you?\" $heOrShe says. \"For now, captain, I bid you safe travels. Be sure to add me on TriLink when you receive my request, yes?\"\n\nYou close the channel, then dismiss the notification on your TriPad without reading it.",
+      "vi_old": "Khuon mat vi thuyen truong Tri-Tachyon sang bung: \"Tuyet voi - de toi chuyen credits ngay lap tuc.\" Mot cu cham nhe len chiec TriPad doi moi nhat, roi tieng bao tien ve vang len em tai. Theo hieu lenh cua ban, si quan hau can giam sat viec chuyen goi cong nghe bang drone van tai.\n\n\"Toi tin chac chung ta con nhieu phi vu sinh loi hon nua trong tuong lai, phai khong nao?\" $heOrShe noi. \"Con gio, thuyen truong, chuc ngai thuong lo binh an. Nho dong y ket ban tren TriLink khi nhan duoc loi moi cua toi nhe?\"\n\nBan dong kenh lien lac, roi gat bo thong bao tren TriPad ma chang buon doc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ttwi_accept1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ttwi_decline": {
+      "en": "\"Ah. Well then.\" The Tri-Tach captain displays $hisOrHer disappointment in $hisOrHer face - but not so much as to be unseemly. A sadly missed opportunity, $heOrShe seems to say with a small gesture.\n\n\"I'm sure we can do business again in the future,\" $heOrShe says. \"For now, captain, I bid you safe travels. Be sure to add me on TriLink when you receive my request, yes?\"\n\nYou close the channel, then dismiss the notification on your TriPad without reading it.",
+      "vi_old": "\"A. Ra la vay.\" Vi thuyen truong Tri-Tachyon thoang ve that vong tren guong mat - nhung vua du de khong mat ve thanh lich. Mot co hoi dang tiec bi bo lo, cu chi nho cua $heOrShe nhu muon noi the.\n\n\"Toi tin chung ta se con lam an voi nhau trong tuong lai,\" $heOrShe noi. \"Con gio, thuyen truong, chuc ngai thuong lo binh an. Nho dong y ket ban tren TriLink khi nhan duoc loi moi cua toi nhe?\"\n\nBan dong kenh lien lac, roi gat bo thong bao tren TriPad ma chang buon doc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    }
+  }
+}

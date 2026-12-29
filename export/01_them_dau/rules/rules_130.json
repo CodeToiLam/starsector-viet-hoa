@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_130",
+    "count": 26
+  },
+  "items": {
+    "jabrMissionReturn1": {
+      "en": "Your TriPad chimes, notifying you that your chief security officer has handed off the prisoner, now free. Perhaps.",
+      "vi_old": "TriPad cua ban reo bao rang truong si quan an ninh da ban giao tu nhan xong xuoi. Gio ho da duoc tu do. Co le the.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ddroBlurb1": {
+      "en": "\"I need a package delivered. The destination must be kept a secret. Simple.\"",
+      "vi_old": "\"Toi can giao mot goi hang. Diem den phai duoc giu bi mat tuyet doi. Don gian the thoi.\""
+    },
+    "ddroOfferOption1": {
+      "opts_en": [
+        "Ask about the secret package delivery"
+      ],
+      "opts_vi_old": [
+        "Hoi ve phi vu giao hang bi mat"
+      ]
+    },
+    "ddroBlurbBar1": {
+      "en": "At the end of the bar, a rakish $ddro_manOrWoman is met by a variety of low-life characters who scurry away again almost immediately. Giving orders, perhaps.",
+      "vi_old": "O cuoi quay bar, mot $ddro_manOrWoman phong tran dang duoc du hang luu manh tim den gap roi lai lan mat gan nhu ngay lap tuc. Co le dang giao lenh gi do."
+    },
+    "ddroOfferOptionBar1": {
+      "opts_en": [
+        "Find out what the rakish $ddro_manOrWoman at the end of the bar is up to"
+      ],
+      "opts_vi_old": [
+        "Tim hieu xem $ddro_manOrWoman phong tran o cuoi quay bar dang tinh gi"
+      ]
+    },
+    "ddroOfferTextBar1": {
+      "en": "The $ddro_manOrWoman watches your approach. \"You want in on the business, that right?\" $heOrShe says, amused at your audacity.\n\n\"Let me give you a job so easy that any rad-addled spacer could manage it. But,\" $heOrShe shrugs regretfully, \"It's a real shame how many of 'em just can't follow instructions and end up getting tossed out an airlock.\" $HeOrShe laughs like this is a good joke.\n\n\"Deliver the item to the specified location in $ddro_systemName, $ddro_dist light-years away.\" $HeOrShe flips a TriPad out of $hisOrHer coat. The display shows $ddro_aOrAnThing. \"This is it. The reward is $ddro_reward credits. Don't be seen making the drop, and don't tell anyone about it.\"",
+      "vi_old": "$ddro_manOrWoman doi theo tung buoc chan cua ban. \"Muon chen chan vao duong day nay ha, dung khong?\" nguoi do hoi, to ve thich thu truoc su tao bao cua ban.\n\n\"De toi giao cho ban mot viec de den muc ga lang thang vu tru nhiem phong xa nao cung lam duoc. Nhung ma,\" nguoi do nhun vai day tiec nuoi, \"That dang buon la nhieu dua lai khong biet nghe loi, cuoi cung phai chui qua cua xa khi.\" Nguoi do bat cuoi nhu vua ke mot cau chuyen hai dac sac.\n\n\"Giao mon hang toi toa do chi dinh trong he $ddro_systemName, cach day $ddro_dist nam anh sang.\" Mot chiec TriPad duoc rut thoan thoat ra khoi ao khoac, man hinh hien thi $ddro_aOrAnThing. \"No day. Thu lao la $ddro_reward Credits. Dung de ai nhin thay luc tha hang, va dung ho he voi bat ky ai ve viec nay.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "ddroOfferTextContact1": {
+      "en": "$PersonName looks you over silently for a moment, then nods, seemingly satisfied.\n\n\"I don't want any questions, it's a simple task. Deliver this item to the specified location in $ddro_systemName, $ddro_dist light-years away. Don't be seen making the drop, and don't tell anyone about it. The reward is $ddro_reward credits.\" $HeOrShe taps at $hisOrHer datapad and your display is overlaid with $ddro_aOrAnThing. \n\n\"That is all there is to it. Do you accept my terms?\"",
+      "vi_old": "$PersonName im lang danh gia ban mot hoi, roi gat dau co ve hai long.\n\n\"Toi khong muon bat ky cau hoi nao, day la mot nhiem vu don gian. Giao mon hang nay toi toa do chi dinh trong he $ddro_systemName, cach day $ddro_dist nam anh sang. Dung de bi phat hien khi tha hang, va dung ke voi ai ve chuyen nay. Thu lao la $ddro_reward Credits.\" Doi phuong cham vao datapad va tren man hinh cua ban hien len hinh anh $ddro_aOrAnThing.\n\n\"Chi co vay thoi. Ban chap nhan dieu kien cua toi chu?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "ddroPrintHostilesText": {
+      "en": "Your $shipOrFleet was recently detected - or is currently being tracked by - a nearby fleet, and dropping off the item at the specified location is extremely inadvisable.",
+      "vi_old": "$shipOrFleet cua ban vua bi mot ham doi gan do phat hien - hoac hien van dang bi theo doi - nen viec tha mon hang tai vi tri chi dinh luc nay la cuc ky dai dot.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "ddroObjectInteraction": {
+      "en": "Your nav officer reports that your $shipOrFleet has arrived at the coordinates provided by $ddro_personName. The $ddro_thing is held gently in a cargo drone's manipulator arms, ready for deployment.\n\nThe go-button flashes softly on your command interface.",
+      "vi_old": "Si quan dieu huong bao cao rang $shipOrFleet da toi dung toa do do $ddro_personName cung cap. Mon hang $ddro_thing dang duoc kep nhe nhang giua cac canh tay gap cua mot drone van tai, san sang tha xuong.\n\nNut kich hoat nhap nhay em ai tren bang dieu khien chi huy cua ban.",
+      "opts_en": [
+        "Drop it off in a stable orbit",
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Tha xuong mot quy dao on dinh",
+        "Roi di"
+      ]
+    },
+    "ddroObjectScan": {
+      "en": "The bay doors open, and the cargo drone extends its arms. Then, gently, its manipulators release.\n\nIt is now done. Whatever 'it' is.",
+      "vi_old": "Cua khoang hang mo ra, drone van tai vuon dai canh tay. Roi that nhe nhang, cac cang kep buong ra.\n\nMoi chuyen da xong. Du 'no' co la thu gi di nua.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "sitmBlurb1": {
+      "en": "\"One of my informants has relayed to me the location of $sitm_aOrAnItem. I would share this information with you for a reasonable price.\"",
+      "vi_old": "\"Mot nguoi bao tin cua toi vua bao ve toa do cua $sitm_aOrAnItem. Toi san long chia se thong tin nay voi mot muc gia hop ly.\""
+    },
+    "sitmBlurb1_villain": {
+      "en": "\"One of my infiltrators has relayed to me the location of $sitm_aOrAnItem. I have no need of this in my current plans, so I have magnanimously decided to share this opportunity for a very reasonable price.\"",
+      "vi_old": "\"Mot diep vien nam vung cua toi vua truyen ve toa do cua $sitm_aOrAnItem. Ke hoach hien tai cua toi chua can den no, nen toi hao phong quyet dinh chia se co hoi nay voi mot cai gia rat phai chang.\""
+    },
+    "sitmOfferOption1": {
+      "opts_en": [
+        "Ask about the location of the $sitm_item"
+      ],
+      "opts_vi_old": [
+        "Hoi ve vi tri cua $sitm_item"
+      ]
+    },
+    "sitmBlurbBar1": {
+      "en": "A flashily-dressed $manOrWoman wearing a partial salvor's rig festooned with shining trophies pushes past you and buys a round for the entire bar.",
+      "vi_old": "Mot $manOrWoman an mac loe loet, khoac bo do truc vot dang do treo day nhung chien loi pham sang loang, chen ngang qua ban roi bao tron mot luot do uong cho ca quan bar."
+    },
+    "sitmOfferOptionBar1": {
+      "opts_en": [
+        "Thank the flashily-dressed $manOrWoman for the drink"
+      ],
+      "opts_vi_old": [
+        "Cam on $manOrWoman an mac loe loet vi ly ruou"
+      ]
+    },
+    "sitmOfferTextBar1": {
+      "en": "\"I'm celebrating!\" $HeOrShe leans close, \"A new find.\" $HeOrShe lifts $hisOrHer drink and turns, grinning, \"Drink, drink! To my good fortune!\" Enthusiasm for this self-toast is only moderate, though a crew of spacers well into their off-shift shouts encouragement.\n\n$HeOrShe downs the drink while the spacers hoot, then turns back to you. \"You look like you know your way through a jump-point,\" $heOrShe says, lowering $hisOrHer voice once more. \"I know the location of $sitm_aOrAnItem, and so could you for the price of $sitm_price credits. Just need to hop over with your $shipOrFleet and take it. I'd go myself, but I have too much love for civilization.\" \n\n$HeOrShe taps $hisOrHer empty drink, looking for the bartender. \"Interested?\" $heOrShe asks casually.",
+      "vi_old": "\"Toi dang an mung!\" Nguoi do ghe sat lai, \"Vua vo duoc mot moi moi.\" Ly ruou duoc nang cao cung nu cuoi rang ro, \"Uong di, uong di! Mung van may cua toi nao!\" Khong khi huong ung cho man tu chuc tung nay cung chi am dam, du mot nhom phi hanh doan dang trong gio nghi van reo ho co vu.\n\nNguoi do noc can ly trong tieng la het cua dam tho tau, roi quay lai phia ban. \"Trong ban co ve la nguoi ranh re duong di qua cac jump-point day,\" nguoi do noi, ha thap giong xuong lan nua. \"Toi biet cho cua $sitm_aOrAnItem, va ban cung co the biet voi gia $sitm_price Credits. Chi can nhay $shipOrFleet qua do va hot ve thoi. Toi cung muon tu di lam, nhung toi yeu nen van minh qua chang no xa.\"\n\nNguoi do go nhe len chiec ly rong, mat dao tim nhan vien pha che. \"Hung thu chu?\" nguoi do hoi bang giong tinh bo.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "sitmContactMissionAcceptBar": {
+      "en": "You pay, and the $manOrWoman makes some excuse to leave. As you examine the coordinates, the bartender arrives with the second drink, and sighs. \"Word of advice friend, this isn't the first time $heOrShe has pulled that display. I reckon you're not the only one with a treasure map.\"",
+      "vi_old": "Ban tra tien, va $manOrWoman kiem dai mot cai co roi chuon mat. Khi ban dang kiem tra toa do, nhan vien pha che mang ly thu hai toi va tho dai. \"Khuyen that long nhe nguoi anh em, day khong phai lan dau nguoi do dien man nay dau. Toi doan la ban khong phai nguoi duy nhat cam tam ban do kho bau do.\""
+    },
+    "sitmOfferTextContact1": {
+      "en": "$HeOrShe considers something for a moment, then relents, \"I should also warn you that this informant, they are not completely reliable. Don't take me wrong, I am confident in the validity of the information provided - it is more that they have a way of selling the same data to multiple interested parties. So if you accept, be prepared to deal with other treasure-hunters.\" \n\n\"So let's call it $sitm_price credits for the location data. Very reasonable. What do you say?\"",
+      "vi_old": "Doi phuong tram ngam mot lat roi danh noi ra. \"Toi cung phai canh bao truoc rang nguoi bao tin nay khong hoan toan dang tin cay dau. Dung hieu lam, toi chac chan thong tin ho dua la that - chi co dieu ho co thoi quen ban cung mot goi du lieu cho nhieu ben khac nhau thoi. Nen neu ban dong y, hay chuan bi tinh than dung do voi nhung tho san kho bau khac.\"\n\n\"Vay chot gia $sitm_price Credits cho du lieu vi tri nhe. Rat phai chang. Ban thay sao?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "sitmOfferTextContact1_villain": {
+      "en": "$HeOrShe considers something for a moment, then relents, \"I do wish for you to continue being useful to me in the future, so I will give you a warning - heed it well. I have already sold this information to several other interested parties in order to maximize my profits. If you accept, be prepared to deal with these other treasure-seekers.\" $HeOrShe smiles in anticipation, \"It will be far from the core worlds; you could burn their fleets from the sky, plunder their supplies, and none would be the wiser.\" \n\n\"$sitm_price credits for the location data. Very reasonable. Will you choose to participate in this most dangerous game?\"",
+      "vi_old": "Doi phuong suy ngam giay lat roi mim cuoi thoa hiep. \"Toi muon ban tiep tuc huu ich voi toi trong tuong lai, nen toi se canh bao truoc - hay khac cot ghi tam. Toi da ban thong tin nay cho vai ben khac nham toi da hoa loi nhuan. Neu ban nhan loi, hay san sang doi mat voi nhung ke san lung kho bau do.\" Nu cuoi day hung khoi lo ro: \"Cho do nam xa cac the gioi trung tam; ban co the dot sach ham doi cua chung giua khong gian, cuop het tiep te, ma chang ai them hay biet.\"\n\n\"$sitm_price Credits cho du lieu toa do. Qua hop ly. Ban co chon tham gia tro choi nguy hiem bac nhat nay khong?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi_old": [
+        "Nhan nhiem vu",
+        "Tu choi"
+      ]
+    },
+    "SITMScavWarning": {
+      "en": "\"This find is going to be mine, and mine alone! You'll stay away if...\" the scavenger searches for the right words, then surprises $himOrHerself \"If- if you know what's good for you!\"\n\nThe comm link is cut abruptly while you're still considering what to say.",
+      "vi_old": "\"Chien loi pham nay la cua toi, chi mot minh toi thoi! Khon hon thi tranh xa ra neu...\" ten truc vot ngap ngung tim tu, roi tu ($himOrHerself) giat minh thot len, \"Neu- neu nguoi biet dieu!\"\n\nKenh lien lac bi cat ngang dot ngot khi ban con chua kip nghi ra cau dap tra.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "SITMScavAttack": {
+      "en": "\"I told you, I warned you,\" the scavenger sputters. \"You had to- to try me after I told you. I told you! You're going to regret it\"\n\nThe comm link is cut again before you can say anything. This scavenger is not much for two-way conversations.",
+      "vi_old": "\"Toi da bao roi, toi da canh bao roi ma,\" ten truc vot lap bap. \"Nguoi cu phai- phai thu thach toi sau khi toi da noi. Toi bao roi day! Nguoi se phai hoi han.\"\n\nKenh lien lac lai bi ngat truoc khi ban kip noi cau nao. Ten truc vot nay chang man ma gi chuyen doi thoai hai chieu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "SITMMercWarning": {
+      "en": "\"Whatever the scavs find, it'll be mine. Maybe I'll pay them a few credits,\" $heOrShe says, \"Maybe if I'm feeling generous,\" $heOrShe says with an ugly smile. The merc pauses, watching you.\n\n\"You, on the other hand, need to get out of here... for your own health!\"\n\n$HeOrShe says this with smug sincerity, apparently confident that it'll have you turn around and flee at max burn. The comm link is abruptly terminated while you're still taking in $hisOrHer delivery of this threat.",
+      "vi_old": "\"Bat cu thu gi dam truc vot kiem duoc deu la cua tao. Co khi tao se quang cho chung vai Credits,\" doi phuong noi, \"Co khi thoi, neu hom do tao thay hao phong,\" mot nu cuoi xau xi no ra. Ten linh danh thue ngung lai, nhin cham cham vao ban.\n\n\"Con may thi phai cut khoi day ngay... vi su an toan cua chinh may day!\"\n\nLoi de doa duoc buong ra voi ve tu man chan thanh, ro rang tin chac rang ban se quay dau va bo chay het toc luc Burn toi da. Kenh lien lac tat phut ngay khi ban con dang ngam giong dieu cua man de doa do.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi_old": [
+        "Ngat lien lac"
+      ]
+    },
+    "SITMMercAttack": {
+      "en": "\"I told you to leave unless you wanted to have a very bad time,\" the merc says, annoyed and upset that you didn't listen. \"Now I have to blast you because no one will take me seriously if I don't. And don't you start, you did this to yourself.\"\n\n$HeOrShe cuts the comm link before you can reply.",
+      "vi_old": "\"Tao da bao may cut di neu khong muon an don dau roi ma,\" ten linh danh thue noi voi ve buc doc vi ban khong chiu nghe loi. \"Gio thi tao buoc phai no sung vi chang dua nao them ne tao neu tao bo qua vu nay. Va dung co mo mom cai, may tu chuoc lay day.\"\n\nKenh lien lac bi ngat ngay truoc khi ban kip tra loi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "SITMPatherHail": {
+      "en": "\"Foul tool of Moloch!\" the Pather spits, \"Why must you meddle in things which ought be forgotten, did the prophet Ludd die in vain for fools like you?\"\n\n$HeOrShe takes a deep breath. \"Holy vacuum show you mercy, for I shan't.\"",
+      "vi_old": "\"Cong cu do ban cua Moloch!\" ten Pather nho nuoc bot. \"Sao nguoi cu phai xoc mui vao nhung thu dang bi lang quen, chang le nha tien tri Ludd da chet vo ich vi nhung ke ngu xuan nhu nguoi sao?\"\n\nDoi phuong hit mot hoi sau. \"Khoang khong thieng lieng co the se thuong xot nguoi, con ta thi khong.\"",
+      "opts_en": [
+        "\"It comes with free will, I just can't help myself.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"No di kem voi y chi tu do thoi, toi khong kim long duoc.\"",
+        "Im lang"
+      ]
+    },
+    "HistorianPatherHail": {
+      "en": "\"Foul slave of Mammon!\" spits the Pather. \"Did not Providence hide this evil from humanity? Now comes you, plundering for demon-artifacts, digging and despoiling for... for profane wealth?\"\n\n$HeOrShe takes a deep breath. \"Ludd forgive me my wrath.\"",
+      "vi_old": "\"Ten no le do ban cua Mammon!\" ten Pather nho nuoc bot. \"Chang phai Y Troi da giau kin toi ac nay khoi nhan loai sao? Gio nguoi lai mo toi, cuop boc nhung co vat quy du, dao boi va lam o ue vi... vi dong tien tran tuc?\"\n\nDoi phuong hit mot hoi sau. \"Xin Ludd tha thu cho con thinh no cua con.\"",
+      "opts_en": [
+        "\"Forgiveness doesn't pay the bills.\"",
+        "Say nothing"
+      ],
+      "opts_vi_old": [
+        "\"Su tha thu khong giup toi tra hoa don duoc.\"",
+        "Im lang"
+      ]
+    },
+    "fwtOpenCommGenericAggroNoPay": {
+      "en": "The comms-link crackles to life. \"Greetings, starfarer!\" $Rank $personName grimaces regretfully, \"Bad news: you possess something my superiors desire and now you must surrender it to me.\"\n\nYou realize that $heOrShe is talking about $entity.fwt_thingDesc.\n\n\"Now, is this going to be easy or hard? Think, now,\" $heOrShe says with false charity, \"But don't take too long, please.\"\n\nThe demand is outright robbery and any law-abiding faction would be embarrassed to condemn you for defending yourself, if you chose to do so.",
+      "vi_old": "Kenh lien lac re len. \"Chao ngai, nguoi du hanh vi sao!\" $Rank $personName nhan nho ra ve hoi tiec, \"Tin xau day - ngai dang nam giu mot thu cap tren cua toi muon co, va gio ngai phai giao nop no cho toi.\"\n\nBan nhan ra $heOrShe dang noi toi $entity.fwt_thingDesc.\n\n\"Sao nao, muon giai quyet de hay kho day? Nghi ky di,\" $heOrShe noi voi ve nhan tu gia tao, \"Nhung lam on dung lau qua.\"\n\nDay ro rang la mot vu cuop giua ban ngay, va bat ky phe phai thuong ton phap luat nao cung se thay xau ho neu dam len an ban vi tu ve.",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Hand over $entity.fwt_theThing"
+      ],
+      "opts_vi_old": [
+        "Tu choi, ngat kenh va bat vu khi",
+        "Giao nop $entity.fwt_theThing"
+      ]
+    }
+  }
+}

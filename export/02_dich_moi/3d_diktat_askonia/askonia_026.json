@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_026",
+    "count": 64
+  },
+  "items": {
+    "SD7SaskNomiosBarKnowCydMet2": {
+      "en": "\"Now, I know they do something akin of that here. Living longer, you know. Grow you a new body if your last one wore out, making it all work right and proper and better than before even.\"\n\nHe takes a long draught from his drink.\n\n\"But here it's clean work.\" A small belch interrupts. \"-And maybe it's not always what them Heggies might consider strictly lawful, but it's done proper and polite. High-class, top credits. I could see Cydonia wanting the respect of a place like this, but he'd never get it. He's a back-corridor cutter, even if he's the king of 'em.\""
+    },
+    "SD7SaskNomiosBarWrong": {
+      "en": "He raises his eyebrows.\n\n\"Careful with those words, $playerSirOrMadam. Mbaye-Gogol is ver' mindful of its reputation, you know. They want folks putting all their credits here, entrusting the cryosanctum with waking them up in a thousand cycles.\"\n\n\"And me? Speak not ill of the hand that pays, is what I say. Don't know nothing about anything going wrong, and ain't never happens so far as I know.\"\n\nHe eyes you. \"Not meaning any disrespect to yourself, mind.\""
+    },
+    "SD7SaskNomiosBarMeat": {
+      "en": "\"You know.\" He pats his chest. \"Them bits what goes in here. And, well, lots of other pieces too a spacer might lose. Just about anything squishy, really. And spacer or no, sooner or later there's always someone that's got some bit going bad that could use a better one, am I right?\"\n\n\"And here,\" he sweeps with his hand; Nomios. \"They've got the best supply in the Sector - on ice.\"\n\nHe looks at you, the idea suddenly dawning on him. \"That's not why you're here?\"",
+      "opts": [
+        "\"Not on this occasion, no.\"",
+        "\"No. I don't trade in... meat.\"",
+        "\"Oh, I am. I simply hadn't heard the term.\"",
+        "\"You're telling me they sell parts from the cryosleepers?\""
+      ]
+    },
+    "SD7SaskNomiosBarMeatA": {
+      "en": "He gives you a curious look, then shrugs."
+    },
+    "SD7SaskNomiosBarMeatB": {
+      "en": "He gives you a curious look for a moment, then shrugs."
+    },
+    "SD7SaskNomiosBarMeatC": {
+      "en": "He gives you a curious look for a moment, then shrugs."
+    },
+    "SD7SaskNomiosBarMeatD": {
+      "en": "He clears is throat, loudly, as if the noise might go back two seconds in time and cover up your words.\n\n\"I didn't tell nothing,\" he takes a careful sip of his drink, still looking around warily.\n\n\"Anyway, it's all legitimate and agreed-to. Not lots of folks have all the credits it'd take to get a good sleep-package, so... put some of your useful bits into the deal and knock the price down. Buy what's like 'em back, or good-enough augments, when you're awoke. Maybe on credit, maybe some investment works out in ten, a hundred cycles.\"\n\nHe pulls a crunchy snack out of a microgravity-safe container and pops it in his mouth.\n\n\"Just business.\""
+    },
+    "SD7ScydoniaGreetingFirst": {
+      "en": "After a short wait, the comms-link is approved. An image shudders into being.\n\nDoctor Cydonia looks at you, running his tongue over his lips. He wipes his hands with a cloth, which he tucks somewhere off the comms visual.\n\n\"What? Is this about my specimens?\" His voice is almost a hiss. \"I told you... you people never to speak to me directly.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScydoniaGreetingAgain": {
+      "en": "After a short wait, the comms-link is approved. An image shudders into being.\n\nDoctor Cydonia barely looks up. He's rummaging around in some tray, his hands are spattered with... something. It's hard to tell in the cold cast of light.\n\n\"Are you that delivery, my specimens? How many times have I t-told you to go directly to the portboss!\""
+    },
+    "SD7ScydoniaGreetingTriedAsk": {
+      "en": "After a short wait, the comms-link is approved. An image shudders into being.\n\nDoctor Cydonia barely looks up. He's rummaging around in some tray, his hands are spattered with... something. It's hard to tell in the cold cast of light.\n\n\"Are you that delivery, my specimens? How many times have I t-told you to go directly to the portboss!\""
+    },
+    "SD7ScydoniaGreetingRecognizeA": {
+      "en": "\"Well?\" His face droops into a frown. \"You're interrupting an important... experiment.\""
+    },
+    "SD7ScydoniaGreetingRecognizeB": {
+      "en": "\"Wait- that cranial anatomy... yes, I remember you.\"\n\nThere's a bit of spittle hanging off the side of his mouth. You can't stop watching it."
+    },
+    "SD7ScydoniaOptConfrontTry": {
+      "opts": [
+        "\"I know about Perseus Saturnian.\""
+      ]
+    },
+    "SD7ScydoniaOptConfrontTryAgain": {
+      "opts": [
+        "\"I'm not leaving until you tell what happened to Perseus.\""
+      ]
+    },
+    "SD7ScydoniaOptRealConfrontFirst": {
+      "opts": [
+        "\"I learned about Perseus Saturnian on Nomios. They all said it was your fault.\""
+      ]
+    },
+    "SD7ScydoniaOptRealConfrontAgain": {
+      "opts": [
+        "\"I asked about Perseus on Nomios. They all said it was your fault.\""
+      ]
+    },
+    "SD7ScydoniaRecognizeLoke": {
+      "en": "\"You killed my Loke, my beautiful clone; my first viable creation,\" he whines.\n\n\"Why did you take it from me, the first that lived? Why, why.\" His eyes are large, and wet.\n\nAre those tears?",
+      "opts": [
+        "\"It was my life or... his. Kanta activated her minefield.\"",
+        "\"That Loke-thing was an abomination.\"",
+        "\"I'm sorry about Loke. He was innocent.\"",
+        "\"I'm sorry about Loke.\" (lie)"
+      ]
+    },
+    "SD7ScydoniaRecognizeGAATG": {
+      "en": "\"You threw my Loke out an airlock! My beautiful creation, the first...\" He pauses, then speaks. \"The first that lived.\"\n\n\"It was so scared after. I had to d- to sedate it. My poor flower.\" His eyes are large, and wet. \"It could have died,\" he says, holding back tears.",
+      "opts": [
+        "\"It was my life or... his. Kanta activated her minefield.\"",
+        "\"The Loke-thing is an abomination.\"",
+        "\"I'm sorry about Loke. He was innocent.\"",
+        "\"I'm sorry about Loke.\" (lie)"
+      ]
+    },
+    "SD7ScydoniaRecognizeDefault": {
+      "en": "\"You're that upstart mercenary captain,\" his lip curls with disgust.\n\n\"I don't like what you bring out in Jorien. You make her difficult. She's in careful balance, very careful.\"",
+      "opts": [
+        "\"Let's agree to disagree. I'm here to ask you about something else...\"",
+        "\"Kanta? Balanced? She's an insane murderous cyborg!\"",
+        "\"Er... yes. Exquisite work. Masterful, even.\" (lie)",
+        "\"Yes. Exquisite work. Masterful, even.\""
+      ]
+    },
+    "SD7ScydoniaReKantaA": {
+      "en": "Cydonia frowns, and makes a distracted muttering sound. Perhaps something about 'specimens'."
+    },
+    "SD7ScydoniaReKantaB": {
+      "en": "\"Insane?\" Cydonia perks up, combative. \"Hardly, hardly at all.\"\n\n\"What you cannot admit is that she is more sane than you - or even I. Her mind has had centuries to develop a, a transcendent wisdom. Beyond good and evil... I tend her, like a garden of such complexity you cannot begin to comprehend. Such beautiful fruit it will bear...\"",
+      "opts": [
+        "\"But it didn't work out so well with Perseus, did it.\""
+      ]
+    },
+    "SD7ScydoniaReKantaGlaze": {
+      "en": "\"Is it not?\" Cydonia perks up, attentive to praise.\n\n\"Her body is one thing; meat and mechanics. The concerns of a dilletante,\" he makes a dismissive wave.\n\n\"It is her mind that fascinates me most... it is more sophisticated than you can imagine. Beyond good and evil. With centuries to develop, and the correct... supplements... I tend her like a garden of such complexity you cannot begin to comprehend. Such beautiful fruit is growing...\"",
+      "opts": [
+        "\"But why didn't it work on Perseus Saturnian?\""
+      ]
+    },
+    "SD7ScydoniaLokeC": {
+      "en": "\"You lie.\""
+    },
+    "SD7ScydoniaLokeD": {
+      "en": "\"You lie.\""
+    },
+    "SD7ScydoniaLoke2": {
+      "en": "He glares at you, eyes red. Lip trembling.\n\n\"Philistine, luddite, heretic. You hate genius,\" he's looking at you, very closely. \"It's your jealousy- I see it in your brow. You can't help yourself, your urges compel you to destroy beauty.\"",
+      "opts": [
+        "\"I'm not here about any of that. I'm here about Perseus Saturnian.\"",
+        "\"Sure thing, doc. But I'm here about your failure called 'Perseus Saturnian'.\""
+      ]
+    },
+    "SD7ScydoniaPerseusAgain": {
+      "en": "\"This ag-\" \n\nHe is interrupted by a fit of coughing. It looks painful and his voice is hoarse when he next speaks.\n\n\"No time... for this.\"\n\nHis hand, claw-like, hits the comms shut-off faster than you'd think was possible. The link goes blank.\nOR\n\"Y-you with this again.\" He waves feebly at your image, as if you were a piece of zero-g litter.\n\n\"Go away!\"\n\nFinally he manages to swat the comms shut-off, and the link goes black.\nOR\n\"What- what bothersome insect are you?\" He coughs wetly. \"I'm extremely busy with... things you cannot understand.\"\n\nHe smacks the comms shut-off and the link goes black.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7ScydoniaAskPerseus": {
+      "en": "Cydonia makes a strange expression, then turns away to cough wetly before looking back at you."
+    },
+    "SD7ScydoniaAskPerseusB": {
+      "en": "\"I- I wouldn't know anything about that... captain, is it?\""
+    },
+    "SD7ScydoniaAskPerseusBrec": {
+      "en": "\"I- I wouldn't know anything about that, captain.\""
+    },
+    "SD7ScydoniaAskPerseusC": {
+      "en": "His wan smile reveals very small, evenly-spaced teeth. Possibly meant to be disarming, it yields a distinct lack of warmth.",
+      "opts": [
+        "\"Dispense with the denial, 'doctor'. I have Macario's files on Perseus.\"",
+        "\"I know what Macario knows, doctor. I'm trying to help you.\""
+      ]
+    },
+    "SD7ScydoniaAskPerseusDenyA": {
+      "en": "Mercifully, the smile disappears.\n\n\"Lies,\" he hisses. \"Manufactured by small men who covet my genius.\""
+    },
+    "SD7ScydoniaAskPerseusDenyB": {
+      "en": "Mercifully, the smile disappears.\n\n\"Help me,\" he hisses. \"Why would I need help from vermin?\""
+    },
+    "SD7ScydoniaAskPerseusDeny2": {
+      "en": "He waves you away. \"I must return to my, my work...\"\n\nThe comms cut, leaving you with a blank link.\n\nPerhaps you need something more to get Cydonia's attention.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7ScydoniaAskPerseusDeny2B": {
+      "en": "\"I must return to my, my work...\"\n\nHe waves you away, then reaches for the comms cut-off.",
+      "opts": [
+        "\"I learned about Perseus Saturnian on Nomios. They all said it was your fault.\""
+      ]
+    },
+    "SD7ScydoniaAskPerseus2": {
+      "en": "His eyes shift around like restless vermin. \"I am fully... under Jorien Kanta's protection. It would not be easy to mur- to kill me.\"\n\nSomething starts beeping near him, and a skinny arm swats at a control interface, silencing the interruption.\n\n\"Is that why you're here?\"",
+      "opts": [
+        "\"I'm here to find out what you did to Perseus.\"",
+        "\"You deserve death, but I'm not here for that. Not yet.\"",
+        "\"Macario sent me to kill you. I'm still making up my mind.\" (lie)"
+      ]
+    },
+    "SD7ScydoniaWhatYouDidFault": {
+      "en": "\"My fault? MY fault?\" His voice rises.\n\n\"What I did would have been the preface to a miraculous breakthrough! Which they ALL conspired to sabotage, the small-minded fools. Whoever sent you - was it Gallu Blanc and that conclave of half-frozen brains at the Cryosanctum? Perhaps Macario and Caden, the self-satisfied fool and his fat puppet?\" \n\nCydonia almost throbs, his hands clenched tightly.\n\n\"They cannot... be- conceive of the golden age my great work will bring.\""
+    },
+    "SD7ScydoniaWhatYouDid": {
+      "en": "\"What I did?\" His voice rises.\n\n\"What I did would have been the preface to a miraculous breakthrough! Which they ALL conspired to sabotage, the small-minded fools. Whoever sent you - was it Gallu Blanc and that conclave of half-frozen brains at the Cryosanctum? Perhaps Macario and Caden, the self-satisfied fool and his fat puppet?\" \n\nCydonia shudders, face twisted with anger.\n\n\"They cannot... be- conceive of the golden age my great work will bring.\""
+    },
+    "SD7ScydoniaDeserveDeath": {
+      "en": "\"'Not yet',\" he mocks your words in a thin whine.\n\n\"I managed to relieve myself of any concern for the so-called 'judgment' of lesser minds for more cycles than you've lived. I have no fear of your threats.\"\n\n\"Your masters - whoever sent you - was it Gallu Blanc and those pickled brains at the Cryosanctum? Perhaps Macario and Caden, the clever fool and his fat puppet? What a pair.\""
+    },
+    "SD7ScydoniaMacarioSent": {
+      "en": "\"Hah!\" A thick blob of spittle shoots from Cydonia's mouth.\n\n\"It wasn't enough to kill my great project? To sabotage a work that would bring human civilization into a new golden age?\"\n\nHis wet eyes scan you. \"Not that you can even be- conceive of such things.\""
+    },
+    "SD7ScydoniaHubOptKanta": {
+      "opts": [
+        "\"If your... great work is eternal life, why are you hiding here with Kanta?\""
+      ]
+    },
+    "SD7ScydoniaHubOptBlanc": {
+      "opts": [
+        "\"Gallu Blanc said you tried to transfer the consciousness of Philip Andrada into Perseus.\""
+      ]
+    },
+    "SD7ScydoniaHubOptNPM": {
+      "opts": [
+        "\"I heard Mbaye-Gogol blames you for... the incident. They set you up?\""
+      ]
+    },
+    "SD7ScydoniaHubOptGoal": {
+      "opts": [
+        "\"What was your goal with Perseus? Some form of immortality?\""
+      ]
+    },
+    "SD7ScydoniaHubOptMacario": {
+      "opts": [
+        "\"Why would Macario want to sabotage your work?\""
+      ]
+    },
+    "SD7ScydoniaHubOptInsane": {
+      "opts": [
+        "\"You're insane. You know that, right?\""
+      ]
+    },
+    "SD7ScydoniaHubOptGenius": {
+      "opts": [
+        "\"Yours is truly a great work. Can I help in any way?\""
+      ]
+    },
+    "SD7ScydoniaHubOptPatienceA": {
+      "en": "\"You try my patience,\" he says with a sigh. \"It is futile indulgence to gift wisdom to a beast like you.\""
+    },
+    "SD7ScydoniaHubOptPatienceB": {
+      "en": "\"You try my patience,\" he says with a sigh. \"It is futile indulgence to gift wisdom to a beast like you.\""
+    },
+    "SD7ScydoniaHubOptOutC": {
+      "en": "\"I tire of this,\" he says, looking away.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScydoniaHubOptOutC2": {
+      "en": "He wipes his hands with the cloth he tucked away at the beginning of your conversation. Attention drifting.\n\n\"I must return to my... experiment.\""
+    },
+    "SD7ScydoniaHubOptSelA": {
+      "en": "\"Yes!\" Then he says more softly, \"And no.\"\n\n\"The transfer of consciousness to a cloned body... it would be akin to immortality, wouldn't it? Though I knew it wouldn't work. On Nomios. Back in the Cryosantum.\""
+    },
+    "SD7ScydoniaHubMBsetUp": {
+      "en": "Cydonia almost throbs, his hands clenched tightly.\n\n\"I gave so much. To Mbaye-Gogol, to that cabal of half-frozen brains that gives Gallu Blanc his orders. The cryosanctum. Pah! With their stifling 'procedures' and endless 'checklists' and that farce of an 'ethics board',\" his voice is a mocking whine.\n\n\"They ensured my failure. Their aim from the start was to ruin my reputation amongst the so-called 'official' cybernetics research community. They saw what I was about to achieve - and they wanted to destroy it. They never had the clarity of vision to reproduce my methods.\"\n\nHe takes a moment, wheezing, to catch his breath.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScydoniaHubGalluBlanc": {
+      "en": "Cydonia almost throbs, his hands clenched tightly.\n\n\"I gave so much, so much to Blanc and the half-frozen brains who give him his orders. Never should have trusted them - between those stifling 'procedures', endless 'checklists', and that farce of an 'ethics board',\" his voice is a mocking whine.\n\n\"He ensured my failure! They saw what I was about to achieve - a breakthrough which would make their primitive icebox, their precious cryosanctum, obsolete. They never had the clarity of vision to reproduce my, my methods.\"\n\nHe takes a moment, wheezing, to catch his breath.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScydoniaHubGalluBlanc2": {
+      "en": "His voice creaks out, more quietly than before. \n\n\"The transfer of consciousness to a cloned body... it would be akin to immortality, would it not? Though I knew it wouldn't work on Nomios. With Perseus.\"\n\n\"That doesn't mean the experiment was a waste,\" he says, defensive. \"I played along. It was a ruse, in part. Ha! There was... data to collect. Elements of the procedure to refine. All part of the great work. Much delayed, yes, but it proceeds...\"\n\nHis hands wander around his console until one finds a datapad, which he strokes softly."
+    },
+    "SD7ScydoniaHubMacarioWhy": {
+      "en": "\"Macario,\" Cydonia's eyes narrow. \"Paranoid, back-stabbing Sindrians... blaming, scheming, accusing. Delay after delay!\"\n\n\"He's a small mind. Clever, in a way, but small. Philip Andrada was always the greater man; he had a vision, a vision to transform mankind! I can't speak for his methods, but it was a vision nonetheless. Macario hated that. He hated it because he couldn't understand, you see? His mind could not perceive the essence of divinity which is just... within reach.\"\n\nCydonia's hand raises, not quite reaching. He doesn't seem conscious of its movement.",
+      "opts": [
+        "Watch what his hand does"
+      ]
+    },
+    "SD7ScydoniaHubMacarioWhy1": {
+      "en": "\"Macario can only imagine terrorizing his tiny fiefdom, his squalid little star system. That's why he poisoned the Perseus operation.\"\n\nHis hand seems to mimic manipulating a small object. A motion like pinching, and a twist.\n\nCydonia looks away with a contemplative sneer.\n\n\"...Philip, too, I expect,\" he mutters.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScydoniaHubMacarioWhy2": {
+      "en": "His watery eyes snap back to you.\n\n\"You see... no, of course you don't. You're a gun-holder, a planet-razer. Another tedious gangster. I'm surrounded by your breed.\"\n\nHe examines you, intrusive somehow despite the comms.\n\n\"I can tell from your cranial aspect. You're a clever beast, much akin to Macario. I see it, now. Maybe not even that. Perhaps you're Caden? A chained hound.\""
+    },
+    "SD7ScydoniaAskPerseus3b": {
+      "en": "\"I don't plan to die, captain,\" Cydonia says, quite confident. \"You may discard with that notion and attempt to apply your mind to higher purposes.\"\n\nHe contemplates this for a moment, then turns a waxen face toward you, unable to restrain himself.\n\n\"It'd have worked,\" he says softly. \"Perseus. The project. Everything. And it will. I shall father a new age of life eternal; the flesh of the mind forever renewed!\""
+    },
+    "SD7scydoniaHubInsane": {
+      "en": "He cackles wetly, shooting spittle, doing nothing to repudiate your statement.\n\n\"Yesss, my genius is as madness to a lesser being. Witnessing your pathetic intellect attempt to understand is amusing... but. But not for so long.\" His face droops.\n\n\"It is lonely to possess a mind at this lofty apex... \""
+    },
+    "SD7ScydoniaHubKanta": {
+      "en": "\"I don't owe you an explanation, worm,\" he says with a sneer. \"But I'm cursed with a... generosity... a need to seed wisdom even upon barren ground.\"\n\nHe waves weakly, dismissing his own quibbling. \n\n\"Kanta,\" he almost whispers, \"Is a glorious mind. She possesses a, a, a foreshadowing of the clarity of the new race - the Human Eternal. She is the spark that shall portend the flame, the fire; no, the nova!\"\n\nCydonia nearly screeches this last word.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ScydoniaHubKanta2": {
+      "en": "It takes him a moment to recover, head hanging, breathing."
+    },
+    "Sd7scydoniaHubGenius": {
+      "en": "\"You?\" He snorts. \"I think not.\""
+    },
+    "SD7ScydoniaEnd": {
+      "en": "The comms snap off quite abruptly.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7ScydoniaEnd2": {
+      "en": "You got Cydonia's side of the story. He is not, perhaps, entirely trustworthy. But his self-serving grievances may contain a shadow of truth."
+    }
+  }
+}

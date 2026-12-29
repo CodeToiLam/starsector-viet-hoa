@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_024",
+    "count": 74
+  },
+  "items": {
+    "SD7SblancPMnarc2": {
+      "en": "\"Oh?\" His voice is calm.\n\n\"We employ many contractors, captain, and their work is - as you surely know - a private matter between Mbaye-Gogol and our guests.\"",
+      "opts": [
+        "\"It corroborates a disturbing report in my possession concerning Perseus Saturnian.\""
+      ]
+    },
+    "SD7SblancNarcSO": {
+      "en": "\"Oh?\" He barely raises an eyebrow.",
+      "opts": [
+        "\"I've confirmed that Doctor Cydonia attempted an operation on Perseus Saturnian.\""
+      ]
+    },
+    "SD7SblancNarcSO2": {
+      "en": "He blinks, once.",
+      "opts": [
+        "\"And it failed. Perseus was sent to 'bioprocessing'. His parts were sold off.\""
+      ]
+    },
+    "SD7SblancNarcCheckB": {
+      "en": "Blanc sighs a long, drawn out sigh."
+    },
+    "SD7SblancNarcCheckC": {
+      "en": "Blanc sighs a long, drawn out sigh. Centers himself, his face settling into a shape of deep disapproval, and draws a breath-",
+      "opts": [
+        "\"I've also had an interesting conversation with your portmaster...\""
+      ]
+    },
+    "SD7SblancNarcCheckD": {
+      "en": "Blanc sighs a long, drawn out sigh. Centers himself, his face settling into a shape of deep disapproval, and draws a breath-",
+      "opts": [
+        "\"I've also had an interesting conversation with your quartermaster...\""
+      ]
+    },
+    "SD7SblancNarcFirstOut1": {
+      "en": "\"What a grotesque imagination you have,\" he says blandly.\n\n\"As executive representative of the Mbaye-Gogol corporation, I cannot comment on our relationship with a particular client, real or hypothetical. However,\" his voice grows deeper. \"We hold client corpus integrity among our core values. Mbaye-Gogol takes defamation very, very seriously due to the sacred relationship we hold with all of our clients.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SblancNarcFirstOut1b": {
+      "en": "\"I expect that with your not insubstantial assets exposed to legal action, you will avoid repeating this... speculation.\"\n\nHis face twitches itself into an automatic customer-facing approximation of a smile.\n\n\"That will be all for today, I think, Captain $PlayerName,\" he says, then cuts the link with a block-and-terminate command.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SD7SblancNarcFirstOut2": {
+      "en": "You watch the ghostly afterimagine of Gallu Blanc fade into blackness.\n\nIf the man has nerves, you may have just struck one. He's scared, but not scared enough to crack.\n\nPerhaps he'll speak with you again in a day or so. After he's cooled off."
+    },
+    "SD7SblancNarcSuccess": {
+      "en": "\"Enough!\"\n\nIt's not quite a shout, but Blanc's anger has almost drawn color to his cheeks. Almost.\n\nYou've crossed a threshold.\n\n\"I see, captain, that your persistence is not easily diverted. So let us 'clear the air', as they say, and lay rest to your alleged concerns.\" \n\nThere is threat in his voice; cool, slow, and patient.",
+      "opts": [
+        "\"I'd like nothing more.\""
+      ]
+    },
+    "SD7SblancNarcSuccess1": {
+      "en": "Blanc holds his gaze on you, then exhales; an uncomfortable whistling sound.\n\n\"The involvement of 'Doctor' Wyatt Cydonia was a stipulation on behalf of... a particular client. They insisted that he perform the procedure. And tripled the usual fee. I must admit that accepting these terms was a rare lapse in judgement within Mbaye-Gogol.\"\n\nHe looks off and away. \"More than credits, there were... political considerations.\"",
+      "opts": [
+        "\"So the 'accident' was due to Cydonia alone, not Mbaye-Gogol policy?\""
+      ]
+    },
+    "SD7SblancNarcSuccess2": {
+      "en": "\"Precisely,\" he says. \"I am relieved by your understanding of the situation.\"\n\n\"Our only error was allowing him to operate in our facilities, using our equipment and support team. ...The subject-pair was not viable, the procedure was doomed from the outset.\"\n\n\"Cydonia.\" He speaks as if the name pains him, contorting his ghoulish visage.",
+      "opts": [
+        "Let him speak"
+      ]
+    },
+    "SD7SblancAskPerseus1": {
+      "en": "\"Of course,\" he says blandly.\n\n\"We have many guests here, and the directors of Mbaye-Gogol consider their privacy a core principle of the Cryosanctum. It is perhaps our utmost principle; a pillar of the corporation. We have a reputation spanning... generations.\"\n\nBlanc's face is barely animate. When his lips move, it is as if a corpse has been compelled to twitch by embedded electrodes.\n\n\"So I am sure you understand why I cannot confirm or deny the presence of any individual.\"\n"
+    },
+    "SD7SblancAskCydonia1": {
+      "en": "\"It would be inappropriate to speculate on the alleged activities of hypothetical guests or employees, whether on-contract or... permanent staff.\"\n\nBlanc speaks soothingly, like quiet death.\n\n\"Please accept my apologies, captain.\""
+    },
+    "SD7SblancAskCydonia1b": {
+      "en": "\"It is as I explained,\" Blanc says, his voice suffocatingly soothing.\n\n\"It would be inappropriate to discuss the hypothetical activities of guests or employees, whether permanent staff or... contracted.\"\n\nHis attempt at a sad, apologetic smile mostly fails."
+    },
+    "SD7SnomiosBlancJaccuseSel": {
+      "en": "\"It is a provocative scenario you propose,\" he says, blinking slowly. \"We do our utmost to avoid any such excitement.\" \n\n\"Now,\" he looks aside, \"I'm afraid I have a most pressing engagement which cannot be delayed. Until another time, captain?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosBlancJaccuseSel2": {
+      "en": "He doesn't wait for your response before tapping a comms block and cut-off command. \n\nPerhaps he'll speak with you again in a day or so, after he's cooled off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SblancCryo2": {
+      "opts": [
+        "\"I have a particular interest in the unique services offered by Doctor Cydonia.\""
+      ]
+    },
+    "SD7SblancCryo2askedAlready": {
+      "opts": [
+        "\"We spoke of Doctor Cydonia. I want what he provides.\""
+      ]
+    },
+    "SD7SblancCryo3b": {
+      "en": "\"Ah.\" His face tightens perceptibly. \"I see. You should have said so directly. 'Doctor' Cydonia is no longer a partner of the Mbaye-Gogol Cryosanctum, of course.\"\n\nHis tone warms slightly above the cosmic background medium as he continues.\n\n\"I would, however, be more than pleased to introduce you to our current team handling such matters, which includes highly vetted cyberneticists.\"\n\nHe emphasizes the words 'highly vetted'.\n\n\"Among them are the very best applied cognitive restoration experts in the Persean Sector. They are all highly decorated alumni of the Galatia Academy, many of whom left tenured positions to join us.\"",
+      "opts": [
+        "\"The best cognitive restoration experts, you say?\""
+      ]
+    },
+    "SD7SblancCryo3": {
+      "en": "\"Ah.\" His face tightens almost imperceptibly. \"I'm afraid that will be impossible. 'Doctor' Cydonia is no longer a partner of the Mbaye-Gogol Cryosanctum.\"\n\nHis tone warms slightly above the cosmic background medium as he continues.\n\n\"I would be more than pleased to introduce you to our current team handling such matters, which includes highly vetted cyberneticists.\"\n\nHe emphasizes the words 'highly vetted'.\n\n\"Among them are the very best applied cognitive restoration experts in the Persean Sector. They are all highly decorated alumni of the Galatia Academy, many of whom left tenured positions to join us.\"",
+      "opts": [
+        "\"The best cognitive restoration experts, you say?\""
+      ]
+    },
+    "SD7SblancCryo4": {
+      "en": "\"The mind is a precious thing, is it not?\"\n\nHis eyes are darkly glassy, like empty portals.\n\n\"The Directors of Mbaye-Gogol appreciate the desire of exceptional individuals to ensure the continuity of consciousness beyond one's own... time. And, for an appropriate price - an investment, I would call it - we are prepared to share the gifts of this unique suite of technologies.\"",
+      "opts": [
+        "\"Beyond one's time, yes. I have serious concerns, however.\""
+      ]
+    },
+    "SD7SblancCryo5": {
+      "en": "Blanc's face adjusts to an appropriately sympathetic expression.\n\n\"I fully respect your admission of concern. It is brave and sensible to express doubt in the face of such a magnificent promise.\"\n\nHe places his hands together. \"How may I reassure you?\"",
+      "opts": [
+        "\"I hear it can go wrong. The case of Perseus Saturnian, for instance.\""
+      ]
+    },
+    "SD7SblancCryo6a": {
+      "en": "His expression freezes. You've crossed a threshold.\n\n\"You broach an uncomfortable subject, captain.\"\n\n\"I suppose I should not feel altogether ambushed by an implied accusation. You are, after all, expressing a valid concern. And it is one based on a rumor not leaked by this institution; to that I attest with the most supreme confidence.\"\n\nThere is threat in his voice; cool, slow, and patient.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SblancCryo6b": {
+      "en": "Blanc sighs, releasing the tension with an uncomfortable whistling sound.\n\n\"The involvement of 'Doctor' Wyatt Cydonia was a stipulation on behalf of... a particular client. They insisted, you see, and tripled the usual fee. I must admit it was a rare lapse in judgement within Mbaye-Gogol.\"\n\nHe looks off and away. \"More than credits, there were... political considerations.\"\n\nHis head shakes sadly.",
+      "opts": [
+        "\"So the accident was Cydonia's fault, not Mbaye-Gogol?\""
+      ]
+    },
+    "SD7SblancCryo7": {
+      "en": "\"Precisely,\" he says. \"I am relieved by your perception of the situation.\"\n\n\"Our error was allowing him to operate in our facilities, using our equipment and support team. The subject-pair was not viable, the procedure was doomed from the outset.\"\n\n\"Cydonia.\" He speaks as if the name pains him. Finally some feeling from this ghoulish visage.",
+      "opts": [
+        "Let him speak"
+      ]
+    },
+    "SD7SblancCryo8": {
+      "en": "\"Cydonia promised the impossible.\" His eyes flit, scanning a tally of damages in what must pass for a rage. \"No one can bring back the dead!\" \n\n\"The transfer subject, effectively brain-dead... the chance of success was nil, however viable the target clone. Now this error, his egregious misrepresentation, reflects poorly upon the Cryosanctum. I hear he's fled to that barbarous hive of pirates called 'Kanta's Den'.\"\n\nHe shakes his head, stiffly.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SblancCryo8more": {
+      "en": "\"His touch is a stain on our reputation,\" he says. \"I fear it may take generations to erase. You... you must tell me how you found- tell me who is spreading this malicious rumor.\"\n\nHis eyes pin you, suddenly sharp."
+    },
+    "SD7SblancCryo8moreOpts": {
+      "opts": [
+        "\"I must keep my sources confidential. You of all people understand discretion.\"",
+        "\"Dolos Macario. His operation had sloppy infosec.\"",
+        "\"So. Cydonia failed to upload the brain-dead Philip Andrada into his own clone?\""
+      ]
+    },
+    "SD7SblancCryo8moreOptsSD": {
+      "opts": [
+        "\"I must keep my sources confidential. You of all people understand discretion.\"",
+        "\"Dolos Macario. His operation had sloppy infosec.\"",
+        "\"Dolos Macario. His actions betray the transcendent vision of Supreme Executor Philip Andrada.\"",
+        "\"So. Cydonia failed to upload the brain-dead Supreme Executor into a clone?\""
+      ]
+    },
+    "SD7SblancCryo8a": {
+      "en": "\"I understand perfectly,\" he says, with a clear undertone suggesting he does not, and that he's very annoyed at someone.\n\nPossibly you, among others."
+    },
+    "SD7SblancCryo8b": {
+      "en": "\"Macario.\" His look is distant. Light-years distant.\n\n\"I understand.\" His eyes return to you, some patient grievance kindling a distant glow."
+    },
+    "SD7SblancCryo8bSD": {
+      "en": "\"The transcendent... what?\" Blanc blinks, then re-focuses.\n\n\"Dolos Macario,\" he says firmly, after a moment. His look is distant. Light-years distant.\n\n\"I understand.\" His eyes return to you, some patient grievance kindling a distant glow."
+    },
+    "SD7SblancCryo9": {
+      "en": "Blanc's eyes focus on you. An understanding.\n\n\"No,\" he lies dutifully.\n\n\"That unfortunate tale is a grotesque imagination. As executive representative of the Mbaye-Gogol corporation, I reiterate that client corpus integrity is among our core values. And we take matters of defamation deadly seriously.\"\n\n\"I expect that with your not insubtantial assets exposed to legal action you will avoid repeating... damaging speculation.\"\n\nHis face twitches itself into an automatic customer-facing approximation of a smile.",
+      "opts": [
+        "\"I think we understand one another.\"",
+        "\"Thanks, I got what I needed.\"",
+        "\"Maybe an 'investment' into securing your reputation is in order...\""
+      ]
+    },
+    "SD7SblancCryo10a": {
+      "en": "Blanc says nothing as he hits the comms cut-off."
+    },
+    "SD7SblancCryo10b": {
+      "en": "Blanc says nothing as he hits the comms cut-off. He gives you a distinctly unfriendly look."
+    },
+    "SD7SblancCryo10c": {
+      "en": "Blanc says nothing as he hits the comms cut-off. The looks he gives you says quite enough."
+    },
+    "NomiosPMgreetingAnnoyed": {
+      "en": "The comms resolve to $Post $PersonLastName.\n\n\"Welcome... to Nomios,\" $heOrShe says stiffly. \"On behalf of the Mbaye-Gogol corporation.\" \n\n\"I don't think we have anything else to discuss.\""
+    },
+    "NomiosPMgreeting": {
+      "en": "The comms resolve to $post $PersonLastName sitting stiffly.\n\n\"Welcome to Nomios. On behalf of the Mbaye-Gogol corporation,\" $heOrShe says, \"I would like to welcome you to the 'Sanctuary of the Persean Sector'.\""
+    },
+    "NomiosPMgreetingAgain": {
+      "en": "\"Welcome... again, captain. On behalf of the Mbaye-Gogol corporation, is there anything else you needed?\""
+    },
+    "NomiosPMgreetingBM": {
+      "en": "The comms resolve to $post $PersonLastName sitting stiffly.\n\n\"Welcome to-\"\n\n$HisOrHer eyes narrow. \"You. What could you possibly want?\""
+    },
+    "SD7SnomiosPMaskPerseus": {
+      "opts": [
+        "\"I'm trying to find out what happened to a man named Perseus Saturnian.\""
+      ]
+    },
+    "SD7SnomiosPMaskCydonia": {
+      "opts": [
+        "\"Do you happen to know of a Doctor Cydonia? He performed... work here.\""
+      ]
+    },
+    "SD7SnomiosPMaskCydoniaAgain": {
+      "opts": [
+        "\"I need to find out about Doctor Cydonia. I think you know him.\""
+      ]
+    },
+    "SD7SnomiosPMaskPerseusSel": {
+      "en": "\"Haven't heard the name, captain. And I wouldn't know what you mean by 'happened'.\"\n\nThe $post shrugs. \"I handle port operations, and I run a tight operation. Safety first.\"\n\n\"You'll want to talk to Mister Blanc if you have business with the Cryosanctum, but I'll tell you now that Mbaye-Gogol company policy is very strict about client privacy.\""
+    },
+    "SD7SnomiosPMaskPerseusSelB": {
+      "en": "\"I think you've asked quite enough about things outside the scope of matters strictly related to my concern, which is with port operations.\" $HeOrShe crosses $hisOrHer arms.\n\n\"Is that all, then?\""
+    },
+    "SD7SnomiosPMaskCydoniaAgainSel": {
+      "en": "That look of disgust appears again, but better disguised.\n\n\"I already told you, $playerSirOrMadam. I don't know him.\"",
+      "opts": [
+        "\"You should see the look on your face every time I say 'Cydonia'.\"",
+        "\"I have a report placing him on Nomios on... $sd7s_cydoniaDate2.\""
+      ]
+    },
+    "SD7SnomiosPMaskCydoniaSel": {
+      "en": "A look of disgust flashes on the $post's face before $heOrShe can hide it.\n\n\"No... I don't know anyone by that name. $PlayerSirOrMadam.\""
+    },
+    "SD7SnomiosPMaskCyd1a": {
+      "opts": [
+        "\"By the face you just made, I'd say you've met him.\"",
+        "\"I don't either. I just heard... a rumor.\" (lie)",
+        "\"I have a report placing him on Nomios on... $sd7s_cydoniaDate2.\"",
+        "\"Of course not. Sorry to have bothered you.\""
+      ]
+    },
+    "SD7SnomiosPMaskCyd1b": {
+      "opts": [
+        "\"You appear to have a strong negative reaction to the name 'Cydonia'.\"",
+        "\"I don't either. I just heard... a rumor.\" (lie)",
+        "\"I have a report placing him on Nomios on... $sd7s_cydoniaDate2.\"",
+        "\"Of course not. Sorry to have bothered you.\""
+      ]
+    },
+    "SD7SnomiosPMaskCydBack": {
+      "en": "\"No need to apologize.\" The $post makes an uneasy smile. \"I'm not bothered at all.\""
+    },
+    "SD7SnomiosPMaskCyd2face": {
+      "en": "\"No, I-\" $HeOrShe pauses, then glares at you.\n\n\"Spacer rumors. Not sure they're about the same, uh, person you're asking about. I don't hold with rumors, you see.\"",
+      "opts": [
+        "\"I heard he performs operations of some kind. Heard of that?\""
+      ]
+    },
+    "SD7SnomiosPMaskCyd2confront": {
+      "en": "$HeOrShe winces as you say the name again."
+    },
+    "SD7SnomiosPMaskCyd2rumor": {
+      "en": "\"Good,\" $heOrShe says with relief, then corrects $hisOrHer tone toward neutrality. \"That's good. I mean, not... there are all sorts out there. All sorts, aren't there.\"",
+      "opts": [
+        "\"Rumors has it he performs operations of some kind. You heard of that?\""
+      ]
+    },
+    "SD7SnomiosPMaskCyd3": {
+      "en": "The $post looks a bit pale.\n\n\"Haven't heard about that. Wouldn't be interested, anyway.\"",
+      "opts": [
+        "\"So why do you think he was on Nomios on $sd7s_cydoniaDate2?\""
+      ]
+    },
+    "SD7SnomiosPMaskCyd2intel": {
+      "en": "$HisOrHer eyes flash with alarm for just a moment.\n\n\"Look,\" $heOrShe says, taking a deep breath.\n\n\"I don't know who you are or who you're working for, but Cydonia's contract was terminated. He was only ever that: a contractor. Hired at the insistence of some big client. He did bad work and no one liked him. Not my business. End of story.\"",
+      "opts": [
+        "\"What was he hired to do to Perseus Saturnian?\""
+      ]
+    },
+    "SD7SnomiosPMaskCyd2intel2": {
+      "en": "\"I don't know who that is or what Cydonia did. I oversee port operations, not Sanctuary client procedures.\"\n\nThe $post mouths a curse.\n\n\"You can't tell anyone I said anything. And I didn't. It's all rumors and hearsay. I don't have access to Cryosanctum records. No one can prove anything.\""
+    },
+    "SD7SnomiosPMaskCyd2intel3a": {
+      "opts": [
+        "\"Someone can... but you'll be fine. Thanks for the help.\"",
+        "\"So I shouldn't tell Gallu Blanc how you feel about Cydonia?\""
+      ]
+    },
+    "SD7SnomiosPMaskCyd2intel3b": {
+      "opts": [
+        "\"We'll see. Thanks for the help.\""
+      ]
+    },
+    "SD7SnomiosPMtellBlanc": {
+      "en": "\"Captain. I've told you... too much. Isn't that what you wanted?\"",
+      "opts": [
+        "\"Just checking. Thanks for the help.\"",
+        "\"10,000 credits.\""
+      ]
+    },
+    "SD7SnomiosPMintel10k": {
+      "en": "The $post transfers the credits then mumbles something darkly as $heOrShe hits the comms shut-off."
+    },
+    "SD7SnomiosPMintel3thanks": {
+      "en": "The $post mumbles something and hits the comms shut-off."
+    },
+    "SD7SnomiosSOapologize": {
+      "opts": [
+        "\"$PersonName. I believe I owe you an apology.\""
+      ]
+    },
+    "SD7SnomiosSOaskPerseus": {
+      "opts": [
+        "\"I'm trying to find out what happened here to a man named Perseus Saturnian.\""
+      ]
+    },
+    "SD7SnomiosSOaskCydonia": {
+      "opts": [
+        "\"Do you know of a Doctor Cydonia? He performed... work here.\""
+      ]
+    },
+    "SD7SnomiosSOaskBribePre": {
+      "opts": [
+        "\"You mentioned a... bribe.\""
+      ]
+    },
+    "SD7SnomiosSOaskBribe": {
+      "opts": [
+        "\"You mentioned a... personal contribution.\""
+      ]
+    },
+    "SD7SnomiosSOaskMeat": {
+      "opts": [
+        "\"You mentioned 'meat'. You sell organs?\""
+      ]
+    },
+    "SD7SnomiosSOaskIce": {
+      "opts": [
+        "\"You mentioned 'ice'. You have access to the cryosanctum?\""
+      ]
+    },
+    "SD7SnomiosSOaskMeat1": {
+      "en": "\"I make arrangements. Keep the goods flowing.\" \n\n$HeOrShe holds up $hisOrHer hands.\n\n\"Nice and clean, see?\""
+    },
+    "SD7SnomiosSOaskMeat1a": {
+      "opts": [
+        "\"You harvest organs from paying customers?\""
+      ]
+    },
+    "SD7SnomiosSOaskMeat1b": {
+      "opts": [
+        "\"Does your boss know about this?\""
+      ]
+    },
+    "SD7SnomiosSOaskMeat1c": {
+      "opts": [
+        "\"Why all the secrecy? Why the black market?\""
+      ]
+    },
+    "SD7SnomiosSOaskMeatBack": {
+      "opts": [
+        "\"Let's talk about something else.\""
+      ]
+    }
+  }
+}

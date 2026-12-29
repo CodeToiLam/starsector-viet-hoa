@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_005",
+    "count": 35
+  },
+  "items": {
+    "PathFleetWeirdModsAgain2": {
+      "en": "\"Before me I saw evil incarnate, and I stood strong...\" The Pather's words are for $hisOrHer crew, not you.\n\nThe link shudders into static, the last image is of hands clasped in a brief prayer.\nOR\n\"Before me I saw evil incarnate, and-\"\n\nThe Pather's words are lost in static as you hit the comms-cutoff.",
+      "vi_old": "\"Truoc mat ta la cai ac hien than, va ta da dung vung...\" Nhung loi cua ten Pather la noi voi thuy thu doan cua minh chu khong phai ban.\n\nKenh lien lac rung giat roi chim vao nhieu song, hinh anh cuoi cung la doi ban tay chap lai trong mot loi nguyen ngan.\nOR\n\"Truoc mat ta la cai ac hien than, va-\"\n\nLoi ten Pather chim nghim trong tieng re khi ban bam ngat kenh lien lac.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat kenh lien lac"
+      ]
+    },
+    "marketPostOpenFSEPlayerFast": {
+      "en": "Thanks to your efforts, the food shortage is now over before it had a chance to cause much chaos. $marketName's long-term stability is unaffected by the shortage.",
+      "vi_old": "Nho no luc cua ban, nan khan hiem luong thuc da cham dut truoc khi kip gay ra nhieu hon loan. Do on dinh dai han cua $marketName khong bi anh huong."
+    },
+    "marketPostOpenFSEPlayer": {
+      "en": "Thanks to your efforts, the food shortage is now over. Its impact on $marketName's stability is reduced.",
+      "vi_old": "Nho no luc cua ban, nan khan hiem luong thuc da cham dut. Tac dong xau len do on dinh cua $marketName da duoc giam bot."
+    },
+    "marketPostOpenFSEPlayerBlack": {
+      "en": "Thanks to your illicit efforts, the food shortage is now over. Since much of the food you've delivered went through channels of questionable legality, there's not much hope - or, indeed, desire - for official recognition.",
+      "vi_old": "Nho nhung chuyen hang ngam cua ban, nan khan hiem luong thuc da cham dut. Nhung vi phan lon luong thuc di qua nhung kenh khong may hop phap, chang co may hy vong - hay nhu cau - duoc vinh danh chinh thuc."
+    },
+    "marketPostOpenFSEMixedIndirect": {
+      "en": "Thanks in part to your efforts, the recent food shortage is over. Your standing with $theMarketFaction should improve slightly.",
+      "vi_old": "Nho mot phan cong suc cua ban, nan khan hiem luong thuc vua qua da ket thuc. Uy tin voi $theMarketFaction se tang len doi chut."
+    },
+    "marketPostOpenFSENonPlayer": {
+      "en": "Tapping into the comm network for local news, you learn that there was a recent food shortage. Though the shortage is now over, the local situation is still somewhat destabilized.",
+      "vi_old": "Bat song mang lien lac dia phuong, ban nghe tin noi day vua trai qua nan khan hiem luong thuc. Du da het, tinh hinh van con doi chut bat on."
+    },
+    "marketPostOpenFSEExpired": {
+      "en": "Tapping into the comm network for local news, you learn that there was a recent and protracted food shortage. Though the shortage is now over, the local situation is still highly destabilized.",
+      "vi_old": "Bat song mang lien lac dia phuong, ban nghe tin noi day vua trai qua nan khan hiem luong thuc keo dai. Du da qua, tinh hinh van con cuc ky bat on."
+    },
+    "marketPostOpenAddContinue": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "greetingNoComms": {
+      "en": "You try to establish a comm link, but get only static.",
+      "vi_old": "Ban co gang thiet lap lien lac nhung chi nhan duoc tieng nhieu song."
+    },
+    "greetingDefaultTOffNormal": {
+      "en": "$PersonRank $personName looks aggravated. \"If you want to talk, identify yourself first.\"",
+      "vi_old": "$PersonRank $personName trong co ve buc boi. \"Muon noi chuyen thi dinh danh truoc di.\"",
+      "opts_en": [
+        "Turn your transponder on",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Bat transponder",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDefaultTOffWeaker": {
+      "en": "$PersonRank $personName looks concerned. \"If you want to talk, identify yourself first.\"",
+      "vi_old": "$PersonRank $personName trong co ve lo lang. \"Muon noi chuyen thi dinh danh truoc di.\"",
+      "opts_en": [
+        "Turn your transponder on",
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Bat transponder",
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDefaultTurnOnT": {
+      "en": "You issue an order to activate the transponder and re-open the comm link.",
+      "vi_old": "Ban ra lenh bat transponder va mo lai kenh lien lac."
+    },
+    "greetingFallthrough": {
+      "en": "You try to establish a comm link, but get only static.",
+      "vi_old": "Ban co gang thiet lap lien lac nhung chi nhan duoc tieng nhieu song.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDefaultFriendly": {
+      "en": "\"Acknowledging receipt of AIS code. Good to see you, $playerName.\"",
+      "vi_old": "\"Da nhan ma AIS. Rat vui duoc gap lai, $playerName.\""
+    },
+    "greetingDefaultHostileWeaker": {
+      "en": "\"Hostile $shipOrFleet, be advised: we've already dispatched a distress call to a nearby patrol, and it should arrive shortly.\"",
+      "vi_old": "\"$shipOrFleet thu dich, nghe ro: chung toi da gui tin hieu cau cuu toi doi tuan tra gan nhat, ho se toi ngay thoi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDefaultHostileWeakerDefiant": {
+      "en": "The enemy $personRank looks grim but defiant. \"We will fight you to the last,\" $heOrShe says.\nOR\n\"Damn, we're in a tight spot.\" $PersonRank $personName suddenly notices the line is open and shuts it off.",
+      "vi_old": "$personRank dich trong nghiem nghi nhung kien quyet. \"Chung toi se chien dau den giot mau cuoi cung,\" $heOrShe noi.\nOR\n\"Chet tiet, ket cung roi.\" $PersonRank $personName chot nhan ra kenh van mo va lap tuc tat may.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingDefaultHostileStronger": {
+      "en": "It appears the enemy $personRank doesn't seem to feel the need to talk to you, as your comm requests go unanswered.",
+      "vi_old": "Co ve $personRank dich chang buon noi chuyen voi ban - moi yeu cau ket noi deu roi vao im lang."
+    },
+    "greetingDefaultNeutral": {
+      "en": "\"You have been scanned and identified. It's probably best for both our peace of mind if you keep your distance.\"",
+      "vi_old": "\"Da quet va nhan dien. Tot cho ca hai ben neu anh cu giu khoang cach.\""
+    },
+    "greetingDefaultInfamous": {
+      "en": "\"You have been scanned and,\" $heOrShe blinks at $hisOrHer screen, then says almost - but not quite - under $hisOrHer breath, \"$playerName. The butcher.\" \n\n$HeOrShe straightens $hisOrHer back, \"It'd be best if you kept your distance. We, we are armed.\"\nOR\nAs the comms resolve, $rank $personLastName looks at you with recognition and alarm.\n\n\"It's... you. The things you've done, I can't believe-\" $heOrShe clears $hisOrHer throat uncomfortably, \"What is it you want?\"",
+      "vi_old": "\"Da quet va...\" $heOrShe chop mat nhin man hinh, roi lam bam du lon de lot qua micro, \"$playerName. Ten do te.\"\n\n$HeOrShe uon thang lung. \"Tot nhat anh giu khoang cach. Chung toi... co vu trang day.\"\nOR\nKhi hinh anh ro dan, $rank $personLastName nhin ban voi anh mat nhan ra kem kinh hai.\n\n\"Chinh la... anh. Nhung chuyen anh lam, toi khong tin noi-\" $heOrShe e hang giong guong gao. \"Anh muon gi?\""
+    },
+    "greetingDefaultInfamousFriendly": {
+      "en": "\"Ah, Captain $playerName.\" $HeOrShe looks uncomfortable. \"Your reputation... precedes you. Let us conclude our business quickly then go our own ways.\"",
+      "vi_old": "\"A, Thuyen truong $playerName.\" $HeOrShe trong khong thoai mai lam. \"Tieng tam cua anh... di truoc ca tau anh day. Giai quyet nhanh viec roi duong ai nay di nhe.\""
+    },
+    "greetingHegemonyFriendly": {
+      "en": "\"Acknowledging receipt of your codes, moving to a secure channel.\" A flicker of a phoenix icon and static, then: \"Yes? All is well I trust? Glad to hear it, citizen. Over and out.\"\nOR\n\"Your $shipOrFleet has been scanned and identified, everything is in order. Burn bright, citizen.\"\nOR\n\"Scanned and identified. You're flying pretty, citizen. Clean jumps and high burn.\" $PersonRank $personName signs off with a flash of the gold phoenix.",
+      "vi_old": "\"Da nhan ma xac thuc, chuyen sang kenh bao mat.\" Bieu tuong phuong hoang loe len giua tieng re, roi: \"Vang? Moi chuyen van on chu? Tot lam, cong dan. Het.\"\nOR\n\"$shipOrFleet cua anh da duoc quet va xac nhan, moi thu hop le. Chuc thuan buom xuoi gio, cong dan.\"\nOR\n\"Da quet va nhan dien. Doi hinh dep lam, cong dan. Nhay em va bay nhanh nhe.\" $PersonRank $personName tat may kem dau hieu phuong hoang vang."
+    },
+    "greetingHegemonyHostileWeaker": {
+      "en": "\"Hostile vessel, be advised, linecast to system patrol craft has already been dispatched, reinforcements are en route. You are advised to power down weapon systems and disengage. Over.\"\nOR\n\"Belligerent contact! Be advised that firing upon a Hegemony vessel is considered an act of insurrection and you'll be hunted down!\" The Hegemony $personRank is sweating. \"When they're done with you, you'll be sold in black markets on worlds across the Sector, I swear it.\"\nOR\n\"We give our lives for the restoration of the Domain and all humanity.\" $HeOrShe pauses for a moment as if to say something more, then cuts the comm.",
+      "vi_old": "\"Tau thu dich chu y, tin hieu da truyen den doi tuan tra he sao, vien binh dang tren duong toi. Khuyen anh tat vu khi va rut lui. Het.\"\nOR\n\"Muc tieu thu dich! Ban vao tau Hegemony la hanh vi phan loan va anh se bi truy lung khap noi!\" $personRank Hegemony toat mo hoi hot. \"Xong viec ho se ban xac anh ngoai cho den khap Sector day, toi the!\"\nOR\n\"Chung toi hien dang mang song de khoi phuc Domain va nhan loai.\" $HeOrShe ngung lai nhu dinh noi them gi do, roi ngat ket noi.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingHegemonyHostileWeakerDefiant": {
+      "en": "The Hegemony $personRank looks grim but defiant. \"We will fight you to the last,\" $heOrShe says.\nOR\n\"We fight and we die for the Domain; for humanity.\" The comm-line cuts out.",
+      "vi_old": "$personRank Hegemony nghiem nghi nhung bat khuat. \"Chung toi se chien dau den cung,\" $heOrShe noi.\nOR\n\"Chung ta chien dau va hy sinh vi Domain, vi nhan loai.\" Kenh lien lac tat ngum.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingHegemonyHostileStronger": {
+      "en": "\"By authority of the High Hegemon Administrator, you are ordered to take hyperspace drives offline, disable weapons and surrender. Over.\"\nOR\n\"Resistance to Hegemony authority is an act of insurrection and shall be punished accordingly. Surrender now or be met with force.\"",
+      "vi_old": "\"Nhan danh High Hegemon Administrator, yeu cau anh ngat dong co sieu khong gian, vo hieu vu khi va dau hang. Het.\"\nOR\n\"Chong doi chinh quyen Hegemony la toi phan loan va se bi trung tri thich dang. Dau hang ngay hoac chiu trung phat bang hoa luc.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingHegemonyNeutral": {
+      "en": "\"You have been scanned and identified, citizen. If nothing is amiss, we shall be on our way.\"\nOR\nThe Hegemony $personRank looks impatient. \"Is there an emergency to report? No? Then carry on, citizen.\"",
+      "vi_old": "\"Da quet va xac nhan danh tinh, cong dan. Neu khong co gi bat thuong, chung toi di tiep day.\"\nOR\n$personRank Hegemony trong sot ruot. \"Co tinh huong khan cap nao can bao cao khong? Khong a? Vay thi di tiep di, cong dan.\""
+    },
+    "greetingTTFriendly": {
+      "en": "\"Identity confirmed. Please accept my greetings on behalf of the Company.\"\nOR\n\"Sorry friend, this Tri-Tachyon vessel is on a classified mission. Burn bright.\"\nOR\n\"Greetings on behalf of the Tri-Tachyon Corporation! Please state your business so that we may assist in meeting your needs -- for a reasonable fee, of course.\"\nOR\n\"Comm open. Oh, do you have the latest Tri-Tachyon catalogue of executive spaceflight accessories? I'll have a customer service representative upload a copy immediately.\"\n\nYour comms officer's console pings.\nOR\n\"Hi, I'd like to add you to my professional network on TriLink.\"",
+      "vi_old": "\"Da xac nhan danh tinh. Xin gui loi chao tu Tap doan.\"\nOR\n\"Xin loi ban, tau Tri-Tachyon nay dang lam nhiem vu mat. Chuc bay an toan.\"\nOR\n\"Chao mung den voi Tri-Tachyon Corporation! Xin cho biet nhu cau de chung toi phuc vu - tat nhien la voi muc phi hop ly.\"\nOR\n\"Kenh da mo. O, anh co cuon catalog phu kien vu tru danh cho giam doc moi nhat cua Tri-Tachyon chua? Toi se bao cham soc khach hang gui ngay mot ban.\"\n\nMan hinh si quan lien lac bao ting ting.\nOR\n\"Chao anh, toi muon ket noi mang luoi chuyen nghiep voi anh tren TriLink.\""
+    },
+    "greetingTTHostileWeaker": {
+      "en": "\"Attention. Your vessel has been scanned and identified as hostile to the Tri-Tachyon Corporation. Further attempts at aggression will be recorded.\"\nOR\n\"Any attempt to hinder or damage this Tri-Tachyon owned and operated vessel will result in legal consequences.\" The Tri-Tachyon $personRank looks nervous. \"Trust me, these people don't mess around, you really ought to leave me alone.\"",
+      "vi_old": "\"Chu y. Tau cua anh da bi danh dau la thu dich voi Tri-Tachyon Corporation. Moi hanh vi gay han tiep theo se duoc ghi hinh lai.\"\nOR\n\"Bat ky hanh dong can tro hay pha hoai tai san thuoc so huu Tri-Tachyon nao deu se chiu hau qua phap ly.\" $personRank Tri-Tachyon trong hoi run. \"Tin toi di, may nguoi do khong dua dau, anh nen de toi yen.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingTTHostileWeakerDefiant": {
+      "en": "The Tri-Tachyon $personRank looks grim but defiant. \"Corporate regulation 313.33, section A, states that combat-capable vessels must defend themselves in a vigorous manner at all times,\" $heOrShe says.",
+      "vi_old": "$personRank Tri-Tachyon cang thang nhung kien quyet. \"Quy dinh tap doan 313.33, muc A, neu ro tau du kha nang chien dau phai tu ve quyet liet moi luc,\" $heOrShe noi.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingTTHostileStronger": {
+      "en": "\"Attention. Your vessel has been scanned and identified as hostile to the Tri-Tachyon Corporation. Prepare for annihilation.\"\nOR\n\"On behalf of the Tri-Tachyon Corporation I would like to thank you for providing this opportunity to prove the superiority of our branded line of space defense products.\"\nOR\n\"On behalf of the Tri-Tachyon Corporation it is my duty to inform you that this engagement will be recorded. As a presumed belligerent engaged in destruction of wholly owned Company property, you automatically refuse all rights to distribution and profit-sharing.\" The Tri-Tachyon $personRank grins and cuts the comm-link.",
+      "vi_old": "\"Chu y. Tau cua anh da bi xac dinh la thu dich voi Tri-Tachyon Corporation. Chuan bi chiu tieu diet.\"\nOR\n\"Thay mat Tri-Tachyon Corporation, xin cam on anh da tao co hoi de chung minh su vuot troi cua dong san pham phong thu khong gian chinh hang.\"\nOR\n\"Thay mat Tri-Tachyon Corporation, toi co nghia vu thong bao tran dau nay se duoc ghi hinh. Voi tu cach ke thu dich pha hoai tai san Tap doan, anh tu dong tu bo moi quyen phan phoi va chia se loi nhuan.\" $personRank Tri-Tachyon cuoi nhech mep roi tat may.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi_old": [
+        "Ngat ket noi lien lac"
+      ]
+    },
+    "greetingTTNeutral": {
+      "en": "\"On behalf of the Tri-Tachyon corporation, it is my pleasure to inform you that your $shipOrFleet has been scanned and its tactical loadout evaluated.\"\n\nThe $post drones in a pleasant corporate monotone. \"Have you considered purchasing a Tri-Tachyon upgrade package? Visit the nearest Tri-Tachyon shipyard to find out more.\" \n\n\"Please maintain your distance... and have a nice day.\"\nOR\n\"Greetings on behalf of the Tri-Tachyon corporation!\" The $post produces a cheerful, if hollow, smile.\n\n\"Feel free to admire our ships which are equipped with the latest in Tri-Tachyon space defense products and software, but please maintain a safe distance. The Company takes property damage very seriously.\"",
+      "vi_old": "\"Thay mat Tri-Tachyon, han hanh thong bao $shipOrFleet cua anh da duoc quet va danh gia cau hinh tac chien.\"\n\n$post noi bang giong tap doan deu deu nghe vui tai ma vo hon. \"Anh da can nhac mua goi nang cap Tri-Tachyon chua? Ghe xuong tau Tri-Tachyon gan nhat de tim hieu them.\"\n\n\"Xin giu khoang cach... va chuc mot ngay tot lanh.\"\nOR\n\"Chao mung tu Tri-Tachyon Corporation!\" $post no mot nu cuoi tuoi roi nhung trong rong.\n\n\"Cu thoai mai chiem nguong tau chung toi voi cong nghe phong thu moi nhat cua Tri-Tachyon, nhung xin giu khoang cach an toan. Tap doan rat nghiem tuc voi thiet hai tai san.\""
+    },
+    "TTpatrolWeirdMods0": {
+      "en": "\"On behalf of Tri-Tachyon, it is my pleasure to...\"\n\nThe $post halts $hisOrHer cheerfully plastic greeting. \n\n\"Captain.\" $HisOrHer eyes dart to another display, \"... $playerLastName. Please accept my greetings on behalf of the Tri-Tachyon corporation. I...\"",
+      "vi_old": "\"Thay mat Tri-Tachyon, han hanh duoc...\"\n\n$post khang lai giua cau chao cong nghiep tuoi cuoi cua $hisOrHer.\n\n\"Thuyen truong.\" Anh mat $HisOrHer lieu nhanh sang man hinh phu, \"... $playerLastName. Xin gui loi chao tu Tri-Tachyon. Toi...\"",
+      "opts_en": [
+        "\"Thank you. Is everything alright?\"",
+        "\"Is there some kind of problem, $post?\"",
+        "\"Is this about a bribe? Just tell me how much.\""
+      ],
+      "opts_vi_old": [
+        "\"Cam on. Moi chuyen on ca chu?\"",
+        "\"Co van de gi sao, $post?\"",
+        "\"Dinh doi tien lot tay a? Cu noi bao nhieu.\""
+      ]
+    },
+    "TTpatrolWeirdMods1a": {
+      "en": "\"Yes, quite alright,\" $heOrShe says. \"It's just I've never...\"",
+      "vi_old": "\"Vang, rat on,\" $heOrShe noi. \"Chi la toi chua bao gio...\""
+    },
+    "TTpatrolWeirdMods1b": {
+      "en": "\"No, not at all. Nothing to worry about. I think. I mean, no, but...\"",
+      "vi_old": "\"Khong, khong co gi ca. Khong co gi phai lo. Toi nghi vay. Y toi la khong, nhung...\""
+    },
+    "TTpatrolWeirdMods1c": {
+      "en": "\"A bribe? Ah, no, not at all. Nothing like that, captain. It's- well, you see...\"",
+      "vi_old": "\"Lot tay a? A khong, khong he. Khong phai chuyen do dau, thuyen truong. Chi la - thi anh thay day...\""
+    },
+    "TTpatrolWeirdMods2": {
+      "en": "$HeOrShe pauses, then begins again.\n\n\"Your $shipOrFleet features some unusual modifications.\" $HeOrShe glances at a secondary display. \"Very unusual.\"\n\n$HisOrHer eyes dart back to stare through the comm-link.",
+      "vi_old": "$HeOrShe ngung mot nhip, roi noi tiep.\n\n\"$shipOrFleet cua anh mang vai ban nang cap rat bat thuong.\" $HeOrShe liec sang man hinh phu. \"Cuc ky bat thuong.\"\n\nAnh mat $HisOrHer giat nguoc lai nhin xuyen qua kenh lien lac.",
+      "opts_en": [
+        "\"Is that right? How interesting.\"",
+        "\"Do you like them?\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi_old": [
+        "\"Vay sao? Thu vi day.\"",
+        "\"Co thich chung khong?\"",
+        "\"Sap co rac roi gi a?\""
+      ]
+    }
+  }
+}

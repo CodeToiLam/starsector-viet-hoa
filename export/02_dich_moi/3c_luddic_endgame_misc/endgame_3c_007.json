@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "endgame_3c_007",
+    "count": 67
+  },
+  "items": {
+    "lppGileadShrineLeaveEndCynical": {
+      "en": "Around you people put on the motions of pilgrimage and ritual, play-acting the forms of great meaning for their prophet Ludd. It is almost unbelievable what has been built on the intentionally obfuscated rantings of one rabble-rouser. It is impossible to know what Ludd would made of all this.\n\nThe Church, of course, makes a good show of pretending to, and it prospers for it."
+    },
+    "lppGileadShrineLeaveEndAtheistic": {
+      "en": "Around you flows a river of pilgrims. They've invested such meaning into the journey they've made, supposedly in the path of their prophet Ludd. It is almost unbelievable how much has been built on the words of one obscure figure who managed to be blessed by circumstance with great charisma and a moment to bend the arc of history.\n\nWhat would the - certainly - long-dead Ludd make of what's become of all of it?"
+    },
+    "lppGileadShrineLeaveEndSecular": {
+      "en": "Around you a river of pilgrims flows. They've found meaning in the journey they've made between the shrines, following the path of their prophet Ludd. It is almost unbelievable how much has been built on the words of one person who, blessed or cursed by circumstance, bent the arc of history across the face of the Domain and the Collapse.\n\nLooking upon the crowds, the pointed arches, the trees beyond- What would Ludd make of this?"
+    },
+    "lppGileadShrineLeave0": {
+      "opts": [
+        "Leave the shrine"
+      ]
+    },
+    "lppGileadShrineLeave1": {
+      "en": "You return to the shaded halls of the transport complex."
+    },
+    "lppGileadShrineLeaveDoEnding": {
+      "en": "You enter the shaded halls of the transport complex and move toward your shuttle's landing pad.\n\nOne of the shrine attendants intercepts you and, with a quick glance at a discreet datapad (swiftly tucked back into voluminous robes), invites you to follow them.\n\n\"I am blessed, Captain $PlayerName,\" the attendant says, \"to invite you to complete the Pilgrim's Path on this day.\"",
+      "opts": [
+        "Continue",
+        "\"How do you know of this?\""
+      ]
+    },
+    "lppEnding1KnightInsist": {
+      "en": "The Knight simply makes a small bow in acknowledgement of your description of the Archurate. You suppose they're being politic."
+    },
+    "lppEnding1KnightWhat": {
+      "en": "\"I know not. It is my duty to extend this hospitality on behalf of the Reverend Archcurate,\" the Knight says, then with a thought adds, \"You are accused of no heresy, or secular crime. Your safety is my duty.\" "
+    },
+    "lppEnding1KnightDecline": {
+      "en": "The Knight's eyebrows shoot up in surprise. With a blink the Knight recovers composure, and says \"Y... es. Of course. This is a request, not a demand. Although. The Reverend Archcurate.\" A moment's pause. \"She suggested that I insist, if necessary.\" \n\nBeneath the solemnity, the Knight's look pleads for you to not put them in the awkward situation of denying the Archcurate. \n\nYou mentally review your model of the Church hierarchy: the Archcurate Conclave is the crown of the Church, meeting or sending representatives to perform the rulings that determine the highest matters; interpreting the canon of Ludd, sanctification, holy law, excommunication. If the Church has rulers, this Archcurate is among them.",
+      "opts": [
+        "\"I've changed my mind. Lead on.\"",
+        "Return to your shuttle"
+      ]
+    },
+    "lppEndingAbort2": {
+      "en": "You leave the Knight to ponder how to deliver your rejection to the Archcurate.\n\nYour shuttle ascends from the green world. There is no objection from traffic control or any kind of follow-up comms request as you return to your $shipOrFleet."
+    },
+    "lppEnding2": {
+      "en": "You are led by the Knight through gardens and the soaring arcades of Luddic Church architecture: half-remembered dreams of gothic cathedrals given flight by the material science of the Domain. It might be thought impertinent to mention this aspect of the construction, of course.\n\nThe Knight-Initiate follows behind, footsteps echoing between arched portals, over slate tiles flecked with glittering pyrite like stars in the night.",
+      "opts": [
+        "Say nothing",
+        "\"Does every successful pilgrim get to meet the Archcurate?\"",
+        "\"Why am I receiving this treatment?\""
+      ]
+    },
+    "lppEnding2AskPilgrim": {
+      "en": "The Knight looks back at you, half-cape fluttering over carefully secured weaponry, with an expression that yours is a stupid question. The tone of the reply is firmly neutral, however.\n\n\"No, captain. The Reverend Archcurate requested a meeting with you specifically.\""
+    },
+    "lppEnding2AskWhy": {
+      "en": "\"I know not, captain, and could not say,\" the Knight says crisply, eyes forward."
+    },
+    "lppEnding3": {
+      "en": "You pass through wooden doors and halls carpeted in designs of foliage and fauna, presumably of Old Earth: a fawn, a whale; hawks and dragons circling in a blue sky wreathed with leaves of ivy, oak, and palm.\n\nThe Archcurate's office appears relatively austere at first glance, but as your eyes adjust, hand-carved wooden paneling emerges, their faces packed with small plants and figures both human and animal. The room is situated to overlook a private atrium-garden. A shaft of sunlight illuminates flowers and catches the softly trickling drops of a fountain.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppEnding4": {
+      "en": "\"Your Excellency,\" the Knight calls out too loudly for the space, and bows to the figure within.\n\nThe Archcurate Jaspis turns toward you, closing a thick book.\n\n\"Come before me, captain,\" she says. \"I would share with you a pot of tea, and my hospitality. Knight Ailanthus, you have my thanks and may leave us be.\"\n\nA metal carafe with a long handle steams on a heating element, a pot and two simple cups beside.",
+      "opts": [
+        "Sit and have some tea",
+        "\"I do not want tea.\""
+      ]
+    },
+    "lppEnding4b": {
+      "en": "\"Water then, if it please you.\" Her hand opens to indicate a pitcher in the corner, her gaze fixed somewhere past you.",
+      "opts": [
+        "\"Water will do.\"",
+        "\"You wanted to see me. I'm here. Let's get to the point.\""
+      ]
+    },
+    "lppEnding4c": {
+      "en": "\"It is a ritual of welcome, captain,\" she says as if to a small child, then adds with unexpected acid, \"You needn't drink the bedamned tea, or the water, but by Ludd's good grace, accept a gift given.\"",
+      "opts": [
+        "\"... Tea it is.\"",
+        "\"I don't believe an Archcurate should speak like that.\"",
+        "\"It is my policy not to owe anyone anything.\""
+      ]
+    },
+    "lppEnding4d": {
+      "en": "She scoffs. \"Oh, so after right and truly blundering the greeting I laid before you, now you are the master of Church affairs? Even I can see plain how you've made such an impression on the ecumene.\""
+    },
+    "lppEnding4e": {
+      "en": "\"As charming of wit and tongue as hearsay suggested, you must enliven celebration and negotiation in equal part. Even now I find my own self contemplating the necessity of bothering to show hospitality at all.\""
+    },
+    "lppEnding4makeTea": {
+      "en": "She grabs the long handle of the carafe. \"Drink the tea or not. I shall now make it,\" she says, and gaze still unfocused, fills the teapot.\n\nShe is quite blind, you realize."
+    },
+    "lppEnding4water": {
+      "en": "\"Then I share with you water drawn from the well of my home, and my hospitality with it,\" she says, all part of the ritual. She gets up and retrieves the pitcher of water, placing it next to the tea pot. \n\nHer gaze is still unfocused. She is quite blind, you realize, as she  takes the handle of the carafe of boiling water, and without looking, fills the teapot."
+    },
+    "lppEnding5": {
+      "en": "She takes the handle of the carafe of boiling water, and without looking, gaze still unfocused, fills the teapot.\n\nShe is quite blind, you realize."
+    },
+    "lppEnding5blindOpt1": {
+      "opts": [
+        "\"Why did you invite me here?\" "
+      ]
+    },
+    "lppEnding5blindOpt2": {
+      "opts": [
+        "\"You're blind.\""
+      ]
+    },
+    "lppEnding5blindOpt3": {
+      "opts": [
+        "Drink some water"
+      ]
+    },
+    "lppEnding5blindOpt4": {
+      "opts": [
+        "Let the tea steep"
+      ]
+    },
+    "lppEnding5blindAsk": {
+      "en": "\"That even I can see,\" she says without hesitation. \"We both bear burdens with the grace the Creator saw fit to provide; for one, I give thanks that I was not made a boor.\"\n\nShe returns the carafe to the heating element, centering it perfectly."
+    },
+    "lppEnding5waterCheck1a": {
+      "en": "\"Have water, if you will. My tea will be but a moment.\""
+    },
+    "lppEnding5waterCheck1b": {
+      "en": "\"Let us give the tea a moment, child.\""
+    },
+    "lpp5Ending5drinkWater": {
+      "en": "You pour yourself some water and have a sip. It is cold, and it is good. \n\nIt is almost disturbingly unlike the water from your own ship, purified from cometary ice, generally, and infused with certain standard additives."
+    },
+    "lppEnding6": {
+      "en": "She smiles thinly."
+    },
+    "lppEnding7faithful": {
+      "en": "\"You made pilgrimage to the holy shrines of Ludd, you have made affinity with the Church and held compassion for the Faithful.\" She picks up a teacup and idly taps the side.\n\n\"'In my right hand I hold the hammer as my left is open for you to take.'\" She says, quoting the Book of Ludd. \"The hammer has place alongside the heart.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppEnding7secular": {
+      "en": "\"You made pilgrimage to the holy shrines of Ludd. A taxing act to which the Faithful aspire. Yet you also take pain to keep distance from the Church, to hold nothing holy.\" She picks up a teacup and taps its side idly.\n\n\"I have not received you here to admonish or proselytize. If a struggle bedevils your soul, or if it is deaf to the songs of Creation, then that matter is for your own prayer and meditation.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppEnding7jerk": {
+      "en": "\"You made pilgrimage to the holy shrines of Ludd, and yet you treat the Church with face dark and averted, speaking cutting words with false jocularity. You are bereft of affinity for the nicety of manners without suffering the years to earn that exalted state.\" She picks up a teacup and taps its side idly. \n\n\"A question sits restless in my mind: is your inclination a life of misjudgment led by directionless passion?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppEnding7pather": {
+      "en": "\"The militancy of your zeal has its admirers among the Faithful, but there is question that you are overquick to raise the hammer of wrath when the righteous path is oft led by the heart, and humbly so.\" \n\nShe picks up a teacup and taps its side idly.\n\n\"And yet, 'In my right hand I hold the hammer as my left is open for you to take.'\" She says, quoting the Book of Ludd. \"The hammer has a place.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppEnding8": {
+      "en": "\"The office I am entrusted to has need for the service of an actor of means and ability.\"\n\nMore quietly, her voice gone low and rough, \"A hammer.\"\n\nThe Archcurate places her teacup back on the desk, exactly where it was before, then pours tea into her cup, and then into yours."
+    },
+    "lppEnding8water": {
+      "en": "She either ignored or forgot your desire for water instead of tea. You strongly suspect it is the former."
+    },
+    "lppEndingJaspisHub1": {
+      "opts": [
+        "\"So you want me to be your 'hammer'?\""
+      ]
+    },
+    "lppEndingJaspisHub1b": {
+      "opts": [
+        "\"I mean what do you want? What is your goal?\""
+      ]
+    },
+    "lppEndingJaspisHub2": {
+      "opts": [
+        "\"Don't you have the Knights of Ludd for this?\""
+      ]
+    },
+    "lppEndingJaspisHub3": {
+      "opts": [
+        "\"You remind me of Provost Baird.\""
+      ]
+    },
+    "lppEndingJaspisHub6": {
+      "opts": [
+        "\"I'm not sure you appreciate how hard the Hammer must fall.\""
+      ]
+    },
+    "lppEndingJaspisHub5": {
+      "opts": [
+        "\"I would be blessed to be of service to the Church.\""
+      ]
+    },
+    "lppEndingJaspisHub7": {
+      "opts": [
+        "\"A job offer. I should have known\""
+      ]
+    },
+    "lppEndingJaspisHub9": {
+      "opts": [
+        "\"Your message for Brother Cotton is a leaf?\""
+      ]
+    },
+    "lppJaspisCotton2": {
+      "en": "\"It is,\" she says simply. \"Let that be the end of it for now.\""
+    },
+    "lppJaspisKnights": {
+      "en": "She smiles sardonically. \"You have met the Knights. You know full well that in all matters they will break rather than bend and name such waste 'sacrifice'.\"\n\n\"I should not speak so broadly however. There is one who was sent to me to serve for his noviceship. He is the one I want you to find.\""
+    },
+    "lppJaspisBaird1": {
+      "en": "\"Do you insult or laud me, I wonder,\" she says. \"Anahita Baird is a powerful woman, intelligent and proud. She also makes herself habit of knocking upon the doors of demons.\"\n\nShe sits back, cradling her teacup.\n\n\"Or I should say, rather, she sends others to knock in her place.\" The Archcurate waves a hand dismissively, \"I hold not your work for her against your character. If I may return your Janus-faced compliment: what you have done for Baird may even prove more your suitability for what is in my mind.\""
+    },
+    "lppJaspisWhatDo": {
+      "en": "\"No. My hammer is,\" she nods in your direction, \"a humbler being by far than you. But he requires aid in his quest, and for that you might well serve.\"\n\nShe sips some tea, \"Do understand that I speak not entirely of war and wrath. A hammer may strike subtly, even quietly, if aimed with skill, wisdom, and piety.\""
+    },
+    "lppJaspisWhatGoal": {
+      "en": "\"The Faith has many enemies, both within and without the Church,\" she says slowly. \"Some know what evil they do; others do not. They must be set right.\"\n\n\"I would labor to do good as Ludd taught us, and by all means available, as Ludd also taught us. In doing good, I serve this office. And to greater purpose, I serve the vision Ludd handed down to us.\""
+    },
+    "lppJaspisJobOffer": {
+      "en": "She takes a leisurely moment to sip her tea.\n\n\"You will of course be paid. The coffers of the Church are not so abundant as Tri-Tachyon's plunder, but if these credits may service a righteous path, let us not cast them aside.\"\n\n\"Such acts are for saints.\" She smiles a little, \"Not for those such as you and I.\""
+    },
+    "lppJaspisBlessedService": {
+      "en": "\"The Church,\" she says, \"might reward such zealousness.\"\n\nA wry smile appears, \"Would one place faith in the machinery of offices, of rules and letters and who-serves-whom? I pray that we do not grow our own demon in Ludd's good name.\"\n\n\"Worry not.\" She leans back, \"My advanced age allows me to say such things that could have a novice excommunicated.\""
+    },
+    "lppJaspisHammerFall": {
+      "en": "\"I understand full well that you wish untempered wrath let loose in the cause of holy justice, captain.\"\n\nHer blind eyes seem fixed on you.\n\n\"Let me provide you a channel for your river of tears and blood. Otherwise the products of all that suffering might be spilled directionless, wasted.\""
+    },
+    "lppJaspisHammerFallBook": {
+      "en": "The Archcurate reaches under her desk then places a book on the pitted surface. It is the holy book of Ludd given to you by Brother Cotton; you had left it as an offering at the shrine, amongst a mountain of trinkets.\n\nThat she has it here, and knows you put it there, suggests much about the capabilities of the Church and the attention being paid to you.\n\n\"I understand full well that you wish untempered wrath let loose to wreak holy justice, captain.\" Her blind eyes seem fixed on you. \"At least, you have communed with one who does.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppJaspisHammerFallBook2": {
+      "en": "She turns to a small side-shelf, opens a wooden box, and takes out a delicate, desiccated leaf.\n\n\"Do you know Ludd's Parable of the Kudzu?\" She carefully opens Cotton's book, places the leaf within, closes it, and pushes it toward you.\n\nShe leans forward, then says in a harsh whisper, \"Take it to him. We will speak of this later.\""
+    },
+    "lppJaspisWrapUp1": {
+      "en": "The Archcurate carefully puts her hands together, not unlike a position of prayer.\n\n\"Captain. Allow me to put the matter to you directly.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "lppJaspisWrapUp2a": {
+      "en": "\"My hammer is,\" she nods in your direction, acknowledging something, \"a humbler thing by far than yourself. But he requires aid in his quest, and for that you might well serve.\""
+    },
+    "lppJaspisWrapUp2b": {
+      "en": "\"My agent is a novice of the Knights of Ludd. He was assigned to my office in order to achieve his Knighthood. He infiltrated a cell of heretical militants affiliated with the ill-named Luddic Path. I have not heard from him in some time.\" \n\nHer voice, usually somewhere between confident and sardonic, almost breaks on these last few words. ",
+      "opts": [
+        "Continue",
+        "\"He is important to you.\""
+      ]
+    },
+    "lppJaspisWrapUp3a": {
+      "en": "She proceeds, pointedly ignoring your statement."
+    },
+    "lppJaspisWrapUp3": {
+      "en": "\"If you accept this task from my office, my assistant will provide you with identity files to aid you in finding my agent. You will also be given a modest retainer to fund your efforts, and more if... when you find him.\"\n\n\"You need not answer now. Pray on the matter. Or 'ponder' if that is how you would name it.\"\n\nShe turns back to the book she had open when you entered. \"May Providence favor you with a blessed path; I pray it returns to me with an answer in the affirmative.\"",
+      "opts": [
+        "\"I'll think about it.\"",
+        "\"I have already decided.\"",
+        "\"Do not expect me to run errands for the Church.\""
+      ]
+    },
+    "lppJaspisWrapUp4a": {
+      "en": "She hrums in acknowledgement, attention focused elsewhere now, opening her book with one hand and placing the other upon its open face.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppJaspisWrapUp4b": {
+      "en": "\"With such haste?\" she says, \"You need not play-act enthusiasm to impress me. My opinion has always held that decisions of great import should be given ample time to steep.\"\n\n\"Gift me now with silence,\" she says as she opens her book with one hand and places the other upon its open face.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppJaspisWrapUp4c": {
+      "en": "\"Your posturing is best held within, captain.\" \n\nShe opens her book with one hand and places the other upon its open face, \"Then diffused through meditation,\" she says.\n\nAfter a moment she adds, \"Unless self-flagellation is your preferred expression of zeal. I judge not.\"",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "lppJaspisWrapUp5": {
+      "en": "You leave Archcurate Jaspis to her book.\n\nA soft-spoken attendant in robes makes an incongruous datapad appear and coordinates transfer of the Archcurate's comms ID - at least, for her office - then passes you off to the blank-faced Knight Ailanthus to escort you to your waiting shuttle. \n\nYour return to orbit is uneventful."
+    },
+    "lppVolturnShrineOption": {
+      "opts": [
+        "Take a shuttle to visit the Luddic shrine"
+      ]
+    },
+    "lppVolturnShrineOptionAgain": {
+      "opts": [
+        "Take a shuttle to visit the Luddic shrine"
+      ]
+    },
+    "lppVolturnVisit": {
+      "en": "With the flash of official iconography, instructions are returned from the orbital navigation service which attempts to track the innumerable human-made artifacts of the Volturnian sea - floating habitats, sprawling farm envelopes, transient mining platforms, and even ancient-style seafaring vessels.\n\nYour shuttle pierces the atmosphere in a long descent arc, politely slowing to under the speed of sound as it approaches a bank of thick fog illuminated by Askonia's primary. What at first looks like an ethereal castle is revealed by proximity to be a dismal, jostling accretion of barges parasited to a retired extraction rig.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

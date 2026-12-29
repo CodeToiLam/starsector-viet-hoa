@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_001",
+    "count": 45
+  },
+  "items": {
+    "defaultOpenDialog": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "defaultBackConv": {
+      "en": "\"Okay,\" $heOrShe says.\nOR\n$HeOrShe nods.\nOR\n\"Sure,\" $heOrShe says.",
+      "vi_old": "\"Duoc thoi,\" $heOrShe noi.\nOR\n$HeOrShe gat dau.\nOR\n\"Chac chan roi,\" $heOrShe noi."
+    },
+    "defaultBackConvAristo": {
+      "en": "\"Indeed,\" $heOrShe says.\nOR\n$HeOrShe nods, quite outwardly collected.\nOR\n\"Quite,\" $heOrShe says.\nOR\n$HeOrShe waves $hisOrHer hand placidly. On with it, the gesture suggests, but without a fuss.\nOR\n\"Best not tarry long on one subject,\" $heOrShe says. \"Lest it overstay its welcome.\"\nOR\n$HeOrShe nods. \"Well then?\"",
+      "vi_old": "\"Dung vay,\" $heOrShe noi.\nOR\n$HeOrShe gat dau, ve ngoai diem tinh tu tai.\nOR\n\"Qua that,\" $heOrShe noi.\nOR\n$HeOrShe khoat tay nhe nhang - cu tiep tuc, nhung khong can voi va.\nOR\n\"Dung nan lai qua lau o mot chu de,\" $heOrShe noi. \"Keo lai mat hay.\"\nOR\n$HeOrShe gat dau. \"Vay con gi nua?\""
+    },
+    "defaultBackConvSpacer": {
+      "en": "\"Aye,\" $heOrShe says.\nOR\n\"Aye,\" $heOrShe says. \"Channel clear.\"",
+      "vi_old": "\"Ro roi,\" $heOrShe noi.\nOR\n\"Ro roi,\" $heOrShe noi. \"Kenh thong thoang.\""
+    },
+    "defaultBackConvSoldier": {
+      "en": "\"Affirmative,\" $heOrShe says.\nOR\n\"Understood,\" $heOrShe says.\nOR\n$HeOrShe nods.",
+      "vi_old": "\"Xac nhan,\" $heOrShe noi.\nOR\n\"Da ro,\" $heOrShe noi.\nOR\n$HeOrShe gat dau."
+    },
+    "defaultBackConvScientist": {
+      "en": "\"Affirmative,\" $heOrShe says.\nOR\n\"What else do you wish to discuss?\"\nOR\n$HeOrShe nods, taking a moment to glance at another display.",
+      "vi_old": "\"Xac nhan,\" $heOrShe noi.\nOR\n\"Cau con muon ban luan gi nua?\"\nOR\n$HeOrShe gat dau, liem mat sang mot man hinh khac mot choc."
+    },
+    "defaultBackConvBusiness": {
+      "en": "\"Okay.\" $heOrShe says, giving you a skeptical look. \"Perhaps there's a more profitable discussion we could have.\"\nOR\n$HeOrShe almost frowns. \"My time isn't cheap, you know.\"\nOR\n\"I could be charging by the minute,\" $heOrShe says to $himOrHerself under $hisOrHer breath.\nOR\n\"Sure,\" $heOrShe says, with a hint of skepticism.",
+      "vi_old": "\"Duoc roi.\" $heOrShe noi kem anh mat hoai nghi. \"Biet dau chung ta nen ban chuyen gi sinh loi hon.\"\nOR\n$HeOrShe suyt chau may. \"Thoi gian cua toi khong re dau.\"\nOR\n\"Toi co the tinh tien theo phut day,\" $heOrShe lam bam duoi hoi tho voi $himOrHerself.\nOR\n\"Duoc thoi,\" $heOrShe noi voi chut hoai nghi."
+    },
+    "defaultBackConvOfficial": {
+      "en": "\"I see,\" $heOrShe says.\nOR\n$HeOrShe nods.\nOR\n$HeOrShe frowns.",
+      "vi_old": "\"Toi hieu roi,\" $heOrShe noi.\nOR\n$HeOrShe gat dau.\nOR\n$HeOrShe chau may."
+    },
+    "defaultBackConvVillain": {
+      "en": "\"I see,\" $heOrShe says with a warning look.\nOR\n\"As you will,\" $heOrShe says disdainfully.\nOR\n$HeOrShe narrows $hisOrHer eyes, watching you.\nOR\n$HeOrShe nods slowly, watching you carefully.",
+      "vi_old": "\"Toi hieu roi,\" $heOrShe noi voi anh mat canh cao.\nOR\n\"Tuy anh,\" $heOrShe noi day khinh miet.\nOR\n$HeOrShe nheo $hisOrHer mat, do xet ban.\nOR\n$HeOrShe gat dau cham rai, quan sat ban can than."
+    },
+    "defaultBackConvFaithful": {
+      "en": "\"As you will,\" $heOrShe says.\nOR\n$HeOrShe nods, hands together.",
+      "vi_old": "\"Tuy y anh,\" $heOrShe noi.\nOR\n$HeOrShe gat dau, hai tay chap lai."
+    },
+    "defaultBackConvPather": {
+      "en": "\"As you will,\" $heOrShe says.\nOR\n$HeOrShe nods, hands together.",
+      "vi_old": "\"Tuy y anh,\" $heOrShe noi.\nOR\n$HeOrShe gat dau, hai tay chap lai."
+    },
+    "beaconOpenDialog": {
+      "en": "An autonomous warning beacon has been left emitting a distorted wail between official channels. Whatever message it was meant to convey has been corrupted.",
+      "vi_old": "Mot phao canh bao tu dong dang phat ra tieng ren ri meo mo giua cac kenh chinh thuc. Bat ky thong diep nao no tung mang gio deu da hong nat.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "beaconOpenDialogRemnantsDestroyed": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"DANGER: This star system is known to contain potentially active autonomous weapon systems. Access to this system by unauthorized parties is forbidden by Hegemony Navy diktat 224.34.\"",
+      "vi_old": "Chiec phao canh bao tu dong nay phat lap di lap lai mot thong diep.\n\n\"NGUY HIEM: He sao nay duoc xac nhan co the chua cac he thong vu khi tu dong dang hoat dong. Theo sac lenh 224.34 cua Hai quan Hegemony, cam moi ca nhan khong co tham quyen xam nhap.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "beaconOpenDialogRemnantsSuppressed": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"DANGER: This star system is known to contain potentially active autonomous weapon systems. Access to this system by unauthorized parties is forbidden by Hegemony Navy diktat 224.34.\"",
+      "vi_old": "Chiec phao canh bao tu dong nay phat lap di lap lai mot thong diep.\n\n\"NGUY HIEM: He sao nay duoc xac nhan co the chua cac he thong vu khi tu dong dang hoat dong. Theo sac lenh 224.34 cua Hai quan Hegemony, cam moi ca nhan khong co tham quyen xam nhap.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "beaconOpenDialogRemnantsResurgent": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"DANGER: This star system is known to contain potentially active autonomous weapon systems. Access to this system by unauthorized parties is forbidden by Hegemony Navy diktat 224.34.\"",
+      "vi_old": "Chiec phao canh bao tu dong nay phat lap di lap lai mot thong diep.\n\n\"NGUY HIEM: He sao nay duoc xac nhan co the chua cac he thong vu khi tu dong dang hoat dong. Theo sac lenh 224.34 cua Hai quan Hegemony, cam moi ca nhan khong co tham quyen xam nhap.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "beaconOpenDialogDaedaleon": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"This world is corrupted by technological sin and its abomination stands testament to the result of straying from the path of virtue. Trespass is forbidden. Any who scorn this warning shall become both corrupt of body and outlaw by the holy justice enforced by this order of the Knights of Ludd.\"",
+      "vi_old": "Chiec phao canh bao tu dong nay phat lap di lap lai mot thong diep.\n\n\"The gioi nay da bi vay ban boi toi loi cong nghe, dung do nhu mot loi canh tinh cho ke lac loi khoi duong chinh dao. Nghiem cam xam nhap. Ke nao xem thuong loi canh bao se bi coi la o ue than xac va tro thanh ke ngoai vong phap luat truoc cong ly thieng lieng cua dong tu Knights of Ludd.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gateOpenDialog": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nThe Gate is inert.",
+      "vi_old": "Mot chiec vong adamantine im lim, tan tich cua mot ky nguyen da xa.\n\nGate da ngu dong."
+    },
+    "gateOpenDialogActive": {
+      "en": "Before you vast and potent hangs an adamantine ring, derelict of a former age.\n\nYou have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space. Using the Janus Device to create a bridge to another Gate requires a massive quantity of fuel. The more distant the target, the more fuel is required.\n\nThe Janus Device operates by transferring enormous amounts of peculiarly phased energy via a lead ship's hyperdrive field to stabilize a direct gate-to-gate connection.",
+      "vi_old": "Truoc mat ban la chiec vong adamantine hung vi lo lung giua khong gian, di tich cua mot thoi vang bong.\n\nBan da quet qua Gate nay va bat duoc nhip dap bi an an giau trong khe ho khong gian. Dung Janus Device de mo cau noi sang Gate khac se ngon luong nhien lieu khong lo - dich cang xa, cang ton.\n\nJanus Device hoat dong bang cach bom mot luong nang luong pha dac biet qua truong sieu khong gian cua tau dan dau de on dinh ket noi truc tiep giua hai Gate."
+    },
+    "gateOpenDialogActiveCanNotUse": {
+      "en": "Before you vast and potent hangs an adamantine ring, derelict of a former age.\n\nYou have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space. Using the Janus Device to create a bridge to another Gate requires a massive quantity of fuel. The more distant the target, the more fuel is required.\n\nYou must integrate the Janus Device into your fleet to use the Gate.",
+      "vi_old": "Truoc mat ban la chiec vong adamantine hung vi lo lung giua khong gian, di tich cua mot thoi vang bong.\n\nBan da quet qua Gate nay va bat duoc nhip dap bi an an giau trong khe ho khong gian. Dung Janus Device de mo cau noi sang Gate khac se ngon luong nhien lieu khong lo - dich cang xa, cang ton.\n\nBan phai tich hop Janus Device vao ham doi moi dung duoc Gate."
+    },
+    "gateOpenDialogCanScan1": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYour sensors officer nods to your cue. Your command interface lights up. 'EXECUTE SCAN' blinks expectantly. The Gate awaits, as cold as a tomb.",
+      "vi_old": "Mot chiec vong adamantine im lim, tan tich cua mot ky nguyen da xa.\n\nSi quan cam bien gat dau cho lenh cua ban. Man hinh chi huy sang len dong chu 'EXECUTE SCAN' nhu dang cho doi. Chiec Gate van dung do, lanh leo nhu mot ngoi mo."
+    },
+    "gateOpenDialogCanScan1a": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYou have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space.",
+      "vi_old": "Mot chiec vong adamantine im lim, tan tich cua mot ky nguyen da xa.\n\nBan da quet qua Gate nay va bat duoc nhip dap bi an an giau trong khe ho khong gian."
+    },
+    "gateOpenDialogCanScan2": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYour sensors officer nods to you; the hyperwave scanner is ready. The words 'EXECUTE SCAN' blink expectantly in your command interface.\n\nYou will need a scan of this Gate to be able to use it, with the Janus Device, as an access or egress point from the Gate network.",
+      "vi_old": "Mot chiec vong adamantine im lim, tan tich cua mot ky nguyen da xa.\n\nSi quan cam bien gat dau; may quet sieu song da san sang. Dong chu 'EXECUTE SCAN' nhap nhay tren man hinh chi huy.\n\nBan can quet chiec Gate nay moi co the dung no voi Janus Device lam diem ra vao mang luoi Gate."
+    },
+    "gateFlyThrough": {
+      "en": "You order your $shipOrFleet to traverse the dead gateway. Your bridge crew is especially quiet during the passage.\n\nNothing happens.",
+      "vi_old": "Ban ra lenh cho $shipOrFleet bay xuyen qua canh cong chet. Ca cau tau chim trong im lang ky la trong suot chuyen bay.\n\nKhong co chuyen gi xay ra ca."
+    },
+    "gateScanSelFirstTime": {
+      "en": "Your command display is overlaid with a representation of the hyperspace manifold surrounding the Gate. It is calm and cool, devoid of drive-wakes.\n\nAs the scan begins you watch a line of disruption flare between the icon representing your flagship and the icon representing the Gate. Spirals and ripples spill out in non-Newtonian waves, surging from a point at the center of the Gate. No, it's not a point - a circle, a sphere, a torus and inverted funnel; then some other form that makes you squeeze your eyes shut. You hear faint music from far away.\n\n\"Captain?\" Your sensors officer is looking at you, \"The scan is complete.\" You realize it's the second time they said this, and you gesture as if you were simply lost in thought.",
+      "vi_old": "Man hinh chi huy hien thi mang khong gian Hyperspace bao quanh Gate. Moi thu em a, sach bong dau vet dong luc.\n\nKhi qua trinh quet bat dau, mot tia nhieu loan bung len giua bieu tuong soai ham va Gate. Nhung vong xoan phi Newton trao ra tu mot diem o tam Gate - khong, khong phai mot diem, ma la vong tron, hinh cau, hinh xuyen, pheu dao nguoc... roi mot hinh thu nao do khien ban phai nham nghien mat. Tu dau do that xa vong lai mot giai dieu mo ho.\n\n\"Thuyen truong?\" Si quan cam bien dang nhin ban, \"Quet xong roi a.\" Ban giat minh nhan ra ho da nhac lan thu hai, danh gia vo nhu minh dang mai suy nghi."
+    },
+    "gateScanSelDuringMission": {
+      "en": "Your command display shows a representation of the hyperspace manifold. It is calm and cool.\n\nThe scan begins, a line of disruption flaring between your flagship and the Gate. Spirals and ripples spill and surge in non-Newtonian bursts from a point at the center of the Gate. No, not a point - a circle, a sphere, a torus and inverted funnel; then some geometry that does not parse.\n\nYou hear the faint music.\n\n\"Captain,\" your sensors officer reports, \"The scan is complete.\"",
+      "vi_old": "Man hinh chi huy hien thi mang khong gian Hyperspace. Moi thu em a va lanh leo.\n\nPhep quet bat dau, mot tia nhieu loan loe len giua soai ham va Gate. Nhung vong xoan phi Newton trao ra tu tam Gate - mot vong tron, hinh cau, hinh xuyen, pheu dao nguoc... roi mot dang hinh hoc khong the giai ma.\n\nBan lai nghe thay giai dieu mo ho do.\n\n\"Thuyen truong,\" si quan cam bien bao cao, \"Quet xong roi a.\""
+    },
+    "gateScanSel": {
+      "en": "Your command display shows the hyperspace manifold. It is calm and cool.\n\nThe scanning beam flares in the hyperdimensional display. Spirals and ripples spill in bursts from the Gate, surging into inconceivable geometry. You hear a wisp of faint music.\n\n\"Captain,\" your sensors officer reports, \"The scan is complete.\"",
+      "vi_old": "Man hinh chi huy hien thi mang khong gian Hyperspace. Moi thu em a va lanh leo.\n\nTia quet loe sang tren man hinh sieu chieu. Nhung vong xoan va gon song bung ra tu Gate, cuon thanh dang hinh hoc khong tuong. Mot thoang giai dieu mo ho luot qua tai ban.\n\n\"Thuyen truong,\" si quan cam bien bao cao, \"Quet xong roi a.\""
+    },
+    "gateFlyThroughOpt": {
+      "opts_en": [
+        "Fly through the Gate"
+      ],
+      "opts_vi_old": [
+        "Bay xuyen qua Gate"
+      ]
+    },
+    "gateUseOpt": {
+      "opts_en": [
+        "Travel through the Gate"
+      ],
+      "opts_vi_old": [
+        "Di chuyen qua Gate"
+      ]
+    },
+    "gateScanOpt": {
+      "opts_en": [
+        "Scan the Gate"
+      ],
+      "opts_vi_old": [
+        "Quet Gate"
+      ]
+    },
+    "gateLeaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "gaATGgateScanSummaryLuddic": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "gaATGgateScanSummaryLuddic2": {
+      "en": "You personally see off the party of Luddic faithful who maintained vigil from your flagship. Their fleet is returning; their collective devotion uninterrupted.\n\n\"Blessings of Ludd upon you, captain,\" says their leader. \"I shall speak well of you to the Prophet Returned.\"\n\nYou know to nod in acceptance without raising any theological questions, and give a polite wave as their shuttle leaves the bay.",
+      "vi_old": "Ban dich than tien doan tin do Luddic da canh thuc tren soai ham cua minh. Ham doi cua ho dang rut ve; long thanh kinh van nguyen ven nhu cu.\n\n\"Nguyen phuoc lanh cua Ludd o ben anh, thuyen truong,\" nguoi dan dau noi. \"Toi se noi nhung loi tot dep ve anh truoc Vi Tien Tri Tai Lam.\"\n\nBan biet nen gat dau tiep nhan ma dung hoi han than hoc gi them, chi lich su vay tay chao khi tau con cua ho roi khoang."
+    },
+    "devGateOptions": {
+      "opts_en": [
+        ">> (dev) Gate testing options"
+      ],
+      "opts_vi_old": [
+        ">> (dev) Thu nghiem Gate"
+      ]
+    },
+    "devGateCanScanOn": {
+      "opts_en": [
+        ">> (dev) Turn ON \"allow player to scan gates\""
+      ],
+      "opts_vi_old": [
+        ">> (dev) BAT cho phep quet Gate"
+      ]
+    },
+    "devGateCanScanOff": {
+      "opts_en": [
+        ">> (dev) Turn OFF \"allow player to scan gates\""
+      ],
+      "opts_vi_old": [
+        ">> (dev) TAT cho phep quet Gate"
+      ]
+    },
+    "devGatesActiveOn": {
+      "opts_en": [
+        ">> (dev) Turn ON \"gates active\""
+      ],
+      "opts_vi_old": [
+        ">> (dev) BAT Gate hoat dong"
+      ]
+    },
+    "devGatesActiveOff": {
+      "opts_en": [
+        ">> (dev) Turn OFF \"gates active\""
+      ],
+      "opts_vi_old": [
+        ">> (dev) TAT Gate hoat dong"
+      ]
+    },
+    "devGatesPlayerCanUseOn": {
+      "opts_en": [
+        ">> (dev) Turn ON \"player can use gates\""
+      ],
+      "opts_vi_old": [
+        ">> (dev) BAT nguoi choi dung Gate"
+      ]
+    },
+    "devGatesPlayerCanUseOff": {
+      "opts_en": [
+        ">> (dev) Turn OFF \"player can use gates\""
+      ],
+      "opts_vi_old": [
+        ">> (dev) TAT nguoi choi dung Gate"
+      ]
+    },
+    "devGatesExplode": {
+      "opts_en": [
+        ">> (dev) Explode the gate"
+      ],
+      "opts_vi_old": [
+        ">> (dev) Kich no Gate"
+      ]
+    },
+    "devGatesBackOpt": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi_old": [
+        "Quay lai"
+      ]
+    },
+    "stellarMirrorLeaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "stellarShadeLeaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "StrandedInDeepSpaceStart": {
+      "en": "It can't be denied any longer.\n\nYou're stuck in deep space near an obscure celestial object having foolishly jumped in before ensuring your $shipOrFleet could jump back out.\n\nThe bridge officers are very carefully avoiding an outright panic, assigning makework maintenance duties and shutting down speculation. Still, you can't help but notice questioning glances - spacers will follow almost any order, but this is a serious blunder. \n\nYour navigation officer appears to be having a heated intra-ship comms discussion with your engineering chief. You catch key phrases, \"too dangerous\", \"theoretically impossible\", \"worked once\".",
+      "vi_old": "Khong the choi cai duoc nua roi.\n\nBan dang mac ket giua khong gian sau gan mot thien the vo danh sau khi lieu linh nhay vao ma quen dam bao $shipOrFleet cua minh co du kha nang nhay ra.\n\nCac si quan dai chi huy dang co gang het suc tranh mot con hoang loan bung phat, giao du thu viec bao tri vo thuong vo phat va dap tat moi loi don doan. Du vay, ban van khong the khong nhan ra nhung anh mat hoai nghi - dan khong gian co the tuan theo hau het moi menh lenh, nhung day qua thuc la mot sai lam nghiem trong.\n\nSi quan dan duong cua ban duong nhu dang tranh cai nay lua qua kenh noi bo voi ky su truong. Ban loang thoang nghe thay vai cum tu then chot, \"qua nguy hiem\", \"ve ly thuyet la bat kha thi\", \"tung thanh cong mot lan\".",
+      "opts_en": [
+        "\"Nav, report.\""
+      ],
+      "opts_vi_old": [
+        "\"Dan duong, bao cao.\""
+      ]
+    },
+    "StrandedInDeepSpace0": {
+      "en": "Navigation, deeply embarrassed to be caught mid-argument, salutes and explains.\n\nIt appears that a senior technician on hyperdrive duty is insisting on speaking with you. They have some kind of crazy idea about getting back into hyperspace and have somehow convinced your chief engineer that it's viable.",
+      "vi_old": "Si quan dan duong, vo cung xau ho vi bi bat gap giua cuoc tranh cai, gio tay chao roi giai thich.\n\nCo ve mot ky thuat vien ky cuu truc dong co sieu khong gian dang nhat quyet doi gap ban. Ho nghi ra mot y tuong dien ro nao do de quay lai hyperspace va bang cach nao do da thuyet phuc duoc ky su truong rang no kha thi.",
+      "opts_en": [
+        "\"Meeting, now. My cabin.\""
+      ],
+      "opts_vi_old": [
+        "\"Hop ngay bay gio. Tai phong rieng cua toi.\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_114",
+    "count": 31
+  },
+  "items": {
+    "extr_barStoryOption1": {
+      "en": "The voice provides you with a numbered burner account for the credits transfer. \n\n\"Excellent, captain,\" the anonymized  voice says, \"I confirm receipt of your payment. From this point it'll take only a short time for the arrangements to be made.\"\n\nThe voice gives you instructions to head to a particular bar, $extr_barName, near the concourse. \"Goodbye, Captain $playerName,\" it says one last time.\n\nWith the sinking feeling that your target - and credits -might be further away from you with each passing minute, you enter the bar.",
+      "vi_old": "Giong noi cung cap mot so tai khoan nac danh dung mot lan de ban chuyen Credits.\n\n\"Tuyet voi, thuyen truong,\" giong noi da duoc giau danh tinh vang len. \"Toi xac nhan da nhan du tien. Tu luc nay chi mat mot khoang ngan nua de moi thu duoc thu xep.\"\n\nNguoi do dan ban tim den mot quan bar cu the ten $extr_barName, nam gan sanh chinh. \"Tam biet, thuyen truong $playerName,\" giong noi cat len lan cuoi.\n\nMang theo cam giac lo au rang ca muc tieu - lan so Credits cua minh - co the dang cach xa ban hon theo tung phut, ban day cua buoc vao quan bar.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "extr_barStoryOption2": {
+      "en": "The proprietor looks up as soon as you step into the dim tube-lit interior. \"Hey!\" You tense, at the tone. \"You can't just let your friend sleep here, I'm not running a hotel yeah?\" This must be $extr_barOwner.\n\n$extr_barOwner pulls you toward a dark end of the bar where a figure appears to be passed out drunk; a rad-reflective hood has fallen over their face. You pull it back, and it is indeed your extraction target. Looking a little pale, unconscious, and drooling, but the face matches your intel.\n\n\"I don't want any trouble, maybe your friend's on chems, I don't ask questions. But see, I took care of 'em right? No call to municipal. Now you take your friend and go now. Go, get out!\" He tries to shoo you toward the door as you lift the slack body.",
+      "vi_old": "Chu quan ngung len ngay khi ban buoc vao khong gian toi mo duoi anh den ong leo let. \"Nay!\" Ban bong cang nguoi truoc giong dieu do. \"Anh khong the cu de ban minh lan ra ngu o day duoc, toi co mo khach san dau ha?\" Hinh nhu day chinh la $extr_barOwner.\n\n$extr_barOwner keo ban ve phia goc toi cua quan, noi mot bong nguoi nhu dang say quac can cau nam bet xuong; chiec mu trum phan xa buc xa che lap mat nguoi do. Ban lat mu ra - dung la muc tieu giai cuu cua ban. Sac mat hoi tai nhot, bat tinh nhan su, khoe mieng con uot dai, nhung khuon mat khop chinh xac voi ho so tinh bao.\n\n\"Toi chang muon rac roi dau, biet dau ban anh dinh thuoc, toi khong hoi han gi. Nhung thay day, toi lo cho no tu te roi phai khong? Khong he bao an ninh tram. Gio anh xach ban anh bien khoi day di. Di ngay, cut nhanh!\" Ga ra suc xua ban ve phia cua khi ban xoc co the mem nhun kia len."
+    },
+    "extr_barStoryOptionHubA": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi_old": [
+        "Roi di"
+      ]
+    },
+    "extr_barStoryOptionHubB": {
+      "opts_en": [
+        "\"Wait, how did you recognize me?\""
+      ],
+      "opts_vi_old": [
+        "\"Khoan da, sao ong nhan ra toi?\""
+      ]
+    },
+    "extr_barStoryOptionHubC": {
+      "opts_en": [
+        "\"How'd my 'friend' get here?\""
+      ],
+      "opts_vi_old": [
+        "\"Bang cach nao ma 'ban' toi lai dat den day?\""
+      ]
+    },
+    "extr_barStoryOption3a": {
+      "en": "$extr_barOwner rolls his eyes, \"Your other friend showed me your holo, said look, my other friend the space captain is coming to pick this one up.\"\n\n\"Now you get going, I don't want people thinking my drinks are bad or maybe $extr_barOwner runs a place with no class. Go, go!\"",
+      "vi_old": "$extr_barOwner dao mat ngan ngam: \"Nguoi ban kia cua anh cho toi xem anh holo cua anh, bao nay, thang ban thuyen truong cua toi se toi don dua nay ve.\"\n\n\"Gio thi di cho toi nho, toi khong muon khach tuong ruou cua minh dom hay cho cua $extr_barOwner lam an re tien. Di di, nhanh len!\""
+    },
+    "extr_barStoryOption3b": {
+      "en": "$extr_barOwner sighs loudly, \"I tell you, then you go right? Now here's what I tell you: I didn't see anything. I'm running a spacer bar, not a children's creche. People come in, people go out. I don't look too close, I don't ask important questions, it's 'good run?', or 'price of fuel ain't what it was eh?'. That's the business.\"\n\n\"We made a deal, now you're leaving. Out, out!\"",
+      "vi_old": "$extr_barOwner tho dai thuon thuot: \"Toi noi xong la anh bien lien nghe chua? Nghe day, toi chang thay gi het. Toi mo quan cho dan vu tru chu khong phai nha tre. Nguoi ta den, nguoi ta di. Toi khong soi moi, toi khong hoi nhung cau quan trong, chi co 'chuyen bay ngon chu?', hay 'gia nhien lieu dao nay chan qua ha?'. Nghe nay no vay.\"\n\n\"Chot keo xong roi, gio moi anh cuon. Ra ngoai, ra ngoai!\""
+    },
+    "extr_barStoryOption3": {
+      "en": "Outside the bar you pass the unconscious form to one of your bodyguards, whose subtle augments make carrying the limp form a matter of casual ease.\n\nThe automedic on the shuttle back reports that the agent was heavily and expertly sedated.\n\nReturned to consciousness in secure quarters on your flagship, the agent is suspicious and uncooperative until you give the confirmation phrase you were provided. Calmer now, they have no explanation for how they ended up in $extr_barName.\n\nMaybe it doesn't matter; you just have to get them back, get your pay, and the job is done.",
+      "vi_old": "Ra khoi quan bar, ban chuyen than hinh bat tinh cho mot ve si cua minh; cac bo phan cuong hoa an duoi da giup han vac co the mem nhun do mot cach nhe ten.\n\nMay y te tu dong tren chuyen phi thuyen quay ve bao cao rang dac vu da bi tiem thuoc an than lieu manh mot cach cuc ky chuyen nghiep.\n\nKhi tinh lai trong khoang an ninh tren soai ham, vi dac vu con de chung va bat hop tac cho den luc ban doc dung mat khau xac nhan da duoc cap. Sau khi binh tinh, nguoi nay chang he co bat ky manh moi nao ve viec tai sao minh lai luu lac o $extr_barName.\n\nCo le dieu do cung chang quan trong; ban chi can giao tra nguoi, lanh tien, the la xong viec."
+    },
+    "extrMissionReturn1": {
+      "en": "\"Impressive work, captain,\" the $faction $post says. \"I'm told that you've helped us perform quite a coup on the intel front. The analysts are terribly excited.\"",
+      "vi_old": "\"Lam tot lam, thuyen truong,\" vi $post cua $faction noi. \"Toi nghe bao anh vua giup chung toi lap mot cu trung lon ngoan muc tren mat tran tinh bao. Dam chuyen vien phan tich dang phan khich den phat dien len kia.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "extrMissionReturn2": {
+      "en": "\"You've done some good work, captain,\" the $faction $rank says. \"Our agent... will recover.\"\n\n$HeOrShe leans back, eyes focusing on something abstract. \"The pirates on the other hand, with the intel we've gained on their organization, their movements, their patsies in the civil service - we shall bring them the swift justice they've earned.\"",
+      "vi_old": "\"Anh lam duoc viec tot day, thuyen truong,\" vi $rank cua $faction noi. \"Dac vu cua chung toi... se som binh phuc.\"\n\n$HeOrShe nga lung ra sau, anh mat xa xam nhu nhin vao mot dieu gi vo hinh. \"Con bon Pirates thi khac - voi luong tinh bao thu duoc ve to chuc, hanh tung, lan dam tay chan cua chung trong bo may hanh chinh - chung toi se giang xuong chung cong ly nhanh chong ma chung xung dang nhan.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "extrMissionReturn3": {
+      "en": "\"Good work captain,\" the $faction $rank says, \"I must admit that I was not fully convinced that our agent could be safely extracted. The Pathers... it's never a proper stand-up battle with them.\" $HeOrShe shakes $hisOrHer head.\n\n\"Intel tells me our agent will provide information that shall let us roll up a great number of Pather infiltrator rings. No details of course, you know how this business is. I need not tell you how many lives you've saved.\"",
+      "vi_old": "\"Lam rat tot, thuyen truong,\" vi $rank cua $faction noi. \"Thu that toi da khong hoan toan tin rang dac vu cua chung toi co the duoc giai cuu an toan. Bon Pathers... chua bao gio chiu danh nhau mot cach duong hoang.\" $HeOrShe lac dau.\n\n\"Ben tinh bao cho hay dac vu cua chung toi se cung cap thong tin giup triet pha hang loat duong day nam vung cua Pathers. Tat nhien khong co chi tiet dau, anh hieu tinh chat cong viec nay ma. Toi chang can phai noi anh da cuu duoc bao nhieu mang nguoi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "mcbBlurb": {
+      "en": "\"Some new targets have come up on the docket,\" $heOrShe says with a sigh. \"If you took a contract to handle one of these bounties, it might just get the brass off my case.\"",
+      "vi_old": "\"Lai co vai muc tieu moi xuat hien trong danh sach,\" doi phuong tho dai. \"Neu ban nhan hop dong xu ly mot trong cac lenh truy na nay, co khi cap tren se do loi nhoi toi hon.\""
+    },
+    "mcbBlurbHighImport": {
+      "en": "\"New targets have come up from intel,\" $heOrShe says. \"I would like them handled with more initiative and discretion than my subordinates are accustomed to.\"",
+      "vi_old": "\"Tinh bao vua chuyen ve mot so muc tieu moi,\" doi phuong noi. \"Toi muon chung duoc xu ly chu dong va kin dao hon nhung gi cap duoi cua toi quen lam.\""
+    },
+    "mcbBlurbTT": {
+      "en": "\"Some new targets have come up on the docket,\" $heOrShe says with a sigh. \"If you took a contract to handle one of these bounties, it might just get a senior VP off my case.\"",
+      "vi_old": "\"Lai co vai muc tieu moi xuat hien trong danh sach,\" doi phuong tho dai. \"Neu ban nhan hop dong xu ly mot trong cac lenh truy na nay, co khi mot pho chu tich cap cao se tha cho toi yen than.\""
+    },
+    "mcbBlurbTTHighImport": {
+      "en": "\"New targets have come up from intel\" $heOrShe says. \"I would like them handled with more initiative and discretion than my subordinates are accustomed to.\"",
+      "vi_old": "\"Tinh bao vua chuyen ve mot so muc tieu moi,\" doi phuong noi. \"Toi muon chung duoc xu ly chu dong va kin dao hon nhung gi cap duoi cua toi quen lam.\""
+    },
+    "mcbOfferOption": {
+      "opts_en": [
+        "Ask about what's available on the bounty docket"
+      ],
+      "opts_vi_old": [
+        "Hoi xem co lenh truy na nao dang mo"
+      ]
+    },
+    "mcbBlurbBar": {
+      "en": "A military officer is holding court at one of the nicer tables; you watch a merc captain approach for a perfunctory exchange of words and mutual tap of datapads. They appear to be acting as some kind of system patrol liaison contracting out bounties.",
+      "vi_old": "Mot si quan quan doi dang chu tri o mot trong nhung chiec ban kha nhat. Ban thay mot thuyen truong linh danh thue tien lai trao doi vai cau ngan gon roi cham datapad vao nhau. Xem ra day la dau moi tuan tra he sao dang giao thau cac hop dong truy na."
+    },
+    "mcbOfferOptionBar": {
+      "opts_en": [
+        "Talk to the $mcb_manOrWoman from the military offering bounties"
+      ],
+      "opts_vi_old": [
+        "Noi chuyen voi si quan quan doi ($mcb_manOrWoman) dang giao lenh truy na"
+      ]
+    },
+    "mcbOfferTextContact": {
+      "en": "\"We've got a few options here,\" $personLastName says, pulling up a shared display with a table of intel reports.\n\n\"We've got an op timeslot coming up for an HK squadron that'll handle whatever you don't, so it's really your pick of the bunch. What sort of job do you think you can handle?\"",
+      "vi_old": "\"Chung toi co vai lua chon o day,\" $personLastName noi, mo mot man hinh chung hien thi bang bao cao tinh bao.\n\n\"Sap toi co khung gio tac chien cua mot phi doi HK. Ho se don dep bat ky muc tieu nao ban bo qua, nen ban cu tuy y chon. Ban nghi minh kham noi loai hop dong nao?\""
+    },
+    "mcbOfferTextContactHighImport": {
+      "en": "\"We have several options,\" $personLastName says, pulling up a shared display with a table of intel reports.\n\n\"An operation timeslot for a realiable HK squadron, another merc, is coming up and they'll handle whatever you don't. You may pick any target you consider appropriate.\"",
+      "vi_old": "\"Chung toi co nhieu lua chon,\" $personLastName noi, mo mot man hinh chung hien thi bang bao cao tinh bao.\n\n\"Mot phi doi HK dang tin cay - cung la linh danh thue - sap vao ca tac chien va se xu ly phan con lai. Ban co the chon bat ky muc tieu nao ban thay phu hop.\""
+    },
+    "mcbOfferTextBar": {
+      "en": "You approach and $Rank $personLastName gives you a perfunctory nod. \"Captain,\" $heOrShe says, all business.\n\n\"I have several assignments on the docket,\" $heOrShe looks down, scrolling $hisOrHer datapad. A coffee, black, certainly no sugar, is cooling on the table beside $hisOrHer hand. \"What sort of job can you handle?\"",
+      "vi_old": "Ban tien lai, va $Rank $personLastName gat dau qua loa. \"Thuyen truong,\" doi phuong cat giong lanh lung, thuan cong viec.\n\n\"Toi co vai nhiem vu trong danh sach.\" Doi phuong cui xuong, luot tren datapad. Mot ly ca phe den - chac chan khong duong - dang nguoi dan ben canh tay. \"Ban kham noi loai viec nao?\""
+    },
+    "MCBShowBounty": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "MCBShowBountyShowShips": {
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "Ask about one of the other targets"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi",
+        "Hoi ve mot muc tieu khac"
+      ]
+    },
+    "MCBShowBountyBar": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "MCBShowBountyShowShipsBar": {
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "Ask about one of the other targets"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi",
+        "Hoi ve mot muc tieu khac"
+      ]
+    },
+    "mcbGoBackSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "\"Maybe another time.\" (decline)"
+      ],
+      "opts_vi_old": [
+        "\"Toi muon mot muc tieu de tho hon.\"",
+        "\"Muc tieu nao cung duoc.\"",
+        "\"Toi kham noi mot muc tieu kho nhan hon.\"",
+        "\"De dip khac vay.\" (tu choi)"
+      ]
+    },
+    "mcbGoBackBarSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "\"Maybe another time.\" (decline)"
+      ],
+      "opts_vi_old": [
+        "\"Toi muon mot muc tieu de tho hon.\"",
+        "\"Muc tieu nao cung duoc.\"",
+        "\"Toi kham noi mot muc tieu kho nhan hon.\"",
+        "\"De dip khac vay.\" (tu choi)"
+      ]
+    },
+    "CBPirate": {
+      "en": "$HeOrShe taps on one of the entries to enlarge the report. A face scowls at you from an arrest record holo.\n\n\"This one's a pirate hiding out in the $bcb_systemName, that's $bcb_dist light-years away. Had a falling out with an associate who talked. That gave us enough to confirm the intel.\"\n\n\"The reward is $bcb_reward credits and you'd have $bcb_days days to carry out the job. How about it?\"",
+      "vi_old": "Doi phuong cham vao mot muc de phong to bao cao. Mot guong mat cau co nhin thang vao ban tu anh holo ho so truy na.\n\n\"Ten nay la hai tac dang an nau tai $bcb_systemName, cach day $bcb_dist nam anh sang. Vua xich mich voi mot dong bon, ma ten kia da mo mieng khai het. Chuyen do la du de chung toi xac thuc tinh bao.\"\n\n\"Tien thuong la $bcb_reward Credits va ban co $bcb_days ngay de xu ly xong. The nao?\""
+    },
+    "CBPirateAristo": {
+      "en": "$HeOrShe taps on one of the entries to enlarge the report. A face scowls at you from an arrest record holo.\n\n\"This charming individual believes they're some kind of pirate.\" $PersonName gets a carnivorous look in $hisOrHer eyes, \"$bcb_TargetHeOrShe stole from me. This is unacceptable.\" $HeOrShe leans back, casually, \"The lost credits are irrelevant, of course. What's important is the message such brigandage sends. We simply can't have pirates stealing wealth from those who rightfully possess it.\"\n\n\"The target is hiding in the $bcb_systemName which is $bcb_dist light-years distant. I shall reward you with $bcb_reward credits once you have put down the menace, and I shall give you $bcb_days days to do so. Are we agreed?\"",
+      "vi_old": "Doi phuong cham vao mot muc de phong to bao cao. Mot guong mat cau co nhin thang vao ban tu anh holo ho so truy na.\n\n\"Ca nhan duyen dang nay tu cho minh la hai tac.\" Anh mat cua $PersonName thoang len ve hung du nhu thu san moi. \"Ke do da trom do cua toi. Khong the chap nhan duoc.\" Doi phuong nga lung ra sau, to ve than nhien. \"So Credits bi mat chang dang ke, tat nhien roi. Dieu quan trong la thong diep ma loai cuop boc do gui di. Chung ta don gian la khong the de hai tac cuop tai san cua nhung nguoi so huu hop phap.\"\n\n\"Muc tieu dang tron tai $bcb_systemName, cach day $bcb_dist nam anh sang. Toi se thuong cho ban $bcb_reward Credits ngay khi ban tru khu xong moi hoa nay, va cho ban $bcb_days ngay de hanh dong. Thoa thuan chu?\""
+    },
+    "CBPather1": {
+      "en": "\"Ah, this one is a piece of work,\" $heOrShe brings up a case file. \"Luddic Path operative. Connected to a few bombings, piracy, the usual. $bcb_TargetHeOrShe is hiding out in the $bcb_systemName, that's a $bcb_dist light-year hop.\"\n\n\"A few of the local syndics pitched in, so the job's reward is $bcb_reward credits. You'd have $bcb_days days to take $bcb_targetHimOrHer out. Interested?\"",
+      "vi_old": "\"A, ten nay thi dung la mot cua no,\" doi phuong mo mot ho so vu an. \"Diep vien Luddic Path. Dinh liu toi vai vu danh bom, cuop tau, toan chuyen quen thuoc. Han dang an nau tai $bcb_systemName, cach day $bcb_dist nam anh sang.\"\n\n\"Vai nghiep chu dia phuong co gop tien lai, nen tien thuong cho vu nay la $bcb_reward Credits. Ban co $bcb_days ngay de ha guc muc tieu. Co hung thu khong?\""
+    },
+    "CBPather1Aristo": {
+      "en": "\"Ah, this one, yes,\" $heOrShe pulls up an intel file. \"An adherent of the so-called 'Luddic Path'. Believes we'd all be better off smashing our computers and living in caves or some nonsense. You wouldn't believe the damage they cause when they can bring themselves to use real technology to meet their goals. This one is hiding out in the $bcb_systemName, $bcb_dist light-years away, and has caused great personal offense.\"\n\n\"I shall provide a reward of $bcb_reward credits for taking care of this fanatic. You'd have $bcb_days days to complete the mission.\"",
+      "vi_old": "\"A, ten nay, phai roi,\" doi phuong mo mot tep tinh bao. \"Mot tin do cua cai goi la 'Luddic Path'. Tin rang tat ca chung ta nen dap nat may tinh ma chui vao hang o hay dai loai thu vo nghia nao do. Ban se khong tin noi thiet hai chung gay ra khi chiu dung den cong nghe that de dat muc dich dau. Ten nay dang lan tron tai $bcb_systemName, cach day $bcb_dist nam anh sang, va da gay ra mot su xuc pham ca nhan nghiem trong.\"\n\n\"Toi se trao khoan thuong $bcb_reward Credits cho viec xu ly ten cuong tin nay. Ban co $bcb_days ngay de hoan thanh nhiem vu.\""
+    }
+  }
+}

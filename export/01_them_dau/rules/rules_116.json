@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "add_diacritics",
+    "part": "rules_116",
+    "count": 38
+  },
+  "items": {
+    "CBEnemyStation": {
+      "en": "\"We need an enemy station taken out,\" $heOrShe taps $hisOrHer datapad a couple times with a finger, watching you, just letting that sink in. \"It's a big job,\" $heOrShe says steadily, \"With a reward to match. $bcb_reward credits.\"\n\n$Rank $personName pulls up a display showing $bcb_fleetName, in the $bcb_systemName. \"That's $bcb_dist light-years away and we expect the operation to be done within $bcb_days days so that our... other arrangements may proceed. You don't have to worry about them, just focus on the job and you'll be paid. Think you can handle it?\"",
+      "vi_old": "\"Chung toi can ha mot tram cua phe dich,\" doi phuong go ngon tay len datapad vai lan, nhin thang vao ban de cau noi ngam dan. \"Day la mot phi vu lon,\" giong noi vang chac nich, \"voi khoan thuong tuong xung. $bcb_reward Credits.\"\n\n$Rank $personName mo man hinh hien thi $bcb_fleetName tai $bcb_systemName. \"Cach day $bcb_dist nam anh sang, va chung toi yeu cau chien dich hoan tat trong vong $bcb_days ngay de cac... sap xep khac cua chung toi duoc trien khai. Ban khong can ban tam den chung, cu tap trung lam xong viec la co tien. Thay kham noi khong?\""
+    },
+    "ucbBlurb": {
+      "en": "\"I've got a list of targets that need killing,\" $personName says nonchalantly. \"You could earn yourself some good credits with one of these jobs.\"",
+      "vi_old": "\"Toi co mot danh sach vai muc tieu can duoc khu di,\" $personName noi mot cach tinh bo. \"Ban co the kiem duoc kha kha Credits voi mot trong cac phi vu nay day.\""
+    },
+    "ucbOfferOption": {
+      "opts_en": [
+        "Ask about taking on one of the bounty jobs"
+      ],
+      "opts_vi_old": [
+        "Hoi ve viec nhan mot hop dong truy na"
+      ]
+    },
+    "ucbBlurbBar": {
+      "en": "A $ucb_manOrWoman occupies a booth on the back wall, a pair of goons hidden in shadow but for the glow of their augmented eyes. You watch an obvious merc-slash-pirate approach for an exchange of words and tap of datapads. Farming out underworld hits?",
+      "vi_old": "Mot tay moi gioi ($ucb_manOrWoman) chiem mot ngan ban sat vach sau, ben canh la mot cap tay chan an trong bong toi chi lo ra anh sang lap loe tu doi mat cay ghep. Ban thay mot ga nhin ro la linh danh thue kiem hai tac tien lai trao doi vai cau roi cham datapad vao nhau. Giao thau hop dong thanh trung cho gioi ngam a?"
+    },
+    "ucbOfferOptionBar": {
+      "opts_en": [
+        "Approach the $ucb_manOrWoman contracting out underworld bounties"
+      ],
+      "opts_vi_old": [
+        "Tiep can tay moi gioi ($ucb_manOrWoman) dang giao lenh truy na ngam"
+      ]
+    },
+    "ucbOfferTextContact": {
+      "en": "\"Would you like to get your hands dirty?\" $HeOrShe bares $hisOrHer teeth in an expression that's too bloodthirsty to be called a smile. \"I've got a few jobs here that might fit your talents.\"",
+      "vi_old": "\"Ban co muon vay ban tay khong?\" Doi phuong nhe rang ra thanh mot ve mat qua khat mau de duoc goi la nu cuoi. \"Toi co vai phi vu o day kha vua voi tai nang cua ban day.\""
+    },
+    "ucbOfferTextBar": {
+      "en": "As you approach, $heOrShe inspects you with professional detachment, subtle cybernetics flickering on the edge of IR. \"An operator, are you? Like getting your hands dirty?\" \n\n$HeOrShe doesn't smile. The expression is closer to a predator baring its teeth.\n\n\"I might be able to arrange a job which matches your... talents,\" $heOrShe says, implants flickering in $hisOrHer eyes.",
+      "vi_old": "Khi ban tien lai, doi phuong soi xet ban voi ve lanh lung chuyen nghiep, nhung bo phan dieu khien sinh hoc tinh vi lap loe gan ranh gioi hong ngoai IR. \"Nguoi trong nghe a? Thich vay ban tay khong?\"\n\nDoi phuong khong cuoi. Net mat do gan voi mot con thu san moi dang nhe nanh hon.\n\n\"Co khi toi thu xep duoc mot phi vu hop voi... tai nang cua ban,\" doi phuong noi, nhung bo phan cay ghep nhap nhay trong anh mat."
+    },
+    "ucbShowBounty": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ucbShowBountyShowShips": {
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "Ask about one of the other targets"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi",
+        "Hoi ve mot muc tieu khac"
+      ]
+    },
+    "ucbShowBountyBar": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "ucbShowBountyShowShipsBar": {
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "Ask about one of the other targets"
+      ],
+      "opts_vi_old": [
+        "Chap nhan",
+        "Tu choi",
+        "Hoi ve mot muc tieu khac"
+      ]
+    },
+    "ucbGoBackSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "Decline - maybe another time"
+      ],
+      "opts_vi_old": [
+        "\"Toi muon mot muc tieu de tho hon.\"",
+        "\"Muc tieu nao cung duoc.\"",
+        "\"Toi kham noi mot muc tieu kho nhan hon.\"",
+        "Tu choi - de dip khac"
+      ]
+    },
+    "ucbGoBackBarSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "Decline - maybe another time"
+      ],
+      "opts_vi_old": [
+        "\"Toi muon mot muc tieu de tho hon.\"",
+        "\"Muc tieu nao cung duoc.\"",
+        "\"Toi kham noi mot muc tieu kho nhan hon.\"",
+        "Tu choi - de dip khac"
+      ]
+    },
+    "CBTrader": {
+      "en": "\"This job is for a trade fleet. The owner needs to receive a stern message.\" \n\n$HeOrShe pulls up what looks like an internal customs inspection order, with attached fleet disposition report. \"We've put in a word to a, ah, friendly officer in the customs department to hold them up for inspection in the $bcb_systemName, $bcb_dist light-years away.\" $HeOrShe smirks, \"Very convenient, that. Less convenient is the patrol on guard to ensure they don't leave too soon, so I'll leave it to you to figure out how to get around that little complication.\"\n\n\"You'll get $bcb_reward credits for taking them out. The time frame is tight - you've got at most $bcb_days days before they get around to the inspection, and then they'll get away. How's that sound?\"",
+      "vi_old": "\"Phi vu nay nham vao mot ham doi thuong buon. Chu cua no can nhan mot thong diep cung ran.\"\n\nDoi phuong mo ra thu trong nhu mot lenh kiem tra hai quan noi bo, kem bao cao phan bo ham doi. \"Chung toi da nho mot, a, vien chuc than thien ben hai quan giu chan chung lai de kiem tra tai $bcb_systemName, cach day $bcb_dist nam anh sang.\" Mot nu cuoi nhech mep thoang qua. \"Rat tien loi, dung khong. Kem tien loi hon la doi tuan tra dung canh de dam bao chung khong roi di qua som, nen toi de ban tu xoay so voi phien phuc nho do.\"\n\n\"Ban se nhan $bcb_reward Credits khi ha chung. Thoi gian kha gap - ban co toi da $bcb_days ngay truoc khi chung kiem tra xong va chuon mat. Nghe duoc chu?\""
+    },
+    "CBPatrol": {
+      "en": "\"Just look at this do-gooder.\" $HeOrShe pulls up a standard ID holo of a military officer in uniform. \"Too upright and honest to know when it's time to compromise a bit to make things easier on everyone. Get paid, look the other way, doesn't hurt anyone who doesn't deserve it, right?\" $personName shakes $hisOrHer head at stubborn law-abiders.\n\n\"$bcb_TargetHeOrShe's commanding a $bcb_patrolFaction patrol fleet operating out of $bcb_targetMarketName in the $bcb_systemName, $bcb_dist light-years away. You'll find $bcb_targetHimOrHer patrolling either near there, a nearby jump-point, or one of their orbital strategic assets like a comm relay and the like.\"\n\n$HeOrShe dismisses the ID holo with a contemptuous flick. \"Take $bcb_targetHimOrHer out. You'll get $bcb_reward credits. I'll give you $bcb_days days to complete the job. Think you can handle that?\"",
+      "vi_old": "\"Cu nhin ten dao duc gia nay xem.\" Doi phuong mo mot anh holo dinh danh chuan cua mot si quan quan doi mac quan phuc. \"Qua ngay thang va liem khiet den muc khong biet luc nao nen nham nhuong mot chut de moi thu de tho cho tat ca. Nhan tien, quay mat di cho khac, chang lam hai ai khong dang bi hai ca, dung khong?\" $personName lac dau ngao ngan truoc nhung ke bam chap luat le.\n\n\"Muc tieu dang chi huy mot ham doi tuan tra $bcb_patrolFaction hoat dong tu $bcb_targetMarketName tai $bcb_systemName, cach day $bcb_dist nam anh sang. Ban se thay doi tuan tra do loanh quanh gan do, tai mot diem nhay lan can, hoac ben mot tai san chien luoc quy dao nhu tram tiep song lien lac va dai loai the.\"\n\nDoi phuong hat tay tat anh holo day khinh bi. \"Khu han di. Ban se nhan $bcb_reward Credits. Toi cho ban $bcb_days ngay de hoan tat. Thay kham noi khong?\""
+    },
+    "CBMercUW": {
+      "en": "$HeOrShe pulls up a blurry holo taken on a docking concourse. \"This particular mercenary has been causing a lot of problems for an operation a friend of mine is running. I'd like to see you solve my friend's problems... for good.\"\n\n$PersonName swipes the holo away and pulls up a sector map, \"We've set $bcb_targetHimOrHer up on a wild goose chase in the $bcb_systemName, only $bcb_dist light-years away. $bcb_TargetHeOrShe thinks $bcb_targetHeOrShe is tracking down a dead-drop of advanced weapons,\" $heOrShe smiles ruthlessly.\n\n\"I'm arranging this as a favor for my friend, and my friend has agreed to pay whoever takes the job $bcb_reward credits. Time to complete is $bcb_days days. Can you take care of it?\"",
+      "vi_old": "Doi phuong mo mot anh holo mo nhoe chup tai mot hanh lang cap cang. \"Ten linh danh thue nay dang gay ra rat nhieu rac roi cho mot cong viec ma mot nguoi ban cua toi dang van hanh. Toi muon ban giai quyet rac roi cho ban toi... vinh vien.\"\n\n$PersonName vuot anh holo di roi mo ban do khu vuc. \"Chung toi da dan du han lao vao mot cuoc san ho vi tai $bcb_systemName, chi cach day $bcb_dist nam anh sang. Han cu ngo minh dang lan theo mot kho giau vu khi tan tien,\" mot nu cuoi tan nhan lo ra.\n\n\"Toi thu xep vu nay nhu mot an hue cho ban minh, va nguoi ban do dong y tra cho ai nhan viec $bcb_reward Credits. Thoi han hoan thanh la $bcb_days ngay. Ban lo duoc chu?\""
+    },
+    "LOCRMremoveBecauseColony": {
+      "en": "Amid the low-priority updates you receive upon entering the colonial datasphere, a minor report is flagged for your attention.",
+      "vi_old": "Giua nhung ban cap nhat muc do uu tien thap ban nhan duoc khi ket noi vao mang du lieu thuoc dia, mot bao cao nho duoc danh dau de ban chu y.",
+      "opts_en": [
+        "View the report"
+      ],
+      "opts_vi_old": [
+        "Xem bao cao"
+      ]
+    },
+    "LOCRMremoveBecauseColony2": {
+      "en": "A small crew of miners, abandoned by their exploration company, was been rescued from the surface of $name.\n\nLeft without pay, they've sold the remains of their survey and survival equipment for basic necessities, and now haunt the landing facilities to seek work in local industry, or as crew on newly arriving ships.\n\nColonial MuniSec is monitoring the situation.",
+      "vi_old": "Mot nhom nho tho mo bi cong ty tham do bo roi da duoc giai cuu tu be mat cua $name.\n\nKhong duoc tra luong, ho da ban so thiet bi khao sat va sinh ton con lai de doi lay nhu yeu pham toi thieu, va hien dang quanh quan quanh khu bai dap de tim viec trong nganh cong nghiep dia phuong, hoac xin lam thuy thu tren cac con tau moi cap ben.\n\nLuc luong MuniSec cua thuoc dia dang theo doi tinh hinh."
+    },
+    "LOCRMstart": {
+      "en": "Upon entering orbit, your comms officer reports \"$PlayerSirOrMadam, we're getting a signal. Point of origin from structure on the surface.\"\n\nSensors takes over the report, \"Scan shows a small power source, several light planetary craft, and robotic drill rigs. Temporary structures. Mining survey?\"",
+      "vi_old": "Vua vao quy dao, si quan lien lac bao cao: \"$PlayerSirOrMadam, chung ta nhan duoc mot tin hieu. Diem phat tu mot cong trinh tren be mat.\"\n\nBo phan cam bien tiep loi: \"May quet ghi nhan mot nguon dien nho, vai phuong tien hanh tinh hang nhe, va cac gian khoan robot. Cong trinh tam thoi. Mot dot khao sat khai khoang chang?\""
+    },
+    "LOCRMstartAgain": {
+      "en": "Your comms officer reports that the signal from the surface is still active. Sensors indicate that the mining survey site is largely intact, a cluster of temporary structures with a significant power source, light planetary craft, and robotic drill rigs.",
+      "vi_old": "Si quan lien lac bao cao tin hieu tu be mat van dang hoat dong. Cam bien cho thay khu vuc khao sat khai khoang van con tuong doi nguyen ven - mot cum cong trinh tam thoi voi nguon dien dang ke, cac phuong tien hanh tinh hang nhe va gian khoan robot."
+    },
+    "LOCRMstartOption": {
+      "opts_en": [
+        "Hail the signal coming from the surface"
+      ],
+      "opts_vi_old": [
+        "Lien lac voi tin hieu phat ra tu be mat"
+      ]
+    },
+    "LOCRMcontact0": {
+      "en": "After a couple of false starts, the comms protocols settle down to establish a fitful connection.",
+      "vi_old": "Sau vai lan ket noi hut, giao thuc lien lac cung on dinh lai va thiet lap duoc mot duong truyen chap chon."
+    },
+    "LOCRMcontact1": {
+      "en": "\"Calling $shipOrFleet in orbit- a connection! Glorious stars!\" Relief washes over the $manOrWoman's face.\n\n\"Signal clear. Are you the commander of the $shipOrFleet in orbit? We're miners, or we were. There was an accident, our main rig blew. Then the company pulled out, they left us here to die!\"\n\n$HeOrShe grimaces in anger and frustration, \"The bloodsuckers said a return trip 'wasn't in the contract' if we couldn't produce. Will you help us return to the core?\"",
+      "vi_old": "\"Goi $shipOrFleet tren quy dao - ket noi duoc roi! Ta on cac vi sao!\" Ve nhe nhom hien ro tren khuon mat $manOrWoman.\n\n\"Tin hieu ro lam. Ban la chi huy cua $shipOrFleet tren quy dao phai khong? Chung toi la tho mo, hay tung la vay. Da xay ra tai nan, gian khoan chinh no tung. Sau do cong ty rut lui, ho bo mac chung toi o day cho chet!\"\n\n$HeOrShe nhan mat day phan uat va bat luc: \"Lu hut mau do noi chuyen tro ve 'khong co trong hop dong' neu chung toi khong tao ra san luong. Ban co the giup chung toi quay ve vung Loi khong?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi_old": [
+        "Tiep tuc"
+      ]
+    },
+    "LOCRMcontact2": {
+      "en": "After a moment of hesitation, $personName quickly adds \"We've got skilled techs, and operators. Lots of spacefaring experience. We'd be happy to crew for the passage home.\"\n\n$HeOrShe uploads a workcrew manifest displaying relevant skills. It would require 136 crew berths to transport the miners.\n\n\"And, um.\" $HeOrShe looks around $hisOrHer temporary shelter. \"There's equipment. At least 12 units of heavy machinery could be recovered. The company just left it behind, so why not take it?\"",
+      "vi_old": "Sau mot thoang ngap ngung, $personName voi vang noi them: \"Chung toi co ky thuat vien va tho van hanh lanh nghe. Rat nhieu kinh nghiem bay vu tru. Chung toi san long lam thuy thu doan de doi lay chuyen di ve nha.\"\n\n$HeOrShe gui len mot danh sach nhan cong ghi ro cac ky nang lien quan. Can 136 giuong thuy thu de van chuyen nhom tho mo nay.\n\n\"Va, um.\" $HeOrShe nhin quanh noi tru an tam bo. \"Con thiet bi nua. Co the thu hoi it nhat 12 don vi may moc hang nang. Cong ty cu the vut lai do thoi, sao khong lay di chu?\""
+    },
+    "LOCRMcontact1again": {
+      "en": "\"Captain!\" The miner $post looks hopeful, but concerned. \"I ask you once again, will you help us return to the core? Although our life support is rated for multiple cycles, it's extremely boring out here.\" $HeOrShe crosses $hisOrHer arms. \"And we're not getting paid.\"",
+      "vi_old": "\"Thuyen truong!\" Nguoi $post tho mo trong day hy vong nhung van khong giau noi ve lo au. \"Toi xin hoi ban lan nua, ban co giup chung toi ve vung Loi khong? Du he thong ho tro su song co the duy tri nhieu chu ky, o ngoai nay chan chet di duoc.\" $HeOrShe khoanh tay lai. \"Ma chung toi chang duoc tra xu nao ca.\""
+    },
+    "LOCRMcontact1againPromise": {
+      "en": "\"Captain!\" The miner $post looks hopeful. \"You came back! Are you ready to help us return to the core worlds? Although our life support is rated for multiple cycles, it's extremely boring out here.\" $HeOrShe crosses $hisOrHer arms. \"And we're not getting paid.\"",
+      "vi_old": "\"Thuyen truong!\" Nguoi $post tho mo trong day hy vong. \"Ban da quay lai! Ban san sang dua chung toi ve cac the gioi vung Loi chua? Du he thong ho tro su song co the duy tri nhieu chu ky, o ngoai nay chan chet di duoc.\" $HeOrShe khoanh tay lai. \"Ma chung toi chang duoc tra xu nao ca.\""
+    },
+    "LOCRMcontact1againIonStorm": {
+      "en": "\"Captain,\" the miner $post looks hesitant. \"You've returned. I trust the... ion storm... was not too disruptive? I ask you once more, will you help us? Although our life support is rated for multiple cycles, it's extremely boring out here.\" $HeOrShe crosses $hisOrHer arms. \"And we're not getting paid.\"",
+      "vi_old": "\"Thuyen truong,\" nguoi $post tho mo to ve e de. \"Ban da quay lai. Toi mong la... con bao ion... khong gay phien toai qua chu? Toi xin hoi ban lan nua, ban co giup chung toi khong? Du he thong ho tro su song co the duy tri nhieu chu ky, o ngoai nay chan chet di duoc.\" $HeOrShe khoanh tay lai. \"Ma chung toi chang duoc tra xu nao ca.\""
+    },
+    "LOCRMcontact2again": {
+      "en": "Per the records already transmitted to you, it will require 136 crew berths to transport these miners. They also offered to recover 12 units of heavy machinery from the worksite.",
+      "vi_old": "Theo ho so da truyen cho ban truoc do, se can 136 giuong thuy thu de van chuyen nhom tho mo nay. Ho cung de nghi thu hoi 12 don vi may moc hang nang tu cong truong."
+    },
+    "LOCRMhubOptWhatMining": {
+      "opts_en": [
+        "\"What were you mining? Was there a survey?\""
+      ],
+      "opts_vi_old": [
+        "\"Cac nguoi dang khai thac gi the? Co bao cao khao sat nao khong?\""
+      ]
+    },
+    "LOCRMhubOptWhoLeftYou": {
+      "opts_en": [
+        "\"Who left you here? What company?\""
+      ],
+      "opts_vi_old": [
+        "\"Ai da bo roi cac nguoi o day? Cong ty nao?\""
+      ]
+    },
+    "LOCRMhubOptMyColony": {
+      "opts_en": [
+        "\"I can take you to my own colony. I could use honest workers.\""
+      ],
+      "opts_vi_old": [
+        "\"Toi co the dua cac nguoi ve thuoc dia cua toi. Toi dang can cong nhan luong thien.\""
+      ]
+    },
+    "LOCRMhubOptTransport": {
+      "opts_en": [
+        "Offer to transport the miners back to civilization"
+      ],
+      "opts_vi_old": [
+        "De nghi dua nhom tho mo quay ve nen van minh"
+      ]
+    },
+    "LOCRMhubOptLeavePromise": {
+      "opts_en": [
+        "\"I can't transport you now, but I promise I'll be back.\""
+      ],
+      "opts_vi_old": [
+        "\"Bay gio toi chua cho cac nguoi di duoc, nhung toi hua se quay lai.\""
+      ]
+    },
+    "LOCRMhubOptBreakingUp": {
+      "opts_en": [
+        "\"Um. Ion storm! Comms uh, breaking up...\""
+      ],
+      "opts_vi_old": [
+        "\"Um. Bao ion! Lien lac, uh, bi nhieu roi...\""
+      ]
+    },
+    "LOCRMhubOptBreakingUpAgain": {
+      "opts_en": [
+        "\"Um. It's another ion storm! Comms uh, breaking up...\""
+      ],
+      "opts_vi_old": [
+        "\"Um. Lai mot con bao ion nua! Lien lac, uh, bi nhieu roi...\""
+      ]
+    },
+    "LOCRMhubOptNoCanDo": {
+      "opts_en": [
+        "\"Sorry, I have urgent business to attend to.\""
+      ],
+      "opts_vi_old": [
+        "\"Xin loi, toi co viec khan cap phai giai quyet.\""
+      ]
+    },
+    "LOCRMleaveLie": {
+      "en": "\"That's strange,\" $heOrShe says. \"We don't detect-\" \n\nYou snap the comms off.",
+      "vi_old": "\"La nhi,\" $heOrShe noi. \"Chung toi dau co phat hien-\"\n\nBan tat phut duong truyen."
+    },
+    "LOCRMleavePromise": {
+      "en": "\"We've got plenty of supplies, so if we don't die of boredom, we'll be waiting.\" $HeOrShe sighs and closes the comm-link.",
+      "vi_old": "\"Chung toi du nhu yeu pham, nen neu khong chet vi chan thi se cu doi ban o day.\" $HeOrShe tho dai roi ngat kenh lien lac."
+    }
+  }
+}

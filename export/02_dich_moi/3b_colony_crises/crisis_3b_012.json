@@ -1,0 +1,351 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "translate_new",
+    "part": "crisis_3b_012",
+    "count": 74
+  },
+  "items": {
+    "imoinuUmbraGoStay": {
+      "en": "\"Whatever.\" She scowls. \"I didn't even ask for your help!\"\n\n\"And what have you ever done? Acted the hired killer for execs and admirals? Profited from the organs harvested from the desperate masses?\"\n\n\"I don't need your lecture.\" She slams the cut-off."
+    },
+    "ImoinuUmbraNotHelpful": {
+      "en": "Imoinu holds up a hand.\n\n\"I understand that you're trying to help, but building a revolutionary movement is more than just collecting completely random people.\"\n\n\"Well,\" she reconsiders, \"It's a part of it, I guess. But I don't need you for that. Well-\"\n\nShe lets out an exasperated breath.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraNotHelpful2": {
+      "en": "\"If you want to bring volunteers to the ARC and the United Front, that is helpful and I appreciate your contribution to the struggle. But you don't need to tell me about every stray you picked up on your way to Askonia.\"\n\n\"If you have credits, supplies, heavy weapons, or recruits... yes, we'll accept them gladly and with thanks. That's how you can help.\""
+    },
+    "imoinuUmbraOfferHelpTooSoon": {
+      "en": "\"I thank you for your offer, captain, but I'm still arranging distribution of your previous contribution. It takes about a month to get everything where it needs to go.\"\n\nShe pauses, hesitant. Then explains, the frustration clear in her expression.\n\n\"The problem is if we stockpile too much materiel... it starts to 'get lost'. We work with a large number of individuals who are not... as ideologically committed to the ARC, and to the uprising, as I'd prefer.\""
+    },
+    "imoinuUmbraOfferHelpTooSoonSDR": {
+      "en": "\"I thank you for your offer, captain, but I'm still arranging distribution of your previous contribution. It'll take about two days to get everything where it needs to go.\"\n\nShe pauses, hesitant. Then explains, the frustration clear in her expression.\n\n\"The problem is if we stockpile too much materiel... it starts to 'get lost'. We work with a large number of individuals who are not... as ideologically committed to the ARC, and to the uprising, as I'd prefer.\""
+    },
+    "imoinuUmbraOfferHelpFirstTime": {
+      "en": "She perks up. \"Yes!\"\n\n\"We need all the help we can get! Fuel, supplies and no, not credits exactly...\"\n\nImoinu looks at you, her eyes hard.\n\n\"If we're going to launch an uprising against the tyrant from every polity he's put under his boot, we're going to need weapons. Heavy weapons.\""
+    },
+    "imoinuUmbOfferHelpFirstTimeDuring": {
+      "en": "\"Yes!\" She perks up. \"We need all the help we can get! Fuel, supplies and no, not credits exactly...\"\n\nImoinu looks at you, eyes hard.\n\n\"We're fighting against those tyrants in every polity they've stamped their boots over. We need weapons, heavy weapons. And fuel, and supplies.\""
+    },
+    "imoinuUmbraOfferHelp": {
+      "en": "She perks up. \"Yes. Absolutely.\"\nOR\n\"It would be much appreciated,\" she says."
+    },
+    "imoinuUmbraOfferHelpB": {
+      "en": "She looks at you suspiciously.\n\n\"Why? Aren't you just another bloody-handed mercenary for a choose-your-flavor imperialist?\""
+    },
+    "imoinuUmbraOfferHelpBoptsA": {
+      "opts": [
+        "\"The truth is Reynard Hannan wants to annoy your grandmother. So here I am.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsB": {
+      "opts": [
+        "\"Maybe I am. But I want to destroy the Sindrian Diktat, too\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsC": {
+      "opts": [
+        "\"Perhaps, but I want to destroy Dolos Macario. Personally. For vengeance.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsD": {
+      "opts": [
+        "\"Yes. And Orcus Rao ordered this bloody-handed merc to help you.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsNope": {
+      "opts": [
+        "\"Fine. Never mind.\" (back)"
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsAsel": {
+      "en": "She looks appalled. And amused.\n\n\"Incredible. Our 'betters' are so petty. The lengths they'll go to sabotage within their own class!\"\n\nImoinu shrugs while rolling her eyes.\n\n\"Well if it means you're willing to arm the uprising, I'll take it.\"",
+      "opts": [
+        "\"Then we're agreed.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsBsel": {
+      "en": "\"Well,\" she's still reserved. \"I suppose it doesn't matter if the ideological basis for your motivation is unsound... weapons are weapons. And if you're willing to arm the uprising, I'll accept them.\"\n\n\"Just don't,\" an accusing finger appears, \"think I'll sell out the revolution for lucre.\"",
+      "opts": [
+        "\"Then we're agreed.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsCsel": {
+      "en": "\"Well,\" she's still reserved. \"I suppose it doesn't matter if your motivations are a perverse sublimination of ownerist grievance psychology... weapons are weapons. And if you're willing to arm the uprising, I'll accept them.\"\n\n\"Just don't,\" an accusing finger appears, \"think I'll sell out the revolution for lucre.\"",
+      "opts": [
+        "\"Then we're agreed.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpBoptsDsel": {
+      "en": "She looks shocked by your words at first, but shock is quickly overcome by cynical amusement.\n\n\"I see. One of the aristocratic military caste employed by one faction of ownerist warmongers is seeking advantage over another.\"\n\n\"If it means you're going to arm the uprising,\" Imoinu says with a shrug, \"I'll take it.\"",
+      "opts": [
+        "\"Then we're agreed.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpAccepted": {
+      "en": "\"Agreed.\" She nods, allowing a smile to slip through her well-practiced expression of revolutionary stoicism. \"I'll take your weapons.\""
+    },
+    "DEVimoinuARCoffersReset": {
+      "opts": [
+        ">> (dev) reset ARC offer timer"
+      ]
+    },
+    "DEVimoinuARCoffersReset2": {
+      "en": "DONE\n\nYou can now give more stuff to Imoinu."
+    },
+    "DEVimoinuFulfillAllARCoffers": {
+      "opts": [
+        ">> (dev) fulfill all ARC requests"
+      ]
+    },
+    "DEVimoinuFulfillAllARCoffers2": {
+      "en": "DONE\n\n(Note that this doesn't add unrest if fired during the civil war.)"
+    },
+    "imoinuARCacknowledgeFuel": {
+      "en": "\"The fuel you've given is already bringing in more weapons and recruits. And we're running hit-and-run operations on Diktat convoys further out than ever!\""
+    },
+    "imoinuARCacknowledgeWeapons": {
+      "en": "\"I've managed to smuggle most of the weapons to cells on Volturn and Sindria,\" she grins. \"When we rise, their bunkers and mechs will fall.\" "
+    },
+    "imoinuARCacknowledgeWeaponsB": {
+      "en": "\"I've managed to smuggle most of the weapons to cells on Volturn and Sindria,\" she grins. \"The bootlickers in their bunkers and mechs are already discovering that they're not so invincible as they thought.\" "
+    },
+    "imoinuARCacknowledgeSupplies": {
+      "en": "\"I got the supplies out - most of them - to comrades across the system.\" She looks quite earnest, as she speaks. \"Thanks to you, they'll be ready for the uprising.\""
+    },
+    "imoinuARCofferWeapons": {
+      "opts": [
+        "Give 40 units of heavy armaments"
+      ]
+    },
+    "imoinuARCofferFuel": {
+      "opts": [
+        "Give 250 units of fuel"
+      ]
+    },
+    "imoinuARCofferSupplies": {
+      "opts": [
+        "Give 200 units of supplies"
+      ]
+    },
+    "imoinuARCofferBack": {
+      "opts": [
+        "\"Maybe another time.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpFuel2": {
+      "en": "\"Thank you $playerName,\" she says.\n\n\"Fuel will allow the ARC to bring in comrades from the rest of the Core Worlds, as well as smuggle weapons and supplies.\" \n\nA feral smile grows, \"And raid the fleets of the tyrant Andrada!\""
+    },
+    "imoinuUmbraOfferHelpFuel2b": {
+      "en": "\"Thank you $playerName,\" she says.\n\n\"Fuel will allow the ARC to bring in comrades from the rest of the Core Worlds, as well as smuggle weapons and supplies.\" \n\nA feral smile grows, \"And raid the fleets of the Andrada tyrants!\""
+    },
+    "imoinuUmbraOfferHelpSupplies": {
+      "en": "\"Thank you, $playerName,\" she says.\n\n\"I'll ensure these supplies get to ships carrying out ARC missions, and to the underground resistance fighters.\""
+    },
+    "imoinuUmbraOfferHelpWeapons": {
+      "en": "\"Thank you, $playerName. We've been desperate for heavy weapons from the start - these'll allow us to hit back.\n\nA vicious smile grows, \"And hard.\" "
+    },
+    "imoinuUmbraOfferHelpDoneCheckA": {
+      "en": "She nods."
+    },
+    "imoinuUmbraOfferHelpDoneCheckB": {
+      "en": "She pauses for a moment, self-conscious.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "imoinuUmbraOfferHelpDoneCheckC": {
+      "en": "She nods."
+    },
+    "imoinuUmbraOfferHelpDoneCheckD": {
+      "en": "She pauses for a moment, self-conscious.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbraOfferHelpDoneCheck2": {
+      "en": "\"You've been an invaluable help to the resistance,\" she says, \"but there's not much more you can do for us on Umbra.\"\n\n\"If you can use any of your influence, your abilities, to advance the cause through other contacts, organizations...\"\n\n\"As for me, I've got work to do. She looks grimly determined, despite her youth. \"The general uprising of the United Front isn't going to launch itself!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "ImoinuUmbOfferHelpDoneCheck2during": {
+      "en": "\"You're an invaluable help to the resistance,\" she says, \"but there's not much more you can do for us on Umbra.\"\n\n\"If you can use any of your influence, your abilities, to fight for the uprising through other contacts, organizations...\"\n\n\"As for me, I've got work to do. She looks grimly determined, despite her youth. \"This war for liberation from the tyrrany of Andradas isn't going to fight itself.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "imoinuUmbraOfferHelpAllDone2": {
+      "en": "\"When the time is right,\" she grins, \"You'll be able to see the fireworks from Kazeron.\"\n\nImoinu clears her throat.\n\n\"I'd... be proud to call you my comrade, captain,\" she says. \"Thank you.\"",
+      "opts": [
+        "\"You're welcome. I'll be watching for those fireworks.\"",
+        "\"Death to Andrada, comrade.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpAllDone2during": {
+      "en": "\"You're going to be able to see the fireworks from Kazeron,\" she says with a grin.\n\nImoinu clears her throat.\n\n\"I'd... be proud to call you my comrade, captain,\" she says. \"Thank you.\"",
+      "opts": [
+        "\"You're welcome. I'll be watching for those fireworks.\"",
+        "\"Death to Andradas, comrade.\""
+      ]
+    },
+    "imoinuUmbraOfferHelpAllDone3a": {
+      "en": "She nods.\n\n\"Until then.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "imoinuUmbraOfferHelpAllDone3b": {
+      "en": "She smiles.\n\n\"Death to Andradas!\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "kpAudienceStart": {
+      "en": "Kanta's gauntlet slams against the side of her throne, crashing through the murmur of the court like thunder. Again she slams the throne, then once more, leaving a painful echo.\n\nWarlord Kanta speaks, like the voice of a heavy combat walker if it could speak, harmonics buzzing through your bones.\n\n\"What tribute have you brought us? What gift will sate us?\"\n\nCydonia leans in close, acidic breath wafting over you. \"The warlord's protection is not easily gained. Do not offend her with unworthy dross,\" he hisses."
+    },
+    "kp100k": {
+      "opts": [
+        "One hundred thousand credits"
+      ]
+    },
+    "kp100k_Sel": {
+      "en": "\"Paltry, plebeian, pathetic,\" Cydonia hisses at you, \"A beggar's sum, unworthy of the mighty Kanta!\" he shouts, spittle flying.\n\nThe court shouts and jeers at your pitiable offer."
+    },
+    "kp1mil": {
+      "opts": [
+        "One million credits"
+      ]
+    },
+    "kp1milSel": {
+      "en": "\"Hm,\" the doctor ponders, then looks to Kanta, whose obsidian gaze acknowledges him.\n\n\"One million credits,\" says Cydonia with an unusual affect, then adds \"Dull, very dull. But a queenly sum nonetheless.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpLeonidas": {
+      "opts": [
+        "The cryosleeping body of Leonidas, clone of Philip Andrada"
+      ]
+    },
+    "kpLeonidas_sel": {
+      "en": "The doctor's eyebrows raise, his interest obviously piqued. He looks furtively at Kanta, as if any expression by hateful domination could be gleaned from her mask-face.\nHe licks his lips and-\n\n\"The Lion's Blood,\" Kanta's voice rumbles like a mining drill. \"The Lion's heir. One of so few, so few remaining...\" Her voice drops several octaves, then continues as pure noise, a rumbling in your chest. Kanta's court shuffles uncomfortably.\n\nIf her ceramic-armor mask could show pleasure, that is what you think it would be doing now. And it is answer enough.\n\nAs for what nightmares await sleeping Leonidas... you put that question far from your mind.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpLobster": {
+      "opts": [
+        "A thousand units of Volturnian Lobster"
+      ]
+    },
+    "kpLobsterSel": {
+      "en": "\"A thousand units of Andrada's best, how...\" the doctor pauses, quickly glancing to the black eyes of Kanta for confirmation. \n\n\"...delightful,\" Cydonia concludes as if he was going to say it all along. \"It will bring pleasure to our warlord-queen to vex Andrada's customs ministry with the mystery of how so many of his cold-blooded spawn slithered from his grasp.\"\n\nFor her part, Kanta nods, apparently satisfied, though it is impossible to know through her mask of a face.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpOmega": {
+      "opts": [
+        "A $foundWeaponName, glorious engine of destruction"
+      ]
+    },
+    "kpOmegaSel": {
+      "en": "\"Oh, oh, th-\" Cydonia almost bounces with excitement, but his mewling is crushed by Kanta's synthesized voice.\n\n\"A weapon of transcendent power,\" she booms. \"A beautiful thing. THIS. Is a gift worthy of Kanta.\" Her dark eyes scan the crowds accusingly, demanding someone match this prize. None can.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpHamatsu": {
+      "opts": [
+        "The ISS Hamatsu, a ship of great sentimental value to Callisto Ibrahim"
+      ]
+    },
+    "kpHamatsuSel": {
+      "en": "\"This, this bucket of bolts is unfit for the lowest scavenger following in a pirate's wake,\" Cydonia starts working himself into a lather. \"-Let alone a Queen!\"\n\nKanta stands with a clank and the doctor drops into a confused silence. Kanta's synthesized voice bursts like a roar: \"Your cruelty is subtle, and impressive. It will please us to take Ibrahim's most treasured ship. We shall have it overhauled and used to plunder the weak. Each prize, each victory taken will wound her.\"\n\nThe artificial words drip with pleasure; it is an intimate view into Kanta's psyche, and her court shuffles uncomfortably. Cydonia stutters as he makes arrangements, clearly displeased.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpZiggurat": {
+      "opts": [
+        "A Ziggurat-class starship, the only one of its kind"
+      ]
+    },
+    "kpZigguratSel": {
+      "en": "\"Ah, ah ah,\" Cydonia's throat makes an uncomfortable noise. \"A truly unique specimen, a fitting trophy from Tri-Tachyon! Beautiful, my queen-\"\n\n\"NO.\" Kanta's denial overwhelms Cydonia's mewling praise. \"That,\" she booms, \"Is a fool's prize. Desired beyond all reason by the factions, and others; it invites disaster from this world and those unknown.\"\n\nShe sits with finality, and her last words echo in the court-chamber, which has gone oddly quiet but for a wash of fearful susurration. Kanta is not much known for natural philosophy; her courtiers speculate at her implication."
+    },
+    "kpRemnantCap": {
+      "opts": [
+        "The $foundShipName, a $foundShipClass"
+      ]
+    },
+    "kpRemnantCapSel": {
+      "en": "\"That? So garish, so useless,\" Cydonia sputters, \"And expensive. It would require an AI-core and special technicians to keep working at all. Think of the expense, and-\"\n\nKanta's voice rolls over Cydonia's whining like thunder: \"Glorious!\"\n\n\"It shall be a monument to Tri-Tachyon's betrayal,\" she booms, \"And to Hegemony weakness. We shall display it proudly, and invite them to remove their shame. They will cringe in fear!\" ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpRemnantTrophyDesc": {
+      "en": "A Remnant capital ship, your gift to the pirate queen, has been hollowed of its valuable parts and crudely affixed to the exterior of Kanta's Den like a garish hunting trophy."
+    },
+    "kpDroneReplicator": {
+      "opts": [
+        "A Domain-era Combat Drone Replicator"
+      ]
+    },
+    "kpDroneReplicatorSel": {
+      "en": "The core of the drone replicator is dragged into the court on an agrav sled and the specs read aloud at Cydonia's instructions by some kind of lead technician.\n\nCertain phrases stand out: \"autonomous hunter-killer\", \"exploding-tip fragmentation\", \"semi-lethal crowd-control escalation\",  \"adjustable potency chemical irritant\", \"30,000 rounds-per-minute\", \"excruciating burning sensation\".\n\nKanta nods along, seemingly enthralled. Cydonia glances between you and her, ensuring that he is following the lead of his queen.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpDroneReplicatorSel2": {
+      "en": "As the reading is finished, Cydonia exchanges one last look with Kanta then turns approvingly to the technician. \"Take it to The Arena!\" he shouts, and Kanta's court erupts with thunderous shouts and stomps.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpDealmaker": {
+      "opts": [
+        "A Domain-era Dealmaker Holosuite, adaptable for medical experiments"
+      ]
+    },
+    "kpDealmakerSel": {
+      "en": "Kanta blasts her synthetic approval, \"YES. A delightful toy for my Cydonia, for his little experiments, his playthings. Won't they amuse us?\" With a creak of metal and clatter of beads and trophies, Kanta turns to look upon Cydonia. \n \nHe seems to shrink, \"Y- yes, my queen. I'm sure- I suppose it could be... repurposed for my needs. There will be less need for live... subjects, I suppose.\"\n\nThe 'doctor' looks crestfallen at this development. It would seem that Kanta doesn't notice, or care.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "kpCorruptedForge": {
+      "opts": [
+        "A corrupted Domain-era Nanoforge"
+      ]
+    },
+    "kpCorruptedForgeSel": {
+      "en": "\"That?\" Cydonia's face contorts into a seemingly impossible sneer. \"You can find junk like that in half the ruins in the fringe systems alone! It's a lump of technological excrement passed by the dying idiot-corpse of the Domain!\" \n\nHe's either ignorant or lying about the rarity and value of even a damaged nanoforge. Many in the crowd of pirates know it, too, by their dark expressions and grumbling - but there is only one who may question Cydonia's judgment.\n \nKanta looks on, impassive. Bored, almost, if her moods could be divined by the subtle shift and hum of her augments."
+    },
+    "kpPlanetkiller": {
+      "opts": [
+        "A Domain-era Planetkiller"
+      ]
+    },
+    "kpPlanetkillerSel": {
+      "en": "Cydonia looks uncertain, glances at Kanta, then back to you. His mouth opens, and you hear a grinding, throbbing sound. It builds, louder. Laughter.\n\nKanta stands, laughing. Then stops; black eyes fixed on you. Cydonia and the court are frozen silent, awaiting her mercurial judgment.\n\n\"It is a beautiful thing you offer,\" she booms at you in synth-voice. \"But a predator's weapon is not terracide. Keep it. And be pursued by small men dreaming dreams of death to the end of the Arm of Perseus.\"\n\nCydonia, and the court, bow at her judgment; murmuring."
+    },
+    "kpPristineForge": {
+      "opts": [
+        "A pristine Domain-era Nanoforge, a true rarity"
+      ]
+    },
+    "kpPristineForgeSel": {
+      "en": "\"I... I, yes, yes\" Cydonia caresses the specifications you transmitted to his datapad. He capers around the grim totems surrounding Kanta's throne and excitedly shows her the screen. Her attention is, for a moment, laser-focused. Her court of pirates murmur and whisper.\n\nFinally, Kanta's gauntleted hand, strength enhanced by cybernetics, shoves Cydonia away like a dewy-eyed lapdog. He nearly topples from the platform, but manages to recover his balance.\n\nKanta stands with a clank, the hum of her synthetic voice grows, a raw buzz, in anticipation of her proclamation.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "add_diacritics",
+    "part": "hull_mods_003",
+    "count": 96
+  },
+  "items": {
+    "hull_mods.csv::expanded_cargo_holds::sModDesc": {
+      "en": "Doubles the cargo capacity increase and, for civilian hulls, negates the maintenance cost increase.",
+      "vi_old": "Gap doi muc tang suc chua hang hoa; voi tau dan su con xoa muc tang chi phi bao tri."
+    },
+    "hull_mods.csv::hiressensors::name": {
+      "en": "High Resolution Sensors",
+      "vi_old": "Cam Bien Phan Giai Cao"
+    },
+    "hull_mods.csv::hiressensors::short": {
+      "en": "Increases fleet's sensor range.",
+      "vi_old": "Tang tam radar ham doi."
+    },
+    "hull_mods.csv::hiressensors::sModDesc": {
+      "en": "Increases the ship's in-combat vision range by %s/%s/%s/%s, based on hull size.",
+      "vi_old": "Tang %s/%s/%s/%s tam nhin trong tran cua tau tuy co than tau."
+    },
+    "hull_mods.csv::insulatedengine::name": {
+      "en": "Insulated Engine Assembly",
+      "vi_old": "Cum Dong Co Cach Nhiet"
+    },
+    "hull_mods.csv::insulatedengine::desc": {
+      "en": "Increases the durability of the ship's engines by %s, and the ship's hull integrity by %s.\r\n\r\nThe ship's sensor profile is also reduced by %s.",
+      "vi_old": "Tang %s do ben dong co, %s than tau, va giam %s do lo radar cua tau."
+    },
+    "hull_mods.csv::insulatedengine::short": {
+      "en": "Makes engines harder to disable, lowers sensor profile.",
+      "vi_old": "Dong co kho hong, giam do lo radar."
+    },
+    "hull_mods.csv::insulatedengine::sModDesc": {
+      "en": "Increases engine durability by a further %s, and Increases the sensor profile reduction to %s.",
+      "vi_old": "Tang them %s do ben dong co va nang muc giam do lo radar len %s."
+    },
+    "hull_mods.csv::militarized_subsystems::name": {
+      "en": "Militarized Subsystems",
+      "vi_old": "He Thong Quan Su Hoa"
+    },
+    "hull_mods.csv::militarized_subsystems::desc": {
+      "en": "Removes the penalties from a civilian-grade hull, and increases maximum burn level by %s.\r\n\r\nIncreases minimum crew required by %s.",
+      "vi_old": "Xoa diem tru cua than tau dan su va tang %s toc do bay (Burn) toi da.\r\n\r\nTang %s so thuy thu toi thieu."
+    },
+    "hull_mods.csv::militarized_subsystems::short": {
+      "en": "Removes sensor penalties, increases maximum burn level, increases crew required.",
+      "vi_old": "Bo diem tru radar, tang toc do bay (Burn) va thuy thu toi thieu."
+    },
+    "hull_mods.csv::militarized_subsystems::sModDesc": {
+      "en": "Negates the increased crew requirements.",
+      "vi_old": "Xoa bo muc tang thuy thu yeu cau."
+    },
+    "hull_mods.csv::recovery_shuttles::name": {
+      "en": "Recovery Shuttles",
+      "vi_old": "Thuyen Truc Vot"
+    },
+    "hull_mods.csv::recovery_shuttles::desc": {
+      "en": "Allows up to an extra %s/%s/%s/%s fighter pilots to be recovered after combat, depending on hull size. Not all pilots are guaranteed to be recovered.\r\n\r\nThe ship does not need to be deployed into combat to participate in fighter pilot recovery.",
+      "vi_old": "Cuu them toi da %s/%s/%s/%s phi cong tiem kich sau tran tuy co than tau (khong dam bao cuu het).\r\n\r\nKhong can cho tau ra tran van co tac dung."
+    },
+    "hull_mods.csv::recovery_shuttles::short": {
+      "en": "Reduces fleetwide fighter pilot casualties.",
+      "vi_old": "Giam thuong vong phi cong tiem kich toan ham doi."
+    },
+    "hull_mods.csv::recovery_shuttles::sModDesc": {
+      "en": "Increases number of fighter pilots recovered by %s.",
+      "vi_old": "Tang them %s so phi cong tiem kich duoc cuu."
+    },
+    "hull_mods.csv::solar_shielding::name": {
+      "en": "Solar Shielding",
+      "vi_old": "Tam Chan Buc Xa"
+    },
+    "hull_mods.csv::solar_shielding::desc": {
+      "en": "Originally developed by Diktat engineers after spending cycles dealing with the unique conditions of the inner Askonia system. Decreases the effect operating in a solar corona has on combat readiness by %s; also has the same effect against storms in deep hyperspace.\r\n\r\nIn combat, reduces energy damage taken by %s.",
+      "vi_old": "Giam %s tac hai cua vanh nhat hoa (solar corona) va bao Hyperspace len do san sang chien dau (CR).\r\n\r\nTrong tran, giam %s sat thuong nang luong nhan vao."
+    },
+    "hull_mods.csv::solar_shielding::short": {
+      "en": "Reduces effect of being in corona and energy damage taken.",
+      "vi_old": "Khang bao/corona va giam sat thuong nang luong."
+    },
+    "hull_mods.csv::solar_shielding::sModDesc": {
+      "en": "Increases the protection from solar coronae and similar hazards to %s.",
+      "vi_old": "Nang muc chong chiu corona va moi nguy hiem tuong tu len %s."
+    },
+    "hull_mods.csv::surveying_equipment::name": {
+      "en": "Surveying Equipment",
+      "vi_old": "Thiet Bi Khao Sat"
+    },
+    "hull_mods.csv::surveying_equipment::desc": {
+      "en": "Reduces the heavy machinery and supplies required to perform surveys by %s/%s/%s/%s depending on hull size, down to a minimum of %s for each.",
+      "vi_old": "Giam %s/%s/%s/%s may moc hang nang va vat tu khi khao sat hanh tinh tuy co than tau (toi thieu %s moi loai)."
+    },
+    "hull_mods.csv::surveying_equipment::short": {
+      "en": "Reduces resource requirements for surveying.",
+      "vi_old": "Giam tai nguyen ton khi khao sat."
+    },
+    "hull_mods.csv::surveying_equipment::sModDesc": {
+      "en": "Increases the survey cost reduction by %s.",
+      "vi_old": "Tang them %s muc giam chi phi khao sat."
+    },
+    "hull_mods.csv::terminator_core::name": {
+      "en": "Terminator Core",
+      "vi_old": "Loi Terminator"
+    },
+    "hull_mods.csv::terminator_core::desc": {
+      "en": "Gives all point-defense weapons the ability to identify - and ignore - decoy flares. In addition, all weapons get the best possible target leading, regardless of combat readiness, all damage to missiles and fighters is increased by %s, and beam weapon range is increased by %s units.",
+      "vi_old": "Moi vu khi phong thu (PD) bo qua phao sang. Moi vu khi ngam don dau chuan nhat bat ke do san sang chien dau (CR), tang %s sat thuong len ten lua va tiem kich, va tang %s don vi tam ban beam."
+    },
+    "hull_mods.csv::shared_flux_sink::name": {
+      "en": "Shared Flux Sink",
+      "vi_old": "Bo Tan Flux Dung Chung"
+    },
+    "hull_mods.csv::shared_flux_sink::desc": {
+      "en": "Handles %s of the flux dissipation of all attached modules. If modules are lost during battle, the extra flux dissipation is redistributed among the remaining modules. Up to %s of this extra dissipation applies to hard flux.",
+      "vi_old": "Ganh %s toc do xa Flux cua cac module gan kem. Khi module vo, phan xa Flux du duoc chia cho cac module con lai (toi da %s ap dung cho hard Flux)."
+    },
+    "hull_mods.csv::shared_flux_sink::short": {
+      "en": "Flux/hard flux dissipation bonus as modules are lost.",
+      "vi_old": "Tang toc do xa Flux/hard Flux khi mat module."
+    },
+    "hull_mods.csv::stealth_minefield::name": {
+      "en": "Stealth Minefield",
+      "vi_old": "Bai Min Tang Hinh"
+    },
+    "hull_mods.csv::stealth_minefield::desc": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi_old": "Min tu dong tan cong tau dich trong tran."
+    },
+    "hull_mods.csv::stealth_minefield::short": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi_old": "Min tan cong tau dich trong tran."
+    },
+    "hull_mods.csv::stealth_minefield_lt::name": {
+      "en": "Stealth Minefield - Low Tech",
+      "vi_old": "Bai Min Tang Hinh - Low Tech"
+    },
+    "hull_mods.csv::stealth_minefield_lt::desc": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi_old": "Min tu dong tan cong tau dich trong tran."
+    },
+    "hull_mods.csv::stealth_minefield_lt::short": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi_old": "Min tan cong tau dich trong tran."
+    },
+    "hull_mods.csv::bdeck::name": {
+      "en": "B-Deck",
+      "vi_old": "Tang B"
+    },
+    "hull_mods.csv::bdeck::desc": {
+      "en": "Once per combat, when the fighter replacement rate reaches %s, the fighter launch bays are switched over to operate from a \"B-Deck\".\r\n\r\nStandby fighters are launched to rapidly bring the wings back up to full strength, and the fighter replacement rate is set to %s.",
+      "vi_old": "Moi tran 1 lan, khi ty le thay the tiem kich tut xuong %s, boong chuyen sang \"B-Deck\".\r\n\r\nLap tuc phong phi doi du bi cho du quan so va dat lai ty le thay the thanh %s."
+    },
+    "hull_mods.csv::bdeck::short": {
+      "en": "Launches fresh wing once per combat and replenishes the replacement rate.",
+      "vi_old": "Xa phi doi du bi 1 lan moi tran va hoi ty le thay the."
+    },
+    "hull_mods.csv::chassis_storage::name": {
+      "en": "Fighter Chassis Storage",
+      "vi_old": "Kho Khung Fighter"
+    },
+    "hull_mods.csv::chassis_storage::desc": {
+      "en": "Fighter replacement rate does not go down when fighters are lost.",
+      "vi_old": "Ty le thay the tiem kich khong tut khi mat tiem kich."
+    },
+    "hull_mods.csv::chassis_storage::short": {
+      "en": "Fighter replacement rate does not go down.",
+      "vi_old": "Ty le thay the tiem kich khong bao gio tut."
+    },
+    "hull_mods.csv::shield_always_on::name": {
+      "en": "Shield Always On",
+      "vi_old": "Shield Luon Bat"
+    },
+    "hull_mods.csv::shield_always_on::short": {
+      "en": "Forces shield to stay on. Hidden, doesn't need description or icon.",
+      "vi_old": "Ep khien luon bat. An, khong can mo ta hay icon."
+    },
+    "hull_mods.csv::missile_reload::name": {
+      "en": "Missile Autoforge",
+      "vi_old": "Lo Duc Ten Lua"
+    },
+    "hull_mods.csv::missile_reload::desc": {
+      "en": "An autoforge inside the ship periodically fully reloads the magazines of all missile weapons.",
+      "vi_old": "Autoforge trong tau dinh ky nap day lai dan cho moi ten lua."
+    },
+    "hull_mods.csv::missile_reload::short": {
+      "en": "Periodically reloads all missile weapons.",
+      "vi_old": "Dinh ky nap day lai moi ten lua."
+    },
+    "hull_mods.csv::shielded_holds::name": {
+      "en": "Shielded Cargo Holds",
+      "vi_old": "Khoang Hang Co Chan"
+    },
+    "hull_mods.csv::shielded_holds::desc": {
+      "en": "Commonly found on ships that can't always rely on shields to protect their cargo from cosmic radiation. Only a few tweaks are needed to have the shielding confound long-range cargo scans, reducing the probability of contraband being detected.",
+      "vi_old": "Lop chan buc xa lam nhieu may quet tam xa, giam nguy co bi bat hang cam (contraband)."
+    },
+    "hull_mods.csv::shielded_holds::short": {
+      "en": "Improves chance to avoid detection of contraband.",
+      "vi_old": "Giam nguy co bi soi thay hang cam."
+    },
+    "hull_mods.csv::repair_gantry::name": {
+      "en": "Salvage Gantry",
+      "vi_old": "Gian Truc Vot"
+    },
+    "hull_mods.csv::repair_gantry::desc": {
+      "en": "Increases the resources gained from salvaging abandoned stations, derelicts, floating hulks, and other such by %s/%s/%s/%s, depending on hull size. Only affects the recovery of common resources such as fuel and supplies, and not rare items like blueprints. In addition, %s of the bonus applies to post-battle salvage.",
+      "vi_old": "Tang %s/%s/%s/%s tai nguyen thu duoc khi truc vot (tram bo hoang, xac tau...) tuy co than tau. Chi tinh tai nguyen thuong (nhien lieu, vat tu...), khong tinh do hiem nhu blueprint. Cong them %s bonus cho truc vot sau tran."
+    },
+    "hull_mods.csv::repair_gantry::short": {
+      "en": "Increases resources gained from salvage.",
+      "vi_old": "Tang tai nguyen khi truc vot."
+    },
+    "hull_mods.csv::phasefield::name": {
+      "en": "Phase Field",
+      "vi_old": "Truong Phase"
+    },
+    "hull_mods.csv::phasefield::desc": {
+      "en": "The ship is able to run a low-grade phase field for extended periods of time, reducing its effective sensor profile by %s.",
+      "vi_old": "Duy tri truong Phase nhe lau dai, giam %s do lo radar cua tau."
+    },
+    "hull_mods.csv::phasefield::short": {
+      "en": "Reduces fleetwide sensor profile.",
+      "vi_old": "Giam do lo radar toan ham doi."
+    },
+    "hull_mods.csv::fluxshunt::name": {
+      "en": "Flux Shunt",
+      "vi_old": "Mach Re Flux"
+    },
+    "hull_mods.csv::fluxshunt::desc": {
+      "en": "Allows the ship to dissipate hard flux at %s of the normal rate while shields are on.",
+      "vi_old": "Cho phep xa hard Flux o muc %s toc do thuong ngay ca khi dang bat khien."
+    },
+    "hull_mods.csv::fluxshunt::short": {
+      "en": "Allows dissipation of hard flux while shields are up.",
+      "vi_old": "Van xa duoc hard Flux khi bat khien."
+    },
+    "hull_mods.csv::civgrade::name": {
+      "en": "Civilian-grade Hull",
+      "vi_old": "Than Tau Dan Su"
+    },
+    "hull_mods.csv::civgrade::desc": {
+      "en": "Increases sensor profile by %s. Reduces sensor strength by %s.",
+      "vi_old": "Tang %s do lo radar va giam %s suc manh radar."
+    },
+    "hull_mods.csv::civgrade::short": {
+      "en": "Increases sensor profile, reduces sensor strength.",
+      "vi_old": "Tang do lo radar, giam tam radar."
+    },
+    "hull_mods.csv::high_maintenance::name": {
+      "en": "High Maintenance",
+      "vi_old": "Bao Tri Cao"
+    },
+    "hull_mods.csv::high_maintenance::desc": {
+      "en": "Increases the monthly maintenance supply cost by %s.",
+      "vi_old": "Tang %s vat tu bao tri hang thang."
+    },
+    "hull_mods.csv::high_maintenance::short": {
+      "en": "Increases maintenance cost.",
+      "vi_old": "Tang chi phi bao tri."
+    },
+    "hull_mods.csv::low_maintenance::name": {
+      "en": "Low Maintenance",
+      "vi_old": "Bao Tri Thap"
+    },
+    "hull_mods.csv::low_maintenance::desc": {
+      "en": "Reduces the monthly maintenance supply cost by %s.",
+      "vi_old": "Giam %s vat tu bao tri hang thang."
+    },
+    "hull_mods.csv::low_maintenance::short": {
+      "en": "Reduces maintenance cost.",
+      "vi_old": "Giam chi phi bao tri."
+    },
+    "hull_mods.csv::manual_systems::name": {
+      "en": "Manual Systems",
+      "vi_old": "He Thong Thu Cong"
+    },
+    "hull_mods.csv::manual_systems::desc": {
+      "en": "A number of crew positions are classified as low-skilled, resulting in a reducation of %s to overall crew salary for this ship.",
+      "vi_old": "Mot so vi tri dung nhan su tay nghe thap, giam %s luong thuy thu cua tau."
+    },
+    "hull_mods.csv::manual_systems::short": {
+      "en": "Reduces crew salary.",
+      "vi_old": "Giam luong thuy thu."
+    },
+    "hull_mods.csv::coherer::name": {
+      "en": "Energy Bolt Coherer",
+      "vi_old": "Bo Hoi Tu Nang Luong"
+    },
+    "hull_mods.csv::coherer::short": {
+      "en": "Increases base range of non-beam energy weapons.",
+      "vi_old": "Tang tam ban goc cho vu khi nang luong khong phai beam."
+    },
+    "hull_mods.csv::design_compromises::name": {
+      "en": "Design Compromises",
+      "vi_old": "Thiet Ke Thoa Hiep"
+    },
+    "hull_mods.csv::design_compromises::desc": {
+      "en": "The ship's performance suffers from competing design priorities, with multiple bleeding-edge projects integrated too late in the design cycle.\r\n\r\nThe ship's flux dissipation and capacity, even the nominal base values, are reduced by %s, and the effectiveness of its Temporal Shell system is reduced to %s time flow rate.\r\n\r\nThe range of ballistic weapons is reduced by %s, the rate of fire of missile weapons is reduced by %s, and the flux generation of energy weapons is increased by %s.\r\n\r\nOn the plus side, extra nanoforge capacity can be brought online more easily, allowing the installation of a %s despite the ship already having a fighter bay, increasing the number of operational fighter bays to %s.",
+      "vi_old": "Cong nghe thu nghiem xung dot nhau lam giam hieu suat tau.\r\n\r\nToc do xa Flux va suc chua Flux giam %s; Temporal Shell giam con %s toc do thoi gian.\r\n\r\nTam ban vu khi vat ly giam %s, toc do ban ten lua giam %s, va Flux cua vu khi nang luong tang %s.\r\n\r\nBu lai, lap them duoc %s du da co khoang tiem kich, nang tong so khoang len %s."
+    },
+    "hull_mods.csv::design_compromises::short": {
+      "en": "Reduces missile and ballistic weapon range, and flux dissipation / capacity.",
+      "vi_old": "Giam tam ban, toc do xa Flux va suc chua Flux."
+    },
+    "hull_mods.csv::tow_cable::name": {
+      "en": "Monofilament Tow Cable",
+      "vi_old": "Cap Keo Don Soi"
+    },
+    "hull_mods.csv::tow_cable::desc": {
+      "en": "Improves the maximum burn level of the slowest ship in the fleet by 1. Multiple tugs can not be used to speed up the same ship by more than 1.\r\n\r\nCannot be used in combat.",
+      "vi_old": "Tang 1 toc do bay (Burn) toi da cho tau cham nhat ham doi. Nhieu tau keo khong cong don len cung 1 tau.\r\n\r\nKhong dung duoc trong tran."
+    },
+    "hull_mods.csv::tow_cable::short": {
+      "en": "Increases burn level of another ship.",
+      "vi_old": "Tang toc do bay (Burn) cho 1 tau khac."
+    },
+    "hull_mods.csv::drive_field_stabilizer::name": {
+      "en": "Drive Field Stabilizer",
+      "vi_old": "On Dinh Truong Dong Co"
+    },
+    "hull_mods.csv::drive_field_stabilizer::desc": {
+      "en": "Stabilizes the fleet's drive bubble, increasing the maximum burn of the fleet by %s. The effect of multiple stabilizers is cumulative.\r\n\r\nIncreases the ship's sensor profile by %s.",
+      "vi_old": "On dinh truong bay, tang %s toc do bay (Burn) toi da cho ca ham doi (co cong don).\r\n\r\nTang %s do lo radar cua tau."
+    },
+    "hull_mods.csv::drive_field_stabilizer::short": {
+      "en": "Reduces fleetwide fuel use.",
+      "vi_old": "Tang toc do bay (Burn) toi da cho ham doi."
+    },
+    "hull_mods.csv::ground_support::name": {
+      "en": "Ground Support Package",
+      "vi_old": "Goi Ho Tro Mat Dat"
+    },
+    "hull_mods.csv::ground_support::desc": {
+      "en": "Close support weapons and counter-measures for ground defenses. Increases the effective strength of planetary raids by %s, up to the total number of marines in the fleet.",
+      "vi_old": "Hoa luc chi vien mat dat. Tang %s suc manh dot kich hanh tinh (raid), khong vuot qua tong so thuy quan."
+    },
+    "hull_mods.csv::ground_support::short": {
+      "en": "Improves effectiveness of raids.",
+      "vi_old": "Tang suc manh dot kich hanh tinh."
+    },
+    "hull_mods.csv::advanced_ground_support::name": {
+      "en": "Advanced Ground Support",
+      "vi_old": "Ho Tro Mat Dat Cao Cap"
+    },
+    "hull_mods.csv::advanced_ground_support::desc": {
+      "en": "Close support weapons and counter-measures for ground defenses. Increases the effective strength of planetary raids by %s, up to the total number of marines in the fleet.",
+      "vi_old": "Hoa luc chi vien mat dat. Tang %s suc manh dot kich hanh tinh (raid), khong vuot qua tong so thuy quan."
+    },
+    "hull_mods.csv::advanced_ground_support::short": {
+      "en": "Improves effectiveness of raids.",
+      "vi_old": "Tang suc manh dot kich hanh tinh."
+    },
+    "hull_mods.csv::delicate::name": {
+      "en": "Delicate Machinery",
+      "vi_old": "May Moc Mong Manh"
+    },
+    "hull_mods.csv::delicate::desc": {
+      "en": "The ship systems require excessive maintenance and do not stand up well under the rigours of prolonged engagements.\r\n\r\nIncreases the rate of in-combat CR decay after peak performance time runs out by %s.",
+      "vi_old": "He thong nhanh xuong cap khi danh dai.\r\n\r\nTang %s toc do tut do san sang chien dau (CR) sau khi het peak time."
+    },
+    "hull_mods.csv::delicate::short": {
+      "en": "Increases CR decay rate after peak time runs out.",
+      "vi_old": "Do san sang chien dau (CR) tut nhanh hon sau khi het peak time."
+    },
+    "hull_mods.csv::hbi::name": {
+      "en": "Heavy Ballistics Integration",
+      "vi_old": "Tich Hop Dan Dao Nang"
+    },
+    "hull_mods.csv::hbi::desc": {
+      "en": "Reduces the ordnance point cost of large ballistic weapons by %s.",
+      "vi_old": "Giam %s diem OP cua vu khi vat ly co lon."
+    },
+    "hull_mods.csv::hbi::short": {
+      "en": "Reduces ordnance point cost of large ballistic weapons.",
+      "vi_old": "Giam diem OP vu khi vat ly co lon."
+    },
+    "hull_mods.csv::vast_hangar::name": {
+      "en": "Vast Hangar",
+      "vi_old": "Khoang Chua Khong Lo"
+    },
+    "hull_mods.csv::vast_hangar::desc": {
+      "en": "The ship has a huge hangar and a commensurate small fleet of support craft.\r\n\r\nThe number of fighter bays added by Converted Hangar is increased by %s, and its performance matches that of a dedicated fighter bay - all of the penalties and modifiers, including those to the ship's deployment cost, are negated.",
+      "vi_old": "Nha chua sieu rong.\r\n\r\nConverted Hangar cong them %s khoang tiem kich va hoat dong nhu khoang nguyen ban: xoa sach moi diem tru, ke ca muc tang diem trien khai (DP)."
+    },
+    "hull_mods.csv::vast_hangar::short": {
+      "en": "Increases the effect of Converted Hangar and removes its penalties.",
+      "vi_old": "Buff Converted Hangar va xoa sach diem tru."
+    }
+  }
+}

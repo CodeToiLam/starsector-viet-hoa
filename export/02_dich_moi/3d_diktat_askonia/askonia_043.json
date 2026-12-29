@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_043",
+    "count": 96
+  },
+  "items": {
+    "SDSEhyderTalkFilesAgainYes": {
+      "en": "She nods, and puts her fist under her chin. Eyes closed, thinking. But only for a moment."
+    },
+    "SDSEhyderTalkFiles1": {
+      "en": "Her hand holds steady. Then reaches for her opposite cuff and the vague muffling of a privacy field descends on her command station.\n\n\"This had better be good,\" she says with a sigh.\n\nShe seems more drawn than at your first meeting.",
+      "opts": [
+        "\"I recovered Macario's files about seven clones of Philip Andrada.\" (explain)"
+      ]
+    },
+    "SDSEhyderTalkFiles2": {
+      "en": "You tell of extracting the encrypted files meant for Dolos Macario from the head of a courier (deceased) floating in space after a mercenary destroyed their transport on the fringe of the Askonia system.\n\nAnd the contents: seven sets of reports on seven clones of Andrada hidden in seven systems spread across the Persean Sector.\n\nYou describe the details. Hyder's expression is closed.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhyderTalkFiles3NoTrust": {
+      "en": "\"I don't trust you,\" she says, voice level.\n\n\"And most of all I don't trust Macario. I have no reason to believe this isn't another of his games.\"\n\nShe crosses her arms.",
+      "opts": [
+        "Send Hyder the ANDRADA files",
+        "\"You're going to have to take my word for it, $rank.\"",
+        "\"This stubbornness is why you're going to find yourself in front of a firing squad.\""
+      ]
+    },
+    "SDSEhyderIntelCant": {
+      "en": "\"Your word is not enough. If you're lying, or wrong... that is treason.\"\n\nHer expression only cools.\n\n\"Treason is death.\"",
+      "opts": [
+        "Send Hyder the ANDRADA files",
+        "\"It's the best I can do. Trust me.\"",
+        "\"This stubbornness is why you're going to find yourself in front of a firing squad.\""
+      ]
+    },
+    "SDSEhyderIntelCant2": {
+      "en": "\"I cannot,\" she says with cold finality.\n\n\"Do not contact me again. Hyder out.\"\n\nThe comms snap off."
+    },
+    "SDSEhyderIntelInsult": {
+      "en": "Her eyes narrow.\n\n\"Threatening an officer is a capital crime, captain. I've been far too lenient in indulging your treasonous paranoia.\"\n\n\"No more chances. Vacate this orbit.\"\n\n\"Hyder out.\" The comms snap off."
+    },
+    "SDSEhyderIntelOutOpt": {
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderIntelOutOptRelay": {
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderTalkFiles3": {
+      "en": "\"Though I respect your word as an officer,\" she says, \"I would be remiss not to confirm the alleged contents of these files myself.\"\n\nShe crosses her arms.",
+      "opts": [
+        "Send Hyder the ANDRADA files",
+        "\"I can't do that, $rank.\""
+      ]
+    },
+    "SDSEhyderTalkFiles4": {
+      "en": "\"Hold a moment, captain.\"\n\nShe takes a few minutes, scrolling rapidly through files. Rapidly assessing new intel as a trained combat officer must. Her frown only deepens.\n\nA sign, you think, that she might believe these are real. \n\nShe sets her TriPad down and looks back through the comms, distantly. As if staring across light-years.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEhyderTalkFiles5": {
+      "en": "\"It is... disturbing.\" She looks away.\n\n\"Heirs of Andrada. Plots and schemes. A battle for spies, assassins, and,\" a look of disgust, \"politicians.\"\n\nHer eyes snap to yours. \"How much of this have you personally confirmed?\""
+    },
+    "SDSEhyderTalkFilesFoundAllOpt": {
+      "opts": [
+        "\"It's true. All of it.\""
+      ]
+    },
+    "SDSEhyderTalkFilesFoundSomeOpt": {
+      "opts": [
+        "\"Some of it.\""
+      ]
+    },
+    "SDSEhyderTalkFilesFoundOneOpt": {
+      "opts": [
+        "\"One. So far.\""
+      ]
+    },
+    "SDSEhyderTalkFilesFoundNoneOpt": {
+      "opts": [
+        "\"None of it, yet. I came to you first.\""
+      ]
+    },
+    "SDSEhyderTalkFilesFoundAll": {
+      "en": "A quick nod. She unfocuses from you, thinking. For a moment."
+    },
+    "SDSEhyderTalkFilesFoundSome": {
+      "en": "A slow nod. She takes a moment to assemble her thoughts."
+    },
+    "SDSEhyderTalkFilesFoundOne": {
+      "en": "She doesn't react for a moment."
+    },
+    "SDSEhyderTalkFilesFoundNone": {
+      "en": "She doesn't react for a moment. As if an underling made an error and she's providing a chance for self-correction."
+    },
+    "SDSEhyderTalkFilesEarlyOut": {
+      "en": "\"I risk much to even speak of this subject. I need one hundred percent confirmation from you before this goes any further.\"\n\nShe sets her TriPad aside, then places her hands behind her back in formal posture.\n\n\"Thank you captain. That will be all.\"",
+      "opts": [
+        "\"Watch your back. Macario is going to make a move sooner or later.\"",
+        "\"Remember that I gave you this. That it's me trying to protect you.\"",
+        "\"Wait - you believe me, right?\""
+      ]
+    },
+    "SDSEhyderTalkFiles6OutC": {
+      "en": "Hyder's hand twitches and the privacy field drops.\n\nShe watches you for a moment, then the comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderTalkFiles6OutCrelay": {
+      "en": "Hyder's hand twitches and the privacy field drops.\n\nShe watches you for a moment, then the comms cut.",
+      "opts": [
+        "Close the comms"
+      ]
+    },
+    "SDSEhyderTalkFilesFoundAll2": {
+      "en": "\"I can deploy a fleet to battle, balance my sabotaged logistics.\" It seems like she's speaking to herself. \"This...\"\n\nHyder trails off. Eyes searching. Like she can't bring herself to ask.\n\nThe next step. "
+    },
+    "SDSEhyderSuggestOptsAgain": {
+      "en": "Hyder folds her arms, giving you an impatient look."
+    },
+    "SDSEhyderSuggestRaoOpt": {
+      "opts": [
+        "\"Let me be candid - Orcus Rao sent me to discover your intentions.\""
+      ]
+    },
+    "SDSEhyderSuggestAnHeir": {
+      "opts": [
+        "\"Another clone, heir, then. One could be a man of character and ability.\""
+      ]
+    },
+    "SDSEhyderSuggestASchemer": {
+      "opts": [
+        "\"Maybe a schemer. A spymaster, a sneak, a rogue. Everything you're not.\""
+      ]
+    },
+    "SDSEhyderSuggestReadyMacOpt": {
+      "opts": [
+        "\"I suspect Macario plans to eliminate you. You've got to be ready.\""
+      ]
+    },
+    "SDSEhyderSuggestSEOpt": {
+      "opts": [
+        "\"This is your chance! If you seize the initiative, you could become Supreme Executor.\""
+      ]
+    },
+    "SDSEhyderSuggestHegOpt": {
+      "opts": [
+        "\"Turn yourself over to the Hegemony. I'll get Orcus Rao's assurance of a fair trial. Maybe a deal.\""
+      ]
+    },
+    "SDSEhyderSuggestHegOptB": {
+      "opts": [
+        "\"Turn yourself in to the Hegemony. You'll get a fair trial, or a deal from... from Orcus Rao.\""
+      ]
+    },
+    "SDSEhyderSuggestAchillesPreOpt": {
+      "opts": [
+        "\"There is a rightful heir you could back - Achilles Andrada.\" (explain)"
+      ]
+    },
+    "SDSEhyderSuggestAchillesOpt": {
+      "opts": [
+        "\"You should back Achilles Andrada. He is the better man.\""
+      ]
+    },
+    "SDSEhyderSuggestHectorPreOpt": {
+      "opts": [
+        "\"There is a rightful heir you could back - Hector Andrada.\" (explain)"
+      ]
+    },
+    "SDSEhyderSuggestHectorOpt": {
+      "opts": [
+        "\"You must stand by Hector Andrada. He is the rightful heir.\""
+      ]
+    },
+    "SDSEhyderSuggestNothingOpt": {
+      "opts": [
+        "\"Duty and honor above all. Stand by your oath to the Sindrian Diktat!\""
+      ]
+    },
+    "SDSEhyderSuggestWarningOpt": {
+      "opts": [
+        "\"I'm not here to tell you what to do. Just a warning about what is to come.\""
+      ]
+    },
+    "SDSEhyderTrustWarning": {
+      "en": "There's a growing skepticism, a reticence in her voice. You're losing her trust."
+    },
+    "SDSEhyderTrustFail": {
+      "en": "\"I am disappointed,\" she says, voice going distant. A commander ordering a squad to certain death. \"You approach me with critical information, and then - confusion. More underhanded schemes, half-truths.\"\n\n\"Is this yet another Macario scheme?\" Her head tilts, just slightly. \"I'm not even sure you would know it is, if it is. It would explain a lot. Everything, perhaps.\"",
+      "opts": [
+        "\"Look, I'm just trying to help you. It isn't easy.\"",
+        "\"Your paranoia is playing right into Macario's hands. This is what he wants!\"",
+        "\"If that's what you think, I'll leave you to your own devices.\""
+      ]
+    },
+    "SDSEhyderTrustFail3": {
+      "en": "She just watches you for a moment.\n\n\"Hyder out.\"\n\nThe comms cut."
+    },
+    "SDSEhyderTrustFail3b": {
+      "en": "She just watches you for a moment.\n\n\"Hyder out.\"\n\nThe comms cut."
+    },
+    "SDSEhyderSuggestPlayerSE": {
+      "en": "A strange look grows on Hyder's face. She appears to be at a loss for words.\n\nIs she stunned into silence by the scope of your ambition, and your largesse? That you would offer her a place by your side, as Supreme Executor of Askonia - and beyond? ",
+      "opts": [
+        "\"I can protect your loyal officers, your fleet. You'll have a place in my armada.\""
+      ]
+    },
+    "SDSEhyderSuggestPlayerSE2": {
+      "en": "\"You're insane,\" she whispers. \"Just like Caden.\"\n\nHyder's hand twitches and the comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderSuggestPlayerSEout": {
+      "en": "So that's it.\n\nShe is a small-minded woman to not understand what you propose, what you offer. She's stuck in her ways now, forever clutching at the memory of the young Philip Andrada she followed into mutiny.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SDSEhyderSuggestReadyMac": {
+      "en": "Her eyes dart to meet yours..\n\n\"And how should I 'be ready'? He has informants and agents everywhere. Among my crew and on my staff, no doubt.\"",
+      "opts": [
+        "\"You need allies who can do what Macario does.\""
+      ]
+    },
+    "SDSEhyderSuggestReadyMacSD": {
+      "en": "Her eyes dart to meet yours..\n\n\"And how should I 'be ready'? He has informants and agents everywhere. Among my crew and on my staff, no doubt.\"",
+      "opts": [
+        "\"You need allies who can protect you. And each other.\""
+      ]
+    },
+    "SDSEhyderSuggestReadyMacB": {
+      "en": "\"Is he?\" She looks defensive.\n\n\"And if he is - how can I fight informants, agents, assassins. He's bribed or blackmailed someone in every senior staff and ministry.\"\n\n\"Fleet armaments can't fight that war.\"",
+      "opts": [
+        "\"You need allies. Allies who can do what Macario does.\""
+      ]
+    },
+    "SDSEhyderSuggestReadyMac2": {
+      "en": "\"And who would that be?\""
+    },
+    "SDSEhyderSuggestSE": {
+      "en": "Hyder is taken aback.\n\n\"I cannot,\" she says softly. \n\n\"I cannot!\" Louder.\n\n\"Askonia is not a battleship, captain. Can't you see that? Victory cannot be won by fleet action alone. I'm no... no politician, but I know enough to know that I am not a Supreme Executor.\"\n\nShe looks away. \"I've seen what it does to a man.\""
+    },
+    "SDSEhyderSuggestSEoptsA": {
+      "opts": [
+        "\"That did not stop Philip Andrada. He made himself Supreme Executor!\"",
+        "\"You must. Macario is going to eliminate you if you don't do something.\""
+      ]
+    },
+    "SDSEhyderSuggestSEoptsB": {
+      "opts": [
+        "\"Then turn yourself into the Hegemony. I'll talk to Rao, a fair trial. Maybe even a deal.\""
+      ]
+    },
+    "SDSEhyderSuggestSE2": {
+      "en": "\"Where is he now? Dead, or as good as!\"\n\nShe doesn't shout, not quite.\n\n\"And where has he left us? Askonia is a trap, a prison, fought over by clones and cronies!\""
+    },
+    "SDSEhyderSuggestSE2optA": {
+      "opts": [
+        "\"I'm surprised to hear you speak like that about Philip Andrada.\""
+      ]
+    },
+    "SDSEhyderSuggestSE2optB": {
+      "opts": [
+        "\"They don't all belong to Macario. There is Achilles, trained as a Persean League officer...\""
+      ]
+    },
+    "SDSEhyderSuggestSE2optC": {
+      "opts": [
+        "\"You knew then what you know now. Back the strong - Hector Andrada.\""
+      ]
+    },
+    "SDSEhyderSuggestSE2optD": {
+      "opts": [
+        "\"There's got to be something you can do.\""
+      ]
+    },
+    "SDSEhyderSurprisedSpeak1": {
+      "en": "\"Don't pretend you're surprised for my sake, captain.\"\n\nIt's like something's broken in her.\n\n\"It's been like this for a long time. It's a silence that's only grown more deafening with each cycle. It's unsaid by everyone except the most ignorant dullards.\""
+    },
+    "SDSEhyderSuggestBackASchemer": {
+      "en": "She looks entirely skeptical of the notion.\n\n\"Elaborate.\""
+    },
+    "SDSEhyderSuggestJove": {
+      "opts": [
+        "\"K-O Jove. He's a sort of information broker and spy on Qaras...\""
+      ]
+    },
+    "SDSEhyderSuggestRaoContact": {
+      "opts": [
+        "\"Orcus Rao. I'm not saying it'll be easy, but he could get you out of this. \""
+      ]
+    },
+    "SDSEhyderSuggestRaoHelping": {
+      "opts": [
+        "\"Orcus Rao. I'm not saying it'll be easy, but he could get you out of this. \""
+      ]
+    },
+    "SDSEhyderSuggestInesis": {
+      "opts": [
+        "\"Faro Inesis. He's... an agent, of sorts, for an arm of Tri-Tachyon. He'll do it for credits.\""
+      ]
+    },
+    "SDSEhyderSuggestSiyavong": {
+      "opts": [
+        "\"Finlay Siyavong. He's a Persean League agent...\""
+      ]
+    },
+    "SDSEhyderSuggestIscare": {
+      "opts": [
+        "\"Arnaud Iscare. He's a reputable Charterist...\""
+      ]
+    },
+    "SDSEhyderTrustWarningB": {
+      "en": "There's a growing skepticism, a reticence in her voice. You're losing her trust."
+    },
+    "SDSEhyderSuggestBack": {
+      "opts": [
+        "\"Perhaps this wasn't such a good idea...\""
+      ]
+    },
+    "SDSEhyderSuggestJoveSel": {
+      "en": "\"A criminal and a pirate, you mean,\" she says, interrupting. \"From Qaras, a notorious and lawless gathering of spacer trash of the worst kind.\"\n\n\"I'll hear no more of it.\""
+    },
+    "SDSEhyderSuggestInesisSel": {
+      "en": "\"For credits.\" She can't keep the tone of disgust from her voice. \"He'll be one of Tri-Tachyon's degenerate, half-mad cyborg executives, I imagine. Willing to sell anything, everything, for credits.\"\n\nShe leans forward. \"I loathe their ilk. I'll hear no more of Faro Inesis.\""
+    },
+    "SDSEhyderSuggestSiyavongSel": {
+      "en": "\"I know about Siyavong. He's a meddler.\"\n\nShe can't hide her look of disgust.\n\n\"You suggest I betray all I've sworn, to give everything to Fortuna Kato and her ilk. Degenerate, squabbling nobles.\""
+    },
+    "SDSEhyderSuggestSiyavongSelB": {
+      "en": "\"The League.\"\n\nShe can't hide her look of disgust.\n\n\"You suggest I betray all I've sworn, to give everything to those degenerate, squabbling nobles?\""
+    },
+    "SDSEhyderSuggestSiyavongSelOpts": {
+      "opts": [
+        "\"It's not all the gens. Some in the League believe in ideals, you know.\"",
+        "\"No, not for the gens - do it for Achilles. Siyavong believes he serves the League.\""
+      ]
+    },
+    "SDSEhyderSuggestIscareSel": {
+      "en": "\"I know who Iscare is, captain. He's among the most wanted terrorists in the Askonia System.\""
+    },
+    "SDSEhyderSuggestIscareSelB": {
+      "en": "\"I know who Iscare is, captain. He's among the most wanted terrorists in the Askonia System - a list presently led by you, by the way.\"\n\n\"Did you know that he - his people - tried to assassinate me? It was a bomb,\" she says, tone acidic. \"I'll hear no more of him.\""
+    },
+    "SDSEhyderSuggestBackAnHeir": {
+      "en": "\"Who did you have in mind?\" She looks skeptical."
+    },
+    "SDSEhyderSuggestBackHeirOptA": {
+      "opts": [
+        "\"Hercules. A historian. Young, but... he's smart, and stable.\""
+      ]
+    },
+    "SDSEhyderSuggestBackHeirOptBack": {
+      "opts": [
+        "\"I'm, uh, not sure. It was just a thought.\""
+      ]
+    },
+    "SDSEhyderSuggestHeirOptBackSel": {
+      "en": "She doesn't look impressed."
+    },
+    "SDSEhyderBackHeirOptHercA": {
+      "en": "\"A historian?\"\n\nHyder doesn't look impressed."
+    },
+    "SDSEhyderBackHeirOptHercB": {
+      "en": "\"An academician.\"\n\nHyder doesn't look impressed."
+    },
+    "SDSEhyderBackHeirOptHerc1": {
+      "en": "\"How many capital ships does he have?\"",
+      "opts": [
+        "\"Well... zero. So far.\""
+      ]
+    },
+    "SDSEhyderBackHeirOptHerc2": {
+      "en": "Her expression doesn't visibly change, but somehow Hyder looks even less impressed now than she did before.\n\nShe closes her eyes and rubs the bridge of her nose, as if warding off an impending headache."
+    },
+    "SDSEhyderSuggestNothing": {
+      "en": "\"After all of these... spy-games, that's what you have to say?\"\n\nShe looks aside, distressed and annoyed.\n\n\"Honor, yes. I have upheld it through all, against schemers and traitors on all sides. Now a new-declared Supreme Executor, and soon another, no doubt. Which Sindrian Diktat shall I serve?\"\n\nHyder turns to you.\n\n\"And why should I speak to you of such things? You've been nothing but a harbinger of chaos.\""
+    },
+    "SDSEhyderChatHeg1": {
+      "en": "\"Rao.\"\n\nThere's a change in her voice.\n\n\"He hates me, you know,\" she says. \"He hates us all. You cannot understand unless you were there.\"",
+      "opts": [
+        "\"Maybe. But his loyalty to the Hegemony is greater than his hatred for you.\"",
+        "\"It doesn't matter what he thinks. It matters what you are going to do.\""
+      ]
+    },
+    "SDSEhyderChatHeg2a": {
+      "en": "She looks into the feed.\n\n\"And what good does that do me?\""
+    },
+    "SDSEhyderChatHeg2b": {
+      "en": "\"Yes.\" She looks directly into the feed.\n\nUncertain. And working hard not to show it."
+    },
+    "SDSEhyderSuggestHegSel": {
+      "en": "\"Rao.\"\n\nThere's a change in her voice.\n\n\"He hates me, you know,\" she says. \"He hates us all. You cannot understand unless you were there.\"",
+      "opts": [
+        "\"Let me try. I'll speak to him, get a deal.\""
+      ]
+    },
+    "SDSEhyderSuggestHegSelB": {
+      "en": "\"The Hegemony already sentenced me for... mutiny,\" she speaks robotically. \"They abhor mutiny, as well they should.\"",
+      "opts": [
+        "\"I'll speak to him, get a deal. Anything is possible.\""
+      ]
+    },
+    "SDSEhyderSuggestHegEnd": {
+      "en": "Hyder takes a deep breath, composing herself.\n\n\"I will hear your offer. But I agree to nothing.\"",
+      "opts": [
+        "\"In the meantime, watch yourself. Macario...\""
+      ]
+    },
+    "SDSEhyderSuggestHegEnd2": {
+      "en": "She places her hands behind her back in formal posture. The privacy field drops.\n\n\"Thank you captain, your report will be given due consideration by the appropriate authorities. Glory to the Sindrian Diktat.\"\n\nHer expression is grimly neutral.\n\n\"That will be all.\"",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderSuggestBackA": {
+      "en": "You explain that Achilles Andrada is, by all appearances, an honorable officer trained by the Persean League Fleet. He is dutiful, able, and respected by his peers.\n\n\"He could be as you say,\" Hyder admits.\n\n\"However I have seen reports of Fortuna Kato's recent... investments. Mercenaries, warships, heavy weapons. Without Fortuna, Achilles has no fleet, no power. No chance.\"\n\n\"Tell me, is he the heir to Andrada or the figurehead of a League invasion?\""
+    },
+    "SDSEhyderSuggestBackArush": {
+      "en": "You explain that Achilles Andrada is, by all appearances, an honorable officer trained by the Persean League Fleet. He is dutiful, able, and respected by his peers.\n\nHyder listens, nodding. When you finish, she asks,\"And how many capital ships does he command?\"",
+      "opts": [
+        "\"As many as Gens Kato can afford, from the sounds of it. She's backing him.\""
+      ]
+    },
+    "SDSEhyderSuggestBackArushZ": {
+      "en": "You explain that Achilles Andrada is, by all appearances, an honorable officer trained by the Persean League Fleet. He is dutiful, able, and respected by his peers.\n\nHyder listens, nodding. When you finish, she asks,\"And how many capital ships does he command?\"",
+      "opts": [
+        "\"As many as Gens Kato can afford, from the sounds of it.\""
+      ]
+    },
+    "SDSEhyderSuggestBackArush2": {
+      "en": "\"So this is what Fortuna Kato has been up to. Mercenaries, hulls, heavy weapons, freelance marines. Distorting half the Core Worlds' military markets.\" She flashes a look, \"Unofficial sources of materiel has been extremely relevant to my situation for some time, captain.\" \n\n\"Tell me,\" she says coldly. \"Is your Achilles to be heir to Andrada - or the spearhead of a League invasion?\""
+    },
+    "SDSEhyderSuggestBackAopts": {
+      "opts": [
+        "\"With your support he could be his own man, not Fortuna's puppet. A true heir to Andrada.\"",
+        "\"With your backing, the Sindrian Diktat could join the League. You'd be safe - and free.\""
+      ]
+    },
+    "SDSEhyderSuggestBackAnotPawn": {
+      "en": "\"To back these... 'reformers'. It would be a betrayal.\"\n\nHyder's face is impassive. Brittle.\n\n\"I swore an oath.\"",
+      "opts": [
+        "\"Was that oath made to Hector?\"",
+        "\"You once broke an oath to the Hegemony.\"",
+        "\"Is inertia to be the better part of valor?\"",
+        "\"Then follow it! Go pledge yourself to Hector.\""
+      ]
+    }
+  }
+}

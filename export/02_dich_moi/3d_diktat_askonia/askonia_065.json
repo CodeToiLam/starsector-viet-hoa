@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_065",
+    "count": 67
+  },
+  "items": {
+    "PostSDRhectorTantrum3hyderFirst": {
+      "en": "\"And Macario. That vermin, that spider.\"\n\nHe sweeps some debris from the top of the desk, circling like a frustrated carnivore.\n\n\"A Luddie liar. That's how he wormed his way into my father's good favor. He had to be a good liar - better than good, the best - to deceive my father. And everyone else, for so long. He told me 'to not act too soon'.\"\n\n\"TO. NOT. ACT.\"\n\nHe swings his arm wildly and fires a round. You hear a shrill alarm begin.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhectorTantrum4": {
+      "en": "\"And Caden! That fat fool.\"\n\nHector kicks something on the ground that dutifully flies off-link with a clatter. \"How did my father ever tolerate his simpering incompetence?\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhectorTantrum5": {
+      "en": "\"And you.\"\n\nHe turns toward the link, meeting your eyes as if he stood before you.\n\n\"Macario's poisoned dagger... in my back.\"\n\nHe laughs, desperately, sweating off the combat stims he must have taken earlier."
+    },
+    "PostSDRhectorTantrumOutFallback": {
+      "en": "\"Serve me honorably and you shall be rewarded. Betray me...\" His hand wanders back to his sidearm.\n\nHector gives you a warning look, then turns away.\n\nHe raises one hand without looking back, a dismissal. \"Now leave me. I've much to do.\"",
+      "opts": [
+        "\"Glory to the Sindrian Diktat!\"",
+        "Cut the comm link"
+      ]
+    },
+    "PostSDRhectorTantrumOut5-0": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhectorTantrumOut5-1": {
+      "en": "He steadies his breathing, then looks up, through the link. It is as if he was seeing you for the first time.\n\nThe sidearm returns to his holster. The sword, he holds reversed, blade down.\n\n\"The gates,\" he says calmly. \"They are the key, you see. When I take the gates, the galaxy will become mine.\"",
+      "opts": [
+        "\"The gates. Of course.\""
+      ]
+    },
+    "PostSDRhectorTantrumOut5-2": {
+      "en": "He nods, and turns away.\n\n\"I will summon you when you may next serve me, captain.\"\n\nHe raises one hand without looking back, a dismissal.",
+      "opts": [
+        "\"Glory to the Sindrian Diktat!\"",
+        "Cut the comm link"
+      ]
+    },
+    "PostSDRhectorTantrumOut3-0": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhectorTantrumOut3-1": {
+      "en": "He steadies his breathing, then looks up, through the link. It is as if he was seeing you for the first time.\n\nThe sidearm returns to his holster. The sword, he holds reversed, blade down.\n\n\"All Askonia shall be mine,\" he says calmly. \"First Askonia, then the Persean Sector.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "PostSDRhectorTantrumOut3-2": {
+      "en": "\"Serve me honorably and you shall be rewarded. Betray me...\" His hand wanders back to his sidearm.\n\nHector gives you a warning look, then turns away.\n\nHe raises one hand without looking back, a dismissal.",
+      "opts": [
+        "\"Glory to the Sindrian Diktat!\"",
+        "Cut the comm link"
+      ]
+    },
+    "PostSDRhectorTantrumOut2-1": {
+      "en": "He steadies his breathing, and looks back into the link, as if seeing you for the first time.\n\n\"Serve my Sindrian Diktat and you shall be rewarded. Betray me and you will stamped out with the rest of the vermin,\" he says, glowering.\n\n\"When the Supreme Executor has use for you, you'll be told.\"\n\nHector turns away, head hanging.\n\n\"Now leave me alone. I've... much to do.\" His voice is almost a whisper.",
+      "opts": [
+        "\"Glory to the Sindrian Diktat!\"",
+        "Cut the comm link"
+      ]
+    },
+    "PostSDRhectorTantrumOut1-1": {
+      "opts": [
+        "\"I proved my loyalty. I pledged to you and fought for you.\"",
+        "\"We did this all before, Supreme Executor. Don't listen to Macario's lies!\"",
+        "\"I will prove my loyalty again - I will do anything you ask.\""
+      ]
+    },
+    "PostSDRhectorTantrumOut1-1a": {
+      "en": "\"Now die, die for me!\" he shouts."
+    },
+    "PostSDRhectorTantrumOut1-1b": {
+      "en": "\"Lies, lies, lies! Always spacer lies!\""
+    },
+    "PostSDRhectorTantrumOut1-1c": {
+      "en": "\"Then die!\" he shrieks, then breaks into a fit of coughing."
+    },
+    "PostSDRhectorTantrumOut1-2": {
+      "en": "\"You are declared outlaw,\" he hisses, \"terrorist and enemy of the Supreme Executor.\"\n\nHis voice raises to a shout. \"Supreme traitor! It's all your fault! All of it! I strip you of your commission, of all honors. You will be hunted down and executed like the spacer vermin you are!\"\n\nAs the link cuts, the last you see of Hector are his bloodshot eyes and the flash of some weapon.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SindriaStationPostPK": {
+      "en": "Your $shipOrFleet approaches the abandoned station.\n\nIt looks as if it has been flensed by whatever forces the planet-killer unleashed on the tortured mass of Sindria below. Ragged debris, bright on your $shipOrFleet's radiation scanners, forms a death-caul streaming into nothingness like a comet's tail.\n\nThe structure itself is unstable and dangerously radioactive. No one survived this.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SDRmorozFleetOpenComms": {
+      "en": "The comm-link flickers, then stabilizes to show Maeus Moroz, a grim but eager look in his eyes."
+    },
+    "SDRMorozHuntGreetingA": {
+      "en": "\"It is a glorious thing to bring the hunt to the den of the beast.\" \n\nHe inhales deeply. \"I smell blood in the vacuum, captain. Blood and fear, ha-ha!\""
+    },
+    "SDRMorozHuntGreetingB": {
+      "en": "\"I am preparing for the hunt, captain. Every compartment of my fleet will be filled with fuel, supplies, and killers. Many killers, all that I know.\"\n\n\"And I know many,\" he almost growls, clearly enjoying himself."
+    },
+    "SDRMorozHuntGreetingC": {
+      "en": "\"Comms open, comrade!\" His greeting is almost a shout. \"I fast approach the den of my enemy with vengeance in my heart. Come with me - there will be glorious battle!\""
+    },
+    "SDRMorozHuntGreetingAr": {
+      "en": "\"It is a glorious thing to bring the hunt to the den of the beast.\" \n\nHe inhales deeply, eyes wild. \"I smell blood in the vacuum, captain. Blood and fear, ha-ha!\""
+    },
+    "SDRMorozHuntGreetingBr": {
+      "en": "\"I am preparing for a hunt, captain. Every compartment of my fleet will be filled with munitions... and killers. Many killers. All that I know.\"\n\n\"And I know many,\" he almost growls, clearly enjoying himself."
+    },
+    "SDRMorozHuntGreetingCr": {
+      "en": "\"Comms open!\" His greeting is almost a shout.\n\n\"I fast approach the den of my enemy with vengeance in my heart. Come with me - witness the clarity of glorious battle!\""
+    },
+    "LGKillFleetHail": {
+      "en": "The comms snap into focus.\n\n\"Hailing the terrorist coward, assassin, and child-murderer known as '$playerName'!\"\n\n$HisOrHer expression is perfect hatred."
+    },
+    "LGKillFleetHailAbort": {
+      "en": "The comms snap into focus.\n\n\"Hailing the ter... the...\" $heOrShe looks down, reading something. \"$playerName,\" $heOrShe says, quite deflated.\n\n\"I have received... updated orders.\" An awkward pause.\n\n\"We'll be keeping an eye on you. Captain.\"",
+      "opts": [
+        "\"Glory to the Sindrian Diktat.\"",
+        "Cut the comm link"
+      ]
+    },
+    "SDRLGKillFleetHailAbortOut": {
+      "en": "The $post mumbles something and cuts the comms."
+    },
+    "LGKillFleetHailOptsLate": {
+      "opts": [
+        "\"The war is over, Achilles is Supreme Executor! What are you doing?\""
+      ]
+    },
+    "LGKillFleetHailOptsLateAch": {
+      "opts": [
+        "\"The war is over and Achilles reigns. Did he give you your orders?\""
+      ]
+    },
+    "LGKillFleetHailOptsLateHec": {
+      "opts": [
+        "\"Sindria is gone, destroyed. You don't have to do this anymore.\""
+      ]
+    },
+    "LGKillFleetHailOptsLateCollapse": {
+      "opts": [
+        "\"The Sindrian Diktat is gone. You don't have to do this anymore.\""
+      ]
+    },
+    "LGKillFleetHailOptsA": {
+      "opts": [
+        "\"Those are Macario's lies. I am loyal to the Supreme Executor!\""
+      ]
+    },
+    "LGKillFleetHailOptsB": {
+      "opts": [
+        "\"Those are Macario's lies. I am loyal to the blood of Andrada!\""
+      ]
+    },
+    "LGKillFleetHailOptsC": {
+      "opts": [
+        "\"Those are lies and crude propaganda from Dolos Macario.\""
+      ]
+    },
+    "LGKillFleetHailOptsD": {
+      "opts": [
+        "Don't bother"
+      ]
+    },
+    "SDSELGKillFleetHailSelAchilles": {
+      "en": "\"I swore loyalty 'til death- and beyond, that my actions may live forever in glorious history.\"\n\n\"Degenerate spacers like yourself will never understand greatness! I have risen above traitors and weakness, through eternal war I shall demonstrate my eternal devotion to the Great Movement!\"\n\nYou see now the mania and gleam of combat stim abuse; $heOrShe proceeds to rant about your forthcoming destruction, providing no sign that he will listen to reason.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSELGKillFleetHailSelSindria": {
+      "en": "$HeOrShe laughs a laugh found somewhere beside madness.\n\n\"Of course you don't understand! You could never understand, for you are a degenerate spacer - lost, lost from blood and greatness. I serve unto death, and beyond death. Sindria is become a glorious beacon of death to an unworthy Sector, an unworthy galaxy; an unworthy species - plagued by weakness, brought down by treachery! My actions, a shadow, an echo of Andrada's genius, will join the others of the Glorious Movement and burn through history like-\"\n\nYou see now the mania and gleam of combat stim abuse; $heOrShe proceeds to rant about your forthcoming destruction, giving little sign of listening to reason.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSELGKillFleetHailSelA": {
+      "en": "$HeOrShe ignores your words."
+    },
+    "SDSELGKillFleetHailSelB": {
+      "en": "$HeOrShe ignores your words."
+    },
+    "SDSELGKillFleetHailSelC": {
+      "en": "$HeOrShe ignores your words."
+    },
+    "LGKillFleetHail2": {
+      "en": "\"On behalf of the Lion's Guard, I bring you the justice of Supreme Executor Philip Andrada!\"\n\n\"Surrender now and your crew may be spared immediate execution. For you, however,\" the Diktat $post sneers, \"there will be no such mercy. You will be shackled, limb by limb, first paraded before the loyal assembly of-\"\n\n$HeOrShe proceeds to rant about your forthcoming destruction.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "LGKillFleet2Hail": {
+      "en": "The comms snap into focus.\n\n\"Hailing the spacer arch-traitor, $playerName.\"\n\n$HisOrHer expression is twisted with righteous hate.\n\n\"Justice has come for you - traitor, murderer, assassin. I relish broadcasting your execution to all who love the transcendent philosophy of Philip Andrada!\""
+    },
+    "LGKillFleet2HailAbort": {
+      "en": "The comms snap into focus.\n\n\"Hailing the ter... the...\" $heOrShe looks down, reading something. \"$playerName,\" $heOrShe says, quite deflated.\n\n\"I have received... updated orders.\" An awkward pause.\n\n\"We'll be keeping an eye on you. Captain.\"",
+      "opts": [
+        "\"Glory to the Sindrian Diktat.\"",
+        "Cut the comm link"
+      ]
+    },
+    "LGKillFleet2HailOptsA": {
+      "opts": [
+        "\"Stop now! I am loyal to the Supreme Executor and the Sindrian Diktat!\""
+      ]
+    },
+    "LGKillFleet2HailOptsB": {
+      "opts": [
+        "\"Do you serve Macario or do you serve the Diktat? I am loyal to the blood of Andrada!\""
+      ]
+    },
+    "LGKillFleet2HailOptsC": {
+      "opts": [
+        "\"Give me but a moment - I have proof of Macario's lies.\" (explain)"
+      ]
+    },
+    "LGKillFleet2HailOptsD": {
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "LGKillFleet2Hail2": {
+      "en": "\"I shall not hear the lies from spacer scum. You know nothing of the will of the Lion of Sindria and shall have no part in his glorious future. You will be cleansed from existence by purifying annihilation of anti-matter weaponry. I shall have no mercy, none! And-\"\n\n$HeOrShe continues describing your forthcoming destruction at tedious length.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "DiktatSuppliedMercHailSDc": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n\"Or, well.\" $HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"That was what they were saying right up until they weren't and, hmm, the 'reformed' Sindrian Diktat cancelled the contract on me. Did get to call in the termination clause out of it, though knowing these Sindies it's going to take a cycle to get paid out. Even if they are 'reformed'.\"\n\n\"Still,\" $heOrShe grins, \"Got some good kit out of it.\"",
+      "opts": [
+        "Cut the comm link",
+        "\"Congrats, I suppose. Why are you telling me this?\""
+      ]
+    },
+    "DiktatSuppliedMercHailSDd": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n\"Or, well.\" $HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"That was what they were saying right up until Sindria blew up. It's going to be a struggle to get the termination clause paid out in the bureaucratic aftermath of yet another planet blowing up.\" $HeOrShe sighs, looking down for a moment.\n\n\"Still,\" $heOrShe recovers with a grin, \"Got some good kit out of it. I don't think anyone who authorized the armaments transfers is even alive, or not in prison somewhere ha-ha.\"",
+      "opts": [
+        "Cut the comm link",
+        "\"Congrats, I suppose. Why are you telling me this?\""
+      ]
+    },
+    "DiktatSuppliedMercHailSD2": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n\"Or, well.\" $HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"That was what they were saying right up until they weren't and they cancelled the contract on me. Did get to call in the termination clause out of it, though knowing the Sindies it's going to take a cycle to get paid out.\"\n\n\"Still,\" $heOrShe grins, \"Got some good kit out of it.\"",
+      "opts": [
+        "\"I would thank you not to repeat that slander. I am loyal to the Supreme Executor!\"",
+        "\"Congrats, I suppose. Why are you telling me this?\"",
+        "Cut the comm link"
+      ]
+    },
+    "DiktatSuppliedMercHailSD2a": {
+      "en": "\"Ah.\" $HisOrHer expression is pointedly neutralized. \"That's... good for you.\"\n\n\"Burn bright?\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "DiktatSuppliedMercHailSD2b": {
+      "en": "$HeOrShe shrugs.\n\n\"Was already on an intercept course. Figured it'd be good maneuvers practice for that lot,\" $heOrShe indicates with a thumb over $hisOrHer shoulder.\n\nThe link doesn't quite catch what sounds a lot like jeers in return.\n\n\"Yeah, yeah,\" the spacer says back over $hisOrHer shoulder. \"Anyway. You burn bright, ya hear?\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "DiktatSuppliedMercHail": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n$HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"Can't say I blame you much for doin' em in, but they'll be paying good - real good - to do you in.\"\n\n\"Figured I'd do the courtesy of telling you before I took my shot, is all. You ready, then?\"",
+      "opts": [
+        "\"Sure, let's get this over with. I do appreciate the courtesy, though.\"",
+        "Cut the comm link"
+      ]
+    },
+    "DiktatSuppliedMercOptA": {
+      "en": "\"No trouble at all,\" $heOrShe says. \"Could do with more politeness. Doesn't cost a credit, and life in the Sector's harsh enough as-is.\"\n\n$HeOrShe trails off.\n\n\"Welp. Guess I'd usually say 'burn bright', but...\"\n\nThe merc shrugs.",
+      "opts": [
+        "\"Say, my scans show some... unusual hulls in your fleet.\" ",
+        "Cut the comm link"
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons1": {
+      "en": "\"Oh, these old things?\" $HeOrShe laughs.\n\n\"I'm joking of course - well spotted! Give my regards to your sensors officer!\"\n\n$HeOrShe looks around, as if admiring $hisOrHer own ship. \"The Sindies gave us some of their goodies as a downpayment on the job. Some cutting-edge stuff. Not bad once you rip out some of their 'special modifications' and all the portraits of Andrada. Underneath? Not what you'd expect from a pack of AM-farmers who spend all day marching around and beating up Luddies.\"\n\n$HeOrShe snaps $hisOrHer fingers. \"And you know what?\"",
+      "opts": [
+        "\"What?\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons2": {
+      "en": "\"It all came together when my techs were reviewing the software integration with our fire control. I've got some good techs - great even. The trick with 'em is you gotta listen when they get all fidgety. Not so good at talking, usually, but when they know their stuff...\"\n\nThe merc sits back in $hisOrHer command seat, getting comfortable.\n\n\"Well, there's me getting off-track. Point is, the interfaces? All custom post-Collapse Tri-Tachyon!\"",
+      "opts": [
+        "\"The AI-piloted, automated Remnants from the first AI war are a bit of a giveaway.\"",
+        "\"Tri-Tachyon? No!\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons3a": {
+      "en": "\"Yes!\" $HeOrShe exclaims, clapping $hisOrHer hands.\n\n\"Thick as thieves, it turns out! Sindies and Tachies!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons3b": {
+      "en": "\"What!\" $HeOrShe exclaims, clapping a hand to the side of $hisOrHer head.\n\n\"I suppose those are a little obvious,\" $heOrShe admits. \"Should have thought of it first thing. Too much time in the fringe hunting strays, not enough having a fine drink with the likes of yourself.\"\n\n\"Anyway, thick as thieves, those Sindies and Tachies!\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons4": {
+      "en": "\"Anyway,\" $heOrShe says, some of the joy leaving $hisOrHer voice as it trails into silence.\n\n\"I suppose we ought to get on with it.\" $HeOrShe rests $hisOrHer chin on a hand.",
+      "opts": [
+        "\"I suppose so.\"",
+        "\"I suppose. But...\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons5a": {
+      "en": "\"Yeah. Well.\" \n\n$HeOrShe takes a long breath.\n\n\"Was a good chat. It'll be a shame when you're dead.\"",
+      "opts": [
+        "\"Yeah. You too. I'll try to make it quick?\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons5b": {
+      "en": "The merc perks up.\n\n\"Yes?\"",
+      "opts": [
+        "\"What if we... didn't.\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons6a": {
+      "en": "\"I appreciate it,\" $heOrShe says.\n\n\"Well. Better you cut the comms, then.\"",
+      "opts": [
+        "Cut the comm link",
+        "\"I suppose. But...\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons6b": {
+      "en": "The merc laughs, scandalized.\n\n\"Stars! I'd be in such trouble. Not just with the Sindies, but with the guild and the association, and... well, lots of folks.\"",
+      "opts": [
+        "\"I don't see them here right now, do you?\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons7": {
+      "en": "\"No... no I don't,\" $heOrShe says with a grin.\n\n\"Let's make a deal. I won't tell 'em if you won't. And,\" $heOrShe points a finger-pistol, \"you make sure to treat your crew right so they don't tell either. Deal?\"",
+      "opts": [
+        "\"Deal.\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeaponsOut": {
+      "en": "The merc laughs again, then puts $hisOrHer hands together.\n\n\"Well, see you around then. Burn bright, captain!\"",
+      "opts": [
+        "\"Burn bright.\""
+      ]
+    },
+    "TTCompetingExecutiveHail": {
+      "en": "\"$PlayerName! I'm so pleased to have found you.\"\n\n$HeOrShe blinks rapidly, and judging from the corresponding lightshow on your tactical officer's console, $hisOrHer fleet's weapons are now armed and ready. \n\n\"Your meddling in Askonia is cutting into my profits,\" $heOrShe says flatly. \"My. Markets. My. Territory. My. Profits.\"\n\nFor all that $heOrShe personifies the dead-eyed heavily-augmented senior executive class of TriTachyon, $heOrShe has built up to a respectable rage.",
+      "opts": [
+        "Continue"
+      ]
+    }
+  }
+}

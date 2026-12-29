@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_038",
+    "count": 81
+  },
+  "items": {
+    "SD7ShYaribayAchillesAsk": {
+      "opts": [
+        "\"We must speak about Fortuna Kato... and her plan for Achilles Andrada.\""
+      ]
+    },
+    "SD7ShYaribayAchillesAskB": {
+      "opts": [
+        "\"I met with Fortuna Kato. She told me to give you her regards.\""
+      ]
+    },
+    "SD7ShYaribayAchillesAsk1": {
+      "en": "\"Achilles Andrada?\" Horus raises a well-groomed eyebrow. \"The implications are many. Please, proceed.\"",
+      "opts": [
+        "\"Let me tell you what Fortuna is planning...\" (explain)"
+      ]
+    },
+    "SD7ShYaribayAchillesAsk1b": {
+      "en": "\"Her regards?\"\n\nHorus closes his eyes and seems to slide back in his chair.\n\n\"Her regards... oh, it's worse than I thought then.\"",
+      "opts": [
+        "\"Well...\" (tell him what Fortuna is planning)"
+      ]
+    },
+    "SD7ShYaribayAchillesNM": {
+      "en": "Horus lets your words sit for a moment.\n\n\"In some circles it is considered discourteous to raise a subject and then deny its conversation.\"\n\nHe looks away, as if he's doing you a favor by letting go of a faux pas."
+    },
+    "SD7ShYaribayAchillesNMcontact": {
+      "en": "Horus lets your words sit for a moment.\n\n\"You disappoint me. We have built a great deal of trust together. But,\" he shrugs as if it is very much below him, \"so be it, if that is how you feel.\"",
+      "opts": [
+        "Say nothing",
+        "\"I apologize. Let me tell you what Fortuna is planning...\" (explain)"
+      ]
+    },
+    "SD7ShYaribayAchillesAsk2": {
+      "en": "You lay out Fortuna Kato's plan to back Achilles as the heir to the (presumably) dead or near-death Philip Andrada, win the ensuing civil war, then invite a reformed Sindrian Diktat into the Persean League in order to shift power away from Gens Hannan.\n\nHorus is largely silent as you speak, only asking an occasional clarifying question or confirming a point of fact.\n\nFor all his aristocratic demeanor, he is no fool.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7ShYaribayAchillesAsk3": {
+      "en": "And Horus frowns. More.\n\n\"Fortuna presents a difficult position,\" he says.\n\n\"This explains much of her recent activity - hiring mercenaries, weapons purchases, stockpiling fuel in Yesod, of all places. All through fronts, naturally, but the Gens always have informants upon one another.\"\n\nHe rubs his chin.\n\n\"Reynard is sure to react. He wouldn't simply let her achieve such a maneuver unopposed. No doubt Fortuna expects his reaction.\" He looks to you again, \"You may be acting out her counter-plan.\"",
+      "opts": [
+        "\"Me?\""
+      ]
+    },
+    "SD7ShYaribayAchillesAsk4": {
+      "en": "\"She meant for you to speak to me,\" Horus says. \"Did she not? It conveys a certain message in a certain way.\"",
+      "opts": [
+        "\"And what message is that?\""
+      ]
+    },
+    "SD7ShYaribayAchillesAsk5": {
+      "en": "\"Firstly it implies a diminishment. She could have simply contacted me herself as a sign of respect. But it may also serve as an affordance which concedes to me a greater range of response. Were I to deny her in a direct negotiation, it might close the door of possibility upon certain concessions due to a perceived loss of face. So in another sense, she is requesting terms. A counter-proposal.\"\n\nHe is staring into space, considering the possibilities contained in a signalling-game perhaps too suble for an outsider to the Gens system to quite appreciate.\n\nOr he's overthinking it."
+    },
+    "SD7SyaribayWhatDoOptsA": {
+      "opts": [
+        "\"Is there some way I can help you?\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsB": {
+      "opts": [
+        "\"Is it possible you are overthinking this?\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsC": {
+      "opts": [
+        "\"The intricacy of Gens politics may be somewhat beyond a simple spacer like myself.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsD": {
+      "opts": [
+        "\"I found Fortuna persuasive. I intend to support her and Achilles.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsD2": {
+      "opts": [
+        "\"I don't trust Fortuna, but I do intend to support Achilles.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsE": {
+      "opts": [
+        "\"I think I should just report this all to Reynard Hannan.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsH": {
+      "opts": [
+        "\"I'll leave you to your thoughts, then.\" (don't involve yourself further)"
+      ]
+    },
+    "SD7SyaribayWhatDoSelA": {
+      "en": "He looks up, almost grateful. \"Perhaps, $titlePL. Perhaps.\""
+    },
+    "SD7SyaribayWhatDoSelB": {
+      "en": "This earns you a fleeting smile.\n\n\"Without a doubt,\" he admits. \"But one such as myself was born into Gens politics, and it I must drink and breathe if my Gens is to survive.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyaribayWhatDoSelC": {
+      "en": "This earns you a fleeting smile.\n\n\"It is no failing or deficiency on your part, $titlePL,\" he concedes. \"Possibly quite the opposite. But one such as myself was born into Gens politics, and it I must drink and breathe if my Gens is to survive.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyaribayWhatDoSelD": {
+      "en": "\"Fortuna.\" Horus looks up at you, expression strained.\n\n\"Well, you must do as you feel you must, $titlePL. I would not ask otherwise, though I advise caution.\"\n\n\"Gens politics are never quite what they seem.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyaribayWhatDoSelD2": {
+      "en": "\"Achilles, then.\" Horus looks up at you, expression strained.\n\n\"Well, you must do as you feel you must, $titlePL. I would not ask otherwise, though I advise caution. Gens politics are never quite what they seem. And when you become entangled with the League, the Gens are unavoidable.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyaribayWhatDoSelE": {
+      "en": "\"Reynard.\" That got his attention.\n\nHorus looks at you, expression dim.\n\n\"Do as you feel you must, $titlePL. I would not ask otherwise. And it is possible that Reynard offers stability against Fortuna's... adventurism. On the other hand, Gens politics are never quite what they seem. I advise caution.\"\n\n\"Nonetheless, you have my thanks for what you have done for me 'til now.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SyaribayWhatDoSelE2": {
+      "en": "\"I shall need consult with my advisors and begin certain negotiations, much as Fortuna has done already.\"\n\nHe looks away, picking up a TriPad and beginning to tap at it. \"Perhaps we shall soon speak again upon this; for now, I bid you fare-well.\" ",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyaribayWhatDoSelF": {
+      "en": "\"Mm,\" he says, still lost in thought.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyaribayWhatDoSelG": {
+      "en": "\"Mm,\" he says, still lost in thought.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyaribayWhatDoSelH": {
+      "en": "\"Mm,\" he says, picking up a TriPad and beginning to tap at it. \"You have my thanks for the service you have done Gens Yaribay, $titlePL. I bid you fare-well.\"",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SD7SyaribayWhatDoDelay": {
+      "en": "\"It is possible that Gens Yaribay's interests align with Kato's on this matter, but I shall need consult with my advisors and begin negotiations.\"\n\n\"Nonetheless, I appreciate that you have contacted me about this matter.\" He looks away, picking up a TriPad and beginning to tap at it. \"Let us speak again when the situation develops further.\"\n\nHorus looks up over his TriPad at you.\n\n\"For now, $titlePL, I shall bid you fare-well.\" ",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDRhorusACAdoneAsk": {
+      "opts": [
+        "\"About the ACA rebels...\""
+      ]
+    },
+    "SDRhorusACAdoneAsk2": {
+      "en": "\"Yes, of course - the matter of supplying their resistance movement.\""
+    },
+    "SDRhorusACAreactionNone": {
+      "en": "\"I am disappointed to have had no word from Arnaud Iscare on Nortia,\" Horus says with a concerned look.\n\n\"My, ah, trusted contacts quite insist that it would assist in securing a beneficial outcome in Askonia. So please, captain, see that it is done promptly.\""
+    },
+    "SDRhorusACAreactionSome": {
+      "en": "\"I have had word from Arnaud Iscare that you've helped secure some material assistance for the ACA on Nortia,\" Horus says.\n\n\"Please see that he received everything he needs so that we may see, ah, a most beneficial settlement once this terrible crisis is over.\""
+    },
+    "SDRhorusACAreactionDone": {
+      "en": "\"Arnaud Iscare informed me that you've given the Nortia ACA everything they need,\" Horus says, allowing himself a hopeful smile. \"My... trusted contacts would like to relay their thanks and appreciation.\"\n\n\"Allow me to provide you with credits to offset the risks you have taken and - well, we may consider it a reward, I suppose.\""
+    },
+    "SDSEtalkToFortuna1": {
+      "en": "\"I am aware of Macario's assertions,\" she says regally. \"I assume that is, broadly, why you are now here.\"\n\nShe waits, content to let you begin."
+    },
+    "SDSEtalkToFortuna1reynard": {
+      "en": "\"I am aware of Macario's assertions,\" she says regally. \"I assume that is, broadly, why you are now here.\"\n\nShe waits only a moment.\n\n\"I have received word, however, that you have chosen Reynard Hannan dubious patronage.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToFortuna1optB": {
+      "opts": [
+        "\"My primary concern is the credits you've offered for my services.\""
+      ]
+    },
+    "SDSEtalkToFortuna1optA": {
+      "opts": [
+        "\"I view us as partners. Helping me will help our joint venture.\""
+      ]
+    },
+    "SDSEtalkToFortuna1optC": {
+      "opts": [
+        "\"My primary concern is ensuring that Achilles defeats Hector.\""
+      ]
+    },
+    "SDSEtalkToFortuna1optD": {
+      "opts": [
+        "\"Yes, he's somewhat dampened my mood.\""
+      ]
+    },
+    "SDSEtalkToFortuna2a": {
+      "en": "She produces a smile.\n\n\"Your dedication to the cause is noted. And yes, we must pay mind that Macario's slander will hinder your operations. A reply shall be given.\""
+    },
+    "SDSEtalkToFortuna2b": {
+      "en": "She produces a cold smile.\n\n\"Your dedication to the cause is noted. But mind that Macario's slander will hinder your operations so they must be given a reply.\""
+    },
+    "SDSEtalkToFortuna2c": {
+      "en": "She produces a warm smile.\n\n\"Your dedication to the cause is noted. But mind that Macario's slander will hinder your operations so they must be given a reply\""
+    },
+    "SDSEtalkToFortuna2d": {
+      "en": "She produces a smile, almost certainly insincere.\n\n\"Your dedication to my cause is noted. And we must pay mind that Macario's slander will hinder your operations. A reply shall be given.\""
+    },
+    "SDSEtalkToFortuna3": {
+      "en": "Fortuna looks over and taps at a TriPad.\n\n\"I have professionals who will see to a media campaign. Their efforts will take some time to culminate.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToFortuna3dontNeedPR": {
+      "en": "Her eyes flick to yours, through the link.\n\n\"-In due course. Meanwhile, I recall your expression of support for my cause and, by extension, that of Achilles.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToFortunaTTcaseA": {
+      "en": "\"Perhaps,\" she says, tapping her TriPad, \"some credits might encourage a notable contact in Tri-Tachyon to fulfill contracts for us rather than Hector?\"\n\n\"If you secure their cooperation I'll see you are compensated appropriately. As for your contact, they should consider the contracts that shall be awarded by the winning side of a succession crisis.\"",
+      "highlights": [
+        "a notable contact"
+      ]
+    },
+    "SDSEtalkToFortunaTTcaseB": {
+      "en": "\"Perhaps,\" she says, tapping her TriPad, \"some credits might encourage a notable contact in Tri-Tachyon to fulfill contracts for us rather than Hector Andrada.\"\n\n\"If you secure their cooperation I'll pay a second instalment. As for him, he should consider the contracts that shall be awarded by the winning side of a succession crisis.\"",
+      "highlights": [
+        "a notable contact"
+      ]
+    },
+    "SDSEtalkToFortunaTTcaseOpts": {
+      "opts": [
+        "\"I'll make some inquiries.\"",
+        "\"I can make no promise on another's behalf.\"",
+        "\"I can make no promise on another's behalf. But the credits will definitely help.\""
+      ]
+    },
+    "SDSEtalkToFortunaTTcaseOptsDoneA": {
+      "opts": [
+        "\"It's already done.\" (explain)"
+      ]
+    },
+    "SDSEtalkToFortunaTTcaseOptsDoneB": {
+      "opts": [
+        "\"It's already done.\" (explain)"
+      ]
+    },
+    "SDSEtalkFortunaTTdoneA": {
+      "en": "\"Oh?\" She puts her hands together, and listens."
+    },
+    "SDSEtalkFortunaTTcaseOptA": {
+      "en": "You explain to Fortuna how you convinced Faro Inesis to back Achilles, leaving out the inconvenient detail that Inesis' intent is to help Achilles free himself from the influence of Gens Kato by doing so."
+    },
+    "SDSEtalkFortunaTTcaseOptB": {
+      "en": "You explain to Fortuna how you convinced Faro Inesis to undermine Dolos Macario - in effect, helping Achilles - by appealing to both his desire to secure long-term profits as well as an up-front bribe. \n\nOr 'investment', depending on one's perspective. "
+    },
+    "SDSEtalkFortunaTTcaseOptC": {
+      "en": "You explain to Fortuna how you convinced Rayan Arroyo to support Achilles by convincing him of the opportunity to secure profitable contracts after current industrials and suppliers are disrupted by the presumed civil war."
+    },
+    "SDSEtalkFortunaTTcaseOptD": {
+      "en": "\"Well done, $titlePL,\" she says. \"Macario is infamous for his cruelty and cleverness. It is some comfort to hear you've gained cooperation an elite operative to foil his schemes.\"\n\n\"You are due compensation, naturally.\" She taps her TriPad."
+    },
+    "SDSEtalkFortunaTTcaseOptE": {
+      "en": "\"Well done, $titlePL,\" she says. \"One of my agents will help coordinate the arrangements with my- with Achilles' staff. And, of course, you are due compensation.\"\n\nShe taps her TriPad."
+    },
+    "SDSEtalkFortunaTTcaseOptI": {
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkFortunaTTcaseOptOut": {
+      "en": "She catches herself with a small smile, and pauses, looking over you. Judging again.\n\n\"This brings me to a very important... request.\"",
+      "opts": [
+        "\"Yes?\""
+      ]
+    },
+    "SDSEtalkToFortunaTTcaseNo": {
+      "en": "\"This, I think, would be a good time to call in any useful outside allies or contacts. Any mercenary, merchant, smuggler, or pirate who can be bought. An unstoppable force must rally behind Achilles, so that when-\" \n\nShe catches herself with a small smile, and pauses, looking over you. Judging again.\n\n\"This brings me to a very important... request.\"",
+      "opts": [
+        "\"When what?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeFromTT": {
+      "en": "\"Acceptable,\" she says.\n\n\"Next, I wish for you to contact Achilles again, on Yesod, and personally pledge your support to him. Will you do this?\""
+    },
+    "SDSEtalkToFortunaPledge": {
+      "en": "\"You'll see soon enough.\" A pause. \"I wish for you to contact Achilles again, on Yesod, and personally pledge your support to him.\"\n\n\"Will you do this?\""
+    },
+    "SDSEtalkToFortunaPledgeOpts": {
+      "en": "Fortuna looks perfectly stern and attentive as she awaits your answer.",
+      "opts": [
+        "\"I will pledge my support to Achilles.\"",
+        "\"No.\"",
+        "\"Must I do this openly? Might my... reputation damage his?\"",
+        "\"Can I say 'no' to this?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeNo": {
+      "en": "\"There is no partnership between us,\" she says icily. \"Consider it all undone. Do accept my apologies for wasting so much of your valuable time.\"\n\nAnd as simple as that, the comms are cut.\n\nAnd you're left alone.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEtalkToFortunaPledgeYes": {
+      "en": "She nods a slow acknowledgement.\n\nAnd in a brief moment, you think you see relief in her expression, though it is quickly replaced by her mask of self-assurance.\n\n\"There's one last matter.\"",
+      "opts": [
+        "\"Yes?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeYesRelay": {
+      "en": "She nods a slow acknowledgement.\n\nAnd in a brief moment, you think you see relief in her expression, though it is quickly replaced by her mask of self-assurance.\n\n\"There's one last matter.\"",
+      "opts": [
+        "\"Yes?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeOpen": {
+      "en": "\"It will not,\" she says. \"Macario's slander will be reversed. We'll see to that.\"\n\n\"What Achilles needs now is the threat of force. This is not a matter of moral superiority - it is a matter of violent force. If I could convince Warlord Kanta to back Achilles, I would accept her pledge.\"\n\n\"We need you now, $playerName.\""
+    },
+    "SDSEtalkToFortunaPledgeCanSay": {
+      "en": "\"You can,\" she says. \"You are not a subject, an employee, or a slave. As with Achilles himself, I ask for willing partnership in a shared endeavor.\"\n\n\"If you decline, of course,\" her voice grows darker, \"my goodwill will end. This is a shared endeavor which entails great risk, and great reward will only go to those who choose to share that risk.\""
+    },
+    "SDSEtalkToFortunaReward1": {
+      "en": "\"As you provide your services and loyalty, I shall provide you with credits - and I have arranged for my Gens to transfer your care a local warehouse containing supplies and fuel.\"\n\n\"I assume you can put it all to good use toward our shared cause.\" ",
+      "opts": [
+        "\"I think I can do that, yes.\""
+      ]
+    },
+    "SDSEtalkToFortunaReward1merc": {
+      "en": "\"You are here for credits. It is the agreement we made, after all. So credits I shall provide for your services and loyalty.\"\n\n\"My Gens shall also see that a local warehouse containing supplies and fuel is transferred into your care. I assume you can put it all to good use.\" ",
+      "opts": [
+        "\"I think I can do that, yes.\""
+      ]
+    },
+    "SDSEtalkToFortunaOut": {
+      "en": "\"I will see you soon. On Yesod.\"\n\nFortuna holds her look on you through the comms for a moment,\n\n\"Until then, $titlePL,\" she says, then reaches for the cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEtalkToRaoCommission": {
+      "en": "The comm-link connects to the office of Admiral Orcus Rao.\n\n\"Ah,\" the old war hero looks you over. \"If it isn't $PlayerName, scourge of the Persean Sector, terrorist leader and serial murderer of Andrada-clones.\"\n\nHe seems rather amused at the situation."
+    },
+    "SDSEtalkToRaoContact": {
+      "en": "The comm-link connects to the office of Admiral Orcus Rao.\n\n\"Ah,\" the old war hero looks you over. \"If it isn't $PlayerName, scourge of the Persean Sector, terrorist leader and serial murderer of Andrada clones.\"\n\nHe seems rather amused at the situation."
+    },
+    "SDRtalkToRaoLate": {
+      "en": "The comm-link connects immediately. Admiral Orcus Rao sits before you.\n\nHe doesn't waste words on greetings. \n\n\"Askonia is going hot,\" he says."
+    },
+    "SDSEtalkToRaoOtherCheckFail": {
+      "en": "\"And you've gone elsewhere to solve your problems, I hear.\" His tone grows a cold irony. \"$TitleHeg.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEtalkToRaoOtherCheckFail2": {
+      "en": "\"There are many mercs in space, of course,\" he says. \"Even a few commissioned with the Hegemony. One or two might actually believe in what I'm trying to do here.\"\n\nHe holds his look through the link for a moment then hits the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "SDSEtalkToRaoStartOptsA": {
+      "opts": [
+        "\"I'm here about Macario. Specifically, how to take him out.\""
+      ]
+    },
+    "SDSEtalkToRaoStartOptsB": {
+      "opts": [
+        "\"Not bad for a bit of space trash, is it.\""
+      ]
+    },
+    "SDSEtalkToRaoStartOptsC": {
+      "opts": [
+        "\"Laugh it up, Rao. It isn't your head in the crosshairs.\""
+      ]
+    },
+    "SDSEtalkToRao1a": {
+      "en": "He nods.\n\n\"He's making his move. Big moves involve big risks. Replacing Philip Andrada with a clone... that's a very big move.\""
+    },
+    "SDSEtalkToRao1b": {
+      "en": "\"Not at all,\" he says with a grin.\n\nIt drops as he speaks his next words.\n\n\"Macario's making his move. Big moves involve big risks, and replacing Philip Andrada is... a very big move.\""
+    },
+    "SDSEtalkToRao1c": {
+      "en": "\"It's been there before, captain,\" he says.\n\nHe drops the smile.\n\n\"Macario is making his move. Big moves involve big risks, and replacing Philip Andrada is a very big move.\""
+    }
+  }
+}

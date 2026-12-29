@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_042",
+    "count": 66
+  },
+  "items": {
+    "SDSEHyderClonesTrueAlreadyFiles": {
+      "en": "She looks up.\n\n\"This means that-\" She pauses, reaching toward her ear and turning aside.\n\n\"Don't apologize, you've already interrupted. Report.\"\n\nShe listens, and as she does her eyes turn back to you.\n\nIt's not exactly fear you see; she's known battle and knows how to control fear. It's a look of threat-assessment, perhaps triage. Anticipation of casualties.",
+      "opts": [
+        "\"Is there a problem?\""
+      ]
+    },
+    "SDSEHyderClonesTrue": {
+      "en": "Her eyebrows raise.\n\n\"Really. You can prove this? I would-\" She pauses, reaching toward her ear and turning aside.\n\n\"Don't apologize, you've already interrupted. Report.\"\n\nShe listens, and as she does her eyes turn back to you.\n\nIt's not exactly fear you see; she's known battle and knows how to control fear. It's a look of threat-assessment, perhaps triage. Anticipation of casualties.",
+      "opts": [
+        "\"Is there a problem?\""
+      ]
+    },
+    "SDSEHyderClonesTrue2": {
+      "en": "There's a small voice in your ear now, too.\n\n\"$PlayerSirOrMadam.\" \n\nIt's your comms officer. You're not sure they've ever interrupted one of your private conversations like this.",
+      "opts": [
+        "\"Comms, what's going on?\""
+      ]
+    },
+    "SDSErelayHyderInterruptAngry0": {
+      "en": "\"I don't trust a word from-\"\n\nShe pauses mid-chastisement, reaching toward her ear and turning aside.\n\n\"Cease the apologies, you've already interrupted. If it's critical, report!\"\n\nShe listens, and as she does her eyes turn back to you. Accusing.",
+      "opts": [
+        "Wait",
+        "\"What I have to say is more important than old disagreements.\"",
+        "\"I should thank your underling, that was getting upsetting.\""
+      ]
+    },
+    "SDSErelayHyderInterruptAngry2b": {
+      "en": "She doesn't appear to listen as you speak."
+    },
+    "SDSErelayHyderInterruptAngry2c": {
+      "en": "She doesn't appear to listen as you speak."
+    },
+    "SDSErelayHyderInterruptSus": {
+      "en": "\"No,\" she says.\n\n\"I shall not be playing another of Macario's games. I refuse. If we meet again, it will be-\"\n\nShe pauses, reaching toward her ear, turning aside.\n\n\"No apologies. If it's critical, report!\"\n\nAs Hyder listens, her eyes turn back to you. Worried. Accusing. Like something is your fault.",
+      "opts": [
+        "\"What's going on?\"",
+        "\"Whatever it is, I didn't do it.\""
+      ]
+    },
+    "SDSErelayHyderInterruptSus2b": {
+      "en": "\"Do not contact me again,\" she spits. \"Hyder out.\"\n\nTrue to her word, the feed cuts."
+    },
+    "SDSErelayHyderInterruptSus2b2": {
+      "en": "\"$PlayerSirOrMadam.\" There's a small voice in your ear. \n\nIt's your comms officer. You're not sure they've ever interrupted one of your private conversations.\n\nTo be fair, though, this one was concluded.",
+      "opts": [
+        "\"Comms, what's going on?\""
+      ]
+    },
+    "SDSErelayHyderIntSusPostHec": {
+      "en": "\"No,\" she says. \"I'm not playing any more of Macario's games. I refuse. Do not contact me again,\" she spits. \"Hyder out.\"\n\nTrue to her word, the feed cuts."
+    },
+    "SDSErelayHyderInterrupt": {
+      "en": "She pauses, then reaches toward her ear, turning aside.\n\n\"No apologies. If it's critical, report!\" Her impatience burns.\n\nHyder listens to something; her eyes turn back to you. She looks worried.\n\n\"$PlayerSirOrMadam.\" A small voice in your ear. \n\nIt's your comms officer. You're not sure they've ever interrupted one of your private conversations like this.",
+      "opts": [
+        "\"Comms, what's going on?\""
+      ]
+    },
+    "SDSErelayHyderInterrupt2": {
+      "en": "\"$PlayerSirOrMadam,\" your comms officer continues, a whisper in your ear. \"Holofeed from the relay, direct from Sindria- full broadcast, priority override. Content sweep flagged critical high interest.\"\n\n\"Captain,\" Hyder says with all the dignity she can recover from the interruption. \"There is... news. Let us resume this conversation in a few minutes.\"",
+      "opts": [
+        "\"Agreed. I'm putting the link on hold.\"",
+        "\"What could be so important?\""
+      ]
+    },
+    "SDSErelayHyderInterruptAngry3hec": {
+      "en": "\"$PlayerLastName,\" Hyder spits your name like poison. \"No more games. If we meet again, it will be in battle.\" \n\nThe comms cut."
+    },
+    "SDSErelayHyderInterruptAngry3": {
+      "en": "\"$PlayerLastName,\" Hyder says with all the dignity she can recover. \"No more games. If we meet again, it will be in battle.\" \n\nThe fire died from her voice; she doesn't care about you anymore. Something else has her worried.\n\nThe comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSErelayHyderInterrupt3": {
+      "en": "\"Hyder out,\" she says crisply, and the connection snaps to a holding pattern.\n\nThe crest of the Sindrian Diktat Navy.",
+      "opts": [
+        "\"Comms- what's going on? Forward the feed.\""
+      ]
+    },
+    "SDSErelayInterruptCut": {
+      "en": "\"$PlayerSirOrMadam,\" your comms officer continues, a whisper in your ear. \"Holofeed from the relay, direct from Sindria- full broadcast, priority override. Content sweep flagged critical high interest.\"",
+      "opts": [
+        "\"Acknowledged. Forward the feed.\""
+      ]
+    },
+    "SDSErelayFakeLeaveInterrupt": {
+      "en": "You're about to give the order when- \n\n\"$PlayerSirOrMadam.\" It's your comms officer. ",
+      "opts": [
+        "\"Report.\""
+      ]
+    },
+    "SDSErelayFakeLeaveInterrupt2": {
+      "en": "\"Holofeed from the relay, direct from Sindria- full broadcast, priority override. Content sweep flagged critical high interest.\"",
+      "opts": [
+        "\"Let's see it.\""
+      ]
+    },
+    "SDSEandraDeathStart": {
+      "en": "\"$PlayerSirOrMadam.\" It's your comms officer.\n\n\"The automatic content sweep flagged a critical high interest item on local network... an announcement from Sindria.\"\n\nComms forwards a link to your command station.\n\nHigh-priority holofeed. The closest thing to a live broadcast possible, quite expensive.",
+      "opts": [
+        "Pull it up"
+      ]
+    },
+    "SDSEandradaDeath1": {
+      "en": "Horacio Caden appears on the holo.\n\nSweating, distraught. His eyebrows twitching.\n\nDolos Macario flanks him, face blank and still. To Caden's right there is space for another. Heavy banners bearing Sindrian Diktat crest and color fall behind them in velvet waves.\n\nCaden is speaking.",
+      "opts": [
+        "Listen"
+      ]
+    },
+    "SDSEandradaDeath1b": {
+      "en": "\"-to announce that our beloved Supreme Executor,\" his voice catches for a moment. He proceeds. \"Supreme Executor Philip Andrada, the Lion of Sindria, conqueror of Askonia, philosopher... teacher... died early this morning. He-\"\n\nYou can almost picture it in your mind.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath2": {
+      "en": "* * *\n\nThe man would have brought a squad of marines, a special unit attached to the Ministry of Internal Security for \"wet work\".\n\nLoyal. Compromised. And two, perhaps three, senior officers of INTSEC in full uniform. To project authority.\n\nThere'd have been signs of violence. Perhaps a streak of blood where a body was pulled away. Inconvenient witnesses or principled objectors, purged.\n\nIf they had passed any bond-workers, those would have gaped shamelessly. Their guards would have known to salute.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath2b": {
+      "en": "The lead officer would have halted at a biometric scanner, taking a moment to input unlock authorization. The armored doors would have opened, the movement of their enormous mass like the weight of a passing age.\n\nThat officer's white hair and long black coat gave him a priestly silhouette.\n\nThe party proceeded into a bunker deep, deep within Sindria.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath3": {
+      "en": "Beyond tiers of heavy blast doors lay a luxurious receiving room. A handful of offices and a suite - grand, yet hunkered somehow under the weight of armor and miles of rock.\n\nThe party entered an antiseptic inner chamber.\n\nA giant coffin-like vessel lay flat. An off-white sarcophagus of ceramic and intricate technology, a golden winged crest. Within lay a corpse-like figure, its body invaded by bundles of tubing and wires leading to ranks of medical machines attending their master like boxy, robotic courtiers.\n\nA wretched echo of Leonidas' cradle in far-off Irkalla.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath4": {
+      "en": "The neurological monitors would have shown 100% brain death, and must have for a long time.\n\nNanoscale filaments inserted into the brainstem compel a facsimile of life from the decaying nervous system.\n\nA hand gloved in black reached toward the master switch. When it closed upon the power to end life, it did not hesitate.\n\nThe white noise died to half its former volume. Just ventilation and the creak of black armor as the INTSEC marines shifted their weight, unsure of protocol.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath5": {
+      "en": "The body of Philip Andrada, Supreme Executor of the Sindrian Diktat, Lion of Sindria, must have finally died under remorseless eyes.\n\n* * *\n\nCaden's next words were forgettable. He's unsteady and red-faced. In his drink, no doubt.\n\n\"My father,\" Hector has taken the podium; young, powerful, and confident, \"was a great man.\"\n\nHis expression is brash. As he speaks, he sends challenging looks to each side, staring down imagined rivals.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath6": {
+      "en": "Caden is staring at his feet. Nothing is as he hoped.\n\nMacario is the very image of poise.\n\n\"As Supreme Executor, the last of Philip's blood, pledge yourself to me! Pledge yourself as I pledge to carry on His traditions; His people, His work, His philosophy, His grand project - the Sindrian Diktat!\"\n\nCheers erupt, pounding of fists and feet.\n\nThe display switches to a long shot - rank upon rank of officers, soldiers, navy, citizens; new subjects of the new age hail their Supreme Executor.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath7": {
+      "en": "They chant three syllables with the voice of one. AN-DRA-DA. Again and again and again.\n\nHector Andrada, Supreme Executor, raises his arms - illuminated in a pillar of light, he is as an avatar of the gods brought to Sindria.\n\nYou flick a control surface and the image dies away.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeath7sd": {
+      "en": "They chant three syllables with the voice of one. AN-DRA-DA. Again and again and again.\n\nHector Andrada, Supreme Executor, raises his arms - illuminated in a pillar of light, he is as an avatar of the gods brought to Sindria.\n\nYou catch your breath, returning to the moment, and press a control surface.\n\nThe image slowly fades away.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEandradaDeathOut": {
+      "en": "He's consolidating power. You must be ready.",
+      "opts": [
+        "Leave"
+      ]
+    },
+    "SDSEandradaDeathOutHorus": {
+      "en": "The link with Horus Yaribay re-opens. He looks pale."
+    },
+    "SDSEandradaDeathOutHyder": {
+      "en": "A small icon slowly pulses. The link with Hyder.",
+      "opts": [
+        "Re-open the comms with Hyder"
+      ]
+    },
+    "SDSEandradaDeathOutAchilles": {
+      "en": "A small icon slowly pulses. The link with Achilles Andrada.",
+      "opts": [
+        "Re-open the comms with Achilles"
+      ]
+    },
+    "SDSEintroSequenceEndDock": {
+      "en": "You take a deep breath, then open your eyes."
+    },
+    "SDSEintroSequenceEndRelay": {
+      "en": "It is highly likely that this is going to become a dangerous place to be found meddling with Diktat infrastructure, and soon.\n\nThe civil war must begin when Achilles declares his claim.\n\nWhich he must, and soon.",
+      "opts": [
+        "Disconnect from the relay and leave"
+      ]
+    },
+    "SDSEintroSequenceEndCaden": {
+      "en": "Macario is controlling the comms network. The only way to contact Caden - or anyone else - is directly.\n\nAnd without being intercepted by a Sindrian Diktat fleet given kill-on-sight orders. Will Caden hold his ships back? Would Hyder?\n\nWill Hector take command of his own fleet, when war breaks out? He must, you think - for he bears the blood of Andrada. To do any less would be shameful."
+    },
+    "SDSEintroSequenceEndToAchilles": {
+      "en": "You need to go to Yesod and contact Achilles, as Fortuna Kato requested."
+    },
+    "SDSEintroSequenceEndAltContact": {
+      "en": "Macario is controlling the comms network. The only way to contact Hector - or anyone else - is directly.\n\nAnd without being intercepted by a Sindrian Diktat fleet given kill-on-sight orders. Will Hyder hold her ships back? Would Caden?\n\nWill Hector take command of his own fleet, when war breaks out? He must, you think - for he bears the blood of Andrada. To do any less would be shameful."
+    },
+    "SDSEintroSequenceEndLoyalMac2": {
+      "en": "What is Macario's ploy?\n\nHector has declared himself Supreme Executor, the heir to Andrada. This moment is critical to the future of the Diktat.\n\nBut how? Macario is controlling the comms network and seems determined that you play the role of antagonist.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEintroSequenceEndLoyalMac2pro": {
+      "en": "Hector has declared himself Supreme Executor, the heir to Andrada. This moment is critical to the future of the Diktat!\n\nMacario is controlling the comms network and is determined that you play the role of antagonist. No doubt he's seen fit to dispatch a fleet to catch you in the act of 'sabotaging' the system comms relay...",
+      "opts": [
+        "Was it a mistake to trust Macario?"
+      ]
+    },
+    "SDSEintroSeqEndLoyalMac4": {
+      "en": "It is increasingly clear that he considers you a loose end that needs to be trimmed.",
+      "opts": [
+        "Forget about Macario, then. I must support the Sindrian Diktat!",
+        "I'll make Macario regret his betrayal. Revenge will be mine!"
+      ]
+    },
+    "SDSEintroSeqEndLoyalMac5waited": {
+      "en": "The question remains- Which Sindrian Diktat?\n\nWho will you back as the true heir of Andrada?",
+      "opts": [
+        "Hector. Who I shall convince of my loyalty.",
+        "Achilles. Who, conveniently, already opposes Macario."
+      ]
+    },
+    "SDSEintroSeqEndLoyalMac6hec": {
+      "en": "Then you must prove yourself despite the inconvenience of being declared the foremost enemy of the Sindrian Diktat by that treacherous spymaster.\n\nHector will recognize your loyalty because you will demonstrate it to him by providing material support, securing wavering allies, and pledging yourself directly to his cause - once you have the opportunity to do so...",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEintroSeqEndLoyalMac3": {
+      "en": "The only way you are going to be able to contact Hector - or anyone else - is directly.\n\nAnd without being intercepted by a Sindrian Diktat fleet given kill-on-sight orders. Will Hyder hold her ships back? Would Caden?\n\nWill Hector take command of his own fleet, when war breaks out? He must, you think - for he bears the blood of Andrada. To do any less would be shameful.",
+      "opts": [
+        "Disconnect from the relay and leave"
+      ]
+    },
+    "SDSEintroSeqEndLoyalMac6ach": {
+      "en": "Then you must pledge yourself to Achilles, a trained military leader who is not burdened by being the puppet of a spymaster quite so treacherous as Dolos Macario.",
+      "opts": [
+        "Disconnect from the relay and leave"
+      ]
+    },
+    "SDSEintroEndLoyalDestroyMac": {
+      "en": "So it's personal.\n\nYou will pledge yourself to one goal above all: the destruction of Dolos Macario.\n\nWho are his enemies? Who will turn on him, who will aid you in sabotaging his machinations? Now is the time to call upon their resources. ",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SDSEintroEndLoyalDestroyMac2": {
+      "en": "And what of the heirs?\n\nWho will you back as a 'true' heir of Andrada?",
+      "opts": [
+        "Hector. Who I shall convince of my loyalty.",
+        "Achilles. Who, conveniently, already opposes Macario.",
+        "No one. Let them both burn, and their Sindrian Diktat with them."
+      ]
+    },
+    "SDSEintroEndLoyalDestroyMac3": {
+      "en": "So be it.",
+      "opts": [
+        "Disconnect from the relay and leave"
+      ]
+    },
+    "HyderGreetingSDSEtrust": {
+      "en": "\"Independent spacer $shipOrFleet,\" she says, her voice steady, but containing an off-tone. She recognizes you, of course, but speaks for her crew.\n\n\"You have been logged and identified. We are performing maneuvers and expect hostile contact - stay clear of our operational volume until the present situation is resolved.\""
+    },
+    "HyderGreetingSDSEheg": {
+      "en": "\"Independent spacer $shipOrFleet,\" she says, voice steady, but containing an off-tone. She recognizes you, of course, but speaks for her crew.\n\n\"You have been logged and identified. We are performing maneuvers and expect hostile contact - stay clear of our operational volume until the present situation is resolved.\""
+    },
+    "HyderGreetingSDSEwarn": {
+      "en": "\"Independent spacer $shipOrFleet,\" she says, her voice steady, but containing an off-tone. She recognizes you, of course, but speaks for her crew.\n\n\"You have been logged and identified. We are performing maneuvers and expect hostile contact - stay clear of our operational volume until the situation is resolved. If you do not leave I may be forced to treat you as a hostile.\""
+    },
+    "HyderGreetingSDSEwarn2": {
+      "en": "\"Independent spacer $shipOrFleet,\" she says, her voice steady, but containing an off-tone. She recognizes you, of course, but speaks for her crew.\n\n\"You have been warned and have chosen to ignore my warning. Disengage or be destroyed.\"\n\nShe snaps her fingers and the comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "HyderGreetingSDSEcheckA": {
+      "en": "Hyder must watch her words when speaking openly. It may be best to begin this conversation through a private channel via the Sindria Relay.",
+      "highlights": [
+        "Sindria Relay"
+      ]
+    },
+    "HyderGreetingForAchilles": {
+      "en": "\"$PlayerName. You have pledged yourself to the cause of Dolos Macario's puppet,\" she says, voice steady. \"Your opportunity for honorable surrender has passed. Prepare to be destroyed.\"\n\n\"Hyder out.\"\n\nShe snaps her fingers and the comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "HyderGreetingForHector": {
+      "en": "\"$PlayerName. You have pledged yourself to the cause of Fortuna Kato's puppet,\" she says, voice steady. \"Your opportunity for honorable surrender has passed. Prepare to be destroyed.\"\n\n\"Hyder out.\"\n\nShe snaps her fingers and the comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderTalkFilesOpt": {
+      "opts": [
+        "\"Wait - I have an intel report you must see.\""
+      ]
+    },
+    "SDSEhyderTalkFilesOptAgain": {
+      "opts": [
+        "\"We need to talk about a... certain intel report.\""
+      ]
+    },
+    "SDSEhyderTalkFilesOptProHector": {
+      "opts": [
+        "\"We must discuss the future of the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEhyderTalkFilesOptProHectorC": {
+      "opts": [
+        "\"We must discuss the future of the Sindrian Diktat.\""
+      ]
+    },
+    "SDSEhyderTalkFilesReject": {
+      "en": "\"No,\" she says. \"I'll not play-act in another game for the amusement of Dolos Macario.\"\n\n\"Hyder out.\"\n\nShe drops her hand sharply and the connection blanks.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderTalkFilesRejectB": {
+      "en": "\"No,\" she says. \"I'll not play-act in another game for the amusement of Dolos Macario.\"\n\n\"Hyder out.\"\n\nShe drops her hand sharply and the connection blanks.",
+      "opts": [
+        "Cut the comms"
+      ]
+    },
+    "SDSEhyderTalkFiles1again": {
+      "en": "Hyder hits the privacy field.\n\nShe sighs, then says \"This had better be good. Have you confirmed the veracity of every file?\""
+    },
+    "SDSEhyderTalkFiles1againB": {
+      "en": "Hyder hits the privacy field.\n\nShe sighs, then says \"This had better be good.\""
+    },
+    "SDSEhyderTalkFilesAgainOptA": {
+      "opts": [
+        "\"No.\""
+      ]
+    },
+    "SDSEhyderTalkFilesAgainOptB": {
+      "opts": [
+        "\"Yes.\""
+      ]
+    },
+    "SDSEhyderTalkFilesAgainNo": {
+      "en": "Her look says it all.\n\n\"Return when you do and not before. I risk much by even accepting your comms request.\"\n\n\"Hyder out.\"\n\nThe comms cut.",
+      "opts": [
+        "Cut the comms"
+      ]
+    }
+  }
+}

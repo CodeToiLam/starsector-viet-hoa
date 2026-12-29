@@ -1,0 +1,460 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "translate_new",
+    "part": "askonia_023",
+    "count": 100
+  },
+  "items": {
+    "SD7SfortunaDrink4c": {
+      "en": "She raises an eyebrow, quite skeptical.\n\nThen sips her drink, timing her action to allow herself to ignore your gaffe."
+    },
+    "SD7SfortunaDrink4d": {
+      "en": "She raises an eyebrow, quite skeptical.\n\nThen sips her drink, looking for a moment pleased to ignore your impasse."
+    },
+    "SD7SfortunaDrink4sd": {
+      "en": "She raises an eyebrow, quite skeptical.\n\nThen, with a sigh, she sips her drink, looking for a moment pleased to ignore your words."
+    },
+    "SD7SfortunaWho": {
+      "en": "\"He is trained, competent, dutiful. And humbler by far than his clone-father. As well I know.\"\n\nShe does not elaborate.\n\n\"So.\" She stares into you. \"Tell me what you know of another.\""
+    },
+    "SD7SfortunaWhoHypotheticalOpt": {
+      "opts": [
+        "\"It stands to reason there are others. I speak hypothetically, of course.\" (lie)"
+      ]
+    },
+    "SD7SfortunaWhoIntelOpt": {
+      "opts": [
+        "\"Seven others. I have a report intended for Dolos Macario.\""
+      ]
+    },
+    "SD7SfortunaWhoLeonidasOpt": {
+      "opts": [
+        "\"Leonidas. Although he... cannot function.\""
+      ]
+    },
+    "SD7SfortunaWhoHerculesAopt": {
+      "opts": [
+        "\"Hercules. An academician. A man of peace, I think.\""
+      ]
+    },
+    "SD7SfortunaWhoHerculesBopt": {
+      "opts": [
+        "\"Hercules. An academician. He'd be easier to control.\""
+      ]
+    },
+    "SD7SfortunaWhoHerculesCopt": {
+      "opts": [
+        "\"Could Hercules be your second choice?\""
+      ]
+    },
+    "SD7SfortunaWhoHectorOpt": {
+      "opts": [
+        "\"Hector... who appears to be backed by Macario.\""
+      ]
+    },
+    "SD7SfortunaWhoHectorSDopt": {
+      "opts": [
+        "\"Hector, though misguided, is truly passionate for his birthright.\""
+      ]
+    },
+    "SD7SfortunaWhoBackOpt": {
+      "opts": [
+        "\"You've made your decision.\""
+      ]
+    },
+    "SD7SfortunaWhoLie": {
+      "en": "\"Hypothetically,\" she repeats, watching you closely.\n\n\"If there is one clone of Philip Andrada, it stands to reason there are others.\"\n\n\"And none other is so conveniently present.\" She spreads her hands, showing the lack of clones, or perhaps inviting them to appear."
+    },
+    "SD7SfortunaWhoIntel": {
+      "en": "\"A pity Dolos allowed it to fall into your hands,\" she says. \"Sloppy work for the 'Spider of Sindria', I think.\"\n\n\"If I wanted to instigate a crisis, force another contender to make their move prematurely, what could do it?\"\n\nShe looks expectantly at you, having answered her own question.",
+      "opts": [
+        "\"You think Macario leaked this intentionally?\"",
+        "\"I don't think it was intentional. But I think he'll work with it.\"",
+        "\"He screwed up. And he'll never admit it.\""
+      ]
+    },
+    "SD7SfortunaWhoIntel2a": {
+      "en": "\"I'd be a fool not to treat it as though he did,\" she says.\n\n\"So would he.\""
+    },
+    "SD7SfortunaWhoIntel2b": {
+      "en": "\"Then little is changed. My course is set.\""
+    },
+    "SD7SfortunaWhoIntel2c": {
+      "en": "\"Then it changes little. My course is set.\""
+    },
+    "SD7SfortunaWhoLeonidas": {
+      "en": "\"Meaning?\"",
+      "opts": [
+        "\"He's lived a dream for his entire life. He can't really move, or speak.\""
+      ]
+    },
+    "SD7SfortunaWhoLeonidas2": {
+      "en": "\"That would make seizing the office of Supreme Executor difficult,\" she says."
+    },
+    "SD7SfortunaWhoHerculesAshot": {
+      "en": "\"The one who was shot at the Galatia Academy?\" she asks, though it is more of a statement.\n\n\"I don't think we need to concern ourselves with him.\""
+    },
+    "SD7SfortunaWhoHerculesA": {
+      "en": "\"A man of study and quiet, you mean,\" she says.\n\n\"How would he fare in battle? Could he alight fire in the heart of a crowd through his speech alone?\"\n\nShe seems satisfied with her answers."
+    },
+    "SD7SfortunaWhoHerculesB": {
+      "en": "\"I need remind you that I am searching for a legitimate partner, albeit a junior one? Not a puppet whose every move I must choose and master.\"\n\n\"How would he fare in battle? Could he alight fire in the heart of a crowd through his speech alone?\"\n\nShe looks at you as if she's already satisfied with her own answers."
+    },
+    "SD7SfortunaWhoHerculesC": {
+      "en": "\"If it came to it.\" She smirks.\n\n\"Regardless,\" she says airily, \"I've made my decision and it is Achilles.\""
+    },
+    "SD7SfortunaWhoHector": {
+      "en": "\"Backed by Macario,\" she repeats, watching you closely. \"Inconvenient, but not unexpected.\"\n\n\"Whatever this Hector is, and if he's Macario's creature then he must be something quite unloveable. Achilles is the better option - for me, for the League, for the Persean Sector. Of each of those I am certain.\""
+    },
+    "SD7SfortunaWhoHectorSD": {
+      "en": "\"That would not be quite the sort of passion I seek to foster in an heir to the Sindrian Diktat.\"\n\nHer head tilts slightly. \"You do understand why that is, don't you?\""
+    },
+    "SD7SfortunaWhoBack": {
+      "en": "\"Correct.\"\n\nShe politely places her hands together, settled."
+    },
+    "SD7SfortunaDisagree": {
+      "en": "\"So it does.\" She stands."
+    },
+    "SD7SfortunaDisagree2Heg": {
+      "en": "\"I don't expect you or your masters in the Hegemony Strategic Council to understand why my way is best.\"\n\n\"I will ask simply that you do not place yourself in the way of progress, captain,\" she says, her tone distinctly stonier than before.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaDisagree2Per": {
+      "en": "\"Remember that you are part of the Persean League, captain,\" she says. \"Our strength is together. Do not place yourself in the way of progress.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaDisagree2": {
+      "en": "\"I will ask simply that you do not place yourself in the way of progress, captain,\" she says, her tone distinctly stonier than before.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHow": {
+      "en": "\"Broadly speaking,\" she says, \"He will claim legitimacy. He will have backing. Allies, credits, warships.\" \n\nA pause. \"Insiders.\"\n\n\"And he will take Sindria. And with Sindria, Askonia. And Askonia will join the Persean League.\""
+    },
+    "SD7SfortunaHowHubOptC": {
+      "opts": [
+        "\"The Hegemony would never allow it.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptB": {
+      "opts": [
+        "\"But Andrada's ideology is incompatible with the Persean League's... diversity.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptBsd": {
+      "opts": [
+        "\"But Andrada's transcendent ideology is incompatible with the League's 'diversity'.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptD": {
+      "opts": [
+        "\"Bold of you to tell me the plan. What stops me from revealing it?\""
+      ]
+    },
+    "SD7SfortunaHowHubOptYar": {
+      "opts": [
+        "\"I will make no agreement without speaking to Horus Yaribay.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptE": {
+      "opts": [
+        "\"A bold plan, and I've heard no better. Can I help?\""
+      ]
+    },
+    "SD7SfortunaHowHubOptA": {
+      "opts": [
+        "\"If you've got the credits, then I'll back you. And Achilles, if you want.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptG": {
+      "opts": [
+        "\"You're going to have one big problem - me.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptH": {
+      "opts": [
+        "\"Andrada still must be destroyed. Everything he built, torn down.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptHsdB": {
+      "opts": [
+        "\"I am not comfortable with the power you may have over Achilles.\""
+      ]
+    },
+    "SD7SfortunaHowHubOptI": {
+      "opts": [
+        "\"I won't help or hinder you. I've got my own business to see to.\""
+      ]
+    },
+    "SD7SfortunaHowOptYarSel": {
+      "en": "She nods, keeping her eyes on you.\n\n\"I understand. My plans are already in motion and shall provide the best of any alternative. Horus will see that when you speak to him, as I assume you shall.\"\n\n\"Understand that my openness in speaking with you,\" she says, \"Is a sign of respect. For your accomplishments, for your judgement. And for that of Gens Yaribay, even if we do not agree on... every detail.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHowOptYarSel2": {
+      "en": "\"Accept my good regard,\" she says, her tone making it clear that her statement is equal to natural law to her mind.\n\nShe stands.\n\n\"Now I have much to see done. Give Horus my regards.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHowOptB": {
+      "en": "\"Philip's ideology was the half-baked musing of an amateur historian,\" she whisks a hand, dismissive. \"The appeal is all aesthetics.\"\n\n\"Achilles looks good in uniform. He'll co-opt the legacy of his clone-father with ease.\""
+    },
+    "SD7SfortunaHowOptBsd": {
+      "en": "\"Philip's ideology was the half-baked musing of an amateur historian,\" she whisks a hand, dismissive. \"The popular appeal is all aesthetics.\"\n\nFortuna holds a moment, then gives you a look.\n\n\"No offense intended, of course,\" she says. \"Achilles looks good in a uniform. It's all he needs.\""
+    },
+    "SD7SfortunaHowOptC": {
+      "en": "\"That's why I didn't ask the Hegemony for permission.\""
+    },
+    "SD7SfortunaHowOptD": {
+      "en": "\"Nothing. And soon it won't matter, because it is already in motion.\"\n\n\"Understand that my telling you,\" she says, \"Is a sign of respect. For your accomplishments, for your judgement.\"\n\n\"Accept my good regard,\" she says, positively dripping noblesse oblige."
+    },
+    "SD7SfortunaHowOptE": {
+      "en": "She smiles.\n\n\"Yes. When the time is right. We'll speak again before long, I am sure.\""
+    },
+    "SD7SfortunaHowOptEhannan": {
+      "en": "She smiles. \"Yes. When the time is right. We'll speak again before long.\"\n\n\"Perhaps we can get you out from under Reynard's thumb. Contingent on Achilles' success, of course.\""
+    },
+    "SD7SfortunaHowHelp2": {
+      "en": "She stands.\n\n\"Thank you, $TitlePL $PlayerLastName. Together we will build a better Persean Sector. One with a future.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHowBribe": {
+      "en": "She smiles coldly. \"Your mercenary reputation prevails.\"\n\nFortuna takes a moment to whisper into her cuff. You, in turn, receive the ping of a credits transfer.\n\n\"For your consideration,\" she says. \"You shall receive additional payments as you follow my instructions to ensure the ascension of Achilles to his birthright.\"",
+      "opts": [
+        "\"You had me at '100,000 credits'.\""
+      ]
+    },
+    "SD7SfortunaHowBribe2": {
+      "en": "\"When the time is right we must speak again,\" she says.\n\nFortuna stands.\n\n\"I thank you, $TitlePL $PlayerLastName. We will build a better Persean Sector. One with a future.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaBigProblem": {
+      "en": "\"You?\"\n\nHer face twitches and settles into cool disappointment rather than bursting into laughter, but you suspect she might have."
+    },
+    "SD7SfortunaHowBribeNo": {
+      "en": "She smiles coldly.\n\n\"No. You can't be trusted to uphold a deal. Everyone knows that.\""
+    },
+    "SD7SfortunaHowOptH": {
+      "en": "\"You deal in absolutes. Ideals with no regard for the world.\"\n\nShe sighs. \"You speak like Imoinu.\"",
+      "opts": [
+        "\"And you compromise away a legacy of treason, mass killings, and planet-murder.\""
+      ]
+    },
+    "SD7SfortunaHowOptHout": {
+      "en": "\"It is clear we do not see eye to eye.\" She stands."
+    },
+    "SD7SfortunaSDuncomfortable": {
+      "en": "\"Uncomfortable,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Achilles is a man grown and can see to his own comfort and compromise, captain. See to it that you mind your own.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHowOptIsel": {
+      "en": "\"Your own business,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Then I too shall mind to my own. See to it that you do not interfere.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHowOptIselTT": {
+      "en": "\"Your own business,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Then I shall mind my own. See to it that you, and your bosses at Tri-Tachyon, mind yours.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaHowOptIselHeg": {
+      "en": "\"Your own business,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Then I shall mind my own. See to it that you, and your spymaster Orcus, mind yours.\"",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SfortunaOut": {
+      "en": "She leaves, gilded silhouette followed by ranks of attendants.\n\nThe bartender lets out a sigh. Business this shift is ruined... but the next will be filled with gawkers and rumor-mongers.\n\nYou take your leave, followed by your bodyguards."
+    },
+    "DEVnomiosOption": {
+      "opts": [
+        "DEV options for Nomios"
+      ]
+    },
+    "DEVnomiosOptA": {
+      "opts": [
+        "SD7S set global.sd7s_foundPerseus = true"
+      ]
+    },
+    "DEVnomiosOptB": {
+      "opts": [
+        "SD7S set player.sd7s_gotBlancOnPerseus = true (to confront Cydonia)"
+      ]
+    },
+    "DEVnomiosOptC": {
+      "opts": [
+        "SD7S set player.sd7s_gotNomiosSOstory = true"
+      ]
+    },
+    "DEVnomiosOptD": {
+      "opts": [
+        "SD7S set player.sd7s_gotNomiosPMstory = true"
+      ]
+    },
+    "DEVnomiosOptE": {
+      "opts": [
+        "DEV make Gallu Blanc purge his VIPs"
+      ]
+    },
+    "DEVnomiosOptF": {
+      "opts": [
+        "SD7S finish Perseus discovery - got the truth on Perseus, etc (will fire end check)"
+      ]
+    },
+    "DEVnomiosOptBack": {
+      "opts": [
+        "Back"
+      ]
+    },
+    "DEVnomiosAsel": {
+      "en": "set global.foundPerseus = true"
+    },
+    "DEVnomiosCsel": {
+      "en": "You can confront Gallu Blanc with the Quartermaster's info now"
+    },
+    "DEVnomiosDsel": {
+      "en": "You can confront Gallu Blanc with the Portmaster's info now"
+    },
+    "DEVnomiosEsel": {
+      "en": "Gallu Blanc is having a 'chat' with HR right now..."
+    },
+    "DEVnomiosFsel": {
+      "en": "Here's what happens:\nSomehow you get Blanc to spill the beans: Cydonia was attempting a consciousness transfer operation from old Andrada to young Perseus 'Saturnian' Andrada. It failed. \n\nset player.sd7s_gotBlancOnPerseus = true too, so you can confront Cydonia\nalso did global.sd7s_foundPerseus = true"
+    },
+    "NomiosFormerSO": {
+      "opts": [
+        "\"Didn't you used to be the quartermaster?\""
+      ]
+    },
+    "NomiosFormerSO2": {
+      "en": "$PersonName sighs. \"Yeah. Was a good gig for a while, wasn't it.\"\n\n\"Mister Blanc took exception to my talking with you,\" $heOrShe says with a shrug. \"Never seen him that mad. Probably good for his circulation, if you ask me.\"\n\n$HeOrShe trails off, looking downcast.",
+      "opts": [
+        "\"Well. Sorry.\"",
+        "\"Need a job? You could crew with me.\"",
+        "\"Good luck, I'm sure you'll find a good orbit soon.\""
+      ]
+    },
+    "NomiosFormerSO3a": {
+      "en": "\"Way the stars fall sometimes.\" $HeOrShe shrugs.\n\n\"Well, I've gotta get on with packing up my berth. Burn bright, captain.\"",
+      "opts": [
+        "\"Burn bright.\""
+      ]
+    },
+    "NomiosFormerSO3b": {
+      "en": "$HeOrShe looks up.\n\n\"Yeah. Yeah, wouldn't mind that. That's very decent of you, captain.\"",
+      "opts": [
+        "Comms your purser and make the arrangements"
+      ]
+    },
+    "NomiosFormerSO3b2": {
+      "en": "The arrangements are made and $personName joins your crew. You make sure that the seniority $heOrShe earned working for Mbaye-Gogol is respected.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "NomiosFormerSO3c": {
+      "en": "\"Yeah.\" $HeOrShe shrugs. \"Maybe.\"\n\n\"Well, I've gotta get on with packing up my berth. Burn bright, captain.\"",
+      "opts": [
+        "\"Burn bright.\""
+      ]
+    },
+    "NomiosFormerPM": {
+      "opts": [
+        "\"Weren't you the portmaster for Nomios? What happened?\""
+      ]
+    },
+    "NomiosFormerPM2": {
+      "en": "\"You,\" $heOrShe says. $HisOrHer anger is obvious. \"You happened.\n\n\"You ruined everything. My career, the lawsuit... I should never have answered the comms.\"\n\n\"Don't speak to me ever again.\"\n\n$HeOrShe slams the comms cut-off.",
+      "opts": [
+        "Cut the comm link"
+      ]
+    },
+    "GalluBlancAskAboutFormers": {
+      "opts": [
+        "\"It's not fair that you fired your employees that helped me.\""
+      ]
+    },
+    "GalluBlancAskAboutFormers2": {
+      "en": "\"Captain $playerName. Listen to your words.\"\n\nBlanc gives you a look like you should know better.\n\n\"You would not hesitate to do the same to one of your employees who betrayed your trust.\"\n\n\"Or worse.\" He raises an eyebrow. \"Let us speak no more of it,\" he concludes with cold finality."
+    },
+    "SD7SnomiosConfirmPerseusCheckA": {
+      "en": "You have independent verification of the fate of Perseus, for what it's worth, and a few gruesome details besides. Everyone involved in Mbaye-Gogol seems to blame Doctor Cydonia for what went wrong.",
+      "opts": [
+        "Continue"
+      ]
+    },
+    "SD7SnomiosConfirmCheck2a": {
+      "en": "Cydonia may provide additional information when confronted with these accusations - if you decide to pursue the matter further."
+    },
+    "SD7SnomiosConfirmCheck2c": {
+      "en": "What you've gleaned of Cydonia's self-image suggests that he might take offense when confronted with these accusations - he is proud, after all.\n\nMaybe that's what it'll take to make him talk."
+    },
+    "SD7SnomiosConfirmCheckOpts": {
+      "opts": [
+        "Perhaps you should pay Cydonia a visit",
+        "You've got your answer - dead is dead"
+      ]
+    },
+    "SD7SnomiosConfirmCheckOutA": {
+      "en": "Perhaps you should.\n\nKanta's Den, in the Magec system.\n\nIt's not truly over until you have his story, however distorted."
+    },
+    "SD7SnomiosConfirmCheckOutB": {
+      "en": "Dead is dead.\n\nIt's the living you're going to have to worry about."
+    },
+    "SD7SgalluBlancGreetingAgain": {
+      "en": "\"Captain $PlayerLastName.\"\n\n$personName's voice is as calm as quiet death.\n\n\"I hope we are not here to repeat any provocative fabrications.\""
+    },
+    "SD7SblancAskPerseus": {
+      "opts": [
+        "\"I'm looking for a young man called Perseus Saturnian.\""
+      ]
+    },
+    "SD7SblancAskPerseusSD": {
+      "opts": [
+        "\"I'm looking for Perseus Andrada, heir to the Supreme Executor.\""
+      ]
+    },
+    "SD7SblancAskCydoniaOpt": {
+      "opts": [
+        "\"I have questions about an operation performed here by a Doctor Cydonia.\""
+      ]
+    },
+    "SD7SblancJaccuseOpt": {
+      "opts": [
+        "\"I'm forced to be direct. Perseus Andrada died here. Because of Doctor Cydonia.\""
+      ]
+    },
+    "SD7SblancSOnarc": {
+      "opts": [
+        "\"I had an interesting conversation with your quartermaster.\""
+      ]
+    },
+    "SD7SblancPMnarc": {
+      "opts": [
+        "\"I had an interesting conversation with your portmaster.\""
+      ]
+    },
+    "SD7SblancPMnarc1": {
+      "en": "\"Our portmaster upholds Mbaye-Gogol safety standards to my satisfaction,\" he says with forced nonchalance. \"I have no need to be involved in such matters.\"",
+      "opts": [
+        "\"It was confirmed that Doctor Cydonia worked as a contractor for Mbaye-Gogol.\""
+      ]
+    }
+  }
+}
