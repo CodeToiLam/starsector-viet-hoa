@@ -279,6 +279,7 @@ def main():
     codex_updates = {}      # fn -> [(line_idx, is_title, val)]
     csv_updates = {}        # rel -> [(row_id, col, val)]
     desc_updates = []       # [(rtype, rid, col, val)]
+    reports_updates = []    # [(row_idx_1based, col, val)]
     rules_updates = {}      # rid -> {"text": ..., "options": ...}
     askonia_updates = {}    # rid -> {"text": ..., "options": ...}
 
@@ -421,8 +422,14 @@ def main():
                     codex_updates.setdefault(fn, []).append((li, is_title, val))
                 elif src == "data/strings/descriptions.csv":
                     check_printf_and_tokens(loc, ei["en"], val, errors)
+                    if ei["en"].count("{{") != val.count("{{") or ei["en"].count("}}") != val.count("}}"):
+                        warnings.append(f"{loc}: lệch số cặp highlight '{{{{...}}}}' so với bản gốc")
                     rtype, rid, col = k.split("::")
                     desc_updates.append((rtype, rid, col, val))
+                elif src == "data/campaign/reports.csv":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    _, rtag, col = k.split("::")
+                    reports_updates.append((int(rtag[1:]), col, val))
                 elif src.endswith(".csv"):
                     check_printf_and_tokens(loc, ei["en"], val, errors)
                     _, rid, col = k.split("::")
@@ -447,7 +454,7 @@ def main():
             f"[DRY-RUN OK] Sẵn sàng nhập: ui_exact={len(ui_exact_updates)}, ui_pat={len(ui_pat_updates)}, "
             f"java_exact={len(jv_exact_updates)}, java_pat={len(jv_pat_updates)}, "
             f"json_files={len(json_updates)}, codex_files={len(codex_updates)}, "
-            f"csv_files={len(csv_updates)}, desc_fields={len(desc_updates)}, "
+            f"csv_files={len(csv_updates)}, reports_fields={len(reports_updates)}, desc_fields={len(desc_updates)}, "
             f"rules.csv={len(rules_updates)}, askoniaCrisis2.csv={len(askonia_updates)}."
         )
         return
@@ -494,8 +501,11 @@ def main():
 
     for rel, items in csv_updates.items():
         p = os.path.join(MOD, rel.replace("/", os.sep))
-        rows = list(csv.reader(open(p, "r", encoding="utf-8", newline="")))
-        core_rows = list(csv.reader(open(os.path.join(CORE, rel.replace("/", os.sep)), "r", encoding="cp1252", errors="replace", newline="")))
+        core_p = os.path.join(CORE, rel.replace("/", os.sep))
+        src_p = p if os.path.exists(p) else core_p
+        enc_src = "utf-8" if os.path.exists(p) else "cp1252"
+        rows = list(csv.reader(open(src_p, "r", encoding=enc_src, errors="replace", newline="")))
+        core_rows = list(csv.reader(open(core_p, "r", encoding="cp1252", errors="replace", newline="")))
         hdr = rows[0]
         i_id = hdr.index("id")
         idx_by_id = {
@@ -509,9 +519,28 @@ def main():
             while len(rows[ri]) <= ci:
                 rows[ri].append("")
             rows[ri][ci] = val
+        os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, "w", encoding="utf-8", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows(rows)
         print(f"  Updated {rel} ({len(items)} fields)")
+
+    if reports_updates:
+        rel = "data/campaign/reports.csv"
+        p = os.path.join(MOD, rel.replace("/", os.sep))
+        core_p = os.path.join(CORE, rel.replace("/", os.sep))
+        src_p = p if os.path.exists(p) else core_p
+        enc_src = "utf-8" if os.path.exists(p) else "cp1252"
+        rows = list(csv.reader(open(src_p, "r", encoding=enc_src, errors="replace", newline="")))
+        hdr = rows[0]
+        for ri, col, val in reports_updates:
+            ci = hdr.index(col)
+            while len(rows[ri]) <= ci:
+                rows[ri].append("")
+            rows[ri][ci] = val
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf-8", newline="") as f:
+            csv.writer(f, lineterminator="\n").writerows(rows)
+        print(f"  Updated {rel} ({len(reports_updates)} fields)")
 
     if desc_updates:
         p = os.path.join(MOD, r"data\strings\descriptions.csv")

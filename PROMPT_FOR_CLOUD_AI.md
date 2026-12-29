@@ -13,7 +13,8 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
   - `3b_colony_crises/` — Khủng hoảng Thuộc địa, Kanta, Baikal Daud, Reynard Hannan, Arroyo, Planetkiller / Sentinel, ZGR, Imoinu, Shrine.
   - `3c_luddic_endgame_misc/` — Chuỗi Luddic (`lpp*`, `lke*`, `BFFI*`, `BFIN*`), Endgame 0.98.5a (Abyss, Shrouded, Threat, Onslaught Mk.I, Gate Hauler), Nomios / Gallu Blanc, Retirement & phần lẻ `rules.csv`.
   - `3d_diktat_askonia/` — Các rule Sindrian Diktat lẻ trong `rules.csv` + toàn bộ `askoniaCrisis2.csv` (**The Usurpers** — giọng văn châm biếm chính trị).
-  - `4_descriptions_lore/` — Các mục `CUSTOM` và `GALLERY` chưa dịch trong `descriptions.csv`.
+  - `4_descriptions_lore/` — Các mục `CUSTOM`, `GALLERY` và 42 ô `SHIP_SYSTEM::text4/text5` (giữ nguyên cặp dấu `{{...}}` highlight!) chưa dịch trong `descriptions.csv`.
+  - `5_extra_csv/` — `aptitude_data.csv` (4 nhóm kỹ năng) và `reports.csv` (mẫu báo cáo intel cũ).
 - `import/` — Nơi **GHI KẾT QUẢ**. Đường dẫn và tên file phải **trùng khớp 100%** với file trong `export/`. Ví dụ:
   - Đọc `export/02_dich_moi/3b_colony_crises/crisis_3b_001.json`
   - Ghi `import/02_dich_moi/3b_colony_crises/crisis_3b_001.json`
@@ -76,8 +77,9 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
 6. **Không đặt dấu hai chấm `:` trong nhãn lựa chọn (`o`)**:
    - Starsector tách cột `options` bằng `String.split(":")`! Trong mọi chuỗi thuộc mảng `"o"`, **CẤM** dùng dấu `:`, thay bằng `-`, `,`, hoặc `( )`.
    - Giữ đúng **số lượng phần tử** trong `"o"` bằng đúng số lượng phần tử trong `opts` / `opts_en`.
-7. **Highlight màu chữ (`highlights`)**:
+7. **Highlight màu chữ (`highlights` và `{{...}}`)**:
    - Nếu mục có mảng `highlights`, cố gắng giữ nguyên **nguyên văn** chuỗi đó trong bản dịch `t` để không mất màu vàng/đỏ nhấn mạnh.
+   - Với `SHIP_SYSTEM::text5` trong `descriptions.csv` có cặp ngoặc kép `{{...}}` (ví dụ `{{100%}}`, `{{200 High Explosive}}`), giữ nguyên đúng cặp dấu `{{...}}` bao quanh thông số/từ khóa được nhấn mạnh.
 8. **Chống tràn khung UI & chính tả đồng âm**:
    - Nhãn nút/tab UI (`ui_exact_*`, `ui_pat_*`) phải ngắn gọn xấp xỉ độ dài tiếng Anh.
    - Khi thêm dấu, **luôn đối chiếu `en`** để tránh sai từ đồng âm (`bạn/bán/bắn/bản`, `có/cơ/cờ/cổ`, `giáp/giặp`, `từ/tự/tù/tủ`, `là/lá/lạ`, `số/sở/sợ`, `dùng/đúng/đứng/dũng`, ...).

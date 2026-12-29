@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "source": "data/campaign/reports.csv",
+    "mode": "translate_new",
+    "part": "reports_002",
+    "count": 100
+  },
+  "items": {
+    "reports.csv::R48::subject": {
+      "en": "Trade experience"
+    },
+    "reports.csv::R48::summary": {
+      "en": "Your recent trades have given you fresh insight into the workings of the economy. You've also made some valuable contacts."
+    },
+    "reports.csv::R48::assessment": {
+      "en": "Gained $xpGain experience."
+    },
+    "reports.csv::R49::subject": {
+      "en": "Standing with $theFaction improved"
+    },
+    "reports.csv::R49::summary": {
+      "en": "Minor slights and offenses are forgotten after a time, if not reinforced by a recent pattern of behavior."
+    },
+    "reports.csv::R51::subject": {
+      "en": "Standing with $theFaction improved"
+    },
+    "reports.csv::R51::summary": {
+      "en": "Your battle with the $otherFleetName was noted by $theFaction at $market."
+    },
+    "reports.csv::R51::assessment": {
+      "en": "News of the battle initially picked up by parties at $market."
+    },
+    "reports.csv::R52::subject": {
+      "en": "$Faction secure comm access granted"
+    },
+    "reports.csv::R52::summary": {
+      "en": "Due to your good standing ($factionStanding), you've been granted access to internal $Faction comm channels by the authorities $onOrAt $market."
+    },
+    "reports.csv::R53::subject": {
+      "en": "$Faction secure comm access revoked"
+    },
+    "reports.csv::R53::summary": {
+      "en": "Due to your reduced standing ($factionStanding), your access to internal $Faction comm channels has been revoked."
+    },
+    "reports.csv::R56::subject": {
+      "en": "$market price update"
+    },
+    "reports.csv::R56::summary": {
+      "en": "Tapping into the local comm net yields information on some commodities with unusual prices at $market."
+    },
+    "reports.csv::R56::assessment": {
+      "en": "$priceList"
+    },
+    "reports.csv::R57::subject": {
+      "en": "Local price update"
+    },
+    "reports.csv::R57::summary": {
+      "en": "Tapping into local comm traffic and other available data sources has yielded price data for some commodities at in-system markets."
+    },
+    "reports.csv::R57::assessment": {
+      "en": "$priceList"
+    },
+    "reports.csv::R58::subject": {
+      "en": "Price update"
+    },
+    "reports.csv::R58::summary": {
+      "en": "A microburst from the comm sniffer at $relayName contains price information about some commodities in the $fromSystem star system."
+    },
+    "reports.csv::R58::assessment": {
+      "en": "$priceList"
+    },
+    "reports.csv::R59::subject": {
+      "en": "Price update"
+    },
+    "reports.csv::R59::summary": {
+      "en": "Tapping into local comm traffic and other available data sources has yielded price data for some commodities in the $fromSystem star system."
+    },
+    "reports.csv::R59::assessment": {
+      "en": "$priceList"
+    },
+    "reports.csv::R62::subject": {
+      "en": "Customs inspection"
+    },
+    "reports.csv::R62::summary": {
+      "en": "Your evasion of the customs inspection, while successful in the short term, was noted by the $faction authorities."
+    },
+    "reports.csv::R66::subject": {
+      "en": "Bounty likely to be offered by $market"
+    },
+    "reports.csv::R66::summary": {
+      "en": "Authorities $onOrAt $market are rumored to be considering posting a bounty on all fleets hostile to $theMarketFaction."
+    },
+    "reports.csv::R67::subject": {
+      "en": "Bounty offered by $market"
+    },
+    "reports.csv::R67::summary": {
+      "en": "Authorities $onOrAt $market, fed up with constant attacks on shipping, trade disruption, and the general state of near-war, have posted a bounty on any and all fleets hostile to $theMarketFaction."
+    },
+    "reports.csv::R67::assessment": {
+      "en": "Will last for $daysLeft days.\n\nAmount paid depends on ships destroyed (starting at $baseBounty credits for a frigate), standing with $theMarketFaction may also improve.\n\nShips must be destroyed or disabled in-system or nearby in hyperspace.\n\nPayment delivered via secure comm channel through a nearby comm relay.\n"
+    },
+    "reports.csv::R68::subject": {
+      "en": "Bounty offered by $market"
+    },
+    "reports.csv::R68::summary": {
+      "en": "Authorities $onOrAt $market, fed up with constant attacks on shipping, trade disruption, and the general state of near-war, have posted a bounty on any and all fleets hostile to $theMarketFaction."
+    },
+    "reports.csv::R68::assessment": {
+      "en": "Will last for $daysLeft days.\n\nLikely triggered by $enemyFaction activity in the system.\n\nAmount paid depends on ships destroyed (starting at $baseBounty credits for a frigate), standing with $theMarketFaction may also improve.\n\nShips must be destroyed or disabled in-system or nearby in hyperspace.\n\nPayment delivered via secure comm channel through a nearby comm relay.\n"
+    },
+    "reports.csv::R69::subject": {
+      "en": "Bounty payment from $market: $bountyCredits credits"
+    },
+    "reports.csv::R69::summary": {
+      "en": "The message has an encrypted attachment that contains a payment of $bountyCredits credits."
+    },
+    "reports.csv::R69::assessment": {
+      "en": "$bountyCredits credits gained.\n\n$market will continue to offer the bounty for $daysLeft day(s)."
+    },
+    "reports.csv::R70::subject": {
+      "en": "Bounty payment from $market: $bountyCredits credits"
+    },
+    "reports.csv::R70::summary": {
+      "en": "The message has an encrypted attachment that contains your share of the bounty, coming to $bountyCredits credits."
+    },
+    "reports.csv::R70::assessment": {
+      "en": "$bountyCredits credits gained.\n\n$market will continue to offer the bounty for $daysLeft day(s)."
+    },
+    "reports.csv::R71::subject": {
+      "en": "Assessment re: bounty from $market"
+    },
+    "reports.csv::R71::summary": {
+      "en": "The message contains an internal intelligence report regarding the bounty on offer from $market."
+    },
+    "reports.csv::R71::assessment": {
+      "en": "No bounty payment due to $theMarketFaction being $factionStanding towards you.\n\n$market will continue to offer the bounty for $daysLeft day(s)."
+    },
+    "reports.csv::R72::subject": {
+      "en": "Assessment re: bounty from $market"
+    },
+    "reports.csv::R72::summary": {
+      "en": "The message contains an internal intelligence report regarding the bounty on offer from $market."
+    },
+    "reports.csv::R72::assessment": {
+      "en": "No bounty payment or relationship improvement due to $theMarketFaction being $factionStanding towards you.\n\n$market will continue to offer the bounty for $daysLeft day(s)."
+    },
+    "reports.csv::R73::subject": {
+      "en": "Bounty offered by $market over"
+    },
+    "reports.csv::R73::summary": {
+      "en": "Authorities $onOrAt $market have declared the bounty period to be officially over."
+    },
+    "reports.csv::R73::assessment": {
+      "en": "No more bounty payments will be made."
+    },
+    "reports.csv::R75::subject": {
+      "en": "Comm sniffer data"
+    },
+    "reports.csv::R75::summary": {
+      "en": "An attachment contains a dump of various message traffic, both human-generated and automated, passing through the $system system."
+    },
+    "reports.csv::R75::assessment": {
+      "en": "Improves the chances of accurately predicting future events in the star system."
+    },
+    "reports.csv::R78::subject": {
+      "en": "$bountyCredits credit bounty posted by $theFaction on $targetName"
+    },
+    "reports.csv::R78::summary": {
+      "en": "$Faction authorities $onOrAt $market have posted a bounty for bringing $targetName, a notorious pirate, to justice."
+    },
+    "reports.csv::R78::assessment": {
+      "en": "$bountyCredits credit reward, delivered via secure comm channel through a nearby comm relay.\n\nOffered for $daysLeft days.\n\n$targetDesc\n\nRumored to be $hideoutCrumb."
+    },
+    "reports.csv::R79::subject": {
+      "en": "$bountyCredits credit bounty posted by $theFaction on $targetName"
+    },
+    "reports.csv::R79::summary": {
+      "en": "$Faction authorities $onOrAt $market have posted a bounty for bringing $targetName, convicted of desertion, to justice."
+    },
+    "reports.csv::R79::assessment": {
+      "en": "$bountyCredits credit reward delivered via secure comm channel through a nearby comm relay.\n\nOffered for $daysLeft days.\n\n$targetDesc\n\nRumored to be $hideoutCrumb."
+    },
+    "reports.csv::R80::subject": {
+      "en": "Bounty payment from $theFaction: $bountyCredits credits"
+    },
+    "reports.csv::R80::summary": {
+      "en": "The message has an encrypted attachment that contains a payment of $bountyCredits credits for bringing $targetName to justice."
+    },
+    "reports.csv::R80::assessment": {
+      "en": "$bountyCredits credits gained."
+    },
+    "reports.csv::R81::subject": {
+      "en": "Bounty payment from $theFaction: $bountyCredits credits"
+    },
+    "reports.csv::R81::summary": {
+      "en": "The message has an encrypted attachment that contains your share of the bounty, coming to $bountyCredits credits, for bringing $targetName to justice."
+    },
+    "reports.csv::R81::assessment": {
+      "en": "$bountyCredits credits gained."
+    },
+    "reports.csv::R82::subject": {
+      "en": "Assessment re: $targetName bounty"
+    },
+    "reports.csv::R82::summary": {
+      "en": "The message contains an internal intelligence report regarding the bounty on $targetName."
+    },
+    "reports.csv::R82::assessment": {
+      "en": "No bounty payment due to $theFaction being $factionStanding towards you."
+    },
+    "reports.csv::R83::subject": {
+      "en": "Assessment re: $targetName bounty"
+    },
+    "reports.csv::R83::summary": {
+      "en": "The message contains an internal intelligence report regarding the bounty on $targetName."
+    },
+    "reports.csv::R83::assessment": {
+      "en": "No bounty payment or relationship improvement due to $theFaction being $factionStanding towards you."
+    },
+    "reports.csv::R84::subject": {
+      "en": "Bounty on $targetName over"
+    },
+    "reports.csv::R84::summary": {
+      "en": "Reports indicate that $targetName was killed in an incident unrelated to the bounty posting."
+    },
+    "reports.csv::R84::assessment": {
+      "en": "The bounty is no longer on offer."
+    },
+    "reports.csv::R85::subject": {
+      "en": "Bounty on $targetName over"
+    },
+    "reports.csv::R85::summary": {
+      "en": "$Faction authorities $onOrAt $market have withdrawn the bounty previously posted on $targetName."
+    },
+    "reports.csv::R85::assessment": {
+      "en": "The bounty is no longer on offer."
+    },
+    "reports.csv::R88::subject": {
+      "en": "Test mission accepted"
+    },
+    "reports.csv::R88::summary": {
+      "en": "You've accepted a test mission. Congratulations, I guess."
+    },
+    "reports.csv::R88::assessment": {
+      "en": "No rewards are likely forthcoming."
+    },
+    "reports.csv::R89::subject": {
+      "en": "Test mission completed success"
+    },
+    "reports.csv::R89::summary": {
+      "en": "Test mission completed successfully."
+    },
+    "reports.csv::R90::subject": {
+      "en": "Test mission completed failure"
+    },
+    "reports.csv::R90::summary": {
+      "en": "Test mission failed."
+    },
+    "reports.csv::R93::subject": {
+      "en": "Acquire $quantity units of $commodity and deliver to $market within $daysLeft for a $rewardCredits payment."
+    },
+    "reports.csv::R93::summary": {
+      "en": "Contact $contactDesc $contactName at $market to complete the delivery."
+    },
+    "reports.csv::R93::assessment": {
+      "en": "Base payment is $perUnit per unit.\n\n$market is controlled by $marketFaction authorities.\n\n$contactName $contactDetail."
+    },
+    "reports.csv::R94::subject": {
+      "en": "Acquire $quantity units of $commodity and deliver to $market within $daysLeft for a $rewardCredits payment. $bonusCredits bonus for delivery within $bonusDays."
+    },
+    "reports.csv::R94::summary": {
+      "en": "Contact $contactDesc $contactName at $market to complete the delivery."
+    },
+    "reports.csv::R94::assessment": {
+      "en": "Base payment is $perUnit per unit.\n\n$market is controlled by $marketFaction authorities.\n\n$contactName $contactDetail."
+    },
+    "reports.csv::R95::subject": {
+      "en": "Accepted: acquire $quantity unit(s) of $commodity and deliver to $market"
+    },
+    "reports.csv::R95::summary": {
+      "en": "Acquire $quantity units of $commodity and deliver to $market.\n\nContact $contactDesc $contactName at $market to complete the delivery."
+    },
+    "reports.csv::R95::assessment": {
+      "en": "$daysLeft to complete the delivery.\n\n$rewardCredits reward ($perUnit per unit).\n\n$market is controlled by $marketFaction authorities.\n\n$contactName $contactDetail."
+    },
+    "reports.csv::R96::subject": {
+      "en": "Accepted: acquire $quantity unit(s) of $commodity and deliver to $market"
+    },
+    "reports.csv::R96::summary": {
+      "en": "Acquire $quantity units of $commodity and deliver to $market.\n\nContact $contactDesc $contactName at $market to complete the delivery."
+    },
+    "reports.csv::R96::assessment": {
+      "en": "$daysLeft to complete the delivery.\n\n$rewardCredits reward ($perUnit per unit).\n\n$bonusCredits bonus if delivered within $bonusDays.\n\n$market is controlled by $marketFaction authorities.\n\n$contactName $contactDetail."
+    },
+    "reports.csv::R97::subject": {
+      "en": "Completed: $quantity unit(s) of $commodity delivered to $market"
+    },
+    "reports.csv::R97::summary": {
+      "en": "Mission completed successfully."
+    },
+    "reports.csv::R97::assessment": {
+      "en": "$actualReward gained."
+    },
+    "reports.csv::R98::subject": {
+      "en": "Completed: $quantity unit(s) of $commodity delivered to $market"
+    },
+    "reports.csv::R98::summary": {
+      "en": "Mission completed successfully."
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "source": "data/campaign/reports.csv",
+    "mode": "translate_new",
+    "part": "reports_003",
+    "count": 100
+  },
+  "items": {
+    "reports.csv::R98::assessment": {
+      "en": "$actualReward gained, including $bonusCredits bonus."
+    },
+    "reports.csv::R99::subject": {
+      "en": "Failed: failed to deliver $quantity unit(s) of $commodity to $market in time"
+    },
+    "reports.csv::R99::summary": {
+      "en": "Mission failed - deadline not met."
+    },
+    "reports.csv::R102::subject": {
+      "en": "Run provided sensor package on $entityName in $systemName within $daysLeft for $rewardCredits payment."
+    },
+    "reports.csv::R102::summary": {
+      "en": "Mission will be considered completed and payment posted immediately upon running the sensor package."
+    },
+    "reports.csv::R102::assessment": {
+      "en": "$locationHint"
+    },
+    "reports.csv::R103::subject": {
+      "en": "Accepted: run sensor package on $entityName in $systemName"
+    },
+    "reports.csv::R103::summary": {
+      "en": "$rewardCredits reward, must be completed within $daysLeft.\n\nMission will be considered completed and payment posted immediately upon running the sensor package."
+    },
+    "reports.csv::R103::assessment": {
+      "en": "$locationHint"
+    },
+    "reports.csv::R104::subject": {
+      "en": "Failed: run sensor package on $entityName in $systemName"
+    },
+    "reports.csv::R104::summary": {
+      "en": "Mission failed - deadline not met."
+    },
+    "reports.csv::R105::subject": {
+      "en": "Completed: run sensor package on $entityName in $systemName"
+    },
+    "reports.csv::R105::summary": {
+      "en": "Mission completed successfully."
+    },
+    "reports.csv::R105::assessment": {
+      "en": "$rewardCredits gained."
+    },
+    "reports.csv::R108::subject": {
+      "en": "Run a full survey on $planetName in $systemName within $daysLeft for $rewardCredits payment."
+    },
+    "reports.csv::R108::summary": {
+      "en": "Mission will be considered completed and payment posted immediately upon survey completion."
+    },
+    "reports.csv::R108::assessment": {
+      "en": "$surveyInfo"
+    },
+    "reports.csv::R109::subject": {
+      "en": "Accepted: run a full survey on $planetName in $systemName"
+    },
+    "reports.csv::R109::summary": {
+      "en": "$rewardCredits reward, must be completed within $daysLeft.\n\nMission will be considered completed and payment posted immediately upon survey completion."
+    },
+    "reports.csv::R109::assessment": {
+      "en": "$surveyInfo"
+    },
+    "reports.csv::R110::subject": {
+      "en": "Failed: run a full survey on $planetName in $systemName"
+    },
+    "reports.csv::R110::summary": {
+      "en": "Mission failed - deadline not met."
+    },
+    "reports.csv::R111::subject": {
+      "en": "Completed: run a full survey on $planetName in $systemName"
+    },
+    "reports.csv::R111::summary": {
+      "en": "Mission completed successfully."
+    },
+    "reports.csv::R111::assessment": {
+      "en": "$rewardCredits gained."
+    },
+    "reports.csv::R114::subject": {
+      "en": "Secure communication from Ancyra"
+    },
+    "reports.csv::R114::summary": {
+      "en": "You receive a tight-beam communication from the system's main inhabited world, Ancyra.\n\nThe message is brief and asks you to travel there and contact $mainContactPost $mainContactName as soon as possible."
+    },
+    "reports.csv::R115::subject": {
+      "en": "Acquire jump-point data at Derinkuyu"
+    },
+    "reports.csv::R115::summary": {
+      "en": "Contact $dataContactName at Derinkuyu Mining Station to acquire the raw jump-point readings.\n\nContact must be made with the transponder off as the miners of Derinkuyu have turned pirate and your fleet will be attacked otherwise."
+    },
+    "reports.csv::R115::assessment": {
+      "en": "Use \"Go Dark\" to avoid detection, and \"Emergency Burn\" to get away if you are seen."
+    },
+    "reports.csv::R116::subject": {
+      "en": "Return to Ancyra with the data"
+    },
+    "reports.csv::R116::summary": {
+      "en": "Return to Ancyra and contact $mainContactPost $mainContactLastName to deliver the jump-point data."
+    },
+    "reports.csv::R117::subject": {
+      "en": "Salvage an AI core from a derelict"
+    },
+    "reports.csv::R117::summary": {
+      "en": "Analyzing the jump-point data requires an AI Core.\n\nThere's a Domain-era survey probe outside the orbit of Pontus. If salvaged, it's likely to yield a gamma AI core, which should be sufficient for the task."
+    },
+    "reports.csv::R117::assessment": {
+      "en": "Go to Pontus, head out towards the asteroid belt, and then use an Active Sensor Burst to locate the probe. \n\nApproach and salvage it, or pound it into scrap and scavenge through the resulting debris field.\n\nIt's likely that you will have to overcome some automated defenses first."
+    },
+    "reports.csv::R118::subject": {
+      "en": "Return to Ancyra with the AI core"
+    },
+    "reports.csv::R118::summary": {
+      "en": "Return to Ancyra and contact $mainContactPost $mainContactLastName to deliver the AI core."
+    },
+    "reports.csv::R119::subject": {
+      "en": "Recover derelict ships around Tetra"
+    },
+    "reports.csv::R119::summary": {
+      "en": "Go to the ship graveyard around Tetra and recover as many ships as possible.\n\nBring extra crew to man the recovered ships, and extra supplies to help restore their combat readiness."
+    },
+    "reports.csv::R120::subject": {
+      "en": "Return to Ancyra and outfit the recovered ships"
+    },
+    "reports.csv::R120::summary": {
+      "en": "Return to $mainContactPost $mainContactLastName at Ancyra for help with outfitting the recovered ships with weapons."
+    },
+    "reports.csv::R121::subject": {
+      "en": "Stabilize the inner-system jump-point"
+    },
+    "reports.csv::R121::summary": {
+      "en": "Use the hyperwave sequence produced by the AI core to stabilize the inner-system jump-point.\n\nYou will have to defeat the pirates guarding it first."
+    },
+    "reports.csv::R122::subject": {
+      "en": "Return to Ancyra and report your success"
+    },
+    "reports.csv::R122::summary": {
+      "en": "Galatia's connection with hyperspace has been restored, and trade fleets are once again able to enter and leave the system.\n\nThe Derinkuyu leadership will surely soon be toppled by rank-and-file miners eager to get on the right side of the law once again."
+    },
+    "reports.csv::R123::subject": {
+      "en": "Deliver report to Jangala in the Corvus system"
+    },
+    "reports.csv::R123::summary": {
+      "en": "$MainContactRank $mainContactLastName has tasked you with delivering a report detailing the recent events to the $jangalaContactPost $jangalaContactLastName at Jangala.\n\nMake sure you have enough fuel to make the trip successfully."
+    },
+    "reports.csv::R124::subject": {
+      "en": "Report delivered"
+    },
+    "reports.csv::R124::summary": {
+      "en": "You have delivered the report and your standing with the Hegemony has increased substantially."
+    },
+    "reports.csv::R127::subject": {
+      "en": "Required for most military market purchases, and pays a small bounty on enemies of the faction, which will become hostile to the holder of the commission."
+    },
+    "reports.csv::R127::summary": {
+      "en": "Bounty starts at $baseBounty credits for an enemy frigate and goes up for larger ships.\n\nWill be annulled if the commission holder's reputation with $theFaction drops below neutral."
+    },
+    "reports.csv::R128::subject": {
+      "en": "$Faction commission accepted"
+    },
+    "reports.csv::R128::summary": {
+      "en": "Required for most military market purchases, and pays a small bounty on enemies of the faction, which will become hostile to the holder of the commission."
+    },
+    "reports.csv::R128::assessment": {
+      "en": "Bounty starts at $baseBounty credits for an enemy frigate and goes up for larger ships.\n\nWill be annulled if the commission holder's reputation with $theFaction drops below neutral.\n"
+    },
+    "reports.csv::R129::subject": {
+      "en": "$otherFaction is now hostile"
+    },
+    "reports.csv::R129::summary": {
+      "en": "Due to your accepting a commission with $theFaction, $theOtherFactionLong is now hostile towards you."
+    },
+    "reports.csv::R130::subject": {
+      "en": "Payment from $theFaction: $bountyCredits credits"
+    },
+    "reports.csv::R130::summary": {
+      "en": "The message has an encrypted attachment that contains a payment of $bountyCredits credits for fighting enemies of $theFaction.\n\nIt references flight log data from your recent battle against $enemyDesc."
+    },
+    "reports.csv::R130::assessment": {
+      "en": "$bountyCredits credits gained."
+    },
+    "reports.csv::R131::subject": {
+      "en": "Commision with $theFaction annulled"
+    },
+    "reports.csv::R131::summary": {
+      "en": "The message is an official communique from $theFaction which annuls your commission due to a lack of good standing."
+    },
+    "reports.csv::R131::assessment": {
+      "en": "May accept another commission when standing improves."
+    },
+    "reports.csv::R132::subject": {
+      "en": "$Faction notice re: hostilies with $theOtherFaction"
+    },
+    "reports.csv::R132::summary": {
+      "en": "The message is an offical communique from $theFaction, questioning your alleged hostilities with $theOtherFaction, and reminding you, in strong terms, that $theOtherFaction $otherFactionIsOrAre not an enemy of $theFaction."
+    },
+    "reports.csv::R132::assessment": {
+      "en": "Your actions may cause open hostilities between $theFaction and $theOtherFaction."
+    },
+    "reports.csv::R135::subject": {
+      "en": "Impending hostilities between $theOneFaction and $theTwoFaction"
+    },
+    "reports.csv::R135::summary": {
+      "en": "You receive a warning from $theCommissionFaction that the general state of cold war with $theOtherFaction is all but certain to give way to open hostilities in a matter of weeks at the most."
+    },
+    "reports.csv::R135::assessment": {
+      "en": "$TheOtherFaction will become hostile to you, as you hold a $commissionFaction commission.\n\nYour standing with $theOtherFaction will be mostly restored after hostilities conclude."
+    },
+    "reports.csv::R136::subject": {
+      "en": "Open hostilities between $theOneFaction and $theTwoFaction"
+    },
+    "reports.csv::R136::summary": {
+      "en": "The general state of cold war between $theOneFaction and $theTwoFaction has given way to open hostilities.\n\nHowever, major fleet actions or attacks on population centers are not expected, and most experts predict that some sort of peace agreement will be made within a cycle."
+    },
+    "reports.csv::R137::subject": {
+      "en": "Armistice between $theOneFaction and $theTwoFaction"
+    },
+    "reports.csv::R137::summary": {
+      "en": "An accord has been reached through back channels, open hostilities between $theOneFaction and $theTwoFaction have ceased, and normal trade has resumed."
+    },
+    "reports.csv::R137::assessment": {
+      "en": "Open hostilities are over."
+    },
+    "reports.csv::R140::subject": {
+      "en": "Possible civil disorder $onOrAt $market"
+    },
+    "reports.csv::R140::summary": {
+      "en": "There are indicators that civil disorder is likely to occur $onOrAt $market within a few weeks."
+    },
+    "reports.csv::R140::assessment": {
+      "en": "Decreased production $onOrAt $market."
+    },
+    "reports.csv::R141::subject": {
+      "en": "Possible civil disorder $onOrAt $market"
+    },
+    "reports.csv::R141::summary": {
+      "en": "A prominent intellectual $onOrAt $market released a statement critical of $rulingfaction and was arrested shortly thereafter. $rulingfaction officials have made no comment."
+    },
+    "reports.csv::R141::assessment": {
+      "en": "Increased signs of civil disorder $onOrAt $market."
+    },
+    "reports.csv::R142::subject": {
+      "en": "Possible civil disorder $onOrAt $market"
+    },
+    "reports.csv::R142::summary": {
+      "en": "A protest was held outside local $rulingFaction administration headquarters $onOrAt $market. The crowd was dispersed by authorities, resulting in several deaths."
+    },
+    "reports.csv::R142::assessment": {
+      "en": "Increased signs of civil disorder $onOrAt $market."
+    },
+    "reports.csv::R143::subject": {
+      "en": "Possible civil disorder $onOrAt $market"
+    },
+    "reports.csv::R143::summary": {
+      "en": "$faction has released a statement condemning the unnecessarily harsh $rulingFaction crackdown on protests $onOrAt $market."
+    },
+    "reports.csv::R143::assessment": {
+      "en": "Increased signs of civil disorder $onOrAt $market."
+    },
+    "reports.csv::R144::subject": {
+      "en": "Possible civil disorder $onOrAt $market"
+    },
+    "reports.csv::R144::summary": {
+      "en": "$faction has released a statement condemning the protests taking place $onOrAt $market, urging their leaders to turn themselves in to $rulingFaction officials."
+    },
+    "reports.csv::R144::assessment": {
+      "en": "Increased signs of civil disorder $onOrAt $market."
+    },
+    "reports.csv::R145::subject": {
+      "en": "Possible civil disorder $onOrAt $market"
+    },
+    "reports.csv::R145::summary": {
+      "en": "Local $rulingfaction authorities $onOrAt $market have announced that several prominent anti-government agitators have been arrested."
+    },
+    "reports.csv::R145::assessment": {
+      "en": "Increased signs of civil disorder $onOrAt $market."
+    },
+    "reports.csv::R146::subject": {
+      "en": "Likely civil disorder $onOrAt $market"
+    },
+    "reports.csv::R146::summary": {
+      "en": "There are indicators that civil disorder is all but certain to occur $onOrAt $market within a few weeks."
+    },
+    "reports.csv::R146::assessment": {
+      "en": "Decreased production $onOrAt $market."
+    },
+    "reports.csv::R147::subject": {
+      "en": "Civil disorder $onOrAt $market"
+    },
+    "reports.csv::R147::summary": {
+      "en": "A general strike has broken out $onOrAt $market. $rulingfaction officials have released a statement condemning the actions of a few anti-government ringleaders. "
+    },
+    "reports.csv::R147::assessment": {
+      "en": "Decreased production $onOrAt $market."
+    },
+    "reports.csv::R148::subject": {
+      "en": "Civil disorder $onOrAt $market"
+    },
+    "reports.csv::R148::summary": {
+      "en": "A series of bombings targeting $rulingparty facilities $onOrAt $market has taken place. An official statement was made promising that the perpetrators would be brought to justice."
+    },
+    "reports.csv::R148::assessment": {
+      "en": "Decreased production $onOrAt $market."
+    }
+  }
+}

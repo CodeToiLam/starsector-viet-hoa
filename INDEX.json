@@ -6,10 +6,10 @@
     "max_items": 100,
     "max_chars_approx": 19000
   },
-  "total_files": 382,
+  "total_files": 387,
   "total_items_by_mode": {
     "add_diacritics": 8065,
-    "translate_new": 10630
+    "translate_new": 11023
   },
   "sections": {
     "export/01_them_dau/ui_vi": {
@@ -64,8 +64,13 @@
     },
     "export/02_dich_moi/4_descriptions_lore": {
       "files": 8,
-      "items": 452,
-      "chars": 146904
+      "items": 492,
+      "chars": 152837
+    },
+    "export/02_dich_moi/5_extra_csv": {
+      "files": 5,
+      "items": 353,
+      "chars": 54122
     }
   },
   "notes": {
@@ -3082,40 +3087,40 @@
       "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_002.json",
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
-      "count": 44,
-      "chars": 19848
+      "count": 69,
+      "chars": 19918
     },
     {
       "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_003.json",
       "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_003.json",
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
-      "count": 49,
-      "chars": 19873
+      "count": 46,
+      "chars": 19561
     },
     {
       "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_004.json",
       "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_004.json",
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
-      "count": 47,
-      "chars": 19371
+      "count": 49,
+      "chars": 19646
     },
     {
       "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_005.json",
       "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_005.json",
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
-      "count": 49,
-      "chars": 19893
+      "count": 46,
+      "chars": 19891
     },
     {
       "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_006.json",
       "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_006.json",
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
-      "count": 100,
-      "chars": 19729
+      "count": 93,
+      "chars": 20340
     },
     {
       "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_007.json",
@@ -3123,15 +3128,55 @@
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
       "count": 100,
-      "chars": 20000
+      "chars": 19990
     },
     {
       "export": "export/02_dich_moi/4_descriptions_lore/desc_lore_008.json",
       "import": "import/02_dich_moi/4_descriptions_lore/desc_lore_008.json",
       "source": "data/strings/descriptions.csv",
       "mode": "translate_new",
-      "count": 28,
-      "chars": 9073
+      "count": 54,
+      "chars": 14374
+    },
+    {
+      "export": "export/02_dich_moi/5_extra_csv/aptitude_001.json",
+      "import": "import/02_dich_moi/5_extra_csv/aptitude_001.json",
+      "source": "data/characters/skills/aptitude_data.csv",
+      "mode": "translate_new",
+      "count": 8,
+      "chars": 1107
+    },
+    {
+      "export": "export/02_dich_moi/5_extra_csv/reports_001.json",
+      "import": "import/02_dich_moi/5_extra_csv/reports_001.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 17806
+    },
+    {
+      "export": "export/02_dich_moi/5_extra_csv/reports_002.json",
+      "import": "import/02_dich_moi/5_extra_csv/reports_002.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 13984
+    },
+    {
+      "export": "export/02_dich_moi/5_extra_csv/reports_003.json",
+      "import": "import/02_dich_moi/5_extra_csv/reports_003.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 14751
+    },
+    {
+      "export": "export/02_dich_moi/5_extra_csv/reports_004.json",
+      "import": "import/02_dich_moi/5_extra_csv/reports_004.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "translate_new",
+      "count": 45,
+      "chars": 6474
     }
   ]
 }

@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "source": "data/campaign/reports.csv",
+    "mode": "translate_new",
+    "part": "reports_001",
+    "count": 100
+  },
+  "items": {
+    "reports.csv::R1::subject": {
+      "en": "Possible food shortage $onOrAt $market"
+    },
+    "reports.csv::R1::summary": {
+      "en": "Analysis of the intelligence gained from intercepted comms and other sources suggests that a food shortage is likely to occur $onOrAt $market within a few weeks."
+    },
+    "reports.csv::R1::assessment": {
+      "en": "Increased food prices and reduced stability $onOrAt $market if the shortage occurs."
+    },
+    "reports.csv::R2::subject": {
+      "en": "Likely food shortage $onOrAt $market"
+    },
+    "reports.csv::R2::summary": {
+      "en": "Analysis of the intelligence gained from intercepted comms and other sources suggests that a food shortage is all but certain to occur $onOrAt $market within a few weeks."
+    },
+    "reports.csv::R2::assessment": {
+      "en": "Increased food prices and reduced stability $onOrAt $market if the shortage occurs."
+    },
+    "reports.csv::R3::subject": {
+      "en": "Likely food shortage $onOrAt $market"
+    },
+    "reports.csv::R3::summary": {
+      "en": "This report indicates that a food shortage is all but certain to occur $onOrAt $market, and advises units in the area on what steps could be taken to maximize its impact."
+    },
+    "reports.csv::R3::assessment": {
+      "en": "Relief fleet likely to be sent from a nearby star system; intercepting it will extend the shortage and further destabilize $market.\n\nSelling food on black market will increase post-shortage unrest."
+    },
+    "reports.csv::R4::subject": {
+      "en": "Likely food shortage $onOrAt $market"
+    },
+    "reports.csv::R4::summary": {
+      "en": "This report indicates that a food shortage is all but certain to occur $onOrAt $market, and advises units to stand by to provide assistance."
+    },
+    "reports.csv::R4::assessment": {
+      "en": "Delivering enough food to $market quickly will reduce the duration and impact of the shortage."
+    },
+    "reports.csv::R5::subject": {
+      "en": "Food shortage $onOrAt $market"
+    },
+    "reports.csv::R5::summary": {
+      "en": "The report discusses the food shortage $onOrAt $market and provides a balanced perspective, but fails to pinpoint a specific cause. The most likely culprit appears to be a cascading error in a deteriorating logistics system."
+    },
+    "reports.csv::R5::assessment": {
+      "en": "Increased food prices $onOrAt $market.\n\nStability reduced by $stabilityPenalty.\n\nApproximately $neededFood units of food needed to end shortage.\nRelief fleet likely to be sent from a nearby star system.\n\nIncreased reputation impact from selling food. Selling food on black market will increase post-shortage unrest."
+    },
+    "reports.csv::R6::subject": {
+      "en": "Critical food shortage $onOrAt $market"
+    },
+    "reports.csv::R6::summary": {
+      "en": "The report indicates the food shortage $onOrAt $market is unusually severe, and accuses $theMarketFaction administration of precipitating a humanitarian crisis."
+    },
+    "reports.csv::R6::assessment": {
+      "en": "Increased food prices $onOrAt $market.\n\nStability reduced by $stabilityPenalty.\n\nApproximately $neededFood units of food needed to end shortage.\n\nRelief fleet likely to be sent from a nearby star system.\n\nIncreased reputation impact from selling food. Selling food on black market will increase post-shortage unrest."
+    },
+    "reports.csv::R7::subject": {
+      "en": "Alleged food shortage $onOrAt $market"
+    },
+    "reports.csv::R7::summary": {
+      "en": "The report flatly denies any rumours of a food shortage $onOrAt $market, and encourages responsible citizens to do their part by reporting anyone suspected of spreading malicious rumours."
+    },
+    "reports.csv::R7::assessment": {
+      "en": "Increased food prices $onOrAt $market.\n\nStability reduced by $stabilityPenalty.\n\nApproximately $neededFood units of food needed to end shortage.\n\nRelief fleet likely to be sent from a nearby star system.\n\nIncreased reputation impact from selling food. Selling food on black market will increase post-shortage unrest."
+    },
+    "reports.csv::R8::subject": {
+      "en": "Food shortage $onOrAt $market: relief being organized on $reliefMarket"
+    },
+    "reports.csv::R8::summary": {
+      "en": "Comm traffic analysis indicates that a relief fleet is being organized at $reliefMarket in $reliefSystem and will be sent to $market in the near future."
+    },
+    "reports.csv::R8::assessment": {
+      "en": "Fleet is carrying enough food to end the shortage.\n\nIf the fleet does not arrive as expected, the situation at $market will destabilize further."
+    },
+    "reports.csv::R9::subject": {
+      "en": "Food shortage $onOrAt $market: relief being organized on $reliefMarket"
+    },
+    "reports.csv::R9::summary": {
+      "en": "The report indicates that a relief fleet is being organized at $reliefMarket in $reliefSystem, and is likely to get underway within a few weeks."
+    },
+    "reports.csv::R9::assessment": {
+      "en": "Fleet is carrying enough food to end the shortage.\n\nIf the fleet does not arrive as expected, the situation at $market will destabilize further."
+    },
+    "reports.csv::R10::subject": {
+      "en": "Food shortage $onOrAt $market: relief being organized on $reliefMarket"
+    },
+    "reports.csv::R10::summary": {
+      "en": "The report indicates that a relief fleet is being organized at $reliefMarket in $reliefSystem, and is likely to get underway within a few days. Nearby units are advised to ensure the fleet arrives to its destination safely."
+    },
+    "reports.csv::R10::assessment": {
+      "en": "Fleet is carrying enough food to end the shortage.\n\nIf the fleet does not arrive as expected, the situation at $market will destabilize further."
+    },
+    "reports.csv::R11::subject": {
+      "en": "Food shortage $onOrAt $market: relief sent from $reliefMarket"
+    },
+    "reports.csv::R11::summary": {
+      "en": "A relief fleet is underway from $reliefMarket in the $reliefSystem system, and should arrive in $marketSystem $eta."
+    },
+    "reports.csv::R11::assessment": {
+      "en": "Fleet is carrying enough food to end the shortage.\n\nIf the fleet does not arrive as expected, the situation at $market will destabilize further."
+    },
+    "reports.csv::R12::subject": {
+      "en": "Food shortage $onOrAt $market: conditions worsen"
+    },
+    "reports.csv::R12::summary": {
+      "en": "While there was speculation early on that a neighboring world might be able to send relief, it appears no such aid is forthcoming."
+    },
+    "reports.csv::R12::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyRelief."
+    },
+    "reports.csv::R13::subject": {
+      "en": "Food shortage $onOrAt $market: relief fleet turned back"
+    },
+    "reports.csv::R13::summary": {
+      "en": "The relief fleet from $reliefMarket was attacked on its way to $market, suffered major losses, and was forced to turn back. The food shortage contniues unabated."
+    },
+    "reports.csv::R13::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyRelief."
+    },
+    "reports.csv::R14::subject": {
+      "en": "Food shortage $onOrAt $market: relief fleet arrived"
+    },
+    "reports.csv::R14::summary": {
+      "en": "The relief fleet from $reliefMarket has arrived, and the food shortage $onOrAt $market is over."
+    },
+    "reports.csv::R14::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyEnd.\n\nFood prices $onOrAt $market are back to their normal levels."
+    },
+    "reports.csv::R15::subject": {
+      "en": "Food shortage $onOrAt $market: relief fleet lost"
+    },
+    "reports.csv::R15::summary": {
+      "en": "The relief fleet from $reliefMarket did not arrive at its destination, and the food shortage contniues unabated."
+    },
+    "reports.csv::R15::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyRelief."
+    },
+    "reports.csv::R16::subject": {
+      "en": "Food shortage $onOrAt $market over"
+    },
+    "reports.csv::R16::summary": {
+      "en": "The report indicates that the food shortage $onOrAt $market is now over. Various factors, including strict rationing, riot-suppression measures, and the arrival of several independent traders, are all credited with ending the shortage."
+    },
+    "reports.csv::R16::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyExpire.\nFood prices $onOrAt $market are back to their normal levels."
+    },
+    "reports.csv::R17::subject": {
+      "en": "Food shortage $onOrAt $market over"
+    },
+    "reports.csv::R17::summary": {
+      "en": "The report indicates that the food shortage $onOrAt $market is now over. The arrival of a relief fleet commaned by $playerName is credited with ending the shortage, though a local administrator was quick to point out his own contributions."
+    },
+    "reports.csv::R17::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyEnd.\nFood prices $onOrAt $market are back to their normal levels."
+    },
+    "reports.csv::R18::subject": {
+      "en": "Food shortage $onOrAt $market over"
+    },
+    "reports.csv::R18::summary": {
+      "en": "The report indicates that the food shortage $onOrAt $market is now over. Unfortunately, much of the food relief distribution was handled by criminal elements, strengthening their position and undermining local authorities both financially and in the eyes of the population."
+    },
+    "reports.csv::R18::assessment": {
+      "en": "Unrest increased by $stabilityPenaltyEndBlack.\n\nFood prices $onOrAt $market are back to their normal levels."
+    },
+    "reports.csv::R19::subject": {
+      "en": "Food shortage $onOrAt $market over"
+    },
+    "reports.csv::R19::summary": {
+      "en": "The report indicates that the food shortage $onOrAt $market is now over. The timely arrival of a relief fleet commaned by $playerName is credited with ending the shortage quickly and mitigating its long-term effects."
+    },
+    "reports.csv::R19::assessment": {
+      "en": "No unrest increase $onOrAt $market.\n\nFood prices $onOrAt $market are back to their normal levels."
+    },
+    "reports.csv::R23::subject": {
+      "en": "Smuggling investigation $onOrAt $market"
+    },
+    "reports.csv::R23::summary": {
+      "en": "An encryped message from one of your contacts in $market's underworld warns you that $theMarketFaction authorities have launched an investigation into the recent smuggling activity."
+    },
+    "reports.csv::R23::assessment": {
+      "en": "If the investigation finds you involved in the smuggling, $theMarketFaction will become inhospitable towards you.\n\n$InvestigatorPost $investigatorName is charged with carrying out the investigation. You may be able to influence the outcome by contacting $invHimOrHer.\n\nThe investigation will last for $duration."
+    },
+    "reports.csv::R24::subject": {
+      "en": "Smuggling investigation $onOrAt $market - cleared"
+    },
+    "reports.csv::R24::summary": {
+      "en": "The $marketFaction smuggling investigation is over, and it looks like your name was cleared - or, at least, there was no conclusive evidence to prove your involvement."
+    },
+    "reports.csv::R24::assessment": {
+      "en": "Relationship with $theMarketFaction is unaffected."
+    },
+    "reports.csv::R25::subject": {
+      "en": "Smuggling investigation $onOrAt $market - cleared"
+    },
+    "reports.csv::R25::summary": {
+      "en": "The $marketFaction smuggling investigation has been completed according to your \"special arrangement\" with $investigatorName, and this particular stain on your reputation has been erased."
+    },
+    "reports.csv::R25::assessment": {
+      "en": "Bribe to $InvestigatorPost $investigatorName was effective.\n\nRelationship with $theMarketFaction is unaffected."
+    },
+    "reports.csv::R26::subject": {
+      "en": "Smuggling investigation $onOrAt $market - convicted"
+    },
+    "reports.csv::R26::summary": {
+      "en": "The $marketFaction investigation has concluded that you were, indeed, involved in the recent smuggling activity."
+    },
+    "reports.csv::R28::subject": {
+      "en": "$MarketFaction investigation of your ties to $OtherFaction"
+    },
+    "reports.csv::R28::summary": {
+      "en": "An encryped message from one of your contacts $onOrAt $market warns you that $theMarketFaction authorities have launched an investigation into your ties with $theOtherFactionLong."
+    },
+    "reports.csv::R28::assessment": {
+      "en": "$TheMarketFaction may become hostile towards you as a result of the investigation.\n\n$InvestigatorPost $investigatorName $onOrAt $market is charged with carrying out the investigation. You may be able to influence the outcome by contacting $invHimOrHer.\n\nThe investigation will last for $duration."
+    },
+    "reports.csv::R29::subject": {
+      "en": "$MarketFaction investigation of your ties to $OtherFaction - cleared"
+    },
+    "reports.csv::R29::summary": {
+      "en": "The $marketFaction investigation of your ties with $theOtherFactionLong is over, and you've been cleared of acting against $marketFaction interests."
+    },
+    "reports.csv::R29::assessment": {
+      "en": "Relationship with $theMarketFaction is unaffected."
+    },
+    "reports.csv::R30::subject": {
+      "en": "$MarketFaction investigation of your ties to $OtherFaction - cleared"
+    },
+    "reports.csv::R30::summary": {
+      "en": "The $marketFaction investigation of your ties with $theOtherFactionLong has been completed according to your \"special arrangement\" with $investigatorName, and you've been cleared of acting against $marketFaction interests."
+    },
+    "reports.csv::R30::assessment": {
+      "en": "Bribe to $InvestigatorPost $investigatorName was effective.\n\nRelationship with $theMarketFaction is unaffected."
+    },
+    "reports.csv::R31::subject": {
+      "en": "$MarketFaction investigation of your ties to $OtherFaction - convicted"
+    },
+    "reports.csv::R31::summary": {
+      "en": "The $marketFaction investigation of your ties with $theOtherFactionLong has concluded that you've been acting against the interests of $theMarketFaction. It is clear that you will be treated with particular suspicion by $theMarketFaction."
+    },
+    "reports.csv::R34::subject": {
+      "en": "Lost contact with comm sniffer at $name"
+    },
+    "reports.csv::R34::summary": {
+      "en": "The comm sniffer you've installed on $name has stopped reporting. This is likely due to it being removed by security software. It's possible that a manual audit of the security logs will spawn an investigation into the sniffer's origin."
+    },
+    "reports.csv::R34::assessment": {
+      "en": "Comm sniffer at $name is no longer operational."
+    },
+    "reports.csv::R35::subject": {
+      "en": "Comm sniffer at $name traced back to you"
+    },
+    "reports.csv::R35::summary": {
+      "en": "A thorough audit of the security logs on $name has resulted in you being blamed for the security breach."
+    },
+    "reports.csv::R38::subject": {
+      "en": "Trade disrupted $onOrAt $market in the $marketSystem system"
+    },
+    "reports.csv::R38::summary": {
+      "en": "Trade fleets going to or from $market are not reaching their destination in significant numbers. The report points to piracy or war as being the most likely culprits."
+    },
+    "reports.csv::R38::assessment": {
+      "en": "Prices likely to revert to norm within two months.\n\nThe following commodities are affected:\n$commoditySummary\n\nSelect \"prices\" and switch to the map tab for details."
+    },
+    "reports.csv::R39::subject": {
+      "en": "Smuggling activity $onOrAt $market in the $marketSystem system"
+    },
+    "reports.csv::R39::summary": {
+      "en": "The situation $onOrAt $market has grown less stable as a result of recent smuggling activity. The local authorities are promising a full-scale investigation."
+    },
+    "reports.csv::R39::assessment": {
+      "en": "Stability reduced by $smugglingPenalty."
+    },
+    "reports.csv::R40::subject": {
+      "en": "Smuggling activity $onOrAt $market in the $marketSystem system"
+    },
+    "reports.csv::R40::summary": {
+      "en": "The situation $onOrAt $market has grown less stable as a result of recent smuggling activity, in which you've been involved. The local authorities are promising a full-scale investigation."
+    },
+    "reports.csv::R40::assessment": {
+      "en": "Stability reduced by $smugglingPenalty.\n\nYour recent actions have contributed to the situation."
+    },
+    "reports.csv::R43::subject": {
+      "en": "Standing with $theFaction improved due to trade"
+    },
+    "reports.csv::R43::summary": {
+      "en": "There are indications that your recent trading activity at $marketList has been noted by $theFaction."
+    },
+    "reports.csv::R44::subject": {
+      "en": "Standing with $theFaction reduced due to smuggling"
+    },
+    "reports.csv::R44::summary": {
+      "en": "There are indications that your recent black-market trade with $marketList has been noted by $theFaction. There is no conclusive proof, but it's clear that your actions are being scrutinized more closely than before."
+    },
+    "reports.csv::R45::subject": {
+      "en": "Standing with $theHostileFaction reduced due to trade with $pickedMarket"
+    },
+    "reports.csv::R45::summary": {
+      "en": "There are indications that your trade with $pickedMarket was significant enough to be noticed by $theHostileFaction, which is hostile to $theFaction."
+    },
+    "reports.csv::R45::assessment": {
+      "en": "Your activity initially reported by parties at $hostileMarket.\n\nSmuggling (if any) had less of an impact than open trade."
+    }
+  }
+}

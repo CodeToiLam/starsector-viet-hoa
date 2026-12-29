@@ -10,7 +10,8 @@ Kho dữ liệu ngôn ngữ JSON chia nhỏ cho dự án Việt hóa **Starsecto
     - `3b_colony_crises/` — Khủng hoảng Thuộc địa, Kanta, Baikal Daud, Reynard Hannan, Arroyo, Planetkiller / Sentinel...
     - `3c_luddic_endgame_misc/` — Chuỗi Luddic (`lpp`, `lke`, `BFFI`), Endgame 0.98.5a (Abyss, Shrouded, Threat, Onslaught Mk.I, Gate Hauler), phần còn lại của `rules.csv`.
     - `3d_diktat_askonia/` — Diktat hooks + toàn bộ `askoniaCrisis2.csv` (*The Usurpers*).
-    - `4_descriptions_lore/` — Các mục `CUSTOM` và `GALLERY` chưa dịch trong `descriptions.csv`.
+    - `4_descriptions_lore/` — Các mục `CUSTOM`, `GALLERY` và 42 ô `SHIP_SYSTEM::text4/text5` chưa dịch trong `descriptions.csv`.
+    - `5_extra_csv/` — `aptitude_data.csv` (4 nhóm kỹ năng) và `reports.csv` (mẫu báo cáo intel cũ).
   - `import/` — Thư mục trống cùng cấu trúc để Cloud AI ghi kết quả tối giản (`id -> tiếng Việt mới`).
   - `PROMPT_FOR_CLOUD_AI.md` — Cẩm nang dịch thuật, từ điển thuật ngữ, xưng hô nhân vật & 2 mẫu câu lệnh chạy nhanh.
   - `INDEX.json` — Mục lục chi tiết số file & số mục từng phần.
