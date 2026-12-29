@@ -6,10 +6,10 @@
     "max_items": 100,
     "max_chars_approx": 19000
   },
-  "total_files": 387,
+  "total_files": 399,
   "total_items_by_mode": {
     "add_diacritics": 8065,
-    "translate_new": 11023
+    "translate_new": 11450
   },
   "sections": {
     "export/01_them_dau/ui_vi": {
@@ -71,6 +71,10 @@
       "files": 5,
       "items": 353,
       "chars": 54122
+    },
+    "export/02_dich_moi/6_secondary": {
+      "files": 12,
+      "items": 427
     }
   },
   "notes": {
@@ -3177,6 +3181,102 @@
       "mode": "translate_new",
       "count": 45,
       "chars": 6474
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/personalities_001.json",
+      "import": "import/02_dich_moi/6_secondary/personalities_001.json",
+      "source": "data/characters/personalities.csv",
+      "mode": "translate_new",
+      "count": 10,
+      "chars": 1588
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/skills_scope_001.json",
+      "import": "import/02_dich_moi/6_secondary/skills_scope_001.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "translate_new",
+      "count": 11,
+      "chars": 1023
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/weapons_extra_001.json",
+      "import": "import/02_dich_moi/6_secondary/weapons_extra_001.json",
+      "source": "data/weapons/weapon_data.csv:unique",
+      "mode": "translate_new",
+      "count": 90,
+      "chars": 11161
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/skins_001.json",
+      "import": "import/02_dich_moi/6_secondary/skins_001.json",
+      "source": "data/hulls/skins/*.skin:descriptionPrefix",
+      "mode": "translate_new",
+      "count": 18,
+      "chars": 4961
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/missions_001.json",
+      "import": "import/02_dich_moi/6_secondary/missions_001.json",
+      "source": "data/missions/*:text",
+      "mode": "translate_new",
+      "count": 21,
+      "chars": 19892
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/missions_002.json",
+      "import": "import/02_dich_moi/6_secondary/missions_002.json",
+      "source": "data/missions/*:text",
+      "mode": "translate_new",
+      "count": 11,
+      "chars": 11410
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/planets_001.json",
+      "import": "import/02_dich_moi/6_secondary/planets_001.json",
+      "source": "data/config/planets.json:name",
+      "mode": "translate_new",
+      "count": 35,
+      "chars": 2140
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/channels_001.json",
+      "import": "import/02_dich_moi/6_secondary/channels_001.json",
+      "source": "data/campaign/channels.json:labels",
+      "mode": "translate_new",
+      "count": 18,
+      "chars": 1296
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/wings_001.json",
+      "import": "import/02_dich_moi/6_secondary/wings_001.json",
+      "source": "data/hulls/wing_data.csv:role_desc",
+      "mode": "translate_new",
+      "count": 13,
+      "chars": 957
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/ship_designations_001.json",
+      "import": "import/02_dich_moi/6_secondary/ship_designations_001.json",
+      "source": "data/hulls/ship_data.csv:unique",
+      "mode": "translate_new",
+      "count": 99,
+      "chars": 5940
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/entities_001.json",
+      "import": "import/02_dich_moi/6_secondary/entities_001.json",
+      "source": "data/config/custom_entities.json:labels",
+      "mode": "translate_new",
+      "count": 100,
+      "chars": 6246
+    },
+    {
+      "export": "export/02_dich_moi/6_secondary/entities_002.json",
+      "import": "import/02_dich_moi/6_secondary/entities_002.json",
+      "source": "data/config/custom_entities.json:labels",
+      "mode": "translate_new",
+      "count": 1,
+      "chars": 284
     }
   ]
 }

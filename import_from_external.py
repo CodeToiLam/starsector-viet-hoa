@@ -278,6 +278,10 @@ def main():
     json_updates = {}       # rel -> [(path_str, val)]
     codex_updates = {}      # fn -> [(line_idx, is_title, val)]
     csv_updates = {}        # rel -> [(row_id, col, val)]
+    csv_unique_updates = {} # (rel, tuple_cols) -> {en_str: vi_str}
+    skin_prefix_updates = {}# en_str -> vi_str
+    mission_updates = []    # [(mid, field, val)]
+    json_label_updates = {} # (rel, tuple_fields) -> {en_str: vi_str}
     desc_updates = []       # [(rtype, rid, col, val)]
     reports_updates = []    # [(row_idx_1based, col, val)]
     rules_updates = {}      # rid -> {"text": ..., "options": ...}
@@ -430,6 +434,34 @@ def main():
                     check_printf_and_tokens(loc, ei["en"], val, errors)
                     _, rtag, col = k.split("::")
                     reports_updates.append((int(rtag[1:]), col, val))
+                elif src == "data/weapons/weapon_data.csv:unique":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    csv_unique_updates.setdefault(
+                        ("data/weapons/weapon_data.csv", ("primaryRoleStr", "speedStr", "trackingStr", "accuracyStr", "customPrimary", "customAncillary")),
+                        {},
+                    )[ei["en"]] = val
+                elif src == "data/hulls/wing_data.csv:role_desc":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    csv_unique_updates.setdefault(("data/hulls/wing_data.csv", ("role desc",)), {})[ei["en"]] = val
+                elif src == "data/hulls/ship_data.csv:unique":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    csv_unique_updates.setdefault(("data/hulls/ship_data.csv", ("designation", "logistics n/a reason")), {})[ei["en"]] = val
+                elif src == "data/hulls/skins/*.skin:descriptionPrefix":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    skin_prefix_updates[ei["en"]] = val
+                elif src == "data/missions/*:text":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    _, mid, field = k.split("::")
+                    mission_updates.append((mid, field, val))
+                elif src == "data/config/planets.json:name":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    json_label_updates.setdefault(("data/config/planets.json", ("name",)), {})[ei["en"]] = val
+                elif src == "data/campaign/channels.json:labels":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    json_label_updates.setdefault(("data/campaign/channels.json", ("name", "type", "shortType")), {})[ei["en"]] = val
+                elif src == "data/config/custom_entities.json:labels":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    json_label_updates.setdefault(("data/config/custom_entities.json", ("defaultName", "shortName", "nameInText")), {})[ei["en"]] = val
                 elif src.endswith(".csv"):
                     check_printf_and_tokens(loc, ei["en"], val, errors)
                     _, rid, col = k.split("::")
@@ -454,8 +486,10 @@ def main():
             f"[DRY-RUN OK] Sẵn sàng nhập: ui_exact={len(ui_exact_updates)}, ui_pat={len(ui_pat_updates)}, "
             f"java_exact={len(jv_exact_updates)}, java_pat={len(jv_pat_updates)}, "
             f"json_files={len(json_updates)}, codex_files={len(codex_updates)}, "
-            f"csv_files={len(csv_updates)}, reports_fields={len(reports_updates)}, desc_fields={len(desc_updates)}, "
-            f"rules.csv={len(rules_updates)}, askoniaCrisis2.csv={len(askonia_updates)}."
+            f"csv_files={len(csv_updates)}, csv_unique_files={len(csv_unique_updates)}, "
+            f"skin_prefixes={len(skin_prefix_updates)}, mission_fields={len(mission_updates)}, "
+            f"json_label_files={len(json_label_updates)}, reports_fields={len(reports_updates)}, "
+            f"desc_fields={len(desc_updates)}, rules.csv={len(rules_updates)}, askoniaCrisis2.csv={len(askonia_updates)}."
         )
         return
 
@@ -560,6 +594,89 @@ def main():
         with open(p, "w", encoding="utf-8", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows(rows)
         print(f"  Updated data/strings/descriptions.csv ({len(desc_updates)} fields)")
+
+    for (rel, cols), mapping in csv_unique_updates.items():
+        p = os.path.join(MOD, rel.replace("/", os.sep))
+        core_p = os.path.join(CORE, rel.replace("/", os.sep))
+        rows = list(csv.reader(open(core_p, "r", encoding="cp1252", errors="replace", newline="")))
+        hdr = rows[0]
+        col_idxs = [hdr.index(c) for c in cols if c in hdr]
+        replaced = 0
+        for ri in range(1, len(rows)):
+            if not rows[ri] or rows[ri][0].strip().startswith("#"):
+                continue
+            for ci in col_idxs:
+                if ci < len(rows[ri]):
+                    key_s = norm_nl(rows[ri][ci]).strip()
+                    if key_s in mapping:
+                        rows[ri][ci] = mapping[key_s]
+                        replaced += 1
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf-8", newline="") as f:
+            csv.writer(f, lineterminator="\n").writerows(rows)
+        print(f"  Updated {rel} ({replaced} cells from {len(mapping)} unique strings)")
+
+    def replace_json_field_values(raw_text, fields, mapping):
+        field_pat = "|".join(re.escape(f) for f in fields)
+        pat = re.compile(rf'("(?:{field_pat})"\s*:\s*")((?:[^"\\]|\\.)*)(")')
+        count = 0
+        def _sub(m):
+            nonlocal count
+            try:
+                cur = norm_nl(json.loads('"' + m.group(2) + '"'))
+            except Exception:
+                return m.group(0)
+            if cur.strip() in mapping:
+                count += 1
+                enc_val = json.dumps(mapping[cur.strip()], ensure_ascii=False)[1:-1]
+                return m.group(1) + enc_val + m.group(3)
+            return m.group(0)
+        return pat.sub(_sub, raw_text), count
+
+    if skin_prefix_updates:
+        core_skins = os.path.join(CORE, r"data\hulls\skins")
+        mod_skins = os.path.join(MOD, r"data\hulls\skins")
+        os.makedirs(mod_skins, exist_ok=True)
+        touched = 0
+        for fn in sorted(os.listdir(core_skins)):
+            if not fn.endswith(".skin"):
+                continue
+            txt = norm_nl(open(os.path.join(core_skins, fn), "r", encoding="cp1252", errors="replace").read())
+            new_txt, cnt = replace_json_field_values(txt, ("descriptionPrefix",), skin_prefix_updates)
+            if cnt:
+                with open(os.path.join(mod_skins, fn), "w", encoding="utf-8", newline="\n") as f:
+                    f.write(new_txt)
+                touched += 1
+        print(f"  Updated data/hulls/skins/*.skin ({touched} files)")
+
+    if mission_updates:
+        by_mid = {}
+        for mid, field, val in mission_updates:
+            by_mid.setdefault(mid, {})[field] = val
+        for mid, fields in sorted(by_mid.items()):
+            core_md = os.path.join(CORE, "data", "missions", mid)
+            mod_md = os.path.join(MOD, "data", "missions", mid)
+            os.makedirs(mod_md, exist_ok=True)
+            if "text" in fields:
+                with open(os.path.join(mod_md, "mission_text.txt"), "w", encoding="utf-8", newline="\n") as f:
+                    f.write(fields["text"] + "\n")
+            if "title" in fields:
+                d_txt = norm_nl(open(os.path.join(core_md, "descriptor.json"), "r", encoding="cp1252", errors="replace").read())
+                enc_val = json.dumps(fields["title"], ensure_ascii=False)[1:-1]
+                d_txt_new = re.sub(r'((?:"title"|\btitle)\s*:\s*")((?:[^"\\]|\\.)*)(")', lambda m: m.group(1) + enc_val + m.group(3), d_txt, count=1)
+                with open(os.path.join(mod_md, "descriptor.json"), "w", encoding="utf-8", newline="\n") as f:
+                    f.write(d_txt_new)
+        print(f"  Updated data/missions/* ({len(by_mid)} missions)")
+
+    for (rel, fields), mapping in json_label_updates.items():
+        core_p = os.path.join(CORE, rel.replace("/", os.sep))
+        mod_p = os.path.join(MOD, rel.replace("/", os.sep))
+        txt = norm_nl(open(core_p, "r", encoding="cp1252", errors="replace").read())
+        new_txt, cnt = replace_json_field_values(txt, fields, mapping)
+        os.makedirs(os.path.dirname(mod_p), exist_ok=True)
+        with open(mod_p, "w", encoding="utf-8", newline="\n") as f:
+            f.write(new_txt)
+        print(f"  Updated {rel} ({cnt} label replacements)")
 
     if rules_updates:
         # Merge on top of existing tr_v250 / tr_p3b / tr_p3c + previous tr_ext_rules.json

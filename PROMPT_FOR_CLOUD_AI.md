@@ -15,6 +15,7 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
   - `3d_diktat_askonia/` — Các rule Sindrian Diktat lẻ trong `rules.csv` + toàn bộ `askoniaCrisis2.csv` (**The Usurpers** — giọng văn châm biếm chính trị).
   - `4_descriptions_lore/` — Các mục `CUSTOM`, `GALLERY` và 42 ô `SHIP_SYSTEM::text4/text5` (giữ nguyên cặp dấu `{{...}}` highlight!) chưa dịch trong `descriptions.csv`.
   - `5_extra_csv/` — `aptitude_data.csv` (4 nhóm kỹ năng) và `reports.csv` (mẫu báo cáo intel cũ).
+  - `6_secondary/` — Toàn bộ văn bản phụ còn lại: `personalities.csv` (tính cách sĩ quan), `skills_scope` (11 cụm `scopeStr` còn thiếu), `weapons_extra` (tooltip vũ khí trong `weapon_data.csv`), `skins` (18 tiền tố biến thể `.skin`), `missions` (16 nhiệm vụ mô phỏng), `planets`, `channels`, `wings`, `ship_designations`, `entities` (`custom_entities.json`).
 - `import/` — Nơi **GHI KẾT QUẢ**. Đường dẫn và tên file phải **trùng khớp 100%** với file trong `export/`. Ví dụ:
   - Đọc `export/02_dich_moi/3b_colony_crises/crisis_3b_001.json`
   - Ghi `import/02_dich_moi/3b_colony_crises/crisis_3b_001.json`
