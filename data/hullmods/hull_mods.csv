@@ -1,0 +1,301 @@
+name,id,tier,rarity,tech/manufacturer,tags,uiTags,base value,unlocked,hidden,hiddenEverywhere,cost_frigate,cost_dest,cost_cruiser,cost_capital,script,desc,short,sModDesc,sprite
+Khiên Tăng Tốc,advancedshieldemitter,0,,,"defensive, shields, merc, standard",Shields,3000,,,,3,6,9,15,data.hullmods.AcceleratedShieldEmitter,Tăng %s tốc độ xoay khiên và %s tốc độ bật khiên.,Tăng tốc độ xoay và bật khiên.,Tăng thêm %s tốc độ xoay và tốc độ bật khiên.,graphics/hullmods/accelerated_shields.png
+Cuộn Phase Thích Ứng,adaptive_coils,2,,,"phase, merc, standard",Phase,5000,,,,5,10,15,25,com.fs.starfarer.api.impl.hullmods.AdaptivePhaseCoils,"Cuộn Phase càng khó duy trì liên kết với không gian thường khi mức hard Flux của tàu tăng cao, khiến tốc độ tối đa tụt mạnh do cuộn Phase chật vật bám giữ.
+
+Cải tiến này giúp cuộn Phase chịu được mức hard Flux cao hơn, nâng ngưỡng hard Flux khiến tốc độ chạm đáy thêm %s. Với cuộn Phase thiết kế tiêu chuẩn chưa qua cải tiến nào khác, ngưỡng này tăng từ %s lên %s.",Giảm tác hại của hard Flux lên tốc độ khi đang Phase.,,graphics/hullmods/phase_field.png
+Quang Học Cao Cấp,advancedoptics,2,,,"offensive, merc, standard",Weapons,8000,,,,5,10,15,25,data.hullmods.AdvancedOptics,"Tăng %s tầm bắn vũ khí beam, nhưng giảm %s tốc độ xoay. Cộng dồn với Integrated Targeting Unit.",Tăng tầm bắn vũ khí beam.,,graphics/hullmods/advanced_optics.png
+Con Quay Tháp Pháo Cao Cấp,turretgyros,0,,,"defensive, merc, standard",Weapons,2500,,,,2,4,6,10,data.hullmods.AdvancedTurretGyros,Tăng %s tốc độ xoay của mọi tháp pháo (turret).,Tăng tốc độ xoay tháp pháo.,Tăng %s sát thương lên tên lửa và tiêm kích. Tăng %s sát thương lên tàu nhỏ hơn theo mỗi bậc kích thước chênh lệch.,graphics/hullmods/advanced_turret_gyros.png
+Bệ Vũ Khí Bọc Giáp,armoredweapons,0,,,"defensive, merc, standard","Weapons, Defenses",2500,TRUE,,,3,6,9,15,data.hullmods.ArmoredWeapons,"Tăng %s độ bền vũ khí và giảm %s độ giật, nhưng giảm %s tốc độ xoay vũ khí. Tăng thêm %s giáp cho tàu.","Vũ khí khó bị hỏng, giảm độ giật.",Tăng %s tốc độ bắn cho mọi vũ khí không phải tên lửa.,graphics/hullmods/armored_weapon_emplacements.png
+Gói Xung Kích,assault_package,1,,,"defensive, civ_package, no_drop, no_drop_salvage, hide_in_codex","Special, Defenses",8000,,,,3,6,9,15,com.fs.starfarer.api.impl.hullmods.AssaultPackage,"Tăng %s độ bền thân tàu, %s giáp và %s sức chứa Flux.
+
+Tàu sẽ chủ động lao vào giao chiến như tàu chiến.","Tăng thân tàu, giáp và sức chứa Flux.",,graphics/hullmods/assault_package.png
+Bộ Tự Sửa Chữa,autorepair,2,,,"engines, defensive, merc, standard",Defenses,7500,,,,3,6,9,15,data.hullmods.AutomatedRepairUnit,Giảm %s thời gian sửa vũ khí và động cơ bị hỏng trong trận.,Sửa vũ khí nhanh hơn trong trận.,Giảm thời gian sửa xuống còn %s và giảm %s thời lượng quá tải (Overload).,graphics/hullmods/automated_repair_unit.png
+Động Cơ Phụ,auxiliarythrusters,1,,,"engines, merc, standard",Engines,5000,TRUE,,,4,8,12,20,data.hullmods.AuxiliaryThrusters,Tăng %s độ cơ động của tàu.,Tăng độ cơ động.,Tăng %s mức tăng tốc khi 0 Flux và %s bonus tốc độ xoay khi 0 Flux.,graphics/hullmods/auxilliary_thrusters.png
+Máy Đo Tầm Đạn Đạo,ballistic_rangefinder,2,,,"offensive, merc, standard",Weapons,8000,,,,5,10,15,25,com.fs.starfarer.api.impl.hullmods.BallisticRangefinder,<tooltip created in the script due to lots of highlighting>,Tăng tầm bắn cơ bản của vũ khí nhỏ và vừa trong các khe đạn đạo.,,graphics/hullmods/ballistic_rangefinder.png
+Cửa Chống Nổ,blast_doors,0,,,"defensive, merc, standard",Defenses,2500,TRUE,,,4,8,12,20,data.hullmods.BlastDoors,"Lắp thêm cửa kín chịu lực ở các vị trí trọng yếu. Tăng %s thân tàu.
+
+Giảm %s thương vong thủy thủ khi thân tàu trúng đạn trong trận.","Tăng thân tàu, giảm thương vong thủy thủ.",Nâng mức giảm thương vong thủy thủ lên %s.,graphics/hullmods/blast_doors.png
+Khoang Chứa Hoán Cải,converted_hangar,1,,,"special, non_phase, merc, standard",Fighters,5000,,,,0,10,10,10,com.fs.starfarer.api.impl.hullmods.ConvertedHangar,<Tooltip created in script>,Khoang tiêm kích độ chế cho tàu thường.,Tăng tốc độ hồi tỷ lệ thay thế tiêm kích thêm %s cho Cruiser và %s cho Capital. Không có tác dụng thêm với Destroyer.,graphics/hullmods/converted_hangar.png
+Khoang Fighter Hoán Cải,converted_fighterbay,0,,,"req_spaceport, special, non_phase, standard","Fighters, Logistics, Requires Dock",3000,,,,2,4,6,10,data.hullmods.ConvertedFighterBay,"Chuyển các khoang tiêm kích có sẵn thành khoang hàng tạm, tăng sức chứa hàng thêm %s và giảm số thủy thủ cần thiết đi %s cho mỗi khoang tiêm kích. Mức giảm tối đa là %s.",Biến khoang tiêm kích có sẵn thành khoang hàng.,Giảm %s chi phí vật tư bảo trì hàng tháng mỗi khoang tiêm kích.,graphics/hullmods/converted_fighter_bay.png
+Lõi Ngắm Chuyên Dụng,dedicated_targeting_core,0,,,"offensive, merc, standard",Weapons,2500,TRUE,,,0,0,15,25,data.hullmods.DedicatedTargetingCore,"Tăng %s/%s tầm bắn của vũ khí đạn đạo và năng lượng trên Cruiser/Capital.
+
+Không thể lắp lên Frigate hoặc Destroyer, cũng không thể dùng cùng Khối Ngắm Tích Hợp.
+
+Hầu hết tàu chiến lắp Khối Ngắm Tích Hợp hoặc Lõi Ngắm Chuyên Dụng, ngoại trừ các biến thể chuyên biệt hơn.","Tăng tầm bắn vũ khí, mạnh hơn trên tàu lớn.",Nâng bonus tầm bắn lên %s cho Cruiser và %s cho Capital.,graphics/hullmods/targeting_core.png
+Mạng Ngắm Phòng Thủ,defensive_targeting_array,2,,,"special, merc, standard",Fighters,3000,,,,2,4,6,10,com.fs.starfarer.api.impl.hullmods.DefensiveTargetingArray,"Chuyển đường truyền tiêm kích sang hỗ trợ ngắm tầm gần.
+
+Tăng %s sát thương tiêm kích lên tên lửa và tiêm kích khác, nhưng khóa chúng bay quanh tàu mẹ.","Tăng sát thương phòng thủ (PD) tiêm kích, khóa bay gần tàu mẹ.",Tăng thêm %s đơn vị tầm bắn cho vũ khí đạn đạo và năng lượng của tiêm kích.,graphics/hullmods/defensive_targeting_array.png
+Gói ECCM,eccm,2,,,"offensive, defensive, merc, standard",Weapons,2500,,,,5,8,15,20,data.hullmods.ECCMPackage,"Giảm %s tỷ lệ tên lửa của tàu bị pháo sáng và nhiễu điện từ lừa.
+
+Lõi CPU phụ tăng %s tốc độ tối đa, %s độ cơ động và cải thiện mạnh dẫn đường tên lửa.
+
+Giảm thêm %s mức giảm tầm bắn do ECM địch.","Tên lửa nhanh và chuẩn hơn, kháng ECM địch.",Xóa sạch mức giảm tầm bắn và giúp tên lửa của tàu luôn bỏ qua pháo sáng.,graphics/hullmods/eccm_package.png
+Gói ECM,ecm,2,,,"offensive, special, merc, standard","Weapons, Support",4000,,,,6,12,18,24,com.fs.starfarer.api.impl.hullmods.ECMPackage,"Khi ra trận, cộng %s/%s/%s/%s điểm ECM tùy cỡ thân tàu.",Tăng điểm ECM của tàu.,,graphics/hullmods/ecm_package.png
+Gói Hộ Tống,escort_package,1,,,"special, weapons, engines, standard","Special, Weapons, Engines",8000,,,,0,7,15,0,com.fs.starfarer.api.impl.hullmods.EscortPackage,"Khi ở trong phạm vi %s su cạnh tàu đồng minh lớn hơn: tăng %s độ cơ động, %s tốc độ tối đa và %s tầm bắn vũ khí đạn đạo và năng lượng.
+
+Với Destroyer đi cạnh Capital, các mức tăng này là %s.","Tăng cơ động, tốc độ và tầm bắn khi đi cạnh tàu lớn hơn.","Giảm %s sát thương lên khiên và giáp cho Destroyer, và %s cho Cruiser.",graphics/hullmods/escort_package.png
+Tăng Thủy Thủ Sàn Bay,expanded_deck_crew,1,,,"special, merc, standard",Fighters,4000,,,,5,10,15,25,com.fs.starfarer.api.impl.hullmods.ExpandedDeckCrew,"Giảm %s tốc độ tụt tỷ lệ thay thế tiêm kích khi mất tiêm kích, tăng %s tốc độ hồi phục.
+
+Tăng thêm %s thủy thủ yêu cầu mỗi khoang tiêm kích.","Hồi tiêm kích nhanh hơn, tốn thêm thủy thủ.",,graphics/hullmods/expanded_deck_crew.png
+Mở Rộng Băng Đạn,magazines,1,,,"offensive, merc, standard",Weapons,2500,,,,3,5,7,10,data.hullmods.ExpandedMagazines,Tăng %s sức chứa đạn hoặc số lượt sử dụng của vũ khí đạn đạo và năng lượng.,Tăng đạn/lượt sử dụng cho vũ khí đạn đạo và năng lượng.,Tăng %s tốc độ hồi đạn/lượt sử dụng cho vũ khí đạn đạo và năng lượng.,graphics/hullmods/expanded_magazines2.png
+Mở Rộng Giá Tên Lửa,missleracks,1,,,"offensive, merc, standard",Weapons,5000,,,,8,12,20,30,data.hullmods.ExpandedMissileRacks,Tăng %s số đạn của tên lửa.,Tăng đạn tên lửa.,Giảm %s tốc độ bắn của tên lửa.,graphics/hullmods/expanded_missile_racks.png
+Khiên Mở Rộng,extendedshieldemitter,1,,,"shields, defensive, merc, standard",Shields,5000,,,,4,8,12,20,data.hullmods.ExtendedShieldEmitter,Mở rộng góc che của khiên thêm %s độ.,Mở rộng góc khiên tối đa.,Mở rộng thêm %s độ cho góc che của khiên.,graphics/hullmods/extended_shields.png
+Cuộn Flux Phụ,fluxcoil,0,,,"special, merc, standard",Special,4000,TRUE,,,4,8,12,20,data.hullmods.FluxCoilAdjunct,Tăng %s/%s/%s/%s sức chứa Flux tùy cỡ thân tàu. Kém hiệu quả hơn capacitor - chỉ nên lắp khi đã lắp tối đa capacitor.,Tăng sức chứa Flux.,"Tăng thêm %s/%s/%s/%s sức chứa Flux, hiệu quả ngang với gắn capacitor.",graphics/hullmods/flux_coil_adjunct.png
+Bộ Phân Phối Flux,fluxdistributor,0,,,"special, merc, standard",Special,4000,TRUE,,,4,8,12,20,data.hullmods.FluxDistributor,Tăng %s/%s/%s/%s tốc độ xả Flux tùy cỡ thân tàu. Kém hiệu quả hơn flux vent - chỉ nên lắp khi đã lắp tối đa flux vent.,Tăng tốc độ xả Flux.,"Tăng thêm %s/%s/%s/%s tốc độ xả Flux, hiệu quả ngang với gắn thêm flux vent.",graphics/hullmods/flux_distributor.png
+,,,,,,,,,,,,,,,,,,,
+Triệt Tiêu Khiên,shield_shunt,1,,,"special, shields, merc, standard","Special, Shields",3000,,,,3,5,7,10,com.fs.starfarer.api.impl.hullmods.ShieldShunt,"Tháo bỏ toàn bộ khiên của tàu. Các cụm phát bên ngoài được thay bằng tấm giáp gia cố, giúp tăng %s giáp cho tàu.","Bỏ khiên, tăng giáp.",Tăng thêm %s giáp cho tàu.,graphics/hullmods/shield_shunt.png
+Máy Phát Khiên Tạm,frontshield,0,,,"shields, defensive, standard",Shields,4000,,,,5,10,15,25,data.hullmods.FrontShieldGenerator,"Lắp một máy phát khiên tạm bợ, hiệu suất kém lên tàu. Bộ phát khiên bị khóa cứng hướng về phía trước và có góc che phủ %s độ.",Lắp khiên cơ bản cho tàu không có khiên.,,graphics/hullmods/front_shield_generator.png
+Tự Nạp Tên Lửa,missile_autoloader,1,,,"offensive, merc, standard",Weapons,6000,,,,8,12,20,30,com.fs.starfarer.api.impl.hullmods.MissileAutoloader,<tooltip created in the script due to sections/other complexity>,Tự nạp lại tên lửa ở khe tên lửa nhỏ.,Tăng thời gian chờ sau khi nạp lại lên %s giây.,graphics/hullmods/missile_autoloader.png
+Khiên Cường Hóa,hardenedshieldemitter,3,,,"shields, defensive, merc, standard",Shields,10000,,,,5,10,15,25,data.hullmods.HardenedShieldEmitter,Giảm %s sát thương lên khiên. Giảm luôn tỷ lệ khiên bị tia EMP (như Ion Beam) xuyên thủng.,Giảm sát thương nhận vào khiên.,,graphics/hullmods/hardened_shields.png
+Hệ Thống Phụ Cường Hóa,hardened_subsystems,0,,,"special, merc, standard",Special,2500,TRUE,,,5,10,15,25,data.hullmods.HardenedSubsystems,"Tăng %s thời gian hoạt động đỉnh (peak time) khi đánh dài.
+
+Giảm %s tốc độ tụt độ sẵn sàng chiến đấu (CR).","Tăng peak time, tụt độ sẵn sàng chiến đấu (CR) chậm hơn.",,graphics/hullmods/hardened_subsystems.png
+Giáp Hạng Nặng,heavyarmor,0,,,"defensive, merc, standard",Defenses,2500,,,,8,15,20,40,data.hullmods.HeavyArmor,Tăng %s/%s/%s/%s điểm giáp tùy cỡ thân tàu.,Tăng giáp.,Giảm %s độ cơ động của tàu.,graphics/hullmods/heavy_armor.png
+Khuếch Đại Tán Xạ Cao,high_scatter_amp,3,,,"offensive, merc, standard",Weapons,5000,,,,4,8,12,20,com.fs.starfarer.api.impl.hullmods.HighScatterAmp,<tooltip created in the script due to sections>,Giảm tầm bắn beam; beam sát thương cao hơn và gây hard Flux lên khiên.,Tăng thêm %s sát thương cho vũ khí beam.,graphics/hullmods/high_scatter_amp.png
+AI Phòng Thủ PD,pointdefenseai,3,,,"defensive, merc, standard","Weapons, Defenses",10000,,,,3,6,9,15,data.hullmods.IntegratedPointDefenseAI,"Mọi vũ khí phòng thủ (PD) tự nhận diện và bỏ qua pháo sáng, ngắm đón đầu mục tiêu chuẩn nhất bất kể độ sẵn sàng chiến đấu (CR), và tăng %s sát thương lên tên lửa.","Phòng thủ (PD) bỏ qua pháo sáng, ngắm chuẩn, tăng sát thương lên tên lửa.","Mọi vũ khí nhỏ (trừ tên lửa và vũ khí công kích) đều thành phòng thủ (PD), tự bắn tên lửa và nhận bonus chỉ số PD.",graphics/hullmods/integrated_point_defense_ai.png
+#Tích Hợp Phòng Thủ PD,pdintegration,3,,,"defensive, merc","Weapons, Defenses",10000,,,,12,15,18,24,com.fs.starfarer.api.impl.hullmods.PDIntegration,"Giảm %s điểm OP của vũ khí phòng thủ (PD) cỡ nhỏ (chỉ tính vũ khí vốn có sẵn PD, không tính PD do hullmod cấp).
+
+Tăng %s sát thương mọi vũ khí phòng thủ (PD) lên tất cả mục tiêu.","Giảm điểm OP vũ khí phòng thủ (PD) nhỏ, tăng sát thương mọi vũ khí phòng thủ (PD).",,graphics/hullmods/integrated_point_defense_ai.png
+Khối Ngắm Tích Hợp,targetingunit,3,,,"offensive, merc, standard",Weapons,10000,,,,4,8,15,25,data.hullmods.IntegratedTargetingUnit,"Tăng %s/%s/%s/%s tầm bắn của vũ khí đạn đạo và năng lượng tùy cỡ thân tàu. Không thể dùng cùng Lõi Ngắm Chuyên Dụng.
+
+Hầu hết tàu chiến lắp Khối Ngắm Tích Hợp hoặc Lõi Ngắm Chuyên Dụng, ngoại trừ các biến thể chuyên biệt hơn.","Tăng tầm bắn vũ khí, mạnh hơn trên tàu lớn.",,graphics/hullmods/integrated_targeting_unit.png
+Trạm Dẫn Đường,nav_relay,2,,,"engines, special, merc, standard","Engines, Support",5000,,,,10,15,20,25,com.fs.starfarer.api.impl.hullmods.NavRelay,"Khi ra trận, cộng %s/%s/%s/%s điểm nav rating cho hạm đội tùy cỡ thân tàu.
+
+Tổng nav rating tăng tốc độ tối đa cho mọi tàu đang chiến đấu.",Tăng tốc độ tối đa của tàu ra trận.,,graphics/hullmods/nav_relay.png
+Giao Diện Thần Kinh,neural_interface,3,,,"special, no_drop, no_drop_salvage",Special,10000,,,,3,6,9,15,com.fs.starfarer.api.impl.hullmods.NeuralInterface,"Kết nối soái hạm với một tàu khác, cho phép cả hai tàu cùng %s một lúc. Tương tự cơ chế ""chuyển giao chỉ huy"", một số hiệu ứng kỹ năng - chẳng hạn như tăng cơ số đạn hay độ sẵn sàng chiến đấu (CR) - sẽ không áp dụng cho tàu còn lại.
+
+Cũng cho phép chuyển đổi nhanh giữa hai tàu đã kết nối mà không cần khoang trung chuyển. Việc chuyển quyền lái diễn ra tức thời nếu tổng điểm triển khai (DP) của hai tàu từ %s trở xuống. Tàu đích không được nằm dưới quyền chỉ huy của sĩ quan hay AI Core.","Đổi tàu lái nhanh, reset hồi chiêu và cộng 1 lượt hệ thống.","Chuyển từ tàu này sang tàu kia luôn tức thời, không quan trọng tổng điểm triển khai (DP).",graphics/hullmods/neural_interface.png
+Bộ Tích Hợp Thần Kinh,neural_integrator,,,,"special, no_drop, no_drop_salvage",Special,10000,,,,3,6,9,15,com.fs.starfarer.api.impl.hullmods.NeuralIntegrator,"Phiên bản nâng cấp của Giao Diện Thần Kinh, tương thích với tàu tự động: kết nối cho phép điều khiển trực tiếp mọi hệ thống của tàu và cả hai tàu cùng %s. Một số hiệu ứng kỹ năng (như tăng sức chứa đạn hoặc CR) không áp dụng cho tàu còn lại.
+
+Có thể chuyển nhanh giữa hai tàu được liên kết mà không cần tàu con. Việc chuyển đổi diễn ra tức thời nếu tổng DP của hai tàu không quá %s. Tàu đích không được do sĩ quan hoặc AI Core điều khiển.
+
+Các cải tiến phức tạp làm tăng DP của tàu và lượng vật tư cần để thu hồi sau khi triển khai thêm %s.",Phiên bản Giao Diện Thần Kinh chuyên dụng cho tàu tự động.,"Chuyển từ tàu này sang tàu kia luôn tức thời, không quan trọng tổng điểm triển khai (DP).",graphics/hullmods/neural_integrator.png
+Chuyển Đổi Khiên - Trước,frontemitter,2,,,"shields, defensive, merc, standard",Shields,7000,,,,3,5,8,12,data.hullmods.FrontShieldEmitter,"Khóa khiên xoay tự do (omni) về phía trước và mở rộng góc khiên thêm %s. Như mọi khiên phía trước, tốc độ bật khiên nhanh gấp đôi.","Đổi khiên omni thành khiên trước, mở rộng góc.",Giảm %s sát thương nhận vào khiên.,graphics/hullmods/front_shield_emitter.png
+Chuyển Đổi Khiên - Toàn Hướng,adaptiveshields,3,,,"shields, defensive, merc, standard",Shields,7000,,,,3,5,8,12,data.hullmods.OmniShieldEmitter,"Đổi khiên phía trước sang xoay tự do (omni), đổi lại bị giảm %s góc khiên.","Đổi khiên trước thành khiên omni, giảm góc.",Xóa bỏ mức phạt bị giảm góc khiên.,graphics/hullmods/omni_shield_emitter_mod.png
+Trung Tâm Tác Chiến,operations_center,1,,,special,Special,5000,,,,30,30,30,30,com.fs.starfarer.api.impl.hullmods.OperationsCenter,Tăng %s tốc độ hồi điểm chỉ huy (command point) khi lắp trên soái hạm.,Tăng tốc hồi điểm chỉ huy trên soái hạm.,,graphics/hullmods/operations_center.png
+Mỏ Neo Phase,phase_anchor,3,,,"phase, merc, no_build_in, standard, phase_brawler",Phase,7000,,,,10,20,30,50,com.fs.starfarer.api.impl.hullmods.PhaseAnchor,"Giảm chi phí kích hoạt trường ngụy trang Phase xuống %s. Tăng %s tốc độ xả soft Flux và tốc độ nạp lại vũ khí khi đang trong trạng thái Phase.
+
+Khi chịu sát thương chí mạng vốn sẽ phá hủy hoặc vô hiệu hóa tàu, hệ thống có thể kích hoạt pha lặn khẩn cấp sâu vào không gian p-space. Tàu sẽ được tính là đã rút lui và trồi trở lại không gian thường khi trận chiến kết thúc, nhưng chịu thêm mức phạt độ sẵn sàng chiến đấu (CR) bằng %s điểm triển khai (DP) của tàu. Tàu phải có đủ CR để chi trả mức phạt này mới có thể lặn khẩn cấp.
+
+Do biến dạng cực lớn trong p-space mà thao tác này gây ra, mỗi trận chỉ duy nhất một tàu - bất kể thuộc phe nào - thực hiện được.","Tăng xả Flux và nạp vũ khí khi Phase, cho phép lặn thoát hiểm.",,graphics/hullmods/phase_anchor.png
+,,,,,,,,,,,,,,,,,,,
+Vách Ngăn Gia Cố,reinforcedhull,0,,,"defensive, merc, standard",Defenses,2500,TRUE,,,5,10,15,30,data.hullmods.ReinforcedBulkheads,"Tăng %s thân tàu.
+
+Bị hạ vẫn không vỡ nát và gần như luôn trục vớt được sau trận, bắt đầu lại với %s đến %s thân tàu và độ sẵn sàng chiến đấu (CR).
+
+Cộng dồn với bonus tương tự, nhưng CR không vượt mức khi tàu còn sống.",Tăng thân tàu; tàu bị hạ gần như luôn trục vớt được.,,graphics/hullmods/reinforced_bulkheads.png
+Ống Dẫn Flux Bền,fluxbreakers,2,,,"defensive, merc, standard","Special, Defenses",7000,,,,3,6,9,15,data.hullmods.FluxBreakers,Giảm %s sát thương EMP (từ Ion Cannon...). Đồng thời tăng %s tốc độ xả Flux lúc chủ động xả Flux (Vent).,"Giảm sát thương EMP, tăng tốc độ xả Flux (Vent).",Tăng thêm %s tốc độ xả Flux lúc chủ động xả Flux (Vent).,graphics/hullmods/resistant_flux_conduits.png
+Gỡ Bỏ An Toàn,safetyoverrides,0,,,"special, engines, offensive, merc, no_build_in, standard","Special, Engines",2500,TRUE,,,15,30,45,70,data.hullmods.SafetyOverrides,"Gỡ khóa an toàn: tăng %s/%s/%s tốc độ tối đa trong trận (tùy cỡ tàu, kèm gia tốc), luôn giữ buff tốc độ 0 Flux bất kể mức Flux, và nhân %s tốc độ xả Flux (kể cả flux vent gắn thêm).
+
+Nhược điểm: giảm peak time theo hệ số %s, cấm chủ động xả Flux (Vent), và cắt cực mạnh tầm bắn vũ khí quá %s đơn vị.
+
+Không lắp được lên tàu dân sự hoặc Capital.","Buff cực mạnh tốc độ và xả Flux, rút ngắn peak time.",,graphics/hullmods/safety_overrides.png
+,,,,,,,,,,,,,,,,,,,
+Khiên Ổn Định,stabilizedshieldemitter,1,,,"shields, defensive, merc, standard",Shields,5000,,,,3,6,9,15,data.hullmods.StabilizedShieldEmitter,Giảm %s lượng soft Flux sinh ra mỗi giây khi bật khiên. Không ảnh hưởng đến lượng hard Flux phát sinh khi khiên hứng sát thương.,Giảm Flux duy trì của khiên.,Chuyển %s hard Flux khiên nhận vào thành soft Flux.,graphics/hullmods/stabilized_shields.png
+,,,,,,,,,,,,,,,,,,,
+Bộ Bơm Không Ổn Định,unstable_injector,0,,,"engines, merc, standard",Engines,2500,TRUE,,,5,10,15,25,data.hullmods.UnstableInjector,"Tăng %s/%s/%s/%s su/giây tốc độ tối đa trong trận tùy cỡ thân tàu.
+
+Nhược điểm: giảm %s tầm bắn vũ khí (trừ tên lửa) và tăng %s thời gian thay thế tiêm kích.","Tăng tốc độ, giảm tầm bắn vũ khí.",,graphics/hullmods/unstable_injector.png
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+# logistics hullmods,,,,,,,,,,,,,,,,,,,
+Mở Rộng Khoang Ở,additional_berthing,0,,,"req_spaceport, merc, standard","Logistics, Requires Dock",3000,TRUE,,,5,10,15,25,com.fs.starfarer.api.impl.hullmods.AdditionalBerthing,"Tăng %s/%s/%s/%s sức chứa thủy thủ tùy cỡ thân tàu, hoặc %s (lấy mức cao hơn).
+
+Với tàu dân sự, tăng thêm %s vật tư bảo trì.",Tăng sức chứa thủy thủ.,Gấp đôi mức tăng sức chứa thủy thủ; với tàu dân sự còn xóa mức tăng chi phí bảo trì.,graphics/hullmods/berthing.png
+Trường Động Cơ Tăng Cường,augmentedengines,1,,,"req_spaceport, merc, standard","Logistics, Requires Dock",8000,,,,8,16,24,40,data.hullmods.AugmentedEngines,Tăng %s tốc độ bay (Burn) tối đa.,Tăng tốc độ bay (Burn) tối đa.,Tăng thêm %s tốc độ bay (Burn) tối đa.,graphics/hullmods/augmented_drive_field2.png
+Bồn Nhiên Liệu Phụ,auxiliary_fuel_tanks,0,,,"req_spaceport, merc, standard","Logistics, Requires Dock",4000,TRUE,,,5,10,15,25,com.fs.starfarer.api.impl.hullmods.AuxiliaryFuelTanks,"Tăng %s/%s/%s/%s sức chứa nhiên liệu tùy cỡ thân tàu, hoặc %s (lấy mức cao hơn).
+
+Với tàu dân sự, tăng thêm %s vật tư bảo trì.",Tăng sức chứa nhiên liệu.,Gấp đôi mức tăng sức chứa nhiên liệu; với tàu dân sự còn xóa mức tăng chi phí bảo trì.,graphics/hullmods/fuel_tanks.png
+Đại Tu Hiệu Suất,efficiency_overhaul,0,,,"req_spaceport, merc, standard","Logistics, Requires Dock",4000,,,,3,6,9,15,com.fs.starfarer.api.impl.hullmods.EfficiencyOverhaul,"Giảm %s vật tư bảo trì, nhiên liệu và thủy thủ tối thiểu.
+
+Tăng %s tốc độ hồi độ sẵn sàng chiến đấu (CR) và sửa chữa. Vật tư tiêu hao mỗi ngày cho hồi CR tăng theo nhưng tổng chi phí vẫn như cũ.","Giảm chi phí nuôi tàu, hồi độ sẵn sàng chiến đấu (CR) và sửa nhanh hơn.","Giảm thêm %s chi phí bảo trì, nhiên liệu và thủy thủ tối thiểu.",graphics/hullmods/efficiency.png
+Mở Rộng Khoang Hàng,expanded_cargo_holds,0,,,"req_spaceport, merc, standard","Logistics, Requires Dock",4000,TRUE,,,5,10,15,25,com.fs.starfarer.api.impl.hullmods.ExpandedCargoHolds,"Tăng %s/%s/%s/%s sức chứa hàng hóa tùy cỡ thân tàu, hoặc %s (lấy mức cao hơn).
+
+Với tàu dân sự, tăng thêm %s vật tư bảo trì.",Tăng sức chứa hàng hóa.,Gấp đôi mức tăng sức chứa hàng hóa; với tàu dân sự còn xóa mức tăng chi phí bảo trì.,graphics/hullmods/expanded_cargo.png
+Cảm Biến Phân Giải Cao,hiressensors,2,,,"req_spaceport, merc, standard","Logistics, Requires Dock",9000,,,,4,6,9,15,com.fs.starfarer.api.impl.hullmods.HighResSensors,<Tooltip created in script>,Tăng tầm radar hạm đội.,Tăng %s/%s/%s/%s tầm nhìn trong trận của tàu tùy cỡ thân tàu.,graphics/hullmods/high_res_sensors.png
+Cụm Động Cơ Cách Nhiệt,insulatedengine,0,,,"engines, defensive, req_spaceport, merc, standard","Engines, Logistics, Defenses, Requires Dock",2500,,,,3,6,9,15,data.hullmods.InsulatedEngines,"Tăng %s độ bền động cơ của tàu và tăng %s độ bền thân tàu.
+
+Tín hiệu cảm biến của tàu cũng được giảm %s.","Động cơ khó hỏng, giảm độ lộ radar.",Tăng thêm %s độ bền động cơ và nâng mức giảm độ lộ radar lên %s.,graphics/hullmods/insulated_engine_assembly.png
+Hệ Thống Quân Sự Hóa,militarized_subsystems,0,,,"req_spaceport, merc, standard","Special, Logistics, Requires Dock",6000,TRUE,,,4,8,12,20,com.fs.starfarer.api.impl.hullmods.MilitarizedSubsystems,"Xóa điểm trừ của thân tàu dân sự và tăng %s tốc độ bay (Burn) tối đa.
+
+Tăng %s số thủy thủ tối thiểu.","Bỏ điểm trừ radar, tăng tốc độ bay (Burn) và thủy thủ tối thiểu.",Xóa bỏ mức tăng thủy thủ yêu cầu.,graphics/hullmods/militarized_subsystems.png
+Thuyền Trục Vớt,recovery_shuttles,1,,,"req_spaceport, special, standard","Fighters, Logistics, Requires Dock",4000,,,,3,6,9,15,com.fs.starfarer.api.impl.hullmods.RecoveryShuttles,"Cứu thêm tối đa %s/%s/%s/%s phi công tiêm kích sau trận tùy cỡ thân tàu (không đảm bảo cứu hết).
+
+Không cần cho tàu ra trận vẫn có tác dụng.",Giảm thương vong phi công tiêm kích toàn hạm đội.,Tăng thêm %s số phi công tiêm kích được cứu.,graphics/hullmods/recovery_shuttles.png
+Tấm Chắn Bức Xạ,solar_shielding,2,,,"defensive, req_spaceport, merc, standard","Defenses, Logistics, Requires Dock",5000,,,,3,6,9,15,data.hullmods.SolarShielding,"Ban đầu do các kỹ sư Diktat phát triển sau nhiều chu kỳ vật lộn với điều kiện khắc nghiệt vùng lõi hệ Askonia. Giảm %s tác động tiêu cực lên độ sẵn sàng chiến đấu (CR) khi hoạt động trong vành nhật hoa; đồng thời có tác dụng tương tự trước các cơn bão sâu trong Hyperspace.
+
+Trong giao tranh, giảm %s sát thương năng lượng nhận vào.",Kháng bão/corona và giảm sát thương năng lượng.,Nâng mức chống chịu corona và mối nguy hiểm tương tự lên %s.,graphics/hullmods/solar_shielding2.png
+Thiết Bị Khảo Sát,surveying_equipment,1,,,"special, req_spaceport, standard","Logistics, Requires Dock",5000,,,,5,10,15,25,data.hullmods.SurveyingEquipment,Giảm %s/%s/%s/%s máy móc hạng nặng và vật tư khi khảo sát hành tinh tùy cỡ thân tàu (tối thiểu %s mỗi loại).,Giảm tài nguyên tốn khi khảo sát.,Tăng thêm %s mức giảm chi phí khảo sát.,graphics/hullmods/surveying_equipment.png
+,,,,,,,,,,,,,,,,,,,
+# standard built-in hullmods,,,,,,,,,,,,,,,,,,,
+Lõi Terminator,terminator_core,,,,,Weapons,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.TerminatorCore,"Mọi vũ khí phòng thủ (PD) bỏ qua pháo sáng. Mọi vũ khí ngắm đón đầu chuẩn nhất bất kể độ sẵn sàng chiến đấu (CR), tăng %s sát thương lên tên lửa và tiêm kích, và tăng %s đơn vị tầm bắn beam.",,,graphics/hullmods/terminator_core.png
+Bộ Tản Flux Dùng Chung,shared_flux_sink,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.SharedFluxSink,"Gánh %s tốc độ xả Flux của các module gắn kèm. Khi module vỡ, phần xả Flux dư được chia cho các module còn lại (tối đa %s áp dụng cho hard Flux).",Tăng tốc độ xả Flux/hard Flux khi mất module.,,graphics/hullmods/shared_flux_sink.png
+Bãi Mìn Tàng Hình,stealth_minefield,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.StealthMinefield,Mìn tự động tấn công tàu địch trong trận.,Mìn tấn công tàu địch trong trận.,,graphics/hullmods/stealth_mines.png
+Bãi Mìn Tàng Hình - Low Tech,stealth_minefield_lt,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.StealthMinefieldLT,Mìn tự động tấn công tàu địch trong trận.,Mìn tấn công tàu địch trong trận.,,graphics/hullmods/stealth_mines.png
+Tầng B,bdeck,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.BDeck,"Mỗi trận 1 lần, khi tỷ lệ thay thế tiêm kích tụt xuống %s, boong chuyển sang ""B-Deck"".
+
+Lập tức phóng phi đội dự bị cho đủ quân số và đặt lại tỷ lệ thay thế thành %s.",Xả phi đội dự bị 1 lần mỗi trận và hồi tỷ lệ thay thế.,,graphics/hullmods/bdeck.png
+Kho Khung Fighter,chassis_storage,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.FighterChassisStorage,Tỷ lệ thay thế tiêm kích không tụt khi mất tiêm kích.,Tỷ lệ thay thế tiêm kích không bao giờ tụt.,,graphics/hullmods/expanded_deck_crew.png
+Khiên Luôn Bật,shield_always_on,,,,,,,,TRUE,TRUE,0,0,0,0,com.fs.starfarer.api.impl.hullmods.ShieldAlwaysOn,,"Ép khiên luôn bật. Ẩn, không cần mô tả hay icon.",,graphics/hullmods/hardened_shields.png
+Lò Đúc Tên Lửa,missile_reload,,,,codex_require_related,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.PeriodicMissileReload,Autoforge trong tàu định kỳ nạp đầy lại đạn cho mọi tên lửa.,Định kỳ nạp đầy lại mọi tên lửa.,,graphics/hullmods/expanded_missile_racks.png
+Khoang Hàng Có Chắn,shielded_holds,2,,,,,,,TRUE,,0,0,0,0,data.hullmods.ShieldedCargoHolds,"Thường thấy trên những tàu không thể lúc nào cũng trông cậy vào khiên để bảo vệ hàng hóa khỏi bức xạ vũ trụ. Chỉ cần vài tinh chỉnh nhỏ là lớp che chắn này có thể làm nhiễu máy quét hàng tầm xa, giảm xác suất hàng cấm bị phát hiện.",Giảm nguy cơ bị soi thấy hàng cấm.,,graphics/hullmods/shielded_cargo_hold.png
+Giàn Trục Vớt,repair_gantry,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.campaign.RepairGantry,"Tăng %s/%s/%s/%s tài nguyên thu được khi trục vớt (trạm bỏ hoang, xác tàu...) tùy cỡ thân tàu. Chỉ tính tài nguyên thường (nhiên liệu, vật tư...), không tính đồ hiếm như blueprint. Cộng thêm %s bonus cho trục vớt sau trận.",Tăng tài nguyên khi trục vớt.,,graphics/hullmods/repair_gantry.png
+Trường Phase,phasefield,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.PhaseField,"Tàu có thể duy trì một trường Phase cường độ thấp trong thời gian dài, giúp giảm %s tín hiệu cảm biến thực tế.",Giảm độ lộ radar toàn hạm đội.,,graphics/hullmods/phase_field.png
+Mạch Rẽ Flux,fluxshunt,,,,,,,,TRUE,,0,0,0,0,data.hullmods.FluxShunt,Cho phép xả hard Flux ở mức %s tốc độ thường ngay cả khi đang bật khiên.,Vẫn xả được hard Flux khi bật khiên.,,graphics/hullmods/flux_shunt.png
+Thân Tàu Dân Sự,civgrade,,,,,,,,TRUE,,0,0,0,0,data.hullmods.CivGrade,Tăng %s độ lộ radar và giảm %s sức mạnh radar.,"Tăng độ lộ radar, giảm tầm radar.",,graphics/hullmods/civilian_grade.png
+Bảo Trì Cao,high_maintenance,,,,,,,,TRUE,,0,0,0,0,data.hullmods.HighMaintenance,Tăng %s vật tư bảo trì hàng tháng.,Tăng chi phí bảo trì.,,graphics/hullmods/high_maintenance.png
+Bảo Trì Thấp,low_maintenance,,,,hide_in_codex,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.LowMaintenance,Giảm %s vật tư bảo trì hàng tháng.,Giảm chi phí bảo trì.,,graphics/hullmods/low_maintenance.png
+Hệ Thống Thủ Công,manual_systems,,,,hide_in_codex,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.ManualSystems,"Một số vị trí dùng nhân sự tay nghề thấp, giảm %s lương thủy thủ của tàu.",Giảm lương thủy thủ.,,graphics/hullmods/manual_systems.png
+Bộ Hội Tụ Năng Lượng,coherer,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.EnergyBoltCoherer,<tooltip created in the script>,Tăng tầm bắn gốc cho vũ khí năng lượng không phải beam.,,graphics/hullmods/coherer.png
+Thiết Kế Thỏa Hiệp,design_compromises,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DesignCompromises,"Hiệu suất của tàu bị ảnh hưởng vì nhiều ưu tiên thiết kế xung đột và các dự án tiên tiến được tích hợp quá muộn.
+
+Tốc độ xả Flux và sức chứa Flux (kể cả giá trị cơ bản) giảm %s; hệ thống Temporal Shell chỉ còn đạt tốc độ thời gian %s.
+
+Tầm bắn vũ khí đạn đạo giảm %s, tốc độ bắn của vũ khí tên lửa giảm %s, còn lượng Flux sinh ra từ vũ khí năng lượng tăng %s.
+
+Bù lại, có thể dễ dàng đưa thêm công suất nanoforge vào hoạt động, cho phép lắp %s dù tàu đã có khoang tiêm kích, nâng tổng số khoang hoạt động lên %s.","Giảm tầm bắn của tên lửa và vũ khí đạn đạo, đồng thời giảm tốc độ xả và sức chứa Flux.",,graphics/hullmods/design_compromises.png
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+Cáp Kéo Đơn Sợi,tow_cable,,,,hide_in_codex,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.campaign.TowCable,"Tăng 1 tốc độ bay (Burn) tối đa cho tàu chậm nhất hạm đội. Nhiều tàu kéo không cộng dồn lên cùng 1 tàu.
+
+Không dùng được trong trận.",Tăng tốc độ bay (Burn) cho 1 tàu khác.,,graphics/hullmods/monofilament_cable.png
+Ổn Định Trường Động Cơ,drive_field_stabilizer,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DriveFieldStabilizer,"Ổn định trường bay, tăng %s tốc độ bay (Burn) tối đa cho cả hạm đội (có cộng dồn).
+
+Tăng %s độ lộ radar của tàu.",Tăng tốc độ bay (Burn) tối đa cho hạm đội.,,graphics/hullmods/augmented_drive_field.png
+Gói Hỗ Trợ Mặt Đất,ground_support,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.GroundSupport,"Hỏa lực chi viện mặt đất. Tăng %s sức mạnh đột kích hành tinh (raid), không vượt quá tổng số thủy quân.",Tăng sức mạnh đột kích hành tinh.,,graphics/hullmods/ground_support.png
+Hỗ Trợ Mặt Đất Cao Cấp,advanced_ground_support,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.AdvancedGroundSupport,"Hỏa lực chi viện mặt đất. Tăng %s sức mạnh đột kích hành tinh (raid), không vượt quá tổng số thủy quân.",Tăng sức mạnh đột kích hành tinh.,,graphics/hullmods/ground_support_adv.png
+Máy Móc Mong Manh,delicate,,,,,,,,TRUE,,0,0,0,0,data.hullmods.DelicateMachinery,"Hệ thống trên tàu đòi hỏi bảo trì quá mức và không chịu nổi cường độ khắc nghiệt của các trận đánh kéo dài.
+
+Tăng %s tốc độ tụt độ sẵn sàng chiến đấu (CR) trong trận sau khi hết thời gian hoạt động đỉnh (peak time).",Độ sẵn sàng chiến đấu (CR) tụt nhanh hơn sau khi hết peak time.,,graphics/hullmods/delicate_machinery.png
+Tích Hợp Đạn Đạo Nặng,hbi,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.HeavyBallisticsIntegration,Giảm %s điểm OP của vũ khí đạn đạo cỡ lớn.,Giảm OP của vũ khí đạn đạo cỡ lớn.,,graphics/hullmods/ballistics_integration.png
+Khoang Tàu Lớn,vast_hangar,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.VastHangar,"Tàu có khoang chứa khổng lồ cùng một phi đội tàu hỗ trợ tương xứng.
+
+Tăng thêm %s số khoang tiêm kích mà Khoang Chứa Hoán Cải bổ sung; các khoang này hoạt động như khoang tiêm kích chuyên dụng và không chịu bất kỳ bất lợi hay hiệu chỉnh nào, kể cả mức tăng điểm triển khai (DP).",Tăng hiệu quả Khoang Chứa Hoán Cải và loại bỏ các bất lợi.,,graphics/hullmods/vast_hangar.png
+Kết Cấu Bền Bỉ,rugged,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.RuggedConstruction,"Giảm %s hầu hết tác hại của D-mod. Khi bị hạ trong trận, có %s cơ hội tránh dính D-mod mới và gần như luôn trục vớt được.
+
+Giảm thêm %s vật tư hồi phục sau trận và sửa chữa.",Giảm tác hại D-mod; tàu bị hạ gần như luôn trục vớt được.,,graphics/hullmods/rugged_construction.png
+Tàu Tự Động,automated,,,,codex_require_related,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.Automated,"Tàu tự động 100%, không cần và không cho phép mang thủy thủ.",Không cần và không mang thủy thủ.,,graphics/hullmods/automated.png
+Lõi Ngắm Cao Cấp,advancedcore,,,,,,,,TRUE,,0,0,0,0,data.hullmods.AdvancedTargetingCore,"Tăng %s tầm bắn của vũ khí đạn đạo và năng lượng. Tầm bắn của vũ khí phòng thủ (PD) chỉ tăng %s.
+
+Không thể lắp cùng Lõi Ngắm Chuyên Dụng hoặc Khối Ngắm Tích Hợp.",Tăng mạnh tầm bắn vũ khí (trừ tên lửa).,,graphics/hullmods/advanced_targeting_core.png
+Siêu Máy Tính Ngắm,supercomputer,,,,,,,,TRUE,,0,0,0,0,data.hullmods.TargetingSupercomputer,"Tăng %s tầm bắn của vũ khí đạn đạo và năng lượng. Tầm bắn của vũ khí phòng thủ (PD) chỉ tăng %s.
+
+Ngoài ra, tăng độ chính xác khi ngắm đón đầu và cải thiện đáng kể tầm nhìn trong chiến đấu.",Tăng mạnh tầm bắn vũ khí (trừ tên lửa).,,graphics/hullmods/targeting_supercomputer.png
+Cuộn Phase Thử Nghiệm,ex_phase_coils,,,,codex_require_related,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.ExperimentalPhaseCoils,Giảm %s hồi chiêu (cooldown) của phase cloak.,Giảm mạnh cooldown phase cloak.,,graphics/hullmods/phase_coils_experimental.png
+Bộ Hút Ý Chí Cao,high_frequency_attractor,,,,codex_require_related,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.combat.BaseHullMod,Cho phép lõi rift trên tàu tạo hạt mote tần số cao mạnh hơn.,Thả hạt mote tần số cao mạnh hơn.,,graphics/hullmods/high_volition_attractor.png
+Giáp Hao Mòn,ablative_armor,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.AblativeArmor,"Một thiết kế cổ xưa ra đời trước thời giáp ""cách khoảng"", vốn dùng khối lượng vật liệu dày đặc thuần túy để chặn vi thiên thạch.
+
+Giảm độ bền giáp hiệu dụng dùng trong phép tính giảm sát thương xuống còn %s giá trị thực tế. Tuy vậy, các tàu mang thiết kế này thường được bọc giáp cực kỳ dày.",Giảm hiệu quả giảm sát thương của giáp.,,graphics/hullmods/ablative_armor.png
+Hỏa Lực Phân Tán,distributed_fire_control,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DistributedFireControl,"Phần lớn hư hại khiến vũ khí ngừng hoạt động xuất phát từ các đường dây điều khiển và ống dẫn điện bên ngoài. Hệ thống vũ khí của tàu này được chế tạo để hoạt động độc lập hơn, giảm %s nguy cơ hứng sát thương cho vũ khí và giảm %s tổng sát thương EMP mà tàu phải gánh chịu.",Vũ khí bền hơn và giảm sát thương EMP.,,graphics/hullmods/distributed_fire_control2.png
+Khoang Hàng Hoán Cải,converted_bay,1,,,,,,,TRUE,,0,0,0,0,data.hullmods.ConvertedCargoBay,"Khoang hàng của tàu đã được cải tạo để bố trí một cặp khoang tiêm kích. Xưởng chế tạo tự chế chuyên sản xuất khung tiêm kích hoạt động kém ổn định, và hầu hết linh kiện đều có lỗi nhỏ. Tốc độ tiêm kích giảm %s, còn sát thương nhận vào tăng %s.",2 khoang tiêm kích độ chế.,,graphics/hullmods/converted_hangar.png
+Cải Tiến Đặc Biệt,andrada_mods,,,,"dmod, codex_require_related",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.AndradaMods,"Trong một lần thị sát nguyên mẫu đời đầu, người ta nghe thấy Chấp chính Tối cao chê bai những đường ống dẫn lộ thiên chạy dọc hành lang và mối hiểm họa mà chúng chắc hẳn gây ra cho thủy thủ đoàn dũng cảm, trung thành trong điều kiện chiến đấu.
+
+Tổng công trình sư mới - một sĩ quan trung thành do chính Chấp chính Tối cao bổ nhiệm - đã chỉ thị cho các lập trình viên xưởng đúc điều chỉnh thiết kế để lắp đặt loại tấm ốp cách nhiệt chống nổ đặc biệt do chính Sindria sản xuất.
+
+Dù hành lang có chật hẹp hơn chút ít, đường ống dễ quá nhiệt, và các tấm ốp lắp phẳng khá khó mở ra bảo trì, thì các báo cáo sẵn sàng chiến đấu chính thức vẫn chẳng ghi nhận lời chỉ trích nào về những thay đổi ấy. Mọi người đều đồng thuận cả công khai lẫn - như Bộ An ninh Nội bộ có thể chứng thực - trong riêng tư rằng vẻ uy nghi lạnh lùng của hạm đội Cận vệ Sư tử quả thực ngoạn mục.
+
+Thương vong thủy thủ trong giao tranh tăng %s. Tốc độ xả Flux gốc giảm %s, và tốc độ sửa chữa vũ khí cùng động cơ bị vô hiệu hóa giảm %s.",Giảm hiệu suất hoạt động của tàu.,,graphics/hullmods/special_modifications.png
+Thân Khổng Lồ,vastbulk,,,,,,,,TRUE,,0,0,0,0,data.hullmods.VastBulk,"Phần thân chính của cấu trúc này rộng lớn đến mức xét trên thực tế, nó có thể hứng chịu bất kỳ lượng sát thương nào từ vũ khí thông thường mà không bị phá hủy.",,,graphics/hullmods/vast_bulk.png
+Xoay Trục,axialrotation,,,,,,,,TRUE,,0,0,0,0,data.hullmods.AxialRotation,Công trình liên tục xoay quanh trục.,,,graphics/hullmods/axial_rotation.png
+Xoay Neo,anchorrotation,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.AnchorRotation,Module trạm xoay quanh điểm neo gắn kết.,,,graphics/hullmods/axial_rotation.png
+Giảm Vụ Nổ,reduced_explosion,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.ReducedExplosion,Giảm bán kính và sát thương nổ khi vỡ.,,,graphics/hullmods/reduced_explosion.png
+Luôn Tách Rời,always_detaches,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.AlwaysDetaches,Luôn tách khỏi công trình chính khi bị phá.,,,graphics/hullmods/detach_always.png
+Không Bao Giờ Tách,never_detaches,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.NeverDetaches,Không bao giờ tách khỏi công trình chính khi bị phá.,,,graphics/hullmods/detach_never.png
+Vũ Khí Không Flux,no_weapon_flux,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.NoWeaponFlux,Bắn vũ khí không tốn Flux. Dùng trên tiêm kích để căn chỉnh độ bền khiên.,,,
+Không Bắn Xuyên Qua,do_not_fire_through,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.DoNotFireThrough,"Vũ khí trên các module khác của trạm sẽ tránh khai hỏa xuyên qua module này, ngay cả khi phát bắn sẽ bay vọt qua trên đầu chứ không hề bắn trúng nó.",,,
+Bộ Tạo Mảnh,shard_spawner,,,,,,,,TRUE,TRUE,0,0,0,0,com.fs.starfarer.api.impl.hullmods.ShardSpawner,Tách ra các tàu shard khi bị hạ.,,,
+Không Rút Lui,do_not_back_off,,,,,,,,TRUE,TRUE,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DoNotBackOff,Bật cờ AI DO_NOT_BACK_OFF (không rút lui).,,,
+,,,,,,,,,,,,,,,,,,,
+# threat stuff,,,,,,,,,,,,,,,,,,,
+Thân Tàu Threat,threat_hullmod,,,,"codex_require_related, threat",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.combat.threat.ThreatHullmod,Hullmod ẩn quản lý cơ chế riêng của tàu Threat (mô tả tạo bằng script).,,,graphics/hullmods/the_threat.png
+Bầy Mảnh Vỡ,fragment_swarm,,,Threat,"codex_unlockable, fragment, no_drop_salvage,
+do_not_apply_hullmod_during_autofit","Weapons, Special",30000,,,,6,12,18,30,com.fs.starfarer.api.impl.combat.threat.FragmentSwarmHullmod,"Một bầy mảnh Threat cuộn xoáy quanh tàu, cung cấp nguồn mảnh tự tái tạo cho các loại vũ khí dùng mảnh.
+
+Số lượng mảnh cơ bản là %s/%s/%s/%s, và các mảnh thay thế được phóng ra %s/%s/%s/%s lần mỗi giây, tùy theo kích cỡ thân tàu.
+
+Bắt buộc phải có Hullmod này để vũ khí dùng mảnh hoạt động; nếu không lắp Hullmod này hoặc bầy không còn đủ mảnh, vũ khí dùng mảnh sẽ bị vô hiệu hóa.",Bầy mảnh Threat quay quanh tàu.,Giảm %s độ sẵn sàng chiến đấu (CR) tối đa và tăng %s chi phí bảo trì.,graphics/hullmods/fragment_swarm.png
+Máy Chế Tạo Phụ,secondary_fabricator,,,Threat,"codex_unlockable, fragment, no_drop_salvage","Weapons, Special",20000,,,,3,6,9,15,com.fs.starfarer.api.impl.combat.threat.SecondaryFabricatorHullmod,Tăng %s tốc độ tạo mảnh fragment thay thế.,Tăng tốc độ thay thế mảnh fragment.,Tăng thêm %s tốc độ thay thế mảnh fragment.,graphics/hullmods/secondary_fabricator.png
+Bộ Điều Phối Mảnh,fragment_coordinator,,,Threat,"codex_unlockable, fragment, no_drop_salvage","Weapons, Special",15000,,,,3,6,9,15,com.fs.starfarer.api.impl.combat.threat.FragmentCoordinatorHullmod,Tăng %s số mảnh fragment tối đa trong bầy.,Tăng số mảnh fragment tối đa.,Tăng thêm %s kích thước bầy mảnh fragment.,graphics/hullmods/fragment_coordinator.png
+,,,,,,,,,,,,,,,,,,,
+# shrouded dweller stuff,,,,,,,,,,,,,,,,,,,
+Hullmod Dweller,dweller_hullmod,,,,dweller,,,,TRUE,TRUE,0,0,0,0,com.fs.starfarer.api.impl.combat.dweller.DwellerHullmod,Thêm hiệu ứng và cơ chế riêng cho Shrouded Dweller (ẩn với người chơi).,,,
+Áo Choàng Shrouded,shrouded_mantle,,,Shrouded Dweller,"codex_unlockable, shrouded, no_drop_salvage",Special,,,,,3,6,9,15,com.fs.starfarer.api.impl.combat.dweller.ShroudedMantleHullmod,"Tàu sẽ cố giật lùi (hy vọng là) ra xa mối nguy hiểm khi phải hứng chịu sát thương thân tàu đáng kể.
+
+Tăng %s độ bền thân tàu. Thương vong thủy thủ trong giao tranh tăng %s.",Tự giật lùi khi chịu sát thương lớn.,Tàu được hưởng %s lượng hồi máu từ Hungering Rift.,graphics/hullmods/shrouded_mantle.png
+Mây Sấm Shrouded,shrouded_thunderhead,,,Shrouded Dweller,"codex_unlockable, shrouded, no_drop_salvage","Weapons, Special",,,,,5,10,15,25,com.fs.starfarer.api.impl.combat.dweller.ShroudedThunderheadHullmod,<created by script>,Tự bắn tia Rift Lightning vào mục tiêu vừa trúng đòn.,,graphics/hullmods/shrouded_thunderhead.png
+Thấu Kính Shrouded,shrouded_lens,,,Shrouded Dweller,"codex_unlockable, shrouded, no_drop_salvage",Special,,,,,3,6,9,15,com.fs.starfarer.api.impl.combat.dweller.ShroudedLensHullmod,<created by script>,"Lens tự khóa mục tiêu gần, gây sát thương diện rộng.",Tăng %s tốc độ bắn của Lens.,graphics/hullmods/shrouded_lens.png
+,,,,,,,,,,,,,,,,,,,
+# ship skin buffs,,,,,,,,,,,,,,,,,,,
+Chiến Đoàn XIV,fourteenth,,,,,,,,TRUE,,0,0,0,0,data.hullmods.Fourteenth,"Con tàu này sống sót từ Chiến Đoàn XIV nguyên thủy của Domain, lực lượng khai sinh Hegemony. Đây là mẫu mực cho học thuyết ""trận quyết chiến"" của Hải quân Domain, thể hiện qua loạt cải biến kết cấu táo bạo bằng kỹ thuật công nghiệp tiền-Collapse, cho phép tăng thẳng %s đơn vị giáp mà chỉ giảm %s tốc độ và độ cơ động. Hệ thống năng lượng được tinh chỉnh xuất sắc giúp thông lượng và sức chứa Flux tăng %s so với các tàu cùng mẫu tiêu chuẩn.",,,graphics/hullmods/fourteenth.png
+Phụ Trợ Hegemony Quân Sự,heg_militarized,,,,hide_in_codex,,,,TRUE,,0,0,0,0,data.hullmods.Militarized,"Con tàu này đang - hoặc từng - nằm trong danh sách tàu phụ trợ của Hegemony. Các gói gia cố giáp được lắp tại xưởng đóng tàu Hải quân Hegemony giúp tăng %s/%s/%s/%s độ bền giáp tùy theo kích cỡ thân tàu mà không làm suy giảm hiệu năng. Hệ thống năng lượng lõi được nâng cấp theo chuẩn quân sự, cải thiện %s khả năng cơ động tổng thể, tăng %s sức chứa Flux, tăng %s tốc độ xả Flux và tăng %s mức tốc độ bay (Burn) tối đa.",,,graphics/hullmods/militarized_hegemony_auxiliary.png
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+# permanent ship debuffs,,,,,,,,,,,,,,,,,,,
+Giáp Hư Hại,comp_armor,,,,"dmod, damage, damageStruct",,,,TRUE,,0,0,0,0,data.hullmods.CompromisedArmor,"Lớp giáp của tàu này từng chịu hư hại nghiêm trọng không thể khắc phục trong quá khứ, hoặc gặp lỗi lớn trong quá trình chế tạo. Chỉ số giáp giảm %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/compromised_armor.png
+Thân Tàu Hư Hại,comp_hull,,,,"dmod, damage, damageStruct",,,,TRUE,,0,0,0,0,data.hullmods.CompromisedHull,"Thân tàu này từng chịu hư hại nghiêm trọng không thể khắc phục trong quá khứ, hoặc gặp lỗi lớn trong quá trình chế tạo. Độ bền thân tàu giảm %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/compromised_hull.png
+Động Cơ Xuống Cấp,degraded_engines,,,,"dmod, damage",,,,TRUE,,0,0,0,0,data.hullmods.DegradedEngines,"Dù do hư hại trong giao tranh, lỗi chế tạo hay nhiều chu kỳ bảo trì kém cỏi, động cơ của tàu này đang phải chịu tình trạng suy giảm hiệu năng chiến đấu vĩnh viễn.
+
+Tốc độ tối đa và khả năng cơ động trong trận giảm %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/degraded_engines.png
+Trường Động Cơ Yếu,degraded_drive_field,,,,"dmod, damage, civOnly",,,,TRUE,,0,0,0,0,data.hullmods.DegradedDriveField,"Dù do hư hại trong giao tranh, lỗi chế tạo hay nhiều chu kỳ bảo trì kém cỏi, trường động lực của tàu này đang bị suy giảm hiệu năng vĩnh viễn.
+
+Mức tốc độ bay (Burn) tối đa giảm %s. Tín hiệu cảm biến tăng %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/degraded_drivefield.png
+Lưới Điện Hỏng,faulty_grid,,,,"dmod, damage",,,,TRUE,,0,0,0,0,data.hullmods.FaultyPowerGrid,"Dù do hư hại trong giao tranh, lỗi chế tạo hay nhiều chu kỳ bảo trì kém cỏi, lưới điện của tàu này sẽ không bao giờ còn đạt được hiệu năng đỉnh cao.
+
+Sức chứa Flux giảm %s. Tốc độ xả Flux giảm %s. Tín hiệu cảm biến tăng %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/faulty_power_grid.png
+Cuộn Phase Bất Ổn,unstable_coils,,,,"dmod, phaseDamage",,,,TRUE,,0,0,0,0,data.hullmods.PhaseCoilInstability,"Cuộn Phase lỗi: giảm %s hiệu ứng giãn thời gian khi Phase, giảm %s peak time và tăng %s tốc độ tụt độ sẵn sàng chiến đấu (CR).
+
+Giảm %s vật tư hồi phục sau trận.",,,graphics/hullmods/phase_coil_instability.png
+Kết Cấu Nứt Vỡ,comp_structure,,,,"dmod, damageStruct, destroyedDamageAlways, DO_can_not_add, DO_can_not_remove",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.CompromisedStructure,"Thân tàu này nhiều khả năng từng hứng chịu hư hại cực nặng trong quá khứ, thậm chí đến mức gần như nứt vỡ làm đôi. Chỉ số giáp giảm %s, độ bền thân tàu giảm %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/structural_damage.png
+Cảm Biến Nhiễu Loạn,glitched_sensors,,,,"dmod, damage",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.GlitchedSensorArray,"Mảng cảm biến của tàu bị hư hại nặng đến mức không thể sửa chữa nếu không đại tu toàn bộ thân tàu. Tầm bắn vũ khí trong trận giảm %s. Cường độ cảm biến giảm %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/glitched_sensor_array.png
+Liên Lạc Trục Trặc,malfunctioning_comms,,,,"dmod, fighterBayDamage",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.MalfunctioningComms,"Hệ thống liên lạc đã chịu hư hại nghiêm trọng, khiến việc xuyên thủng nhiễu chiến trường càng thêm gian nan. Tầm giao chiến của tiêm kích giảm %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/malfunctioning_comms.png
+Xưởng Chế Tạo Lỗi,defective_manufactory,,,,"dmod, fighterBayDamage",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DefectiveManufactory,"Dây chuyền tiêm kích lỗi: giảm %s tốc độ tiêm kích và tăng %s sát thương tiêm kích nhận vào.
+
+Giảm %s vật tư hồi phục sau trận.",,,graphics/hullmods/defective_manufactory.png
+Sàn Bay Hư Hại,damaged_deck,,,,"dmod, fighterBayDamage",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DamagedFlightDeck,"Boong phóng trên tàu đã chịu hư hại nghiêm trọng, gây cản trở nặng nề đến hoạt động bình thường. Thời gian phóng tiêm kích thay thế tăng %s.
+
+Chi phí vật tư để hồi phục sau khi triển khai giảm %s.",,,graphics/hullmods/damaged_flight_deck.png
+Hệ Thống Phụ Kém Bền,fragile_subsystems,,,,"dmod, damage, peak_time, notPhase",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.FragileSubsystems,"Thiếu linh kiện dự phòng: giảm %s peak time và tăng %s tốc độ tụt độ sẵn sàng chiến đấu (CR).
+
+Giảm %s vật tư hồi phục sau trận.",,,graphics/hullmods/fragile_subsystems.png
+Khoang Chứa Hư Hại,comp_storage,,,,"dmod, damage, civOnly, DO_can_not_add",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.CompromisedStorage,"Kho chứa xuống cấp: giảm %s sức chứa thủy thủ, hàng hóa và nhiên liệu.
+
+Giảm %s vật tư hồi phục sau trận.",,,graphics/hullmods/compromised_storage.png
+Tăng Chi Phí Bảo Trì,increased_maintenance,,,,"dmod, damage, civ, notAuto, DO_can_not_add",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.IncreasedMaintenance,"Tăng %s vật tư bảo trì hàng tháng, tăng %s thủy thủ tối thiểu và giảm %s độ sẵn sàng chiến đấu (CR) tối đa.
+
+Giảm %s vật tư hồi phục sau trận.","Tăng chi phí bảo trì và thủy thủ, giảm độ sẵn sàng chiến đấu (CR) tối đa.",,graphics/hullmods/increased_maintenance.png
+Bộ Bơm Thất Thường,erratic_injector,,,,"dmod, damage, civ",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.ErraticInjector,"Tăng %s tiêu hao nhiên liệu và giảm %s su/giây tốc độ cộng thêm khi 0 Flux.
+
+Giảm %s vật tư hồi phục sau trận.",Tốn nhiên liệu hơn và giảm buff tốc độ 0 Flux.,,graphics/hullmods/erratic_injector.png
+Tự Động Hóa Bị Lỗi,faulty_auto,,,,"dmod, damage, notAuto, DO_can_not_add",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.FaultyAutomatedSystems,"Tăng %s thủy thủ tối thiểu và giảm %s độ sẵn sàng chiến đấu (CR) tối đa.
+
+Giảm %s vật tư hồi phục sau trận.","Tốn thêm thủy thủ tối thiểu, giảm độ sẵn sàng chiến đấu (CR) tối đa.",,graphics/hullmods/faulty_automated_systems.png
+Bệ Gắn Vũ Khí Hư Hại,damaged_mounts,,,,"dmod, damage",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DamagedWeaponMounts,"Giảm %s tốc độ xoay vũ khí, tăng %s độ giật và giảm %s độ bền mọi vũ khí.
+
+Giảm %s vật tư hồi phục sau trận.",Xoay vũ khí chậm và giật mạnh hơn.,,graphics/hullmods/damaged_weapon_mounts.png
+Hỗ Trợ Sự Sống Kém,degraded_life_support,,,,"dmod, damage, notAuto, DO_can_not_add",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DegradedLifeSupport,"Giảm %s sức chứa thủy thủ tối đa và %s độ sẵn sàng chiến đấu (CR) tối đa.
+
+Giảm %s vật tư hồi phục sau trận.",Giảm sức chứa thủy thủ và độ sẵn sàng chiến đấu (CR) tối đa.,,graphics/hullmods/degraded_life_support.png
+Khiên Suy Giảm,degraded_shields,,,,"dmod, damage, reqShields",,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DegradedShields,"Tăng %s sát thương lên khiên.
+
+Giảm %s vật tư hồi phục sau trận.",Khiên chịu nhiều sát thương hơn.,,graphics/hullmods/degraded_shields.png
+,,,,,,,,,,,,,,,,,,,
+Bệ Gắn Vũ Khí Bị Phá Hủy,destroyed_mounts,,,,dmod,,,,TRUE,,0,0,0,0,data.hullmods.DestroyedWeaponMounts,"Một số khe vũ khí gốc bị phá hỏng vĩnh viễn, không dùng được nữa.",,,graphics/hullmods/damaged_weapon_mounts.png
+Cải Tiến Dại Dột,ill_advised,,,,dmod,,,,TRUE,,0,0,0,0,data.hullmods.IllAdvised,"Hệ thống của thân tàu này đã bị chỉnh sửa quá đà so với thông số chuẩn, nhiều khả năng không qua giám sát của kỹ sư được cấp phép. Chúng trông có vẻ chạy bình thường trong điều kiện thường ngày, nhưng rất dễ xảy ra trục trặc nghiêm trọng khi chịu tải cao.",,,graphics/hullmods/illadvised.png

@@ -1,0 +1,332 @@
+event_type,event_stage,p,target_rel,channels,subject,summary,assessment,image,icon,tags,sound_id,implementation notes
+food_shortage,possible,,,player_intel,Có thể xảy ra thiếu lương thực $onOrAt $market,Phân tích tin tình báo thu được từ các liên lạc bị chặn bắt cùng những nguồn khác cho thấy tình trạng thiếu lương thực nhiều khả năng sẽ xảy ra $onOrAt $market trong vòng vài tuần tới.,Giá lương thực tăng và độ ổn định giảm $onOrAt $market nếu tình trạng thiếu hụt xảy ra.,,graphics/icons/markets/food_shortage.png,,,
+food_shortage,likely,,,player_intel,Nguy cơ cao thiếu lương thực $onOrAt $market,Phân tích tin tình báo thu được từ các liên lạc bị chặn bắt cùng những nguồn khác cho thấy tình trạng thiếu lương thực gần như chắc chắn sẽ xảy ra $onOrAt $market trong vòng vài tuần tới.,Giá lương thực tăng và độ ổn định giảm $onOrAt $market nếu tình trạng thiếu hụt xảy ra.,,graphics/icons/markets/food_shortage.png,,,
+food_shortage,likely,0.5,HOSTILE,hegemony_internal,Nguy cơ cao thiếu lương thực $onOrAt $market,"Báo cáo này cho biết tình trạng thiếu lương thực gần như chắc chắn sẽ xảy ra $onOrAt $market, đồng thời hướng dẫn các đơn vị trong khu vực những bước cần thực hiện để tối đa hóa tác động của nó.","Hạm đội cứu trợ nhiều khả năng sẽ được cử đến từ một hệ sao lân cận; chặn đánh hạm đội này sẽ kéo dài tình trạng thiếu hụt và khiến $market càng thêm bất ổn.
+
+Bán lương thực ở chợ đen sẽ làm gia tăng bất ổn sau đợt thiếu hụt.",,graphics/icons/markets/food_shortage.png,,,
+food_shortage,likely,0.5,FRIENDLY,hegemony_internal,Nguy cơ cao thiếu lương thực $onOrAt $market,"Báo cáo này cho biết tình trạng thiếu lương thực gần như chắc chắn sẽ xảy ra $onOrAt $market, đồng thời khuyến nghị các đơn vị túc trực sẵn sàng hỗ trợ.",Nhanh chóng vận chuyển đủ lương thực tới $market sẽ rút ngắn thời gian và giảm nhẹ tác động của đợt thiếu hụt.,,graphics/icons/markets/food_shortage.png,,,
+food_shortage,start,,,news,Thiếu lương thực $onOrAt $market,"Báo cáo đề cập đến tình trạng thiếu lương thực $onOrAt $market với góc nhìn khá khách quan, nhưng không chỉ ra được nguyên nhân cụ thể. Thủ phạm khả dĩ nhất dường như là một lỗi dây chuyền trong hệ thống hậu cần đang xuống cấp.","Giá lương thực tăng $onOrAt $market.
+
+Độ ổn định giảm $stabilityPenalty.
+
+Cần khoảng $neededFood đơn vị lương thực để chấm dứt tình trạng thiếu hụt.
+Hạm đội cứu trợ nhiều khả năng sẽ được cử đến từ một hệ sao lân cận.
+
+Việc bán lương thực sẽ tác động mạnh hơn tới uy tín. Bán lương thực ở chợ đen sẽ làm gia tăng bất ổn sau đợt thiếu hụt.",,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,start,0.25,HOSTILE,hegemony_public,Thiếu lương thực nghiêm trọng $onOrAt $market,"Báo cáo cho biết tình trạng thiếu lương thực $onOrAt $market đang nghiêm trọng bất thường, đồng thời cáo buộc chính quyền $theMarketFaction gây ra một cuộc khủng hoảng nhân đạo.","Giá lương thực tăng $onOrAt $market.
+
+Độ ổn định giảm $stabilityPenalty.
+
+Cần khoảng $neededFood đơn vị lương thực để chấm dứt tình trạng thiếu hụt.
+
+Hạm đội cứu trợ nhiều khả năng sẽ được cử đến từ một hệ sao lân cận.
+
+Việc bán lương thực sẽ tác động mạnh hơn tới uy tín. Bán lương thực ở chợ đen sẽ làm gia tăng bất ổn sau đợt thiếu hụt.",,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,start,0.25,SELF,hegemony_public,Tin đồn thiếu lương thực $onOrAt $market,"Báo cáo bác bỏ thẳng thừng mọi tin đồn về tình trạng thiếu lương thực $onOrAt $market, đồng thời kêu gọi công dân có trách nhiệm góp phần bằng cách trình báo bất kỳ ai bị nghi ngờ phát tán tin đồn ác ý.","Giá lương thực tăng $onOrAt $market.
+
+Độ ổn định giảm $stabilityPenalty.
+
+Cần khoảng $neededFood đơn vị lương thực để chấm dứt tình trạng thiếu hụt.
+
+Hạm đội cứu trợ nhiều khả năng sẽ được cử đến từ một hệ sao lân cận.
+
+Việc bán lương thực sẽ tác động mạnh hơn tới uy tín. Bán lương thực ở chợ đen sẽ làm gia tăng bất ổn sau đợt thiếu hụt.",,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,warning_relief,,,player_intel,Thiếu lương thực $onOrAt $market: đang tổ chức cứu trợ tại $reliefMarket,Phân tích lưu lượng liên lạc cho thấy một hạm đội cứu trợ đang được tổ chức tại $reliefMarket thuộc hệ $reliefSystem và sẽ sớm được cử đến $market.,"Hạm đội đang chở đủ lương thực để chấm dứt tình trạng thiếu hụt.
+
+Nếu hạm đội không đến đúng dự kiến, tình hình tại $market sẽ càng thêm bất ổn.",,graphics/icons/markets/food_shortage.png,,,
+food_shortage,warning_relief,0.5,HOSTILE,"hegemony_internal,
+tritachyon_internal,
+sindrian_diktat_internal",Thiếu lương thực $onOrAt $market: đang tổ chức cứu trợ tại $reliefMarket,"Báo cáo cho biết một hạm đội cứu trợ đang được tổ chức tại $reliefMarket thuộc hệ $reliefSystem, và nhiều khả năng sẽ khởi hành trong vòng vài tuần tới.","Hạm đội đang chở đủ lương thực để chấm dứt tình trạng thiếu hụt.
+
+Nếu hạm đội không đến đúng dự kiến, tình hình tại $market sẽ càng thêm bất ổn.",,graphics/icons/markets/food_shortage.png,,,
+food_shortage,warning_relief,0.5,FRIENDLY,"hegemony_internal,
+tritachyon_internal,
+sindrian_diktat_internal",Thiếu lương thực $onOrAt $market: đang tổ chức cứu trợ tại $reliefMarket,"Báo cáo cho biết một hạm đội cứu trợ đang được tổ chức tại $reliefMarket thuộc hệ $reliefSystem, và nhiều khả năng sẽ khởi hành trong vòng vài ngày tới. Các đơn vị ở gần được khuyến nghị đảm bảo hạm đội đến đích an toàn.","Hạm đội đang chở đủ lương thực để chấm dứt tình trạng thiếu hụt.
+
+Nếu hạm đội không đến đúng dự kiến, tình hình tại $market sẽ càng thêm bất ổn.",,graphics/icons/markets/food_shortage.png,,,
+food_shortage,relief_sent,,,news,Thiếu lương thực $onOrAt $market: đã cử cứu trợ từ $reliefMarket,"Một hạm đội cứu trợ đã khởi hành từ $reliefMarket trong hệ $reliefSystem, và dự kiến sẽ tới hệ $marketSystem $eta.","Hạm đội đang chở đủ lương thực để chấm dứt tình trạng thiếu hụt.
+
+Nếu hạm đội không đến đúng dự kiến, tình hình tại $market sẽ càng thêm bất ổn.",,graphics/icons/markets/food_shortage.png,,,
+food_shortage,relief_unavailable,,,news,Thiếu lương thực $onOrAt $market: tình hình xấu đi,"Dù ban đầu có suy đoán rằng một hành tinh lân cận có thể gửi cứu trợ, song có vẻ sẽ chẳng có đợt viện trợ nào như vậy.",Bất ổn tăng thêm $stabilityPenaltyRelief.,,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,relief_aborted,,,news,Thiếu lương thực $onOrAt $market: hạm đội cứu trợ phải quay đầu,"Hạm đội cứu trợ từ $reliefMarket đã bị tấn công trên đường đến $market, chịu tổn thất nặng nề và buộc phải quay đầu. Tình trạng thiếu lương thực vẫn tiếp diễn không hề thuyên giảm.",Bất ổn tăng thêm $stabilityPenaltyRelief.,,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,end_relief_arrived,,,news,Thiếu lương thực $onOrAt $market: hạm đội cứu trợ đã đến,"Hạm đội cứu trợ từ $reliefMarket đã tới nơi, và tình trạng thiếu lương thực $onOrAt $market đã chấm dứt.","Bất ổn tăng thêm $stabilityPenaltyEnd.
+
+Giá lương thực $onOrAt $market đã trở lại mức bình thường.",,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,relief_lost,,,news,Thiếu lương thực $onOrAt $market: hạm đội cứu trợ mất tích,"Hạm đội cứu trợ từ $reliefMarket đã không đến được đích, và tình trạng thiếu lương thực vẫn tiếp diễn không hề thuyên giảm.",Bất ổn tăng thêm $stabilityPenaltyRelief.,,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,end_expired,,,news,Hết thiếu lương thực $onOrAt $market,"Báo cáo cho biết tình trạng thiếu lương thực $onOrAt $market hiện đã kết thúc. Nhiều yếu tố, bao gồm phân phối định mức nghiêm ngặt, các biện pháp trấn áp bạo loạn và sự xuất hiện của một số thương nhân độc lập, đều được ghi nhận là đã góp phần chấm dứt đợt thiếu hụt.","Bất ổn tăng thêm $stabilityPenaltyExpire.
+Giá lương thực $onOrAt $market đã trở lại mức bình thường.",,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,end_player,,,news,Hết thiếu lương thực $onOrAt $market,"Báo cáo cho biết tình trạng thiếu lương thực $onOrAt $market hiện đã kết thúc. Sự xuất hiện của một hạm đội cứu trợ do $playerName chỉ huy được ghi nhận là đã chấm dứt đợt thiếu hụt, dù một quan chức hành chính địa phương đã nhanh chóng lên tiếng kể công của bản thân.","Bất ổn tăng thêm $stabilityPenaltyEnd.
+Giá lương thực $onOrAt $market đã trở lại mức bình thường.",,graphics/icons/markets/food_shortage.png,prices,,
+food_shortage,end_player_black,,,news,Hết thiếu lương thực $onOrAt $market,"Báo cáo cho biết tình trạng thiếu lương thực $onOrAt $market hiện đã kết thúc. Đáng tiếc là phần lớn việc phân phối lương thực cứu trợ lại do các phần tử tội phạm nắm giữ, qua đó củng cố thế lực của chúng và làm suy yếu chính quyền địa phương cả về tài chính lẫn trong mắt người dân.","Bất ổn tăng thêm $stabilityPenaltyEndBlack.
+
+Giá lương thực $onOrAt $market đã trở lại mức bình thường.",,graphics/icons/markets/food_shortage.png,,,
+food_shortage,end_player_fast,,,news,Hết thiếu lương thực $onOrAt $market,Báo cáo cho biết tình trạng thiếu lương thực $onOrAt $market hiện đã kết thúc. Sự xuất hiện kịp thời của một hạm đội cứu trợ do $playerName chỉ huy được ghi nhận là đã nhanh chóng chấm dứt đợt thiếu hụt và giảm thiểu các hệ lụy lâu dài.,"Không có bất ổn gia tăng $onOrAt $market.
+
+Giá lương thực $onOrAt $market đã trở lại mức bình thường.",,graphics/icons/markets/food_shortage.png,prices,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+# player smuggling investigation,,,,,,,,,,,,
+investigation_smuggling,start_smuggling,,,secure_comm,Điều tra buôn lậu $onOrAt $market,Một tin nhắn mã hóa từ người liên lạc của bạn trong thế giới ngầm của $market cảnh báo rằng chính quyền $theMarketFaction đã mở cuộc điều tra về hoạt động buôn lậu gần đây.,"Nếu cuộc điều tra xác định bạn có liên quan đến hoạt động buôn lậu, $theMarketFaction sẽ trở nên bất thân thiện với bạn.
+
+$InvestigatorPost $investigatorName được giao phụ trách cuộc điều tra. Bạn có thể tác động đến kết quả bằng cách liên hệ với $invHimOrHer.
+
+Cuộc điều tra sẽ kéo dài $duration.",,,important,,
+investigation_smuggling,clear_smuggling,,,player_intel_always,Điều tra buôn lậu $onOrAt $market - được minh oan,"Cuộc điều tra buôn lậu của $marketFaction đã kết thúc, và xem ra tên tuổi của bạn đã được gột sạch - hoặc ít nhất là không có bằng chứng xác đáng nào chứng minh bạn dính líu.",Quan hệ với $theMarketFaction không bị ảnh hưởng.,,,important,,
+investigation_smuggling,clear_smuggling_bribe,,,player_intel_always,Điều tra buôn lậu $onOrAt $market - được minh oan,"Cuộc điều tra buôn lậu của $marketFaction đã khép lại đúng theo ""thỏa thuận đặc biệt"" của bạn với $investigatorName, và vết nhơ này trên uy tín của bạn đã được xóa bỏ.","Khoản hối lộ cho $InvestigatorPost $investigatorName đã phát huy tác dụng.
+
+Quan hệ với $theMarketFaction không bị ảnh hưởng.",,,important,,
+investigation_smuggling,player_guilty_smuggling,,,player_intel_always,Điều tra buôn lậu $onOrAt $market - bị kết tội,Cuộc điều tra của $marketFaction đã kết luận rằng bạn thực sự có liên quan đến hoạt động buôn lậu gần đây.,,,,important,,
+# faction good reputation investigation,,,,,,,,,,,,
+investigation_goodrep,start_goodrep,,,secure_comm,$MarketFaction điều tra mối liên hệ của bạn với $OtherFaction,Một tin nhắn mã hóa từ một người liên lạc của bạn $onOrAt $market cảnh báo rằng chính quyền $theMarketFaction đã mở cuộc điều tra về mối liên hệ của bạn với $theOtherFactionLong.,"$TheMarketFaction có thể trở nên thù địch với bạn do kết quả của cuộc điều tra.
+
+$InvestigatorPost $investigatorName $onOrAt $market được giao phụ trách cuộc điều tra. Bạn có thể tác động đến kết quả bằng cách liên hệ với $invHimOrHer.
+
+Cuộc điều tra sẽ kéo dài $duration.",,,important,,
+investigation_goodrep,clear_goodrep,,,player_intel_always,$MarketFaction điều tra mối liên hệ của bạn với $OtherFaction - được minh oan,"Cuộc điều tra của $marketFaction về mối liên hệ của bạn với $theOtherFactionLong đã kết thúc, và bạn đã được minh oan trước cáo buộc hành động chống lại lợi ích của $marketFaction.",Quan hệ với $theMarketFaction không bị ảnh hưởng.,,,important,,
+investigation_goodrep,clear_goodrep_bribe,,,player_intel_always,$MarketFaction điều tra mối liên hệ của bạn với $OtherFaction - được minh oan,"Cuộc điều tra của $marketFaction về mối liên hệ của bạn với $theOtherFactionLong đã khép lại đúng theo ""thỏa thuận đặc biệt"" của bạn với $investigatorName, và bạn đã được minh oan trước cáo buộc hành động chống lại lợi ích của $marketFaction.","Khoản hối lộ cho $InvestigatorPost $investigatorName đã phát huy tác dụng.
+
+Quan hệ với $theMarketFaction không bị ảnh hưởng.",,,important,,
+investigation_goodrep,player_guilty_goodrep,,,player_intel_always,$MarketFaction điều tra mối liên hệ của bạn với $OtherFaction - bị kết tội,Cuộc điều tra của $marketFaction về mối liên hệ của bạn với $theOtherFactionLong đã kết luận rằng bạn đã hành động chống lại lợi ích của $theMarketFaction. Rõ ràng là $theMarketFaction sẽ đối xử với bạn bằng sự nghi kỵ đặc biệt.,,,,important,,
+,,,,,,,,,,,,
+# comm sniffer investigation,,,,,,,,,,,,
+investigation_comm_sniffer,start_comm_sniffer,,,player_intel_always,Mất liên lạc với thiết bị nghe lén liên lạc tại $name,Thiết bị nghe lén liên lạc bạn cài đặt trên $name đã ngừng gửi báo cáo. Nhiều khả năng nó đã bị phần mềm an ninh gỡ bỏ. Có khả năng một đợt kiểm tra thủ công nhật ký an ninh sẽ dẫn đến cuộc điều tra truy tìm nguồn gốc của thiết bị.,Thiết bị nghe lén liên lạc tại $name không còn hoạt động.,,,,,
+investigation_comm_sniffer,player_guilty_comm_sniffer,,,player_intel_always,Thiết bị nghe lén liên lạc tại $name bị truy ngược về bạn,Một đợt kiểm tra kỹ lưỡng nhật ký an ninh trên $name đã dẫn đến việc bạn bị quy trách nhiệm cho sự cố xâm phạm an ninh này.,,,,,,
+,,,,,,,,,,,,
+# trade disruption reports,,,,,,,,,,,,
+trade_disruption,report_td,,,news,Giao thương bị gián đoạn $onOrAt $market thuộc hệ $marketSystem,Nhiều hạm đội thương mại đến hoặc rời $market không đến được đích. Báo cáo cho rằng hải tặc hoặc chiến tranh là những nguyên nhân khả dĩ nhất.,"Giá cả nhiều khả năng sẽ trở lại bình thường trong vòng hai tháng.
+
+Các mặt hàng sau bị ảnh hưởng:
+$commoditySummary
+
+Chọn ""prices"" và chuyển sang thẻ Bản đồ để xem chi tiết.",,graphics/icons/markets/trade_disruption.png,prices,,
+trade_disruption,report_smuggling,,,news,Hoạt động buôn lậu $onOrAt $market thuộc hệ $marketSystem,Tình hình $onOrAt $market trở nên kém ổn định hơn do hoạt động buôn lậu gần đây. Chính quyền địa phương cam kết sẽ mở một cuộc điều tra toàn diện.,Độ ổn định giảm $smugglingPenalty.,,graphics/icons/markets/smuggling.png,,,
+trade_disruption,report_smuggling_player,,,news,Hoạt động buôn lậu $onOrAt $market thuộc hệ $marketSystem,Tình hình $onOrAt $market kém ổn định hơn do hoạt động buôn lậu gần đây mà bạn có tham gia. Chính quyền địa phương cam kết sẽ mở một cuộc điều tra toàn diện.,"Độ ổn định giảm $smugglingPenalty.
+
+Những hành động gần đây của bạn đã góp phần gây ra tình trạng này.",,graphics/icons/markets/smuggling.png,,,
+,,,,,,,,,,,,
+# rep changes,,,,,,,,,,,,
+rep_tracker,trade_rep,,,player_intel_always,Quan hệ với $theFaction được cải thiện nhờ giao thương,Có dấu hiệu cho thấy hoạt động giao thương gần đây của bạn tại $marketList đã được $theFaction ghi nhận.,,,,nomap,,
+rep_tracker,smuggling_rep,,,player_intel_always,Quan hệ với $theFaction suy giảm do buôn lậu,"Có dấu hiệu cho thấy các giao dịch chợ đen gần đây của bạn với $marketList đã lọt vào tầm mắt của $theFaction. Tuy chưa có bằng chứng xác đáng, nhưng rõ ràng hành động của bạn đang bị giám sát chặt chẽ hơn trước.",,,,nomap,,
+rep_tracker,trade_negative,,,player_intel_always,Quan hệ với $theHostileFaction suy giảm do giao thương với $pickedMarket,"Có dấu hiệu cho thấy giao dịch của bạn với $pickedMarket đủ lớn để lọt vào tầm mắt của $theHostileFaction, phe đang thù địch với $theFaction.","Các bên tại $hostileMarket là những người đầu tiên báo cáo hoạt động của bạn.
+
+Buôn lậu (nếu có) gây ít tác động hơn so với giao thương công khai.",,,nomap,,
+#rep_tracker,trade_no_change,,,player_intel_always,Standing with $theFaction unaffected by trade,"Your recent trade activity with $marketList, while noted by $theFaction, has not led to any change in relations.",The relationship is at a point where trade will not influence it.,,,,,
+#rep_tracker,trade_no_change_negative,,,player_intel_always,Standing with $theHostileFaction unaffected by trade,"Your recent trade activity with $pickedMarket, while noted by the hostile authorities at $hostileMarket, has not led to any change in relations.",The relationship is at a point where trade will not influence it.,,,,,
+rep_tracker,trade_xp_gain,,,player_intel_always,Kinh nghiệm giao thương,Những thương vụ gần đây đã mang lại cho bạn góc nhìn mới về cách nền kinh tế vận hành. Bạn cũng kết giao được vài đầu mối giá trị.,Nhận được $xpGain điểm kinh nghiệm.,,,nomap,,
+rep_tracker,rep_decay_positive,,,player_intel_always,Quan hệ với $theFaction được cải thiện,"Những hiềm khích và vi phạm nhỏ sẽ dần bị lãng quên theo thời gian, nếu không bị khơi lại bởi hành vi lặp đi lặp lại gần đây.",,,,nomap,,
+#rep_tracker,rep_decay_negative,,,player_intel_always,Standing with $theFaction reduced,"Minor slights and small favors are quickly forgotten, if not reinforced by a recent pattern of behavior.",,,,,,
+rep_tracker,battle_rep_positive,,,secure_comm,Quan hệ với $theFaction được cải thiện,Trận giao chiến của bạn với $otherFleetName đã được $theFaction tại $market ghi nhận.,Tin tức về trận đánh ban đầu do các bên tại $market thu thập được.,,,nomap,,
+rep_tracker,comm_access_granted,,,player_intel_always,Được cấp quyền truy cập liên lạc bảo mật của $Faction,"Nhờ uy tín tốt ($factionStanding), bạn đã được giới chức $onOrAt $market cấp quyền truy cập vào các kênh liên lạc nội bộ của $Faction.",,,,nomap,,
+rep_tracker,comm_access_revoked,,,player_intel_always,Bị thu hồi quyền truy cập liên lạc bảo mật của $Faction,"Do uy tín suy giảm ($factionStanding), quyền truy cập của bạn vào các kênh liên lạc nội bộ của $Faction đã bị thu hồi.",,,,nomap,,
+,,,,,,,,,,,,
+# trade info updates (prices etc),,,,,,,,,,,,
+trade_info,prices_market,,,player_intel_always,Cập nhật giá cả tại $market,Nghe lén mạng liên lạc địa phương giúp thu được thông tin về một số mặt hàng có giá bất thường tại $market.,$priceList,,,prices,,
+trade_info,prices_local,,,player_intel_always,Cập nhật giá cả nội hệ,Nghe lén lưu lượng liên lạc địa phương cùng các nguồn dữ liệu sẵn có đã thu được thông tin giá của một số mặt hàng tại các thị trường trong hệ sao.,$priceList,,,prices,,
+trade_info,prices_sniffer,,,player_intel_always,Cập nhật giá cả,Một xung dữ liệu từ thiết bị nghe lén tại $relayName chứa thông tin giá của một số mặt hàng trong hệ sao $fromSystem.,$priceList,,,prices,,
+trade_info,prices_remote,,,player_intel_always,Cập nhật giá cả,Nghe lén lưu lượng liên lạc địa phương cùng các nguồn dữ liệu sẵn có đã thu được thông tin giá của một số mặt hàng trong hệ sao $fromSystem.,$priceList,,,prices,,
+,,,,,,,,,,,,
+# customs inspection,,,,,,,,,,,,
+customs_inspection,player_evaded,,,player_intel_always,Kiểm tra hải quan,"Việc bạn né tránh kiểm tra hải quan, dù thành công trước mắt, đã bị giới chức $faction ghi nhận.",,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+# system-wide bounty reports,,,,,,,,,,,,
+system_bounty,likely,,,player_intel,$market có khả năng treo thưởng,Có tin đồn giới chức $onOrAt $market đang cân nhắc treo thưởng tiêu diệt mọi Hạm đội thù địch với $theMarketFaction.,"
+",,,,,
+system_bounty,start,,,news,Lệnh treo thưởng từ $market,"Vì quá ngán ngẩm trước các vụ tập kích tàu buôn liên miên, giao thương bị gián đoạn và tình trạng gần như chiến tranh, giới chức $onOrAt $market đã ban hành lệnh treo thưởng đối với mọi Hạm đội thù địch với $theMarketFaction.","Có hiệu lực trong $daysLeft ngày.
+
+Tiền thưởng tùy thuộc vào số chiến hạm bị hạ (khởi điểm $baseBounty Credits cho mỗi Frigate), quan hệ với $theMarketFaction cũng có thể được cải thiện.
+
+Chiến hạm phải bị phá hủy hoặc vô hiệu hóa trong hệ sao hoặc ở vùng Hyperspace lân cận.
+
+Tiền thưởng được chuyển qua kênh liên lạc bảo mật thông qua trạm chuyển tiếp gần đó.
+",,,,,
+system_bounty,start_with_faction,,,news,Lệnh treo thưởng từ $market,"Vì quá ngán ngẩm trước các vụ tập kích tàu buôn liên miên, giao thương bị gián đoạn và tình trạng gần như chiến tranh, giới chức $onOrAt $market đã ban hành lệnh treo thưởng đối với mọi Hạm đội thù địch với $theMarketFaction.","Có hiệu lực trong $daysLeft ngày.
+
+Nhiều khả năng bắt nguồn từ hoạt động của $enemyFaction trong hệ sao.
+
+Tiền thưởng tùy thuộc vào số chiến hạm bị hạ (khởi điểm $baseBounty Credits cho mỗi Frigate), quan hệ với $theMarketFaction cũng có thể được cải thiện.
+
+Chiến hạm phải bị phá hủy hoặc vô hiệu hóa trong hệ sao hoặc ở vùng Hyperspace lân cận.
+
+Tiền thưởng được chuyển qua kênh liên lạc bảo mật thông qua trạm chuyển tiếp gần đó.
+",,,,,
+system_bounty,bounty_payment,,,secure_comm,Tiền thưởng từ $market: $bountyCredits Credits,Bức tin có tệp đính kèm mã hóa chứa khoản thanh toán trị giá $bountyCredits Credits.,"Nhận được $bountyCredits Credits.
+
+$market sẽ tiếp tục duy trì lệnh treo thưởng thêm $daysLeft ngày.",,graphics/icons/intel/gain_credits.png,nomap,,
+system_bounty,bounty_payment_share,,,secure_comm,Tiền thưởng từ $market: $bountyCredits Credits,"Bức tin có tệp đính kèm mã hóa chứa phần tiền thưởng của bạn, trị giá $bountyCredits Credits.","Nhận được $bountyCredits Credits.
+
+$market sẽ tiếp tục duy trì lệnh treo thưởng thêm $daysLeft ngày.",,graphics/icons/intel/gain_credits.png,nomap,,
+system_bounty,bounty_no_payment,,,player_intel_always,Đánh giá về lệnh treo thưởng từ $market,Bức tin chứa báo cáo tình báo nội bộ về lệnh treo thưởng do $market ban hành.,"Không chi trả tiền thưởng do quan hệ của $theMarketFaction với bạn đang ở mức $factionStanding.
+
+$market sẽ tiếp tục duy trì lệnh treo thưởng thêm $daysLeft ngày.",,,nomap,,
+system_bounty,bounty_no_rep,,,player_intel_always,Đánh giá về lệnh treo thưởng từ $market,Bức tin chứa báo cáo tình báo nội bộ về lệnh treo thưởng do $market ban hành.,"Không chi trả tiền thưởng hay cải thiện quan hệ do quan hệ của $theMarketFaction với bạn đang ở mức $factionStanding.
+
+$market sẽ tiếp tục duy trì lệnh treo thưởng thêm $daysLeft ngày.",,,nomap,,
+system_bounty,end,,,news,Lệnh treo thưởng từ $market đã kết thúc,Giới chức $onOrAt $market đã tuyên bố chính thức khép lại đợt treo thưởng.,Sẽ không còn khoản chi trả tiền thưởng nào nữa.,,,nomap,,
+,,,,,,,,,,,,
+comm_sniffer,report,,,player_comm_sniffer,Dữ liệu thiết bị nghe lén,"Tệp đính kèm chứa bản trích xuất nhiều loại lưu lượng thông điệp, cả do con người gửi lẫn tự động, đi qua hệ sao $system.",Tăng khả năng dự đoán chính xác các sự kiện sắp tới trong hệ sao.,,,,,
+,,,,,,,,,,,,
+# person bounty reports,,,,,,,,,,,,
+person_bounty,start_pirate,,,news,$theFaction treo thưởng $bountyCredits Credits truy nã $targetName,"Giới chức $Faction $onOrAt $market đã treo thưởng nhằm bắt giữ và đưa $targetName, một tên hải tặc khét tiếng, ra trước công lý.","Phần thưởng $bountyCredits Credits, chuyển qua kênh liên lạc bảo mật thông qua trạm chuyển tiếp gần đó.
+
+Có hiệu lực trong $daysLeft ngày.
+
+$targetDesc
+
+Tin đồn về nơi ẩn náu: $hideoutCrumb.",,,,,
+person_bounty,start_deserter,,,news,$theFaction treo thưởng $bountyCredits Credits truy nã $targetName,"Giới chức $Faction $onOrAt $market đã treo thưởng nhằm bắt giữ và đưa $targetName, kẻ bị kết tội đào ngũ, ra trước công lý.","Phần thưởng $bountyCredits Credits, chuyển qua kênh liên lạc bảo mật thông qua trạm chuyển tiếp gần đó.
+
+Có hiệu lực trong $daysLeft ngày.
+
+$targetDesc
+
+Tin đồn về nơi ẩn náu: $hideoutCrumb.",,,,,
+person_bounty,bounty_payment_end,,,secure_comm,Tiền thưởng từ $theFaction: $bountyCredits Credits,Bức tin có tệp đính kèm mã hóa chứa khoản thanh toán $bountyCredits Credits vì đã đưa $targetName ra trước công lý.,Nhận được $bountyCredits Credits.,,graphics/icons/intel/gain_credits.png,nomap,,
+person_bounty,bounty_payment_share_end,,,secure_comm,Tiền thưởng từ $theFaction: $bountyCredits Credits,"Bức tin có tệp đính kèm mã hóa chứa phần tiền thưởng của bạn, trị giá $bountyCredits Credits, vì đã đưa $targetName ra trước công lý.",Nhận được $bountyCredits Credits.,,graphics/icons/intel/gain_credits.png,nomap,,
+person_bounty,bounty_no_payment_end,,,player_intel_always,Đánh giá về lệnh treo thưởng $targetName,Bức tin chứa báo cáo tình báo nội bộ về lệnh treo thưởng đối với $targetName.,Không chi trả tiền thưởng do quan hệ của $theFaction với bạn đang ở mức $factionStanding.,,,nomap,,
+person_bounty,bounty_no_rep_end,,,player_intel_always,Đánh giá về lệnh treo thưởng $targetName,Bức tin chứa báo cáo tình báo nội bộ về lệnh treo thưởng đối với $targetName.,Không chi trả tiền thưởng hay cải thiện quan hệ do quan hệ của $theFaction với bạn đang ở mức $factionStanding.,,,nomap,,
+person_bounty,other_end,,,news,Lệnh treo thưởng $targetName đã kết thúc,Báo cáo cho thấy $targetName đã thiệt mạng trong một sự cố không liên quan đến lệnh treo thưởng.,Lệnh treo thưởng không còn hiệu lực.,,,nomap,,
+person_bounty,expire_end,,,news,Lệnh treo thưởng $targetName đã kết thúc,Giới chức $Faction $onOrAt $market đã rút lại lệnh treo thưởng trước đó đối với $targetName.,Lệnh treo thưởng không còn hiệu lực.,,,nomap,,
+,,,,,,,,,,,,
+# test mission,,,,,,,,,,,,
+test_mission,start,,,player_intel_always,Đã nhận nhiệm vụ thử nghiệm,"Bạn đã nhận một nhiệm vụ thử nghiệm. Chúc mừng vậy, đại khái thế.",Nhiều khả năng sẽ chẳng có phần thưởng nào đâu.,,,,,
+test_mission,end_success,,,player_intel_always,Nhiệm vụ thử nghiệm hoàn tất (thành công),Nhiệm vụ thử nghiệm đã hoàn tất thành công.,,,,,,
+test_mission,end_failure,,,player_intel_always,Nhiệm vụ thử nghiệm hoàn tất (thất bại),Nhiệm vụ thử nghiệm thất bại.,,,,,,
+,,,,,,,,,,,,
+# market procurement mission,,,,,,,,,,,,
+market_procurement,posting,,,posting,Thu mua $quantity đơn vị $commodity và giao tới $market trong vòng $daysLeft để nhận thù lao $rewardCredits.,Liên hệ $contactDesc $contactName tại $market để hoàn tất việc giao hàng.,"Thù lao cơ bản là $perUnit mỗi đơn vị.
+
+$market do giới chức $marketFaction kiểm soát.
+
+$contactName $contactDetail.",,,no_system_prefix,,
+market_procurement,posting_bonus,,,posting,Thu mua $quantity đơn vị $commodity và giao tới $market trong vòng $daysLeft để nhận thù lao $rewardCredits. Thưởng thêm $bonusCredits nếu giao trong vòng $bonusDays.,Liên hệ $contactDesc $contactName tại $market để hoàn tất việc giao hàng.,"Thù lao cơ bản là $perUnit mỗi đơn vị.
+
+$market do giới chức $marketFaction kiểm soát.
+
+$contactName $contactDetail.",,,,,
+market_procurement,accept,,,secure_comm,Đã nhận: thu mua $quantity đơn vị $commodity và giao tới $market,"Thu mua $quantity đơn vị $commodity và giao tới $market.
+
+Liên hệ $contactDesc $contactName tại $market để hoàn tất việc giao hàng.","Còn $daysLeft để hoàn tất việc giao hàng.
+
+Thù lao $rewardCredits ($perUnit mỗi đơn vị).
+
+$market do giới chức $marketFaction kiểm soát.
+
+$contactName $contactDetail.",,,"no_system_prefix, important",,
+market_procurement,accept_bonus,,,secure_comm,Đã nhận: thu mua $quantity đơn vị $commodity và giao tới $market,"Thu mua $quantity đơn vị $commodity và giao tới $market.
+
+Liên hệ $contactDesc $contactName tại $market để hoàn tất việc giao hàng.","Còn $daysLeft để hoàn tất việc giao hàng.
+
+Thù lao $rewardCredits ($perUnit mỗi đơn vị).
+
+Thưởng thêm $bonusCredits nếu giao trong vòng $bonusDays.
+
+$market do giới chức $marketFaction kiểm soát.
+
+$contactName $contactDetail.",,,"no_system_prefix, important",,
+market_procurement,success,,,player_intel_always,Hoàn thành: đã giao $quantity đơn vị $commodity tới $market,Đã hoàn tất nhiệm vụ thành công.,Nhận được $actualReward.,,,"no_system_prefix, important",,
+market_procurement,success_bonus,,,player_intel_always,Hoàn thành: đã giao $quantity đơn vị $commodity tới $market,Đã hoàn tất nhiệm vụ thành công.,"Nhận được $actualReward, bao gồm khoản thưởng $bonusCredits.",,,"no_system_prefix, important",,
+market_procurement,failure,,,player_intel_always,Thất bại: không kịp giao $quantity đơn vị $commodity đến $market,Nhiệm vụ thất bại - quá thời hạn.,,,,"no_system_prefix, important",,
+,,,,,,,,,,,,
+# analyze entity mission,,,,,,,,,,,,
+analyze_entity,posting,,,posting,"Dùng gói cảm biến được cung cấp để quét $entityName tại $systemName trong vòng $daysLeft, nhận thù lao $rewardCredits.",Nhiệm vụ sẽ được tính là hoàn thành và thù lao được chuyển ngay sau khi hoàn tất chạy gói cảm biến.,$locationHint,,,no_system_prefix,,
+analyze_entity,accept,,,secure_comm,Đã nhận: chạy gói cảm biến trên $entityName tại $systemName,"Thù lao $rewardCredits, phải hoàn thành trong vòng $daysLeft.
+
+Nhiệm vụ sẽ được tính là hoàn thành và thù lao được chuyển ngay sau khi hoàn tất chạy gói cảm biến.",$locationHint,,,"no_system_prefix, important",,
+analyze_entity,failure,,,player_intel_always,Thất bại: chạy gói cảm biến trên $entityName tại $systemName,Nhiệm vụ thất bại - quá thời hạn.,,,,"no_system_prefix, important",,
+analyze_entity,success,,,player_intel_always,Hoàn thành: chạy gói cảm biến trên $entityName tại $systemName,Nhiệm vụ hoàn thành thành công.,Nhận được $rewardCredits.,,,"no_system_prefix, important",,
+,,,,,,,,,,,,
+# survey planet mission,,,,,,,,,,,,
+survey_planet,posting,,,posting,Thực hiện khảo sát toàn diện trên $planetName tại $systemName trong vòng $daysLeft với thù lao $rewardCredits.,Nhiệm vụ sẽ được tính là hoàn thành và thù lao được chuyển ngay sau khi hoàn tất khảo sát.,$surveyInfo,,,no_system_prefix,,
+survey_planet,accept,,,secure_comm,Đã nhận: khảo sát toàn diện $planetName tại $systemName,"Thù lao $rewardCredits, phải hoàn thành trong vòng $daysLeft.
+
+Nhiệm vụ sẽ được tính là hoàn thành và thù lao được chuyển ngay sau khi hoàn tất khảo sát.",$surveyInfo,,,"no_system_prefix, important",,
+survey_planet,failure,,,player_intel_always,Thất bại: khảo sát toàn diện $planetName tại $systemName,Nhiệm vụ thất bại - quá thời hạn.,,,,"no_system_prefix, important",,
+survey_planet,success,,,player_intel_always,Hoàn thành: khảo sát toàn diện $planetName tại $systemName,Nhiệm vụ hoàn thành thành công.,Nhận được $rewardCredits.,,,"no_system_prefix, important",,
+,,,,,,,,,,,,
+# tutorial mission,,,,,,,,,,,,
+tutorial_mission,start,,,secure_comm,Liên lạc mật từ Ancyra,"Bạn nhận được một tín hiệu truyền dẫn chùm hẹp từ hành tinh có người sinh sống chính của hệ, Ancyra.
+
+Thông điệp rất ngắn gọn, yêu cầu bạn đến đó và liên hệ với $mainContactPost $mainContactName càng sớm càng tốt.",,,,"no_system_prefix, important",,
+tutorial_mission,sneak_start,,,player_intel_always,Thu thập dữ liệu điểm nhảy tại Derinkuyu,"Liên hệ $dataContactName tại Trạm Khai khoáng Derinkuyu để lấy dữ liệu điểm nhảy thô.
+
+Phải tắt Transponder khi tiếp cận vì đám thợ mỏ ở Derinkuyu đã trở thành hải tặc; nếu không, hạm đội của bạn sẽ bị tấn công.","Dùng ""Go Dark"" để tránh bị phát hiện, và ""Emergency Burn"" để thoát thân nếu bị lộ.",,,"no_system_prefix, important",,
+tutorial_mission,sneak_end,,,player_intel_always,Mang dữ liệu quay về Ancyra,Quay về Ancyra và liên hệ $mainContactPost $mainContactLastName để bàn giao dữ liệu điểm nhảy.,,,,"no_system_prefix, important",,
+tutorial_mission,salvage_core_start,,,player_intel_always,Trục vớt một AI Core từ xác tàu bỏ hoang,"Cần một AI Core để phân tích dữ liệu điểm nhảy.
+
+Có một tàu thăm dò khảo sát thời Domain nằm ngoài quỹ đạo Pontus. Nếu trục vớt được, khả năng cao sẽ thu được một AI Core gamma, đủ để đáp ứng nhiệm vụ này.","Đến Pontus, tiến ra hướng vành đai tiểu hành tinh rồi kích hoạt Active Sensor Burst để định vị tàu thăm dò.
+
+Tiếp cận để trục vớt nó, hoặc bắn nát thành sắt vụn rồi thu gom trong bãi mảnh vỡ tạo ra.
+
+Nhiều khả năng bạn sẽ phải vượt qua vài hệ thống phòng thủ tự động trước đã.",,,"no_system_prefix, important",,
+tutorial_mission,salvage_core_end,,,player_intel_always,Mang AI Core về Ancyra,Quay về Ancyra và liên hệ $mainContactPost $mainContactLastName để bàn giao AI Core.,,,,"no_system_prefix, important",,
+tutorial_mission,ship_recovery_start,,,player_intel_always,Thu hồi các tàu bỏ hoang quanh Tetra,"Đến nghĩa địa tàu quanh Tetra và thu hồi càng nhiều tàu càng tốt.
+
+Nhớ mang thêm thủy thủ để vận hành các tàu thu hồi được, cùng vật tư dự phòng để khôi phục độ sẵn sàng chiến đấu (CR) cho chúng.",,,,"no_system_prefix, important",,
+tutorial_mission,ship_recovery_end,,,player_intel_always,Quay về Ancyra để trang bị cho các tàu thu hồi được,Quay về gặp $mainContactPost $mainContactLastName tại Ancyra để được hỗ trợ lắp đặt vũ khí cho các tàu thu hồi được.,,,,"no_system_prefix, important",,
+tutorial_mission,stabilize_jump_point,,,player_intel_always,Ổn định điểm nhảy nội hệ,"Dùng chuỗi sóng hyperwave do AI Core tạo ra để ổn định điểm nhảy nội hệ.
+
+Trước tiên, bạn sẽ phải đánh bại đám hải tặc đang canh giữ nó.",,,,"no_system_prefix, important",,
+tutorial_mission,stabilize_jump_point_done,,,player_intel_always,Quay về Ancyra và báo cáo thành công,"Kết nối của Galatia với Hyperspace đã được khôi phục, và các hạm đội thương mại đã có thể ra vào hệ trở lại.
+
+Giới lãnh đạo Derinkuyu chắc chắn sẽ sớm bị những thợ mỏ bình thường lật đổ, những người muốn một lần nữa đứng về phía pháp luật.",,,,"no_system_prefix, important",,
+tutorial_mission,deliver_message,,,player_intel_always,Chuyển báo cáo tới Jangala thuộc hệ Corvus,"$MainContactRank $mainContactLastName giao cho bạn nhiệm vụ chuyển một bản báo cáo chi tiết về các sự kiện vừa qua tới $jangalaContactPost $jangalaContactLastName tại Jangala.
+
+Hãy đảm bảo mang đủ nhiên liệu để hoàn thành chuyến đi.",,,,"no_system_prefix, important",,
+tutorial_mission,end,,,player_intel_always,Đã bàn giao báo cáo,"Bạn đã bàn giao báo cáo, và uy tín của bạn với Hegemony đã tăng lên đáng kể.",,,,"no_system_prefix, important",,
+,,,,,,,,,,,,
+# faction commission,,,,,,,,,,,,
+faction_commission,posting,,,posting,"Điều kiện bắt buộc cho hầu hết giao dịch tại chợ quân sự, đồng thời trả một khoản tiền thưởng nhỏ khi tiêu diệt kẻ thù của phe - những phe đó sẽ trở nên thù địch với người nhận ủy nhiệm.","Tiền thưởng khởi điểm từ $baseBounty Credits cho mỗi Frigate địch và tăng dần với các tàu lớn hơn.
+
+Ủy nhiệm sẽ bị hủy bỏ nếu danh tiếng của người giữ ủy nhiệm với $theFaction giảm xuống dưới mức trung lập.",,,,important,,
+faction_commission,accept,,,secure_comm,Đã chấp nhận ủy nhiệm của $Faction,"Điều kiện bắt buộc cho hầu hết giao dịch tại chợ quân sự, đồng thời trả một khoản tiền thưởng nhỏ khi tiêu diệt kẻ thù của phe - những phe đó sẽ trở nên thù địch với người nhận ủy nhiệm.","Tiền thưởng khởi điểm từ $baseBounty Credits cho mỗi Frigate địch và tăng dần với các tàu lớn hơn.
+
+Ủy nhiệm sẽ bị hủy bỏ nếu danh tiếng của người giữ ủy nhiệm với $theFaction giảm xuống dưới mức trung lập.
+",,,important,,
+faction_commission,become_hostile,,,secure_comm,$otherFaction giờ đã trở nên thù địch,"Do bạn chấp nhận ủy nhiệm từ $theFaction, $theOtherFactionLong giờ đã trở nên thù địch với bạn.",,,,"important, nomap",,
+faction_commission,bounty_payment,,,secure_comm,Khoản chi từ $theFaction: $bountyCredits Credits,"Thông điệp đính kèm một tệp mã hóa chứa khoản chi trả $bountyCredits Credits vì đã chiến đấu chống kẻ thù của $theFaction.
+
+Khoản chi này căn cứ theo dữ liệu nhật ký bay từ trận đánh gần đây của bạn với $enemyDesc.",Nhận được $bountyCredits Credits.,,graphics/icons/intel/gain_credits.png,nomap,,
+faction_commission,annul,,,secure_comm,Ủy nhiệm với $theFaction đã bị hủy bỏ,"Đây là thông cáo chính thức từ $theFaction, tuyên bố hủy bỏ ủy nhiệm của bạn do uy tín không còn đạt mức yêu cầu.",Có thể nhận ủy nhiệm khác khi uy tín được cải thiện.,,,"important, nomap",,
+faction_commission,rep_drop_hostile,,,secure_comm,Thông báo từ $Faction về hành động thù địch với $theOtherFaction,"Đây là thông cáo chính thức từ $theFaction, chất vấn các hành động thù địch bị cáo buộc của bạn nhằm vào $theOtherFaction, đồng thời nhắc nhở gay gắt rằng $theOtherFaction $otherFactionIsOrAre không phải là kẻ thù của $theFaction.",Hành động của bạn có thể châm ngòi xung đột công khai giữa $theFaction và $theOtherFaction.,,,nomap,,
+,,,,,,,,,,,,
+# faction hostility,,,,,,,,,,,,
+faction_hostility,warning,,,secure_comm,Xung đột sắp nổ ra giữa $theOneFaction và $theTwoFaction,Bạn nhận được cảnh báo từ $theCommissionFaction rằng tình trạng chiến tranh lạnh kéo dài với $theOtherFaction gần như chắc chắn sẽ chuyển thành xung đột công khai chỉ trong vài tuần tới.,"$TheOtherFaction sẽ trở nên thù địch với bạn vì bạn đang giữ ủy nhiệm của $commissionFaction.
+
+Uy tín của bạn với $theOtherFaction sẽ được khôi phục phần lớn sau khi xung đột chấm dứt.",,graphics/icons/intel/faction_conflict.png,important,,
+faction_hostility,start,,,news,Xung đột công khai giữa $theOneFaction và $theTwoFaction,"Tình trạng chiến tranh lạnh giữa $theOneFaction và $theTwoFaction đã leo thang thành xung đột công khai.
+
+Tuy nhiên, dự kiến sẽ không có các trận chiến hạm đội lớn hay tấn công vào trung tâm dân cư, và đa số giới chuyên gia nhận định hai bên sẽ sớm đạt được một thỏa thuận hòa bình trong vòng một chu kỳ.",,,graphics/icons/intel/faction_conflict.png,important,,
+faction_hostility,end,,,news,Thỏa thuận đình chiến giữa $theOneFaction và $theTwoFaction,"Một hiệp ước đã đạt được qua các kênh ngoại giao ngầm; xung đột công khai giữa $theOneFaction và $theTwoFaction đã chấm dứt, giao thương bình thường đã nối lại.",Xung đột công khai đã kết thúc.,,graphics/icons/intel/faction_peace.png,important,,
+,,,,,,,,,,,,
+# civil disorder,,,,,,,,,,,,
+civil_disorder,possible1,,,player_intel,Nguy cơ bất ổn dân sự $onOrAt $market,Có nhiều dấu hiệu cho thấy bất ổn dân sự nhiều khả năng sẽ nổ ra $onOrAt $market trong vài tuần tới.,Sản lượng sụt giảm $onOrAt $market.,,,,,
+civil_disorder,possible2,,,news,Nguy cơ bất ổn dân sự $onOrAt $market,Một trí thức nổi tiếng $onOrAt $market vừa ra tuyên bố chỉ trích $rulingfaction và bị bắt giữ ngay sau đó. Giới chức $rulingfaction không đưa ra bất kỳ bình luận nào.,Dấu hiệu bất ổn dân sự gia tăng $onOrAt $market.,,,,,
+civil_disorder,possible3,,,news,Nguy cơ bất ổn dân sự $onOrAt $market,"Một cuộc biểu tình đã diễn ra bên ngoài trụ sở hành chính địa phương của $rulingFaction $onOrAt $market. Đám đông đã bị nhà chức trách giải tán, khiến nhiều người thiệt mạng.",Dấu hiệu bất ổn dân sự gia tăng $onOrAt $market.,,,,,various factions may comment on this event
+civil_disorder,possible3,,HOSTILE,"tritachyon_public,
+hegemony_public",Nguy cơ bất ổn dân sự $onOrAt $market,$faction đã ra tuyên bố lên án cuộc trấn áp biểu tình cứng rắn quá mức của $rulingFaction $onOrAt $market.,Dấu hiệu bất ổn dân sự gia tăng $onOrAt $market.,,,,,possible reaction to the above event
+civil_disorder,possible3,,FRIENDLY,"tritachyon_public,
+hegemony_public",Nguy cơ bất ổn dân sự $onOrAt $market,"$faction đã ra tuyên bố lên án các cuộc biểu tình đang diễn ra $onOrAt $market, kêu gọi những người cầm đầu ra tự thú với giới chức $rulingFaction.",Dấu hiệu bất ổn dân sự gia tăng $onOrAt $market.,,,,,possible reaction to the above event
+civil_disorder,possible4,,,news,Nguy cơ bất ổn dân sự $onOrAt $market,Nhà chức trách địa phương của $rulingfaction $onOrAt $market thông báo đã bắt giữ nhiều phần tử kích động chống chính phủ nổi cộm.,Dấu hiệu bất ổn dân sự gia tăng $onOrAt $market.,,,,,
+civil_disorder,likely,,,player_intel,Bất ổn dân sự sắp xảy ra $onOrAt $market,Có nhiều dấu hiệu cho thấy bất ổn dân sự gần như chắc chắn sẽ nổ ra $onOrAt $market trong vài tuần tới.,Sản lượng sụt giảm $onOrAt $market.,,,,,
+civil_disorder,start1,,,news,Bất ổn dân sự $onOrAt $market,Một cuộc tổng đình công đã nổ ra $onOrAt $market. Giới chức $rulingfaction đã ra tuyên bố lên án hành động của một số kẻ cầm đầu chống chính phủ.,Sản lượng sụt giảm $onOrAt $market.,,,,,
+civil_disorder,start2,,,news,Bất ổn dân sự $onOrAt $market,Một loạt vụ đánh bom nhắm vào các cơ sở của $rulingparty $onOrAt $market đã xảy ra. Tuyên bố chính thức cam kết sẽ đưa những kẻ thủ ác ra trước công lý.,Sản lượng sụt giảm $onOrAt $market.,,,,,
+civil_disorder,start3,,,news,Bất ổn dân sự $onOrAt $market,Các hành động phá hoại đã khiến những trung tâm sản xuất lớn $onOrAt $market bị đình trệ hoàn toàn.,Sản lượng sụt giảm $onOrAt $market.,,,,,
+civil_disorder,ending1,,,news,,Thiết quân luật đã được ban bố $onOrAt $market nhằm trấn áp tình trạng bất ổn dân sự.,Sản lượng nhiều khả năng sẽ sớm trở lại mức bình thường.,,,,,
+civil_disorder,ending2,,,news,,Giới chức $rulingfaction $onOrAt $market đã thông báo về các cuộc đột kích nhằm vào nhiều nơi ẩn náu của phe đối lập. Cuộc đọ súng sau đó đã gây ra hàng chục thương vong.,Sản lượng nhiều khả năng sẽ sớm trở lại mức bình thường.,,,,,
+civil_disorder,ending3,,,news,,Thủy quân đã được triển khai tới các trung tâm dân cư lớn $onOrAt $market để dập tắt bất ổn dân sự.,Sản lượng nhiều khả năng sẽ sớm trở lại mức bình thường.,,,,,
+civil_disorder,ending4,,,news,,Các cuộc đàm phán đã bắt đầu giữa $rulingFaction và các thủ lĩnh phe đối lập $onOrAt $market.,Sản lượng nhiều khả năng sẽ sớm trở lại mức bình thường.,,,,,
+civil_disorder,end1,,,news,,Thiết quân luật đã được dỡ bỏ khi bình yên trở lại với $market.,Sản lượng đã trở lại mức bình thường.,,,,,
+civil_disorder,end2,,,news,,Thủy quân đã rút khỏi các trung tâm dân cư lớn khi bình yên trở lại với $market.,Sản lượng đã trở lại mức bình thường.,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+sindria_terrorists,likely,,,sindrian_diktat_internal,Nguy cơ tấn công khủng bố trên Sindria,Thông tin tình báo cho thấy lực lượng khủng bố đã chiếm được một kho vũ khí bất hợp pháp và dự định sử dụng chúng để tấn công các mục tiêu chính quyền.,Sản lượng trên Sindria nhiều khả năng sẽ sụt giảm.,,,,,precursor to terrorist attacks
+sindria_terrorists,start1,,,news,Các vụ tấn công khủng bố trên Sindria,"Một tượng đài công cộng tưởng niệm những chiến thắng quân sự của Lion đã bị phá hủy trong một vụ đánh bom lúc nửa đêm và nhanh chóng bị giới chức Diktat lên án. Lệnh giới nghiêm tạm thời đã được áp đặt tại các đô thị tổ ong lớn, đồng thời các đợt tuần tra an ninh cũng được tăng cường.",Sản lượng sụt giảm trên Sindria.,,,,,start option 1
+sindria_terrorists,start2,,,news,Các vụ tấn công khủng bố trên Sindria,Nhiều quả bom đã được phát hiện và vô hiệu hóa tại các trung tâm công nghiệp trọng yếu của Sindria. Mọi cơ sở trên khắp hành tinh đều phải đóng cửa để rà soát bom mìn. Một quan chức Diktat tuyên bố thành lập lực lượng đặc nhiệm chuyên trách nhằm truy tìm thủ phạm.,Sản lượng sụt giảm trên Sindria.,,,,,start option 2
+sindria_terrorists,start3,,,news,Các vụ tấn công khủng bố trên Sindria,"Một loạt vụ đánh bom nhằm vào các cơ quan hành chính của Diktat đã xảy ra trên Sindria. Trong tuyên bố được ban hành, giới chức Diktat cam kết sẽ nhanh chóng đưa những kẻ khủng bố ra trước công lý.",Sản lượng sụt giảm trên Sindria.,,,,,start option 3
+sindria_terrorists,continued1,,,news,Các vụ tấn công khủng bố trên Sindria,Nhiều vụ nổ đã làm rung chuyển các tầng trên của những đô thị tổ ong lớn; các thủ lĩnh khủng bố đã tung ra một đoạn tuyên bố holovid khẳng định các vụ đánh bom sẽ còn tiếp diễn cho đến khi chính quyền Diktat trả tự do cho một số tù nhân chính trị đang bị giam giữ trên Cruor.,Sản lượng sụt giảm trên Sindria.,,,,,"may proceed through zero or more of the ""continued"" event stages before reaching one of the concluding stages."
+sindria_terrorists,continued2,,,news,Các vụ tấn công khủng bố trên Sindria,"Các tay súng khủng bố đã xông vào tấn công một trung tâm tuyển quân hải quân của Diktat trong ngày hôm nay. Toàn bộ nhóm tấn công đều bị tiêu diệt trong cuộc đọ súng kéo dài nhiều giờ, khiến hàng chục thường dân thương vong. Giới chức Diktat đã lên án hành động hèn hạ này.",Sản lượng sụt giảm trên Sindria.,,,,,""""
+sindria_terrorists,concluding1,,,news,Các vụ tấn công khủng bố trên Sindria sắp kết thúc,Lực lượng an ninh đã đột kích một nơi ẩn náu của nhóm khủng bố nhưng nơi này đã bị bỏ trống. Giới chức Tình báo Diktat khẳng định họ đã thu được bằng chứng giúp lần ra tung tích của các phần tử khủng bố.,Sản lượng trên Sindria sẽ sớm trở lại mức bình thường.,,,,,
+sindria_terrorists,concluding2,,,news,Các vụ tấn công khủng bố trên Sindria sắp kết thúc,Một thuộc hạ khủng bố đã bị Tình báo Diktat bắt giữ và thẩm vấn. Giới chức cho biết cuộc truy lùng các thủ lĩnh khủng bố đang đi đến hồi kết.,Sản lượng trên Sindria sẽ sớm trở lại mức bình thường.,,,,,
+sindria_terrorists,end1,,,news,Các vụ tấn công khủng bố trên Sindria đã chấm dứt.,"Nhiều nơi ẩn náu của nhóm khủng bố đã bị lực lượng an ninh Diktat đột kích trong một chiến dịch bất ngờ vào sáng sớm. Theo giới chức, đạn dược bảo quản sai quy cách đã phát nổ, khiến không ai sống sót.",Sản lượng trên Sindria trở lại mức bình thường.,,,,,
+sindria_terrorists,end2,,,news,Các vụ tấn công khủng bố trên Sindria đã chấm dứt.,"Lực lượng an ninh Diktat đã bắt giữ các thủ lĩnh khủng bố khi chúng tìm cách trốn khỏi Sindria. Giới chức tuyên bố sau khi bị Tình báo Diktat thẩm vấn, chúng sẽ phải đối mặt với một phiên tòa chớp nhoáng và án tử hình công khai.",Sản lượng trên Sindria trở lại mức bình thường.,,,,,"Like a Cardassian novel, everyone arrested in Sindria is guilty - the only question remains: of what?"

@@ -1,0 +1,18 @@
+{
+  "id": "viethoa_mota",
+  "name": "VietHoa",
+  "author": "CodeToiLam",
+  "version": "1.0.0",
+  "description": "Bản Việt hóa có dấu toàn diện cho Starsector 0.98.5a-RC10 (UTF-8 NFC, 25 bộ font bitmap tự sinh Segoe UI/Bold). Phủ trọn giao diện/HUD, cốt truyện chính (Galatia Academy, Khủng hoảng Thuộc địa, The Usurpers, Luddic, Abyss/Endgame), 772 mô tả lore, 63 hệ thống tàu, 132 hullmod, 54 kỹ năng, 16 nhiệm vụ mô phỏng và 3 tài liệu Codex; giữ nguyên tên riêng tàu, vũ khí, phe phái và thuật ngữ chiến đấu chuẩn cộng đồng.",
+  "gameVersion": "0.98.5a-RC10",
+  "jars": [
+    "jars/VietHoaMoTa.jar"
+  ],
+  "modPlugin": "viethoamota.VietHoaModPlugin",
+  "dependencies": [
+    {
+      "id": "patchlib",
+      "name": "PatchLib"
+    }
+  ]
+}

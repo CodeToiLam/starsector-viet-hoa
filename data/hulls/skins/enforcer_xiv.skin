@@ -1,0 +1,22 @@
+{
+	"baseHullId":"enforcer",
+	"skinHullId":"enforcer_xiv",
+	"hullName":"Enforcer (XIV)",
+	"incompatibleWithBaseHull":false, # for the autofit dialog
+	"descriptionId":"enforcer",
+	"coversColor":[255,245,225,255],
+	"descriptionPrefix":"Được chế tạo theo đúng tiêu chuẩn của Chiến đoàn XIV thuộc Domain - lực lượng đã sáng lập Hegemony - con tàu này là ví dụ tiêu biểu cho học thuyết 'quyết chiến định đoạt' của Hải quân Domain, thể hiện rõ qua hàng loạt cải tiến kết cấu triệt để bằng công nghệ công nghiệp trước thời kỳ Collapse.",
+	"tags":["XIV_bp", "hist2t"],
+	"tech":"XIV Battlegroup",
+	"fleetPoints":12,
+	"ordnancePoints":115,
+	"baseValueMult":1.75,
+	"spriteName":"graphics/ships/enforcer/enforcer_hegemony.png",
+	"removeWeaponSlots":[], 		# ids
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":[], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	"builtInMods":["fourteenth"],
+	"builtInWeapons":{
+    },
+}

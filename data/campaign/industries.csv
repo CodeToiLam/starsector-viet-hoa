@@ -1,0 +1,94 @@
+id,name,cost mult,build time,income,upkeep,downgrade,upgrade,tags,data,image,plugin,desc,order,disruptDanger
+population,Dân cư & Hạ tầng,,,10,3,,,"population, unraidable, no_saturation_bombardment",,graphics/icons/industry/population.png,com.fs.starfarer.api.impl.campaign.econ.impl.PopulationAndInfrastructure,"Hạ tầng cơ bản để duy trì dân số, từ các khoang ở quỹ đạo xập xệ cho đến những siêu đô thị và mọi thứ ở giữa.",100,
+farming,Nông nghiệp,15,60,,1,,,"farming, industry, rural",,graphics/icons/industry/farming.png,com.fs.starfarer.api.impl.campaign.econ.impl.Farming,"Nông nghiệp là nghề cổ xưa ngang với nền văn minh; hàng nghìn chu kỳ qua, nhân loại vẫn dựa vào các cỗ máy sinh học tự nhiên, cải tạo và nhân tạo để nuôi sống mình. Chuyện ấy vẫn vậy, và sẽ mãi vậy chừng nào con người còn là con người.",200,LOW
+aquaculture,Nuôi trồng thủy sản,50,60,,3,,,"farming, industry, rural",,graphics/icons/industry/aquaculture.png,com.fs.starfarer.api.impl.campaign.econ.impl.Farming,"Làm nông trên hành tinh nước đòi hỏi đầu tư ban đầu rất lớn để lai tạo các loài phù hợp, nhưng khi đã vào guồng, nông trại tảo và đánh bắt có thể vận hành dễ dàng mà không cần nhiều máy móc hay tay nghề đặc biệt.",210,MEDIUM
+mining,Khai khoáng,20,60,,2,,,"mining, industry, industrial",,graphics/icons/industry/mining.png,com.fs.starfarer.api.impl.campaign.econ.impl.Mining,"Khai thác quặng kim loại, chất hữu cơ và hợp chất bay hơi đều cần thiết bị hạng nặng, hạ tầng chuyên biệt và đội ngũ lành nghề. Công việc khắc nghiệt thu hút một kiểu người riêng, và chính quyền nào không biết nhắm mắt làm ngơ vài chuyện thì sẽ sớm thiếu nhân lực.",300,MEDIUM
+techmining,Khai thác cổ vật,30,45,,2,,,"techmining, industry, industrial",,graphics/icons/industry/techmining.png,com.fs.starfarer.api.impl.campaign.econ.impl.TechMining,"Là nghề tạp nham chuyên đào bới các cổ vật quý giá từ tàn tích Domain. Cần đồ nghề riêng để đối phó với những mối nguy không giống ai, và con mắt tinh đời để biết đâu là nơi giấu kho báu. Những thợ mỏ cổ vật lâu năm thường rất kỳ quặc, luôn ôm khăng khăng bùa may mắn và nhất quyết không làm việc nếu thiếu nghi lễ.",400,MEDIUM
+refining,Luyện kim,45,90,,3,,,"refining, industry, industrial",,graphics/icons/industry/refining.png,com.fs.starfarer.api.impl.campaign.econ.impl.Refining,Các nhà máy luyện kim tại đây chuyển hóa quặng thô và quặng siêu nặng thành kim loại và kim loại siêu nặng. Thường sử dụng robot điều khiển từ xa cho các công đoạn nguy hiểm nhất.,500,MEDIUM
+spaceport,Cảng vũ trụ,10,15,,3,,megaport,"spaceport, important, structure",,graphics/icons/industry/spaceport.png,com.fs.starfarer.api.impl.campaign.econ.impl.Spaceport,Cơ sở bốc xếp hàng hóa và sửa chữa tàu cơ bản. Một thuộc địa không có cảng vũ trụ gần như bị cắt đứt khỏi giao thương liên sao.,150,HIGH
+megaport,Siêu cảng vũ trụ,60,150,,4,spaceport,,"spaceport, structure",,graphics/icons/industry/megaport.png,com.fs.starfarer.api.impl.campaign.econ.impl.Spaceport,"Một cảng vũ trụ khổng lồ nơi các vì sao như chạm xuống mặt đất. Những giàn đỗ thẳng hàng, bồn nhiên liệu bọc thép, mạng lưới đường nội bộ và tàu điện chở hàng dẫn thẳng tới hàng loạt khu kho bãi và trạm hậu cần, đẩy mạnh khả năng tiếp cận của thuộc địa lên một tầm cao mới.",151,EXTREME
+lightindustry,Công nghiệp nhẹ,45,90,,8,,,"lightindustry, industry, rural",,graphics/icons/industry/light_industry.png,com.fs.starfarer.api.impl.campaign.econ.impl.LightIndustry,Sản xuất hàng gia dụng và hàng xa xỉ. Đây là một trong số ít ngành công nghiệp ít bị suy thoái sau Collapse nhất nhờ bản chất công nghệ đơn giản.,1400,MEDIUM
+heavyindustry,Công nghiệp nặng,100,120,,12,,orbitalworks,"heavyindustry, uses_blueprints, industry, industrial",,graphics/icons/industry/heavy_industry.png,com.fs.starfarer.api.impl.campaign.econ.impl.HeavyIndustry,"Tổ hợp sản xuất tập trung cho thiết bị công nghiệp nặng, vật tư và vũ khí. Cũng đủ sức đóng những con tàu vừa đủ khả năng bay; có thể lắp thêm lò Nanoforge để nâng cao chất lượng xuất xưởng.",1600,HIGH
+orbitalworks,Xưởng quỹ đạo,60,150,,12,heavyindustry,,"heavyindustry, uses_blueprints, industry, industrial",,graphics/icons/industry/orbital_works.png,com.fs.starfarer.api.impl.campaign.econ.impl.HeavyIndustry,"Tổ hợp sản xuất tập trung cho thiết bị công nghiệp nặng, vật tư và vũ khí. Đủ sức đóng tàu vũ trụ; có thể lắp thêm lò Nanoforge để nâng cao chất lượng.
+
+Được nâng cấp thêm cụm xưởng ngoài quỹ đạo giúp việc lắp ráp thuận lợi hơn, giảm rõ rệt lỗi kỹ thuật khi xuất xưởng.",1700,HIGH
+fuelprod,Sản xuất nhiên liệu,90,120,,10,,,"fuelprod, industry, industrial",,graphics/icons/industry/fuel_production.png,com.fs.starfarer.api.impl.campaign.econ.impl.FuelProduction,"Cơ sở sản xuất nhiên liệu tàu vũ trụ - mạch máu của nền văn minh liên sao. Vì thiếu linh kiện công nghệ Domain, quy trình này rất nặng nhọc và chậm chạp.",1800,HIGH
+#advfuelprod,Advanced Fuel Production,120,60,,5,fuelprod,,fuelprod,,graphics/icons/industry/advanced_fuel_production.png,com.fs.starfarer.api.impl.campaign.econ.impl.FuelProduction,"A massive Domain-tech facility produces starship fuel, the life-blood of interstellar civilization.",1900,
+commerce,Thương mại,90,90,,3,,,"industry, urban",,graphics/icons/industry/commerce.png,com.fs.starfarer.api.impl.campaign.econ.impl.TradeCenter,"Các quy định, ưu đãi và hạ tầng nhằm thúc đẩy giao thương tự do phát triển mạnh mẽ. Đổi lại, chính quyền sẽ mất đi đáng kể quyền kiểm soát trực tiếp đối với thuộc địa.",1950,MEDIUM
+station_base,Trạm quỹ đạo,,,,,,,"station, parent_item, important, structure",station,graphics/icons/industry/station_category.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Một trạm vũ trụ có khả năng hỗ trợ các hạm đội đồng minh quanh $marketName, và bắt buộc phải hạ gục trước khi có thể oanh tạc hành tinh.
+
+Có nhiều phiên bản khác nhau, khác biệt chủ yếu nằm ở chiến thuật tác chiến hơn là sức mạnh tổng thể.",2000,
+orbitalstation,Trạm quỹ đạo - Low Tech,50,90,,3,,battlestation,"station, sub_item, unraidable, structure","{
+radius:55,
+variant:station1_Standard,
+fleetName:Orbital Station,
+}",graphics/icons/industry/orbital_station.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm không gian Low Tech với giáp dày và hỏa lực tầm trung.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2010,
+battlestation,Trạm chiến đấu - Low Tech,100,120,,4,orbitalstation,starfortress,"station, battlestation, unraidable, structure","{
+radius:65,
+variant:station2_Standard,
+fleetName:Battlestation,
+}",graphics/icons/industry/battlestation.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm không gian được tăng cường pháo đài hạng nặng và các cụm phòng thủ (PD).
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2020,
+starfortress,Pháo đài sao - Low Tech,200,180,,5,battlestation,,"station, starfortress, unraidable, structure","{
+radius:70,
+variant:station3_Standard,
+fleetName:Star Fortress
+}",graphics/icons/industry/star_fortress.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm chiến đấu bọc thêm giáp dày, trang bị drone phòng thủ lớp Merlon và bãi mìn rộng lớn.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2030,
+orbitalstation_mid,Trạm quỹ đạo - Midline,50,90,,3,,battlestation_mid,"station, sub_item, unraidable, structure","{
+radius:55,
+variant:station1_midline_Standard,
+fleetName:Orbital Station,
+}",graphics/icons/industry/orbital_station.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm không gian Midline, tập trung hỏa lực mạnh về một phía và xoay trục nhanh.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2040,
+battlestation_mid,Trạm chiến đấu - Midline,100,120,,4,orbitalstation_mid,starfortress_mid,"station, battlestation, unraidable, structure","{
+radius:65,
+variant:station2_midline_Standard,
+fleetName:Battlestation,
+}",graphics/icons/industry/battlestation.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm không gian được gắn thêm các module hỗ trợ tên lửa.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2050,
+starfortress_mid,Pháo đài sao - Midline,200,180,,5,battlestation_mid,,"station, starfortress, unraidable, structure","{
+radius:70,
+variant:station3_midline_Standard,
+fleetName:Star Fortress
+}",graphics/icons/industry/star_fortress.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm chiến đấu bọc thêm giáp dày, trang bị drone phòng thủ lớp Ravelin và bãi mìn rộng lớn.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2060,
+orbitalstation_high,Trạm quỹ đạo - High Tech,50,90,,3,,battlestation_high,"station, sub_item, unraidable, structure","{
+radius:55,
+variant:station1_hightech_Standard,
+fleetName:Orbital Station,
+}",graphics/icons/industry/orbital_station.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm không gian High Tech với khiên xoay mạnh, đội tiêm kích hỗ trợ và hỏa lực tầm trung.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2070,
+battlestation_high,Trạm chiến đấu - High Tech,100,120,,4,orbitalstation_high,starfortress_high,"station, battlestation, unraidable, structure","{
+radius:65,
+variant:station2_hightech_Standard,
+fleetName:Battlestation,
+}",graphics/icons/industry/battlestation.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm không gian được bổ sung pháo đài phòng thủ trang bị hỏa lực hạng nặng.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2080,
+starfortress_high,Pháo đài sao - High Tech,200,180,,5,battlestation_high,,"station, starfortress, unraidable, structure","{
+radius:70,
+variant:station3_hightech_Standard,
+fleetName:Star Fortress
+}",graphics/icons/industry/star_fortress.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"Trạm chiến đấu bọc thêm giáp dày, trang bị drone phòng thủ lớp Gargoyle và hệ thống dịch chuyển mìn tầm xa.
+
+Phải bị hạ gục trước khi có thể oanh tạc hành tinh.",2090,
+grounddefenses,Phòng thủ mặt đất,30,60,,2,,heavybatteries,"grounddefenses, unraidable, tactical_bombardment, structure",,graphics/icons/industry/ground_defenses.png,com.fs.starfarer.api.impl.campaign.econ.impl.GroundDefenses,"Mạng lưới hỏa lực nhỏ, giấu kín và bán tự động trải rộng khắp bề mặt, khiến mọi cuộc đổ bộ hay đột kích đều vô cùng tốn kém. Chỉ có oanh tạc quỹ đạo áp đảo hoặc lực lượng che chắn khổng lồ mới áp chế được hệ thống này.",2200,
+heavybatteries,Pháo đài hạng nặng,60,90,,3,grounddefenses,,"grounddefenses, unraidable, tactical_bombardment, structure",,graphics/icons/industry/heavy_batteries.png,com.fs.starfarer.api.impl.campaign.econ.impl.GroundDefenses,"Các trận địa pháo ngầm bọc thép bổ sung cho mạng lưới phòng thủ phân tán. Chúng sở hữu hỏa lực khủng khiếp, dù trên thực tế chủ yếu gây khó khăn cho quân đổ bộ - vì chẳng thuyền trưởng nào dại dột lại lao vào tầm bắn của chúng.",2300,
+patrolhq,Bộ chỉ huy tuần tra,60,60,,8,,militarybase,"patrol, unraidable, tactical_bombardment, structure",,graphics/icons/industry/patrol_hq.png,com.fs.starfarer.api.impl.campaign.econ.impl.MilitaryBase,"Hệ thống nhà chứa, xưởng bảo trì, trung tâm chỉ huy, doanh trại và hậu cần tối thiểu để triển khai sức mạnh khắp hệ sao. Khi vận hành, các đội tuần tra sẽ săn lùng hải tặc và bảo vệ đoàn tàu đồng minh.",2400,
+militarybase,Căn cứ quân sự,90,120,,10,patrolhq,highcommand,"military, unraidable, tactical_bombardment, industry",,graphics/icons/industry/military_base.png,com.fs.starfarer.api.impl.campaign.econ.impl.MilitaryBase,"Cho phép triển khai lực lượng vượt qua ranh giới hệ sao. Mỗi chiến dịch như vậy là bài toán hậu cần khổng lồ, đòi hỏi phối hợp hàng chục đến hàng trăm tàu chiến cùng hàng nghìn sĩ quan, thủy thủ và binh sĩ.",2500,
+highcommand,Bộ tổng chỉ huy,30,120,,14,militarybase,,"command, unraidable, tactical_bombardment, industry",,graphics/icons/industry/high_command.png,com.fs.starfarer.api.impl.campaign.econ.impl.MilitaryBase,"Đế chế liên sao chỉ có thể tồn tại nhờ đội ngũ sĩ quan và quản trị viên xuất sắc nắm quyền điều phối tài nguyên của cả những hệ sao. Có Bộ tổng chỉ huy, các chiến dịch quân sự có thể được tổ chức trên toàn Sector.",2600,
+lionsguard,Tổng hành dinh Cận vệ Sư tử,90,60,,6,,,"military, unraidable, tactical_bombardment, structure, codex_unlockable",,graphics/icons/industry/lions_guard.png,com.fs.starfarer.api.impl.campaign.econ.impl.LionsGuardHQ,"Đại bản doanh của đội cận vệ khét tiếng dưới quyền Phillip ""Sư tử Sindria"" Andrada. Được huấn luyện xuất sắc và trang bị tốt nhất tiền mua được, họ giữ lòng trung thành cuồng tín nhờ hệ thống đặc quyền vừa tôn vinh vừa tách biệt họ khỏi quân đội thường trực của Diktat.",2650,
+planetaryshield,Khiên hành tinh,150,90,,3,,,"grounddefenses, structure, codex_unlockable",,graphics/icons/industry/planetary_shield.png,com.fs.starfarer.api.impl.campaign.econ.impl.PlanetaryShield,"Lớp vỏ plasma tích điện pha hạt ảo kỳ lạ bao bọc cả hành tinh, làm suy yếu đáng kể các đợt oanh tạc tầm xa lẫn việc xâm nhập của tàu nhỏ. Được nạp và điều khiển liên tục từ một nguồn trung tâm, nó là bức tường kiên cố trước mọi cuộc đổ bộ.",2700,EXTREME
+waystation,Trạm trung chuyển,20,60,,2,,,"waystation, structure",,graphics/icons/industry/waystation.png,com.fs.starfarer.api.impl.campaign.econ.impl.Waystation,Kho tiếp tế và bảo dưỡng cho các hạm đội liên sao. Giúp tăng độ tiếp cận (accessibility) của thuộc địa.,155,MEDIUM
+cryosanctum,Hầm ngủ đông (Cryosanctum),150,90,,5,,,"cryosanctum, structure, codex_unlockable",,graphics/icons/industry/cryosanctum.png,com.fs.starfarer.api.impl.campaign.econ.impl.Cryosanctum,"Hầm mộ khổng lồ được xây để bảo quản những người chấp nhận rủi ro ngủ đông qua thời loạn lạc, chờ tỉnh dậy ở một kỷ nguyên văn minh hơn. Các buồng ngủ đông chỉ chiếm phần rất nhỏ so với hệ thống hỗ trợ dự phòng nhiều lớp, an ninh tự động và trận địa pháo chống tàu ẩn sâu trong mê cung ngầm.",3000,EXTREME
+,,,,,,,,,,,,,,
+cryorevival,Cơ sở hồi sinh ngủ đông,60,60,,5,,,"cryorevival, structure, codex_unlockable",,graphics/icons/industry/cryorevival.png,com.fs.starfarer.api.impl.campaign.econ.impl.Cryorevival,Hệ thống cần thiết để đánh thức và hòa nhập hàng loạt hành khách từ tàu ngủ đông thời Domain. Đẩy mạnh tốc độ tăng trưởng dân số.,3200,MEDIUM

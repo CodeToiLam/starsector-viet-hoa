@@ -1,0 +1,22 @@
+{
+	"baseHullId":"hound",
+	"skinHullId":"hound_hegemony",
+	"hullName":"Hound (A)",
+	"incompatibleWithBaseHull":false, # for the autofit dialog
+	"descriptionId":"hound",
+	"descriptionPrefix":"Con tàu này nằm trong danh sách lực lượng phụ trợ của Hegemony, do đó mọi hệ thống đều được nâng cấp đạt chuẩn quân sự và tuân theo lịch bảo dưỡng nghiêm ngặt để sẵn sàng trưng dụng tác chiến trong tình huống khẩn cấp.",
+	"tags":["heg_aux_bp"],
+	"tech":"Hegemony",
+	"fleetPoints":4,
+	"ordnancePoints":42,
+	"baseValueMult":1.5,
+	"spriteName":"graphics/ships/hound/hound_hegemony.png",
+	"removeWeaponSlots":[], 		# ids
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":[], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	#"builtInMods":["heg_militarized"],
+	"builtInMods":["armoredweapons"],
+	"builtInWeapons":{
+    },
+}

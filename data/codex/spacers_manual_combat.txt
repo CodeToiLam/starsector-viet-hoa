@@ -1,0 +1,85 @@
+CATEGORY gm_cat_combat|manual_combat|Chiến đấu|game_mechanics
+
+CURRENT_CATEGORY gm_cat_combat
+
+BEGIN gm_damage_types|Các loại sát thương
+Mọi loại sát thương đều gây {{100%}} sát thương lên thân tàu (vẫn tính theo giáp dư). Ngoài ra:
+IMAGE ui|icon_high_explosive
+Sát thương nổ ({{High Explosive}}) gây {{200%}} lên giáp và {{50%}} lên khiên. Đạn thường có màu vàng.
+IMAGE ui|icon_kinetic
+Sát thương động năng ({{Kinetic}}) gây {{200%}} lên khiên và {{50%}} lên giáp. Đạn thường có màu trắng.
+IMAGE ui|icon_energy
+Sát thương năng lượng ({{Energy}}) gây {{100%}} lên cả khiên lẫn giáp. Những vũ khí có lực đánh mỗi phát lớn thường tốn nhiều Flux.
+IMAGE ui|icon_fragmentation
+Sát thương mảnh vỡ ({{Fragmentation}}) chỉ gây {{25%}} lên cả khiên lẫn giáp. Bù lại, vũ khí loại này thường có DPS cao và rất tiết kiệm Flux. Đạn thường có màu đỏ.
+END
+
+BEGIN gm_armor|Giáp (Armor)
+ICON manual_armor
+#==Giảm sát thương==
+Giáp giảm sát thương từ mọi phát đạn và tia beam, dựa trên lượng giáp còn lại ở ô trúng đạn, các ô lân cận, và {{lực đánh (hit strength)}} của đòn đánh. Mức giảm sát thương tối đa từ giáp là {{85%}}.
+
+Một con tàu có thể bị bóc sạch giáp ở một bên nhưng bên kia vẫn còn nguyên. Xoay tàu để lấy mặt giáp lành lặn hứng đạn thường rất hiệu quả.
+==Lực đánh (Hit strength)==
+Vũ khí có sát thương mỗi phát càng cao thì xuyên giáp càng mạnh. Loại {{rel:gm_damage_types|nổ (High Explosive)}} đặc biệt hiệu quả, nhưng vũ khí năng lượng sát thương cao cũng phá giáp rất nhanh. Với vũ khí beam, lực đánh được tính dựa trên DPS.
+==Giáp dư (Residual armor)==
+Ngay cả khi giáp bị phá tan tành, {{5%}} giá trị giáp gốc vẫn tiếp tục giảm sát thương cho thân tàu. Nhờ vậy, tàu giáp dày vẫn lì đòn trước các vũ khí bắn nhanh nhưng sát thương nhỏ dù đã thủng giáp.
+END
+
+BEGIN gm_shields|Khiên (Shields)
+ICON manual_shields
+RELATED gm_damage_types|gm_flux
+Sát thương trúng khiên sẽ đẩy mức {{rel:gm_flux|hard Flux}} của tàu lên, và nếu bình Flux đầy tràn, tàu sẽ bị {{rel:gm_venting|quá tải (Overload)}}. Mức hard Flux được đánh dấu bằng một vạch nhỏ trên thanh Flux. Hard Flux không thể tự xả khi khiên còn đang bật.
+
+Chỉ riêng việc giữ khiên bật cũng tốn một lượng Flux bằng một phần tốc độ xả Flux gốc của tàu. Điều này không làm Flux tăng lên, nhưng nó ăn bớt khả năng xả {{rel:gm_flux|soft Flux}} sinh ra khi bắn súng. Hạ khiên đúng lúc sẽ {{tăng hỏa lực duy trì}} của tàu trong trận đánh dài.
+END
+
+
+BEGIN gm_flux|Flux
+ICON manual_flux
+RELATED codex_weapon_harpoon
+Bắn vũ khí hay hứng đạn bằng khiên đều làm tăng mức Flux. Nếu Flux chạm trần, tàu sẽ không thể bắn nữa, và nếu khiên vẫn trúng thêm đạn, tàu sẽ bị {{rel:gm_venting|quá tải (Overload)}}. Flux tự xả liên tục theo tốc độ xả của tàu, và bạn có thể chủ động {{rel:gm_venting|xả Flux (Vent)}} để hạ nhanh hơn.
+
+==Hard Flux==
+Sát thương trúng {{rel:gm_shields|khiên}} sinh ra {{rel:gm_flux|hard Flux}}, được đánh dấu bằng một vạch nhỏ trên thanh Flux. Hard Flux không giảm khi khiên đang bật.
+
+Loại Flux thông thường được gọi là {{soft Flux}} để phân biệt với hard Flux.
+END
+
+BEGIN gm_venting|Xả Flux (Vent) và Quá tải (Overload)
+ICON manual_venting
+==Xả Flux (Venting)==
+Tàu đang chủ động xả {{rel:gm_flux|Flux}} sẽ tản nhiệt nhanh gấp đôi bình thường. Trong lúc này tàu không thể bắn hay bật khiên/phòng thủ khác, nhưng vẫn di chuyển được.
+
+Việc xả Flux (Vent) khiến tàu bị phơi mình, vì vậy tàu thường chỉ chọn lúc tương đối an toàn để xả - trừ khi tình thế quá cấp bách. Tàu giáp dày thường sẵn sàng hứng ít sát thương giáp trong lúc xả Flux.
+
+==Quá tải (Overloading)==
+Tàu bị quá tải sẽ mất hoàn toàn vũ khí, khiên và hệ thống phòng thủ, nhưng vẫn di chuyển được. Trong thời gian quá tải, Flux chỉ xả với một nửa tốc độ bình thường.
+
+Thời gian quá tải dài hay ngắn tùy thuộc vào lượng sát thương mà khiên phải chịu vượt quá ngưỡng Flux tối đa.
+
+Tàu quá tải thường cố lùi về sau chỗ an toàn, và là con mồi lý tưởng cho các loạt tên lửa kết liễu như Harpoon.
+
+END
+
+BEGIN gm_ballistics|Vũ khí đạn đạo (Ballistic)
+ICON manual_ballistic_weapons
+Vũ khí đạn đạo thường có tầm bắn xa hơn vũ khí năng lượng, và chủ yếu gây sát thương {{rel:gm_damage_types|động năng (Kinetic)}} hoặc {{rel:gm_damage_types|nổ (High Explosive)}}, rất thuận tiện để chuyên biệt hóa đối phó với {{rel:gm_shields|khiên}} và {{rel:gm_armor|giáp}}.
+END
+
+BEGIN gm_energies|Vũ khí năng lượng (Energy)
+ICON manual_energy_weapons
+{{color:text|Vũ khí năng lượng}} thường có tầm bắn ngắn hơn vũ khí đạn đạo, và chủ yếu gây sát thương {{rel:gm_damage_types|năng lượng (Energy)}} - đều tay trước mọi lớp phòng thủ nhưng không vượt trội hẳn ở một mặt nào. Tuy nhiên, vẫn có nhiều biến thể khác nhau, và các vũ khí năng lượng lực đánh mạnh vẫn phá {{rel:gm_armor|giáp}} cực tốt.
+
+==Vũ khí tia (Beam)==
+Vũ khí tia thường bắn rất xa - thậm chí vượt tầm {{rel:gm_ballistics|vũ khí đạn đạo}} - nhưng chỉ gây {{rel:gm_flux|soft Flux}} lên {{rel:gm_shields|khiên}}.
+
+Dù vậy, chúng vẫn rất hữu ích; chỉ là chúng khó tự mình phá vỡ khiên địch nếu không gom đủ số lượng áp đảo.
+END
+
+BEGIN gm_missiles|Vũ khí tên lửa (Missile)
+ICON manual_missiles
+Tên lửa thường có số lượng đạn giới hạn, nhưng lại rất đa dạng để đảm nhiệm đủ mọi vai trò. Con tàu có nhiều khe tên lửa sẽ cực kỳ linh hoạt trong việc phối đồ, dễ chuyên biệt hóa hoặc lấp vào điểm yếu.
+
+Một số loại như ngư lôi {{rel:codex_weapon_reaper|Reaper}} thậm chí giúp một chiếc tàu nhỏ trở thành mối đe dọa kinh hoàng với cả tàu Capital - miễn là chưa hết đạn!
+END

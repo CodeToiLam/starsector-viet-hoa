@@ -1,0 +1,19 @@
+{
+	"baseHullId":"hammerhead",
+	"skinHullId":"hammerhead_d",
+	"hullName":"Hammerhead (D)",
+	"descriptionId":"hammerhead",
+	"descriptionPrefix":"Những con tàu lẽ ra đã bị loại biên trong thời bình nay lại được dùng rộng rãi khắp Sector. Mã phân loại của những con tàu như vậy thường gắn thêm chữ \"D\", viết tắt của \"damaged\" (hư hại) hoặc \"defective\" (khiếm khuyết).",
+	"fleetPoints":8,
+	#"ordnancePoints":85,
+	"baseValueMult":.6,
+	"spriteName":"graphics/ships/hammerhead/hammerhead_damaged.png",
+	"removeWeaponSlots":[], 		# ids
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":[], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	"builtInMods":["degraded_engines","comp_armor","faulty_grid"],
+	"tags":["hide_in_codex"],
+	"builtInWeapons":{
+    },
+}

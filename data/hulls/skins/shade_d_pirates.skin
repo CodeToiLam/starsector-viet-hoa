@@ -1,0 +1,22 @@
+{
+	"baseHullId":"shade",
+	"skinHullId":"shade_d_pirates",
+	"hullName":"Shade (P)",
+	"descriptionId":"shade",
+	"descriptionPrefix":"Sau Chiến tranh AI lần thứ hai, hàng loạt bản thiết kế bị lỗi đã tuồn ra ngoài nhờ những tay trục vớt dám liều mình tiến vào các hệ sao bị Tri-Tachyon bỏ hoang. Nhiều bản trong số đó bị bán cho các thành phần bất hảo như dân chợ đen và hải tặc, rồi lập tức được đưa vào dây chuyền đóng nên những con tàu kém chất lượng nhưng vẫn đủ sức tham chiến.",
+	"tags":["pirate_bp"],
+	"tech":"Pirate",
+	"fleetPoints":8,
+	"ordnancePoints":35,
+	"baseValueMult":.8,
+	"suppliesToRecover":6,
+	"suppliesPerMonth":6,
+	"spriteName":"graphics/ships/shade/shade_d_pirates.png",
+	"removeWeaponSlots":["WS 003", "WS 005"], 		# ids
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":[], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	#"builtInMods":["unstable_coils","degraded_engines","faulty_grid"],
+	"builtInWeapons":{
+    },
+}

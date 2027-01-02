@@ -1,0 +1,17 @@
+{
+	"baseHullId":"cerberus",
+	"skinHullId":"cerberus_d",
+	"hullName":"Cerberus (D)",
+	"descriptionId":"cerberus",
+	"descriptionPrefix":"Những con tàu lẽ ra đã bị loại biên trong thời bình nay lại được dùng rộng rãi khắp Sector. Mã phân loại của những con tàu như vậy thường gắn thêm chữ \"D\", viết tắt của \"damaged\" (hư hại) hoặc \"defective\" (khiếm khuyết).",
+	"baseValueMult":.67,
+	"spriteName":"graphics/ships/cerberus/cerberus_damaged.png",
+	"removeWeaponSlots":[], 		# ids
+	"removeEngineSlots":[], 		# indices, as engine slots have no id in the .ship file
+	"removeBuiltInMods":[], 		# hullmod ids
+	"removeBuiltInWeapons":[], 		# weapon slot ids
+	"builtInMods":["shielded_holds","comp_armor","faulty_grid"],
+	"tags":["hide_in_codex"],
+	"builtInWeapons":{
+    },
+}

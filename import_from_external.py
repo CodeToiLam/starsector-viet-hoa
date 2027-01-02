@@ -71,6 +71,22 @@ def load_common_glyphs():
     return set.intersection(*sets)
 
 
+def load_mod_rules_map(mod_path):
+    out = {}
+    if not os.path.exists(mod_path):
+        return out
+    with open(mod_path, "r", encoding="utf-8", errors="replace", newline="") as f:
+        rd = csv.reader(f)
+        next(rd, None)
+        for r in rd:
+            if not r or not r[0].strip() or r[0].strip().startswith("#"):
+                continue
+            while len(r) < 7:
+                r.append("")
+            out[r[0].strip()] = {"text": norm_nl(r[4]), "options": norm_nl(r[5])}
+    return out
+
+
 def load_rules_map(rel):
     out = {}
     with open(os.path.join(CORE, rel), "r", encoding="cp1252", errors="replace", newline="") as f:
@@ -726,37 +742,47 @@ def main():
         print(f"  Updated data/world/factions/* ({len(faction_updates)} files, {n_fields} fields)")
 
     if rules_updates:
-        # Merge on top of existing tr_v250 / tr_p3b / tr_p3c + previous tr_ext_rules.json
+        # Seed from current mod rules.csv so untouched rules (e.g. v3.4.0) are never reverted!
+        rules_mod_path = os.path.join(MOD, r"data\campaign\rules.csv")
         ext_dir = os.path.join(RULES_WORK, "tr_external")
         os.makedirs(ext_dir, exist_ok=True)
         ext_path = os.path.join(ext_dir, "tr_ext_rules.json")
-        prev_ext = {}
-        if os.path.exists(ext_path):
-            prev_ext.update(json.load(open(ext_path, "r", encoding="utf-8")))
-        prev_ext.update(rules_updates)
-        merged_rules = {}
-        for sub in ("tr_v250", "tr_p3b", "tr_p3c"):
-            dpath = os.path.join(RULES_WORK, sub)
-            if os.path.isdir(dpath):
-                for fn in sorted(os.listdir(dpath)):
-                    if fn.endswith(".json"):
-                        merged_rules.update(json.load(open(os.path.join(dpath, fn), "r", encoding="utf-8")))
-        merged_rules.update(prev_ext)
+        if os.path.exists(rules_mod_path):
+            merged_rules = load_mod_rules_map(rules_mod_path)
+            merged_rules.update(rules_updates)
+            prev_ext = dict(merged_rules)
+        else:
+            prev_ext = {}
+            if os.path.exists(ext_path):
+                prev_ext.update(json.load(open(ext_path, "r", encoding="utf-8")))
+            prev_ext.update(rules_updates)
+            merged_rules = {}
+            for sub in ("tr_v250", "tr_p3b", "tr_p3c"):
+                dpath = os.path.join(RULES_WORK, sub)
+                if os.path.isdir(dpath):
+                    for fn in sorted(os.listdir(dpath)):
+                        if fn.endswith(".json"):
+                            merged_rules.update(json.load(open(os.path.join(dpath, fn), "r", encoding="utf-8")))
+            merged_rules.update(prev_ext)
         with open(ext_path, "w", encoding="utf-8", newline="\n") as f:
             json.dump(prev_ext, f, ensure_ascii=False, indent=2)
         write_rules_csv_aligned(
             r"data\campaign\rules.csv",
-            os.path.join(MOD, r"data\campaign\rules.csv"),
+            rules_mod_path,
             merged_rules,
         )
 
     if askonia_updates:
+        # Seed from current mod askoniaCrisis2.csv so untouched rules (e.g. v3.4.0) are never reverted!
         ask_mod_path = os.path.join(MOD, r"data\campaign\rules\askoniaCrisis2.csv")
         ask_cache = os.path.join(RULES_WORK, "tr_external", "tr_ext_askonia.json")
         os.makedirs(os.path.dirname(ask_cache), exist_ok=True)
-        merged_ask = {}
-        if os.path.exists(ask_cache):
-            merged_ask.update(json.load(open(ask_cache, "r", encoding="utf-8")))
+        if os.path.exists(ask_mod_path):
+            merged_ask = load_mod_rules_map(ask_mod_path)
+        else:
+            merged_ask = {}
+            if os.path.exists(ask_cache):
+                merged_ask.update(json.load(open(ask_cache, "r", encoding="utf-8")))
         merged_ask.update(askonia_updates)
         with open(ask_cache, "w", encoding="utf-8", newline="\n") as f:
             json.dump(merged_ask, f, ensure_ascii=False, indent=2)

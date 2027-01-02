@@ -1,0 +1,32 @@
+{
+	"baseHullId":"mudskipper",
+	"skinHullId":"mudskipper2",
+	"hullName":"Mudskipper Mk.II",
+	"hullDesignation":"Frigate",
+	"fleetPoints":4,
+	"ordnancePoints":30,
+	#"systemId":"",
+	"descriptionPrefix":"Một loạt cải hoán liều lĩnh đã được thực hiện nhằm quân sự hóa thân tàu vốn vô hại này. Nó nguy hiểm cho thủy thủ đoàn hay cho kẻ địch hơn vẫn là đề tài tranh cãi bất tận tại các quán bar bến cảng, nhưng những cải hoán kiểu này lại rất được hải tặc ưa chuộng để tạo ấn tượng về hỏa lực áp đảo.",
+	"tags":["pirate_bp"],
+	"tech":"Pirate",
+	"spriteName":"graphics/ships/mudskipper/mudskipper2.png",
+	"baseValueMult":2,
+	"removeHints":[CIVILIAN],
+	#"addHints":[],
+	"removeWeaponSlots":["WS 003"], 	# ids
+	"removeEngineSlots":[], 			# indices, as engine slots have no id in the .ship file
+	#"removeBuiltInMods":["civgrade"], 	# hullmod ids
+	"removeBuiltInWeapons":[], 			# weapon slot ids
+	"builtInMods":["ill_advised", "comp_storage"],
+	"builtInWeapons":{
+    },
+    "weaponSlotChanges":{
+		"WS 002":{
+			#"angle": 0,
+            #"arc": 210,
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+		}	
+	},
+}

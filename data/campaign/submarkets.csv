@@ -1,0 +1,23 @@
+id,name,faction,desc,script,icon,order
+open_market,"Chợ
+Công khai",,"Chợ công khai. Chỉ giao dịch hàng hợp pháp và phải chịu thuế. Độ ổn định càng cao, hàng hóa càng phong phú.
+
+Bán đủ một mặt hàng sẽ tạm thời giải quyết tình trạng khan hiếm.",com.fs.starfarer.api.impl.campaign.submarkets.OpenMarketPlugin,,0
+black_market,"Chợ
+Đen",pirates,"Chợ đen. Mua bán đủ mọi thứ và không mất thuế. Độ ổn định càng thấp, hàng hóa càng nhiều.
+
+Bán đủ một mặt hàng sẽ tạm thời giải quyết tình trạng khan hiếm.
+
+Giao dịch chợ đen dễ lọt vào mắt nhà chức trách, dẫn đến bị soi hàng và mất uy tín với phe cai quản - trừ khi bạn tắt máy phát tín hiệu (Transponder).
+
+Kết hợp mua bán hợp pháp làm ""bình phong"" cũng giúp giảm nguy cơ bị chú ý.",com.fs.starfarer.api.impl.campaign.submarkets.BlackMarketPlugin,graphics/factions/black_market.png,999
+storage,Kho lưu trữ,player,Kho chứa riêng dành cho tàu và hàng hóa của bạn.,com.fs.starfarer.api.impl.campaign.submarkets.StoragePlugin,graphics/factions/storage.png,1000
+generic_military,,,"Giao dịch với căn cứ quân sự của $theFaction.
+
+Vũ khí và trang bị quân sự có thể mua bán tại đây kể cả khi bị cấm ở chợ công khai. Ký hợp đồng ủy nhiệm và có uy tín cao với $theFaction sẽ mở ra nhiều trang bị cao cấp hơn.
+
+Nơi đây thu mua cả hàng cấm địa phương theo chính sách không hỏi nguồn gốc.
+
+Bán đủ một mặt hàng sẽ tạm thời giải quyết tình trạng khan hiếm.",com.fs.starfarer.api.impl.campaign.submarkets.MilitarySubmarketPlugin,,100
+local_resources,"Kho
+Tài nguyên",,,com.fs.starfarer.api.impl.campaign.submarkets.LocalResourcesSubmarketPlugin,,200
