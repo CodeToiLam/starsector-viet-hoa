@@ -1,0 +1,99 @@
+{
+  "AVIPTcheckCompletionCont": "Bạn ra tận cửa airlock tiễn vị VIP lên tàu con thoi riêng đang chờ sẵn. Làm vậy xem ra phải đạo hơn cả, nhất là khi khoản tiền công đã hứa vừa ting vào tài khoản.\n\n\"Viên sĩ quan này,\" vị khách hất hàm về phía người bạn cắt cử hầu hạ (thực chất là một sĩ quan tập sự xui xẻo bốc trúng que ngắn và bị khoác tạm bộ lễ phục bóng bẩy), \"làm việc tạm chấp nhận được, đủ để tôi cân nhắc ký giấy khen thưởng.\"\n\nNói rồi, vị khách chỉ buông gọn một tiếng, \"Thuyền trưởng,\" xoay gót bước ra khỏi tàu, theo sau là cả đoàn hành lý tự hành ngoan ngoãn lăn theo. Cửa airlock khép sập lại - giải thoát thật sự.",
+  "MOTRblurbBar": "Một nhóm thủy quân đánh thuê xăm trổ, mang cybermod cấp quân dụng, đang nốc một lượng rượu mạnh đáng báo động.",
+  "MOTRoptionBar": {
+    "o": [
+      "Ngồi vào bàn của đám lính đánh thuê xăm trổ xem hợp đồng của họ sắp hết chưa"
+    ]
+  },
+  "MOTRstart": {
+    "t": "Bạn chứng minh mình xứng đáng ngồi chung bàn bằng cách cạn một lượt 'Atmo Drops' - món rượu xoay quanh việc nốc cạn thứ rượu cay xè mắt càng nhanh càng tốt.\n\nĐám lính đánh thuê chắc chắn đã say, nhưng vẫn đủ tỉnh táo để né tránh chi tiết vì sao họ đang bị nhà chức trách địa phương điều tra.\n\nSau khi vài tên trong nhóm đứng dậy gọi thêm một lượt 'Orbital Bombardments', gã thủ lĩnh kéo bạn sang một bên và phác qua đề nghị. \"Chúng tôi có $motr_numberOfMarines bộ giáp, toàn lính kỳ cựu. Chiến được cả ngoài chân không lẫn trong khí quyển, từ một đến năm gee.\" Hắn nhếch mép trước ánh mắt của bạn, \"Được rồi, ba thôi. Bốn nếu đánh gọn và có thưởng.\" Bàn tay đầy sẹo phe phẩy gạt đi, \"Chuyện vặt!\"\n\n\"Quan trọng là tôi sẽ nhượng lại hợp đồng của cả đội với giá $motr_priceText Credits. Chẳng khác gì cho không, phải không? Cứ dùng chúng tôi vào việc, hoặc bán lại cho nơi khác, tôi chẳng quan tâm miễn là thuyền trưởng lôi được cả đám ra khỏi vụ rắc rối này. Sao nào?\"",
+    "o": [
+      "Mua hợp đồng lính thủy quân đánh thuê và lén đưa họ rời khỏi $entity.name",
+      "Từ chối đề nghị, nhưng ở lại uống một ly 'Orbital Bombardment' để làm dịu bầu không khí",
+      "Từ chối"
+    ]
+  },
+  "MOTRaccept": "Một thiết bị lạ mắt do đám lính đánh thuê đưa đã đánh lừa máy quét tự động của cảng vụ, khiến chúng tin rằng hai thùng container hàng kia chỉ chứa nửa thùng sỏi silicat nhiễm xạ nhẹ và chẳng có gì khác.\n\nSĩ quan hậu cần của bạn nhẹ nhàng đưa họ lên $shipOrFleet mà không gặp bất kỳ rắc rối nào.",
+  "MOTRplayerColonyAccept": "Chỉ bằng một lời nói, mọi phản đối từ cảng vụ lập tức biến mất, và sĩ quan hậu cần của bạn sắp xếp đưa đám lính đánh thuê - nhìn tả tơi sau một đêm rượu chè - lên $shipOrFleet vào sáng hôm sau.",
+  "MOTRdeclineDrink": "Bạn tỉnh dậy vào ngày hôm sau trong một căn phòng nhỏ ngay phía trên quán bar, chẳng nhớ nổi bằng cách nào mình lại lên được đây. Hôm qua uống thêm với đám lính đánh thuê mấy vòng nữa nhỉ, một? Hay ba?",
+  "MOTRstartPlayerColony": "Bạn chứng minh mình xứng đáng ngồi chung bàn bằng cách cạn một lượt 'Atmo Drops' - món rượu xoay quanh việc nốc cạn thứ rượu cay xè mắt càng nhanh càng tốt.\n\nĐám lính đánh thuê chắc chắn đã say, nhưng vẫn giữ được sự bình tĩnh đủ để né tránh chi tiết vì sao họ đang bị nhà chức trách địa phương điều tra - mà chính là nhà chức trách của bạn.\n\nSau khi vài tên trong nhóm đứng dậy gọi thêm một lượt 'Orbital Bombardments', gã thủ lĩnh kéo bạn sang một bên và phác qua đề nghị. \"Chúng tôi có $motr_numberOfMarines bộ giáp, toàn lính kỳ cựu. Phí lắm nếu chẳng được ra trận mà lại phải ngồi tù.\"\n\n\"Tôi nhượng lại hợp đồng của cả đội với giá $motr_priceText Credits. Chẳng khác gì cho không, phải không? Cứ dùng chúng tôi vào việc, hoặc bán lại cho nơi khác, tôi chẳng quan tâm. Dù sao thì,\" tay thủ lĩnh nháy mắt, \"Thuyền trưởng là ông chủ ở đây mà, phải không? Thuyền trưởng lôi được cả đám ra khỏi vụ này.\"",
+  "MOTRplayerColonyOptA": {
+    "o": [
+      "Mua hợp đồng. Dù sao thì bạn cũng là chủ ở đây."
+    ]
+  },
+  "MOTRplayerColonyOptB": {
+    "o": [
+      "\"Tôi có trách nhiệm ở đây. Tôi cần biết vì sao các anh dính rắc rối.\""
+    ]
+  },
+  "MOTRplayerColonyOptC": {
+    "o": [
+      "Gọi an ninh đến bắt giam đám lính đánh thuê."
+    ]
+  },
+  "MOTRplayerColonyOptD": {
+    "o": [
+      "Từ chối đề nghị, nhưng ở lại uống một ly 'Orbital Bombardment' để làm dịu bầu không khí"
+    ]
+  },
+  "MOTRplayerColonyAskWhy": "Tên thủ lĩnh nở một nụ cười cảnh giác.\n\n\"Không được đâu, sếp. Tôi lo cho anh em trong đội, từng người một, và họ cũng lo lại cho tôi. Quy tắc nó là vậy.\"\n\nBàn tay đó nhặt chiếc ly rỗng lên như định uống, khựng lại một nhịp, rồi đặt xuống bàn.\n\n\"Nếu sếp thấy buộc phải gọi MuniSec, thì cứ gọi MuniSec. Tôi không trách đâu.\"",
+  "MOTRplayerColonyNarc": {
+    "t": "Bạn ra lệnh qua thiết bị liên lạc cá nhân. Đội an ninh sẽ có mặt ngay thôi.\n\nTên thủ lĩnh lính đánh thuê thở dài, vẻ mặt bình thản chấp nhận số phận đến lạ.\n\n\"Cho bọn tôi làm nốt ly cuối này được không?\"",
+    "o": [
+      "Cho phép",
+      "Không cho phép"
+    ]
+  },
+  "MOTRplayerColonyNarcAllow": {
+    "t": "Nhóm thủy quân nổi loạn làm nốt cú 'orbital drop' cuối cùng và vẫn còn đang hò reo khi các sĩ quan an ninh tràn vào quán.\n\nNhững ánh mắt hoảng hốt lướt qua nhau, và những bàn tay thò về phía vũ khí giấu kín, nhưng đều dừng lại trước một cái phất tay nhỏ từ tên thủ lĩnh.\n\n\"Hết đường rồi, mấy anh em cứng cựa. Ngoan đi. Chúng ta đã có một chặng đường tuyệt vời, biết đâu một ngày nào đó lại được ra ngoài kia lần nữa.\"",
+    "o": [
+      "Rời đi"
+    ]
+  },
+  "MOTRplayerColonyNarcNo": {
+    "t": "Các sĩ quan an ninh tràn vào quán. Đám lính đánh thuê trao nhau những ánh mắt hoảng hốt, và những bàn tay đầy sẹo thò về phía vũ khí giấu kín.\n\nHọ đều dừng lại trước một cái phất tay nhỏ từ tên thủ lĩnh - kẻ ngồi nhìn bạn lần cuối với ánh mắt buồn bã.\n\n\"Hết đường rồi, mấy anh em cứng cựa. Ngoan đi; chúng ta đã có một chặng đường tuyệt vời.\"",
+    "o": [
+      "Rời đi"
+    ]
+  },
+  "MOTRplayerColonyDrink": "Bạn tỉnh dậy vào ngày hôm sau trong phòng nghỉ của đồn an ninh địa phương, đèn phòng được vặn dịu đi cho bạn đỡ chói mắt. Bạn chẳng nhớ nổi bằng cách nào mình lại tới được đây. Hôm qua uống thêm với đám lính đánh thuê mấy vòng nữa nhỉ, một? Hay ba?\n\nMột sĩ quan MuniSec cấp cao đứng nghiêm cứng đờ khi bạn loạng choạng bước ra cửa, lẩm bẩm vào máy liên lạc để gọi người tới đón.",
+  "rdsmBlurb": "\"Tôi cần tráo một datacore với một cái nằm trong tàn tích trên một hành tinh ngoài vùng Fringe, việc nhẹ thôi.\"",
+  "rdsmOfferOption": {
+    "o": [
+      "Hỏi về phi vụ tráo datacore 'nhẹ nhàng'"
+    ]
+  },
+  "rdsmOfferTextContact": {
+    "t": "\"Quan hệ hợp tác của chúng ta rất hiệu quả,\" người đó nói, \"Tôi tin bạn có thể xử lý gọn yêu cầu đơn giản của việc này.\"\n\nNgười đó gõ nhẹ lên datapad, gọi lên một bản đồ sao. \"Có một $rdsm_target bị bỏ hoang trên $rdsm_planetName thuộc hệ $rdsm_systemName, cách đây $rdsm_dist năm ánh sáng. Nó từng là tài sản của siêu tập đoàn $rdsm_megacorpName, dù suốt 200 chu kỳ qua chẳng ai còn bận tâm nữa.\"\n\n\"Tôi sẽ đưa bạn một datacore cùng sơ đồ chi tiết của $rdsm_target. Hãy tráo datacore của tôi lấy cái bạn tìm thấy theo đúng chỉ dẫn. Làm sao cho thật tự nhiên, như thể nó chưa từng bị đụng tới kể từ thời Collapse.\"\n\n\"Nếu ở khu thuộc địa đó còn thứ gì khác để vơ vét thì cứ tự nhiên. Điều duy nhất tôi quan tâm là datacore của tôi nằm đúng chỗ và cái gốc được mang về giao cho tôi. Bạn sẽ nhận $rdsm_reward Credits khi mang datacore về đây.\"",
+    "o": [
+      "\"Có gì trong datacore này mà quan trọng đến vậy?\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "rdsmOfferTextContactDeciv": {
+    "t": "\"Quan hệ hợp tác của chúng ta rất hiệu quả,\" người đó nói, \"Tôi tin bạn có thể xử lý gọn yêu cầu đơn giản của việc này.\"\n\nNgười đó gõ nhẹ lên datapad, gọi lên một bản đồ sao. \"Có một $rdsm_target bị bỏ hoang trên $rdsm_planetName thuộc hệ $rdsm_systemName, cách đây $rdsm_dist năm ánh sáng. Nó từng là tài sản của siêu tập đoàn $rdsm_megacorpName, dù suốt 200 chu kỳ qua chẳng ai còn bận tâm nữa.\"\n\n\"Tôi sẽ đưa bạn một datacore cùng sơ đồ chi tiết của $rdsm_target. Hãy tráo datacore của tôi lấy cái bạn tìm thấy theo đúng chỉ dẫn. Làm sao cho thật tự nhiên, như thể nó chưa từng bị đụng tới kể từ thời Collapse.\"\n\n\"Nếu ở khu thuộc địa đó còn thứ gì khác để vơ vét thì cứ tự nhiên. Điều duy nhất tôi quan tâm là datacore của tôi nằm đúng chỗ và cái gốc được mang về giao cho tôi. À, còn một chuyện nữa...\"",
+    "o": [
+      "\"Tiền công?\"",
+      "Tiếp tục"
+    ]
+  },
+  "rdsmOfferTextContactDeciv2b": {
+    "t": "Người đó nhếch mép cười đầy thèm khát, \"Phải rồi, tất nhiên. Bạn sẽ nhận $rdsm_reward Credits khi quay về giao datacore.\"\n\n\"Tuy nhiên, bạn nên biết là có báo cáo về đám decivs trên $rdsm_marketName. Chúng có thể... hung hãn đấy. Tôi khuyên bạn nên mang theo ít nhất $rdsm_marinesReq để đảm bảo an toàn cho chiến dịch.\"",
+    "o": [
+      "\"Sao lại phải tráo, không lấy thẳng datacore luôn cho xong?\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "rdsmOfferTextContactDeciv2": {
+    "t": "\"Tuy nhiên, bạn nên biết là có báo cáo về đám decivs trên $rdsm_marketName. Chúng có thể... hung hãn đấy.\" Người đó nhếch mép cười đầy vẻ săn mồi, rồi nói \"Tôi khuyên bạn nên mang theo ít nhất $rdsm_marinesReq để đảm bảo an toàn cho chiến dịch.\"\n\n\"Bạn sẽ nhận $rdsm_reward Credits khi mang datacore về cho tôi.\"",
+    "o": [
+      "\"Có gì trong datacore này mà quan trọng đến vậy?\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  }
+}

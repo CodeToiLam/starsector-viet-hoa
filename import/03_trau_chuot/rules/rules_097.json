@@ -1,0 +1,142 @@
+{
+  "mercs_leavingOptions": {
+    "o": [
+      "Thuyết phục vị sĩ quan gia hạn hợp đồng",
+      "Chúc họ thuận buồm xuôi gió trên chặng đường mới",
+      "Mắng họ một trận vì tội phản bội"
+    ]
+  },
+  "mercs_convincedOpt": {
+    "t": "Bằng tài ăn nói cuốn hút đánh thẳng vào tham vọng và cái tôi của họ - kèm lời ẩn ý rằng vận may sắp đến - bạn đã thuyết phục được người này ký gia hạn hợp đồng.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "mercs_letGoOpt": {
+    "t": "Bạn đón nhận quyết định đó dứt khoát, chuyên nghiệp, xã giao vài câu rồi tắt máy.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "mercs_letGoOptJerk": {
+    "t": "Tên đánh thuê chẳng vui vẻ gì khi bị mắng, thể hiện qua việc họ ngắt liên lạc ngay giữa lúc bạn đang gay gắt công kích tổ tiên của họ.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "delivery_checkCompletion": {
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "delivery_completedButNoDocking": "Hiện tại bạn không thể hoàn thành hợp đồng giao hàng.",
+  "dmi_bountyHunterText": {
+    "t": "\"$entity.dmi_name gửi lời hỏi thăm của $entity.dmi_hisOrHer,\" tên $entity.dmi_hunter gầm gừ. \"Nếu không nhớ $entity.dmi_himOrHer, biết đâu mày còn nhớ lô hàng $entity.dmi_commodity được giao cho.\"\n\nKênh liên lạc tắt ngúm trong tiếng rè.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "psi_pilotGreeting": {
+    "t": "$personName nhìn bạn từ đầu đến chân. Qua màn hình liên lạc, có thể thấy $personFirstName được sửa chữa tốt hơn hẳn người đồng đội spacer, gần như trông tự nhiên. \"Vậy là,\" người ấy nói, \"bạn biết chuyện rồi.\" Người ấy thở dài, rồi lẩm bẩm: \"Giá mà lão già spacer kia chịu ngậm miệng...\"\n\n\"Dù sao, tôi chẳng bận tâm bạn tìm rắc rối ở đâu. Nhưng nói trước, bạn không phải người đầu tiên lần theo dấu tôi. Tọa độ hành tinh này đáng giá với bạn bao nhiêu?\"",
+    "o": [
+      "Mặc cả giá với $personName",
+      "\"Thôi bỏ đi.\" Ngắt liên lạc"
+    ]
+  },
+  "psi_pilotGreetingTalkedTo": {
+    "t": "\"Lại quay lại rồi à. Sẵn sàng bàn chuyện Credits chưa?\"",
+    "o": [
+      "Mặc cả giá với $personName",
+      "\"Thôi bỏ đi.\" Ngắt liên lạc"
+    ]
+  },
+  "psi_pilotBarter": {
+    "t": "Bạn mặc cả giá cả, nhấn mạnh rằng hành tinh đỏ đó (nghe đồn) có lực lượng thù địch, và hơn nữa đối phương đã bán tin này cho kẻ khác rồi. \"Ừ, ừ,\" viên phi công cười, \"nhưng tôi lạ gì mà không hiểu đám thuyền trưởng các anh? Mê bí ẩn lắm, không bao giờ chịu để yên như lẽ ra bọn tôi nên làm.\"\n\nCuối cùng hai bên chốt giá $psi_credits cho thông tin của viên phi công.",
+    "o": [
+      "Trả $psi_credits để lấy tọa độ hành tinh đỏ bí ẩn",
+      "Từ chối"
+    ]
+  },
+  "psi_payPilot": "Bạn chuyển Credits và nhận lại tọa độ. \"Rất vui được biết bạn.\"\n\n$personName không đợi bạn kịp đáp đã kết thúc cuộc gọi.",
+  "psi_redPlanetOpenDialog": "$shipOrFleet của bạn tiến đến $entityName.\n\nCảm biến gặp khó khăn khi phân tích siêu cấu trúc mỏng manh bao phủ toàn bộ bề mặt hành tinh. Sĩ quan cảm biến chủ động điều chỉnh một số thông số lạ cho dữ liệu giao thoa kế; các chỉ báo chuyển xanh và vài giây sau, AI phụ bước đầu xác định được một trường năng lượng ổn định ở quy mô hành tinh với những đặc tính hết sức khác thường.",
+  "psi_defenderDesc": "Khi $shipOrFleet của bạn tiến lại gần hơn, cảm biến phát hiện nhiều mục tiêu đang bay lên từ đáy sâu đỏ đục.",
+  "psi_continuePostDefenders": {
+    "t": "$shipOrFleet của bạn áp sát $entityName mà không gặp thêm sự cố.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "psi_beatDefenders": {
+    "t": "Quét sâu hơn cho thấy trường năng lượng không đồng nhất - có lẽ do nguồn điện đang cạn dần - và cầu tàu bắt được tín hiệu cầu cứu phát từ bề mặt.\n\nTín hiệu phát lặp lại, méo mó như thiết bị đã cũ. Bạn nghe được đủ để biết một phần đội nghiên cứu bị mắc kẹt tại đây - trong cơ sở nghiên cứu bí mật của Tri-Tachyon - sau khi hệ thống phòng thủ hoàn toàn tự động quá coi trọng một số chỉ thị dự phòng an ninh của ban lãnh đạo. Sau một trong các cuộc Chiến tranh AI, hệ thống kết luận rằng cần bắn hạ mọi tàu tìm cách rời hành tinh.",
+    "o": [
+      "Cử đội trục vớt xuống cơ sở",
+      "Rời đi"
+    ]
+  },
+  "psi_exploreFacility": {
+    "t": "Một chiếc tàu con nhỏ gắn khiên độ chế lao lọt qua khe hở của trường năng lượng, hạ cánh an toàn ngay trung tâm điều khiển và tắt hẳn tấm khiên sau khi đột nhập. Các tàu con mang thiết bị nặng lập tức phóng xuống, và chiến dịch trục vớt nhanh chóng bắt đầu.",
+    "o": [
+      "Chọn lọc chiến lợi phẩm"
+    ]
+  },
+  "salRuins_scattered": {
+    "t": "Những mái vòm vỡ nát rải rác trên bề mặt hành tinh, biết đâu vẫn giấu những kho đồ quý giá bị lãng quên.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuins_widespread": {
+    "t": "Những khu phế tích trải rộng, tín hiệu phóng xạ và tiếng vọng radar đặc trưng của cấu trúc cerametal hiện lên khắp $marketName - dấu tích một nỗ lực định cư nhỏ nhưng bài bản cuối thời Domain.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuins_extensive": {
+    "t": "Những thành phố đổ nát trải khắp bề mặt $marketName. Từ phần lõi vỡ nát, những con đường đầy hố bom và đường ray magrail sập đổ lan ra, cùng bộ khung nhà máy, mái vòm thủy canh và tháp liên lạc.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuins_vast": {
+    "t": "$marketName phủ đầy tàn tích mênh mông: thành phố, nhà máy, hầm mỏ, nông trại và nhà cửa. Thi thể nằm la liệt giữa vật liệu, hàng hóa, công cụ và vũ khí còn có thể trục vớt. Thế giới này là nấm mồ chôn vùi tham vọng bá quyền và công cuộc thuộc địa hóa thiên hà của Domain.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuins_alreadyExplored": "Các tàn tích trên $marketName đã bị vét sạch mọi thứ dễ lấy; muốn khai thác sâu hơn cần phải xây dựng hiện diện lâu dài.",
+  "salRuinsGG_scattered": {
+    "t": "Những đài nổi chìm dần rải rác giữa tầng mây của $marketName, biết đâu vẫn giấu những kho đồ quý giá.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuinsGG_widespread": {
+    "t": "Khắp tầng mây $marketName là những đài quỹ đạo thấp, nơi cảm biến ghi nhận nguồn phóng xạ cùng tiếng ping radar rè đặc trưng của cerametal tạo bọt. Đây là dấu tích của một nỗ lực định cư nhỏ nhưng có tổ chức vào cuối thời kỳ bành trướng của Domain.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuinsGG_extensive": {
+    "t": "Những thành phố và nhà máy nổi đổ nát hiện ra giữa tầng mây $marketName, từ từ chìm xuống vực sâu nghiền nát, kéo theo những sợi cáp neo dài hàng kilômét. Các nhà máy quỹ đạo thấp, khu nhà ở dạng vòng và trạm tiếp sóng dần bị lực cản khí quyển kéo xuống; đôi khi chúng bùng cháy ngoạn mục, vạch một đường sáng ngang bề mặt hành tinh cuộn xoáy.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuinsGG_vast": {
+    "t": "Tầng mây $marketName ngập tràn tàn tích rộng lớn của những thành phố nổi trên trời: nông trại, khu cư trú và đầu mối giao thông giờ như những viên ngọc đã chết, lủng lẳng trên các sợi cáp gần như vô hình. Nhà máy quỹ đạo thấp, vòng sinh hoạt và trạm truyền tải điện lấp lánh trong ánh chạng vạng; dòng mảnh vỡ liên tục mắc vào khí quyển, rạch những vệt lửa trên bề mặt hành tinh. Thi thể nằm la liệt giữa vật liệu, hàng hóa, công cụ và vũ khí còn có thể trục vớt. Thế giới này là nấm mồ bão tố chôn vùi tham vọng bá quyền và công cuộc thuộc địa hóa thiên hà của Domain.",
+    "o": [
+      "Thám hiểm tàn tích"
+    ]
+  },
+  "salRuinsGG_alreadyExplored": "Các tàn tích ở quỹ đạo thấp quanh $marketName đã bị vét sạch mọi thứ dễ tiếp cận. Khai thác tiếp cần có hiện diện lâu dài.",
+  "salRuins_hostileNearby": "Một hạm đội địch gần đó đang bám sát bạn, không thể thám hiểm hành tinh lúc này.",
+  "salRuins_noHostileNearby": "Dù khai thác lâu dài tàn tích đòi hỏi lập thuộc địa, một đội trục vớt vẫn có thể vào tìm những thứ giá trị ngay lúc này.",
+  "zig_cacheOpenDialog": "$shipOrFleet của bạn tiến lại gần một cụm container hàng có lớp chắn bọc trôi dạt cô độc giữa không gian. Chúng không mang thẻ định danh, không có phù hiệu, cũng chẳng có Transponder phản hồi.\n\nMột luồng neutrino năng lượng cao ổn định từ một chiếc container bị văng ra xa khỏi cụm chính quét qua cảm biến của bạn theo từng nhịp xoay của nó; hẳn một buồng chứa vật chất ngoại lai nào đó đã hỏng hóc sau nhiều chu kỳ - hay hàng thập kỷ? - kể từ khi nó bị bỏ lại nơi này.",
+  "zig_beaconOpenDialog": {
+    "t": "Một phao cảnh báo tự động bị bỏ lại đang phát ra âm thanh rên rỉ méo mó xen giữa các kênh liên lạc chính thức.\n\nSĩ quan thông tin báo cáo hệ thống an ninh còn sót lại của phao vừa tung ra một nỗ lực xâm nhập phần mềm, nhưng đã bị vô hiệu hóa dễ dàng.",
+    "o": [
+      "Rời đi"
+    ]
+  },
+  "zig_encounterDescScanned": "Khối kiến trúc cỡ Capital trước mặt mang nhiều đặc trưng của tàu Phase, nhưng tổng thể thiết kế lại dị thường đến rợn người.\n\nQuanh nó còn lơ lửng những điểm phát xạ EM nhỏ mà sáng gắt. \"-Chỉ giao thoa một phần với quang phổ khả kiến,\" sĩ quan cảm biến báo cáo. Chúng chợt lóe lên rồi tan biến trong vùng không gian ôm lấy con tàu bí ẩn. Đài chỉ huy xì xào đoán già đoán non: một kiểu Shield mới? Hay nhịp đốt động cơ vi vệ tinh? Sĩ quan cảm biến chỉ lặng lẽ lắc đầu.\n\nTâm trí bạn bỗng lơ đãng khi một dư âm mơ hồ tựa tiếng nhạc từ cõi xa xăm len lỏi vào đầu - như có cả một dàn hợp xướng đang ngân vang tận phương trời nào, bị cơn gió vô tình thổi vẳng lại. Nhưng hễ bạn cố lắng tai bắt lấy giai điệu ấy, dư âm liền tuột khỏi tầm tay rồi tan biến. Bạn chợt giật mình nhận ra cả đài chỉ huy đang nhìn chằm chằm vào mình, nín thở chờ mệnh lệnh tiếp theo."
+}

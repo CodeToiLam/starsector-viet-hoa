@@ -1,0 +1,310 @@
+{
+  "resupplyOpenComms": {
+    "t": "\"Rất vui được gặp ngài, $playerSirOrMadam,\" $PersonLastName nói với nụ cười tươi.\n\n\"Khoang hàng chúng tôi chất đầy mọi thứ $shipOrFleet của ngài có thể cần. Chỉ cần ra lệnh là chúng tôi bắt đầu chuyển hàng ngay.\"",
+    "o": [
+      "\"Bắt đầu chuyển hàng đi, $rank.\"",
+      "Ngắt kênh liên lạc"
+    ]
+  },
+  "resupplyOpenCommsAlreadyGave": {
+    "t": "\"Sao trời sáng rõ, $playerSirOrMadam,\" $Rank $PersonLastName nói.\n\n\"Chúng tôi đã giao hết những gì có trong tay rồi, thuyền trưởng. Chẳng mấy chốc chúng tôi sẽ Burn về căn cứ.\"",
+    "o": [
+      "\"Muốn kiếm thêm ít credits không? (bán)\"",
+      "\"Chúc $rank Burn thuận lợi.\""
+    ]
+  },
+  "csf_giveResourcesSel": {
+    "t": "\"Rõ thuyền trưởng, rất hân hạnh,\" người đó nói.\n\nChẳng mấy chốc màn hình chính đài chỉ huy tràn ngập bầy drone vận tải cùng các đội điều phối viên huấn luyện trong môi trường không trọng lực. Sĩ quan tác chiến của bạn điều hành cảnh hỗn loạn có kiểm soát ấy thật bình tĩnh và hiệu quả, rồi báo hoàn tất chuyển hàng trước cả khi hết một ca trực.",
+    "o": [
+      "\"Muốn kiếm thêm ít Credits không? (bán)\"",
+      "\"Cảm ơn. Chúc $rank Burn thuận lợi.\""
+    ]
+  },
+  "csf_sellStuffOptResupplyFleet": {
+    "o": [
+      "\"Muốn kiếm thêm credits không? Tôi cần bán bớt hàng dư.\""
+    ]
+  },
+  "csf_sellStuffOptOther": {
+    "o": [
+      "\"Sắp quay về Core Worlds à? Tôi có thể bán ít hàng cho thuyền trưởng.\""
+    ]
+  },
+  "sellStuffToFleetSelSupport": {
+    "t": "\"Tôi rất sẵn lòng, $playerSirOrMadam,\" $personLastName nói.\n\n\"Vì ngài tài trợ cho chiến dịch này nên chi phí vận hành của tôi thấp. Tôi có thể đưa ra mức giá hợp lý cho hàng hóa dư thừa hơn hẳn đám trục vớt thông thường.\"",
+    "o": [
+      "Chọn hàng hóa để chuyển",
+      "\"Để dịp khác vậy.\""
+    ]
+  },
+  "sellStuffToFleetSelScav": {
+    "t": "\"Ồ, được chứ, được chứ. Lúc nào cũng vui được giúp đỡ một anh em vũ trụ.\"\n\n$PersonLastName ra vẻ vô cùng thông cảm, rồi nói thêm: \"Chắc thuyền trưởng cũng hiểu, với giá nhiên liệu và nguy cơ hải tặc thế này, tôi buộc phải trả giá thấp hơn thị trường một chút...\"",
+    "o": [
+      "Chọn hàng hóa để chuyển",
+      "\"Để dịp khác vậy.\""
+    ]
+  },
+  "sellStuffToFleetSelScavHostile": {
+    "t": "Người đó rít nhẹ qua kẽ răng.\n\n\"Bình thường thì ta đồng ý ngay,\" đối phương nói. \"Nhưng ta ghét cay ghét đắng ngươi. Nên, không.\"",
+    "o": [
+      "Ngắt kênh liên lạc"
+    ]
+  },
+  "SellToFleetFinishedSupport": {
+    "t": "\"Rất vui được làm ăn với $playerSirOrMadam.\"\nOR\n\"Giao dịch thành công, $playerSirOrMadam.\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "SellToFleetFinishedScav": {
+    "t": "\"Rất vui được làm ăn với thuyền trưởng.\"\nOR\n\"Giao dịch thành công, thuyền trưởng.\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "taskForceOpenComms": "\"Kênh liên lạc đã mở, $playerSirOrMadam,\" $Rank $PersonLastName chào điều lệnh.\n\n\"Hạm đội của tôi sẵn sàng nhận lệnh.\"",
+  "taskForceOpenCommsReturn": {
+    "t": "\"Kênh liên lạc đã mở, $playerSirOrMadam,\" $Rank $PersonLastName chào điều lệnh.\n\n\"Chúng tôi đã chạm giới hạn hoạt động, hạm đội đang quay về căn cứ.\"",
+    "o": [
+      "\"Chúc $rank Burn thuận lợi.\""
+    ]
+  },
+  "taskForceOptionsFollow": {
+    "o": [
+      "\"Tôi muốn thuyền trưởng đi theo $shipOrFleet của tôi.\""
+    ]
+  },
+  "taskForceOptionsStay": {
+    "o": [
+      "\"Giữ nguyên vị trí tại đây.\""
+    ]
+  },
+  "taskForceOptionsExtend": {
+    "o": [
+      "Sắp xếp kéo dài thời gian hoạt động của hạm đội thêm 60 ngày"
+    ]
+  },
+  "taskForceOptionsCutComms": {
+    "o": [
+      "Ngắt kênh liên lạc"
+    ]
+  },
+  "csf_followMeSel": {
+    "t": "\"Rõ, chúng tôi sẽ bám sát hành trình.\"",
+    "o": [
+      "Ngắt kênh liên lạc"
+    ]
+  },
+  "csf_staySel": {
+    "t": "\"Rõ, chúng tôi sẽ giữ nguyên vị trí.\"",
+    "o": [
+      "Ngắt kênh liên lạc"
+    ]
+  },
+  "csf_extendSel": "\"Rõ, thuyền trưởng,\" người đó nói. \"Chúng tôi sẽ phải dè sẻn một ít vật tư, nên chuyến Burn về căn cứ sẽ khá chật vật, nhưng vẫn có thể duy trì mức sẵn sàng chiến đấu tương đương thêm 60 ngày nữa.\"",
+  "DEVplayerColonyMenuOpt": {
+    "o": [
+      ">> (dev) player colony dev/test options"
+    ]
+  },
+  "SD7SleoToOwnColonyDEV": {
+    "o": [
+      "Give player Leonidas and set not resolved (to test)"
+    ]
+  },
+  "DEVplayerColonyMenuBack": {
+    "o": [
+      "Quay lại"
+    ]
+  },
+  "SD7SleoToOwnColonyDEVsel": "Done.",
+  "DEVqarasOpt": {
+    "o": [
+      ">> (dev) Qaras / K-O Jove / player weapon test options"
+    ]
+  },
+  "DEVqarasOptSel": {
+    "o": [
+      "Show K-O Jove",
+      "Set player chose to talk to Jove re Macario post Askonia Crisis 2",
+      "Set AskoniaStandoffCompleted to true so you can hunt down Macario",
+      "CHOOSE YOUR WEAPON",
+      "Set Reynard Hannan 'gift' of Macario to true",
+      "unset Jove away",
+      "Quay lại"
+    ]
+  },
+  "DEVqarasUnsetJoveAway": "done",
+  "DEVqarasReynardGift": "Done. If you jump immediately to talking to K-O Jove, it's as if Reynard sent you here after a post-SDR conversation.",
+  "DEVqarasShowKOJove": "Done.",
+  "DEVqarasSetJoveMacarioSel": "Done.",
+  "DEVqarasSetAskoniaStandoffDone": "Done.\n\nIf you haven't actually finished the Askonia Crisis 2, this WILL mess with things. This is ONLY to be used to test SDSW / Spiders Web",
+  "DEVqarasChooseWeapon": {
+    "t": "What'll it be, pardner?\n\n(any previous selection will be automatically unset)",
+    "o": [
+      "Grenades",
+      "Pistol",
+      "Knife",
+      "Poison Spray",
+      "Monofiliment Wire",
+      "None",
+      "Sword"
+    ]
+  },
+  "DEVqarasChooseGrenade": "selected GRENADES",
+  "DEVqarasChoosePistol": "selected PISTOL",
+  "DEVqarasChooseKnife": "selected KNIFE",
+  "DEVqarasChooseSpray": "selected SPRAY",
+  "DEVqarasChooseWire": "selected WIRE",
+  "DEVqarasChooseNone": "selected NONE",
+  "DEVqarasChooseSword": "selected SWORD",
+  "DEVretirementTestsOption": {
+    "o": [
+      ">> (dev) retirement test options"
+    ]
+  },
+  "DEVretirementTestParent": {
+    "o": [
+      "test retirement dialog as if via Ext Mode",
+      "test retirement dialog as if via Historian",
+      "set good rep with all factions and all misc flags",
+      "set Luddic Faithful max (mutually exclusive)",
+      "set Luddic Pather max (mutually exclusive) ",
+      "set Gens Hannan favor (mutually exclusive)",
+      "set Gens Kato favor (mutually exclusive)",
+      "set Gens Yaribay favor (mutually exclusive)",
+      "Rời đi"
+    ]
+  },
+  "DEVretirementFlagsA": "Set everything for you.\n\nRemember:\n- faction commissions are still up to you.\n- Persean League membership is also up to you\n- having 1 or more colonies is also on you",
+  "DEVretirementFlagsHannan": "Done. Gens Hannan 4 ever.\nMake sure you're commission w/ PL btw",
+  "DEVretirementFlagsKato": "Done. Gens Kato 4 ever.\nMake sure you're commission w/ PL btw",
+  "DEVretirementFlagsYaribay": "Done. Gens Yaribay 4 ever.\nMake sure you're commission w/ PL btw",
+  "DEVretirementTest": {
+    "t": "Đã đến lúc phải đối mặt với sự thật, bạn không còn như xưa nữa.\n\nNhững chu kỳ đè nặng lên bạn. Các pha cơ động chiến đấu làm xương cốt kêu răng rắc và làn da bạn sạm đi vì bức xạ từ những vì sao xa xôi mà ánh sáng ngày một mờ dần trong mắt bạn.\n\nNhưng những gì bạn đã chứng kiến! Công trình của những đế chế đã diệt vong, gương mặt non nớt của thủy thủ mới trong nhiệm vụ đầu tiên; những tia laser chiến thuật lấp lánh giữa mảnh vỡ của các trận chiến bị lãng quên.\n\nBạn đã sống một cuộc đời vượt xa trí tưởng tượng của những kẻ bị trói buộc trên mặt đất. Nhưng đó là một cuộc đời đầy khắc nghiệt.",
+    "o": [
+      "Chọn một nơi để nghỉ hưu thanh thản",
+      "Không! Mọi thứ không nhất thiết phải kết thúc"
+    ]
+  },
+  "DEVretirementTestH": "Câu chuyện của bạn có thể khép lại tại đây, người du hành giữa các vì sao. Bạn có thể nghỉ hưu, tận hưởng cuộc sống và cuối cùng được nghỉ ngơi.\n\nCâu hỏi là, ở đâu và như thế nào?",
+  "BeginRetirement": {
+    "t": "Đã đến lúc phải đối mặt với sự thật, bạn không còn như xưa nữa.\n\nNhững chu kỳ đè nặng lên bạn. Các pha cơ động chiến đấu làm xương cốt kêu răng rắc và làn da bạn sạm đi vì bức xạ từ những vì sao xa xôi mà ánh sáng ngày một mờ dần trong mắt bạn.\n\nNhưng những gì bạn đã chứng kiến! Từ chết chóc đến kỳ quan; công trình của những đế chế đã diệt vong và gương mặt non nớt của thủy thủ mới trong nhiệm vụ đầu tiên; những tia laser chiến thuật lấp lánh giữa mảnh vỡ của các trận chiến bị lãng quên.\n\nBạn đã sống một cuộc đời vượt xa trí tưởng tượng của những kẻ bị trói buộc trên mặt đất. Nhưng đó là một cuộc đời đầy khắc nghiệt.",
+    "o": [
+      "Chọn một nơi để nghỉ hưu thanh thản",
+      "Không! Mọi thứ không nhất thiết phải kết thúc"
+    ]
+  },
+  "retire_gracefullySel": "Câu chuyện của bạn có thể khép lại tại đây, người du hành giữa các vì sao. Đã đến lúc tận hưởng quãng đời nghỉ hưu rồi.\n\nCâu hỏi là, ở đâu và như thế nào?",
+  "retire_optionOwn": {
+    "o": [
+      "An cư với tư cách lãnh đạo thuộc địa của bạn"
+    ]
+  },
+  "retire_optionOwnPlural": {
+    "o": [
+      "An cư với tư cách lãnh đạo các thuộc địa của bạn"
+    ]
+  },
+  "retire_optionLuddicA": {
+    "o": [
+      "Có lẽ một trang trại êm đềm trên Gilead"
+    ]
+  },
+  "retire_optionLuddicB": {
+    "o": [
+      "Một điền trang rộng lớn trên Tartessus"
+    ]
+  },
+  "retire_optionQaras": {
+    "o": [
+      "Một căn penthouse bọc giáp trên Qaras"
+    ]
+  },
+  "retire_optionChalcedon": {
+    "o": [
+      "Một am ẩn tu trên Chalcedon, xa lánh mọi ảnh hưởng tha hóa"
+    ]
+  },
+  "retire_optionTT": {
+    "o": [
+      "Bạn nhớ tới lâu đài trên đỉnh núi của Arroyo... sao không tự mua một cái nhỉ?"
+    ]
+  },
+  "retire_optionGalatia": {
+    "o": [
+      "Học viện Galatia có thể cần một giáo sư mới - Nghiên cứu Chiến tranh Không gian Đương đại chăng?"
+    ]
+  },
+  "retire_optionHegemonyCom": {
+    "o": [
+      "Có lẽ học viện hải quân Hegemony tại Coatl cần một giảng viên mới?"
+    ]
+  },
+  "retire_optionLeagueFikenhild": {
+    "o": [
+      "Fikenhild khá dễ chịu đấy. Có lẽ một căn hộ xa hoa trên đỉnh một đại kiến trúc..."
+    ]
+  },
+  "retire_optionLeagueKazeronHannan": {
+    "o": [
+      "Kazeron là trung tâm văn hóa, công nghiệp và chính trị..."
+    ]
+  },
+  "retire_optionLeagueKazeronKato": {
+    "o": [
+      "Kazeron là trung tâm văn hóa, công nghiệp và chính trị..."
+    ]
+  },
+  "retire_optionLeagueKazeronYaribay": {
+    "o": [
+      "Kazeron là trung tâm văn hóa, công nghiệp và chính trị..."
+    ]
+  },
+  "retire_optionLeagueOwn": {
+    "o": [
+      "An cư với tư cách Demarchon của thuộc địa bạn"
+    ]
+  },
+  "retire_optionLeagueOwnPlural": {
+    "o": [
+      "An cư với tư cách Demarchon của các thuộc địa bạn"
+    ]
+  },
+  "retire_optionIndieAsharu": {
+    "o": [
+      "Những đụn cát bất tận của Asharu đang vẫy gọi..."
+    ]
+  },
+  "retire_optionIndieNovaMaxios": {
+    "o": [
+      "Nova Maxios, kiêu hãnh và tự do"
+    ]
+  },
+  "retire_optionNeutral": {
+    "o": [
+      "Một nơi nào đó thoải mái, trung lập, và trên hết là ẩn danh"
+    ]
+  },
+  "retire_optionNoCydonia": {
+    "o": [
+      "Nghĩ lại thì, có lẽ tôi sẽ liên lạc với Cydonia"
+    ]
+  },
+  "retire_optionNo": {
+    "o": [
+      "Không! Mọi thứ không nhất thiết phải kết thúc"
+    ]
+  },
+  "retire_optionNoHistorian": {
+    "o": [
+      "Không, thôi bỏ đi"
+    ]
+  },
+  "RetireGileadSel": {
+    "t": "Gilead.\n\nMột thế giới xanh tươi, một thế giới của con người - nơi đối lập hoàn toàn với cái chết và giá lạnh ngoài không gian. Chung quanh là ân phúc của sự sống.",
+    "o": [
+      "Tiếp tục"
+    ]
+  }
+}

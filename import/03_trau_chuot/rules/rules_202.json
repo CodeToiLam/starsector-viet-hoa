@@ -1,0 +1,120 @@
+{
+  "rdsmOfferAsk1": {
+    "t": "\"Tôi tưởng bạn phải biết không nên hỏi chuyện đó chứ,\" người đó nở một nụ cười nhạt. \"Hay là bạn sợ rủi ro cho $shipOrFleet và danh tiếng của mình? Tôi không nghĩ bạn nhát gan đâu, nhưng tôi sẽ chiều lòng bạn lần này.\"\n\n\"Tôi có tin tình báo cho biết datacore đó chứa thông số của một quy trình công nghiệp ít người biết, nhỉnh hơn một chút so với các phương pháp phổ thông. Nếu không có kiến thức chuyên môn thì khó mà nhận ra giá trị của nó. Tìm được người mua đủ sức tận dụng quy trình thay thế này cũng khó không kém. Nhưng vận may đang đứng về phía tôi, và tôi sẵn lòng chia một phần lợi nhuận dự kiến để trả công cho bạn.\"\n\n\"Hài lòng chưa?\"",
+    "o": [
+      "\"Sao lại phải tráo, không lấy thẳng datacore luôn cho xong?\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "rdsmOfferAsk2": {
+    "t": "Người đó đảo mắt ngán ngẩm. \"Để cái quy trình bên trong trông như một phát minh mới,\" người đó nói chậm rãi, như đang giải thích cho một đứa trẻ.\n\n\"Lõi bị tráo vào sẽ sớm được một tay nhặt rác tìm thấy; hắn sẽ phát hiện bên trong chỉ chứa quy trình phổ thông chứ không phải cái độc đáo mà $rdsm_megacorpName thực sự phát triển. Điều này tạo ra bằng chứng thuyết phục để 'chứng minh' rằng quy trình kia là một phát kiến độc nhất, giúp việc đăng ký bằng sáng chế tại các thế lực còn coi trọng chuyện đó trong Sector trở nên béo bở hơn nhiều.\"\n\n\"Cuối cùng cũng chỉ quy về Credits thôi, $playerName. Về phía bạn, là $rdsm_reward Credits. Và đó là tất cả những gì bạn cần quan tâm. Hiểu chưa?\"",
+    "o": [
+      "\"Nhưng nếu ai đó tìm được một bản sao khác của quy trình từ $rdsm_megacorpName thì sao?\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "rdsmOfferAsk3": {
+    "t": "\"Bạn không chịu buông tha đúng không?\"\n\nNgười đó thở dài. \"Khách mua của tôi sẽ đơn giản tuyên bố rằng họ đã làm giả cái phát hiện thứ hai giả định đó để phá hoại bằng sáng chế.\"",
+    "o": [
+      "\"Và cái bản sao giả định đó lại được tìm thấy trước cả khi datacore giả được phát hiện...\""
+    ]
+  },
+  "rdsmOfferAsk4": {
+    "t": "\"Tôi sẽ thu xếp để một tay nhặt rác vô tình sớm phát hiện cái datacore bạn để lại,\" người đó gắt lên, sự kiên nhẫn gần như cạn kiệt. \"Hiển nhiên rồi.\"\n\n\"Nói thế đủ rồi. Làm hay không làm?\"",
+    "o": [
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "rdsmPrintHostilesText": "Một hạm đội thù địch gần đó đang bám sát nhất cử nhất động của bạn, khiến chiến dịch đổ bộ xuống mặt đất là bất khả thi.",
+  "rdsmStandardPlanetInteraction": {
+    "t": "Sĩ quan cảm biến báo cáo rằng kết quả quét công suất cao tại tọa độ được cung cấp cho thấy $rdsm_target của $rdsm_megacorpName đã bị bỏ hoang từ lâu, nhưng xem ra vẫn còn khá nguyên vẹn.",
+    "o": [
+      "Cử một đội xuống lấy dữ liệu",
+      "Rời đi"
+    ]
+  },
+  "rdsmDecivInteractionRaid": "Sĩ quan cảm biến báo cáo rằng kết quả quét công suất cao tại tọa độ được cung cấp cho thấy $rdsm_megacorpName $rdsm_target đã bị bỏ hoang từ lâu, nhưng vẫn còn khá nguyên vẹn.\n\nTuy nhiên, tại khu phức hợp bãi đáp gần đó có một tàu con thoi vừa cháy rụi. Trên đường tiếp cận dễ thấy là một vệt mảnh vỡ, dường như do chiếc tàu con thoi thứ hai đâm xuống ở tốc độ thấp. Những tàn tích lân cận có dấu vết pháo kích quỹ đạo nhẹ, có lẽ để trả đũa.\n\nCó vẻ một tay nhặt rác trang bị sơ sài đã từng thử phi vụ này và bị đám decivs địa phương đánh úp. Sĩ quan cảm biến của bạn phối hợp với Tactical quét mục tiêu để ước tính sức chiến đấu của địch.",
+  "rdsmDecivInteractionRaidOptions": {
+    "o": [
+      "Cân nhắc một chiến dịch đổ bộ để lấy dữ liệu",
+      "Thả 10 đơn vị vật tư gần đó để đánh lạc hướng dân địa phương",
+      "Rời đi"
+    ]
+  },
+  "rdsmFinishedRaid": {
+    "t": "Thủy quân của bạn làm nhiệm vụ canh gác trong khi một đội thu hồi nhỏ thận trọng tiếp cận $rdsm_target của $rdsm_megacorpName và tráo đổi datacore theo chỉ định.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "rdsmPlanetGetData": {
+    "t": "Bạn ra lệnh triển khai một đội thu hồi nhỏ.\n\nDưới sự giám sát chặt chẽ của trưởng ban tác chiến, họ tiếp cận $rdsm_target và tráo datacore mới lấy cái cũ.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "rdsmPlanetGetDataDistraction": {
+    "t": "Bạn ra lệnh chất vật tư vào vài thùng hàng, rồi gắn lên đó thiết bị phát tín hiệu khẩn cấp bằng hình ảnh, âm thanh và vô tuyến cùng tên lửa hạ cánh dùng một lần.\n\nĐây là chiêu cũ khi đối phó với decivs, nhưng thường vẫn hiệu quả. Dù chúng coi vật tư là tiền công, quà hối lộ hay đơn giản là hàng hóa công nghệ cao trong một nơi gần như bị cô lập khỏi thương mại liên sao, giá trị của những thùng hàng này vẫn lớn đến mức khó tưởng tượng.\n\nBạn nhìn cụm thùng hàng thu nhỏ thành vài chấm, rồi biến mất xuống bề mặt $name.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "rdsmPlanetGetDataDistraction1": {
+    "t": "\"Dữ liệu đo xa ghi nhận tiếp đất thành công,\" sĩ quan cảm biến báo cáo, tay gõ nhẹ lên bảng điều khiển rồi lẩm bẩm gì đó vào một kênh liên lạc khác. \"Thiết bị trên $shipOrFleet đã xác nhận.\"\n\nBộ phận Tactical báo hiệu đã nhận, rồi nói \"Chiến dịch bắt đầu.\"\n\nNhững chiếc tàu con thoi lóe sáng với một cú đốt động cơ rồi hạ xuống bề mặt trong đội hình im lặng. Lô hàng được thả đủ gần khu vực mục tiêu để thu hút mọi đám decivs có mặt, nhưng cũng đủ xa - hy vọng là vậy - để lực lượng kháng cự đang hoạt động rút lui hoặc bị dụ rời khỏi đó.\n\nChỉ trong vài phút, các tàu con thoi báo cáo hạ cánh không gặp trở ngại. Đội thu hồi triển khai ngay lập tức qua đám mây bụi đang lắng xuống, chỉ mang vũ khí nhẹ để đạt tốc độ tác chiến tối đa.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "rdsmPlanetGetDataDistraction2": {
+    "t": "Đội thu hồi nhỏ tiếp cận $rdsm_megacorpName $rdsm_target, cắt xuyên qua những ổ khóa niêm phong và phá các điểm yếu khi cần thiết. Cách làm của họ lộn xộn, thậm chí thô thiển, so với tiêu chuẩn thường ngày của trưởng ban tác chiến - nhưng đó là cố tình. Dấu vết đột nhập của đội bạn phải trông giống như trò cướp phá bừa bãi của đám decivs địa phương hơn là một vụ đánh úp có chủ đích.\n\nSau khi tìm thấy mục tiêu, đội thu hồi tráo datacore theo chỉ định và lắp cái giả vào. Họ thận trọng tạo hiện trường như bị lục lọi ngẫu nhiên, vơ vét vài bộ phận module và cổng giao tiếp dễ thấy mà đám decivs bị cô lập sẽ ham, rồi phủ bụi lại hiện trường.\n\nTừ trên quỹ đạo, sĩ quan cảm biến phát hiện có chuyển động ở địa hình gần đó - dân địa phương có vũ trang. Đội thu hồi khẩn trương rút lui trước khi chúng kịp mang vũ khí hạng nặng ra, và ngoài vài vết cháy xém nhẹ do vũ khí năng lượng trên lớp vỏ tàu con thoi thì mọi thứ đều ổn cả.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "rdsmreturnToContact": {
+    "o": [
+      "\"Tôi có datacore của $rdsm_megacorpName cho thuyền trưởng đây.\""
+    ]
+  },
+  "rdsmreturnToContact2": "Ánh mắt của $PersonName sáng rực lên. \"Làm tốt lắm, thuyền trưởng!\"\n\nBạn ra lệnh chuyển giao lõi dữ liệu trong khi khoản tiền công được chuyển vào tài khoản.",
+  "RSOMblurb": "\"Một đối thủ vừa dựng một tiền đồn bí mật để luân chuyển một lô lớn $rsom_product. Ta muốn ngươi phá hỏng kế hoạch của chúng giúp ta.\"",
+  "RSOMofferOption": {
+    "o": [
+      "Hỏi về việc phá hỏng tiền đồn bí mật của đối thủ"
+    ]
+  },
+  "RSOMofferTextContact": {
+    "t": "\"Ngươi đã giành được chút tín nhiệm từ ta,\" đối phương nói. \"Ta muốn nhờ ngươi giúp gửi đi một,\" đối phương cười khục khặc, \"thông điệp vô cùng quan trọng.\"\n\n\"Một tên đối thủ của ta đã lập một điểm tập kết, một tiền đồn bí mật, trên hành tinh $rsom_planetName thuộc hệ $rsom_systemName, cách đây $rsom_dist năm ánh sáng. Chúng đã giấu cả một đống $rsom_product ở đó, chờ tàu đến vận chuyển. Ta không chắc chúng kiếm đâu ra nhiều vậy, có thể từ một kho giấu cũ, hoặc đó là trạm trung chuyển từ nhà cung cấp khác. Điều ta biết chắc,\" đối phương gầm gừ, \"là chúng đang phá giá thảm hại những mặt hàng mà cả bọn ta đã vất vả giữ ở mức bền vững.\"\n\n\"Đột kích tiền đồn đó. Cướp sạch số $rsom_product. Mang chiến lợi phẩm bán ở bất kỳ chợ đen nào ngươi thích - theo giá thị trường. Đó chính là tiền công của ngươi.\"\n\n\"Nguồn tin của ta cho biết tiền đồn này phòng thủ khá mỏng. Khoảng $rsom_marinesReq thủy quân là đủ để vô hiệu hóa lực lượng bảo vệ.\"",
+    "o": [
+      "\"Có hạm đội địch nào phải dè chừng không? Pháo đài mặt đất thì sao?\"",
+      "Từ chối"
+    ]
+  },
+  "RSOMofferTextContact2": {
+    "t": "\"Đối thủ của ta chỉ chơi nhỏ với tàu vũ trụ thôi, nên khoản đó chẳng có gì đáng lo. Nhưng đúng, có pháo đài ngụy trang. Chúng chẳng chặn nổi một hạm đội chiến tranh thực thụ, nhưng đủ để gây phiền toái đấy.\"\n\n\"Nguồn tin của ta, à, đã được 'thuyết phục' cung cấp mã vượt hệ thống IFF của chúng.\" Một nụ cười chậm rãi, nhe răng dần nở trên khuôn mặt đối phương. \"Dùng mã của chúng mà vào. Chúng sẽ tưởng ngươi đến nhận hàng cho tới khi cửa khoang tàu con thoi hạ xuống và Thủy quân nã đạn thẳng vào lũ ngu không hề đề phòng.\"\n\nÁnh mắt đối phương xa xăm và mãn nguyện khi tưởng tượng ra cảnh tắm máu đó.",
+    "o": [
+      "\"Và ngươi tin tưởng cái, à, 'nguồn tin' này chứ?\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "RSOMofferAsk1": {
+    "t": "Vẻ mặt đối phương lạnh đi. \"Ta tin vào phương pháp của mình, thuyền trưởng,\" đối phương nói.\n\n\"Ngươi có thể tin ta, như trước giờ vẫn vậy. Ngươi sẽ được thưởng xứng đáng. Y như trước giờ vẫn vậy.\"",
+    "o": [
+      "\"Đây không phải chuyện tin hay không, mà là lời dối trá một 'nguồn tin' có thể tung ra. Đó có thể là bẫy.\"",
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "RSOMofferAsk2": {
+    "t": "\"Vậy thì cứ việc từ chối đề nghị hào phóng của ta,\" vị $post đáp bằng giọng cay cú.\n\n\"Nếu ngươi sợ chút rủi ro, ta sẽ tìm người khác đủ bản lĩnh để làm.\"",
+    "o": [
+      "Chấp nhận",
+      "Từ chối"
+    ]
+  },
+  "rsomStandardPlanetInteraction": "Hành tinh bên dưới dường như không có khu định cư nào hay tín hiệu liên lạc mở nào. Bạn ra lệnh cho sĩ quan liên lạc phát rộng mã IFF, và một tín hiệu ping xác nhận đơn giản được gửi trả.\n\nNguồn phát ping nằm tại một mỏm đá nhô ra, nhìn xuống một cao nguyên trông khá tự nhiên. Khó có bãi đáp nào hoàn hảo hơn cho một tàu con thoi, nhưng cũng chẳng chỗ nào phơi bày trước các ổ hỏa lực ngụy trang trên những vách đá quanh đó hơn thế."
+}

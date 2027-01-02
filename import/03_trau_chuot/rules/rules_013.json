@@ -1,0 +1,110 @@
+{
+  "greetingHegemonyFriendly": "\"Đã nhận mã xác thực, chuyển sang kênh bảo mật.\" Biểu tượng phượng hoàng lóe lên giữa tiếng rè, rồi: \"Vâng? Mọi chuyện vẫn ổn chứ? Tốt lắm, công dân. Hết.\"\nOR\n\"$shipOrFleet của thuyền trưởng đã được quét và xác nhận, mọi thứ hợp lệ. Chúc thuận buồm xuôi gió, công dân.\"\nOR\n\"Đã quét và nhận diện. Đội hình đẹp lắm, công dân. Nhảy êm và bay nhanh nhé.\" $PersonRank $personName tắt máy kèm dấu hiệu phượng hoàng vàng.",
+  "greetingHegemonyHostileWeaker": {
+    "t": "\"Tàu thù địch chú ý, tín hiệu đã truyền đến đội tuần tra hệ sao, viện binh đang trên đường tới. Khuyên thuyền trưởng tắt vũ khí và rút lui. Hết.\"\nOR\n\"Mục tiêu thù địch! Bắn vào tàu Hegemony là hành vi phản loạn và thuyền trưởng sẽ bị truy lùng khắp nơi!\" $personRank Hegemony toát mồ hôi hột. \"Xong việc họ sẽ bán xác thuyền trưởng ngoài chợ đen khắp Sector đấy, tôi thề!\"\nOR\n\"Chúng tôi hiến dâng mạng sống để khôi phục Domain và nhân loại.\" Người đó ngừng lại như định nói thêm gì đó, rồi ngắt kết nối.",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingHegemonyHostileWeakerDefiant": {
+    "t": "$personRank Hegemony nghiêm nghị nhưng bất khuất. \"Chúng tôi sẽ chiến đấu đến cùng,\" người đó nói.\nOR\n\"Chúng ta chiến đấu và hy sinh vì Domain, vì nhân loại.\" Kênh liên lạc tắt ngúm.",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingHegemonyHostileStronger": {
+    "t": "\"Nhân danh High Hegemon Administrator, lệnh cho bạn ngắt động cơ Hyperspace, vô hiệu vũ khí và đầu hàng. Hết.\"\nOR\n\"Chống đối chính quyền Hegemony là tội phản loạn và sẽ bị trừng trị thích đáng. Đầu hàng ngay hoặc chịu trừng phạt bằng hỏa lực.\"",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingHegemonyNeutral": "\"Đã quét và xác nhận danh tính, công dân. Nếu không có gì bất thường, chúng tôi đi tiếp đây.\"\nOR\n$personRank Hegemony trông sốt ruột. \"Có tình huống khẩn cấp nào cần báo cáo không? Không à? Vậy thì đi tiếp đi, công dân.\"",
+  "greetingTTFriendly": "\"Đã xác nhận danh tính. Xin gửi lời chào từ Tập đoàn.\"\nOR\n\"Xin lỗi bạn, tàu Tri-Tachyon này đang làm nhiệm vụ mật. Chúc bay an toàn.\"\nOR\n\"Chào mừng đến với Tri-Tachyon Corporation! Xin cho biết nhu cầu để chúng tôi phục vụ - tất nhiên là với mức phí hợp lý.\"\nOR\n\"Kênh đã mở. Ồ, bạn có cuốn catalog phụ kiện vũ trụ dành cho giám đốc mới nhất của Tri-Tachyon chưa? Tôi sẽ bảo bộ phận chăm sóc khách hàng gửi ngay một bản.\"\n\nMàn hình sĩ quan liên lạc phát tiếng báo.\nOR\n\"Chào bạn, tôi muốn kết nối mạng lưới chuyên nghiệp với bạn trên TriLink.\"",
+  "greetingTTHostileWeaker": {
+    "t": "\"Chú ý. Tàu của thuyền trưởng đã bị đánh dấu là thù địch với Tri-Tachyon Corporation. Mọi hành vi gây hấn tiếp theo sẽ được ghi hình lại.\"\nOR\n\"Bất kỳ hành động cản trở hay phá hoại tài sản thuộc sở hữu Tri-Tachyon nào đều sẽ chịu hậu quả pháp lý.\" $personRank Tri-Tachyon trông hơi run. \"Tin tôi đi, mấy người đó không đùa đâu, thuyền trưởng nên để tôi yên.\"",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingTTHostileWeakerDefiant": {
+    "t": "$personRank Tri-Tachyon căng thẳng nhưng kiên quyết. \"Quy định tập đoàn 313.33, mục A, nêu rõ tàu đủ khả năng chiến đấu phải tự vệ quyết liệt mọi lúc,\" người đó nói.",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingTTHostileStronger": {
+    "t": "\"Chú ý. Tàu của thuyền trưởng đã bị xác định là thù địch với Tri-Tachyon Corporation. Hãy chuẩn bị cho sự hủy diệt.\"\nOR\n\"Thay mặt Tri-Tachyon Corporation, xin cảm ơn thuyền trưởng đã tạo cơ hội để chứng minh sự vượt trội của dòng sản phẩm phòng thủ không gian chính hãng.\"\nOR\n\"Thay mặt Tri-Tachyon Corporation, tôi có nghĩa vụ thông báo cuộc giao chiến này sẽ được ghi lại. Với tư cách kẻ bị cho là gây hấn và phá hoại tài sản thuộc sở hữu hoàn toàn của Tập đoàn, thuyền trưởng tự động từ bỏ mọi quyền phân phối và chia sẻ lợi nhuận.\" $personRank Tri-Tachyon cười nhếch mép rồi tắt máy.",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingTTNeutral": "\"Thay mặt Tri-Tachyon, hân hạnh thông báo $shipOrFleet của bạn đã được quét và đánh giá cấu hình tác chiến.\"\n\n$post nói bằng giọng tập đoàn đều đều nghe vui tai mà vô hồn. \"Bạn đã cân nhắc mua gói nâng cấp Tri-Tachyon chưa? Ghé xưởng tàu Tri-Tachyon gần nhất để tìm hiểu thêm.\"\n\n\"Xin giữ khoảng cách... và chúc một ngày tốt lành.\"\nOR\n\"Chào mừng từ Tri-Tachyon Corporation!\" $post nở một nụ cười tươi rói nhưng trống rỗng.\n\n\"Cứ thoải mái chiêm ngưỡng tàu chúng tôi với công nghệ phòng thủ mới nhất của Tri-Tachyon, nhưng xin giữ khoảng cách an toàn. Tập đoàn rất nghiêm túc với thiệt hại tài sản.\"",
+  "TTpatrolWeirdMods0": {
+    "t": "\"Thay mặt Tri-Tachyon, hân hạnh được...\"\n\n$post khựng lại giữa lời chào niềm nở giả tạo.\n\n\"Thuyền trưởng.\" Ánh mắt đối phương liếc nhanh sang màn hình phụ, \"... $playerLastName. Xin gửi lời chào từ Tri-Tachyon. Tôi...\"",
+    "o": [
+      "\"Cảm ơn. Mọi chuyện ổn cả chứ?\"",
+      "\"Có vấn đề gì sao, $post?\"",
+      "\"Định đòi tiền lót tay à? Cứ nói bao nhiêu.\""
+    ]
+  },
+  "TTpatrolWeirdMods1a": "\"Vâng, rất ổn,\" đối phương nói. \"Chỉ là tôi chưa bao giờ...\"",
+  "TTpatrolWeirdMods1b": "\"Không, không có gì cả. Không có gì phải lo. Tôi nghĩ vậy. Ý tôi là không, nhưng...\"",
+  "TTpatrolWeirdMods1c": "\"Lót tay à? À không, không hề. Không phải chuyện đó đâu, thuyền trưởng. Chỉ là - thì thuyền trưởng thấy đấy...\"",
+  "TTpatrolWeirdMods2": {
+    "t": "Người đó ngừng một nhịp, rồi nói tiếp.\n\n\"$shipOrFleet của thuyền trưởng có vài bản nâng cấp khác thường.\" Đối phương liếc sang màn hình phụ. \"Rất khác thường.\"\n\nÁnh mắt người đó lập tức quay lại nhìn xuyên qua kênh liên lạc.",
+    "o": [
+      "\"Vậy sao? Thú vị đấy.\"",
+      "\"Có thích chúng không?\"",
+      "\"Sắp có rắc rối gì à?\""
+    ]
+  },
+  "TTpatrolWeirdMods2OMKI": {
+    "t": "Người đó ngừng một nhịp, rồi nói tiếp.\n\n\"Thuyền trưởng, có vẻ thuyền trưởng đang vận hành một con tàu cực kỳ khác thường.\" Đối phương mở to mắt nhìn màn hình phụ, không giấu nổi vẻ kinh ngạc.\n\nÁnh mắt người đó lập tức quay lại nhìn xuyên qua kênh liên lạc.",
+    "o": [
+      "\"Vì chiếc Onslaught Mk.I sao?\"",
+      "\"Vậy sao? Thú vị đấy.\"",
+      "\"Sắp có rắc rối gì à?\""
+    ]
+  },
+  "TTpatrolWeirdMods3a": "\"Vâng. Và... vâng.\" Đối phương hắng giọng.",
+  "TTpatrolWeirdMods3b": {
+    "t": "Vẻ bối rối sâu sắc lướt qua khuôn mặt $post. Câu trả lời rõ ràng là 'không', nhưng đối phương như không dám nói ra. Sau vài giây vật vã, người đó mới nặn được một câu.\n\n\"Tôi... chưa từng thấy thứ gì như thế.\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "TTpatrolWeirdMods3c": "\"Tôi không... không, không rắc rối gì đâu.\" Đối phương hắng giọng.",
+  "TTpatrolWeirdMods3OMKI": "\"...Vâng,\" đối phương nói. \"Vâng, tôi đoán là vì nó.\"",
+  "TTpatrolWeirdMods4": "\"Tôi được giao chuyển một lời nhắn.\" Đối phương nhìn sang màn hình phụ.\n\n\"Giám đốc Thu mua Đặc biệt của Tri-Tachyon, Zunya Glamor-Rotanev, muốn mời thuyền trưởng đến gặp mặt. Tại Eochu Bres.\"\n\nNgười đó quay lại nhìn bạn. \"Trong này ghi 'khi nào thuyền trưởng thuận tiện nhất'. Kèm cả chuyện thưởng nữa.\"",
+  "TTpatrolWeirdMods5optA": {
+    "o": [
+      "\"Có thưởng cơ à?\""
+    ]
+  },
+  "TTpatrolWeirdMods5optB": {
+    "o": [
+      "\"Nói xem, 'thu mua đặc biệt' là làm cái gì?\""
+    ]
+  },
+  "TTpatrolWeirdMods5a": "Đối phương lại né mắt sang bên. \"Xin lỗi, tôi không được phép nói phần đó. Phần thưởng là cho tôi.\"\n\nMột nụ cười thoáng qua nét mặt căng thẳng của người đó. \"-Vì đã tìm ra thuyền trưởng. Tôi phải cảm ơn thuyền trưởng, Thuyền trưởng $playerLastName.\"\n\n\"Nên... cảm ơn nhé.\"",
+  "TTpatrolWeirdMods5b": "Đối phương nhìn hoài nghi. \"Thuyền trưởng không... thuyền trưởng chưa từng nghe tên Giám đốc Glamor-Rotanev sao? Hmm.\"\n\n$post do dự mất một chốc.\n\n\"Cứ hiểu là chuyện đó vượt tầm cấp bậc của tôi đi.\"",
+  "TTpatrolWeirdMods6": {
+    "t": "Đối phương giả vờ ho, rồi nói \"Tôi sẽ gửi thuyền trưởng địa chỉ đính kèm. Chúc may mắn.\"",
+    "o": [
+      "\"Cảm ơn. Chắc vậy.\""
+    ]
+  },
+  "greetingDiktatFriendly": "\"Chào bạn, mọi chuyện ổn cả chứ? Tốt lắm. Vinh quang cho Sư tử Sindria!\"\nOR\n\"Kênh mở, đồng minh. Đã ghi nhận lộ trình, nhảy an toàn nhé. Thắng lợi cho Diktat!\"\nOR\n\"Đã kết nối, xác nhận danh tính. Chào buổi sáng, đang vận hành chuẩn Saturn-Delta. Nếu gặp phần tử cực đoan nào ngoài này, cứ gửi tọa độ, Diktat sẽ lo phần còn lại.\"",
+  "greetingDiktatHostileWeaker": {
+    "t": "\"Chúng tôi đã báo về đội tuần tra hệ sao, viện binh đang tới. Khuyên thuyền trưởng rút lui đi, kẻ thù địch.\"\nOR\n\"Thuyền trưởng không thoát được đâu. Thuyền trưởng sẽ mục rữa trên Cruor cùng lũ suy đồi kia.\"\nOR\n$personRank Diktat nhìn vô định về phía trước. \"Nghĩa vụ là hy sinh. Tôi hiến dâng mạng sống vì Sư tử Sindria.\"",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "greetingDiktatHostileWeakerDefiant": {
+    "t": "$personRank Diktat nghiêm nghị nhưng bất khuất. \"Chúng tôi sẽ chiến đấu đến cùng,\" người đó nói, rồi ngắt kết nối.\nOR\n\"Đại nghiệp sẽ tiếp bước, có hay không có tôi.\" Nét mặt đối phương cứng rắn. \"Vì Sư tử!\"\n\nKênh liên lạc tắt ngúm.",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  }
+}

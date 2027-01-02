@@ -1,0 +1,198 @@
+{
+  "ome_greetingMerc": "Kết nối được chấp nhận ngay.\n\n$personName quan sát bạn, vẻ dò xét. Bạn có cảm giác người này đoán được số dư Credits trong tài khoản bạn chính xác đến hàng trăm.\n\n\"Nếu thuyền trưởng cần một sĩ quan tự do dày dạn kinh nghiệm - theo hợp đồng tạm thời thôi - tôi đang tìm khách hàng. Giá tôi không rẻ, nhưng giao tàu cho tay mơ thì thuyền trưởng còn mất tiền hơn.\"\nOR\nKết nối mở rất nhanh.\n\n$personName nhìn bạn một chốc rồi gật đầu như thể bạn vừa qua một bài kiểm tra.\n\n\"Nếu thuyền trưởng muốn thuê một sĩ quan chiến đấu lão luyện theo hợp đồng ngắn hạn, thuyền trưởng tìm đúng người rồi đấy. Điều kiện của tôi rất công bằng. Đẳng cấp không rẻ đâu.\"",
+  "ome_greetingMercPlayerWasJerk": "Phải chờ khá lâu kết nối mới mở.\n\n$personName nhìn bạn với vẻ nghi kỵ không giấu giếm.\n\n\"Thuyền trưởng cũng có chút 'tiếng tăm' trong giới đánh thuê đấy. Nhưng tôi đang cần Credits. Nên nếu thuyền trưởng cần một thuyền trưởng giỏi hơn mức thuyền trưởng xứng đáng, đây là cơ hội. Tất nhiên tôi sẽ tính phí cao hơn để bù rủi ro.\"\nOR\nKênh liên lạc mở sau một khoảng trễ dài.\n\n$personName nhìn bạn đầy vẻ không tán thành.\n\n\"Tôi có nghe về thuyền trưởng, $playerName, và dù tai tiếng của thuyền trưởng hơi... lộn xộn, tôi vẫn chịu làm ăn. Sau cùng thì,\" người đó đổi giọng triết lý, \"tôi đâu phải lính đánh thuê nếu đủ Credits mà không làm lung lay lý trí.\"\n\n\"Giờ thì cho tôi thấy bản lĩnh đi.\"",
+  "ome_greetingMercPlayerWasJerkReject": {
+    "t": "Bạn gửi yêu cầu kết nối. Tín hiệu chờ kéo dài đến mức bạn suýt bảo kiểm tra máy - thì kênh mở.\n\n$personName nhìn bạn với vẻ thù địch rõ rệt.\n\n\"Tiếng xấu của thuyền trưởng đi trước cả thuyền trưởng rồi, $playerName. Nói thẳng ra, tôi không cần tiền của thuyền trưởng. Và cũng không muốn thấy mặt thuyền trưởng.\"\n\nĐối phương ngừng một thoáng.\n\n\"Thượng lộ bình an.\"\n\nĐối phương cúp máy.\nOR\nĐèn chờ nhấp nháy tưởng như vô tận. Khi bạn sắp ra lệnh hủy thì màn hình sáng lên.\n\n$personName làm vẻ ngạc nhiên giả tạo: \"Xin lỗi chậm trễ nhé, tại tôi nghe nhiều chuyện về $playerName quá nên không tin nổi là thuyền trưởng thật! Lại còn gọi cho tôi nữa! May mắn quá.\"\n\nGiọng đối phương sắc lạnh đầy châm biếm: \"... Vì giờ tôi có thể khoe với mọi người là tôi vừa được dịp bảo thuyền trưởng đi hít chân không!\"\n\nKênh bị dập phụt trong lúc $personName làm cử chỉ thô tục. Sĩ quan liên lạc mặt lạnh tanh xóa màn hình.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "ome_greetingAdmin": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn đầy háo hức.\n\n\"Nghe nói thuyền trưởng đang tính mở thuộc địa. Nếu đúng, tôi có thể giúp sức - hồ sơ của tôi không tì vết đâu.\"",
+  "ome_askSkills": {
+    "o": [
+      "\"Tùy thôi. Bạn làm được những gì?\""
+    ]
+  },
+  "ome_askHireOfficer": {
+    "o": [
+      "Đề nghị tuyển dụng"
+    ]
+  },
+  "ome_askHireAdmin": {
+    "o": [
+      "Đề nghị tuyển dụng"
+    ]
+  },
+  "ome_askHireMerc": {
+    "o": [
+      "Hỏi về điều khoản hợp đồng"
+    ]
+  },
+  "ome_cantHireAdmin": {
+    "o": [
+      "\"Hiện tôi không thể thuê thêm quản trị viên.\""
+    ]
+  },
+  "ome_wontHireOfficer": {
+    "o": [
+      "Kết thúc trò chuyện"
+    ]
+  },
+  "ome_wontHireAdmin": {
+    "o": [
+      "Kết thúc trò chuyện"
+    ]
+  },
+  "ome_hireOptionsNormal": {
+    "o": [
+      "\"Nghe ổn đấy.\"",
+      "\"Tôi đổi ý rồi.\""
+    ]
+  },
+  "ome_hireOptionsNormalMerc": {
+    "o": [
+      "Chấp nhận điều khoản",
+      "\"Để tôi suy nghĩ thêm.\""
+    ]
+  },
+  "ome_hireOptionsCantAfford": {
+    "o": [
+      "\"Hiện tại tôi không đủ tiền.\""
+    ]
+  },
+  "ome_hireNoSel": "Bạn ngắt kết nối sau vài câu xã giao.",
+  "ome_hireNoSelJerk": "Bạn ngắt kết nối sau vài câu xã giao nhạt nhẽo.",
+  "ome_hireNoSel2": "Bạn nhìn quanh cầu tàu. Đám sĩ quan cấp dưới ai nấy đều bỗng dưng bận tối mắt tối mũi, không ai dám nhìn về phía bạn.",
+  "tOffPatrolOpenComm": {
+    "o": [
+      "Bật Transponder và chấp hành",
+      "Khéo ăn nói để thoát kiểm tra",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "tOffPatrolOpenCommUnknown": {
+    "o": [
+      "Bật Transponder và chấp hành",
+      "Khéo ăn nói để thoát kiểm tra",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "tOffPatrolOpenCommTOn": {
+    "o": [
+      "Cho phép quét hàng hóa",
+      "Khéo ăn nói để thoát kiểm tra",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "tOffPatrolOpenCommNotFirstTime": {
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "tOffPatrolOpenCommWeirdHulls": {
+    "t": "\"Tắt Transponder trong lãnh thổ $faction là vi phạm-\" Đôi mắt $post chợt mở to khi màn hình phụ lóe đỏ.\n\n\"Lạy thánh thần,\" người kia thở hắt ra.",
+    "o": [
+      "\"Có vấn đề gì sao, $post?\""
+    ]
+  },
+  "scanTalkYourWayOut": "Bạn thuyết phục được chỉ huy tuần tra rằng nếu làm căng thì sẽ tự rước rắc rối từ cấp trên.\nOR\nChỉ huy tuần tra lộ rõ bản chất tham tiền; vài lời hứa mơ hồ về ân tình và quà cáp sau này đủ để đối phương nhắm mắt làm ngơ.",
+  "tOffComply": {
+    "t": "Bạn ra lệnh bật Transponder và chờ quét hàng hóa xong.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "tOffComply2": {
+    "t": "Bạn chờ quét hàng xong.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "tOffCargoScanHostile": "Nhưng thay vì quét hàng, $fleetName của $faction lại ngắt liên lạc và kích hoạt hệ thống chiến đấu.",
+  "tOffCargoScanHostileStronger": "Nhưng thay vì quét hàng, $fleetName của $faction lại ngắt liên lạc và kích hoạt hệ thống chiến đấu.",
+  "tOffCargoScanPods": {
+    "t": "$personRank $faction dừng lại, liếc sang một bên.\n\n\"Còn mấy khoang hàng trôi nổi kia thì sao? Để tôi xem - ồ, chứa hàng cấm đây. Không phải của thuyền trưởng chứ? Không à? Tuyệt, vậy chúng tôi tịch thu hết nhé.\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "tOffCargoScanClean": {
+    "t": "$PersonRank $personName tỏ vẻ hơi thất vọng.\n\n\"Nếu tôi còn bắt gặp thuyền trưởng tắt Transponder chạy ngoài này nữa, không dễ thoát vậy đâu.\"\n\nKênh bị cắt trước khi bạn kịp đáp.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "tOffCargoScanBoarding1": {
+    "t": "Phép quét không phát hiện hàng cấm rõ ràng, nhưng chỉ huy tuần tra vẫn chưa yên tâm vì nghi bạn có dính líu đến hoạt động chợ đen.\n\n\"Chuẩn bị đón đội kiểm tra lên tàu. Chúng tôi sẽ kiểm tra thật kỹ, trực tiếp trên tàu.\"\n\nBạn đoán họ sẽ 'vô tình' gây hư hại nhỏ - nhưng vừa đủ để còn chối được - làm giảm khả năng chiến đấu của các tàu trong cuộc kiểm tra 'kỹ lưỡng' này.",
+    "o": [
+      "Chấp hành và chuẩn bị kiểm tra",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "tOffCargoScanBoarding2": {
+    "t": "Đúng như bạn đã phần nào dự đoán, một số tàu báo cáo hư hại nhẹ nhưng ảnh hưởng đáng kể đến khả năng hoạt động. May thay, đội kiểm tra có vẻ thích gây hư hại \"vô tình\" hơn là tìm hàng cấm thật, nên chẳng phát hiện món hàng nào đáng ngại.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "tOffCargoScanContraband": {
+    "t": "\"Chà, chà. Đúng như tôi nghi ngờ, có tay buôn lậu ở đây. Theo quy định thông thường của $faction, thuyền trưởng phải tống hàng cấm ra không gian để chỉ huy tuần tra tùy ý thu gom hoặc thiêu hủy.\"\n\n$PersonRank $personLastName trông khá đắc ý, và bạn đoán hôm nay họ sẽ chọn \"thu gom\" chứ không phải \"thiêu hủy\".",
+    "o": [
+      "Giao nộp hàng cấm và ngắt liên lạc",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "cargoScanFirstComms": {
+    "o": [
+      "Cho phép quét hàng hóa",
+      "Khéo ăn nói để thoát kiểm tra",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "cargoScanPods": {
+    "t": "$personRank $faction dừng lại, liếc sang bên.\n\n\"Còn mấy khoang hàng trôi nổi kia thì sao? Để tôi xem - ồ, chứa hàng cấm đây. Không phải của thuyền trưởng chứ? Không à? Tuyệt, vậy chúng tôi tịch thu hết nhé.\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "cargoScanClean": {
+    "t": "$PersonRank $personName tỏ vẻ hơi thất vọng.\n\n\"Lần này mọi thứ đều sạch sẽ.\"\n\nKênh bị cắt trước khi bạn kịp đáp.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "cargoScanBoarding1": {
+    "t": "Phép quét không phát hiện hàng cấm rõ ràng, nhưng chỉ huy tuần tra vẫn chưa yên tâm vì nghi bạn có dính líu đến hoạt động chợ đen.\n\n\"Chuẩn bị đón đội kiểm tra lên tàu. Chúng tôi sẽ kiểm tra thật kỹ, trực tiếp trên tàu.\"\n\nBạn đoán họ sẽ 'vô tình' gây hư hại nhỏ - nhưng vừa đủ để còn chối được - làm giảm khả năng chiến đấu của các tàu trong cuộc kiểm tra 'kỹ lưỡng' này.",
+    "o": [
+      "Chấp hành và chuẩn bị kiểm tra",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "cargoScanBoarding2": {
+    "t": "Đúng như bạn đã phần nào dự đoán, một số tàu báo cáo hư hại nhẹ nhưng ảnh hưởng đáng kể đến khả năng hoạt động. May thay, đội kiểm tra có vẻ thích gây hư hại \"vô tình\" hơn là tìm hàng cấm thật, nên chẳng phát hiện món hàng nào đáng ngại.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "cargoScanContraband": {
+    "t": "\"Chà, chà. Đúng như tôi nghi ngờ, có tay buôn lậu ở đây. Theo quy định thông thường của $faction, thuyền trưởng phải tống hàng cấm ra không gian để chỉ huy tuần tra tùy ý thu gom hoặc thiêu hủy.\"\n\n$PersonRank $personLastName trông khá đắc ý, và bạn đoán hôm nay họ sẽ chọn \"thu gom\" chứ không phải \"thiêu hủy\".",
+    "o": [
+      "Giao nộp hàng cấm và ngắt liên lạc",
+      "Từ chối và ngắt liên lạc"
+    ]
+  },
+  "ise_greetingTOn": {
+    "t": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn đầy nghi kỵ.\n\n\"Chắc thuyền trưởng cũng biết tôi đang điều tra một vụ cực kỳ nhạy cảm, không rảnh buôn chuyện đâu.\"\n\nBạn có cảm giác mọi chuyện sẽ dễ thở hơn nếu tắt Transponder trước khi vào cảng.",
+    "o": [
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "ise_greetingTOff": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn một thoáng rồi mới lên tiếng.\n\n\"Chắc thuyền trưởng cũng biết tôi đang tiến hành một cuộc điều tra cực kỳ nhạy cảm.\"",
+  "ise_greetingPaid": "Sau một lúc chờ, yêu cầu kết nối bị từ chối.",
+  "ise_offerBribe": {
+    "o": [
+      "\"Tôi hiểu điều tra kỹ càng thì rất tốn kém...\"",
+      "Ngắt kết nối liên lạc"
+    ]
+  }
+}

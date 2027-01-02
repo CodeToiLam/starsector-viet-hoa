@@ -1,0 +1,122 @@
+{
+  "kdSKgaATGSentToken1": "Bạn nhấn lệnh gửi và mã xác thực được truyền đi. Ngay lập tức, sắc mặt tên hải tặc biến đổi hẳn.\n\n\"Ồ. Người nhà à? Không nhận ra mặt ngài đấy, thuyền trưởng. Ngài không có nét giống dòng họ; mà ha ha, nhà Kanta thì đi đâu chẳng có nhỉ? Địa ngục của Ludd ơi, ngài phải nói sớm trước khi tôi nổi khùng xả pháo chứ.\"\n\n\"Ngài biết luật lệ rồi đấy. Lãnh chúa không thích liên lạc qua sóng, nên chúng tôi sẽ thu xếp cho ngài một cuộc hẹn với triều đình. Cứ đặt chân lên trạm đi, tôi sẽ cử người ra đón.\"",
+  "kdSKnowStartShuttle": {
+    "o": [
+      "Lên tàu con thoi tới Kanta's Den"
+    ]
+  },
+  "kdSKkeepTakingShuttle": {
+    "o": [
+      "Cập bến tại Kanta's Den"
+    ]
+  },
+  "kdStationKingIntroRevisit": "\"Ừ, mày là ai?\" $personName gầm gừ trước khi chịu liếc nhìn chiếc datapad cáu bẩn.\n\n\"À,\" vẻ thù địch hạ xuống vài bậc. \"Lại là ngươi. Phải rồi, phải rồi.\"",
+  "kdStationKingAudienceNormal": {
+    "t": "\"Ừ, ừ. Phí sẽ là $kpBribeAmount Credits,\" vua trạm đáp. \"Cho, à, chi phí hành chính.\"",
+    "o": [
+      "\"Đây đúng là... ăn cướp giữa ban ngày. Tôi chuyển tiền ngay đây.\"",
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "kdKPAudienceAlreadyArranged": "\"Ừm,\" tên hải tặc nhai thứ gì đó trong miệng trong khi ra vẻ soi xét bạn.\n\n\"Ngươi trả đủ rồi. Mọi thứ đã thu xếp xong. Dù vậy à, nếu ngươi không nhớ... có muốn trả lại lần nữa không?\"\n\nTên hải tặc cười toe toét.",
+  "kdStationKingAudienceRepeat": {
+    "t": "\"Ừ, ờ. Ta lại một lần nữa yêu cầu $kpBribeAmount Credits cho...\" vua trạm ngẫm nghĩ giây lát. \"Chi phí hành chính. Phải, đúng là cái đó.\"",
+    "o": [
+      "\"Đây lại đúng là... ăn cướp giữa ban ngày. Tôi chuyển tiền ngay đây.\"",
+      "Ngắt kết nối liên lạc"
+    ]
+  },
+  "kdKPAudienceAcceptSel": "Vua trạm của Kanta cười toe toét khi khoản chuyển tiền vừa tới nơi.\n\n\"Có ai gây khó dễ cho ngươi à? Cứ bảo họ tao nói rằng ngươi được vào gặp Lãnh chúa vì chính tao đã cho phép.\"\n\nVua trạm gật đầu với bạn một cái, hẳn là định tỏ ra vừa đáng sợ vừa đáng tin ngang nhau.",
+  "kdLandingDenied": {
+    "t": "Bạn để lại bốn lính gác cùng viên phi công bên cạnh tàu con thoi. Hai lính gác nữa theo sau bạn. Một tên tay sai hải tặc ném cho bạn ánh nhìn khó chịu rồi bước thẳng ra chặn đường.\n\nĐáng ngạc nhiên là hắn mở lời bằng giọng điệu nghe như đang cố hòa nhã: \"Nghe này bạn hiền, lần này Kanta không tiếp ngươi đâu. Lãnh chúa chỉ mở lời khi có phi vụ thật sự lớn thôi. Nếu ngươi không phải người nhà hay chúa tể của một hành tinh riêng, tốt nhất bỏ cuộc đi.\"\n\nHắn cười méo xệch: \"Ghé qua mấy quán bar, uống cho say bí tỉ, vui chơi chút đi. Khu chợ đang mở cửa, hoặc bến tàu cũng vậy.\"",
+    "o": [
+      "\"Tôi thật sự phải nói chuyện với Kanta.\"",
+      "\"Người định cản tôi sao?\"",
+      "Xem còn mua được gì khác ở Kanta's Den"
+    ]
+  },
+  "kdLandingDeniedTransponder": {
+    "t": "Bạn để lại bốn lính gác cùng viên phi công bên cạnh tàu con thoi. Hai lính gác nữa theo sau bạn. Một tên tay sai hải tặc ném cho bạn ánh nhìn khó chịu rồi bước thẳng ra chặn đường.\n\nHắn mở lời bằng giọng điệu hòa nhã đáng ngạc nhiên: \"Nghe này bạn hiền, lần này Kanta không tiếp ngươi đâu. Lãnh chúa chỉ mở lời khi có phi vụ thật sự lớn thôi. Nếu ngươi không phải người nhà hay chúa tể của một hành tinh riêng, tốt nhất bỏ cuộc đi.\"\n\n\"Ghé qua mấy quán bar, uống cho say bí tỉ, vui chơi chút đi. Khu chợ đang mở cửa, hoặc bến tàu cũng vậy. Ta thậm chí sẽ không gây khó dễ chuyện ngươi đang bật Transponder đâu.\"\n\nHắn cười méo xệch.",
+    "o": [
+      "\"Tôi thật sự phải nói chuyện với Kanta.\"",
+      "\"Người định cản tôi sao?\"",
+      "Xem còn mua được gì khác ở Kanta's Den"
+    ]
+  },
+  "kdLandingDeniedMust": "Hắn nhìn bạn với vẻ lấy làm tiếc.\n\n\"Như ta đã nói, chuyện đó chỉ xảy ra nếu ngươi là người nhà hoặc bá chủ của một góc nhỏ trên cái xác chết của Sector này. Luật lệ là vậy.\"",
+  "kdLandingDeniedStopMe": "\"Không đời nào, bạn hiền.\"\n\nHắn liếc qua vai về phía một toán côn đồ trang bị tận răng đang nằm ườn quanh cánh cửa bọc thép khổng lồ khắc họa tiết đầu lâu.\n\n\"Nhưng bọn kia thì có đấy.\"",
+  "kdLandingDeniedOther": "Bạn bước lùi ra và đảo mắt quan sát sảnh chính như thể vốn dĩ chưa từng có ý định gặp Kanta. Tên hải tặc chẳng buông lời nào.",
+  "devKDlandingVisitOverride": {
+    "o": [
+      "DEV ghi đè sự kiện hạ cánh lần đầu"
+    ]
+  },
+  "devKDlandingFirstTime": {
+    "t": "Bạn để lại bốn lính gác cùng viên phi công tại tàu con thoi. Hai lính gác nữa theo sau bạn, và tên phó tướng hải tặc gầy gò được cử ra đón gật đầu xác nhận đúng thủ tục.\n\nBạn được dẫn qua một hành lang tiếp cận chính hướng về trung tâm trạm. Bạn nhanh chóng thích nghi với các trường phản trọng lực lệch pha - một hiệu ứng mà bạn ngờ là cố tình sắp đặt khi từng hàng hải tặc đủ mọi hình dáng lẫn độ tuổi săm soi tìm điểm yếu nơi bạn, lầm bầm những lời thô tục và chen lấn để ra oai.",
+    "o": [
+      "Tiếp tục bước đi"
+    ]
+  },
+  "kdLandingFirstTime": {
+    "t": "Bạn để lại bốn lính gác và phi công ở chỗ tàu con thoi. Hai lính gác khác theo sát sau lưng bạn, và tên sĩ quan hải tặc được cử ra đón gật đầu tán thành.\n\nHắn dẫn bạn đi dọc theo một hành lang chính hướng về trung tâm trạm. Bạn nhanh chóng thích nghi với các trường phản trọng lực lệch pha chập chờn - một hiệu ứng bạn nghi là cố tình sắp đặt - khi từng hàng hải tặc đủ mọi hình dáng và độ tuổi săm soi tìm sơ hở trên người bạn, lầm bầm những lời thô tục và chen lấn nhau để khoe mẽ thanh thế.",
+    "o": [
+      "Tiếp tục bước đi"
+    ]
+  },
+  "kdKantaFirstIntro1": {
+    "t": "Bạn gần như có thể nhận ra mối quan hệ huyết thống qua từng khuôn mặt - đây là chuyện làm ăn gia đình - cũng như qua mớ đồng phục vô chính phủ của chúng.\n\nChúng khoác đầy chiến lợi phẩm trên người: giáp chiến đấu độ chế dát vàng và nạm đá quý, đồ phi hành gia cao cấp đánh cắp rồi sơn lại theo màu sắc kỳ quặc, khăn quàng cổ Tri-Tachyon thắt nút cẩu thả, toàn những món xa xỉ phô trương.\n\nLũ hải tặc đeo hết sự giàu có lên người, càng lòe loẹt càng tốt.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "kdKantaFirstIntro2": {
+    "t": "Qua cánh cửa chống nổ chằng chịt vết đạn treo rủ cờ đầu lâu đỏ thẫm, một khoang sảnh rộng lớn mở ra trước mắt. Mùi khét lẹt của vũ khí năng lượng còn lẩn khuất trong không khí, gần như - nhưng không hoàn toàn - át đi mùi thịt thối rữa.\n\nBạn bị áp giải tới trước thứ chỉ có thể gọi là ngai vàng, phía sau hắt ánh đèn đỏ máu rẻ tiền cốt phô trương sự rùng rợn. Mũ lưỡi trai, phù hiệu và quân hàm của đủ hạng sĩ quan hải quân bị xiên lỗ chỗ trên những chùm vũ khí chiến lợi phẩm hàn xoắn vào nhau như hoa sắt. Bạn nhận ra chiến tích từ đủ mọi thế lực lớn nhỏ khắp Persean Sector.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "kdKantaFirstIntro3": {
+    "t": "Ngự trên hết thảy là bóng hình phì phò, rền rĩ của Lãnh chúa Jorien Kanta - giờ đây sắt thép đã lấn át cả máu thịt. Gương mặt mụ cứng đờ như một chiếc mặt nạ. Chút da thịt còn lộ ra nhăn nheo, chai sạm như vết sẹo bức xạ hằn trên thân xác dân không gian già cỗi.\n\nMột giọng nói tổng hợp gầm vang từ trên ngai: \"Quỳ phục trước Kanta!\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "kdKantaFirstIntro4": {
+    "t": "Trước chân ngai, một gã đàn ông nhỏ thó, dị dạng khom lưng chầu chực trong bộ áo choàng nhại lố bịch trang phục phẫu thuật bác sĩ.\n\n\"Khôn hồn thì quỳ xuống ngay,\" gã bác sĩ rít qua kẽ răng.",
+    "o": [
+      "Quỳ xuống",
+      "Đứng thẳng"
+    ]
+  },
+  "kdKantaFirstIntro4kneel": {
+    "t": "Nếu một máy lọc khí quyển rệu rã có thể bật cười, hẳn nó sẽ phát ra thứ âm thanh rền rĩ hệt như tiếng vọng từ cổ họng Kanta.\n\n\"Một đứa biết quỳ!\" mụ gầm lên. Đám cận vệ vẫn đứng nguyên tư thế thả lỏng. \"Ta thấy ngươi biết rõ ai mới là kẻ mạnh ở đây. Hãy nhớ lấy thân phận mình. Kanta sẽ để mắt bảo kê cho ngươi.\"\n\nGã bác sĩ nhăn nhó, gương mặt trắng bệch không còn lấy một giọt máu.",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "kdKantaFirstIntro4stand": {
+    "t": "Nếu một máy lọc khí quyển rệu rã có thể bật cười, hẳn nó sẽ phát ra thứ âm thanh rền rĩ hệt như tiếng vọng từ cổ họng Kanta.\n\n\"Một đứa dám đứng thẳng!\" mụ gầm lên.\n\nBạn để ý đám cận vệ vẫn chẳng buồn nhúc nhích. \"Ta thích ngươi rồi đấy. Gặp thằng Heggie là nó quỳ mọp xuống bùn ngay, vì lũ chúng nó chỉ biết phục tùng với luồn cúi. Ngươi đứng thẳng đúng khí chất dân không gian.\"\n\nCái đầu sắt thép xoay theo khóa chặt lấy bạn. \"Kanta sẽ nghe ngươi nói.\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "kdKantaFirstIntro5": "Gã bác sĩ thấp bé bước lên trước, hắng giọng rồi nói gọn: \"Ta là Bác sĩ Cydonia, phụ tá thân cận của Lãnh chúa.\"",
+  "kdLandingRevisit": {
+    "t": "Hai lính gác hộ tống bạn lên trạm, số còn lại ở lại trông tàu con thoi. Ở đây luật là vậy.\n\nMột trong các sĩ quan của Kanta dẫn bạn tiến về trung tâm trạm, giữa những trường phản trọng lực lệch pha chập chờn. Lũ hải tặc đủ mọi hình dáng và độ tuổi săm soi tìm sơ hở trên người bạn; chúng khoác đầy chiến lợi phẩm: giáp chiến đấu độ chế dát vàng nạm đá quý, đồ phi hành gia cao cấp ăn cắp, khăn quàng cổ thắt nút, toàn những món xa xỉ phô trương.\n\nChúng phô hết chiến lợi phẩm ra ngoài, càng lòe loẹt càng tốt.",
+    "o": [
+      "Tiếp tục bước đi"
+    ]
+  },
+  "kdLandingRevisit2": {
+    "t": "Qua cánh cửa chống nổ chằng chịt vết đạn treo đầy cờ đầu lâu đỏ thẫm, một khoang rộng lớn mở ra. Mùi khét lẹt của vũ khí năng lượng còn vương trong không khí, gần như - nhưng không hẳn - che lấp đi mùi thịt thối rữa.\n\nBạn bị đưa đến trước ngai vàng của Kanta, phía sau hắt ánh đèn đỏ máu rẻ tiền. Mũ, phù hiệu và quân hàm của đủ loại sĩ quan hải quân bị cắm xuyên trên những chùm vũ khí chiến lợi phẩm hàn dính lại như hoa sắt. Ngự trên tất cả là thân hình rít lên, rền vang của Lãnh chúa Jorien Kanta, giờ đây là máy móc nhiều hơn con người. Gương mặt mụ là một chiếc mặt nạ. Chút da thịt lộ ra sạm cứng như da thuộc phơi sương vũ trụ.\n\nGã có-lẽ-là-bác-sĩ Cydonia lẩn khuất gần bệ ngai vàng. Gã bước lên, ré lên: \"Hãy nhìn đây! Triều đình của Lãnh chúa Kanta, nữ vương chinh phạt bằng máu, đã khai đình!\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  },
+  "kdKantaAudienceInGAATG": {
+    "t": "Cydonia gật đầu cứng đờ như một cái cúi chào chiếu lệ, rồi cất giọng chất vấn bạn trước toàn thể triều đình: \"Ngươi mang tín vật của thân tộc Kanta - Nashyan thuộc nhánh ngoại tộc! Nhưng Nashyan chưa hề trao nó cho ngươi - ta đã kiểm chứng rồi.\"\n\nLúc này đám cận vệ mới nhất loạt động đậy, nâng vũ khí lên ngang tầm. Chưa chĩa thẳng vào bạn.",
+    "o": [
+      "Tiếp tục"
+    ]
+  }
+}

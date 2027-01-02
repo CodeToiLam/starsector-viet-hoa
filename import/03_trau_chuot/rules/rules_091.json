@@ -1,0 +1,109 @@
+{
+  "aiCores_turnInOptionSelLuddic": "\"Ngươi đã làm đúng khi mang những thứ này tới cho ta. Ta sẽ liên hệ với Chỉ huy Hiệp sĩ để tiếp quản những tạo vật gớm ghiếc này hầu thanh tẩy chúng cho đúng phép.\"",
+  "aiCores_turnInOptionSelPath": "\"Ngươi mang tới những lõi ác quỷ, hạt giống của Moloch!\" Đôi mắt người đó mở to.\n\n\"Phải, những tạo vật gớm ghiếc này phải bị tiêu hủy trước khi chúng phát tán thêm sự ô uế! Con Đường thiêng liêng đã dẫn lối ngươi tới đây vì chúng ta có công cụ và tri thức để xử lý chúng đúng cách. Và tất nhiên,\" người đó nở một nụ cười nhẹ, \"lòng sùng đạo chính nghĩa của ngươi sẽ không bị bỏ quên đâu.\"",
+  "aiCores_turnInOptionSelHegemony": "\"Chúng tôi thường không muốn công chúng biết những thứ này tồn tại đâu, công dân, nhưng Hegemony vướng xiềng xích của hiệp ước phải tiếp quản mọi vật thể như vậy và đảm bảo chúng bị tiêu hủy.\"",
+  "aiCores_turnInOptionSelDiktat": "\"Món hàng nguy hiểm đấy - chẳng biết chuyện gì sẽ xảy ra nếu một cái rơi vào tay bọn khủng bố. Tôi... ý tôi là, chúng ta chắc chắn sẽ được Sư tử trọng thưởng vì giao nộp thứ này cho Tình báo Diktat ngay lập tức.\"\nOR\n\"May là bạn tìm thẳng đến tôi; một sĩ quan kém thông cảm hơn hẳn đã bắt giam bạn vì tội vận chuyển vật liệu bị xem là mối đe dọa với lợi ích của Đại nghiệp Sindria rồi. Lòng trung thành của bạn sẽ được đền đáp.\"",
+  "aiCores_turnInOptionSelTriTachyon": "\"Bạn đang nắm giữ một vật thể thật đáng mê hoặc đấy, dù chắc chắn bạn cũng rõ mình thiếu chuyên môn lẫn vốn liếng để khai thác hết tiềm năng của nó. Tập đoàn Tri-Tachyon sẽ rất lấy làm hân hạnh trả bạn một mức giá thị trường công bằng cho món hàng của bạn.\"",
+  "aiCores_turnInOptionSelPerseanKazeron": "\"Một phát hiện xuất sắc, công dân. Chính thể Kazeron, và dĩ nhiên cả Persean League nói chung, sẽ ghi nhận và khen thưởng việc bạn hoàn thành nghĩa vụ yêu nước khi hỗ trợ tìm ra những vật thể nguy hiểm này.\"",
+  "aiCores_turnInOptionSelPerseanNotKazeron": "\"Một phát hiện xuất sắc, công dân. Chúng ta không thể để những phe phái mưu toan áp đặt chế độ độc tài lên Khu vực tích tụ những vật thể nguy hiểm như thế này.\"",
+  "aiCores_playerHasOption": {
+    "o": [
+      "Chọn AI Core để giao nộp"
+    ]
+  },
+  "aiCores_neverMindOption": {
+    "o": [
+      "\"Thôi bỏ đi, thực ra tôi chẳng có cái nào cả.\""
+    ]
+  },
+  "aiCores_turnInResponseDefault": "$PersonRank $personLastName cảm ơn bạn và cuộc trò chuyện chuyển sang những chuyện khác.",
+  "aiCores_turnInResponseHegemony": "$PersonRank $personLastName cảm ơn bạn thay mặt Hội đồng Hegemony và cuộc trò chuyện chuyển sang những chuyện khác.",
+  "aiCores_turnInResponseLuddicChurch": "$PersonRank $personLastName đọc nhanh một lời cầu nguyện rồi cảm ơn bạn thay mặt Giáo hội.",
+  "aiCores_turnInResponsePath": "\"Ta phó mặc thứ tà ác này cho ngọn lửa thiêng.\"\n\n$PersonPost $personLastName cùng bạn đọc một lời cầu nguyện, rồi cảm ơn thay mặt phân nhánh địa phương của Luddic Path.",
+  "aiCores_turnInResponseDiktat": "$PersonRank $personLastName giơ tay chào đầy khí thế thể hiện lòng trung thành với Đại nghiệp Sindria trước khi để bạn chuyển sang những chuyện khác.",
+  "aiCores_turnInResponseTriTachyon": "$personName mỉm cười như một loài thú ăn thịt bạn từng thấy trong một phim tài liệu holo nào đó. \"Thành giao.\"",
+  "aiCores_turnInResponseLeagueKazeron": "$PersonRank $personLastName xác nhận giao dịch chuyển giao trước khi chuyển cuộc trò chuyện sang những chuyện khác.",
+  "aiCores_turnInResponseLeagueOther": "$PersonRank $personLastName cảm ơn sự tận tâm của bạn đối với sự nghiệp của một Persean Sector độc lập.",
+  "dstr_aidOptions": {
+    "o": [
+      "\"Nghe hợp lý đấy - chúng tôi sẽ cung cấp nhiên liệu.\"",
+      "\"Không cần trả tiền đâu - tôi không phải loại người ép giá kẻ đang lâm nạn.\"",
+      "\"Hay là để tôi nhận bớt một số thủy thủ của bạn thay vào đó nhé?\"",
+      "\"Xin lỗi, hiện tại chúng tôi không có đủ để chia sẻ.\""
+    ]
+  },
+  "dstr_showEnoughFuel": "Bạn hiện có $player.fuel nhiên liệu khả dụng.",
+  "dstr_showNotEnoughFuel": "Bạn hiện có $player.fuel nhiên liệu khả dụng.",
+  "dstr_takeCrewNo": "\"Gì cơ, ngươi muốn cuỗm bớt thủy thủ của ta dưới vỏ bọc đề nghị 'giúp đỡ' à? Đừng hòng!\n\nNgươi có nghĩa vụ hỗ trợ hết sức có thể, vậy - chuyện nhiên liệu thì sao?\"",
+  "dstr_takeCrewNotEnoughRoom": {
+    "t": "\"Đó là một lựa chọn khó khăn, nhưng nếu phương án còn lại là bỏ một số thủy thủ trong khoang ngủ đông, hy vọng sau này quay lại đón...\"\n\nNgười đó ngừng lại, suy tính kỹ lưỡng.\n\n\"Để xem nào... bạn sẽ nhận $entity.distressCrewTakeOn thủy thủ chứ? Số người đó hẳn nằm trong sức chứa nhân sự trên $shipOrFleet của bạn.\n\nDù vậy, chừng đó vẫn chưa đủ để chúng tôi tự hủy đủ số tàu cần thiết, giảm mức tiêu thụ nhiên liệu và tìm đường về Core Worlds. Ít nhất thì họ sẽ được an toàn.\"",
+    "o": [
+      "\"Chắc chắn rồi.\"",
+      "\"Tôi đổi ý rồi.\""
+    ]
+  },
+  "dstr_takeCrewEnoughRoom": {
+    "t": "\"Đó là một lựa chọn khó khăn, nhưng nếu phương án còn lại là bỏ một số thủy thủ trong khoang ngủ đông với hy vọng sau này quay lại đón...\"\n\nNgười đó ngừng lại, rõ ràng đang suy tính kỹ lưỡng.\n\n\"Với ít thủy thủ phải nuôi hơn, chúng tôi có thể tự hủy bớt vài con tàu.\n\nLàm vậy sẽ thu thêm được chút phản vật chất từ lõi lò phản ứng, và với ít tàu hơn, lượng nhiên liệu hiện có sẽ đi được xa hơn. Rất có thể chúng tôi sẽ quay về được.\n\nĐể xem nào... bạn sẽ nhận $entity.distressCrewTakeOn thủy thủ chứ? Con số đó hẳn nằm trong sức chứa của $shipOrFleet bạn.\"",
+    "o": [
+      "\"Chắc chắn rồi.\"",
+      "\"Tôi đổi ý rồi.\""
+    ]
+  },
+  "dstr_rejectCrewSel": "\"Vậy có khả năng nào bán cho chúng tôi số nhiên liệu đó không?\"",
+  "dstr_denySel": "\"Vậy chúng tôi đành tự xoay xở bằng cách nào đó vậy. Tôi mong bạn sẽ báo cho người khác biết hoàn cảnh của chúng tôi.\"\n\nĐường truyền liên lạc bị ngắt khá đột ngột.",
+  "dstr_denyTurnHostileSel": {
+    "t": "\"Thật vậy sao? Tôi nghĩ chúng tôi đành tự cạy bồn nhiên liệu của bạn ra kiểm chứng vậy. Vì cảm biến của chúng tôi chắc chắn cho thấy điều ngược lại đấy.\"",
+    "o": [
+      "\"Được rồi, được rồi! Các người cứ lấy nhiên liệu đi.\"",
+      "\"Cứ thử hết sức xem sao nào.\""
+    ]
+  },
+  "dstr_defiantSel": "\"Được thôi, vậy chúng ta giải quyết bằng cách cứng rắn vậy.\"\n\nĐường truyền liên lạc bị ngắt trước khi bạn kịp đáp lời.",
+  "dcall_openCommsInhospitable": "\"Ồ, lại là ngươi à. Ta có nghe tiếng ngươi rồi. Tự mà xoay xở lấy đi.\"\nOR\n\"Ngươi à?\" Người đó cười khẩy không chút vui vẻ rồi ngắt liên lạc ngay lập tức.",
+  "dcall_openComms": "\"Chắc nhẹ nhõm lắm khi thấy chúng tôi tới chứ không phải lũ hải tặc hả?\"\n\n\"Nào, bạn đang cần gì thế?\"",
+  "dcall_openCommsPirates": "\"Chắc nhẹ nhõm lắm khi thấy chúng tôi tới hả?\"\n\n\"Nào, bạn đang cần gì thế?\"",
+  "dcall_openCommsRepeat": "\"Cuối cùng vẫn cần giúp đỡ à?\"",
+  "dcall_aidOptions": {
+    "o": [
+      "\"Chúng tôi sẽ rất biết ơn bất cứ thứ gì bạn có thể chia sẻ.\"",
+      "\"Đó là sự nhầm lẫn - thực ra chúng tôi không cần giúp đỡ.\"",
+      "\"Chúng tôi không hề phát tín hiệu cầu cứu.\""
+    ]
+  },
+  "dcall_aidOptionsRepeat": {
+    "o": [
+      "\"Chúng tôi sẽ rất biết ơn bất cứ thứ gì bạn có thể chia sẻ.\"",
+      "Ngắt liên lạc"
+    ]
+  },
+  "dcall_neverMindSel": "\"Thật vậy sao? Chà, tôi đoán chúng tôi sẽ nán lại quanh đây một chút để chờ xem ai đã phát tín hiệu vậy.\"\n\nBạn có cảm giác người đó hơi nghi ngờ những gì bạn vừa nói.",
+  "dcall_mistakeSel": "\"Chà, ít nhất bạn cũng chịu thừa nhận. Dù sao thì tín hiệu cầu cứu không phải thứ muốn phát bừa là phát đâu.\"\nOR\nNgười đó cau mày rồi nói \"Cẩn thận đấy, đừng để mình mang... tiếng xấu. Ngoài này nguy hiểm lắm.\"",
+  "dcall_helpSelNoNeed": "\"Nhưng... máy quét của tôi cho thấy bạn còn thừa mứa nhiên liệu và tiếp tế. Tôi không thích bị lãng phí thời gian kiểu này đâu.\"\n\nĐường truyền liên lạc bị ngắt trước khi bạn kịp đáp lời.",
+  "dcall_helpSelScam": "\"Tôi thấy mấy khoang hàng bạn mới vứt ra ngoài không gian rồi đấy. Tôi không bị mù đâu. Cảm biến của tôi còn báo bên trong có nhiên liệu hoặc tiếp tế.\n\nTôi hiểu chuyện muốn lừa một dân du hành khác. Điều xúc phạm nhất là trò đó vụng về đến thảm hại.\" \n\nĐường truyền liên lạc bị ngắt trước khi bạn kịp đáp lời.",
+  "dcall_helpSel": "\"Rất vui được giúp một người đi không gian gặp nạn. Nhưng cố gắng đừng biến chuyện gặp rắc rối thành thói quen nhé.\"",
+  "dcall_helpSel1": "\"Bạn bắt đầu mang tiếng là hay tự rước họa vào thân rồi đấy. Lần sau cố mà cẩn thận hơn đi.\"",
+  "dcall_helpSel2": "\"Tôi giúp bạn là vì thủy thủ đoàn của bạn thôi. Khó mà không nghĩ bạn đang vô trách nhiệm đến mức nguy hiểm, nếu cứ liên tục phải để người khác đi giải cứu thế này.\"",
+  "dcall_helpSel4": "\"Cầm lấy đi - tôi không nghĩ nhiêu đây là đủ, nhưng đó là tất cả những gì chúng tôi có thể san sẻ.\"",
+  "dcall_helpSel5": "\"Chỗ chúng tôi chia sẻ được có vẻ không đủ đâu, nhưng bạn nên thấy biết ơn vì nhận được bất cứ thứ gì đi, xét số lần bạn phải gọi cứu viện dạo gần đây.\"",
+  "dcall_paymentOptions": {
+    "o": [
+      "Đề nghị thanh toán [$distressPaymentC]",
+      "Cảm ơn rối rít, nhưng không trả tiền"
+    ]
+  },
+  "dcall_paySel": "\"Cảm ơn, rất trân trọng. Khoản này sẽ giúp bù đắp đáng kể chi phí cho chúng tôi.\"",
+  "dcall_thankSel": "\"Ừ, nếu bạn đủ tiền tự lo cho mình thì ngay từ đầu có lẽ bạn đã chẳng rơi vào hoàn cảnh này rồi, đúng không?\"",
+  "tut_mainContactBegin": {
+    "t": "Yêu cầu kết nối được chấp nhận nhanh đến bất ngờ, nhất là với một $personRank thường ngày vốn bận trăm công nghìn việc.\n\n\"À, cậu đã đến - tuyệt lắm! Như cậu biết đấy, gần đây... thôi, chắc chúng ta bỏ qua đoạn mở đầu nhé.\"",
+    "o": [
+      "\"Tôi muốn nghe tóm tắt lại chuyện gần đây.\"",
+      "\"Ừ, ai cũng biết tình hình đang rất tệ rồi. Vậy tôi sẽ làm gì?\""
+    ]
+  },
+  "tut_mainBackground1": {
+    "t": "\"Một nhóm nghiên cứu từ Galatia Academy đã tiến hành thí nghiệm trên chiếc Gate đang ngủ yên trong hệ sao này, cố kết nối lại nó với mạng lưới Gate của Domain.\n\nKết quả ban đầu rất hứa hẹn - ít nhất là họ tưởng vậy - cho đến khi một xung năng lượng vốn để gọi phản hồi từ Gate lại làm bất ổn toàn bộ các điểm nhảy (Jump Point) dẫn vào hệ sao, cắt đứt chúng ta khỏi phần còn lại của Sector.\n\nCũng giống hệt cách cả Sector bị cắt đứt khỏi Domain vậy, chỉ là thu nhỏ lại - các vì sao quả biết trớ trêu, đúng không?\"",
+    "o": [
+      "Tiếp tục"
+    ]
+  }
+}
