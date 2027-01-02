@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "polish_current",
+    "part": "hull_mods_005",
+    "count": 47
+  },
+  "items": {
+    "hull_mods.csv::comp_armor::desc": {
+      "en": "This ship's armor has taken major and irreparable damage at some point in the past, or suffered from major errors in the manufacturing process. Armor rating reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Lớp giáp của tàu này từng chịu hư hại nghiêm trọng không thể khắc phục trong quá khứ, hoặc gặp lỗi lớn trong quá trình chế tạo. Chỉ số giáp giảm %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::comp_hull::name": {
+      "en": "Compromised Hull",
+      "vi": "Thân Tàu Hư Hại"
+    },
+    "hull_mods.csv::comp_hull::desc": {
+      "en": "This ship's hull has taken major and irreparable damage at some point in the past, or suffered from major errors in the manufacturing process. Hull integrity reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Thân tàu này từng chịu hư hại nghiêm trọng không thể khắc phục trong quá khứ, hoặc gặp lỗi lớn trong quá trình chế tạo. Độ bền thân tàu giảm %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::degraded_engines::name": {
+      "en": "Degraded Engines",
+      "vi": "Động Cơ Xuống Cấp"
+    },
+    "hull_mods.csv::degraded_engines::desc": {
+      "en": "Whether due to battle damage, manufacturing defects, or cycles of poor maintenance, this ship's engines are suffering from permanently degraded combat performance. \n\nTop speed and maneuverability in combat reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Dù do hư hại trong giao tranh, lỗi chế tạo hay nhiều chu kỳ bảo trì kém cỏi, động cơ của tàu này đang phải chịu tình trạng suy giảm hiệu năng chiến đấu vĩnh viễn.\n\nTốc độ tối đa và khả năng cơ động trong trận giảm %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::degraded_drive_field::name": {
+      "en": "Degraded Drive Field",
+      "vi": "Trường Động Cơ Yếu"
+    },
+    "hull_mods.csv::degraded_drive_field::desc": {
+      "en": "Whether due to battle damage, manufacturing defects, or cycles of poor maintenance, this ship's drive field is suffering from permanently degraded performance. \n\nMaximum burn level decreased by %s. Sensor profile increased by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Dù do hư hại trong giao tranh, lỗi chế tạo hay nhiều chu kỳ bảo trì kém cỏi, trường động lực của tàu này đang bị suy giảm hiệu năng vĩnh viễn.\n\nMức tốc độ bay (Burn) tối đa giảm %s. Tín hiệu cảm biến tăng %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::faulty_grid::name": {
+      "en": "Faulty Power Grid",
+      "vi": "Lưới Điện Hỏng"
+    },
+    "hull_mods.csv::faulty_grid::desc": {
+      "en": "Whether due to battle damage, manufacturing defects, or cycles of poor maintenance, this ship's power grid will never be capable of achieving peak performance.\n\nFlux capacity reduced by %s. Flux dissipation rate reduced by %s. Sensor profile increased by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Dù do hư hại trong giao tranh, lỗi chế tạo hay nhiều chu kỳ bảo trì kém cỏi, lưới điện của tàu này sẽ không bao giờ còn đạt được hiệu năng đỉnh cao.\n\nSức chứa Flux giảm %s. Tốc độ xả Flux giảm %s. Tín hiệu cảm biến tăng %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::unstable_coils::name": {
+      "en": "Phase Coil Instability",
+      "vi": "Cuộn Phase Bất Ổn"
+    },
+    "hull_mods.csv::unstable_coils::desc": {
+      "en": "The phase coils on this ship are impossible to calibrate properly due to subtle flaws. Reduces the phase-time bonus by %s, reduces the peak performance time by %s, and increases the rate at which combat readiness degrades by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Cuộn Phase lỗi: giảm %s hiệu ứng giãn thời gian khi Phase, giảm %s peak time và tăng %s tốc độ tụt độ sẵn sàng chiến đấu (CR).\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::comp_structure::name": {
+      "en": "Structural Damage",
+      "vi": "Kết Cấu Nứt Vỡ"
+    },
+    "hull_mods.csv::comp_structure::desc": {
+      "en": "This ship's hull has likely taken extreme damage in the past, possibly to the point of breaking apart. Armor rating reduced by %s, hull integrity reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Thân tàu này nhiều khả năng từng hứng chịu hư hại cực nặng trong quá khứ, thậm chí đến mức gần như nứt vỡ làm đôi. Chỉ số giáp giảm %s, độ bền thân tàu giảm %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::glitched_sensors::name": {
+      "en": "Glitched Sensor Array",
+      "vi": "Cảm Biến Nhiễu Loạn"
+    },
+    "hull_mods.csv::glitched_sensors::desc": {
+      "en": "The ship's sensor array is damaged past any repair short of a complete hull overhaul. Weapon range in combat reduced by %s. Sensor strength reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Mảng cảm biến của tàu bị hư hại nặng đến mức không thể sửa chữa nếu không đại tu toàn bộ thân tàu. Tầm bắn vũ khí trong trận giảm %s. Cường độ cảm biến giảm %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::malfunctioning_comms::name": {
+      "en": "Malfunctioning Comms",
+      "vi": "Liên Lạc Trục Trặc"
+    },
+    "hull_mods.csv::malfunctioning_comms::desc": {
+      "en": "The comm system has suffered serious damage, making punching through battlefield jamming even more of a challenge. Fighter engagement range reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Hệ thống liên lạc đã chịu hư hại nghiêm trọng, khiến việc xuyên thủng nhiễu chiến trường càng thêm gian nan. Tầm giao chiến của tiêm kích giảm %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::defective_manufactory::name": {
+      "en": "Defective Manufactory",
+      "vi": "Xưởng Chế Tạo Lỗi"
+    },
+    "hull_mods.csv::defective_manufactory::desc": {
+      "en": "The manufactory that produces fighter chassis is unreliable, and most components have minor defects. Fighter speed reduced by %s, and damage taken increased by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Dây chuyền tiêm kích lỗi: giảm %s tốc độ tiêm kích và tăng %s sát thương tiêm kích nhận vào.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::damaged_deck::name": {
+      "en": "Damaged Flight Deck",
+      "vi": "Sàn Bay Hư Hại"
+    },
+    "hull_mods.csv::damaged_deck::desc": {
+      "en": "The flight decks on this ship have taken major damage and seriously interfere with normal operation. Time to launch replacement fighters is increased by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Boong phóng trên tàu đã chịu hư hại nghiêm trọng, gây cản trở nặng nề đến hoạt động bình thường. Thời gian phóng tiêm kích thay thế tăng %s.\n\nChi phí vật tư để hồi phục sau khi triển khai giảm %s."
+    },
+    "hull_mods.csv::fragile_subsystems::name": {
+      "en": "Unreliable Subsystems",
+      "vi": "Hệ Thống Phụ Kém Bền"
+    },
+    "hull_mods.csv::fragile_subsystems::desc": {
+      "en": "A widespread loss of redundant components reduces peak operating time by %s, and increases the rate at which combat readiness degrades by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Thiếu linh kiện dự phòng: giảm %s peak time và tăng %s tốc độ tụt độ sẵn sàng chiến đấu (CR).\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::comp_storage::name": {
+      "en": "Compromised Storage",
+      "vi": "Khoang Chứa Hư Hại"
+    },
+    "hull_mods.csv::comp_storage::desc": {
+      "en": "The storage capacity of this ship is significantly degraded. Crew, cargo, and fuel capacity reduced by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Kho chứa xuống cấp: giảm %s sức chứa thủy thủ, hàng hóa và nhiên liệu.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::increased_maintenance::name": {
+      "en": "Increased Maintenance",
+      "vi": "Tăng Chi Phí Bảo Trì"
+    },
+    "hull_mods.csv::increased_maintenance::desc": {
+      "en": "Increases the monthly maintenance supply cost by %s. Increases minimum crew required by %s. Decreases maximum combat readiness by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Tăng %s vật tư bảo trì hàng tháng, tăng %s thủy thủ tối thiểu và giảm %s độ sẵn sàng chiến đấu (CR) tối đa.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::increased_maintenance::short": {
+      "en": "Increases maintenance cost and crew requirements, decreases maximum combat readiness.",
+      "vi": "Tăng chi phí bảo trì và thủy thủ, giảm độ sẵn sàng chiến đấu (CR) tối đa."
+    },
+    "hull_mods.csv::erratic_injector::name": {
+      "en": "Erratic Fuel Injector",
+      "vi": "Bộ Bơm Thất Thường"
+    },
+    "hull_mods.csv::erratic_injector::desc": {
+      "en": "Increases fuel use by %s and decreases the zero-flux boost by %s su/second.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Tăng %s tiêu hao nhiên liệu và giảm %s su/giây tốc độ cộng thêm khi 0 Flux.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::erratic_injector::short": {
+      "en": "Increases fuel use and decreases the zero-flux boost.",
+      "vi": "Tốn nhiên liệu hơn và giảm buff tốc độ 0 Flux."
+    },
+    "hull_mods.csv::faulty_auto::name": {
+      "en": "Faulty Automated Systems",
+      "vi": "Tự Động Hóa Bị Lỗi"
+    },
+    "hull_mods.csv::faulty_auto::desc": {
+      "en": "Increases minimum crew required by %s and decreases maximum combat readiness by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Tăng %s thủy thủ tối thiểu và giảm %s độ sẵn sàng chiến đấu (CR) tối đa.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::faulty_auto::short": {
+      "en": "Increases minimum crew required, decreases maximum combat readiness.",
+      "vi": "Tốn thêm thủy thủ tối thiểu, giảm độ sẵn sàng chiến đấu (CR) tối đa."
+    },
+    "hull_mods.csv::damaged_mounts::name": {
+      "en": "Damaged Weapon Mounts",
+      "vi": "Bệ Gắn Vũ Khí Hư Hại"
+    },
+    "hull_mods.csv::damaged_mounts::desc": {
+      "en": "Reduces weapon turn rate by %s, increases recoil by %s, and reduces the durability of all weapons by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Giảm %s tốc độ xoay vũ khí, tăng %s độ giật và giảm %s độ bền mọi vũ khí.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::damaged_mounts::short": {
+      "en": "Reduces weapon turn rate and increases recoil.",
+      "vi": "Xoay vũ khí chậm và giật mạnh hơn."
+    },
+    "hull_mods.csv::degraded_life_support::name": {
+      "en": "Degraded Life Support",
+      "vi": "Hỗ Trợ Sự Sống Kém"
+    },
+    "hull_mods.csv::degraded_life_support::desc": {
+      "en": "Decreases maximum crew capacity by %s, and maximum combat readiness by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Giảm %s sức chứa thủy thủ tối đa và %s độ sẵn sàng chiến đấu (CR) tối đa.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::degraded_life_support::short": {
+      "en": "Decreases maximum crew capacity and combat readiness.",
+      "vi": "Giảm sức chứa thủy thủ và độ sẵn sàng chiến đấu (CR) tối đa."
+    },
+    "hull_mods.csv::degraded_shields::name": {
+      "en": "Degraded Shields",
+      "vi": "Khiên Suy Giảm"
+    },
+    "hull_mods.csv::degraded_shields::desc": {
+      "en": "Increases the amount of damage taken by shields by %s.\n\nSupply cost to recover from deployment reduced by %s.",
+      "vi": "Tăng %s sát thương lên khiên.\n\nGiảm %s vật tư hồi phục sau trận."
+    },
+    "hull_mods.csv::degraded_shields::short": {
+      "en": "Increases damage taken by shields.",
+      "vi": "Khiên chịu nhiều sát thương hơn."
+    },
+    "hull_mods.csv::destroyed_mounts::name": {
+      "en": "Destroyed Weapon Mounts",
+      "vi": "Bệ Gắn Vũ Khí Bị Phá Hủy"
+    },
+    "hull_mods.csv::destroyed_mounts::desc": {
+      "en": "Some of the original weapon mounts on this ship have been damaged beyond repair and can no longer be used.",
+      "vi": "Một số khe vũ khí gốc bị phá hỏng vĩnh viễn, không dùng được nữa."
+    },
+    "hull_mods.csv::ill_advised::name": {
+      "en": "Ill-Advised Modifications",
+      "vi": "Cải Tiến Dại Dột"
+    },
+    "hull_mods.csv::ill_advised::desc": {
+      "en": "This hull's systems have been drastically modified from spec, likely without certified engineering oversight. Its systems appear to work correctly under routine conditions, but have a significant chance of critical malfunction when stressed.",
+      "vi": "Hệ thống của thân tàu này đã bị chỉnh sửa quá đà so với thông số chuẩn, nhiều khả năng không qua giám sát của kỹ sư được cấp phép. Chúng trông có vẻ chạy bình thường trong điều kiện thường ngày, nhưng rất dễ xảy ra trục trặc nghiêm trọng khi chịu tải cao."
+    }
+  }
+}

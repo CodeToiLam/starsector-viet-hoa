@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_184",
+    "count": 23
+  },
+  "items": {
+    "contactGreetingScientist": {
+      "en": "\"Salutations captain! Um, I had some notes here, one moment,\" $heOrShe says while fumbling with a datapad. \"Ah-ha, there we are.\"\nOR\n\"Greetings!\" $heOrShe says, then pauses. \"Um.\" $HeOrShe seems to examine you, \"Should I have been expecting you?\"",
+      "vi": "\"Kính chào thuyền trưởng! Ừm, tôi có để vài ghi chú ở đây, chờ chút nhé,\" đối phương nói trong lúc loay hoay với chiếc datapad. \"A ha, đây rồi.\"\nOR\n\"Chào ngài!\" đối phương nói, rồi khựng lại. \"Ừm.\" Người đó như đang quan sát kỹ bạn. \"Tôi có nên mong đợi chuyến ghé thăm này không nhỉ?\""
+    },
+    "contactGreetingVillain": {
+      "en": "\"You made it back alive,\" says $personName. \"Well done.\"\nOR\n\"$playerName, ah! Back so soon? I'm sure I can find some use for you.\"\nOR\n\"I'm sure I've got opportunities that you'd simply kill for,\" $heOrShe says, then smiles at this idea.",
+      "vi": "\"Vẫn sống sót trở về đây à,\" $personName nói. \"Làm tốt lắm.\"\nOR\n\"$playerName, à! Về sớm thế? Tôi chắc vẫn tìm được việc để dùng tới ngài.\"\nOR\n\"Tôi tin là mình có vài cơ hội mà ngài sẵn sàng giết người để giành lấy,\" đối phương nói, rồi mỉm cười với ý nghĩ đó."
+    },
+    "contactGreetingPather": {
+      "en": "\"$playerName, it seems the Path has brought you to me once more,\" says $personName.\nOR\n\"Our Paths meet once more, captain.\" $HeOrShe nods reverently for a moment.",
+      "vi": "\"$playerName, dường như Con Đường lại dẫn lối ngài đến với tôi lần nữa,\" $personName nói.\nOR\n\"Con Đường của chúng ta lại giao nhau, thuyền trưởng.\" Đối phương cúi đầu thành kính trong giây lát."
+    },
+    "contactMHOpenText": {
+      "en": "$HeOrShe looks thoughtful, \"Give me just a moment...\"\nOR\n\"Let's see here,\" $heOrShe taps at $hisOrHer datapad.\nOR\n$personName nods and you see light flicker over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.",
+      "vi": "Đối phương thoáng vẻ trầm ngâm, \"Cho tôi một lát...\"\nOR\n\"Để xem nào,\" đối phương chạm tay lên chiếc datapad.\nOR\n$personName gật đầu, ánh sáng lập lòe trên gương mặt khi cuộn qua các mục trên màn hình ba chiều."
+    },
+    "contactMHOpenTextSR": {
+      "en": "\"Let's just see us what's in orbit then, shall we?\" $HeOrShe nods as $heOrShe speaks.\nOR\n\"Work, is it? Well I can be taking good care for you,\" $heOrShe says, tapping at $hisOrHer datapad. \"Let's us see what's on the docket.\"\nOR\n\"Aye,\" $personName says with a nod. \"I'll set you up.\"\n\nYou see light flicker over $hisOrHer face as $heOrShe scrolls through a holodisplay.\nOR\n\"Had enough ground-leave?\" $heOrShe asks with a chuckle.\nOR\n\"Ah, too much of them dirtsiders is it, looking for a job?\" $HeOrShe nods.\n\n\"Don't feel right without a steady burn under my feet, ain't that the truth- three-times locked!\"",
+      "vi": "\"Để xem ngoài quỹ đạo đang có gì nào, chịu không?\" Đối phương gật đầu khi nói.\nOR\n\"Tìm việc à? Yên tâm, tôi lo được cho ngài,\" đối phương nói, gõ tay lên datapad. \"Xem danh sách hôm nay có gì nào.\"\nOR\n\"Rõ rồi,\" $personName nói kèm một cái gật đầu. \"Tôi thu xếp cho ngài ngay.\"\n\nÁnh sáng lập lòe trên gương mặt khi đối phương lướt qua màn hình ba chiều.\nOR\n\"Chán nghỉ trên mặt đất rồi hả?\" đối phương cười khúc khích hỏi.\nOR\n\"À, ngán tận đám dân đất kia rồi, nên tìm việc bay hả?\" đối phương gật đầu.\n\n\"Không có luồng đẩy ổn định dưới chân thì chẳng thấy đúng chất chút nào, đúng không - ba lần khóa chặt!\""
+    },
+    "contactMHOpenTextSD": {
+      "en": "$HeOrShe nods. \"A mission? Wait one.\" $HeOrShe taps an interface.\nOR\n\"Copy,\" $heOrShe says, then taps at $hisOrHer datapad for a moment.\nOR\n$personName nods, \"Affirm.\" You see light flicker over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.",
+      "vi": "Đối phương gật đầu. \"Nhiệm vụ à? Chờ một giây.\" Rồi chạm tay vào giao diện điều khiển.\nOR\n\"Rõ,\" đối phương nói, rồi thao tác nhanh trên datapad.\nOR\n$personName gật đầu, \"Xác nhận.\" Ánh sáng lập lòe trên mặt khi lướt qua dữ liệu trên màn hình ba chiều."
+    },
+    "contactMHOpenTextFF": {
+      "en": "\"Pray grant me a moment,\" $heOrShe says, turning $hisOrHer eyes toward $hisOrHer console.\n\nYou hear a shuffle; is that wood-pulp paper?\nOR\n\"I may well have work for you, Providence willing.\" $HeOrShe taps at an old datapad for a moment.\nOR\n\"Ah? Of course,\" $heOrShe says. \"Let us see what tasks this day brings us, blessed may it be.\"\nOR\n\"Of course,\" $heOrShe says. Then continues with a small smile, \"Industry scours the rust of idleness, so it is said.\"",
+      "vi": "\"Xin cho tôi một lát,\" đối phương nói, hướng mắt về bảng điều khiển.\n\nBạn nghe thấy tiếng lật soạt soạt; đó có phải giấy bột gỗ không nhỉ?\nOR\n\"Tôi có thể có việc cho ngài, nếu Thiên Mệnh thuận ý.\" Đối phương chạm tay lên một chiếc datapad cũ kỹ.\nOR\n\"À? Dĩ nhiên rồi,\" đối phương nói. \"Để xem ngày hôm nay mang đến những công việc gì, cầu mong mọi sự được ban phước.\"\nOR\n\"Dĩ nhiên rồi,\" đối phương nói, rồi mỉm cười nhẹ. \"Người ta vẫn dạy rằng lao động mài sạch gỉ sét của sự lười biếng.\""
+    },
+    "contactMHOpenTextAR": {
+      "en": "\"A job.\" $HeOrShe rubs $hisOrHer chin delicately. \"Now that's a notion.\"\nOR\n\"For pay?\" $HeOrShe feigns surprise, holds for a moment, then chitters. \"I jest, of course. I'm sure we have some 'work' you might enjoy...\"\nOR\n\"I'm sure someone-\" $heOrShe turns away. \"You there, there was a list! Yes, I want it up on the display without delay. Quick, quick!\"\n\n$HeOrShe gives you a can-you-believe-this look as, presumably, some underling calls up the requested data.\nOR\n\"Naturally! I'm more than delighted to provide.\"\n\n$PersonName turns to focus on manipulating $hisOrHer datapad and you see light flicker over $hisOrHer face as $heOrShe scrolls the contents.\nOR\n$HeOrShe puts on a magnanimous look. \"Oh, I'm sure I've got something for you to do around here. So useful, having people who... a moment...\"\n\n$PersonName's attention drifts as $heOrShe scrolls through a holodisplay. Its contents are obfuscated by comms privacy algorithms. ",
+      "vi": "\"Một công việc.\" Đối phương xoa cằm đầy kiểu cách. \"Ý tưởng hay đấy chứ.\"\nOR\n\"Để lấy tiền thù lao à?\" Đối phương giả vờ ngạc nhiên, ngưng một nhịp rồi cười khúc khích. \"Đùa thôi. Tôi chắc mình có vài 'công việc' ngài sẽ thích thú...\"\nOR\n\"Chắc chắn có ai đó-\" đối phương quay sang bên cạnh. \"Này người kia, có một danh sách đấy! Phải, đưa nó lên màn hình ngay lập tức. Nhanh lên, nhanh lên!\"\n\nRồi nhìn bạn bằng ánh mắt kiểu 'ngài thấy đó, không thể tin nổi', trong lúc một kẻ dưới quyền nào đó gọi dữ liệu theo yêu cầu.\nOR\n\"Tự nhiên rồi! Tôi rất sẵn lòng đáp ứng.\"\n\n$PersonName quay sang thao tác trên datapad, ánh sáng lập lòe trên mặt khi lướt qua các mục bên trong.\nOR\nĐối phương làm vẻ hào phóng. \"Ồ, tôi chắc có vài việc để ngài lo ở quanh đây. Thật tiện khi có những người biết... chờ một chút...\"\n\nSự chú ý của $PersonName trôi đi khi lướt qua màn hình ba chiều. Nội dung trên đó bị che mờ bởi thuật toán bảo mật liên lạc."
+    },
+    "contactMHOpenTextOF": {
+      "en": "\"Acknowledged. I'll pull up a summary of the docket.\" $HeOrShe taps at $hisOrHer command console and takes a moment to skim the results.\nOR\n\"Of course. Let us see what we have for you.\" $HeOrShe frowns and taps at $hisOrHer datapad.\nOR\n$personName nods. \"A moment, please.\"\n\nYou see light flicker over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.\nOR\n\"I reviewed several relevant matters upon the shift change. Let me see if your profile matches the requirements...\"\n\n$HeOrShe takes a moment to access $hisOrHer datapad.",
+      "vi": "\"Đã tiếp nhận. Tôi sẽ gọi bản tóm tắt danh mục công việc.\" Đối phương gõ tay lên bảng điều khiển chỉ huy và lướt nhanh kết quả.\nOR\n\"Đương nhiên. Để xem chúng ta có gì cho ngài.\" Đối phương cau mày và chạm tay lên datapad.\nOR\n$personName gật đầu. \"Xin chờ một lát.\"\n\nÁnh sáng lập lòe trên gương mặt khi cuộn qua nội dung màn hình ba chiều.\nOR\n\"Tôi vừa xem xét vài vấn đề liên quan lúc giao ca. Để xem hồ sơ của ngài có khớp yêu cầu không...\"\n\nĐối phương mất một lúc truy cập vào datapad."
+    },
+    "contactMHOpenTextBS": {
+      "en": "\"Of course! There's always work to be done,\" $heOrShe says, tapping at $hisOrHer console. \"Usually, anyway...\"\nOR\n\"Excellent. I knew you were here for business. Now let's see,\" $heOrShe taps at $hisOrHer datapad.\nOR\n\"Good timing,\" $personName says with a nod. You see light flicker over $hisOrHer face. \"I was just reviewing the discretionary budget. I think I can squeeze some contract jobs in...\" \nOR\n\"There may be a profitable opportunity,\" $heOrShe looks up from $hisOrHer console to give you a quick smile. \"For both of us, I hope.\"",
+      "vi": "\"Tất nhiên rồi! Lúc nào mà chẳng có việc phải làm,\" đối phương nói, gõ tay lên bảng điều khiển. \"Thường thì là vậy...\"\nOR\n\"Tuyệt vời. Tôi biết ngài đến vì công việc mà. Để xem nào,\" đối phương chạm vào datapad.\nOR\n\"Đúng lúc lắm,\" $personName gật đầu nói. Ánh sáng lập lòe trên gương mặt. \"Tôi vừa rà soát ngân sách dự phòng. Chắc có thể chèn thêm vài hợp đồng nhỏ...\"\nOR\n\"Có thể đang có một cơ hội sinh lời đấy,\" đối phương ngước khỏi bảng điều khiển, mỉm cười nhanh với bạn. \"Cho cả hai chúng ta, tôi hy vọng thế.\""
+    },
+    "contactMHOpenTextSC": {
+      "en": "\"Why yes, I was just considering the possibilities.\" $HeOrShe looks thoughtful. \"Allow me to consult my notes...\"\nOR\n\"Let's see here,\" $heOrShe taps at a control console and a glowing galaxy of data erupts around $hisOrHer head.\n\n\"Oops, that's... I was in the middle of integrating the telemetry database. One moment, please.\" \n\nAfter a few furious interaction-gestures and some tapping the galaxy is reduced to something more like a manageable star system.\nOR\n\"Of course,\" $personName says with a nod. \"I'm sure we can find something interesting for you to do.\" \nOR\n\"I'll access the database at once,\" $heOrShe says. You see light flicker over $hisOrHer face as $heOrShe rapidly scrolls a holodisplay.",
+      "vi": "\"Phải rồi, tôi vừa tính đến mấy khả năng đấy.\" Đối phương có vẻ trầm tư. \"Để tôi xem lại ghi chú đã...\"\nOR\n\"Để xem nào,\" đối phương chạm vào bảng điều khiển, và cả một thiên hà dữ liệu rực sáng bùng nổ quanh đầu.\n\n\"Ối, đó là... tôi đang tích hợp dang dở cơ sở dữ liệu đo lường từ xa. Chờ một lát nhé.\"\n\nSau vài cử chỉ tương tác điên cuồng và mấy nhịp chạm màn hình, thiên hà kia thu nhỏ lại thành thứ gì đó dễ quản lý hơn, giống một hệ sao.\nOR\n\"Đương nhiên,\" $personName gật đầu. \"Tôi chắc chúng ta sẽ tìm được gì đó thú vị cho ngài làm.\"\nOR\n\"Tôi truy cập cơ sở dữ liệu ngay đây,\" đối phương nói. Ánh sáng lập lòe trên gương mặt khi lướt thoăn thoắt qua màn hình ba chiều."
+    },
+    "contactMHOpenTextVN": {
+      "en": "\"Some work, you say?\" $HeOrShe gives you an apparently meaningful look, which finishes on a sly grin. \"I should like nothing more.\"\nOR\n\"I am so glad you asked,\" $heOrShe says. Then pauses, raising an eyebrows. \nOR\n\"There is much you could do to advance my... my plans, shall we say.\"\n\n$HeOrShe decisively taps an interface then $hisOrHer face is illuminated from below by a deep red display.\nOR\n\"Why yes,\" $heOrShe says. \"Now understand well, I don't share these... these little schemes with you lightly.\"\n\nAn ironic smile flits across $hisOrHer face.\nOR\n\"I would love nothing more,\" $heOrShe says, \"than to provide you an opportunity to bring about the culmination of my plans.\"",
+      "vi": "\"Tìm việc à?\" Đối phương liếc bạn đầy ẩn ý, rồi nhếch mép cười ranh mãnh. \"Tôi chẳng mong gì hơn.\"\nOR\n\"Mừng quá ngài chịu hỏi,\" đối phương nói, rồi khựng lại, nhướn mày.\nOR\n\"Có khối việc ngài làm được để thúc đẩy... cứ gọi là kế hoạch của tôi đi.\"\n\nĐối phương dứt khoát chạm vào bảng giao diện, ánh đỏ sẫm hắt ngược lên gương mặt.\nOR\n\"Phải rồi,\" đối phương nói. \"Nhớ kỹ cho, tôi không tùy tiện sẻ chia mấy... mưu tính nhỏ này đâu.\"\n\nNụ cười châm biếm lướt qua khóe môi.\nOR\n\"Tôi chẳng mong gì hơn,\" đối phương nói, \"là trao ngài cơ hội đẩy kế hoạch của tôi đến hồi cao trào.\""
+    },
+    "contactMHOpenTextPA": {
+      "en": "\"May Providence guide your hand,\" $heOrShe says, \"to strike our enemies with hammer and sword.\"\nOR\n\"I pray,\" $heOrShe speaks, hands together for a moment, \"that I might be blessed to facilitate our holy war in some small way.\"\n\nThat said, $heOrShe turns $hisOrHer eyes down to interface with... is that a paper book?\nOR\n\"May Providence grant you a most righteous Path,\" $heOrShe says, carefully tapping a sequence into $hisOrHer control interface.\nOR\n$PersonName gives a stern nod. \"We must be ever vigilent for righteous opportunity.\"\nOR\n\"Pray allow me but a moment,\" $heOrShe taps at $hisOrHer old datapad.\nOR\n$personName places $hisOrHer hands together and gives a small respectful bow, almost a nod before turning to tap at some interface.\n\nA soft light flickers over $hisOrHer face as $heOrShe scrolls the contents of a holodisplay.",
+      "vi": "\"Cầu mong Thiên Mệnh dẫn dắt bàn tay ngài,\" đối phương nói, \"giáng xuống kẻ thù bằng búa và kiếm.\"\nOR\n\"Tôi cầu nguyện,\" đối phương nói, chắp tay trong giây lát, \"mong được ban phước để góp chút sức nhỏ cho cuộc thánh chiến của chúng ta.\"\n\nNói rồi, người đó cúi xuống thao tác với... đó có phải một cuốn sách giấy không?\nOR\n\"Cầu mong Thiên Mệnh soi cho ngài Con Đường chính nghĩa nhất,\" đối phương nói, thận trọng bấm một dãy phím trên bảng điều khiển.\nOR\n$PersonName gật đầu nghiêm nghị. \"Chúng ta phải luôn cảnh giác đón chờ cơ hội chính nghĩa.\"\nOR\n\"Xin cho tôi một lát,\" đối phương chạm vào chiếc datapad cũ kỹ.\nOR\n$personName chắp tay cúi chào trang trọng, gần như chỉ là một cái gật đầu, trước khi quay sang chạm vào bảng điều khiển.\n\nÁnh sáng dịu nhẹ lập lòe trên gương mặt khi lướt qua nội dung màn hình ba chiều."
+    },
+    "contactNoMissions": {
+      "en": "\"Nothing right now, I'm afraid.\"\nOR\n\"Everything is settled at present. Perhaps another time?\"\nOR\n\"No, there's nothing coming up. I should have something for you next time.\"",
+      "vi": "\"Hiện tại thì chưa có gì, tiếc thật.\"\nOR\n\"Mọi việc hiện đều đã êm xuôi. Để dịp khác nhé?\"\nOR\n\"Không, chưa có việc nào mới. Lần sau có lẽ tôi sẽ có thứ gì đó cho ngài.\""
+    },
+    "contactNoMissionsSuspended": {
+      "en": "\"We haven't been in touch in a while; I don't have anything for you right now.\"\nOR\n\"It's a bit of a surprise to hear from you again. I'm sure you can understand why I don't have anything to offer.\"\nOR\n\"To be honest, I didn't think you'd be back, so I haven't reserved any opportunities for you.\"",
+      "vi": "\"Lâu rồi chúng ta không liên lạc; hiện tôi chẳng có việc gì cho ngài đâu.\"\nOR\n\"Hơi bất ngờ khi lại thấy ngài liên lạc. Tôi chắc ngài cũng hiểu vì sao tôi không có gì để giao lúc này.\"\nOR\n\"Nói thật là tôi không nghĩ ngài sẽ quay lại, nên chẳng giữ lại cơ hội nào cho ngài cả.\""
+    },
+    "contactOneMission": {
+      "en": "\"Just this one opportunity, it's yours if you want it.\"\nOR\n\"That's it. Are you interested?\"",
+      "vi": "\"Chỉ có duy nhất cơ hội này thôi, ngài muốn thì cứ nhận.\"\nOR\n\"Chỉ có vậy thôi. Ngài có hứng thú không?\""
+    },
+    "contactMultipleMissionsPost": {
+      "en": "\"So, how about it?\"\nOR\n\"Does anything catch your interest?\"\nOR\n\"That's it. What do you think?\"\nOR\n\"Interested in any of these?\"\nOR\n\"And that's the list. Let me know what you think you can handle.\"",
+      "vi": "\"Sao, ngài thấy thế nào?\"\nOR\n\"Có mục nào lọt vào mắt xanh của ngài không?\"\nOR\n\"Hết rồi đấy. Ngài nghĩ sao?\"\nOR\n\"Có hứng thú với mục nào trong số này không?\"\nOR\n\"Danh sách chỉ có vậy thôi. Báo tôi biết ngài lo được việc nào.\""
+    },
+    "contactAddMhubCloseOption": {
+      "opts_en": [
+        "\"Not right now.\""
+      ],
+      "opts_vi": [
+        "\"Lúc khác đi.\""
+      ]
+    },
+    "contactAddMhubCloseOptionNothing": {
+      "opts_en": [
+        "\"Maybe next time.\""
+      ],
+      "opts_vi": [
+        "\"Để lần sau vậy.\""
+      ]
+    },
+    "contactConvEnd": {
+      "en": "You cut the comm link.",
+      "vi": "Bạn ngắt kênh liên lạc."
+    },
+    "contactPrintAcceptTextGeneric": {
+      "en": "\"Great! You won't regret it.\"\nOR\n$HeOrShe claps $hisOrHer hands together, \"Excellent!\"\nOR\n\"I always enjoy doing business with you.\"\nOR\n$HeOrShe smiles, \"I knew you'd say yes.\"\nOR\n\"A wise choice,\" $heOrShe says, giving a smile that you suppose is meant to be mysterious.\nOR\n\"Lovely! I'm sure you'll get the results I- ah, we are hoping for.\"\nOR\n$HeOrShe simply nods, then says \"Good, good.\"",
+      "vi": "\"Tuyệt! Ngài sẽ không hối hận đâu.\"\nOR\nĐối phương vỗ hai tay vào nhau, \"Xuất sắc!\"\nOR\n\"Tôi luôn thấy hứng thú khi làm ăn với ngài.\"\nOR\nĐối phương mỉm cười, \"Tôi biết ngài sẽ đồng ý mà.\"\nOR\n\"Lựa chọn khôn ngoan đấy,\" đối phương nói, nở một nụ cười mà bạn đoán là có vẻ đầy bí ẩn.\nOR\n\"Tuyệt vời! Tôi chắc ngài sẽ đạt được kết quả mà tôi- à, chúng ta đang mong đợi.\"\nOR\nĐối phương chỉ khẽ gật đầu rồi nói, \"Tốt, tốt lắm.\""
+    },
+    "contactPrintAcceptTextSpacer": {
+      "en": "\"Aye, a good dealing,\" $heOrShe says.\nOR\n$HeOrShe nods, \"That'll do.\"\nOR\n\"Green across the board,\" $heOrShe says.\nOR\n\"That's an aye,\" $heOrShe says with a nod.\nOR\n\"Good dealing,\" $heOrShe says.\nOR\n\"Burn bright,\" $heOrShe says.\nOR\n$HeOrShe looks pleased. \"Burn bright, captain.\"\nOR\n$HeOrShe nods. \"All systems go.\"",
+      "vi": "\"Rõ, thỏa thuận đẹp đấy,\" đối phương nói.\nOR\nĐối phương gật đầu, \"Vậy là ổn.\"\nOR\n\"Đèn xanh toàn bảng rồi,\" đối phương nói.\nOR\n\"Đồng ý hai tay,\" đối phương gật đầu nói.\nOR\n\"Làm ăn tốt đẹp đấy,\" đối phương nói.\nOR\n\"Cháy sáng nhé,\" đối phương nói.\nOR\nĐối phương tỏ vẻ hài lòng. \"Cháy sáng nhé, thuyền trưởng.\"\nOR\nĐối phương gật đầu. \"Mọi hệ thống sẵn sàng.\""
+    },
+    "contactPrintAcceptTextSoldier": {
+      "en": "At that, $heOrShe gives a small salute, \"Captain.\"\nOR\n\"Then that's affirmative,\" $heOrShe says.\nOR\n$HeOrShe nods, \"Then the operation is a go.\"\nOR\n\"Then the mission is a go,\" $heOrShe says with a nod.\nOR\n\"Acknowledged, captain,\" $heOrShe says with a nod. \"I'll await your confirm.\"",
+      "vi": "Nghe vậy, đối phương đưa tay chào điều lệnh ngắn, \"Thuyền trưởng.\"\nOR\n\"Vậy là xác nhận,\" đối phương nói.\nOR\nĐối phương gật đầu, \"Chiến dịch chính thức bắt đầu.\"\nOR\n\"Nhiệm vụ khởi động,\" đối phương gật đầu nói.\nOR\n\"Đã tiếp nhận, thuyền trưởng,\" đối phương gật đầu nói. \"Tôi sẽ chờ xác nhận của ngài.\""
+    }
+  }
+}

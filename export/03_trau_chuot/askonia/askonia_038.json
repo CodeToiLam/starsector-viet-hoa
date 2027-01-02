@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_038",
+    "count": 32
+  },
+  "items": {
+    "SD7SyesodAskVIPpmDb": {
+      "en": "\"That it happened,\" $heOrShe says. \"Kalian and some spacer, I think? The station commander was not happy, sent out a memo about military-civil relations.\"\n\n\"You sure didn't help, did you,\" $heOrShe adds. \"I'd stay out of the station commander's way if I were you.\"",
+      "vi": "\"Rằng chuyện đó đã xảy ra,\" đối phương nói. \"Kalian với một tay dân vũ trụ nào đó, tôi nghĩ thế? Chỉ huy trạm chẳng vui vẻ gì đâu, gửi hẳn thông báo về quan hệ quân-dân.\"\n\n\"Ngài cũng chẳng giúp ích gì hơn đâu nhỉ,\" người đó nói thêm. \"Nếu là ngài, tôi sẽ tránh xa chỉ huy trạm ra.\"",
+      "opts_en": [
+        "\"So you do know Lieutenant Kalian!\""
+      ],
+      "opts_vi": [
+        "\"Vậy là ngài CÓ biết Trung úy Kalian!\""
+      ]
+    },
+    "SD7SyesodAskVIPpmE": {
+      "en": "$HeOrShe thinks for a moment.\n\n\"The station commander was not happy. Sent out a memo about military-civil relations. I'm Fleet, captain. Need to keep everyone happy, military and commercial alike.\"\n\n\"If one of mine got in a fight,\" $heOrShe says, \"they'd be cleaning the heads for a month. That's all I'll say about that.\"",
+      "vi": "Đối phương suy nghĩ một thoáng.\n\n\"Chỉ huy trạm chẳng vui vẻ gì đâu. Gửi hẳn thông báo về quan hệ quân-dân. Tôi là người của Hạm đội, thuyền trưởng. Phải giữ hòa khí với tất cả mọi người, cả quân sự lẫn thương mại.\"\n\n\"Nếu người của tôi gây gổ,\" đối phương nói, \"chúng sẽ phải cọ nhà vệ sinh cả tháng trời. Tôi chỉ nói về chuyện đó đến đây thôi.\""
+    },
+    "SD7SyesodAskVIPpmF": {
+      "en": "\"No. Just that he got in a fight.\" $HeOrShe shrugs.\n\n\"Sorry, that's all I've got.\"",
+      "vi": "\"Không. Chỉ biết cậu ta dính vào một vụ ẩu đả thôi.\" Đối phương nhún vai.\n\n\"Xin lỗi, tôi chỉ biết có thế.\""
+    },
+    "SD7SyesodAskVIPpmFb": {
+      "en": "\"No. Just that he got in a fight. I suppose it wasn't with you?\"\n\n$HeOrShe pauses a moment, looking to see if you'll volunteer anything, then shrugs.\n\n\"Anyway, have you got some business to discuss?\"",
+      "vi": "\"Không. Chỉ biết cậu ta dính vào một vụ ẩu đả thôi. Tôi đoán không phải đánh với ngài chứ?\"\n\nĐối phương dừng lại một thoáng, chờ xem bạn có tự khai gì không, rồi nhún vai.\n\n\"Dù sao thì, ngài có công việc gì muốn bàn không?\""
+    },
+    "SD7SyesodAskVIPselSC": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something.\n\n\"It would be inappropriate to discuss internal Fleet affairs, captain. Unless you have a complaint to make?\"",
+      "vi": "$Post $personLastName nhìn bạn một cái, rồi liếc xuống máy tính bảng và gõ vài nhịp.\n\n\"Sẽ là không thích hợp nếu bàn luận chuyện nội bộ của Hạm đội, thuyền trưởng. Trừ khi ngài có đơn khiếu nại?\"",
+      "opts_en": [
+        "\"No complaint. I'm looking to contact Lieutenant Kalian.\""
+      ],
+      "opts_vi": [
+        "\"Không khiếu nại gì cả. Tôi đang tìm cách liên hệ với Trung úy Kalian.\""
+      ]
+    },
+    "SD7SyesodAskVIPselSCbar": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something.\n\n\"It would be inappropriate to discuss internal Fleet affairs, captain. Unless you have a complaint to make?\"",
+      "vi": "$Post $personLastName nhìn bạn một cái, rồi liếc xuống máy tính bảng và gõ vài nhịp.\n\n\"Sẽ là không thích hợp nếu bàn luận chuyện nội bộ của Hạm đội, thuyền trưởng. Trừ khi ngài có đơn khiếu nại?\"",
+      "opts_en": [
+        "\"No complaint. I'm looking to contact Lieutenant Kalian.\"",
+        "\"Yes, uh. There was an altercation in a spacer bar...\""
+      ],
+      "opts_vi": [
+        "\"Không khiếu nại gì cả. Tôi đang tìm cách liên hệ với Trung úy Kalian.\"",
+        "\"Có, à. Đã có một vụ xô xát trong quán bar của dân du hành...\""
+      ]
+    },
+    "SD7SyesodAskVIPselSCheg": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something.\n\n\"It would be inappropriate to discuss internal Fleet affairs. Especially with a commissioned auxiliary of the Hegemony.\"\n\n$HeOrShe reaches for the comms cut-off.\n\n\"Good day, captain.\"",
+      "vi": "$Post $personLastName nhìn bạn một cái, rồi liếc xuống máy tính bảng và gõ vài nhịp.\n\n\"Sẽ là không thích hợp nếu bàn luận chuyện nội bộ của Hạm đội. Đặc biệt là với một lực lượng phụ trợ mang giấy ủy nhiệm của Hegemony.\"\n\nNgười đó với tay tới nút ngắt liên lạc.\n\n\"Chào ngài, thuyền trưởng.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SD7SyesodSCselA": {
+      "en": "\"He is unavailable,\" $heOrShe says. \"On assignment.\"",
+      "vi": "\"Cậu ta hiện không rảnh,\" đối phương nói. \"Đang làm nhiệm vụ.\"",
+      "opts_en": [
+        "\"I see. Thank you for your time.\"",
+        "\"I was under the impression that he was unassigned at present.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu rồi. Cảm ơn đã dành thời gian.\"",
+        "\"Tôi cứ tưởng hiện tại cậu ta chưa được phân công nhiệm vụ.\""
+      ]
+    },
+    "SD7SyesodSCselBb": {
+      "en": "$HeOrShe looks at you from overtop a datapad.\n\n\"Yes, I see now. And you were involved. Threw the first punch, as the surveillance proved. Struck a cadet of the Persean League Navy. Then you were told to leave.\"\n\nThe $post takes a deep breath.\n\n\"We're being very lenient with you, captain.\" $HeOrShe reaches for the comms cut-off.\n\n\"Good day and good-bye.\"",
+      "vi": "Đối phương nhìn bạn từ phía trên chiếc máy tính bảng.\n\n\"Phải, giờ tôi thấy rồi. Ngài cũng có dính líu. Camera giám sát chứng minh chính ngài ra đòn trước, đánh một sĩ quan tập sự của Hải quân Persean League. Sau đó ngài bị yêu cầu rời đi.\"\n\nVị $post hít một hơi sâu.\n\n\"Chúng tôi đã rất khoan dung với ngài rồi đấy, thuyền trưởng.\" Người đó với tay tới nút ngắt liên lạc.\n\n\"Chúc một ngày tốt lành và tạm biệt.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SD7SyesodSCselB": {
+      "en": "\"And you were not involved, captain,\" $heOrShe says icily. \"I repeat, it would be inappropriate to discuss internal Fleet affairs.\"\n\n$HeOrShe reaches for the comms cut-off.\n\n\"Good day, captain.\"",
+      "vi": "\"Và ngài không hề liên quan, thuyền trưởng,\" đối phương nói lạnh băng. \"Tôi nhắc lại, sẽ là không thích hợp nếu bàn luận chuyện nội bộ của Hạm đội.\"\n\nNgười đó với tay tới nút ngắt liên lạc.\n\n\"Chào ngài, thuyền trưởng.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SD7SyesodSCselC": {
+      "en": "$HeOrShe nods with only mild displeasure.",
+      "vi": "Đối phương gật đầu với vẻ chỉ hơi không hài lòng."
+    },
+    "SD7SyesodSCselD": {
+      "en": "\"Your 'impression' has no connection to Fleet,\" $heOrShe says icily. \"And I repeat, it is inappropriate for me to discuss internal Fleet affairs with an outsider.\"\n\n$HeOrShe reaches for the comms cut-off.\n\n\"Good day, captain.\"",
+      "vi": "\"Cái 'tưởng tượng' của ngài chẳng dính dáng gì tới Hạm đội cả,\" đối phương nói lạnh băng. \"Và tôi nhắc lại, không thích hợp để tôi bàn luận chuyện nội bộ Hạm đội với người ngoài.\"\n\nNgười đó với tay tới nút ngắt liên lạc.\n\n\"Chào ngài, thuyền trưởng.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SD7SyesodAskVIPselSCcom": {
+      "en": "$Post $personLastName gives you a look, then glances down at a datapad and taps something. Then looks back up at you, wearily.\n\n\"I don't make it a habit of discussing internal Fleet affairs, $titlePL. Even with those who bear our commission. I have orders to be highly discrete in matters involving Lieutenant Kalian after the... incident.\"",
+      "vi": "$Post $personLastName nhìn bạn một cái, rồi liếc xuống máy tính bảng và gõ vài nhịp. Sau đó ngước lên nhìn bạn, đầy mệt mỏi.\n\n\"Tôi không có thói quen bàn luận chuyện nội bộ của Hạm đội, $titlePL. Ngay cả với những người mang giấy ủy nhiệm của chúng ta. Tôi nhận lệnh phải hết sức kín tiếng trong mọi vấn đề liên quan đến Trung úy Kalian sau... sự cố đó.\""
+    },
+    "SD7SyesodSCinc0a": {
+      "opts_en": [
+        "\"The incident - the bar fight with a spacer?\""
+      ],
+      "opts_vi": [
+        "\"Sự cố - vụ ẩu đả ở quán bar với một dân vũ trụ ấy à?\""
+      ]
+    },
+    "SD7SyesodSCinc0b": {
+      "opts_en": [
+        "\"The incident?\""
+      ],
+      "opts_vi": [
+        "\"Sự cố sao?\""
+      ]
+    },
+    "SD7SyesodSCinc1a": {
+      "en": "$HeOrShe pauses for a moment, then speaks.\n\n\"That's the story, yes. But it wasn't a bar fight - it was a targeted attack. An assassination attempt.\"",
+      "vi": "Đối phương ngừng lại một thoáng rồi lên tiếng.\n\n\"Câu chuyện là thế, phải. Nhưng đó không phải vụ ẩu đả ở quán bar - đó là một vụ tấn công có chủ đích. Một âm mưu ám sát.\""
+    },
+    "SD7SyesodSCinc1b": {
+      "en": "$HeOrShe pauses for a moment, then speaks.\n\n\"Cover story was he got in a bar fight. But it wasn't - it was a targeted attack. An assassination attempt.\"",
+      "vi": "Đối phương ngừng lại một thoáng rồi lên tiếng.\n\n\"Câu chuyện che đậy là cậu ta đánh nhau ở quán bar. Nhưng không phải - đó là một vụ tấn công có chủ đích. Một âm mưu ám sát.\""
+    },
+    "SD7SyesodSCinc1opts": {
+      "en": "\"Strange, though. Wasn't Pathers that did it, or ANTIs or anything like that. And why a lieutenant? Kalian was impressive in the academy, but he's nobody. No history, no gens.\"",
+      "vi": "\"Nhưng kỳ lạ thật. Không phải bọn Pather làm, cũng chẳng phải bọn ANTI hay thứ gì tương tự. Mà sao lại là một trung úy? Kalian có thành tích ấn tượng ở học viện, nhưng cậu ta chẳng là ai cả. Không gốc gác, không gia tộc.\"",
+      "opts_en": [
+        "\"Huh. Weird. I'd like to speak with him - do you have his comms ID?\"",
+        "\"It's probably because he's a clone of Philip Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Chà. Lạ thật. Tôi muốn nói chuyện với cậu ta - ngài có mã liên lạc của cậu ta không?\"",
+        "\"Có lẽ bởi vì cậu ta là bản sao nhân bản của Philip Andrada.\""
+      ]
+    },
+    "SD7SyesodSCinc2a": {
+      "en": "$HeOrShe sighs.\n\n\"Sorry, $playerLastName. Direct orders.\"\n\n\"We should wrap. Weird business going around, like some Fleet Intelligence op. I don't like it, but no one asked me or told me anything.\"\n\n\"That'll be you too, if you know what's good for you. Give me a stand-up fight, stick to your guns - those you can count on.\"\n\n$HeOrShe clears $hisOrHer throat and reaches for the comms cut-off. \"Good day, then.\"",
+      "vi": "Đối phương thở dài.\n\n\"Xin lỗi, $playerLastName. Lệnh trực tiếp.\"\n\n\"Nên kết thúc ở đây thôi. Dạo này có nhiều chuyện kỳ quặc, cứ như chiến dịch nào đó của Tình báo Hạm đội. Tôi chẳng thích thú gì, nhưng chẳng ai hỏi hay báo gì cho tôi cả.\"\n\n\"Ngài cũng nên làm vậy nếu biết điều gì tốt cho mình. Cứ cho tôi một trận đánh sòng phẳng, giữ vững lập trường - những thứ đó mới đáng tin.\"\n\nNgười đó hắng giọng và với tay tới nút ngắt liên lạc. \"Vậy chào ngài nhé.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SD7SyesodSCinc2b": {
+      "en": "$Post $PersonLastName stares at you for a long, long moment. Processing.\n\n\"$TitlePL,\" $heOrShe says finally. \"Your comms signal must have had a glitch, it seems like your last statement got garbled.\"\n\n\"I believe we must now conclude our discussion. I have... a meeting. To attend.\"\n\n$HeOrShe clears $hisOrHer throat and reaches for the comms cut-off.\n\n\"Good day, then.\"",
+      "vi": "$Post $PersonLastName nhìn chằm chằm vào bạn suốt một lúc rất lâu. Đang tiêu hóa thông tin.\n\n\"$TitlePL,\" cuối cùng người đó lên tiếng. \"Tín hiệu liên lạc của ngài chắc vừa bị nhiễu, câu vừa rồi của ngài nghe bị méo tiếng cả rồi.\"\n\n\"Tôi nghĩ chúng ta nên kết thúc cuộc trao đổi tại đây. Tôi có... một cuộc họp. Phải dự.\"\n\nNgười đó hắng giọng và với tay tới nút ngắt liên lạc.\n\n\"Vậy chào ngài nhé.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SD7SyesodAskVIPselAdmin": {
+      "en": "$Post $personLastName gets an annoyed look.\n\n\"Yes? A lieutenant you say? I'm an administrator of the civilian polity, captain. Ask someone from Fleet about your lieutenant, like our local station commander.\"\n\n$HeOrShe sighs.\n\n\"Did you have anything relevant to my duties to discuss?\"",
+      "vi": "$Post $personLastName lộ vẻ khó chịu.\n\n\"Hả? Một trung úy ngài nói thế? Tôi là quản trị viên của chính quyền dân sự, thuyền trưởng. Hãy hỏi ai đó bên Hạm đội về viên trung úy của ngài đi, chẳng hạn như chỉ huy trạm địa phương.\"\n\nNgười đó thở dài.\n\n\"Ngài có chuyện gì liên quan tới phận sự của tôi cần bàn không?\""
+    },
+    "SD7SyesodAskAdminAgainOptA": {
+      "opts_en": [
+        "\"I'm asking about Lieutenant Kallian as a Demarchon of the Persean League.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang hỏi về Trung úy Kallian với tư cách Demarchon của Persean League.\""
+      ]
+    },
+    "SD7SyesodAskAdminAgainOptB": {
+      "opts_en": [
+        "\"I bear a commission of the Persean League. I ask again, do you know of a Lieutenant Kallian?\""
+      ],
+      "opts_vi": [
+        "\"Tôi mang giấy ủy nhiệm của Persean League. Tôi hỏi lại, ngài có biết Trung úy Kallian không?\""
+      ]
+    },
+    "SD7SyesodAskAdminDemCom": {
+      "en": "\"I see. However, $playerSirOrMadam, I remain a civilian administrator.\"\n\n$HeOrShe picks up a datapad. \"Out of respect for your dedication to the defense of the League, I'll do what I can. Which isn't much. I assume this is somehow pursuant to factional defense interests?\"\n\n$HeOrShe looks up at you, but doesn't wait for a reply, then executes a series of taps on datapad.\n\n\"I've sent a request with your comms ID to my Fleet liaison. Maybe they'll help, maybe not. You'll know if you get a comms request.\"\n\n$HeOrShe leans back. \"That help?\"",
+      "vi": "\"Tôi hiểu. Tuy nhiên, $playerSirOrMadam, tôi vẫn chỉ là một quản trị viên dân sự.\"\n\nNgười đó nhấc chiếc máy tính bảng lên. \"Vì tôn trọng sự tận tụy của ngài với công cuộc phòng thủ Persean League, tôi sẽ làm những gì có thể. Dù chẳng được bao nhiêu. Tôi đoán việc này phần nào phục vụ lợi ích phòng thủ của phe ta?\"\n\nĐối phương ngước nhìn bạn, nhưng không đợi trả lời mà gõ liên tiếp lên máy tính bảng.\n\n\"Tôi đã gửi yêu cầu kèm mã liên lạc của ngài cho sĩ quan liên lạc bên Hạm đội. Có thể họ sẽ giúp, có thể không. Ngài sẽ biết ngay nếu nhận được cuộc gọi.\"\n\nNgười đó ngả lưng ra sau. \"Thế có giúp ích gì không?\"",
+      "opts_en": [
+        "\"Yes, thank you.\"",
+        "\"It's the least you could do.\""
+      ],
+      "opts_vi": [
+        "\"Có, cảm ơn ngài.\"",
+        "\"Đó là việc tối thiểu ngài nên làm.\""
+      ]
+    },
+    "SD7SyesodAskAdminDemComA": {
+      "en": "\"You're welcome,\" $heOrShe says. \"Is there anything else I can help with?\"",
+      "vi": "\"Không có gì,\" đối phương nói. \"Tôi còn có thể giúp gì khác không?\""
+    },
+    "SD7SyesodAskAdminDemComB": {
+      "en": "An annoyed look.\n\n\"You're so very welcome, captain. Now I have an important meeting.\"\n\n$HeOrShe hits the comms cut-off.",
+      "vi": "Một ánh mắt bực bội.\n\n\"Không có gì đâu, thuyền trưởng. Giờ tôi có một cuộc họp quan trọng.\"\n\nNgười đó bấm nút ngắt liên lạc."
+    },
+    "SD7SyesodAskAdminDem": {
+      "en": "$personName sits up straight. \"My apologies, Demarchon. I didn't recognize you in this context - my comms suite should have...\"\n\n$HeOrShe gives an annoyed glance to the side, perhaps directed at the comms technician.\n\n\"Nonetheless, I'm not familiar with... Kalian, you said? An officer in Fleet? Hm.\" $HeOrShe taps at $hisOrHer datapad.",
+      "vi": "$personName ngồi thẳng lưng dậy. \"Thành thật xin lỗi, thưa Demarchon. Trong bối cảnh này tôi chưa kịp nhận ra ngài - hệ thống liên lạc của tôi lẽ ra phải...\"\n\nNgười đó liếc sang bên đầy khó chịu, có lẽ nhằm vào kỹ thuật viên liên lạc.\n\n\"Tuy vậy, tôi không quen... Kalian, ngài nói vậy đúng không? Một sĩ quan trong Hạm đội? Ừm.\" Đối phương gõ lên máy tính bảng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SyesodAskAdminDem2": {
+      "en": "\"Yes, it looks like we did have a transfer recently. Lieutenant... Kalian. Yes.\"\n\n$HisOrHer eyes scan the datapad. \"Wow.\"",
+      "vi": "\"Đúng rồi, có vẻ gần đây chúng tôi mới nhận một người chuyển công tác tới. Trung úy... Kalian. Đúng vậy.\"\n\nMắt đối phương lướt trên máy tính bảng. \"Chà.\"",
+      "opts_en": [
+        "\"'Wow'?\""
+      ],
+      "opts_vi": [
+        "\"'Chà' sao?\""
+      ]
+    },
+    "SD7SyesodAskAdminDem3": {
+      "en": "\"They usually send us... well, between you and me, demarchon, Yesod isn't exactly Fleet's top priority.\"\n\n\"We get the dregs. Drunks, fools, and the most disgraced of the gens-babies to lead them. Your Kalian? His record says he was flagged for an early command. Someone thought he'd have a serious career. Then it looks like that got squashed by...\" $HeOrShe taps for a moment the interface. \"Some major gens or other. Shame.\"\n\n\"Not that Kalian is totally clean... Looks like he got into a fight in a spacer bar not long after transfer. Public record suppressed. Someone up high felt bad for him, I'd guess.\"",
+      "vi": "\"Họ thường đẩy sang đây... ừm, nói riêng với nhau thôi nhé thưa demarchon, Yesod chẳng phải ưu tiên hàng đầu của Hạm đội đâu.\"\n\n\"Chúng tôi toàn nhận hàng thải. Bợm nhậu, lũ ngốc, và đám công tử gia tộc thất sủng nhất để chỉ huy chúng. Còn Kalian của ngài? Hồ sơ cậu ta ghi được đánh dấu để giao quyền chỉ huy sớm. Có người từng nghĩ cậu ta sẽ có sự nghiệp lẫy lừng. Rồi xem ra chuyện đó bị dập tắt bởi...\" Người đó chạm nhẹ lên giao diện. \"Một gia tộc lớn nào đó. Tiếc thật.\"\n\n\"Không phải Kalian hoàn toàn trong sạch đâu... Có vẻ cậu ta dính vào một vụ ẩu đả ở quán bar dân du hành không lâu sau khi chuyển tới. Hồ sơ công khai đã bị ém nhẹm. Tôi đoán có ai đó trên cao thấy thương cho cậu ta.\"",
+      "opts_en": [
+        "\"An officer should know to control himself regardless of the circumstances.\"",
+        "\"He lost a prime opportunity to corruption. It's natural to take out that anger.\"",
+        "\"Do you have a comms ID? I'd like to speak with him.\""
+      ],
+      "opts_vi": [
+        "\"Một sĩ quan phải biết kiềm chế bản thân bất kể hoàn cảnh.\"",
+        "\"Cậu ta mất cơ hội vàng vì nạn tham nhũng. Trút giận ra cũng là lẽ thường.\"",
+        "\"Ngài có mã liên lạc không? Tôi muốn nói chuyện với cậu ta.\""
+      ]
+    },
+    "SD7SyesodAskAdminDem4a": {
+      "en": "\"I suppose.\" A look of concern crosses $hisOrHer face. \"But he should have the sense to direct it where it belongs.\"",
+      "vi": "\"Tôi đoán vậy.\" Một nét lo âu lướt qua mặt đối phương. \"Nhưng cậu ta phải đủ khôn để trút đúng chỗ chứ.\""
+    },
+    "SD7SyesodAskAdminDem4b": {
+      "en": "\"I suppose. The young...\" $HeOrShe looks up. \"They have much to learn. I hope Fleet knows what it's doing here.\"",
+      "vi": "\"Tôi đoán vậy. Đám trẻ...\" Người đó ngước lên. \"Chúng còn nhiều thứ phải học lắm. Tôi hy vọng Hạm đội biết mình đang làm gì ở đây.\""
+    },
+    "SD7SyesodAskAdminDem4c": {
+      "en": "\"I do, in fact.\" $HeOrShe taps the datapad. \"You should have it now.\"\n\n\"Good luck with... with whatever you're up to, demarchon. Maybe give Lieutenant Kallian a bit of advice on how to deal with the gens?\"\n\n$name smirks, then shakes $hisOrHer head.\n\n\"Anything else today?\"",
+      "vi": "\"Thực ra là tôi có đấy.\" Người đó gõ lên máy tính bảng. \"Ngài nhận được rồi đấy.\"\n\n\"Chúc may mắn với... bất cứ việc gì ngài đang làm, thưa demarchon. Có khi ngài cho Trung úy Kallian vài lời khuyên về cách đối phó với các gia tộc nhé?\"\n\n$name nhếch mép, rồi lắc đầu.\n\n\"Hôm nay còn chuyện gì khác không?\""
+    }
+  }
+}

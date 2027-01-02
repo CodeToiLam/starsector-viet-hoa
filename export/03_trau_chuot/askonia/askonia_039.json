@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_039",
+    "count": 37
+  },
+  "items": {
+    "SD7SyesodAskVIPselSO": {
+      "en": "\"Kalian, Kalian...\" $HeOrShe looks up, rubbing $hisOrHer ear.\n\nAfter a moment, $hisOrHer eyes light up. \"Lieutenant Kalian, of course.\"\n\n\"Recent transfer. Fine young man. Such potential! Couldn't tell you why he got assigned to Yesod, but they don't tell the quartermaster anything, ha-ha.\"",
+      "vi": "\"Kalian, Kalian...\" Đối phương ngước mắt lên, xoa tai.\n\nMột thoáng sau, mắt người đó sáng lên. \"Trung úy Kalian, tất nhiên rồi.\"\n\n\"Mới chuyển tới. Chàng trai rất khá. Đầy tiềm năng! Tôi chẳng nói được vì sao cậu ta bị điều về Yesod, nhưng đời nào họ chịu báo cho sĩ quan quân nhu chuyện gì, ha-ha.\""
+    },
+    "SD7SyesodAskSOhubPotential": {
+      "opts_en": [
+        "\"What do you mean by potential?\""
+      ],
+      "opts_vi": [
+        "\"Ý ngài 'tiềm năng' là sao?\""
+      ]
+    },
+    "SD7SyesodAskSOhubClassified": {
+      "opts_en": [
+        "\"You couldn't tell me why he transferred? Is it classified?\""
+      ],
+      "opts_vi": [
+        "\"Ngài không thể nói vì sao cậu ta chuyển công tác? Chuyện đó là tuyệt mật sao?\""
+      ]
+    },
+    "SD7SyesodAskSOhubContact": {
+      "opts_en": [
+        "\"Can you give me Kalian's comms ID?\""
+      ],
+      "opts_vi": [
+        "\"Ngài có thể cho tôi mã liên lạc của Kalian không?\""
+      ]
+    },
+    "SD7SyesodAskSOhubContOptA": {
+      "opts_en": [
+        "\"Perhaps someone in your position could put a 'donation' to good use...\""
+      ],
+      "opts_vi": [
+        "\"Có lẽ người ở vị trí của ngài có thể dùng một khoản 'quyên góp' vào việc có ích...\""
+      ]
+    },
+    "SD7SyesodAskSOhubContOptB": {
+      "opts_en": [
+        "\"I am commissioned by the Persean League, $rank.\""
+      ],
+      "opts_vi": [
+        "\"Tôi mang giấy ủy nhiệm của Persean League, $rank.\""
+      ]
+    },
+    "SD7SyesodAskSOhubContOptC": {
+      "opts_en": [
+        "\"I am a Demarchon of the Persean League, $rank.\""
+      ],
+      "opts_vi": [
+        "\"Tôi là một Demarchon của Persean League, $rank.\""
+      ]
+    },
+    "SD7SyesodAskSOhubOutOptNice": {
+      "opts_en": [
+        "\"Thank you for your help.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn sự giúp đỡ của ngài.\""
+      ]
+    },
+    "SD7SyesodAskSOhubOutOpt": {
+      "opts_en": [
+        "\"I'll continue my search elsewhere.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ tiếp tục tìm ở nơi khác.\""
+      ]
+    },
+    "SD7SyesodAskSOhubOutOptNiceSel": {
+      "en": "\"M'pleasure,\" $personLastName says and gives a casual salute before signing off the link.",
+      "vi": "\"Rất hân hạnh,\" $personLastName nói và giơ tay chào thoải mái trước khi ngắt đường truyền."
+    },
+    "SD7SyesodAskSOhubOutOptSel": {
+      "en": "$PersonLastName shrugs and hits the comms cut-off.",
+      "vi": "$PersonLastName nhún vai và bấm nút ngắt liên lạc."
+    },
+    "SD7SyesodAskSOcontA": {
+      "en": "$HeOrShe smiles and shakes $hisOrHer head.\n\n\"No, I'll not be taking a bribe. Quartermaster's privilege is one thing, but there's some matters you don't stick fingers in if you want to keep all ten or so.\"\n\n\"And Lieutenant Kalian? I want the best for him, I suppose. He was polite. No gens-baby, that one.\"",
+      "vi": "Đối phương mỉm cười lắc đầu.\n\n\"Không, tôi không nhận hối lộ đâu. Đặc quyền của sĩ quan quân nhu là một chuyện, nhưng có những chuyện không nên thò tay vào nếu còn muốn giữ đủ mười ngón.\"\n\n\"Còn Trung úy Kalian? Tôi mong điều tốt đẹp nhất cho cậu ta. Cậu ta rất lịch sự. Không phải dạng công tử gia tộc.\"",
+      "opts_en": [
+        "\"I understand. I apologize if I overstepped propriety.\"",
+        "\"I do too. I'm looking for him because his life may be in danger.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu. Tôi xin lỗi nếu đã vượt quá giới hạn phép tắc.\"",
+        "\"Tôi cũng thế. Tôi tìm cậu ta vì tính mạng cậu ta có thể đang gặp nguy hiểm.\""
+      ]
+    },
+    "SD7SyesodAskSOcontA2a": {
+      "en": "\"I've already forgotten,\" $heOrShe says with a wink.",
+      "vi": "\"Tôi quên mất rồi,\" đối phương nói kèm một cái nháy mắt."
+    },
+    "SD7SyesodAskSOcontA2b": {
+      "en": "Now $heOrShe looks concerned.\n\n\"Don't know what that might be about, captain, and I don't want to know. Sounds like it's above my pay grade. I think you should talk to the station commander.\"",
+      "vi": "Lúc này đối phương trông đầy lo lắng.\n\n\"Tôi không biết đó là chuyện gì, thuyền trưởng, và tôi cũng không muốn biết. Nghe như vượt quá thẩm quyền của tôi rồi. Tôi nghĩ ngài nên nói chuyện với chỉ huy trạm.\""
+    },
+    "SD7SyesodAskSOhubClassSel": {
+      "en": "\"Oh, I don't know,\" $heOrShe says.\n\n\"Like I said, I'm the quartermaster. It's always 'we need this list of materiel and we need it yesterday'. Now if they'd bothered to plan ahead and comms me for a chat to let me know what's been planned, maybe drop off an extra crate of this or that, it'd make everyone's life easier.\"\n\n$PersonLastName shakes $hisOrHer head.",
+      "vi": "\"Ồ, tôi không biết,\" đối phương nói.\n\n\"Như tôi đã nói, tôi là sĩ quan quân nhu. Lúc nào cũng là 'chúng tôi cần danh sách quân nhu này và cần từ hôm qua'. Giá mà họ chịu lên kế hoạch trước, gọi cho tôi nói chuyện để báo sắp làm gì, tiện thể thả xuống thêm thùng này thùng nọ, thì đời ai cũng dễ thở hơn.\"\n\n$PersonLastName lắc đầu."
+    },
+    "SD7SyesodAskSOhubPotentSel": {
+      "en": "\"You get a feel for it in my position,\" $heOrShe says, lifting $hisOrHer chin. \"Some new officers, they expect you to come to them and beg for a requisition list. As if I need to make more work for myself!\"\n\n\"Kalian, he showed before his first duty shift. Polite, to-the-point, organized. Practically did my job for me - with a fine salute, on top.\"\n\n$HeOrShe leans back, smiling, \"And he did all of that looking bruised and battered like he'd fell down from orbit! Made an impression, I tell you. And, ha-ha, he must have made an impression on some spacer scu- some, er, unruly individuals at the bar.\"",
+      "vi": "\"Ở vị trí của tôi thì ngài sẽ có linh cảm thôi,\" đối phương nói, hơi hếch cằm. \"Mấy sĩ quan mới, có đứa cứ chờ mình tới tận nơi van xin bản kê khai vật tư. Cứ như tôi rảnh lắm để tự chuốc thêm việc vào thân vậy!\"\n\n\"Còn Kalian, cậu ta trình diện từ trước ca trực đầu tiên. Lịch sự, đi thẳng vào vấn đề, gọn gàng ngăn nắp. Gần như làm hộ việc của tôi luôn - kèm thêm một kiểu chào quân đội cực chuẩn.\"\n\nĐối phương ngả người ra sau, mỉm cười, \"Và cậu ta làm tất cả những chuyện đó trong bộ dạng bầm dập tả tơi như vừa rơi từ quỹ đạo xuống vậy! Gây ấn tượng mạnh lắm, tôi nói thật. Mà, ha-ha, chắc cậu ta cũng để lại ấn tượng khó phai cho lũ cặn bã- à, vài thành phần bất hảo ở quán bar.\""
+    },
+    "SD7SyesodAskSOhubContactSel": {
+      "en": "\"I don't know about that, $playerSirOrMadam.\" $HeOrShe drums a few fingers on $hisOrHer console with a renewed look of concern for regulations.\n\n\"If it's not a request from Fleet, I can't just give out the comms IDs of an officer unless it's been approved.\"\n\n$HeOrShe shrugs. \"Sorry.\"",
+      "vi": "\"Chuyện đó thì khó đấy, $playerSirOrMadam.\" Đối phương gõ mấy ngón tay lên bảng điều khiển với vẻ đột nhiên tôn trọng quy định.\n\n\"Nếu không phải yêu cầu từ Hạm đội, tôi không thể tùy tiện cấp mã liên lạc của sĩ quan khi chưa được phê duyệt.\"\n\nNgười đó nhún vai. \"Xin lỗi nhé.\""
+    },
+    "SD7SyesodAskSOhubContBSel": {
+      "en": "$HeOrShe looks down, pokes at an interface, and frowns.\n\n\"So you are.\"\n\nMore tapping at the interface. The frown deepens.\n\n\"Looks like his comms ID really has been classified by FleetInt. So no luck, captain. Maybe Kalian got into a fight with the wrong spacer, eh?\"\n\n\"I'm sorry, but I'm not going to step on FleetInt's toes for you, $playerSirOrMadam. Best of luck finding Lieutenant Kalian.\"",
+      "vi": "Đối phương cúi xuống, chọc vài cái lên giao diện, rồi cau mày.\n\n\"Đúng là vậy thật.\"\n\nThêm vài tiếng gõ lên giao diện. Vết cau mày càng sâu hơn.\n\n\"Xem ra mã liên lạc của cậu ta thực sự đã bị Tình báo Hạm đội xếp vào diện mật rồi. Nên không may rồi, thuyền trưởng. Biết đâu Kalian đánh nhầm tay dân vũ trụ nào đó không nên dây, nhỉ?\"\n\n\"Tôi xin lỗi, nhưng tôi không định giẫm chân lên địa bàn của Tình báo Hạm đội vì ngài đâu, $playerSirOrMadam. Chúc ngài may mắn tìm được Trung úy Kalian.\""
+    },
+    "SD7SaskYesodBar1": {
+      "en": "\"Achilles Kalian? Of course we know him! He's the one who wiped the floor with some spacer trash last week, ha-ha!\"\n\nA couple other young officers start chanting \"Kalian! Kalian!\"\n\nAfter this fails to inspire the rest of the bar to take up the chant, they conclude with a cheer nonetheless and down their drinks.",
+      "vi": "\"Achilles Kalian? Tất nhiên bọn tôi biết cậu ta! Cậu ta là người đã cho một tên rác rưởi dân vũ trụ đo sàn tuần trước đấy, ha-ha!\"\n\nVài sĩ quan trẻ khác bắt đầu hô vang \"Kalian! Kalian!\"\n\nSau khi không lôi kéo được cả quán bar hô theo, họ vẫn kết thúc bằng một tiếng hò reo rồi dốc cạn ly.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SaskYesodBar2": {
+      "en": "The officers' pointman slams a drinking vessel down and wipes his mouth on his sleeve.",
+      "vi": "Gã cầm đầu đám sĩ quan đập mạnh cốc rượu xuống bàn rồi lấy tay áo quệt miệng.",
+      "opts_en": [
+        "\"I feel like you good folks could use another round - on me.\"",
+        "\"Alright, let's settle down.\"",
+        "\"Uh, I have a pressing appointment elsewhere.\" (leave)"
+      ],
+      "opts_vi": [
+        "\"Tôi thấy các vị đây nên làm thêm một chầu nữa - tôi mời.\"",
+        "\"Được rồi, bình tĩnh lại nào.\"",
+        "\"À, tôi có một cuộc hẹn gấp ở chỗ khác.\" (rời đi)"
+      ]
+    },
+    "SD7SaskYesodBar2PLcom": {
+      "en": "\"Hey,\" one of the junior officers is looking between you and their datapad, albeit somewhat unsteadily. \"You're a... you have a commish... mission.\"\n\nAfter a moment of confusion, the message gets across - you bear a League commission and therefore are one of the \"good ones\" - the exact words used.\n\nThis results in a cheer to your integrity and honorable bearing followed by enthusiastic back-slapping and drink-spilling.",
+      "vi": "\"Này,\" một trong các sĩ quan cấp dưới nhìn qua lại giữa bạn và máy tính bảng của mình, dù có phần loạng choạng. \"Ngài là... ngài có giấy ủy... ủy nhiệm.\"\n\nSau một thoáng bối rối, thông điệp cuối cùng cũng truyền đạt xong - bạn mang giấy ủy nhiệm của Persean League và vì thế thuộc nhóm \"người tốt\" - đúng nguyên văn lời họ nói.\n\nKết quả là một tràng hò reo ca ngợi sự chính trực và phong thái danh dự của bạn, kéo theo những cú vỗ lưng nhiệt tình và rượu đổ tung tóe.",
+      "opts_en": [
+        "\"I feel like you good folks could use a round on me.\"",
+        "\"Alright, let's settle down.\"",
+        "\"I have a pressing appointment elsewhere.\" (leave)"
+      ],
+      "opts_vi": [
+        "\"Tôi thấy các vị đây nên làm một chầu do tôi mời.\"",
+        "\"Được rồi, bình tĩnh lại nào.\"",
+        "\"Tôi có một cuộc hẹn gấp ở chỗ khác.\" (rời đi)"
+      ]
+    },
+    "SD7SaskYesodBar2PLmem": {
+      "en": "\"Hey,\" one of the junior officers is looking between you and their datapad, albeit somewhat unsteadily. \"You're a, uh... a democh... demarchon!\"\n\nEveryone stands up a bit straighter, adopting a somewhat more respectable, though still wobbly, composure.\n\n\"$PlayerSirOrMadam,\" their apparent leader declares. \"It would be an honor to share a drink with you.\"\n\nA chorus of \"ayes\" follow this proclamation.",
+      "vi": "\"Này,\" một trong các sĩ quan cấp dưới nhìn qua lại giữa bạn và máy tính bảng của mình, dù có phần loạng choạng. \"Ngài là, à... một de-mốc... demarchon!\"\n\nMọi người đều đứng thẳng người hơn một chút, lấy lại dáng vẻ đứng đắn hơn dù vẫn còn chao đảo.\n\n\"$PlayerSirOrMadam,\" người có vẻ là thủ lĩnh của họ tuyên bố. \"Thật vinh dự nếu được cùng ngài uống một ly.\"\n\nMột dàn đồng thanh \"đúng đấy\" vang lên sau tuyên bố đó.",
+      "opts_en": [
+        "Well, it's not like you have much choice"
+      ],
+      "opts_vi": [
+        "Thôi thì bạn cũng chẳng có nhiều lựa chọn"
+      ]
+    },
+    "SD7SaskYesodBarPLmem2": {
+      "en": "You share a round with the junior officers. Learning that they are drinking with a demarchon of the League has put them into a somewhat stunned state.\n\nThey do their best to maintain their composure - sitting up straight, albeit unsteadily in a few cases, and sipping their drinks rather than downing them all at once.\n\nA few polite questions are managed - where is your planet, what are its notable qualities - before you can firmly turn the conversation to your own purposes.",
+      "vi": "Bạn uống chung một chầu với đám sĩ quan cấp dưới. Biết mình đang nhậu cùng một Demarchon của Persean League khiến họ hơi choáng váng.\n\nHọ cố hết sức giữ lễ - ngồi thẳng lưng, dù vài người vẫn hơi lảo đảo, và nhấp từng ngụm thay vì nốc cạn một hơi.\n\nHọ xoay xở hỏi được vài câu lịch sự - hành tinh của ngài ở đâu, có đặc điểm gì nổi bật - trước khi bạn dứt khoát lái cuộc trò chuyện sang mục đích của mình.",
+      "opts_en": [
+        "\"I hear Lieutenant Kalian is unassigned. I'd like to speak with him...\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghe nói Trung úy Kalian đang chưa có nhiệm vụ. Tôi muốn nói chuyện với cậu ta...\""
+      ]
+    },
+    "SD7SaskYesodBarOtherCom": {
+      "en": "\"Hey,\" one of the junior officers is looking at their datapad, albeit somewhat unsteadily. \"You're not with us.\"\n\nLow muttering; the officers seem to withdraw their drinks as if you might snatch them away, or seed them with some spacer-poison.",
+      "vi": "\"Này,\" một trong các sĩ quan cấp dưới nhìn vào máy tính bảng của mình, dù có phần loạng choạng. \"Ngài không cùng phe với bọn tôi.\"\n\nNhững tiếng xì xào trầm thấp; đám sĩ quan như rụt ly rượu lại kẻo bạn giật mất, hay bỏ thứ thuốc độc dân vũ trụ nào vào đó."
+    },
+    "SD7SaskYesodBarOtherComNope": {
+      "en": "\"Hey,\" one of the junior officers is looking at their datapad, albeit somewhat unsteadily. \"You're not with us.\"\n\nLow muttering; the officers seem to withdraw their drinks as if you might snatch them away, or seed them with some spacer-poison.",
+      "vi": "\"Này,\" một trong các sĩ quan cấp dưới nhìn vào máy tính bảng của mình, dù có phần loạng choạng. \"Ngài không cùng phe với bọn tôi.\"\n\nNhững tiếng xì xào trầm thấp; đám sĩ quan như rụt ly rượu lại kẻo bạn giật mất, hay bỏ thứ thuốc độc dân vũ trụ nào vào đó."
+    },
+    "SD7SaskYesodBarOtherComHeg": {
+      "en": "You hear the words \"heggie\" and \"Mairaath\" along with the broadside of dark looks.",
+      "vi": "Bạn nghe thấy những từ \"bọn Heggie\" và \"Mairaath\" cùng loạt ánh nhìn hầm hè."
+    },
+    "SD7SaskYesodBarOtherComSD": {
+      "en": "You hear the words \"sindie\" and \"Cruor\" alongside some skeptical looks.",
+      "vi": "Bạn nghe thấy những từ \"bọn Sindie\" và \"Cruor\" kèm theo vài ánh nhìn hoài nghi."
+    },
+    "SD7SaskYesodBarOtherComLuddic": {
+      "en": "You hear the words \"luddie\" and \"mazzie\" alongside with some skeptical looks.",
+      "vi": "Bạn nghe thấy những từ \"bọn Luddie\" và \"bọn Mazzie\" kèm theo vài ánh nhìn hoài nghi."
+    },
+    "SD7SaskYesodBarOtherComTT": {
+      "en": "You hear the words \"tachy\" along with some skeptical looks.",
+      "vi": "Bạn nghe thấy từ \"bọn Tachy\" kèm theo vài ánh nhìn hoài nghi."
+    },
+    "SD7SaskYesodBarOtherComOther": {
+      "en": "Having run an ID, it appears they've discovered that while you bear a commission, it is not with the Persean League, which appears to put your character into question.",
+      "vi": "Sau khi tra cứu mã định danh, có vẻ họ phát hiện dù bạn mang giấy ủy nhiệm, đó không phải giấy của Persean League, khiến tư cách của bạn bị đặt dấu hỏi."
+    },
+    "SD7SaskYesodBarOtherComOtherB": {
+      "en": "Having run an ID, it appears they've discovered that you don't bear a faction commission at all - you're just some random spacer out for their own self.",
+      "vi": "Sau khi tra cứu mã định danh, có vẻ họ phát hiện bạn chẳng mang giấy ủy nhiệm của phe nào cả - chỉ là một gã dân vũ trụ vô danh tự lo thân mình."
+    },
+    "SD7SaskYesodBarOtherCom3": {
+      "opts_en": [
+        "\"I feel like you good folks could use a round on me.\"",
+        "\"Alright, let's settle down.\"",
+        "\"I have a pressing appointment elsewhere.\" (leave)"
+      ],
+      "opts_vi": [
+        "\"Tôi thấy các vị đây nên làm một chầu do tôi mời.\"",
+        "\"Được rồi, bình tĩnh lại nào.\"",
+        "\"Tôi có một cuộc hẹn gấp ở chỗ khác.\" (rời đi)"
+      ]
+    },
+    "SD7SaskYesodBarRoundA": {
+      "en": "You couldn't have delivered a more fitting line to a more receptive audience.\n\nThe cheers and stomping earn a worried look from the barkeeper, but they know where the credits come from and who it's profitable to keep happy.",
+      "vi": "Bạn khó lòng nói được câu nào trúng ý hơn trước một đám đông dễ dãi đến thế.\n\nTiếng hò reo và dậm chân khiến chủ quán lo lắng nhìn sang, nhưng họ biết Credits từ đâu mà ra và cần chiều lòng ai để sinh lời."
+    },
+    "SD7SaskYesodBarRound2": {
+      "en": "More than one of the officers is forced to retreat from the field to 'vent flux', as they put it, before the ruckus quiets enough that you can find an opportunity to turn the conversation toward your inquiry.",
+      "vi": "Hơn một sĩ quan buộc phải rút khỏi cuộc vui để \"xả Flux\", theo cách nói của họ, trước khi tiếng ồn lắng xuống đủ để bạn tìm cơ hội lái câu chuyện sang điều mình muốn hỏi.",
+      "opts_en": [
+        "\"I hear Kalian was unassigned. Shame. But I might have an opportunity...\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghe nói Kalian chưa được giao nhiệm vụ. Tiếc thật. Nhưng biết đâu tôi lại có một cơ hội...\""
+      ]
+    },
+    "SD7SaskYesodBarRoundB": {
+      "en": "Their 'leader' seems unsure, and looks back at the gang to gauge their mood. By their state of inebriation, their mood seems to be a matter of pure chance.\n\nA shaking head, a displeased noise. It spreads into frowns and glares and more muttering.\n\n\"I don't think so, cap,\" the 'leader' says dismissively. \"We don't rec with your kind. Kalian knew what to do with your type.\"\n\nThe implied threat earns some hoots and encouragement.",
+      "vi": "'Thủ lĩnh' của họ trông có vẻ phân vân, quay lại nhìn cả hội để dò tâm trạng. Với mức độ say xỉn này, tâm trạng của họ hoàn toàn là chuyện hên xui.\n\nMột cái lắc đầu, một tiếng hừ khó chịu. Nó lan nhanh thành những cái cau mày, ánh mắt lườm nguýt và thêm nhiều tiếng lầm bầm.\n\n\"Tôi không nghĩ vậy đâu, thuyền trưởng,\" gã 'thủ lĩnh' nói đầy khinh khỉnh. \"Bọn tôi không nhậu với hạng người như ngài. Kalian biết phải xử lý loại như ngài thế nào đấy.\"\n\nLời đe dọa ngầm nhận được vài tiếng hú hét cổ vũ.",
+      "opts_en": [
+        "\"I have a pressing appointment elsewhere.\" (leave)",
+        "Wipe the smirk off his face... with your fist."
+      ],
+      "opts_vi": [
+        "\"Tôi có một cuộc hẹn gấp ở chỗ khác.\" (rời đi)",
+        "Xóa sạch nụ cười khẩy trên mặt hắn... bằng nắm đấm của bạn."
+      ]
+    },
+    "SD7SaskYesodBarRoundC": {
+      "en": "Their 'leader' seems unsure, and looks back at the gang to gauge their mood. By their state of inebriation, their mood seems to be a matter of pure chance.\n\nA shrug, a sheepish grin. This spreads into approving sounds, then cheers. The 'leader' nods at you.\n\n\"A drinks a drink, isn't it? Come on, then.\"\n\nYou're pulled to their table and hailed as someone landing halfway between a worthy competitor and a fellow-warrior.",
+      "vi": "'Thủ lĩnh' của họ trông có vẻ phân vân, quay lại nhìn cả hội để dò tâm trạng. Với mức độ say xỉn này, tâm trạng của họ hoàn toàn là chuyện hên xui.\n\nMột cái nhún vai, một nụ cười ngượng nghịu. Điều đó lan thành những tiếng tán thành, rồi hò reo. Gã 'thủ lĩnh' gật đầu với bạn.\n\n\"Rượu nào chẳng là rượu, nhỉ? Vào đây đi.\"\n\nBạn bị kéo tới bàn của họ và được tung hô như một nhân vật nằm giữa đối thủ xứng tầm và chiến hữu cùng chiến tuyến.",
+      "opts_en": [
+        "\"Bartender, a round for my new friends!\""
+      ],
+      "opts_vi": [
+        "\"Chủ quán, một chầu cho những người bạn mới của tôi!\""
+      ]
+    },
+    "SD7SaskYesodBarNeutral2": {
+      "en": "One round turns into two, and a good impression is solidified.",
+      "vi": "Một chầu biến thành hai chầu, và ấn tượng tốt đẹp được củng cố vững chắc."
+    }
+  }
+}

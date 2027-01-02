@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_001",
+    "count": 49
+  },
+  "items": {
+    "defaultOpenDialog": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "defaultBackConv": {
+      "en": "\"Okay,\" $heOrShe says.\nOR\n$HeOrShe nods.\nOR\n\"Sure,\" $heOrShe says.",
+      "vi": "\"Được thôi,\" họ nói.\nOR\nHọ gật đầu.\nOR\n\"Chắc chắn rồi,\" họ nói."
+    },
+    "defaultBackConvAristo": {
+      "en": "\"Indeed,\" $heOrShe says.\nOR\n$HeOrShe nods, quite outwardly collected.\nOR\n\"Quite,\" $heOrShe says.\nOR\n$HeOrShe waves $hisOrHer hand placidly. On with it, the gesture suggests, but without a fuss.\nOR\n\"Best not tarry long on one subject,\" $heOrShe says. \"Lest it overstay its welcome.\"\nOR\n$HeOrShe nods. \"Well then?\"",
+      "vi": "\"Đúng vậy,\" họ nói.\nOR\nHọ gật đầu, vẻ ngoài điềm tĩnh tự tại.\nOR\n\"Quả thật,\" họ nói.\nOR\nHọ khoát tay nhẹ nhàng - cử chỉ ấy như muốn nói cứ tiếp tục, nhưng không cần vội vã.\nOR\n\"Đừng nán lại quá lâu ở một chủ đề,\" họ nói. \"Kẻo lại mất hay.\"\nOR\nHọ gật đầu. \"Vậy còn gì nữa?\""
+    },
+    "defaultBackConvSpacer": {
+      "en": "\"Aye,\" $heOrShe says.\nOR\n\"Aye,\" $heOrShe says. \"Channel clear.\"",
+      "vi": "\"Rõ rồi,\" họ nói.\nOR\n\"Rõ rồi,\" họ nói. \"Kênh thông thoáng.\""
+    },
+    "defaultBackConvSoldier": {
+      "en": "\"Affirmative,\" $heOrShe says.\nOR\n\"Understood,\" $heOrShe says.\nOR\n$HeOrShe nods.",
+      "vi": "\"Xác nhận,\" họ nói.\nOR\n\"Đã rõ,\" họ nói.\nOR\nHọ gật đầu."
+    },
+    "defaultBackConvScientist": {
+      "en": "\"Affirmative,\" $heOrShe says.\nOR\n\"What else do you wish to discuss?\"\nOR\n$HeOrShe nods, taking a moment to glance at another display.",
+      "vi": "\"Xác nhận,\" họ nói.\nOR\n\"Bạn còn muốn bàn luận gì nữa?\"\nOR\nHọ gật đầu, liếc mắt sang một màn hình khác một chốc."
+    },
+    "defaultBackConvBusiness": {
+      "en": "\"Okay.\" $heOrShe says, giving you a skeptical look. \"Perhaps there's a more profitable discussion we could have.\"\nOR\n$HeOrShe almost frowns. \"My time isn't cheap, you know.\"\nOR\n\"I could be charging by the minute,\" $heOrShe says to $himOrHerself under $hisOrHer breath.\nOR\n\"Sure,\" $heOrShe says, with a hint of skepticism.",
+      "vi": "\"Được rồi.\" Họ nói kèm ánh mắt hoài nghi. \"Biết đâu chúng ta nên bàn chuyện gì sinh lời hơn.\"\nOR\nHọ suýt chau mày. \"Thời gian của tôi không rẻ đâu.\"\nOR\n\"Tôi có thể tính tiền theo phút đấy,\" họ khẽ lầm bẩm một mình.\nOR\n\"Được thôi,\" họ nói với chút hoài nghi."
+    },
+    "defaultBackConvOfficial": {
+      "en": "\"I see,\" $heOrShe says.\nOR\n$HeOrShe nods.\nOR\n$HeOrShe frowns.",
+      "vi": "\"Tôi hiểu rồi,\" họ nói.\nOR\nHọ gật đầu.\nOR\nHọ chau mày."
+    },
+    "defaultBackConvVillain": {
+      "en": "\"I see,\" $heOrShe says with a warning look.\nOR\n\"As you will,\" $heOrShe says disdainfully.\nOR\n$HeOrShe narrows $hisOrHer eyes, watching you.\nOR\n$HeOrShe nods slowly, watching you carefully.",
+      "vi": "\"Tôi hiểu rồi,\" họ nói với ánh mắt cảnh cáo.\nOR\n\"Tùy bạn,\" họ nói đầy khinh miệt.\nOR\nHọ nheo mắt, dò xét bạn.\nOR\nHọ gật đầu chậm rãi, quan sát bạn cẩn thận."
+    },
+    "defaultBackConvFaithful": {
+      "en": "\"As you will,\" $heOrShe says.\nOR\n$HeOrShe nods, hands together.",
+      "vi": "\"Tùy ý bạn,\" họ nói.\nOR\nHọ gật đầu, hai tay chắp lại."
+    },
+    "defaultBackConvPather": {
+      "en": "\"As you will,\" $heOrShe says.\nOR\n$HeOrShe nods, hands together.",
+      "vi": "\"Tùy ý bạn,\" họ nói.\nOR\nHọ gật đầu, hai tay chắp lại."
+    },
+    "beaconOpenDialog": {
+      "en": "An autonomous warning beacon has been left emitting a distorted wail between official channels. Whatever message it was meant to convey has been corrupted.",
+      "vi": "Một phao cảnh báo tự động đang phát ra tiếng rên rỉ méo mó giữa các kênh chính thức. Bất kỳ thông điệp nào nó từng mang giờ đều đã hỏng nát.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "beaconOpenDialogRemnantsDestroyed": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"DANGER: This star system is known to contain potentially active autonomous weapon systems. Access to this system by unauthorized parties is forbidden by Hegemony Navy diktat 224.34.\"",
+      "vi": "Chiếc phao cảnh báo tự động này phát lặp đi lặp lại một thông điệp.\n\n\"NGUY HIỂM: Hệ sao này được xác nhận có thể chứa các hệ thống vũ khí tự động đang hoạt động. Theo sắc lệnh 224.34 của Hải quân Hegemony, cấm mọi cá nhân không có thẩm quyền xâm nhập.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "beaconOpenDialogRemnantsSuppressed": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"DANGER: This star system is known to contain potentially active autonomous weapon systems. Access to this system by unauthorized parties is forbidden by Hegemony Navy diktat 224.34.\"",
+      "vi": "Chiếc phao cảnh báo tự động này phát lặp đi lặp lại một thông điệp.\n\n\"NGUY HIỂM: Hệ sao này được xác nhận có thể chứa các hệ thống vũ khí tự động đang hoạt động. Theo sắc lệnh 224.34 của Hải quân Hegemony, cấm mọi cá nhân không có thẩm quyền xâm nhập.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "beaconOpenDialogRemnantsResurgent": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"DANGER: This star system is known to contain potentially active autonomous weapon systems. Access to this system by unauthorized parties is forbidden by Hegemony Navy diktat 224.34.\"",
+      "vi": "Chiếc phao cảnh báo tự động này phát lặp đi lặp lại một thông điệp.\n\n\"NGUY HIỂM: Hệ sao này được xác nhận có thể chứa các hệ thống vũ khí tự động đang hoạt động. Theo sắc lệnh 224.34 của Hải quân Hegemony, cấm mọi cá nhân không có thẩm quyền xâm nhập.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "beaconOpenDialogDaedaleon": {
+      "en": "This autonomous warning beacon emits a looping message.\n\n\"This world is corrupted by technological sin and its abomination stands testament to the result of straying from the path of virtue. Trespass is forbidden. Any who scorn this warning shall become both corrupt of body and outlaw by the holy justice enforced by this order of the Knights of Ludd.\"",
+      "vi": "Chiếc phao cảnh báo tự động này phát lặp đi lặp lại một thông điệp.\n\n\"Thế giới này đã bị vấy bẩn bởi tội lỗi công nghệ, đứng đó như lời cảnh tỉnh cho kẻ lạc lối khỏi đường chính đạo. Nghiêm cấm xâm nhập. Kẻ nào xem thường lời cảnh báo sẽ bị coi là ô uế thân xác và trở thành kẻ ngoài vòng pháp luật trước công lý thiêng liêng của dòng Hiệp sĩ Ludd.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gateOpenDialog": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nThe Gate is inert.",
+      "vi": "Một chiếc vòng adamantine im lìm, tàn tích của một kỷ nguyên đã xa.\n\nGate không hoạt động."
+    },
+    "gateOpenDialogActive": {
+      "en": "Before you vast and potent hangs an adamantine ring, derelict of a former age.\n\nYou have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space. Using the Janus Device to create a bridge to another Gate requires a massive quantity of fuel. The more distant the target, the more fuel is required.\n\nThe Janus Device operates by transferring enormous amounts of peculiarly phased energy via a lead ship's hyperdrive field to stabilize a direct gate-to-gate connection.",
+      "vi": "Trước mắt bạn là chiếc vòng adamantine hùng vĩ lơ lửng giữa không gian, di tích của một thời vang bóng.\n\nBạn đã quét qua Gate này và bắt được nhịp đập bí ẩn ẩn giấu trong khe hở không gian. Dùng Janus Device để mở cầu nối sang Gate khác sẽ ngốn lượng nhiên liệu khổng lồ - đích càng xa, càng tốn.\n\nJanus Device hoạt động bằng cách bơm một lượng năng lượng pha đặc biệt qua trường của động cơ Hyperspace trên tàu dẫn đầu để ổn định kết nối trực tiếp giữa hai Gate."
+    },
+    "gateOpenDialogActiveCanNotUse": {
+      "en": "Before you vast and potent hangs an adamantine ring, derelict of a former age.\n\nYou have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space. Using the Janus Device to create a bridge to another Gate requires a massive quantity of fuel. The more distant the target, the more fuel is required.\n\nYou must integrate the Janus Device into your fleet to use the Gate.",
+      "vi": "Trước mắt bạn là chiếc vòng adamantine hùng vĩ lơ lửng giữa không gian, di tích của một thời vang bóng.\n\nBạn đã quét qua Gate này và bắt được nhịp đập bí ẩn ẩn giấu trong khe hở không gian. Dùng Janus Device để mở cầu nối sang Gate khác sẽ ngốn lượng nhiên liệu khổng lồ - đích càng xa, càng tốn.\n\nBạn phải tích hợp Janus Device vào hạm đội mới dùng được Gate."
+    },
+    "gateOpenDialogCanScan1": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYour sensors officer nods to your cue. Your command interface lights up. 'EXECUTE SCAN' blinks expectantly. The Gate awaits, as cold as a tomb.",
+      "vi": "Một chiếc vòng adamantine im lìm, tàn tích của một kỷ nguyên đã xa.\n\nSĩ quan cảm biến gật đầu chờ lệnh của bạn. Màn hình chỉ huy sáng lên dòng chữ 'EXECUTE SCAN' như đang chờ đợi. Chiếc Gate vẫn đứng đó, lạnh lẽo như một ngôi mộ."
+    },
+    "gateOpenDialogCanScan1a": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYou have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space.",
+      "vi": "Một chiếc vòng adamantine im lìm, tàn tích của một kỷ nguyên đã xa.\n\nBạn đã quét qua Gate này và bắt được nhịp đập bí ẩn ẩn giấu trong khe hở không gian."
+    },
+    "gateOpenDialogCanScan2": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYour sensors officer nods to you; the hyperwave scanner is ready. The words 'EXECUTE SCAN' blink expectantly in your command interface.\n\nYou will need a scan of this Gate to be able to use it, with the Janus Device, as an access or egress point from the Gate network.",
+      "vi": "Một chiếc vòng adamantine im lìm, tàn tích của một kỷ nguyên đã xa.\n\nSĩ quan cảm biến gật đầu; máy quét siêu sóng đã sẵn sàng. Dòng chữ 'EXECUTE SCAN' nhấp nháy trên màn hình chỉ huy.\n\nBạn cần quét chiếc Gate này mới có thể dùng nó với Janus Device làm điểm ra vào mạng lưới Gate."
+    },
+    "gateFlyThrough": {
+      "en": "You order your $shipOrFleet to traverse the dead gateway. Your bridge crew is especially quiet during the passage.\n\nNothing happens.",
+      "vi": "Bạn ra lệnh cho $shipOrFleet bay xuyên qua cánh cổng chết. Cả cầu tàu chìm trong im lặng kỳ lạ trong suốt chuyến bay.\n\nKhông có chuyện gì xảy ra cả."
+    },
+    "gateScanSelFirstTime": {
+      "en": "Your command display is overlaid with a representation of the hyperspace manifold surrounding the Gate. It is calm and cool, devoid of drive-wakes.\n\nAs the scan begins you watch a line of disruption flare between the icon representing your flagship and the icon representing the Gate. Spirals and ripples spill out in non-Newtonian waves, surging from a point at the center of the Gate. No, it's not a point - a circle, a sphere, a torus and inverted funnel; then some other form that makes you squeeze your eyes shut. You hear faint music from far away.\n\n\"Captain?\" Your sensors officer is looking at you, \"The scan is complete.\" You realize it's the second time they said this, and you gesture as if you were simply lost in thought.",
+      "vi": "Màn hình chỉ huy hiển thị màng không gian Hyperspace bao quanh Gate. Mọi thứ êm ả, sạch bóng dấu vết động lực.\n\nKhi quá trình quét bắt đầu, một tia nhiễu loạn bùng lên giữa biểu tượng soái hạm và Gate. Những vòng xoắn phi Newton trào ra từ một điểm ở tâm Gate - không, không phải một điểm, mà là vòng tròn, hình cầu, hình xuyến, phễu đảo ngược... rồi một hình thù nào đó khiến bạn phải nhắm nghiền mắt. Từ đâu đó thật xa vọng lại một giai điệu mơ hồ.\n\n\"Thuyền trưởng?\" Sĩ quan cảm biến đang nhìn bạn, \"Quét xong rồi ạ.\" Bạn giật mình nhận ra họ đã nhắc lần thứ hai, đành giả vờ như mình đang mải suy nghĩ."
+    },
+    "gateScanSelDuringMission": {
+      "en": "Your command display shows a representation of the hyperspace manifold. It is calm and cool.\n\nThe scan begins, a line of disruption flaring between your flagship and the Gate. Spirals and ripples spill and surge in non-Newtonian bursts from a point at the center of the Gate. No, not a point - a circle, a sphere, a torus and inverted funnel; then some geometry that does not parse.\n\nYou hear the faint music.\n\n\"Captain,\" your sensors officer reports, \"The scan is complete.\"",
+      "vi": "Màn hình chỉ huy hiển thị màng không gian Hyperspace. Mọi thứ êm ả và lạnh lẽo.\n\nPhép quét bắt đầu, một tia nhiễu loạn lóe lên giữa soái hạm và Gate. Những vòng xoắn phi Newton trào ra từ tâm Gate - một vòng tròn, hình cầu, hình xuyến, phễu đảo ngược... rồi một dạng hình học không thể giải mã.\n\nBạn lại nghe thấy giai điệu mơ hồ đó.\n\n\"Thuyền trưởng,\" sĩ quan cảm biến báo cáo, \"Quét xong rồi ạ.\""
+    },
+    "gateScanSel": {
+      "en": "Your command display shows the hyperspace manifold. It is calm and cool.\n\nThe scanning beam flares in the hyperdimensional display. Spirals and ripples spill in bursts from the Gate, surging into inconceivable geometry. You hear a wisp of faint music.\n\n\"Captain,\" your sensors officer reports, \"The scan is complete.\"",
+      "vi": "Màn hình chỉ huy hiển thị màng không gian Hyperspace. Mọi thứ êm ả và lạnh lẽo.\n\nTia quét lóe sáng trên màn hình siêu chiều. Những vòng xoắn và gợn sóng bung ra từ Gate, cuộn thành dạng hình học không tưởng. Một thoáng giai điệu mơ hồ lướt qua tai bạn.\n\n\"Thuyền trưởng,\" sĩ quan cảm biến báo cáo, \"Quét xong rồi ạ.\""
+    },
+    "gateFlyThroughOpt": {
+      "opts_en": [
+        "Fly through the Gate"
+      ],
+      "opts_vi": [
+        "Bay xuyên qua Gate"
+      ]
+    },
+    "gateUseOpt": {
+      "opts_en": [
+        "Travel through the Gate"
+      ],
+      "opts_vi": [
+        "Di chuyển qua Gate"
+      ]
+    },
+    "gateScanOpt": {
+      "opts_en": [
+        "Scan the Gate"
+      ],
+      "opts_vi": [
+        "Quét Gate"
+      ]
+    },
+    "gateLeaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaATGgateScanSummaryLuddic": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGgateScanSummaryLuddic2": {
+      "en": "You personally see off the party of Luddic faithful who maintained vigil from your flagship. Their fleet is returning; their collective devotion uninterrupted.\n\n\"Blessings of Ludd upon you, captain,\" says their leader. \"I shall speak well of you to the Prophet Returned.\"\n\nYou know to nod in acceptance without raising any theological questions, and give a polite wave as their shuttle leaves the bay.",
+      "vi": "Bạn đích thân tiễn đoàn tín đồ Luddic đã canh thức trên soái hạm của mình. Hạm đội của họ đang rút về; lòng thành kính vẫn nguyên vẹn như cũ.\n\n\"Nguyện phước lành của Ludd ở bên ngài, thuyền trưởng,\" người dẫn đầu nói. \"Tôi sẽ nói những lời tốt đẹp về ngài trước Vị Tiên Tri Tái Lâm.\"\n\nBạn biết nên gật đầu tiếp nhận mà đừng hỏi han thần học gì thêm, chỉ lịch sự vẫy tay chào khi tàu con của họ rời khoang."
+    },
+    "devGateOptions": {
+      "opts_en": [
+        ">> (dev) Gate testing options"
+      ],
+      "opts_vi": [
+        ">> (dev) Kiểm thử Gate"
+      ]
+    },
+    "devGateCanScanOn": {
+      "opts_en": [
+        ">> (dev) Turn ON \"allow player to scan gates\""
+      ],
+      "opts_vi": [
+        ">> (dev) BẬT cho phép quét Gate"
+      ]
+    },
+    "devGateCanScanOff": {
+      "opts_en": [
+        ">> (dev) Turn OFF \"allow player to scan gates\""
+      ],
+      "opts_vi": [
+        ">> (dev) TẮT cho phép quét Gate"
+      ]
+    },
+    "devGatesActiveOn": {
+      "opts_en": [
+        ">> (dev) Turn ON \"gates active\""
+      ],
+      "opts_vi": [
+        ">> (dev) BẬT Gate hoạt động"
+      ]
+    },
+    "devGatesActiveOff": {
+      "opts_en": [
+        ">> (dev) Turn OFF \"gates active\""
+      ],
+      "opts_vi": [
+        ">> (dev) TẮT Gate hoạt động"
+      ]
+    },
+    "devGatesPlayerCanUseOn": {
+      "opts_en": [
+        ">> (dev) Turn ON \"player can use gates\""
+      ],
+      "opts_vi": [
+        ">> (dev) BẬT người chơi dùng Gate"
+      ]
+    },
+    "devGatesPlayerCanUseOff": {
+      "opts_en": [
+        ">> (dev) Turn OFF \"player can use gates\""
+      ],
+      "opts_vi": [
+        ">> (dev) TẮT người chơi dùng Gate"
+      ]
+    },
+    "devGatesExplode": {
+      "opts_en": [
+        ">> (dev) Explode the gate"
+      ],
+      "opts_vi": [
+        ">> (dev) Kích nổ Gate"
+      ]
+    },
+    "devGatesBackOpt": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi": [
+        "Quay lại"
+      ]
+    },
+    "stellarMirrorLeaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "stellarShadeLeaveOpt": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "abyssalLightBegin": {
+      "en": "A cold light fills the viewscreen, stark against the utter darkness of the hyperspace abyss. It seems to pulse, shifting dimmer and then brighter, following no discernable pattern. It does not flicker like a flame, nor like a failing comms signal, but like... something at the edge of your consciousness. It is...\n\nYou find you are able to anticipate the rhythm, more seen than heard, the dancing light filling your vision...\n\nA polite cough from your sensors officer brings you back to the present. \"$PlayerSirOrMadam?\"",
+      "vi": "Một thứ ánh sáng lạnh lẽo tràn ngập màn hình quan sát, tương phản gay gắt với bóng tối tuyệt đối của vực thẳm Hyperspace. Nó dường như đang phập phồng, lúc mờ lúc tỏ, chẳng theo bất kỳ quy luật nào có thể nhận ra. Không nhấp nháy như ngọn lửa, cũng không chập chờn như tín hiệu liên lạc đứt quãng, mà giống như... thứ gì đó bên rìa ý thức của bạn. Nó đang...\n\nBạn nhận ra mình có thể đoán trước được nhịp điệu ấy, cảm nhận bằng mắt nhiều hơn bằng tai, thứ ánh sáng nhảy múa lấp đầy tầm nhìn...\n\nMột tiếng hắng giọng lịch sự từ sĩ quan cảm biến kéo bạn trở lại thực tại. \"$PlayerSirOrMadam?\""
+    },
+    "abyssalLightBeginAgain": {
+      "en": "The cold light fills the viewscreen, stark against the abyss. The subtle pulse of the light begs for attention, but gives no promise of comfort.\n\nYou give your head half a shake, centering your attention on your bridge officers to give your next order.",
+      "vi": "Thứ ánh sáng lạnh lẽo tràn ngập màn hình quan sát, nổi bật giữa vực thẳm. Nhịp đập mơ hồ của nó như đòi hỏi sự chú ý, nhưng chẳng hứa hẹn chút bình yên nào.\n\nBạn khẽ lắc đầu, tập trung sự chú ý vào các sĩ quan trên đài chỉ huy để ra lệnh tiếp theo."
+    },
+    "abyssalLight_whatOpt": {
+      "opts_en": [
+        "\"Sensors, what are we looking at?\""
+      ],
+      "opts_vi": [
+        "\"Cảm biến, chúng ta đang nhìn thấy cái gì vậy?\""
+      ]
+    },
+    "abyssalLight_opsOpt": {
+      "opts_en": [
+        "\"Ops. Is there a problem?\""
+      ],
+      "opts_vi": [
+        "\"Tác chiến. Có vấn đề gì không?\""
+      ]
+    },
+    "AbyssalLightLeave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "abyssalLight_whatSel": {
+      "en": "\"It's an abyssal light, $playerSirOrMadam.\"\n\nYour sensors officer quickly realizes that this statement is as obvious as it is unilluminating.\n\n\"And. We don't know exactly what it... is. There's fragmentary pre-Collapse data. Some academicians speculate that it might be a spontaneous buildup of dark energy, maybe, around a temporary hyperspace quasistructure, a sort of knot in higher dimensions that alters the physical effects of... whatever it is.\"\n\nYou catch your ops chief making the spacer hand-sign for 'all seals confirmed safe', a sort of ward against evil.",
+      "vi": "\"Đó là một Ánh sáng Vực thẳm, thưa $playerSirOrMadam.\"\n\nSĩ quan cảm biến nhanh chóng nhận ra câu nói ấy vừa hiển nhiên lại vừa chẳng giải thích được gì.\n\n\"Và... chúng tôi không biết chính xác nó là gì. Có vài mảnh dữ liệu trước thời kỳ Collapse. Một số học giả suy đoán đó có thể là sự tích tụ tự phát của năng lượng tối quanh một bán cấu trúc Hyperspace tạm thời, kiểu như một nút thắt ở chiều không gian cao hơn làm biến đổi các hiệu ứng vật lý của... bất kể nó là gì.\"\n\nBạn bắt gặp trưởng ban tác chiến làm ký hiệu tay của dân phi hành gia mang nghĩa 'mọi chốt khóa đều an toàn', như một kiểu bùa xua tà.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

@@ -8,6 +8,7 @@ Cách dùng:
   python import_from_external.py --dry-run
   python import_from_external.py
   python import_from_external.py --only 02_dich_moi
+  python import_from_external.py --only 03_trau_chuot
   python import_from_external.py --only 01_them_dau --no-verify
 """
 import argparse
@@ -239,7 +240,7 @@ def set_nested_json(root, path_str, value):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="Chỉ kiểm tra, không ghi vào mod chính")
-    ap.add_argument("--only", choices=("all", "01_them_dau", "02_dich_moi"), default="all")
+    ap.add_argument("--only", choices=("all", "01_them_dau", "02_dich_moi", "03_trau_chuot"), default="all")
     ap.add_argument("--no-verify", action="store_true", help="Bỏ qua 3 bộ verify sau khi ghi")
     args = ap.parse_args()
 
@@ -286,6 +287,7 @@ def main():
     reports_updates = []    # [(row_idx_1based, col, val)]
     rules_updates = {}      # rid -> {"text": ..., "options": ...}
     askonia_updates = {}    # rid -> {"text": ..., "options": ...}
+    faction_updates = {}    # fn -> {(line_no, kind, key): new_val}
 
     for imp_rel in found_files:
         if imp_rel not in by_import:
@@ -406,13 +408,13 @@ def main():
                     check_printf_and_tokens(loc, ei["en"], val, errors)
                     ui_exact_updates[ei["en"]] = val
                 elif src == "ui_vi.json:patterns":
-                    check_printf_and_tokens(loc, ei["vi_old"], val, errors, regex_mode=True)
+                    check_printf_and_tokens(loc, ei.get("vi_old", ei.get("vi")), val, errors, regex_mode=True)
                     ui_pat_updates[ei["en"]] = val
                 elif src == "java_text_vi.json:exact":
                     check_printf_and_tokens(loc, ei["en"], val, errors)
                     jv_exact_updates[ei["en"]] = val
                 elif src == "java_text_vi.json:patterns":
-                    check_printf_and_tokens(loc, ei["vi_old"], val, errors, regex_mode=True)
+                    check_printf_and_tokens(loc, ei.get("vi_old", ei.get("vi")), val, errors, regex_mode=True)
                     jv_pat_updates[ei["en"]] = val
                 elif src == "data/codex/*.txt":
                     en_rels = sorted(re.findall(r"\{\{rel:([^|}]+)", ei["en"]))
@@ -469,6 +471,21 @@ def main():
                 elif src.endswith(".json"):
                     check_printf_and_tokens(loc, ei["en"], val, errors)
                     json_updates.setdefault(src, []).append((k, val))
+                elif src == "data/world/factions/*":
+                    check_printf_and_tokens(loc, ei["en"], val, errors)
+                    parts = k.split("::")
+                    if len(parts) != 5 or parts[0] != "factions" or not parts[2].startswith("L") or parts[3] not in ("name", "val"):
+                        errors.append(f"{loc}: key faction không hợp lệ (cần factions::<file>::L<line>::name|val::<key>)")
+                        continue
+                    fn = parts[1]
+                    li = int(parts[2][1:])
+                    kind = parts[3]
+                    fkey = parts[4]
+                    per_file = faction_updates.setdefault(fn, {})
+                    if (li, kind, fkey) in per_file:
+                        errors.append(f"{loc}: trùng cập nhật faction {fn}:L{li}:{kind}:{fkey}")
+                        continue
+                    per_file[(li, kind, fkey)] = val
                 else:
                     errors.append(f"{loc}: nguồn chưa được hỗ trợ: {src}")
 
@@ -489,6 +506,7 @@ def main():
             f"csv_files={len(csv_updates)}, csv_unique_files={len(csv_unique_updates)}, "
             f"skin_prefixes={len(skin_prefix_updates)}, mission_fields={len(mission_updates)}, "
             f"json_label_files={len(json_label_updates)}, reports_fields={len(reports_updates)}, "
+            f"faction_files={len(faction_updates)}, faction_fields={sum(len(v) for v in faction_updates.values())}, "
             f"desc_fields={len(desc_updates)}, rules.csv={len(rules_updates)}, askoniaCrisis2.csv={len(askonia_updates)}."
         )
         return
@@ -677,6 +695,35 @@ def main():
         with open(mod_p, "w", encoding="utf-8", newline="\n") as f:
             f.write(new_txt)
         print(f"  Updated {rel} ({cnt} label replacements)")
+
+    if faction_updates:
+        n_fields = 0
+        for fn, upd in sorted(faction_updates.items()):
+            core_p = os.path.join(CORE, "data", "world", "factions", fn)
+            mod_p = os.path.join(MOD, "data", "world", "factions", fn)
+            core_txt = norm_nl(open(core_p, "r", encoding="cp1252", errors="replace").read())
+            src_p = mod_p if os.path.exists(mod_p) else core_p
+            enc_src = "utf-8" if os.path.exists(mod_p) else "cp1252"
+            lines = norm_nl(open(src_p, "r", encoding=enc_src, errors="replace").read()).split("\n")
+            core_lines = core_txt.split("\n")
+            if len(lines) != len(core_lines):
+                raise RuntimeError(f"Số dòng lệch ở file faction {fn}: mod={len(lines)} core={len(core_lines)}")
+            for (li, kind, fkey), val in sorted(upd.items()):
+                line = lines[li - 1]
+                enc_val = json.dumps(val, ensure_ascii=False)[1:-1]
+                if kind == "name":
+                    pat = re.compile(r'("' + re.escape(fkey) + r'"\s*:\s*\{\s*"?name"?\s*:\s*")((?:[^"\\]|\\.)*)(")')
+                else:
+                    pat = re.compile(r'("' + re.escape(fkey) + r'"\s*:\s*")((?:[^"\\]|\\.)*)(")')
+                new_line, cnt = pat.subn(lambda m: m.group(1) + enc_val + m.group(3), line)
+                if cnt != 1:
+                    raise RuntimeError(f"Không tìm thấy đúng 1 mục {fn}:L{li}:{kind}:{fkey} (thấy {cnt})")
+                lines[li - 1] = new_line
+                n_fields += 1
+            os.makedirs(os.path.dirname(mod_p), exist_ok=True)
+            with open(mod_p, "w", encoding="utf-8", newline="\n") as f:
+                f.write("\n".join(lines))
+        print(f"  Updated data/world/factions/* ({len(faction_updates)} files, {n_fields} fields)")
 
     if rules_updates:
         # Merge on top of existing tr_v250 / tr_p3b / tr_p3c + previous tr_ext_rules.json

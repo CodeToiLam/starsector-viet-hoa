@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_049",
+    "count": 32
+  },
+  "items": {
+    "LKEaskMazalotBarStartB": {
+      "en": "You ask around about someone who might have connections with the Path, keeping your language indirect. You have developed a sense of wariness after the whole incident with the Mammonite on Chalcedon.\n\nSpacers know that following local planetary rules and regulations is only really a game to be kept up, so you are only politely rebuffed and, in turn, can politely turn down unwanted counter-offers about some irrelevant opportunity or other.\n\nFinally, you hit upon someone who exudes restrained competence. You slide over an \"extra\" drink you were given, to start the procedure off on the right foot.",
+      "vi": "Bạn dò hỏi xung quanh về ai đó có thể có dây mơ rễ má với Luddic Path, giữ câu chữ thật kín đáo. Bạn đã hình thành bản năng cảnh giác sau toàn bộ sự cố với gã môi giới Mammon trên Chalcedon.\n\nDân vũ trụ thừa hiểu việc tuân thủ luật lệ hành tinh địa phương thực chất chỉ là vở kịch cần giữ thể diện, nên bạn chỉ bị từ chối lịch sự và ngược lại cũng lịch sự khước từ mấy lời chào mời vớ vẩn về cơ hội làm ăn chẳng liên quan.\n\nCuối cùng, bạn cũng bắt trúng một người toát lên vẻ tháo vát kín kẽ. Bạn đẩy qua ly đồ uống \"tặng kèm\" vừa gọi để mở đầu câu chuyện cho suôn sẻ.",
+      "opts_en": [
+        "\"I'm looking for someone. Having trouble finding the right... path.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người. Đang hơi chật vật tìm đúng... con đường.\""
+      ]
+    },
+    "LKEaskMazalotBar2": {
+      "en": "He nods, and deliberately lifts your drink, holds it up toward you in a subtle toast, then takes a sip.\n\n\"You may not be as lost as you think,\" he says. \"I'm in information technology. Less the tech, more the sales, you know? Distribution of... useful information.\"\n\nHe makes a show of examining the drink you gave him. \"This is nice to wet your throat. But I got a mighty thirst.\"",
+      "vi": "Gã gật đầu, thong thả nâng ly đồ uống của bạn lên hướng về phía bạn cụng khẽ một cái đầy ý nhị, rồi nhấp một ngụm.\n\n\"Có lẽ ngài không lạc lối như ngài tưởng đâu,\" gã nói. \"Tôi làm bên công nghệ thông tin. Ít phần công nghệ hơn, chủ yếu là bán hàng, hiểu chứ? Phân phối... thông tin hữu ích.\"\n\nGã làm bộ ngắm nghía ly đồ uống bạn mời. \"Món này thấm giọng cũng ổn đấy. Cơ mà cổ họng tôi đang khát khô lắm.\"",
+      "opts_en": [
+        "\"Just info? Let's call it 1,000 credits.\"",
+        "\"I'm in a hurry, how's 3,000 credits?\"",
+        "\"Sorry, friend. Tap's run dry.\" (leave)"
+      ],
+      "opts_vi": [
+        "\"Chỉ thông tin thôi à? Chốt 1,000 Credits nhé.\"",
+        "\"Tôi đang vội, 3,000 Credits thì sao?\"",
+        "\"Xin lỗi bạn hiền. Vòi cạn rồi.\" (rời đi)"
+      ],
+      "highlights": [
+        "3,000",
+        "1,000"
+      ]
+    },
+    "LKEaskMazalotBarOffer1k": {
+      "en": "\"1,000 credits and I will put you in contact with the Luddic Path,\" he says to confirm the substance of the deal, and pokes a datapad from under his sleeve for your transfer confirmation.",
+      "vi": "\"1,000 Credits và tôi sẽ kết nối ngài với Luddic Path,\" gã nói để chốt nội dung giao dịch, rồi lôi một chiếc máy tính bảng từ trong tay áo ra chờ bạn xác nhận chuyển khoản.",
+      "opts_en": [
+        "Transfer the credits",
+        "\"Sorry, friend. Tap's run dry.\" (leave)"
+      ],
+      "opts_vi": [
+        "Chuyển Credits",
+        "\"Xin lỗi bạn hiền. Vòi cạn rồi.\" (rời đi)"
+      ],
+      "highlights": [
+        "1,000"
+      ]
+    },
+    "LKEaskMazalotBarOffer3k": {
+      "en": "\"3,000 credits and I will put you in contact with the Luddic Path\" he says to confirm the substance of the deal, and holds out a datapad for your transfer.",
+      "vi": "\"3,000 Credits và tôi sẽ kết nối ngài với Luddic Path,\" gã nói để chốt nội dung giao dịch, rồi chìa chiếc máy tính bảng ra chờ bạn chuyển khoản.",
+      "opts_en": [
+        "Transfer the credits",
+        "\"Sorry, friend. Tap's run dry.\" (leave)"
+      ],
+      "opts_vi": [
+        "Chuyển Credits",
+        "\"Xin lỗi bạn hiền. Vòi cạn rồi.\" (rời đi)"
+      ],
+      "highlights": [
+        "3,000"
+      ]
+    },
+    "lkeMazBarAgent": {
+      "en": "You touch the datapad and its screen flashes to a badge of the Mazalot Unification Authority Municipal Security. The agent gives you a little smile.\n\n\"Captain $playerName, by the power of the Mazalot Unification Authority, you are charged with criminal conspiracy under the Interstellar Terrorism Statute of-\" \n\nHe drones on in legalese, relishing the act.\n\nYou consider your options: you suspect reprisals for dodging out of this entrapment scheme will be token at best - it feels like a credit-rustling op to scam naive spacers more than any kind of serious investigation.",
+      "vi": "Bạn vừa chạm vào chiếc máy tính bảng thì màn hình liền lóe lên phù hiệu của lực lượng An ninh Đô thị thuộc Chính quyền Thống nhất Mazalot. Tên đặc vụ nở một nụ cười tủm tỉm.\n\n\"Thuyền trưởng $playerName, nhân danh Chính quyền Thống nhất Mazalot, ngài bị buộc tội âm mưu phạm tội theo Đạo luật Chống Khủng bố Liên sao số-\"\n\nHắn lải nhải đủ thứ ngôn ngữ pháp lý, tỏ ra rất khoái trá với màn kịch này.\n\nBạn cân nhắc các lựa chọn: bạn nghi rằng biện pháp trả đũa nếu chuồn khỏi cái bẫy gài này cùng lắm chỉ mang tính chiếu lệ - trông nó giống một trò gài bẫy vòi tiền mấy tay dân vũ trụ ngây thơ hơn là một cuộc điều tra nghiêm túc."
+    },
+    "lkeMazBarAgentOptYaribay": {
+      "opts_en": [
+        "\"Before we continue, allow me to show you my diplomatic credentials from Gens Yaribay.\""
+      ],
+      "opts_vi": [
+        "\"Trước khi tiếp tục, cho phép tôi xuất trình giấy ủy nhiệm ngoại giao từ Gens Yaribay.\""
+      ]
+    },
+    "lkeMazBarAgentOptLeague": {
+      "opts_en": [
+        "\"Agent, you should know that I am a commissioned privateer of the Persean League Fleet.\""
+      ],
+      "opts_vi": [
+        "\"Này đặc vụ, anh nên biết tôi là thuyền trưởng tư nhân nhận ủy nhiệm của Hạm đội Persean League.\""
+      ]
+    },
+    "lkeMazBarAgentOptArchcurate": {
+      "opts_en": [
+        "\"Agent, I am acting on behalf of an archcurate of the Church of Galactic Redemption.\""
+      ],
+      "opts_vi": [
+        "\"Này đặc vụ, tôi đang hành động thay mặt cho một vị Đại Quản nhiệm của Giáo hội Cứu chuộc Thiên hà.\""
+      ]
+    },
+    "lkeMazBarAgentOptSiyavong": {
+      "opts_en": [
+        "\"My name is Finlay Siyavong of Fleet Intelligence and I have questions for you.\""
+      ],
+      "opts_vi": [
+        "\"Tên tôi là Finlay Siyavong thuộc Tình báo Hạm đội và tôi có vài câu hỏi cho anh đấy.\""
+      ]
+    },
+    "lkeMazBarAgentOptBribe": {
+      "opts_en": [
+        "\"6,000 credits, then?\""
+      ],
+      "opts_vi": [
+        "\"Vậy 6,000 Credits nhé?\""
+      ],
+      "highlights": [
+        "6,000"
+      ]
+    },
+    "lkeMazBarAgentOptPunch": {
+      "opts_en": [
+        "Punch the MUA agent in the face and make a break for it"
+      ],
+      "opts_vi": [
+        "Đấm thẳng vào mặt tên đặc vụ MUA rồi chuồn lẹ"
+      ]
+    },
+    "lkeMazBarAgentRespYaribay": {
+      "en": "The agent freezes mid-speech, and looks at you. You've already got your TriPad out, credentials displayed. He quickly taps at a datapad, looking between it and yours. Hoping, perhaps, that these aren't what you claim they are.\n\n\"Captain.\" The datapad is tucked away, the agent standing up straight, the insincere smile off his face. \"I'm afraid there's been a misunderstanding. Gens Yaribay is a respected operator which the MUA, naturally, welcomes within the local commercial volume. If MuniSec can be of any assistance in your, ah, business...\"",
+      "vi": "Tên đặc vụ khựng lại giữa chừng bài diễn văn và nhìn bạn. Bạn đã rút sẵn TriPad ra, hiển thị rõ giấy ủy nhiệm. Hắn vội vàng bấm máy tính bảng, liếc qua liếc lại giữa máy hắn và máy bạn. Có lẽ đang cầu mong chúng không phải hàng thật như bạn nói.\n\n\"Thưa thuyền trưởng.\" Chiếc máy tính bảng bị cất biến, tên đặc vụ đứng thẳng người lên, nụ cười giả tạo tắt ngấm. \"Tôi e rằng đã có sự hiểu lầm. Gens Yaribay là đối tác đáng kính mà MUA đương nhiên luôn chào đón trong không phận thương mại địa phương. Nếu MuniSec có thể giúp ích gì cho, à, công việc của ngài...\"",
+      "opts_en": [
+        "\"Who runs the Path around here? I need information.\""
+      ],
+      "opts_vi": [
+        "\"Ai cầm đầu Luddic Path ở đây? Tôi cần thông tin.\""
+      ]
+    },
+    "lkeMazBarAgentRespLeague": {
+      "en": "The agent freezes mid-speech, looks at you - yes, you mean it - then quickly taps at a datapad, looking between it and you.\n\n\"Captain.\" The datapad is tucked away, the agent standing up straight, the smile wiped off his face. \"I'm afraid there's been a misunderstanding. The MUA, naturally, fully supports the League Fleet,\" his eyes meet yours, and he makes a comradely nod, \"-and the commissioned privateers who bolster our forces.\"\n\n\"On behalf of Mazalot MuniSec, allow me to render any required assistance with, ah, Fleet operations...\"",
+      "vi": "Tên đặc vụ khựng lại giữa chừng bài diễn văn, nhìn bạn - đúng rồi, bạn nói thật đấy - rồi vội vàng bấm máy tính bảng, liếc qua liếc lại giữa màn hình và bạn.\n\n\"Thưa thuyền trưởng.\" Chiếc máy tính bảng bị cất biến, tên đặc vụ đứng thẳng người, nụ cười biến mất sạch. \"Tôi e rằng đã có sự hiểu lầm. MUA đương nhiên luôn ủng hộ hết mình Hạm đội Liên minh,\" ánh mắt hắn chạm mắt bạn kèm một cái gật đầu thân tình, \"-và các thuyền trưởng tư nhân nhận ủy nhiệm đang tăng cường sức mạnh cho lực lượng chúng ta.\"\n\n\"Thay mặt MuniSec Mazalot, xin phép được hỗ trợ mọi mặt cần thiết cho, à, chiến dịch của Hạm đội...\"",
+      "opts_en": [
+        "\"Who runs the Path around here? I need information.\""
+      ],
+      "opts_vi": [
+        "\"Ai cầm đầu Luddic Path ở đây? Tôi cần thông tin.\""
+      ]
+    },
+    "lkeMazBarAgentHelp1": {
+      "en": "Before long, you've got the dossier on one Nile Virens, local Pather strongman, transferred to your datapad. Contact info, addresses, and a patchy bio. Operates compounds in all the major Luddic population centers. Effectively runs the Path on Mazalot.\n\n\"You need to watch out for that one,\" the agent stows his datapad and stands. \"Slippery customer, he is. Can't nail him on one thing or another, always some young Luddie will come to confess in his place.\" The agent looks at you with comradely bonhomie, \"Glad they finally called in the big guns. You gonna...\" he makes a finger pistol motion, and winks.\n\n\"Not that you could tell me, I suppose.\"",
+      "vi": "Chẳng mấy chốc, bộ hồ sơ về một gã tên Nile Virens, tay đầu sỏ Pather địa phương, đã được chuyển sang máy tính bảng của bạn. Thông tin liên lạc, địa chỉ và tiểu sử chắp vá. Hắn điều hành các khu nhà khép kín ở mọi trung tâm dân cư Luddic lớn. Thực tế chính là kẻ cầm đầu Luddic Path trên Mazalot.\n\n\"Ngài phải dè chừng tên đó đấy,\" tên đặc vụ cất máy tính bảng rồi đứng dậy. \"Lươn lẹo cực kỳ. Chẳng thể nào buộc tội hắn chuyện gì được, kiểu gì cũng có một thằng nhóc Luddic nào đó ra nhận tội thay.\" Tên đặc vụ nhìn bạn đầy vẻ đồng đội thân thiết, \"Mừng là cuối cùng họ cũng điều hàng khủng tới. Ngài định...\" hắn đưa ngón tay làm động tác bóp cò súng rồi nháy mắt.\n\n\"Tất nhiên tôi biết ngài chẳng thể tiết lộ cho tôi được.\"",
+      "opts_en": [
+        "Leave without a word",
+        "\"Your assistance will be noted in the after action report.\""
+      ],
+      "opts_vi": [
+        "Bỏ đi không nói một lời",
+        "\"Sự hỗ trợ của anh sẽ được ghi nhận trong báo cáo hậu chiến dịch.\""
+      ]
+    },
+    "lkeMazBarAgentRespArchcurate": {
+      "en": "\"Yeah? Well good for Ludd.\" The agent holds up his datapad, which blinks a flash at you for a quick holo to register your 'crime'.\n\n\"Maybe you can pay your fine with all those tithes you Luddies collect from little old grannies. And it is,\" another couple taps, \"5,000 credits.\"",
+      "vi": "\"Thế à? Vậy thì tốt cho Ludd quá nhỉ.\" Tên đặc vụ giơ chiếc máy tính bảng lên, đèn nháy lóe sáng chụp nhanh một tấm ảnh nổi để lưu hồ sơ 'tội trạng' của bạn.\n\n\"Biết đâu ngài có thể lấy đống tiền dâng lễ mà đám Luddic mấy người thu từ mấy bà cụ để đóng phạt đấy. Tiền phạt là,\" hắn gõ thêm vài cái, \"5,000 Credits.\"",
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "lkeMazBarAgentFineKatoOption": {
+      "opts_en": [
+        "\"I'm not sure this aligns with Administrator Kato's policies. Perhaps we should comms him and ask?\""
+      ],
+      "opts_vi": [
+        "\"Tôi không chắc việc này phù hợp với chính sách của Quản trị viên Kato đâu. Hay ta gọi liên lạc hỏi ông ấy thử?\""
+      ]
+    },
+    "lkeMazBarAgentFineLoudOption": {
+      "opts_en": [
+        "(raise your voice) \"I would think that the MUA would cooperate with a Church investigation into Pather activity.\""
+      ],
+      "opts_vi": [
+        "(nâng giọng lên) \"Tôi cứ tưởng MUA sẽ hợp tác với cuộc điều tra của Giáo hội về hoạt động của Pather chứ.\""
+      ]
+    },
+    "lkeMazBarAgentFinePunchOption": {
+      "opts_en": [
+        "Punch the MUA agent in the face and make a break for it"
+      ],
+      "opts_vi": [
+        "Đấm thẳng vào mặt tên đặc vụ MUA rồi chuồn lẹ"
+      ]
+    },
+    "lkeMazBarAgentFineFineOption": {
+      "opts_en": [
+        "Pay the fine"
+      ],
+      "opts_vi": [
+        "Nộp phạt"
+      ]
+    },
+    "lkeMazBarAgentKatoThreat": {
+      "en": "The agent freezes, hunched over the datapad with the spurious 'fine' transaction request blinking. His eyes stare unblinking at you, expression grim. Deciding if you're serious.",
+      "vi": "Tên đặc vụ cứng đờ người, cúi khom trên chiếc máy tính bảng đang nhấp nháy yêu cầu chuyển khoản 'tiền phạt' bịa đặt. Đôi mắt hắn nhìn bạn chằm chằm không chớp, nét mặt đanh lại. Đang cân nhắc xem bạn có nói thật không.",
+      "opts_en": [
+        "Maintain eye contact",
+        "Pay the fine"
+      ],
+      "opts_vi": [
+        "Giữ chặt ánh mắt không chớp",
+        "Nộp phạt"
+      ]
+    },
+    "lkeMazBarAgentLoud": {
+      "en": "Heads turn. The party at a neighboring table does a double-take and decides now is a good time to pay the tab.\n\nThe agent fixes you with his eyes, and smirks coldly. \"I see what you're trying. The Church doesn't run this polity, the League does.\"\n\nHe stares unblinking at you. Assessing.",
+      "vi": "Bao cái đầu quay ngoắt lại nhìn. Nhóm khách ở bàn bên cạnh giật mình nhìn lại lần hai rồi quyết định đây là lúc rất thích hợp để gọi tính tiền.\n\nTên đặc vụ ghim ánh mắt vào bạn rồi cười khẩy lạnh lùng. \"Tôi hiểu ngài định giở trò gì rồi. Giáo hội không điều hành chính thể này, Liên minh mới là bên nắm quyền.\"\n\nHắn nhìn chằm chằm vào bạn không chớp mắt. Đang đánh giá.",
+      "opts_en": [
+        "Maintain eye contact",
+        "Pay the fine"
+      ],
+      "opts_vi": [
+        "Giữ chặt ánh mắt không chớp",
+        "Nộp phạt"
+      ]
+    },
+    "lkeMazBarFineEyeContactEO1": {
+      "en": "You stared down the Excubitor Orbis of Hesperus. A munisec officer from Mazalot? He's nothing. A bilge-roach before the Dragon of Orion.",
+      "vi": "Bạn còn từng đấu mắt tay đôi với cả Excubitor Orbis của Hesperus. Một viên cảnh sát MuniSec quèn ở Mazalot thì là cái thá gì? Chỉ như con gián dưới hầm tàu trước mặt Rồng của Orion mà thôi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lkeMazBarFineEyeContactEO2": {
+      "en": "Your gaze sears like plasma, it tears the munisec bully apart like a graviton beam cannon flashing across the blood-and-ash flecked volume of space battle; you've seen things he wouldn't believe. Unimaginable vastnesses, vacuum most terrible and cruel.",
+      "vi": "Ánh mắt bạn thiêu đốt như plasma, xé toạc gã côn đồ MuniSec kia như một khẩu pháo chùm graviton lóe sáng xuyên qua vùng không gian chiến trận lốm đốm máu và tro tàn; bạn đã chứng kiến những điều hắn không bao giờ tin nổi. Những khoảng bao la không thể tưởng tượng, vùng chân không kinh hoàng và tàn nhẫn nhất.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lkeMazBarFineEyeContactEO3": {
+      "en": "He drops his eyes to his silly parking-warden's datapad. Bashfully, he tucks it into a pocket while mumbling something about a misunderstanding, and shuffles away.\n\nYou stand alone.",
+      "vi": "Hắn cụp mắt xuống nhìn chiếc máy tính bảng kiểu nhân viên ghi vé phạt ngớ ngẩn của mình. Ngượng nghịu, hắn nhét nó vào túi trong lúc lầm bầm gì đó về một sự hiểu lầm, rồi lủi thủi bước đi.\n\nBạn đứng lại một mình.",
+      "opts_en": [
+        "Turn back to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quầy bar"
+      ]
+    },
+    "lkeMazBarFineEyeContact": {
+      "en": "His eyes stare with the dumb authority of a machine set to an aggression routine. There is no human connection, no empathy. You can only imagine this as the look given by a gamma AI stripped of its theory of mind in some dim Tri-Tachyon blacksite.\n\n\"The fine,\" he says, \"Is 5,000 credits.\"",
+      "vi": "Đôi mắt hắn trừng trừng thứ uy quyền đần độn của một cỗ máy đang chạy lệnh gây hấn. Không một chút kết nối con người, không một tia đồng cảm. Bạn chỉ có thể hình dung đó là ánh nhìn của một Gamma AI bị tước bỏ năng lực thấu hiểu tâm trí trong một cơ sở mật tối tăm nào đó của Tri-Tachyon.\n\n\"Tiền phạt,\" hắn nói, \"Là 5,000 Credits.\"",
+      "opts_en": [
+        "Punch the MUA agent in the face and make a break for it",
+        "Pay the fine"
+      ],
+      "opts_vi": [
+        "Đấm thẳng vào mặt tên đặc vụ MUA rồi chuồn lẹ",
+        "Nộp phạt"
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "lkeMazBarFine5k": {
+      "en": "You pay the fine.\n\n\"Stay safe, citizen.\" The MUA agent produces a perfunctory forge-duplicated smile, \"This place is crawling with terrorist sympathizers.\"\n\nHe leaves.",
+      "vi": "Bạn nộp tiền phạt.\n\n\"Giữ an toàn nhé, công dân.\" Tên đặc vụ MUA nặn ra một nụ cười công nghiệp dập khuôn lấy lệ, \"Nơi này lúc nhúc những kẻ cảm tình với khủng bố đấy.\"\n\nHắn bỏ đi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lkeMazBarAgentRespBribe": {
+      "en": "The official datapad disappears and a different, somewhat more battered one appears in its place. A credits transfer request awaits your confirmation.\n\n\"You may pay your, ah, fine right here. I understand that you've expressed remorse for the breach of law, so I'll make sure this incident doesn't appear on your record.\"\n\nHe winks.",
+      "vi": "Chiếc máy tính bảng công vụ biến mất và một chiếc khác, trông hơi sứt mẻ hơn, hiện ra thay thế. Một yêu cầu chuyển Credits đang chờ bạn xác nhận.\n\n\"Ngài có thể nộp, à, tiền phạt ngay tại đây. Tôi hiểu là ngài đã bày tỏ thái độ hối lỗi vì vi phạm pháp luật, nên tôi sẽ đảm bảo sự việc này không bị ghi vào hồ sơ của ngài.\"\n\nHắn nháy mắt.",
+      "opts_en": [
+        "Transfer the credits",
+        "Punch the MUA agent in the face and make a break for it"
+      ],
+      "opts_vi": [
+        "Chuyển Credits",
+        "Đấm thẳng vào mặt tên đặc vụ MUA rồi chuồn lẹ"
+      ]
+    },
+    "lkeMazBarAgentRespBribe2": {
+      "en": "As the transfer chimes complete, the officer makes a perfectly insincere smile.\n\n\"Stay safe, citizen,\" he says.",
+      "vi": "Ngay khi tiếng chuông báo chuyển khoản thành công vang lên, viên sĩ quan nở một nụ cười giả tạo hoàn hảo.\n\n\"Giữ an toàn nhé, công dân,\" hắn nói.",
+      "opts_en": [
+        "\"Hold on. I paid for information - I expect to get it.\""
+      ],
+      "opts_vi": [
+        "\"Khoan đã. Tôi đã trả tiền mua thông tin - tôi muốn nhận đủ hàng.\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe3": {
+      "en": "Confusion, then a sneer grows on his face.\n\n\"Don't get smart with me, spacer - you don't want to catch me in a bad mood.\" ",
+      "vi": "Vẻ bối rối, rồi một nụ cười khinh bỉ hiện lên trên mặt hắn.\n\n\"Đừng có lên mặt với tôi, dân vũ trụ - ngài không muốn chọc tôi nổi nóng đâu.\""
+    },
+    "lkeMazBarAgentRespBribe3a": {
+      "opts_en": [
+        "\"Shall we call up Dardan Kato and explain the bribe I just paid?\""
+      ],
+      "opts_vi": [
+        "\"Hay ta gọi cho Dardan Kato rồi giải thích về khoản hối lộ tôi vừa trả nhỉ?\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe3b": {
+      "opts_en": [
+        "\"Shall we call up the administrator and explain the bribe I just paid?\""
+      ],
+      "opts_vi": [
+        "\"Hay ta gọi cho quản trị viên rồi giải thích về khoản hối lộ tôi vừa trả nhỉ?\""
+      ]
+    },
+    "lkeMazBarAgentRespBribe3c": {
+      "opts_en": [
+        "\"Of course. Good day, officer.\""
+      ],
+      "opts_vi": [
+        "\"Tất nhiên rồi. Chúc một ngày tốt lành, thưa sĩ quan.\""
+      ]
+    }
+  }
+}

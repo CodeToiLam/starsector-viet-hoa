@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_168",
+    "count": 27
+  },
+  "items": {
+    "gaVIPPirateBluff1": {
+      "en": "The bravado and theater evaporate like sunward frost. \n\n\"Y-yes, of course. Captain.\" $HeOrShe struggles to regain some of $hisOrHer previous composure, \"I do apologize. Profoundly. For the delay I've caused. Please,\" $heOrShe sweeps $hisOrHer arm in a broad gesture, \"Do be on your way, and give my closest and warmest regards to t-the Warlord.\"\n\nYou snap the comms link off while the pirate is still attempting an awkward half-bow.",
+      "vi": "Vẻ hống hách làm màu bay sạch như sương giá gặp mặt trời.\n\n\"V-vâng, tất nhiên rồi. Thuyền trưởng.\" Hắn chật vật gượng lại chút bình tĩnh. \"Tôi thật lòng xin lỗi. Vô cùng xin lỗi. Vì dám làm chậm hành trình của ngài. Xin cứ,\" hắn vung tay cúi rạp quá đà, \"xin cứ lên đường, và cho tôi gửi lời thăm nồng ấm nhất tới v-vị Warlord.\"\n\nBạn dập phụt kênh liên lạc khi tên hải tặc vẫn đang lúng túng cúi chào nửa chừng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPMercOpenComm": {
+      "en": "The mercenary captain stands unmoving before you as the comms link opens. \n\n\"Captain $playerName I presume,\" $heOrShe says. \"I have reason to believe that you are transporting an individual associated with the notorious Kanta pirate gang. I have been authorized by $gaVIP_theMercFaction to apprehend this individual for questioning. Please surrender the passenger to my custody immediately.\"",
+      "vi": "Tên thuyền trưởng lính đánh thuê đứng bất động trước màn hình khi kênh liên lạc vừa mở.\n\n\"Chắc hẳn anh là Thuyền trưởng $playerName,\" đối phương cất giọng lạnh lùng. \"Tôi có cơ sở để tin rằng anh đang chuyên chở một cá nhân có liên hệ với băng hải tặc khét tiếng Kanta. Tôi đã được $gaVIP_theMercFaction ủy quyền bắt giữ đối tượng này để thẩm vấn. Yêu cầu anh bàn giao hành khách cho tôi ngay lập tức.\""
+    },
+    "gaVIPMercOption1": {
+      "opts_en": [
+        "\"What crime have they committed?\""
+      ],
+      "opts_vi": [
+        "\"Họ đã phạm tội gì?\""
+      ]
+    },
+    "gaVIPMercOption2": {
+      "opts_en": [
+        "\"By what authority?\""
+      ],
+      "opts_vi": [
+        "\"Dựa vào thẩm quyền nào?\""
+      ]
+    },
+    "gaVIPMercOption3": {
+      "opts_en": [
+        "\"Or else what?\""
+      ],
+      "opts_vi": [
+        "\"Nếu không thì sao?\""
+      ]
+    },
+    "gaVIPMercOption4": {
+      "opts_en": [
+        "Refuse"
+      ],
+      "opts_vi": [
+        "Từ chối"
+      ]
+    },
+    "gaVIPMercOption5": {
+      "opts_en": [
+        "Agree to surrender the VIP"
+      ],
+      "opts_vi": [
+        "Đồng ý giao nộp VIP"
+      ]
+    },
+    "gaVIPMercOption6": {
+      "opts_en": [
+        "Send a fake and con the merc for credits"
+      ],
+      "opts_vi": [
+        "Gửi hàng giả và lừa tiền Credits của tên lính đánh thuê"
+      ]
+    },
+    "gaVIPMercOption1Sel": {
+      "en": "The mercenary's eyes flick off to one side and $hisOrHer jaw clenches. $HeOrShe obviously doesn't like being questioned.\n\n\"It's irrelevant. They are an associate of the Kanta pirate gang and are required for questioning. The Kantas are behind countless murders and terroristic acts, as you well know.\"",
+      "vi": "Mắt tên lính đánh thuê liếc sang một bên, hàm răng nghiến chặt. Rõ ràng gã ta không thích bị chất vấn.\n\n\"Điều đó không liên quan. Họ là người có quan hệ với băng hải tặc Kanta và phải bị đưa đi thẩm vấn. Nhà Kanta đứng sau vô số vụ giết người và khủng bố, anh cũng biết rõ mà.\"",
+      "opts_en": [
+        "\"So they've committed no crime. Got it.\""
+      ],
+      "opts_vi": [
+        "\"Vậy là họ chẳng phạm tội gì cả. Hiểu rồi.\""
+      ]
+    },
+    "gaVIPMercOption2Sel": {
+      "en": "The mercenary crosses $hisOrHer arms and you see the muscles under $hisOrHer uniform flinch unconsciously.\n\n\"By the authority invested in me by $gaVIP_theMercFaction as per the terms of the letter of marque issued to me, I am authorized to act in their interest. Why would you protect the associate of known criminals, captain?\"",
+      "vi": "Tên lính đánh thuê khoanh tay lại, cơ bắp dưới lớp quân phục không tự chủ được mà giật nhẹ.\n\n\"Theo thẩm quyền mà $gaVIP_theMercFaction trao cho tôi trong chứng thư ủy nhiệm đã cấp, tôi được phép hành động vì lợi ích của họ. Tại sao anh lại bao che cho đồng bọn của lũ tội phạm khét tiếng, thuyền trưởng?\"",
+      "opts_en": [
+        "\"So you have no warrant. Got it.\""
+      ],
+      "opts_vi": [
+        "\"Vậy là anh chẳng có lệnh bắt nào cả. Hiểu rồi.\""
+      ]
+    },
+    "gaVIPMercOption3Sel": {
+      "en": "The mercenary glares at you, face unmoving, with timeless hatred. It's like staring down the barrel of a Tachyon Lance.\n\n\"You are protecting an individual with intimate knowledge of the workings of the greatest criminal empire the Persean Sector has known, captain. I suggest you do the right thing.\"",
+      "vi": "Tên lính đánh thuê nhìn chằm chằm vào bạn, khuôn mặt cứng đờ đầy thù hận thâm sâu. Cảm giác như đang nhìn thẳng vào nòng một khẩu Tachyon Lance.\n\n\"Anh đang bao che cho một kẻ nắm giữ bí mật nội bộ của đế chế tội phạm lớn nhất từng tồn tại tại Persean Sector, thuyền trưởng. Tôi khuyên anh nên làm điều đúng đắn.\"",
+      "opts_en": [
+        "\"Or else nothing. Got it.\""
+      ],
+      "opts_vi": [
+        "\"Vậy là chẳng làm gì được nhau. Hiểu rồi.\""
+      ]
+    },
+    "gaVIPReturnToHub": {
+      "en": "The mercenary captain looks even more annoyed than before, but manages to restrain $hisOrHer anger. \"Captain. I say again, transfer the suspect into my custody immediately or face the consequences.\"",
+      "vi": "Tên thuyền trưởng lính đánh thuê trông còn khó chịu hơn trước, nhưng vẫn cố kìm nén cơn giận. \"Thuyền trưởng. Tôi nhắc lại, chuyển giao nghi phạm cho tôi ngay lập tức hoặc tự chịu hậu quả.\""
+    },
+    "gaVIPReturnToHubGoHostile": {
+      "en": "Finally, the dam breaks. The last you see of the merc, $heOrShe roars with anger and fist raised - then the comms link goes to static.\n\nYou turn to your officer at the communications console and confirm that the entire conversation has been recorded. As you well know, if the mercenary attacks, you are within the rights generally recognized across the Sector to defend yourself with deadly force.\n\nThe combat alert sounds. \"Captain,\" your tactical officer says, \"They're moving to attack.\"",
+      "vi": "Cuối cùng, cơn giận cũng vỡ bờ. Hình ảnh cuối cùng bạn thấy là tên lính đánh thuê gầm lên điên cuồng và giơ nắm đấm - rồi kênh liên lạc chìm vào tiếng rè.\n\nBạn quay sang sĩ quan tại trạm liên lạc và xác nhận toàn bộ cuộc đối thoại đã được ghi âm. Như bạn đã biết, nếu phía lính đánh thuê nổ súng trước, bạn có toàn quyền tự vệ bằng vũ lực sát thương theo lệ thường khắp Sector.\n\nCòi báo động chiến đấu vang lên. \"Thuyền trưởng,\" sĩ quan tác chiến báo cáo, \"Chúng đang tiến vào tấn công.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPMercRefuse": {
+      "en": "The merc's lip curls into a sneer as you state your refusal to cooperate.\n\n\"Worthless ingrate. Amateur. Mudworm up-start trash.\" $HeOrShe spits invectives, enraged. \"I'll watch you gas out in vacuum soon, I swear it.\" The comms snap off in a burst of static.\n\nYou turn to the officer at the communications console and confirm that the entire conversation has been recorded. As you well know, if the mercenary attacks, you are within the rights generally recognized across the Sector to defend yourself with deadly force.\n\n\"Captain,\" your tactical officer says, \"They're withdrawing.\"",
+      "vi": "Khóe môi tên lính đánh thuê nhếch lên đầy khinh bỉ khi nghe bạn tuyên bố từ chối hợp tác.\n\n\"Đồ vô ơn rẻ tiền. Tay mơ. Thứ rác rưởi mới nổi.\" Hắn phun ra hàng loạt lời nguyền rủa đầy tức tối. \"Ta thề sẽ sớm được nhìn mày chết ngạt ngoài chân không.\" Kênh liên lạc tắt phụt trong một trận nhiễu sóng.\n\nBạn quay sang sĩ quan tại trạm liên lạc và xác nhận toàn bộ cuộc đối thoại đã được ghi âm. Như bạn đã biết, nếu phía lính đánh thuê nổ súng trước, bạn có toàn quyền tự vệ bằng vũ lực sát thương theo lệ thường khắp Sector.\n\n\"Thuyền trưởng,\" sĩ quan tác chiến báo cáo, \"Chúng đang rút lui.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPMercAgree": {
+      "en": "The merc lifts $hisOrHer chin up a few degrees. \"Very good, captain. I shall expect immediate transfer of the pris- passenger to my flagship.\"",
+      "vi": "Tên lính đánh thuê hếch cằm lên vài độ. \"Rất tốt, thuyền trưởng. Tôi chờ chuyển giao tù- hành khách sang soái hạm ngay lập tức.\"",
+      "opts_en": [
+        "Transfer the VIP to the merc's ship",
+        "\"Hold on, we haven't discussed my payment.\""
+      ],
+      "opts_vi": [
+        "Chuyển hành khách VIP sang tàu của lính đánh thuê",
+        "\"Khoan đã, chúng ta chưa bàn đến tiền công của tôi.\""
+      ]
+    },
+    "gaVIPMercTransferVIP": {
+      "en": "As the shuttle leaves your $shipOrFleet bearing some obscure relative of the Warlord Kanta, you consider how you're going to break the news to the Galatia Academy.\n\nYou also try not to consider how Kanta is going to feel about the whole situation. Rumor has it she's rather protective of family, no matter how distant the relation.",
+      "vi": "Khi chiếc tàu con rời khỏi $shipOrFleet mang theo một người họ hàng xa xôi nào đó của Warlord Kanta, bạn suy tính xem nên báo tin này cho Galatia Academy thế nào.\n\nBạn cũng cố gắng không nghĩ đến cảm xúc của Kanta về chuyện này. Có tin đồn rằng bà ta rất bảo vệ người nhà, dù họ hàng xa đến đâu đi nữa.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPMercTransferVIP1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPMercVIPPayment": {
+      "en": "$HisOrHer head immediately levels with the display, giving a look as though you had spit in $hisOrHer face. An eyebrow raises.\n\n\"Excuse me?\"",
+      "vi": "Đối phương lập tức hướng thẳng mặt vào màn hình, nhìn bạn như thể bạn vừa nhổ nước bọt vào mặt gã. Một bên chân mày nhướn lên.\n\n\"Anh vừa nói gì?\"",
+      "opts_en": [
+        "\"I must have misspoke. Passenger transfer incoming.\" (back down)",
+        "\"I require a portion of the reward for my trouble.\" (negotiate)",
+        "\"I must have misspoke. Go suck vacuum.\" (refuse)"
+      ],
+      "opts_vi": [
+        "\"Chắc tôi lỡ lời. Hành khách sẽ được chuyển qua ngay.\" (nhượng bộ)",
+        "\"Tôi đòi hỏi một phần tiền thưởng để bù vào công sức.\" (đàm phán)",
+        "\"Chắc tôi lỡ lời. Biến ra ngoài chân không mà hút đi.\" (từ chối)"
+      ]
+    },
+    "gaVIPMercVIPPaymentNegotiate": {
+      "en": "Negotiating with the mercenary captain is as enjoyable as pulling teeth; $hisOrHer arrogance is simply mind-numbing. But you manage to get the merc to agree to pay you $gaVIP_mercPayment credits upfront for your release of the VIP.",
+      "vi": "Đàm phán với tên thuyền trưởng lính đánh thuê khó chịu chẳng khác nào đi nhổ răng; sự kiêu ngạo của gã thật sự khiến người ta mụ đầu. Nhưng cuối cùng bạn cũng ép được hắn đồng ý trả trước $gaVIP_mercPayment Credits để bạn giao nộp vị VIP này.",
+      "opts_en": [
+        "Agree to the terms",
+        "Refuse the terms"
+      ],
+      "opts_vi": [
+        "Đồng ý điều khoản",
+        "Từ chối điều khoản"
+      ]
+    },
+    "gaVIPConMerc": {
+      "en": "Thinking quickly, you inform the mercenary captain that the passenger - a dangerous criminal, just as $heOrShe said - is being transported in a secured cargo container holding a single cryosleep unit. Therefore it will take some time to make the transfer due to the extra security arrangements you've made, but you emphatically agree that the proper authorities are best situated to bring the Kanta gang to justice.\n\nThe merc nods solemnly as you speak more of meting out justice and respecting authority. $HeOrShe gives a small salute as you sign off the comms to \"personally oversee the transfer\".",
+      "vi": "Nhạy bén xoay xở, bạn bảo với tên thuyền trưởng lính đánh thuê rằng vị hành khách - đúng là một tên tội phạm nguy hiểm như hắn nói - đang được vận chuyển trong một thùng hàng bảo mật có chứa buồng ngủ đông cryosleep đơn. Vì thế sẽ mất một chút thời gian để bàn giao do các biện pháp an ninh tăng cường, nhưng bạn hoàn toàn tán thành rằng chính quyền có thẩm quyền là nơi phù hợp nhất để đưa băng Kanta ra trước công lý.\n\nTên lính đánh thuê gật gù đầy nghiêm nghị khi bạn thao thao về việc thực thi công lý và tôn trọng quyền lực. Hắn giơ tay chào kiểu nhà binh khi bạn tạm ngắt liên lạc để \"trực tiếp giám sát quá trình bàn giao\".",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPConMerc1": {
+      "en": "Taking your hint during the comms call, your logistics officer and operations chief have already begun rigging a standard cargo container with an extra cryo pod.\n\nAs you enter the cargo bay your ops chief speaks, \"Don't we need a body?\"\n\nEveryone looks at each other. No one says anything.\n\n\"Fine,\" the chief grumbles, \"I guess this'll just have to do.\"",
+      "vi": "Bắt sóng ngay ý bạn trong cuộc gọi, sĩ quan hậu cần và trưởng ban điều hành đã bắt đầu độ chế một chiếc thùng hàng tiêu chuẩn với một buồng ngủ đông cryosleep dự phòng.\n\nKhi bạn bước vào khoang hàng, trưởng ban điều hành hỏi, \"Không phải mình cần một cái xác sao?\"\n\nMọi người đưa mắt nhìn nhau. Chẳng ai nói một lời.\n\n\"Thôi được,\" ông ta lầm bầm, \"Chắc tạm dùng thứ này vậy.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPConMerc2": {
+      "en": "Pod secured, your team scrambles the crypto on multiple locks: the cryopod itself, an interior crate packed into the cargo container with hastily-sprayed damage control foam, and on the heavy latches of the cargo container itself. The ruse won't hold up to sustained effort for long, but it should be enough to distract the merc long enough for you to put some light-years between you and them.\n\nYou return to the bridge having worked up a bit of a sweat, and comms the mercenary captain to inform $himOrHer that the secured prisoner will be on their way via cargo drone in just a moment. Now to the matter of the shared reward...",
+      "vi": "Buồng ngủ đông đã chốt xong, đội của bạn xáo trộn mã hóa trên nhiều lớp khóa: chính chiếc buồng cryosleep, một hòm hàng bên trong được chèn chặt bằng bọt cứu hộ phun vội, và cả những chốt thép nặng trên thùng hàng. Trò lừa này sẽ không qua mắt được nỗ lực phá khóa lâu dài, nhưng đủ để cầm chân tên lính đánh thuê cho đến khi bạn bỏ xa hắn vài năm ánh sáng.\n\nBạn quay lại đài chỉ huy với vài giọt mồ hôi trán, mở kênh báo cho tên thuyền trưởng lính đánh thuê rằng tên tù nhân bị khóa chặt sẽ được drone chở hàng chuyển sang ngay. Giờ đến chuyện chia chác tiền thưởng...",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPConMerc3": {
+      "en": "Through an impressive display of flattery and feigned esprit de corps, you talk the merc into an up-front payment of $gaVIP_mercPayment credits. \n\nAfter all, as you explain, \"We are knights errant to this chaotic age. It is captains like you that uphold a code of honor higher than that of mere freebooters and through armed struggle demonstrate practical virtues that might again grow in the dry heart of the outcast Persean Sector.\" \n\nThe merc captain nods emphatically to your words. Your TriPad pings behind your back as incoming funds are automatically accepted.",
+      "vi": "Bằng một màn nịnh nọt điêu nghệ và vẻ đồng cảm giả tạo đến khó tin, bạn đã thuyết phục được tên lính đánh thuê trả trước $gaVIP_mercPayment Credits.\n\nXét cho cùng, như bạn đã giãi bày, \"Chúng ta là những hiệp sĩ lang thang giữa thời đại hỗn loạn này. Chính những thuyền trưởng như anh mới là người giữ vững bộ quy tắc danh dự cao hơn đám hải tặc tầm thường, và dùng vũ lực để vun đắp những đức tính thực tế giúp trái tim khô cằn của Persean Sector bị ruồng bỏ này có cơ hội nảy mầm trở lại.\"\n\nTên thuyền trưởng lính đánh thuê gật đầu mạnh mẽ trước lời lẽ của bạn. Chiếc TriPad sau lưng bạn kêu ting báo tiền vừa đổ về tài khoản tự động.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPConMerc4": {
+      "en": "Your dealings completed, the merc offers not even a smile, and says \"Burn bright, captain. I shall see you again soon, I hope.\"\n\nYour nav officer begins to disengage your $shipOrFleet from the mercenaries at a leisurely burn, following previous orders.",
+      "vi": "Giao dịch hoàn tất, tên lính đánh thuê thậm chí chẳng hề mỉm cười, chỉ nói \"Burn rực rỡ, thuyền trưởng. Tôi hy vọng sẽ sớm gặp lại anh.\"\n\nSĩ quan hoa tiêu bắt đầu điều khiển $shipOrFleet tách khỏi hạm đội lính đánh thuê ở mức Burn thong thả, đúng theo lệnh trước đó.",
+      "opts_en": [
+        "\"I am sure it will be an unforgettable meeting. Comms out.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chắc chắn đó sẽ là một cuộc hội ngộ khó quên. Tắt liên lạc.\""
+      ]
+    },
+    "gaVIPRevengeOpenComm": {
+      "en": "\"Captain $playerName I presume,\" the mercenary commander says coolly. $HeOrShe knows who you are, of course. \n\n\"The Warlord Kanta sends her regards.\"\n\n$HeOrShe nods an order to some underling, then moves with unhurried contempt to close the connection.",
+      "vi": "\"Chắc hẳn anh là Thuyền trưởng $playerName,\" chỉ huy lính đánh thuê cất giọng lạnh lùng. Dĩ nhiên là gã biết bạn là ai.\n\n\"Warlord Kanta gửi lời chào tới anh.\"\n\nGã gật đầu ra lệnh cho một tên thuộc hạ, rồi chậm rãi mang theo vẻ khinh miệt mà đưa tay định ngắt kết nối.",
+      "opts_en": [
+        "\"What's this about?\"",
+        "\"Good, you're here.\"",
+        "\"I'll see you in hell. Save a place for me when you get there.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Chuyện này là sao?\"",
+        "\"Tốt lắm, các ngươi đến rồi.\"",
+        "\"Gặp nhau dưới địa ngục nhé. Nhớ giữ sẵn cho tôi một chỗ khi xuống đó.\"",
+        "Không nói gì"
+      ]
+    },
+    "gaVIPRevengeWhy": {
+      "en": "The mercenary commander actually looks indignant, raising a hand to halt what you presume is the attack order.\n\n\"You sold out one of Kanta's kin. But\"- $heOrShe grinds out, with apparent difficulty- \"you forgot about it? There must be no greater fool than you in the entire Sector.\"\n\nThe comm link snaps closed before you have a chance to respond.",
+      "vi": "Tên chỉ huy lính đánh thuê trông thậm chí còn phẫn nộ, giơ tay ngăn thứ mà bạn đoán là lệnh khai hỏa.\n\n\"Ngươi đã bán đứng một người thân của Kanta. Mà\" - gã nghiến răng nói khó nhọc - \"ngươi lại quên béng đi sao? Khắp cái Sector này chắc chẳng có thằng nào ngu hơn ngươi nữa.\"\n\nKênh liên lạc tắt phụt trước khi bạn kịp đáp trả.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPRevengeTrick": {
+      "en": "Thrown off-guard by your reaction, $heOrShe struggles to regain the initiative, \"No, you're to be made an example- \" \n\nYou interrupt and explain that you're working for Kanta- deep undercover. Who would be foolish enough to sell the Warlord's kin without her express instructions? You don't even want to speculate how they angered the Warlord, but what would the Kanta clan be without a firm hand at its head? \n\nIn fact, you're on your way to carry out the second part of this task- the less said the better. And, you glance idly at a datapad, it is $hisOrHer fleet, right on time, which is to provide resupply at this stage of the operation.",
+      "vi": "Bị bất ngờ trước phản ứng của bạn, gã chật vật tìm cách giành lại thế chủ động, \"Không, ngươi sắp bị đem ra làm gương -\"\n\nBạn cắt ngang và giải thích rằng mình đang làm việc cho Kanta - nằm vùng sâu trong hàng ngũ địch. Ai lại dại dột đem bán người nhà của Warlord nếu không có lệnh đích thân của bà ta chứ? Bạn thậm chí chẳng muốn đoán xem họ đã làm gì chọc giận bà ta, nhưng gia tộc Kanta sẽ ra sao nếu thiếu một bàn tay thép dẫn đầu?\n\nThực tế, bạn đang trên đường thực hiện giai đoạn hai của nhiệm vụ - càng ít người biết càng tốt. Và, bạn liếc hững hờ vào chiếc datapad, hạm đội của gã đã đến đúng giờ để tiếp tế cho giai đoạn này của chiến dịch.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

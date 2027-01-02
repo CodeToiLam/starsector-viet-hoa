@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_208",
+    "count": 16
+  },
+  "items": {
+    "fwtAcceptPirates": {
+      "en": "\"So you're just giving $fwt_itOrThem to me?\" The pirate captain still looks skeptical. \"Good, I suppose. Smart move. Very economical.\" $heOrShe mutters while confirming the handover on a battered datapad.\n\n\"That's that then, captain. No battle, no glory...\" $heOrShe looks away wistfully, \"It's these new times, I tell you. All business, no adventure, why back in-\" \n\nThe link is terminated on the other end without fanfare.",
+      "vi": "\"Ngươi cứ thế giao $fwt_itOrThem cho ta thật à?\" Tên thuyền trưởng hải tặc vẫn nửa tin nửa ngờ. \"Cũng tốt thôi. Nước cờ khôn ngoan. Kinh tế lắm.\" tên hải tặc lẩm bẩm khi xác nhận giao nhận trên chiếc datapad te tua.\n\n\"Xong xuôi hết rồi nhé, thuyền trưởng. Chẳng giao tranh, chẳng vinh quang...\" tên đó đưa mắt đi chỗ khác đầy nuối tiếc, \"Thời buổi bây giờ ấy mà. Toàn làm ăn với tính toán, chẳng còn chút phiêu lưu nào, hồi xưa bên-\"\n\nĐầu bên kia tắt phụt kênh liên lạc không thêm một lời chào.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwtOpenCommPatherAggroNoPay": {
+      "en": "The comms flicker with snow, and as the $faction $rank begins to speak you realize it's due to ill-maintained equipment of the Pather flagship. \n\n\"The blessed Path led me to you. Will you suffer the hammer and the sword? Or will you repent - by surrendering $entity.fwt_theThing, which you carry to no good end?\"\n\n\"Don't think me a mere fanatic, captain,\" $heOrShe says. \"I pray for heretic and apostate alike each day, and I pray now that I may destroy $entity.fwt_TheThing in cleansing vacuum rather the hellfire-death of your flagship. Accept my mercy.\"",
+      "vi": "Màn hình nhiễu loang loáng, và khi vị $rank của $faction cất tiếng, bạn nhận ra nguyên nhân là từ thiết bị cũ kỹ chẳng được bảo dưỡng trên soái hạm Pather.\n\n\"Con Đường phước lành đã dẫn ta đến với ngươi. Ngươi sẽ chịu cây búa và lưỡi gươm? Hay sẽ sám hối - bằng cách giao nộp $entity.fwt_theThing mà ngươi đang mang theo cho mục đích bất thiện?\"\n\n\"Đừng nghĩ ta chỉ là kẻ cuồng tín mù quáng, thuyền trưởng,\" tên đó nói. \"Ta cầu nguyện cho cả dị giáo lẫn kẻ bội đạo mỗi ngày, và giờ ta cầu mong có thể hủy diệt $entity.fwt_TheThing giữa chân không thanh tẩy thay vì trong biển lửa địa ngục cùng soái hạm của ngươi. Hãy đón nhận lòng thương xót của ta.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Bluff to get rid of the Pather",
+        "Accept, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh liên lạc",
+        "Lừa bịp để đuổi tên Pather",
+        "Đồng ý và giao nộp $entity.fwt_theThing"
+      ]
+    },
+    "fwtBluffPather": {
+      "en": "You shock the Pather by seeming to accept $hisOrHer words at face value. Truly, $heOrShe prays for you?\n\nYou get the Pather explaining exactly how you've stumbled into a path of sin and how you might yet be saved. You nod, serious and appearing conflicted.\n\nMeanwhile, your fingers type out precise instructions to your operations chief.",
+      "vi": "Bạn khiến tên Pather sững sờ khi tỏ vẻ tin sái cổ từng lời y nói. Thật ư, gã cầu nguyện cho bạn sao?\n\nBạn khéo léo khơi chuyện để tên Pather thao thao giảng giải bạn đã sa ngã vào con đường tội lỗi ra sao và vẫn còn cơ hội cứu rỗi thế nào. Bạn gật đầu nghiêm trang, nét mặt ra vẻ đầy giằng xé.\n\nTrong khi đó, ngón tay bạn thoăn thoắt gõ chỉ thị chính xác gửi về cho sĩ quan tác chiến.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwtBluffPather1": {
+      "en": "Sounding almost in tears, you make a show of repenting, accepting a transmission of Luddic Path holovids - speeches by a Brother Cotton figure prominently in the files.\n\n\"It is time,\" the Pather says, \"To take your first step.\" You nod, then turn and give the order to eject $entity.fwt_theThing so that it may be cleansed in the holy vacuum.\n\nA blip drifts across the tactical display; the Pather blasts it into a spray of exotic particles.",
+      "vi": "Với giọng nghèn nghẹn như sắp khóc, bạn diễn một màn sám hối mùi mẫn, chấp nhận gói dữ liệu holovid của Luddic Path - nổi bật nhất là các bài giảng của Brother Cotton.\n\n\"Đã đến lúc,\" tên Pather nói, \"để ngươi bước đi đầu tiên.\" Bạn gật đầu, quay đi ra lệnh thả $entity.fwt_theThing ra ngoài để nó được thanh tẩy giữa chân không thiêng liêng.\n\nMột đốm sáng trôi ngang qua màn hình chiến thuật; tên Pather lập tức bắn tan nó thành một đám hạt lạ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwtBluffPather2": {
+      "en": "\"Now,\" $heOrShe intones, closing $hisOrHer eyes \"We pray.\"\n\nThe Pather captain transmits a classic Luddic prayer, begging forgiveness and doing least-harm to holy Creation and so on.\n\nYou terminate the comms at what feels like an appropriate moment. Next, you congratulate your ops chief on putting together a sensor-equivalent approximation of $entity.fwt_theThing on such short notice.",
+      "vi": "\"Giờ đây,\" tên đó trầm giọng và nhắm mắt lại, \"chúng ta cùng cầu nguyện.\"\n\nTên thuyền trưởng Pather đọc vang một bài kinh Luddic kinh điển, cầu xin tha thứ và nguyện ít gây tổn hại nhất cho Công Trình Sáng Tạo thiêng liêng.\n\nBạn ngắt kênh liên lạc vào đúng thời điểm cảm thấy hợp lý. Ngay sau đó, bạn khen ngợi sĩ quan tác chiến đã kịp dựng một vật thể giả có tín hiệu cảm biến y hệt $entity.fwt_theThing trong thời gian ngắn đến thế.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwt_acceptPather": {
+      "en": "The $rank nods solemnly as you accept $hisOrHer terms. You order $fwt_theThing ejected into space. The Pather blasts it into a spray of exotic particles. \n\n\"Now,\" $heOrShe intones, closing $hisOrHer eyes \"We pray.\"\n\nThe Pather captain transmits a classic Luddic prayer, begging forgiveness and doing least-harm to holy Creation and so on.\n\nYou terminate the comms at what feels like an appropriate moment to bow out.",
+      "vi": "Vị $rank gật đầu nghiêm trang khi bạn chấp nhận điều kiện. Bạn ra lệnh thả $fwt_theThing ra ngoài không gian. Tên Pather bắn tan nó thành một đám hạt lạ.\n\n\"Giờ đây,\" tên đó trầm giọng và nhắm mắt lại, \"chúng ta cùng cầu nguyện.\"\n\nTên thuyền trưởng Pather đọc vang một bài kinh Luddic kinh điển, cầu xin tha thứ và nguyện ít gây tổn hại nhất cho Công Trình Sáng Tạo thiêng liêng.\n\nBạn ngắt kênh liên lạc vào đúng lúc hợp lý để rút lui.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwtOpenComm": {
+      "en": "The comms plays a catchy Tri-Tachyon jingle before the logo fades into the impeccable Tri-Tachyon $rank.\n\n\"I'm here to give you $entity.fwt_payment credits.\" $HeOrShe smiles, perfectly. \"Got your attention? Of course, of course; it's human nature.\" \n\n\"However,\" $heOrShe holds up a hand and you note the strange affect of a ruinously expensive handmade mechanical wrist chronometer, \"You shall have to give me something in return. Something I know that you have, $entity.fwt_thingDesc. A simple, fair trade. No threats, no deception, just an honest business dealing. Transfer $fwt_itOrThem to my flagship and I shall give you the credits.\"",
+      "vi": "Kênh liên lạc phát một đoạn nhạc hiệu Tri-Tachyon bắt tai trước khi logo mờ dần, để lộ vị $rank Tri-Tachyon chỉnh chu không tì vết.\n\n\"Tôi đến đây để trao cho ngài $entity.fwt_payment Credits.\" Vị đó mỉm cười hoàn hảo. \"Gây được sự chú ý rồi chứ? Tất nhiên, tất nhiên - đó là bản tính con người mà.\"\n\n\"Tuy nhiên,\" đối phương giơ tay lên và bạn chú ý đến phong cách lạ lùng của chiếc đồng hồ đeo tay cơ khí làm thủ công đắt đỏ kinh khủng, \"ngài sẽ phải trao lại cho tôi một thứ. Một thứ tôi biết ngài đang giữ - $entity.fwt_thingDesc. Một cuộc trao đổi công bằng, đơn giản. Không đe dọa, không lừa lọc, chỉ là làm ăn đàng hoàng. Chuyển $fwt_itOrThem sang soái hạm của tôi, và tôi sẽ chuyển Credits cho ngài.\"",
+      "opts_en": [
+        "Accept the deal",
+        "Decline the deal"
+      ],
+      "opts_vi": [
+        "Đồng ý giao dịch",
+        "Từ chối giao dịch"
+      ]
+    },
+    "fwt_acceptTriTach": {
+      "en": "\"Beautiful, captain,\" the Tri-Tachyon $rank confirms the cargo transfer and looks to be almost in the throes of some kind of spiritual force. $HisOrHer arms are raised, $hisOrHer face radiating pleasure. \"Nothing could be easier. And here,\" a subtle flicker of cybernetic implants, \"Is your payment.\"\n\n\"I sincerely hope that chance aligns such that we may do business again - and soon,\" $heOrShe says. \"Bright stars and long burns. Be sure to add me on TriLink!\"\n\nYou close the channel, then dismiss the notification that appears on your TriPad.",
+      "vi": "\"Tuyệt đẹp, thuyền trưởng,\" vị $rank Tri-Tachyon xác nhận việc chuyển hàng với vẻ mặt gần như đang chìm trong một trạng thái xuất thần nào đó. Hai tay giơ cao, gương mặt rạng rỡ mãn nguyện. \"Không gì dễ dàng hơn thế. Và đây,\" các bộ cấy ghép khẽ lóe sáng, \"là khoản thanh toán của ngài.\"\n\n\"Tôi thật lòng mong duyên số lại đưa chúng ta làm ăn cùng nhau lần nữa - và thật sớm,\" vị đó nói. \"Sao trời sáng rõ và hành trình dài lâu. Nhớ kết bạn trên TriLink nhé!\"\n\nBạn đóng kênh liên lạc, rồi gạt bỏ thông báo vừa hiện lên trên TriPad.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwt_acceptTriTach1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwt_decline": {
+      "en": "\"Ah.\" The Tri-Tachyon $rank's perfect smile disappears. You catch the subtle flicker of active cybernetics in $hisOrHer eyes, though you could not say for sure what $heOrShe is doing. \n\n\"I see,\" $heOrShe says. \"A missed opportunity. I sincerely believe that next time you'll see the efficacy of my proposal. Until then, bright stars and long burns.\" \n\nYou start reaching to terminate the comms. \"I nearly forgot,\" $heOrShe says quickly, \"-be sure to add me on TriLink so that I can-\" \n\nYou hit the button. A moment later, you dismiss the pop-up notification on your TriPad.",
+      "vi": "\"À.\" Nụ cười hoàn hảo của vị $rank Tri-Tachyon vụt tắt. Bạn thoáng thấy các bộ cấy ghép trong mắt đối phương khẽ lóe sáng, dù chẳng thể chắc chắn vị đó đang làm gì.\n\n\"Tôi hiểu rồi,\" vị đó nói. \"Một cơ hội bị bỏ lỡ. Tôi thật lòng tin lần sau ngài sẽ nhận ra tính hiệu quả trong đề xuất của tôi. Cho đến lúc đó, sao trời sáng rõ và hành trình dài lâu.\"\n\nBạn vừa với tay định tắt kênh. \"Tôi suýt quên mất,\" vị đó nói nhanh, \"-nhớ kết bạn trên TriLink để tôi có thể-\"\n\nBạn bấm nút. Một thoáng sau, bạn tắt bỏ thông báo vừa nảy lên trên TriPad.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwtOpenCommMercAggroNoPay": {
+      "en": "The comm display ripples as the merc captain appears.\n\n\"Clear air and clean jumps, captain,\" $heOrShe greets you with a convivial nod. \"I have all the respect in the Sector for you, so I'll be direct about this: you've got something my employer has hired me to acquire from you by any means necessary.\" The merc shrugs, non-quite apologetic, \"It's a living.\"\n\nYou realize the $heOrShe is talking about $entity.fwt_thingDesc.\n\n\"I'll give you a minute to think it through. Be a real pity if I had to slag your flagship over a trifle.\" $HeOrShe then leans back in $hisOrHer chair, humming something to $himOrHerself.",
+      "vi": "Màn hình liên lạc gợn sóng khi tên thuyền trưởng lính đánh thuê xuất hiện.\n\n\"Khoảng không quang đãng và cú nhảy an toàn, thuyền trưởng,\" đối phương chào bạn bằng một cái gật đầu thân thiện. \"Tôi rất kính trọng ngài, hơn bất kỳ ai trong Sector này, nên sẽ nói thẳng: ngài đang có một thứ mà bên thuê tôi muốn lấy bằng mọi giá.\" Tên lính đánh thuê nhún vai, chẳng mấy áy náy: \"Nghề nghiệp cả thôi.\"\n\nBạn nhận ra đối phương đang nói tới $entity.fwt_thingDesc.\n\n\"Tôi cho ngài một phút để cân nhắc. Sẽ tiếc lắm nếu tôi phải thiêu rụi soái hạm của ngài chỉ vì một món đồ vặt vãnh.\" Rồi tên đó ngả lưng ra ghế, khẽ ngâm nga một giai điệu gì đó với chính mình.",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Accept, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh và bật vũ khí",
+        "Đồng ý và giao nộp $entity.fwt_theThing"
+      ]
+    },
+    "fwtOpenCommMercAggroPay": {
+      "en": "The comm display ripples as the merc captain appears, one leg up on $hisOrHer command console.\n\n\"Clear lanes and clean jumps, captain,\" $heOrShe greets you with a cheerful nod. \"Today's your day! Some jingling mudboots paid me a stack of credits to pay you a stack of credits. $fwt_payment credits, to be exact. All you gotta do,\" $heOrShe takes the leg off the console and leans in to the holocomms, \"Is hand over that special something what my employers desire with all their empty hearts.\"\n\nYou realize the $heOrShe is talking about $entity.fwt_thingDesc.\n\n\"It's all profit from here on out, captain.\" $HeOrShe seems quite confident that you'll betray your contract for a few credits. \"I have no desire to use your flagship for target practice, no $playerSirOrMadam. Just focus on the credits.\"",
+      "vi": "Màn hình liên lạc gợn sóng khi tên thuyền trưởng lính đánh thuê xuất hiện, một chân gác thẳng lên bảng điều khiển chỉ huy.\n\n\"Hành lang thông thoáng và cú nhảy êm ái, thuyền trưởng,\" đối phương chào với cái gật đầu vui vẻ. \"Hôm nay là ngày của ngài đấy! Mấy tay nhà giàu lấm bùn trả tôi một xấp Credits để tôi trả lại ngài một xấp Credits. Chính xác là $fwt_payment Credits. Việc duy nhất ngài cần làm,\" rồi hạ chân xuống khỏi bảng điều khiển, nhoài người sát ống kính holocomms, \"là giao ra cái món đặc biệt mà ông chủ của tôi thèm khát bằng cả trái tim trống rỗng của họ.\"\n\nBạn nhận ra đối phương đang nhắc đến $entity.fwt_thingDesc.\n\n\"Từ đây trở đi toàn là lợi nhuận cả thôi, thuyền trưởng.\" Tên đó có vẻ rất tự tin rằng bạn sẽ phản bội hợp đồng chỉ vì vài đồng Credits. \"Tôi chẳng hứng thú dùng soái hạm của ngài làm bia tập bắn đâu, không đâu $playerSirOrMadam. Cứ tập trung vào đống Credits kia là được.\"",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Accept, and hand over $entity.fwt_theThing in exchange for a payment"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh và bật vũ khí",
+        "Đồng ý giao nộp $entity.fwt_theThing để nhận tiền"
+      ]
+    },
+    "fwtOpenCommMercNoAggroPay": {
+      "en": "The comm display stutters then stabilizes, the merc captain appearing before you.\n\n\"Soft burns and clear orbits, captain,\" $heOrShe greets you with a brilliant smile. \"Let's just get one thing out of the way first: my contract explicitly rules out threat of violence. So no threats, just an offer. And if you don't take it,\" $heOrShe shrugs, \"Well, then I don't get my bonus. So please do consider it.\" \n\n\"Which brings me to you. My employers would like to pay you $fwt_payment credits for something you alone have. I think,\" $heOrShe says coyly, \"You know what it is.\" $entity.fwt_ThingDesc.\n\n",
+      "vi": "Màn hình giật nhẹ rồi ổn định, tên thuyền trưởng lính đánh thuê hiện ra trước mặt bạn.\n\n\"Lực đẩy êm ái và quỹ đạo quang đãng, thuyền trưởng,\" đối phương chào bạn bằng một nụ cười tươi rói. \"Làm rõ một chuyện trước đã: hợp đồng của tôi cấm tuyệt đối việc đe dọa bằng vũ lực. Nên không có dọa dẫm gì ở đây cả, chỉ là một lời đề nghị thôi. Và nếu ngài không nhận,\" đối phương nhún vai, \"thì tôi mất tiền thưởng. Thế nên xin ngài hãy cân nhắc kỹ nhé.\"\n\n\"Và giờ đến phần chính. Ông chủ của tôi muốn trả cho ngài $fwt_payment Credits để mua một thứ mà chỉ mình ngài đang có. Tôi nghĩ,\" tên đó nói nửa đùa nửa thật, \"ngài biết đó là gì rồi đấy.\" $entity.fwt_ThingDesc.\n\n",
+      "opts_en": [
+        "Decline, close comms",
+        "Accept the deal, and hand over $entity.fwt_theThing"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh liên lạc",
+        "Đồng ý giao dịch và giao nộp $entity.fwt_theThing"
+      ]
+    },
+    "fwt_acceptMercSelNoPay": {
+      "en": "The mercenary $personRank looks a little surprised that you accepted $hisOrHer terms.\n\n\"A pleasant surprise, captain. You've made things very easy on everyone today. If only everyone were so cooperative,\" $heOrShe takes a moment to contemplate such a world, then shakes $hisOrHer head.\n\n\"I bid you thank-you and good-bye.\"\n\nThe comms snap off. You consider your next move.",
+      "vi": "Tên lính đánh thuê $personRank có vẻ hơi bất ngờ khi bạn chấp nhận điều kiện.\n\n\"Một bất ngờ dễ chịu đấy, thuyền trưởng. Ngài vừa giúp mọi thứ nhẹ nhàng hơn hẳn cho cả nhà hôm nay. Phải chi ai cũng hợp tác được như vậy,\" tên đó lắng đi một giây tưởng tượng đến một thế giới như thế, rồi lắc đầu.\n\n\"Tôi xin gửi lời cảm ơn và chào tạm biệt.\"\n\nKênh liên lạc tắt phụt. Bạn bắt đầu tính nước đi tiếp theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwt_acceptMercSelPay": {
+      "en": "\"Then it's done,\" the mercenary $personRank says, looking pleased. \"I couldn't ask for a more pleasant transaction. Perhaps we shall do business again one day?\" \n\n$HeOrShe smiles, then cuts the comm link.",
+      "vi": "\"Vậy là xong xuôi,\" tên lính đánh thuê $personRank nói, vẻ mặt khoái chí. \"Tôi chẳng thể đòi hỏi một giao dịch nào dễ chịu hơn thế này. Biết đâu ngày nào đó chúng ta lại có dịp làm ăn tiếp?\"\n\nTên đó mỉm cười rồi ngắt kênh liên lạc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwtOpenCommRemnantAggroNoPay": {
+      "en": "affirm // detected : Tri-Tachyon property transponder from [target_fleet] //\n\n\"...Tachyon capital assurance protocol engaged so that investors can rest assured in the security of all company property within Tri-Tachyon rated facilities and/or licensed logistics-\" // INTERRUPT\n\nquery / query : assert: [target_fleet] have/has [ownership/possession/control] of $fwt_thingDesc\n\nCASE transfer [ownership/possession/control] to self-entity // countdown initiated: one minute. SILENT/NO_VERIFY/ACCEPT\n\nCASE terminate target_fleet [waiting: countdown callback] waiting. waiting. waiting...",
+      "vi": "affirm // phát hiện : tín hiệu transponder tài sản Tri-Tachyon từ [target_fleet] //\n\n\"...Giao thức bảo đảm vốn Tachyon đã kích hoạt để nhà đầu tư có thể hoàn toàn an tâm về tính an toàn của mọi tài sản công ty trong cơ sở đạt chuẩn Tri-Tachyon và/hoặc hệ thống hậu cần được cấp phép-\" // INTERRUPT\n\nquery / query : khẳng định: [target_fleet] đang sở hữu/nắm giữ/kiểm soát $fwt_thingDesc\n\nCASE chuyển giao [sở hữu/nắm giữ/kiểm soát] cho thực thể chủ // đếm ngược bắt đầu: một phút. SILENT/NO_VERIFY/ACCEPT\n\nCASE tiêu diệt target_fleet [đang chờ: phản hồi đếm ngược] đang chờ. đang chờ. đang chờ...",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Eject the $entity.fwt_theThing"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh và bật vũ khí",
+        "Thả $entity.fwt_theThing ra ngoài"
+      ]
+    }
+  }
+}

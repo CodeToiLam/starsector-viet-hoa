@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_201",
+    "count": 23
+  },
+  "items": {
+    "AVIPTcheckCompletionCont": {
+      "en": "You meet the VIP on the way out the airlock to a waiting private shuttle. It seems the politick thing to do, especially because the promised payment just cleared.\n\n\"The commander here,\" $heOrShe indicates the officer you assigned to the VIP (an officer-trainee, in fact, who drew the short straw and was given a fancy uniform), \"Performed acceptably, such that I might endorse a commendation.\"\n\nWith that, $heOrShe says merely, \"Captain,\" then turns on $hisOrHer heel and exits the ship, the small fleet of $hisOrHer luggage wheeling itself behind obediently. The airlock seals mercifully shut.",
+      "vi": "Bạn ra tận cửa airlock tiễn vị VIP lên tàu con thoi riêng đang chờ sẵn. Làm vậy xem ra phải đạo hơn cả, nhất là khi khoản tiền công đã hứa vừa ting vào tài khoản.\n\n\"Viên sĩ quan này,\" vị khách hất hàm về phía người bạn cắt cử hầu hạ (thực chất là một sĩ quan tập sự xui xẻo bốc trúng que ngắn và bị khoác tạm bộ lễ phục bóng bẩy), \"làm việc tạm chấp nhận được, đủ để tôi cân nhắc ký giấy khen thưởng.\"\n\nNói rồi, vị khách chỉ buông gọn một tiếng, \"Thuyền trưởng,\" xoay gót bước ra khỏi tàu, theo sau là cả đoàn hành lý tự hành ngoan ngoãn lăn theo. Cửa airlock khép sập lại - giải thoát thật sự."
+    },
+    "MOTRblurbBar": {
+      "en": "A table of tattooed marine mercenaries bearing mil-grade cybermods are drinking alarming amounts of liquor.",
+      "vi": "Một nhóm thủy quân đánh thuê xăm trổ, mang cybermod cấp quân dụng, đang nốc một lượng rượu mạnh đáng báo động."
+    },
+    "MOTRoptionBar": {
+      "opts_en": [
+        "Join the table of tattooed mercs and see if their contract is up"
+      ],
+      "opts_vi": [
+        "Ngồi vào bàn của đám lính đánh thuê xăm trổ xem hợp đồng của họ sắp hết chưa"
+      ]
+    },
+    "MOTRstart": {
+      "en": "You prove yourself worthy of association by partaking in a round of 'Atmo Drops', a drink centered around consuming eye-watering liquor as quickly as possible.\n\nThe mercs are drunk, for sure, but composed enough to speak around the details of why they're being investigated by local authorities.\n\nAfter a couple of the mercs head up to order a round of 'Orbital Bombardments' their leader pulls you aside and sketches out a proposal. \"We've got $motr_numberOfMarines suits, experienced operators. We can fight in vac or atmo, one to five gee.\" He smirks at the look you give, \"Okay, three. Four if it's quick and there's a bonus.\" A scarred hand dismisses this, \"Details!\"\n\n\"What matters is I'll offer our contract for $motr_priceText credits. Practically charity, isn't it? Put us to work, or sell it off elsewhere, doesn't matter to me if you can get us outta this fix. What'dya say?\"",
+      "vi": "Bạn chứng minh mình xứng đáng ngồi chung bàn bằng cách cạn một lượt 'Atmo Drops' - món rượu xoay quanh việc nốc cạn thứ rượu cay xè mắt càng nhanh càng tốt.\n\nĐám lính đánh thuê chắc chắn đã say, nhưng vẫn đủ tỉnh táo để né tránh chi tiết vì sao họ đang bị nhà chức trách địa phương điều tra.\n\nSau khi vài tên trong nhóm đứng dậy gọi thêm một lượt 'Orbital Bombardments', gã thủ lĩnh kéo bạn sang một bên và phác qua đề nghị. \"Chúng tôi có $motr_numberOfMarines bộ giáp, toàn lính kỳ cựu. Chiến được cả ngoài chân không lẫn trong khí quyển, từ một đến năm gee.\" Hắn nhếch mép trước ánh mắt của bạn, \"Được rồi, ba thôi. Bốn nếu đánh gọn và có thưởng.\" Bàn tay đầy sẹo phe phẩy gạt đi, \"Chuyện vặt!\"\n\n\"Quan trọng là tôi sẽ nhượng lại hợp đồng của cả đội với giá $motr_priceText Credits. Chẳng khác gì cho không, phải không? Cứ dùng chúng tôi vào việc, hoặc bán lại cho nơi khác, tôi chẳng quan tâm miễn là anh lôi được cả đám ra khỏi vụ rắc rối này. Sao nào?\"",
+      "opts_en": [
+        "Buy the mercenary marine contract and sneak them off $entity.name",
+        "Decline the proposal, but stay for an 'Orbital Bombardment' to soften the blow",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Mua hợp đồng lính thủy quân đánh thuê và lén đưa họ rời khỏi $entity.name",
+        "Từ chối đề nghị, nhưng ở lại uống một ly 'Orbital Bombardment' để làm dịu bầu không khí",
+        "Từ chối"
+      ]
+    },
+    "MOTRaccept": {
+      "en": "Some clever device provided by the mercs convinces the port authority automated scanners that two particular cargo containers are half-filled with mildly radioactive silicate gravel and nothing else.\n\nYour logistics officer sneaks them aboard your $shipOrFleet without inconvenience.",
+      "vi": "Một thiết bị lạ mắt do đám lính đánh thuê đưa đã đánh lừa máy quét tự động của cảng vụ, khiến chúng tin rằng hai thùng container hàng kia chỉ chứa nửa thùng sỏi silicat nhiễm xạ nhẹ và chẳng có gì khác.\n\nSĩ quan hậu cần của bạn nhẹ nhàng đưa họ lên $shipOrFleet mà không gặp bất kỳ rắc rối nào."
+    },
+    "MOTRplayerColonyAccept": {
+      "en": "With a word, any objections from the port authority disappear and your logistics officer arranges to have the mercs, looking worse from the night of drinking, board your $shipOrFleet the next morning.",
+      "vi": "Chỉ bằng một lời nói, mọi phản đối từ cảng vụ lập tức biến mất, và sĩ quan hậu cần của bạn sắp xếp đưa đám lính đánh thuê - nhìn tả tơi sau một đêm rượu chè - lên $shipOrFleet vào sáng hôm sau."
+    },
+    "MOTRdeclineDrink": {
+      "en": "You wake up the next day in a small room above the bar with no particular memory of how you got there. How many more rounds was it with the mercs, one? Three?",
+      "vi": "Bạn tỉnh dậy vào ngày hôm sau trong một căn phòng nhỏ ngay phía trên quán bar, chẳng nhớ nổi bằng cách nào mình lại lên được đây. Hôm qua uống thêm với đám lính đánh thuê mấy vòng nữa nhỉ, một? Hay ba?"
+    },
+    "MOTRstartPlayerColony": {
+      "en": "You prove yourself worthy of association by partaking in a round of 'Atmo Drops', a drink centered around consuming eye-watering liquor as quickly as possible.\n\nThe mercs are drunk, for sure, but maintain their composure enough to speak around the details of why they're being investigated by local authorities - your local authorities.\n\nAfter a couple of the mercs head up to order a round of 'Orbital Bombardments' their leader pulls you aside and sketches out a proposal. \"We've got $motr_numberOfMarines suits, experienced operators. Be a shame if we couldn't see action, instead got locked up.\"\n\n\"I'll offer our contract for $motr_priceText credits. Practically charity, isn't it? Put us to work, or sell it off elsewhere, doesn't matter to me. After all,\" $heOrShe winks, \"You're the boss around here, yeah? You can get us out of this fix.\"",
+      "vi": "Bạn chứng minh mình xứng đáng ngồi chung bàn bằng cách cạn một lượt 'Atmo Drops' - món rượu xoay quanh việc nốc cạn thứ rượu cay xè mắt càng nhanh càng tốt.\n\nĐám lính đánh thuê chắc chắn đã say, nhưng vẫn giữ được sự bình tĩnh đủ để né tránh chi tiết vì sao họ đang bị nhà chức trách địa phương điều tra - mà chính là nhà chức trách của bạn.\n\nSau khi vài tên trong nhóm đứng dậy gọi thêm một lượt 'Orbital Bombardments', gã thủ lĩnh kéo bạn sang một bên và phác qua đề nghị. \"Chúng tôi có $motr_numberOfMarines bộ giáp, toàn lính kỳ cựu. Phí lắm nếu chẳng được ra trận mà lại phải ngồi tù.\"\n\n\"Tôi nhượng lại hợp đồng của cả đội với giá $motr_priceText Credits. Chẳng khác gì cho không, phải không? Cứ dùng chúng tôi vào việc, hoặc bán lại cho nơi khác, tôi chẳng quan tâm. Dù sao thì,\" tay thủ lĩnh nháy mắt, \"Anh là ông chủ ở đây mà, phải không? Anh lôi được cả đám ra khỏi vụ này.\""
+    },
+    "MOTRplayerColonyOptA": {
+      "opts_en": [
+        "Buy the contract. You're the boss, after all."
+      ],
+      "opts_vi": [
+        "Mua hợp đồng. Dù sao thì bạn cũng là chủ ở đây."
+      ]
+    },
+    "MOTRplayerColonyOptB": {
+      "opts_en": [
+        "\"I have a duty here. I'm going to need to know why you're in trouble.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có trách nhiệm ở đây. Tôi cần biết vì sao các anh dính rắc rối.\""
+      ]
+    },
+    "MOTRplayerColonyOptC": {
+      "opts_en": [
+        "Call security to have the mercs locked up."
+      ],
+      "opts_vi": [
+        "Gọi an ninh đến bắt giam đám lính đánh thuê."
+      ]
+    },
+    "MOTRplayerColonyOptD": {
+      "opts_en": [
+        "Decline the proposal, but stay for an 'Orbital Bombardment' to soften the blow\""
+      ],
+      "opts_vi": [
+        "Từ chối đề nghị, nhưng ở lại uống một ly 'Orbital Bombardment' để làm dịu bầu không khí"
+      ]
+    },
+    "MOTRplayerColonyAskWhy": {
+      "en": "$HeOrShe gives a wary smile.\n\n\"I can't do that, boss. I look after my squad, one and all, and they look after me. S'how it works.\"\n\n$HisOrHer hand picks up an empty glass, as if to drink, pauses, then sets it back down.\n\n\"If you feel like you have to call MuniSec, then call MuniSec. Won't hold it against you.\"",
+      "vi": "Tên thủ lĩnh nở một nụ cười cảnh giác.\n\n\"Không được đâu, sếp. Tôi lo cho anh em trong đội, từng người một, và họ cũng lo lại cho tôi. Quy tắc nó là vậy.\"\n\nBàn tay đó nhặt chiếc ly rỗng lên như định uống, khựng lại một nhịp, rồi đặt xuống bàn.\n\n\"Nếu sếp thấy buộc phải gọi MuniSec, thì cứ gọi MuniSec. Tôi không trách đâu.\""
+    },
+    "MOTRplayerColonyNarc": {
+      "en": "You give the order through your personal comms unit. A security squad will be there soon. \n\nThe merc leader sighs, looking remarkably accepting of $hisOrHer fate.\n\n\"Let us have this one last round?\"",
+      "vi": "Bạn ra lệnh qua thiết bị liên lạc cá nhân. Đội an ninh sẽ có mặt ngay thôi.\n\nTên thủ lĩnh lính đánh thuê thở dài, vẻ mặt bình thản chấp nhận số phận đến lạ.\n\n\"Cho bọn tôi làm nốt ly cuối này được không?\"",
+      "opts_en": [
+        "Allow it",
+        "Don't allow it"
+      ],
+      "opts_vi": [
+        "Cho phép",
+        "Không cho phép"
+      ]
+    },
+    "MOTRplayerColonyNarcAllow": {
+      "en": "The band of rogue marines perform their last 'orbital drop' and are still cheering as security officers file into the bar.\n\nThere are alarmed looks, and hands reach toward hidden weapons, but they are stayed with a small motion from the merc leader.\n\n\"End of the line, my hardies. Go easy. We had a good run, and maybe we'll get out there once more.\"",
+      "vi": "Nhóm thủy quân nổi loạn làm nốt cú 'orbital drop' cuối cùng và vẫn còn đang hò reo khi các sĩ quan an ninh tràn vào quán.\n\nNhững ánh mắt hoảng hốt lướt qua nhau, và những bàn tay thò về phía vũ khí giấu kín, nhưng đều dừng lại trước một cái phất tay nhỏ từ tên thủ lĩnh.\n\n\"Hết đường rồi, mấy anh em cứng cựa. Ngoan đi. Chúng ta đã có một chặng đường tuyệt vời, biết đâu một ngày nào đó lại được ra ngoài kia lần nữa.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "MOTRplayerColonyNarcNo": {
+      "en": "Security officers file into the bar. There are alarmed looks exchanged between the mercs, and scarred hands reach toward hidden weapons. \n\nThey are stayed with a small motion from the merc leader, who gives you one last sad look.\n\n\"End of the line, my hardies. Go easy; we had a good run.\"",
+      "vi": "Các sĩ quan an ninh tràn vào quán. Đám lính đánh thuê trao nhau những ánh mắt hoảng hốt, và những bàn tay đầy sẹo thò về phía vũ khí giấu kín.\n\nHọ đều dừng lại trước một cái phất tay nhỏ từ tên thủ lĩnh - kẻ ngồi nhìn bạn lần cuối với ánh mắt buồn bã.\n\n\"Hết đường rồi, mấy anh em cứng cựa. Ngoan đi; chúng ta đã có một chặng đường tuyệt vời.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "MOTRplayerColonyDrink": {
+      "en": "You wake up the next day in the break room of the local security post, the lights dimmed for your benefit. You have no particular memory of how you got there. How many more rounds was it with the mercs, one? Three?\n\nA senior munisec officer stands at stiff attention as you stumble out the door mumbling into your comms to arrange pickup.",
+      "vi": "Bạn tỉnh dậy vào ngày hôm sau trong phòng nghỉ của đồn an ninh địa phương, đèn phòng được vặn dịu đi cho bạn đỡ chói mắt. Bạn chẳng nhớ nổi bằng cách nào mình lại tới được đây. Hôm qua uống thêm với đám lính đánh thuê mấy vòng nữa nhỉ, một? Hay ba?\n\nMột sĩ quan MuniSec cấp cao đứng nghiêm cứng đờ khi bạn loạng choạng bước ra cửa, lẩm bẩm vào máy liên lạc để gọi người tới đón."
+    },
+    "rdsmBlurb": {
+      "en": "\"I need a datacore swapped with one from some ruins on a planet out on the Fringe, an easy job.\"",
+      "vi": "\"Tôi cần tráo một datacore với một cái nằm trong tàn tích trên một hành tinh ngoài vùng Fringe, việc nhẹ thôi.\""
+    },
+    "rdsmOfferOption": {
+      "opts_en": [
+        "Ask about the 'easy' datacore swap job"
+      ],
+      "opts_vi": [
+        "Hỏi về phi vụ tráo datacore 'nhẹ nhàng'"
+      ]
+    },
+    "rdsmOfferTextContact": {
+      "en": "\"Our partnership has been productive,\" $heOrShe says, \"I trust you can handle the simple requirements of this task.\" \n\n$HeOrShe taps at a datapad, summoning a starmap. \"There is an abandoned $rdsm_target on $rdsm_planetName in the $rdsm_systemName, $rdsm_dist light-years away. It was once property of the $rdsm_megacorpName megacorporation, not that it's mattered for 200 cycles.\"\n\n\"I will provide you with a datacore and a precise diagram of the $rdsm_target. Exchange my datacore for the one you will find per my specifications. Make it look natural, like it's been untouched since the Collapse.\" \n\n\"If there's anything else around to plunder in the colony, have at it. My only concern is that the datacore is in place and the one you find is returned here to me. You'll be paid $rdsm_reward credits when you return to me with the datacore.\"",
+      "vi": "\"Quan hệ hợp tác của chúng ta rất hiệu quả,\" người đó nói, \"Tôi tin bạn có thể xử lý gọn yêu cầu đơn giản của việc này.\"\n\nNgười đó gõ nhẹ lên datapad, gọi lên một bản đồ sao. \"Có một $rdsm_target bị bỏ hoang trên $rdsm_planetName thuộc hệ $rdsm_systemName, cách đây $rdsm_dist năm ánh sáng. Nó từng là tài sản của siêu tập đoàn $rdsm_megacorpName, dù suốt 200 chu kỳ qua chẳng ai còn bận tâm nữa.\"\n\n\"Tôi sẽ đưa bạn một datacore cùng sơ đồ chi tiết của $rdsm_target. Hãy tráo datacore của tôi lấy cái bạn tìm thấy theo đúng chỉ dẫn. Làm sao cho thật tự nhiên, như thể nó chưa từng bị đụng tới kể từ thời Collapse.\"\n\n\"Nếu ở khu thuộc địa đó còn thứ gì khác để vơ vét thì cứ tự nhiên. Điều duy nhất tôi quan tâm là datacore của tôi nằm đúng chỗ và cái gốc được mang về giao cho tôi. Bạn sẽ nhận $rdsm_reward Credits khi mang datacore về đây.\"",
+      "opts_en": [
+        "\"What's on this datacore that's so important?",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "\"Có gì trong datacore này mà quan trọng đến vậy?\"",
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "rdsmOfferTextContactDeciv": {
+      "en": "\"Our partnership has been productive,\" $heOrShe says, \"I trust you can handle the simply requirements of this task.\" \n\n$HeOrShe taps at a datapad, summoning a starmap. \"There is an abandoned $rdsm_target on $rdsm_planetName in $rdsm_systemName, $rdsm_dist light-years away. It was once property of the $rdsm_megacorpName megacorporation, not that it's mattered for 200 cycles.\"\n\n\"I will provide you with a datacore and a precise diagram of the $rdsm_target. Exchange my datacore for the one you will find per my specifications. Make it look natural, like it's been untouched since the Collapse.\" \n\n\"If there's anything else around to plunder in the colony, have at it. My only concern is that the my datacore is in place and the one you find is returned here to me. And one more thing...\"",
+      "vi": "\"Quan hệ hợp tác của chúng ta rất hiệu quả,\" người đó nói, \"Tôi tin bạn có thể xử lý gọn yêu cầu đơn giản của việc này.\"\n\nNgười đó gõ nhẹ lên datapad, gọi lên một bản đồ sao. \"Có một $rdsm_target bị bỏ hoang trên $rdsm_planetName thuộc hệ $rdsm_systemName, cách đây $rdsm_dist năm ánh sáng. Nó từng là tài sản của siêu tập đoàn $rdsm_megacorpName, dù suốt 200 chu kỳ qua chẳng ai còn bận tâm nữa.\"\n\n\"Tôi sẽ đưa bạn một datacore cùng sơ đồ chi tiết của $rdsm_target. Hãy tráo datacore của tôi lấy cái bạn tìm thấy theo đúng chỉ dẫn. Làm sao cho thật tự nhiên, như thể nó chưa từng bị đụng tới kể từ thời Collapse.\"\n\n\"Nếu ở khu thuộc địa đó còn thứ gì khác để vơ vét thì cứ tự nhiên. Điều duy nhất tôi quan tâm là datacore của tôi nằm đúng chỗ và cái gốc được mang về giao cho tôi. À, còn một chuyện nữa...\"",
+      "opts_en": [
+        "\"Payment?\"",
+        "Continue"
+      ],
+      "opts_vi": [
+        "\"Tiền công?\"",
+        "Tiếp tục"
+      ]
+    },
+    "rdsmOfferTextContactDeciv2b": {
+      "en": "$HeOrShe smiles carnivorously, \"Yes, of course. You'll be paid $rdsm_reward credits when you return and deliver the datacore.\"\n\n\"You should be aware, however, that there have been reports of decivs on $rdsm_marketName. They may be... hostile. I recommend bringing at least $rdsm_marinesReq to ensure the safety of your operation.\"",
+      "vi": "Người đó nhếch mép cười đầy thèm khát, \"Phải rồi, tất nhiên. Bạn sẽ nhận $rdsm_reward Credits khi quay về giao datacore.\"\n\n\"Tuy nhiên, bạn nên biết là có báo cáo về đám decivs trên $rdsm_marketName. Chúng có thể... hung hãn đấy. Tôi khuyên bạn nên mang theo ít nhất $rdsm_marinesReq để đảm bảo an toàn cho chiến dịch.\"",
+      "opts_en": [
+        "\"Why do a swap, why not just take the datacore?\"",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "\"Sao lại phải tráo, không lấy thẳng datacore luôn cho xong?\"",
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "rdsmOfferTextContactDeciv2": {
+      "en": "\"You should be aware, however, that there have been reports of decivs on $rdsm_marketName. They may be... hostile.\" $HeOrShe smiles rather carnivorously, then says \"I recommend bringing at least $rdsm_marinesReq to ensure the safety of your operation.\"\n\n\"You'll be paid $rdsm_reward credits when you return to me with the datacore.\"",
+      "vi": "\"Tuy nhiên, bạn nên biết là có báo cáo về đám decivs trên $rdsm_marketName. Chúng có thể... hung hãn đấy.\" Người đó nhếch mép cười đầy vẻ săn mồi, rồi nói \"Tôi khuyên bạn nên mang theo ít nhất $rdsm_marinesReq để đảm bảo an toàn cho chiến dịch.\"\n\n\"Bạn sẽ nhận $rdsm_reward Credits khi mang datacore về cho tôi.\"",
+      "opts_en": [
+        "\"What's on this datacore that's so important?",
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "\"Có gì trong datacore này mà quan trọng đến vậy?\"",
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    }
+  }
+}

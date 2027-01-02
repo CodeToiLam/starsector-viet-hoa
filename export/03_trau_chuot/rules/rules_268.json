@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_268",
+    "count": 21
+  },
+  "items": {
+    "KOLTHolyArmadaCommsB": {
+      "en": "\"We hear your demand,\" $hisOrHer face is impassive. \"We reject your accusations of piracy and insurrection. We are sworn by sacred oath to bring the Faithful into the protection of the Church of Galactic Redemption. Only death may release a Knight of Ludd from their sacred duty.\"",
+      "vi": "\"Chúng tôi đã nghe yêu sách của ngài,\" gương mặt đối phương hoàn toàn vô cảm. \"Chúng tôi bác bỏ mọi cáo buộc cướp bóc và nổi loạn. Chúng tôi đã tuyên thệ thiêng liêng sẽ đưa các Tín hữu vào dưới sự che chở của Church of Galactic Redemption. Chỉ có cái chết mới giải thoát được một Hiệp sĩ của Ludd khỏi bổn phận thiêng liêng của họ.\"",
+      "opts_en": [
+        "\"Let's not be hasty. I'm sure we can reach some kind of arrangement.\"",
+        "\"Death it is, then.\"",
+        "\"This smug obstinacy is why no one likes you.\""
+      ],
+      "opts_vi": [
+        "\"Đừng nóng vội. Tôi chắc là chúng ta có thể đạt được một thỏa thuận nào đó.\"",
+        "\"Vậy thì cứ là cái chết đi.\"",
+        "\"Chính cái thói cứng đầu tự mãn này khiến chẳng ai ưa nổi các người.\""
+      ]
+    },
+    "KOLTHolyArmadaCommsBhasty": {
+      "en": "\"Mayhap with an official of the Church,\" $heOrShe says, making a show of thinking it over. \"My remit, however, allows only your submission or defeat.\"\n\n$HeOrShe lifts $hisOrHer chin slightly.\n\n\"Choose.\"",
+      "vi": "\"Có lẽ là với một chức sắc của Giáo hội thì được,\" đối phương làm ra vẻ đang cân nhắc. \"Còn phận sự của tôi chỉ cho phép hai kết cục: ngài quy phục, hoặc ngài bại trận.\"\n\nNgười đó khẽ hếch cằm lên.\n\n\"Hãy chọn đi.\""
+    },
+    "KOLTHolyArmadaCommsBdeath": {
+      "en": "\"So be it,\" the $post says. \"We shall meet in battle. May you discover mercy in eternity that you knew not in life.\"\n\n$HeOrShe reaches for the comms-cutoff.",
+      "vi": "\"Cứ thế đi,\" vị $post đáp. \"Chúng ta sẽ gặp nhau trên chiến trường. Cầu mong ngài tìm được lòng khoan dung nơi cõi vĩnh hằng mà khi còn sống ngài chưa từng biết tới.\"\n\nĐối phương vươn tay tới nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "KOLTHolyArmadaCommsC": {
+      "en": "\"If you are of the Faith, $playerBrotherOrSister, then place your faith in the will of the Church of Galactic Redemption and surrender this world unto the authority which shepherds Ludd's word upon the galaxy.\"",
+      "vi": "\"Nếu quả thực thuộc về đức tin, hỡi $playerBrotherOrSister, xin hãy đặt niềm tin nơi ý chí của Church of Galactic Redemption và trao lại thế giới này cho quyền uy đang chăn dắt lời dạy của Ludd trên khắp thiên hà.\""
+    },
+    "KOLTHolyArmadaCommsD": {
+      "en": "\"If you truly serve the Church, my $playerBrotherOrSister, then place your faith in the will of the Church of Galactic Redemption and surrender this world unto the authority which shepherds Ludd's word upon the galaxy.\"",
+      "vi": "\"Nếu quả thực đang phụng sự Giáo hội, $playerBrotherOrSister của tôi, xin hãy đặt niềm tin nơi ý chí của Church of Galactic Redemption và trao lại thế giới này cho quyền uy đang chăn dắt lời dạy của Ludd trên khắp thiên hà.\""
+    },
+    "KOLTHolyArmadaCommsE": {
+      "en": "\"It is you who is the heretic, $playerBrotherOrSister, and I shall pray for you,\" $heOrShe says stonily.",
+      "vi": "\"Chính ngươi mới là kẻ dị giáo, $playerBrotherOrSister, và ta sẽ cầu nguyện cho ngươi,\" đối phương đáp lại bằng giọng lạnh như đá."
+    },
+    "kolt_handoverSel": {
+      "en": "Your words catch the $post quite off guard, and $hisOrHer sense of pious superiority falters for a moment.\n\n\"You... really?\" $HeOrShe says, then recovers. \"I mean, if your heart is turned, then we would rejoice and claim $KOLT_target in Ludd's name for the Church of Galactic Redemption. Is this truly your desire?\"",
+      "vi": "Lời nói của bạn khiến vị $post hoàn toàn trở tay không kịp, và vẻ bề trên ngoan đạo đó chao đảo trong thoáng chốc.\n\n\"Ngài... thật chứ?\" Đối phương buột miệng rồi vội lấy lại vẻ nghiêm trang. \"Ý tôi là, nếu trái tim ngài đã hồi tâm chuyển ý, chúng tôi xin hoan hỷ tiếp nhận $KOLT_target nhân danh Ludd cho Church of Galactic Redemption. Đây có thực sự là ý nguyện của ngài không?\"",
+      "opts_en": [
+        "\"Yes, I wash my hands of $KOLT_target.\"",
+        "\"No, of course not. I'm not insane.\""
+      ],
+      "opts_vi": [
+        "\"Phải, tôi phủi tay khỏi $KOLT_target đây.\"",
+        "\"Không, đương nhiên là không. Tôi đâu có điên.\""
+      ]
+    },
+    "kolt_handoverConfirmSel": {
+      "en": "The Knights bows $hisOrHer head, hands together. \"Thank Providence for this miracle, thank Ludd for carrying the word of God, thank the holy Pneuma that our quest is attained.\"\n\nNo thanks for you, of course.\n\nSeconds are called in and arrangements made to between your chief administrative officers and clerks of the Church to handle the takeover. As you each give confirmations, you see a strange sight: genuine giddiness just hidden beneath the Knight's armor of self-serious martial piety.\n\nAnd the deed is done - or, at least, initiated. The Church has much work to do to integrate $KOLT_target into its loose theocracy.",
+      "vi": "Vị Hiệp sĩ cúi đầu, hai tay chắp lại. \"Tạ ơn Đấng Quan Phòng vì phép màu này, tạ ơn Ludd đã mang lời Thượng Đế truyền đi, tạ ơn thánh Pneuma đã giúp sứ mệnh của chúng con viên thành.\"\n\nTất nhiên, chẳng có một lời cảm ơn nào dành cho bạn cả.\n\nCác phụ tá được gọi vào để sắp xếp thủ tục bàn giao giữa ban hành chính cấp cao của bạn và các thư lại Giáo hội. Trong lúc hai bên lần lượt xác nhận, bạn bắt gặp một cảnh tượng kỳ lạ: một niềm hân hoan trẻ con chân thực thấp thoáng ngay dưới lớp giáp của vẻ ngoan đạo quân sự đầy nghiêm trang nơi vị Hiệp sĩ.\n\nVà việc đã rồi - hay ít nhất là đã khởi sự. Giáo hội còn cả đống việc phải làm để hòa nhập $KOLT_target vào nền thần quyền lỏng lẻo của mình.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "kolt_handoverCancelSel": {
+      "en": "\"Responding to such foolishness is beneath a Knight,\" the $post says, chin upturned. \"May you discover a dignity in eternity that you know not now.\"\n\n$HeOrShe reaches for the comms-cutoff.",
+      "vi": "\"Đáp lời hạng ngu xuẩn như thế thật hạ thấp phẩm giá của một Hiệp sĩ,\" vị $post hếch cằm nói. \"Cầu mong ngài tìm được chút phẩm giá nơi cõi vĩnh hằng mà hiện tại ngài chẳng hề có.\"\n\nĐối phương vươn tay tới nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "sdRaiderComms": {
+      "en": "The comms flicker to display the Sindrian Diktat $Post. $HeOrShe greets you with a sneer.\n\n\"We shall not allow itinerant space trash to continue meddling in the affairs of the Sindrian Diktat. Your like has no place in the great Andradan future of the Persean Sector! Prepare to be destroyed!\"",
+      "vi": "Màn hình liên lạc chớp nháy rồi hiện ra vị $Post của Sindrian Diktat. Đối phương chào bạn bằng một cái nhếch mép khinh miệt.\n\n\"Chúng ta sẽ không cho phép lũ rác rưởi không gian nay đây mai đó tiếp tục chõ mũi vào công việc của Sindrian Diktat. Hạng như ngươi không có chỗ đứng trong tương lai Andrada vĩ đại của Persean Sector! Chuẩn bị đón nhận hủy diệt đi!\"",
+      "opts_en": [
+        "\"What is the meaning of this? I am commissioned by the Sindrian Diktat!\"",
+        "\"How am I possibly meddling with the Sindrian Diktat?\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chuyện này là sao? Tôi có giấy ủy nhiệm của Sindrian Diktat mà!\"",
+        "\"Tôi chõ mũi vào Sindrian Diktat lúc nào chứ?\"",
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdRaiderCommsAskHow": {
+      "en": "Your question short-circuits $hisOrHer building tirade. $HeOrShe sputters, then recovers.\n\n\"The fuel, you fool! You are using indirect coward's tactics in a feeble attempt to undermine the beating heart of the Sindrian war-machine by undercutting the fuel market. Don't think we can't see your every move.\"\n\n\"Now.\" $HeOrShe stands stiffly, \"By the authority of the Supreme Executor, I will bomb your pitiable fuel production operation and I will bomb the population of vagabonds, criminals, and degenerates you've gathered to run it; I will leave only ash. Glory to the Sindrian Diktat!\"",
+      "vi": "Câu hỏi của bạn làm đứt mạch cơn thịnh nộ đang dâng trào của đối phương. Vị sĩ quan ú ớ một chút rồi lấy lại bình tĩnh.\n\n\"Nhiên liệu, đồ ngu! Ngươi đang dùng thủ đoạn hèn hạ gián tiếp trong nỗ lực thảm hại nhằm phá hoại trái tim đang đập của cỗ máy chiến tranh Sindria bằng cách phá giá thị trường nhiên liệu. Đừng tưởng chúng ta không thấy rõ từng nước đi của ngươi.\"\n\n\"Giờ thì.\" Vị sĩ quan đứng thẳng đơ, \"Nhân danh thẩm quyền của Đấng Chấp chính Tối cao, ta sẽ ném bom san phẳng cơ sở sản xuất nhiên liệu thảm hại của ngươi cùng đám du thủ du thực, tội phạm và lũ suy đồi mà ngươi gom về vận hành nó; ta sẽ chỉ để lại tro tàn. Vinh quang cho Sindrian Diktat!\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdRaiderCommsAskCommission": {
+      "en": "$HeOrShe looks conflicted, and leans in. \"Perhaps you are not without hope, captain. This demonstration of Diktat power is made because you have dared - however ignorantly, however inadvertently - to interfere with Sindrian exports. Fuel is the heart of Sindria's economy, and your attempts to compete in fuel production are a threat, a hostile act, however feeble.\" $HeOrShe pauses to let you consider the depths of your betrayal. \"Now you see, captain.\"\n\n$HeOrShe shakes $hisOrHer head, almost regretful. Then speaks loudly, \"I have my orders. And I have the clarity of vision to see my orders carried out to their end, no matter what the cost! If I die, the Sindrian Diktat will live on! Glory to the Supreme Executor!\"\n\nThe $post is standing and saluting the abstract gaze of Philip Andrada, putting on quite a show for $hisOrHer bridge officers.",
+      "vi": "Đối phương thoáng vẻ giằng xé rồi nghiêng người lại gần. \"Có lẽ ngươi vẫn chưa hoàn toàn vô phương cứu chữa, thuyền trưởng. Cuộc phô trương sức mạnh của Diktat này diễn ra vì ngươi đã cả gan - dù là do ngu dốt hay vô tình - can thiệp vào hàng xuất khẩu của Sindria. Nhiên liệu là trái tim nền kinh tế Sindria, và nỗ lực cạnh tranh sản xuất nhiên liệu của ngươi là một mối đe dọa, một hành động thù địch, dẫu yếu ớt đến đâu.\" Vị sĩ quan ngừng lại để bạn thấm thía mức độ phản bội của mình. \"Giờ thì ngươi hiểu rồi đấy, thuyền trưởng.\"\n\nVị sĩ quan lắc đầu, gần như có chút tiếc nuối. Rồi cất giọng vang dội, \"Ta có mệnh lệnh của mình. Và ta có tầm nhìn sáng suốt để thi hành mệnh lệnh tới cùng, bất kể giá nào! Nếu ta ngã xuống, Sindrian Diktat vẫn sẽ trường tồn! Vinh quang cho Đấng Chấp chính Tối cao!\"\n\nVị $post đứng thẳng giơ tay chào ánh nhìn trừu tượng của Philip Andrada, làm một màn ra trò cho các sĩ quan cầu chỉ huy xem.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdPunExComms": {
+      "en": "After a crackle of static the comms come to shuddering stability. The Sindrian Diktat $post looks upon you imperiously. \n\n\"Hailing independent fleet! We are-\" $HeOrShe is interrupted by a subordinate officer leaning into view and whispering something.\n\n$HeOrShe puts on a knowing look, simmering with hostility. \"Of course, Captain $PlayerName. We know full well of you and your methods.\"",
+      "vi": "Sau một tràng nhiễu sóng lẹt xẹt, kênh liên lạc run rẩy ổn định lại. Vị $post của Sindrian Diktat nhìn bạn đầy ngạo mạn.\n\n\"Gọi hạm đội độc lập! Chúng tôi là-\" Đối phương bị ngắt lời bởi một sĩ quan cấp dưới ghé vào khung hình thì thầm điều gì đó.\n\nVị sĩ quan khoác lên vẻ mặt đầy ẩn ý, sôi sục thù hận. \"Ra vậy, Thuyền trưởng $PlayerName. Chúng ta biết quá rõ về ngươi và những thủ đoạn của ngươi rồi.\"",
+      "opts_en": [
+        "\"My methods?\"",
+        "\"Perhaps you shouldn't let others' opinions color our first meeting.\"",
+        "\"Good, that saves me from having to introduce myself.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Thủ đoạn của tôi?\"",
+        "\"Có lẽ ngài không nên để lời người khác làm vẩn đục lần gặp đầu tiên của chúng ta.\"",
+        "\"Tốt, vậy đỡ mất công tôi tự giới thiệu.\"",
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdPunExCommsA": {
+      "en": "\"Yes, your methods,\" $heOrShe says. \"The natural respite of the degenerate spacer: underhanded deception; poisoning; lies.\"",
+      "vi": "\"Phải, thủ đoạn của ngươi,\" đối phương đáp. \"Nơi trú ẩn tự nhiên của đám phi hành gia suy đồi: lừa lọc đê tiện; đầu độc; dối trá.\""
+    },
+    "sdPunExCommsB": {
+      "en": "\"Even now you squirm and lie, like all you worldless spacers. I, however, am armed and armored by the unconquerable ideology of the Andradan Movement, the wisdom of the Supreme Executor himself! I see through you; I see my enemy and I know where to direct my righteous hatred.\" $HeOrShe tips $hisOrHer slowly toward you as $heOrShe speaks.",
+      "vi": "\"Ngay lúc này ngươi vẫn còn giãy giụa và dối trá, giống hệt lũ phi hành gia vô tổ quốc các ngươi. Còn ta, ta được trang bị và bọc giáp bởi hệ tư tưởng bất khả chiến bại của Phong trào Andrada, bởi trí tuệ của chính Đấng Chấp chính Tối cao! Ta nhìn thấu ngươi; ta thấy rõ kẻ thù của mình và biết phải chĩa lòng căm hận chính nghĩa về đâu.\" Vị sĩ quan từ từ nghiêng người về phía bạn khi nói."
+    },
+    "sdPunExCommsC": {
+      "en": "\"Then you deny nothing. Look at you, spacer; you have no people, you have no homeland; your blood thins and weakens in the vacuum. You subsist on lies and deception. Your ideology is poison.\"",
+      "vi": "\"Vậy là ngươi chẳng chối cãi gì. Nhìn lại mình đi, tay phi hành gia; ngươi không có đồng bào, không có quê hương; dòng máu ngươi loãng dần và suy nhược giữa chân không. Ngươi sống nhờ dối trá và lừa lọc. Hệ tư tưởng của ngươi là thuốc độc.\""
+    },
+    "sdPunExComms2": {
+      "en": "\"You employ cowardly, indirect tactics in a feeble attempt to undermine the power of the Sindrian Diktat! You're waging a secret economic war on the beating heart of the Sindrian economy by undercutting the fuel market. Don't think we can't see your aims.\"\n\n\"Now.\" $HeOrShe stands up more stiffly, \"I have been tasked by the authority of the Supreme Executor to put your meddling to an end.\" ",
+      "vi": "\"Ngươi dùng những thủ đoạn gián tiếp hèn hạ trong nỗ lực thảm hại nhằm phá hoại quyền lực của Sindrian Diktat! Ngươi đang tiến hành một cuộc chiến tranh kinh tế ngầm đánh vào trái tim nền kinh tế Sindria bằng cách phá giá thị trường nhiên liệu. Đừng tưởng chúng ta không nhìn thấu mưu đồ của ngươi.\"\n\n\"Giờ thì.\" Đối phương đứng thẳng người cứng nhắc hơn, \"Ta được giao phó thẩm quyền của Đấng Chấp chính Tối cao để chấm dứt sự can thiệp của ngươi.\"",
+      "opts_en": [
+        "\"Wait, so this is just about fuel profits?\"",
+        "\"How do you propose to stop me?\"",
+        "\"I think you'll find my methods quite direct. Tactical, arm weapons.\"",
+        "\"Let's talk about this, maybe work out some kind of deal.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Khoan đã, vậy chuyện này chỉ vì lợi nhuận nhiên liệu thôi sao?\"",
+        "\"Ngài định ngăn tôi bằng cách nào?\"",
+        "\"Tôi nghĩ ngài sẽ thấy thủ đoạn của tôi rất trực diện đấy. Sĩ quan chiến thuật, nạp vũ khí.\"",
+        "\"Hãy nói chuyện đàng hoàng, biết đâu chúng ta có thể đạt một thỏa thuận nào đó.\"",
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdPunExSayProfits": {
+      "en": "\"Of course not,\" $heOrShe says with a look of disgust. \"And of course that is what you'd think - spacers like you have no notion of the honor and glory of the Andradan Movement that gives meaning to history itself!\"\n\n\"Your scheming attempt to undermine the true expression of Philip Andrada's transcendent vision will be met by the military might of the Sindrian Diktat.\"",
+      "vi": "\"Tất nhiên là không,\" đối phương đáp với vẻ ghê tởm. \"Và dĩ nhiên ngươi sẽ nghĩ vậy - đám phi hành gia như ngươi làm gì có khái niệm về danh dự và vinh quang của Phong trào Andrada, thứ mang lại ý nghĩa cho chính dòng chảy lịch sử!\"\n\n\"Mưu đồ hèn hạ của ngươi nhằm phá hoại hiện thân chân chính của tầm nhìn siêu việt Philip Andrada sẽ phải hứng chịu sức mạnh quân sự của Sindrian Diktat.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdPunExSayStopMe": {
+      "en": "\"I shall bomb your pitiable fuel production operation to dust. I shall bomb your population of vagabonds and criminals to dust. I shall destroy everything that stands against the glory of the Sindrian Diktat!\"",
+      "vi": "\"Ta sẽ ném bom cơ sở sản xuất nhiên liệu thảm hại của ngươi thành cát bụi. Ta sẽ ném bom đám du thủ du thực và tội phạm của ngươi thành cát bụi. Ta sẽ tiêu diệt mọi thứ dám cản đường vinh quang của Sindrian Diktat!\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdPunExSayDeal": {
+      "en": "The Diktat $Post looks appalled, and spits $hisOrHer words. \"There will be no... deal.\"\n\n\"I shall follow my orders or find glorious death in the service of Supreme Executor Philip Andrada.\" $HeOrShe raises $hisOrHer chin, \"And my orders are to bomb your pitiful fuel production operation into dust. Only the authority of the Supreme Executor can countermand these orders. Your destruction is as good as inevitable.\"\n\n$HeOrShe gives some signal to $hisOrHer bridge crew, and the comms cut out.",
+      "vi": "Vị $Post của Diktat trông kinh tởm, gằn từng chữ như khạc nhổ. \"Sẽ không có... thỏa thuận nào hết.\"\n\n\"Ta sẽ tuân thủ mệnh lệnh hoặc đón nhận cái chết vinh quang khi phụng sự Đấng Chấp chính Tối cao Philip Andrada.\" Đối phương hất cằm lên, \"Và mệnh lệnh của ta là ném bom san phẳng cơ sở sản xuất nhiên liệu thảm hại của ngươi thành cát bụi. Chỉ có thẩm quyền của Đấng Chấp chính Tối cao mới có thể hủy bỏ lệnh này. Sự hủy diệt của ngươi đã là điều tất yếu.\"\n\nVị sĩ quan ra hiệu gì đó cho thủy thủ đoàn trên cầu chỉ huy, rồi kênh liên lạc ngắt phụt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdPunExCommsHostile": {
+      "en": "After a crackle of static the comms come to shuddering stability. The Sindrian Diktat $Post looks upon you imperiously. \n\n\"Hailing the fleet of $PlayerName. I come with the authority of the Supreme Executor to put an end to your cowardly economic warfare upon the Sindrian Diktat!\"",
+      "vi": "Sau một tràng nhiễu sóng lẹt xẹt, kênh liên lạc run rẩy ổn định lại. Vị $Post của Sindrian Diktat nhìn bạn đầy ngạo mạn.\n\n\"Gọi hạm đội của $PlayerName. Ta đến với thẩm quyền của Đấng Chấp chính Tối cao để chấm dứt cuộc chiến tranh kinh tế hèn hạ mà ngươi gây ra cho Sindrian Diktat!\"",
+      "opts_en": [
+        "\"Wait, what 'economic warfare'?\"",
+        "\"Let's talk about this, maybe work out some kind of deal.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Khoan đã, 'chiến tranh kinh tế' gì chứ?\"",
+        "\"Hãy nói chuyện đàng hoàng, biết đâu chúng ta có thể đạt một thỏa thuận nào đó.\"",
+        "Ngắt kênh liên lạc"
+      ]
+    }
+  }
+}

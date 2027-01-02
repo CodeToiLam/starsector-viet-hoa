@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "source": "data/strings/descriptions.csv",
+    "mode": "polish_current",
+    "part": "descriptions_014",
+    "count": 81
+  },
+  "items": {
+    "CUSTOM::makeshift_station::text1": {
+      "en": "A makeshift station, serving as a meeting place, base of operations, and a home to a fairly significant semi-permanent population.",
+      "vi": "Một trạm không gian chắp vá, vừa là điểm hẹn, căn cứ hoạt động, vừa là nơi cư trú của một cộng đồng bán định cư khá đông đảo."
+    },
+    "CUSTOM::derelict_ship::text1": {
+      "en": "This ship is adrift and powered down. Closer inspection may yield salvage or a recovery operation.",
+      "vi": "Con tàu này đã tắt máy và trôi dạt tự do. Kiểm tra gần có thể trục vớt tài nguyên hoặc khôi phục lại chính con tàu."
+    },
+    "CUSTOM::mission_location::text1": {
+      "en": "A location at the coordinates specified in your mission log.",
+      "vi": "Một vị trí tại tọa độ được ghi rõ trong nhật ký nhiệm vụ của bạn."
+    },
+    "CUSTOM::sensor_ghost::text1": {
+      "en": "Unidentified sensor contact. If it's a fleet, it's running with its transponder turned off.",
+      "vi": "Tín hiệu cảm biến chưa xác định. Nếu đó là một hạm đội, nó đang hành trình với Transponder tắt."
+    },
+    "ACTION_TOOLTIP::avoid::text1": {
+      "en": "Order your fleet to avoid this enemy if at all possible.\n\nNo ships will be assigned automatically. Any ships explicitly assigned will engage the enemy.",
+      "vi": "Ra lệnh hạm đội tránh xa kẻ địch này hết mức có thể.\n\nKhông tàu nào tự động được giao nhiệm vụ. Chỉ những tàu bạn chỉ định trực tiếp mới lao vào đánh."
+    },
+    "ACTION_TOOLTIP::avoid::text2": {
+      "en": "Avoid",
+      "vi": "Né tránh"
+    },
+    "ACTION_TOOLTIP::ignore::text1": {
+      "en": "Order your fleet not to actively pursue this enemy or react to its movements.\n\nNo ships will be assigned automatically. Any ships explicitly assigned will engage the enemy.",
+      "vi": "Ra lệnh hạm đội không chủ động truy đuổi hay phản ứng với di chuyển của kẻ địch này.\n\nKhông tàu nào tự động được giao nhiệm vụ. Chỉ những tàu bạn chỉ định trực tiếp mới lao vào đánh."
+    },
+    "ACTION_TOOLTIP::ignore::text2": {
+      "en": "Ignore",
+      "vi": "Bỏ qua"
+    },
+    "ACTION_TOOLTIP::capture::text1": {
+      "en": "Order your fleet to capture this objective.\n\nEnough ships will be assigned to match enemy forces in the vicinity.\n\nOnce the objective is secured, this assignment will change to \"Control\".",
+      "vi": "Ra lệnh hạm đội chiếm mục tiêu này.\n\nHệ thống sẽ tự điều đủ số tàu tương đương lực lượng địch quanh đó.\n\nKhi đã chiếm được, lệnh sẽ tự chuyển sang \"Giữ vững\"."
+    },
+    "ACTION_TOOLTIP::capture::text2": {
+      "en": "Capture",
+      "vi": "Chiếm đóng"
+    },
+    "ACTION_TOOLTIP::control::text1": {
+      "en": "Order your fleet to retain control of this objective.\n\nEnough ships will be assigned to match enemy forces in the vicinity, but no ships will be assigned if there is no enemy presence.\n\nIf the objective is lost, this assignment changes to \"Capture\".",
+      "vi": "Ra lệnh hạm đội duy trì quyền kiểm soát mục tiêu này.\n\nSẽ tự điều số tàu tương đương địch gần đó; nếu không có địch thì không điều tàu nào.\n\nNếu bị mất mục tiêu, lệnh sẽ tự chuyển về \"Chiếm đóng\"."
+    },
+    "ACTION_TOOLTIP::control::text2": {
+      "en": "Control",
+      "vi": "Giữ vững"
+    },
+    "ACTION_TOOLTIP::assault::text1": {
+      "en": "Order your fleet to assault this objective.\n\nA significant number of ships will be assigned regardless of whether there are any enemy ships in the vicinity.\n\nOnce the objective is secured, this assignment will change to \"Defend\".",
+      "vi": "Ra lệnh hạm đội tổng tấn công mục tiêu này.\n\nSẽ điều một lượng tàu lớn bất kể có địch quanh đó hay không.\n\nKhi đã chiếm được, lệnh sẽ tự chuyển sang \"Phòng thủ\"."
+    },
+    "ACTION_TOOLTIP::assault::text2": {
+      "en": "Assault",
+      "vi": "Tấn công"
+    },
+    "ACTION_TOOLTIP::engage::text1": {
+      "en": "Order your fleet to engage the target and any nearby enemy ships, without exposing themselves to undue danger.",
+      "vi": "Ra lệnh hạm đội giao chiến với mục tiêu và các tàu địch lân cận, nhưng vẫn giữ an toàn, không liều lĩnh lao vào thế chết."
+    },
+    "ACTION_TOOLTIP::engage::text2": {
+      "en": "Engage",
+      "vi": "Giao chiến"
+    },
+    "ACTION_TOOLTIP::defend::text1": {
+      "en": "Order your fleet to defend this location or ship.\n\nA significant number of ships will be assigned regardless of whether there are any enemy ships in the vicinity.\n\nIf this location is an objective and is lost, this assignment will change to \"Assault\".",
+      "vi": "Ra lệnh hạm đội phòng thủ vị trí hoặc con tàu này.\n\nSẽ điều một lượng tàu lớn bất kể có địch quanh đó hay không.\n\nNếu đây là mục tiêu bản đồ và bị mất, lệnh sẽ tự chuyển về \"Tấn công\"."
+    },
+    "ACTION_TOOLTIP::defend::text2": {
+      "en": "Defend",
+      "vi": "Phòng thủ"
+    },
+    "ACTION_TOOLTIP::civilian_rally::text1": {
+      "en": "Order all civilian craft such as freighters, tankers, and transports to gather at the designated location.",
+      "vi": "Ra lệnh toàn bộ tàu dân sự (tàu chở hàng, tàu chở dầu, tàu vận tải) tập trung tại vị trí chỉ định."
+    },
+    "ACTION_TOOLTIP::civilian_rally::text2": {
+      "en": "Rally Civilian Craft",
+      "vi": "Tập hợp tàu dân sự"
+    },
+    "ACTION_TOOLTIP::rally_task_force::text1": {
+      "en": "Order a custom group of ships to gather at this location.\n\nNo ships will be assigned automatically; only ships that receive direct orders to carry out this assignment will do so.",
+      "vi": "Ra lệnh một nhóm tàu tùy chọn tập trung tại vị trí này.\n\nKhông tàu nào tự động tham gia; chỉ những tàu nhận lệnh trực tiếp mới bay tới."
+    },
+    "ACTION_TOOLTIP::rally_task_force::text2": {
+      "en": "Rally Task Force",
+      "vi": "Tập hợp đặc nhiệm"
+    },
+    "ACTION_TOOLTIP::strike_base::text1": {
+      "en": "Order bombers, torpedo bombers, and support fighters to gather at this location.\n\nAll bombers on strike assignments will route through the nearest strike force waypoint before proceeding to the target. Bombers will also rendezvous here until the wing is at full strength, if carriers are on the field.",
+      "vi": "Ra lệnh máy bay ném bom, ném ngư lôi và tiêm kích hỗ trợ tập hợp tại đây.\n\nCác phi đội ném bom làm nhiệm vụ tấn công sẽ bay qua điểm tập kết gần nhất trước khi lao vào mục tiêu, và chờ nhau đủ quân số nếu còn tàu sân bay trên sân."
+    },
+    "ACTION_TOOLTIP::strike_base::text2": {
+      "en": "Rally Strike Force",
+      "vi": "Tập kết đội không kích"
+    },
+    "ACTION_TOOLTIP::rally_fighters::text1": {
+      "en": "Order fighters to meet at this location while waiting for lost fighters to be replaced by a carrier.",
+      "vi": "Ra lệnh tiêm kích tập trung tại vị trí này trong lúc chờ tàu sân bay phóng thêm máy bay thay thế."
+    },
+    "ACTION_TOOLTIP::rally_fighters::text2": {
+      "en": "Fighter Rendezvous",
+      "vi": "Điểm hẹn tiêm kích"
+    },
+    "ACTION_TOOLTIP::carrier_base::text1": {
+      "en": "Order a carrier to maintain position at the designated location.",
+      "vi": "Ra lệnh tàu sân bay giữ nguyên vị trí tại khu vực chỉ định."
+    },
+    "ACTION_TOOLTIP::carrier_base::text2": {
+      "en": "Rally Carrier",
+      "vi": "Giữ tàu sân bay"
+    },
+    "ACTION_TOOLTIP::patrol::text1": {
+      "en": "Order some available light craft to guard the area.",
+      "vi": "Ra lệnh vài tàu nhẹ đang rảnh ra tuần tra canh giữ khu vực này."
+    },
+    "ACTION_TOOLTIP::patrol::text2": {
+      "en": "Patrol",
+      "vi": "Tuần tra"
+    },
+    "ACTION_TOOLTIP::show_video::text1": {
+      "en": "Show a live video feed from the selected ship.",
+      "vi": "Hiển thị hình ảnh trực tiếp từ con tàu đang chọn."
+    },
+    "ACTION_TOOLTIP::show_video::text2": {
+      "en": "Show Video Feed",
+      "vi": "Xem camera tàu"
+    },
+    "ACTION_TOOLTIP::more_info::text1": {
+      "en": "Show detailed information about the selected entity.",
+      "vi": "Hiển thị thông tin chi tiết về đối tượng đang chọn."
+    },
+    "ACTION_TOOLTIP::more_info::text2": {
+      "en": "More Info",
+      "vi": "Xem chi tiết"
+    },
+    "ACTION_TOOLTIP::remove_waypoint::text1": {
+      "en": "Remove the currently selected waypoint and related assignments.",
+      "vi": "Xóa điểm đánh dấu đang chọn và các nhiệm vụ liên quan."
+    },
+    "ACTION_TOOLTIP::remove_waypoint::text2": {
+      "en": "Remove Waypoint",
+      "vi": "Xóa điểm hẹn"
+    },
+    "ACTION_TOOLTIP::recon::text1": {
+      "en": "Order a frigate or a fighter wing to scout the waypoint.",
+      "vi": "Điều một chiếc Frigate hoặc một phi đội tiêm kích đi trinh sát điểm này."
+    },
+    "ACTION_TOOLTIP::recon::text2": {
+      "en": "Recon",
+      "vi": "Trinh sát"
+    },
+    "ACTION_TOOLTIP::full_escort::text1": {
+      "en": "Order up to 4 frigates, 2 destroyers, or a cruiser and some lighter craft to escort the target, depending on what ships are available.\n\nOnly ships that are capable of keeping up with the target are assigned.",
+      "vi": "Điều tối đa 4 Frigate, 2 Destroyer hoặc 1 Cruiser kèm tàu nhẹ đi hộ tống mục tiêu (tùy tàu sẵn có).\n\nChỉ chọn những tàu đủ tốc độ bám kịp mục tiêu."
+    },
+    "ACTION_TOOLTIP::full_escort::text2": {
+      "en": "Heavy Escort",
+      "vi": "Hộ tống hạng nặng"
+    },
+    "ACTION_TOOLTIP::light_escort::text1": {
+      "en": "Order a single frigate to escort the target.\n\nOnly ships that are capable of keeping up with the target are assigned.",
+      "vi": "Điều một chiếc Frigate đi hộ tống mục tiêu.\n\nChỉ chọn tàu đủ tốc độ bám kịp mục tiêu."
+    },
+    "ACTION_TOOLTIP::light_escort::text2": {
+      "en": "Light Escort",
+      "vi": "Hộ tống nhẹ"
+    },
+    "ACTION_TOOLTIP::destroyer_escort::text1": {
+      "en": "Order a pair of frigates or a destroyer to escort the target.\n\nOnly ships that are capable of keeping up with the target are assigned.",
+      "vi": "Điều một cặp Frigate hoặc một chiếc Destroyer đi hộ tống mục tiêu.\n\nChỉ chọn tàu đủ tốc độ bám kịp mục tiêu."
+    },
+    "ACTION_TOOLTIP::destroyer_escort::text2": {
+      "en": "Medium Escort",
+      "vi": "Hộ tống trung"
+    },
+    "ACTION_TOOLTIP::repair_and_refit::text1": {
+      "en": "Order this fighter wing to go back to the nearest carrier for repairs.\n\nDestroyed fighters will be replaced and the weapons of all fighters will be reloaded.",
+      "vi": "Ra lệnh phi đội tiêm kích này quay về tàu sân bay gần nhất để sửa chữa.\n\nTiêm kích bị bắn hạ sẽ được bù lại và toàn bộ vũ khí được nạp đầy đạn."
+    },
+    "ACTION_TOOLTIP::repair_and_refit::text2": {
+      "en": "Repair & Refit",
+      "vi": "Về sửa & nạp đạn"
+    },
+    "ACTION_TOOLTIP::search_and_destroy::text1": {
+      "en": "Order the selected ship to engage enemy targets at its discretion, instead of being assigned to specific tasks.",
+      "vi": "Cho phép con tàu này tự do săn lùng và giao chiến theo phán đoán riêng thay vì bị ràng buộc vào nhiệm vụ cố định."
+    },
+    "ACTION_TOOLTIP::search_and_destroy::text2": {
+      "en": "Search & Destroy",
+      "vi": "Tự do săn diệt"
+    },
+    "ACTION_TOOLTIP::retreat::text1": {
+      "en": "Order the selected ship to retreat from battle while defending itself.\n\nDoes not require a command point or open command frequency if the ship is out of peak time and is losing combat readiness.",
+      "vi": "Ra lệnh tàu này rút lui khỏi trận đấu trong khi vẫn tự vệ.\n\nKhông tốn điểm chỉ huy hay tần số chỉ huy nếu tàu đã hết thời gian đỉnh cao (peak time) và đang tụt CR."
+    },
+    "ACTION_TOOLTIP::retreat::text2": {
+      "en": "Retreat",
+      "vi": "Rút lui"
+    },
+    "ACTION_TOOLTIP::direct_retreat::text1": {
+      "en": "Order the selected ship to retreat from battle at best speed.\n\nDoes not require a command point or open command frequency if the ship is out of peak time and is losing combat readiness.",
+      "vi": "Ra lệnh tàu này rút lui hết tốc lực khỏi chiến trường.\n\nKhông tốn điểm chỉ huy hay tần số chỉ huy nếu tàu đã hết thời gian đỉnh cao (peak time) và đang tụt CR."
+    },
+    "ACTION_TOOLTIP::direct_retreat::text2": {
+      "en": "Direct Retreat",
+      "vi": "Rút lui khẩn cấp"
+    },
+    "ACTION_TOOLTIP::transfer_command::text1": {
+      "en": "Transfer yourself and your staff to another ship.\n\nYou'll be able to take control of it once the command shuttle reaches its destination.",
+      "vi": "Chuyển bạn và ban chỉ huy sang một con tàu khác.\n\nBạn sẽ cầm lái tàu mới ngay khi tàu con thoi chỉ huy cập mạn."
+    },
+    "ACTION_TOOLTIP::transfer_command::text2": {
+      "en": "Transfer Command",
+      "vi": "Chuyển soái hạm"
+    },
+    "ACTION_TOOLTIP::strike::text1": {
+      "en": "Order fighters to attack this ship. Carriers assigned to this task will send their fighters to attack it and will attempt to stay within fighter range, but will otherwise maneuver and choose their own non-fighter targets independently.\n\nOther types of ships given this assignment will try to attack the targeted ship regardless of the tactical situation, exposing themselves to greater risk, as if given the \"Eliminate\" command.",
+      "vi": "Ra lệnh tiêm kích tập kích con tàu này. Tàu sân bay được giao sẽ tung tiêm kích vào đánh và cố giữ trong tầm bay, nhưng vẫn tự xử lý di chuyển và mục tiêu khác.\n\nCác loại tàu khác nhận lệnh này sẽ cố lao vào diệt mục tiêu bất chấp tình thế, chịu rủi ro cao như lệnh \"Tiêu diệt\"."
+    },
+    "ACTION_TOOLTIP::strike::text2": {
+      "en": "Fighter Strike",
+      "vi": "Tiêm kích tập kích"
+    },
+    "ACTION_TOOLTIP::harass::text1": {
+      "en": "Order a single frigate to harass this ship while staying out of its weapon range.",
+      "vi": "Điều một chiếc Frigate quấy rối con tàu này nhưng luôn đứng ngoài tầm bắn của nó."
+    },
+    "ACTION_TOOLTIP::harass::text2": {
+      "en": "Harass",
+      "vi": "Quấy rối"
+    },
+    "ACTION_TOOLTIP::intercept::text1": {
+      "en": "Order your fleet to launch a dedicated attack on this ship. Ships given this assignment will try to attack the targeted ship regardless of the tactical situation, exposing themselves to greater risk.",
+      "vi": "Ra lệnh Hạm đội dồn sức tấn công dứt điểm con tàu này. Tàu nhận lệnh sẽ bất chấp tình thế chiến thuật để lao vào hạ gục mục tiêu, chịu rủi ro rất cao."
+    },
+    "ACTION_TOOLTIP::intercept::text2": {
+      "en": "Eliminate",
+      "vi": "Tiêu diệt"
+    },
+    "ACTION_TOOLTIP::target::text1": {
+      "en": "Target the selected enemy ship or fighter wing leader.",
+      "vi": "Chọn tàu địch hoặc thủ lĩnh phi đội tiêm kích đang chọn làm mục tiêu."
+    },
+    "ACTION_TOOLTIP::target::text2": {
+      "en": "Set as Target",
+      "vi": "Chọn làm mục tiêu"
+    },
+    "ACTION_TOOLTIP::assign_task::text1": {
+      "en": "Override the chain of command to personally give one of your ships or fighter wings a specific assignment.",
+      "vi": "Ghi đè chuỗi chỉ huy để đích thân giao một nhiệm vụ cụ thể cho tàu hoặc phi đội này."
+    },
+    "ACTION_TOOLTIP::assign_task::text2": {
+      "en": "Assign Task...",
+      "vi": "Giao nhiệm vụ..."
+    },
+    "ACTION_TOOLTIP::rescind::text1": {
+      "en": "Countermand the selected ship or fighter wing's direct orders and let it be assigned to tasks automatically.",
+      "vi": "Hủy mệnh lệnh trực tiếp của tàu/phi đội này để hệ thống tự điều phối lại."
+    },
+    "ACTION_TOOLTIP::rescind::text2": {
+      "en": "Rescind Orders",
+      "vi": "Hủy lệnh riêng"
+    },
+    "ACTION_TOOLTIP::cancel_assignment::text1": {
+      "en": "Cancel the selected assignment. Ships and fighter wings currently carrying it out will be automatically reassigned to other duties.\n\nIf the selection is a waypoint, it will also be removed.",
+      "vi": "Hủy nhiệm vụ đang chọn. Các tàu và phi đội liên quan sẽ tự chuyển sang việc khác.\n\nNếu là điểm đánh dấu, nó cũng sẽ bị xóa."
+    },
+    "ACTION_TOOLTIP::cancel_assignment::text2": {
+      "en": "Cancel Assignment",
+      "vi": "Hủy nhiệm vụ"
+    },
+    "ACTION_TOOLTIP::autopilot::text1": {
+      "en": "Enable autopilot. Your flagship will navigate and fight automatically and will be assigned tasks as appropriate, along with the rest of your fleet.",
+      "vi": "Bật tự động lái. Soái hạm của bạn sẽ tự di chuyển, chiến đấu và nhận nhiệm vụ chung với Hạm đội."
+    },
+    "ACTION_TOOLTIP::autopilot::text2": {
+      "en": "Toggle Autopilot",
+      "vi": "Bật/tắt tự lái"
+    },
+    "ASTEROID::asteroid::text1": {
+      "en": "A pitted chunk of metal, ice, or rock hurtling through space. Mainly significant for being a navigational hazard.",
+      "vi": "Một tảng kim loại, băng hoặc đá chi chít hố va chạm đang lao giữa không gian. Chủ yếu là mối nguy hiểm hàng hải."
+    },
+    "PLANET::gas_giant::text1": {
+      "en": "Primarily composed of hydrogen and helium gases. The temperature and pressure at the core are extreme, but not enough to sustain the deuterium fusion that would turn the planet into a brown dwarf star.",
+      "vi": "Cấu tạo chủ yếu từ khí hydro và heli. Nhiệt độ và áp suất ở lõi cực cao nhưng vẫn chưa đủ để duy trì phản ứng nhiệt hạch deuterium biến nó thành sao lùn nâu."
+    },
+    "PLANET::ice_giant::text1": {
+      "en": "A giant planet composed primarily of water, ammonia and methane. Within the depths, gravity generates enough pressure to form a core of metallic hydrogen.",
+      "vi": "Hành tinh khổng lồ cấu tạo chủ yếu từ nước, amoniac và metan. Sâu trong lòng nó, áp lực trọng trường cực đại nén chặt vật chất thành lõi hydro kim loại."
+    },
+    "PLANET::lava::text1": {
+      "en": "A geologically unstable planet without a permanently formed crust. Glowing fissures and active volcanoes litter the surface, the magma they spew forth combining to form flows that travel hundreds of kilometers across the charred surface.",
+      "vi": "Hành tinh bất ổn địa chất, không có lớp vỏ cố định. Các khe nứt rực sáng và núi lửa phun trào trải rộng, tạo ra những dòng nham thạch chảy dài hàng trăm kilomet."
+    },
+    "PLANET::frozen::text1": {
+      "en": "Water or ammonia ice is the primary surface feature of this world. Below the surface, there may be a liquid ocean or a rocky crust.",
+      "vi": "Băng nước hoặc amoniac phủ khắp bề mặt. Dưới lớp băng đó có thể ẩn giấu một đại dương lỏng hoặc lớp vỏ đá."
+    },
+    "PLANET::barren::text1": {
+      "en": "Radiation from the nearby star ravages the surface of this world due to the lack of an atmospheric ozone layer. No significant geological activity. No indigenous life forms.",
+      "vi": "Thiếu tầng ozon bảo vệ, bề mặt hành tinh này bị bức xạ từ ngôi sao gần đó thiêu đốt liên miên. Không có hoạt động địa chất hay sự sống bản địa."
+    },
+    "PLANET::barren_deep_space::text1": {
+      "en": "A barren rock hurtling through space. No atmosphere and no significant geological activity.",
+      "vi": "Một tảng đá trơ trọi lao giữa vũ trụ. Không khí quyển, không hoạt động địa chất đáng kể."
+    },
+    "PLANET::toxic::text1": {
+      "en": "Carbon and sulphur dioxide gases dominate the atmosphere of this world, making it toxic to all known life. In addition, the gases create a runaway greenhouse effect that increases surface temperature and atmospheric pressures to extremely high levels.",
+      "vi": "Khí CO2 và SO2 thống trị bầu khí quyển, độc hại với mọi sinh vật được biết đến. Hiệu ứng nhà kính mất kiểm soát đẩy nhiệt độ và áp suất lên mức khủng khiếp."
+    },
+    "PLANET::jungle::text1": {
+      "en": "A lush and verdant biosphere sits on the surface of this water-rich world. Warm air and water currents permeate the planet's biosphere, leading to perfect conditions for flora and fauna at all latitudes.",
+      "vi": "Sinh quyển xanh tốt phủ khắp hành tinh giàu nước này. Dòng khí và dòng hải lưu ấm áp tạo điều kiện lý tưởng cho thực, động vật ở mọi vĩ độ."
+    },
+    "PLANET::terran::text1": {
+      "en": "A geologically stable world with a nitrogen-oxygen atmosphere, a magnetic field and ample amounts of liquid water. The axis of rotation creates mild seasons. This type of planet is named for the reputed ancestral home of all human beings in the galaxy.",
+      "vi": "Hành tinh ổn định địa chất với khí quyển nitơ-oxy, từ trường và nước lỏng dồi dào. Trục nghiêng tạo các mùa dịu mát. Tên loại được đặt theo quê hương cổ xưa của nhân loại."
+    },
+    "PLANET::terran-eccentric::text1": {
+      "en": "A near-terran compatible ecosystem has taken tentative hold on this world despite highly abnormal planetary conditions. That this planet maintains a breathable atmosphere (or near enough) is a testament to the tenacity and adaptability of biological life.",
+      "vi": "Hệ sinh thái gần giống Trái Đất đã bám trụ dù điều kiện hành tinh rất bất thường. Việc nó duy trì được bầu khí quyển gần như thở được là minh chứng cho sức sống mãnh liệt của tự nhiên."
+    }
+  }
+}

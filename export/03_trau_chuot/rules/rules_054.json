@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_054",
+    "count": 46
+  },
+  "items": {
+    "lkeVirensRaidOptionB": {
+      "opts_en": [
+        "\"Guard, get this man some tea.\""
+      ],
+      "opts_vi": [
+        "\"Lính gác, mang cho ông này ít trà.\""
+      ]
+    },
+    "lkeVirensRaidOptionB2": {
+      "opts_en": [
+        "Have a sip of tea"
+      ],
+      "opts_vi": [
+        "Nhấp một ngụm trà"
+      ]
+    },
+    "lkeVirensRaidOptionC": {
+      "opts_en": [
+        "\"It looks like I just walked all over your 'path', huh.\""
+      ],
+      "opts_vi": [
+        "\"Xem ra tôi vừa giẫm nát cả 'con đường' của ông rồi nhỉ.\""
+      ]
+    },
+    "lkeVirensRaidOptionE": {
+      "opts_en": [
+        "\"So you're not going to call me a servant of Moloch? Spawn of Mammon?\""
+      ],
+      "opts_vi": [
+        "\"Vậy ông không định chửi tôi là bề tôi của Moloch? Con đẻ của Mammon sao?\""
+      ]
+    },
+    "lkeVirensRaidOptionF": {
+      "opts_en": [
+        "\"You don't sound like much of a Pather.\""
+      ],
+      "opts_vi": [
+        "\"Nghe ông nói chẳng giống dân Pather chút nào.\""
+      ]
+    },
+    "lkeVirensRaidOptionG": {
+      "opts_en": [
+        "\"Do you know Brother Cotton?\""
+      ],
+      "opts_vi": [
+        "\"Ông có quen Sư huynh Cotton không?\""
+      ]
+    },
+    "lkeVirensRaidOptionG2": {
+      "opts_en": [
+        "\"I need to speak with Brother Cotton. To give him a message.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần nói chuyện với Sư huynh Cotton. Để chuyển cho ông ta một thông điệp.\""
+      ]
+    },
+    "lkeVirensRaidOptionG3": {
+      "opts_en": [
+        "\"Send him a message. Tell him I need to meet with him.\""
+      ],
+      "opts_vi": [
+        "\"Nhắn cho ông ta một lời. Bảo tôi cần gặp ông ta.\""
+      ]
+    },
+    "LKEvirensRaidGetTea": {
+      "en": "A quiet minute passes while some tea is retrieved. Virens stares at you, and you at him.\n\nThe guard sets a pot, and two cups down. Virens lifts his hands - bound in a restraint cuff - to the table.",
+      "vi": "Một phút im lặng trôi qua trong lúc người ta đi lấy trà. Virens nhìn chằm chằm vào bạn, còn bạn nhìn lại ông ta.\n\nLính gác đặt một ấm trà cùng hai chiếc chén xuống. Virens nhấc hai bàn tay - đang bị khóa trong còng khống chế - đặt lên mặt bàn.",
+      "opts_en": [
+        "Pour the tea.",
+        "Let him pour.",
+        "\"Guard, remove those cuffs.\""
+      ],
+      "opts_vi": [
+        "Rót trà.",
+        "Để ông ta tự rót.",
+        "\"Lính gác, tháo còng ra.\""
+      ]
+    },
+    "LKEvirensRaidWhoTold": {
+      "en": "Virens closes his eyes for a long moment, like this is making him even more tired.\n\n\"You. You did. You asked everyone on Mazalot where to find Jethro Bornanew.\"\n\nHe opens his eyes again. \"When the captain of an independent $shipOrFleet comes to Mazalot and asks for someone, I hear of it. Especially after they've done the same thing on Chalcedon.\"",
+      "vi": "Virens nhắm mắt lại thật lâu, như thể câu hỏi này làm ông ta càng thêm kiệt sức.\n\n\"Ngài. Chính ngài đấy. Ngài đã đi hỏi hết người này tới người khác trên Mazalot xem tìm Jethro Bornanew ở đâu.\"\n\nÔng ta mở mắt trở lại. \"Khi thuyền trưởng của một $shipOrFleet độc lập tới Mazalot rồi dò hỏi tìm ai đó, tin sẽ đến tai tôi. Đặc biệt là sau khi họ vừa làm đúng chuyện y hệt trên Chalcedon.\""
+    },
+    "LKEvirensRaidJethro": {
+      "en": "He smirks wearily.\n\n\"Yes,\" he says, \"I can see that all too well, Captain $playerName. You appear to believe that I have him stashed away somewhere.\"",
+      "vi": "Ông ta cười khẩy đầy mệt mỏi.\n\n\"Phải,\" ông ta nói, \"Tôi thấy rõ điều đó quá rồi, Thuyền trưởng $playerName. Có vẻ ngài tin rằng tôi đang giấu anh ta ở đâu đó.\""
+    },
+    "LKEvirensRaidWalked": {
+      "en": "He smirks, though his eyes remain fixed on yours with... yes, that looks like rage long-suppressed, held in a little ball; a spark to light fires for years and years.\n\n\"Captain $playerName. I can see that you are not unaccustomed to the use of force. I am not so young a man as I was and have found I have little patience for theater when it comes to matters of... business.\"\n\n\"You want Jethro Bornanew. You believe that I have him working for me, or I've kidnapped him for some purpose.\"",
+      "vi": "Ông ta cười khẩy, nhưng ánh mắt vẫn khóa chặt vào mắt bạn với... đúng rồi, đó giống như cơn thịnh nộ bị dồn nén lâu năm, cuộn tròn lại thành một quả cầu nhỏ - một tia lửa đủ thắp bùng ngọn lửa suốt bao năm tháng.\n\n\"Thuyền trưởng $playerName. Tôi thấy rõ ngài chẳng lạ lẫm gì với việc dùng vũ lực. Tôi không còn trẻ nữa nên chẳng còn kiên nhẫn diễn kịch khi bàn tới chuyện... làm ăn.\"\n\n\"Ngài muốn Jethro Bornanew. Ngài tin rằng tôi đang bắt anh ta làm việc cho mình, hoặc đã bắt cóc anh ta vì mục đích nào đó.\""
+    },
+    "lkeVirensRaidTeaA": {
+      "en": "You pour tea in the two cups.\n\n\"Blessed peace upon us,\" Virens says, his voice thick with irony. \"I accept your hospitality, and the welcome of your home.\"",
+      "vi": "Bạn rót trà ra hai chiếc chén.\n\n\"Bình an phước lành tới chúng ta,\" Virens nói, giọng đặc quánh sự mỉa mai. \"Tôi xin đón nhận lòng hiếu khách và sự chào đón tại ngôi nhà của ngài.\""
+    },
+    "lkeVirensRaidTeaBcuffed": {
+      "en": "He lifts his cuffed hands to awkwardly pour tea in the two cups, one after the other.\n\n\"Blessed peace upon us,\" Virens says, his voice thick with irony. \"I offer my hospitality, and the welcome of my home: Mazalot, world of dust.\"",
+      "vi": "Ông ta nhấc đôi tay bị còng lên, vụng về rót trà vào hai chiếc chén, hết chén này sang chén kia.\n\n\"Bình an phước lành tới chúng ta,\" Virens nói, giọng đặc quánh sự mỉa mai. \"Tôi xin dâng lên lòng hiếu khách và sự chào đón từ quê hương tôi: Mazalot, thế giới của cát bụi.\""
+    },
+    "lkeVirensRaidTeaBuncuffed": {
+      "en": "He lifts his injured hands to pour tea in the two cups, one after the other. He spills only a little.\n\n\"Blessed peace upon us,\" Virens says, his voice thick with irony. \"I offer my hospitality, and the welcome of my home: Mazalot, world of dust.\"",
+      "vi": "Ông ta nhấc đôi tay bị thương lên rót trà vào hai chiếc chén, hết chén này sang chén kia. Chỉ làm đổ ra ngoài một chút.\n\n\"Bình an phước lành tới chúng ta,\" Virens nói, giọng đặc quánh sự mỉa mai. \"Tôi xin dâng lên lòng hiếu khách và sự chào đón từ quê hương tôi: Mazalot, thế giới của cát bụi.\""
+    },
+    "lkeVirensRaidTeaC": {
+      "en": "The guard moves to Virens, holds the cuffs, and gives a nod to the guard watching through the surveillance feed. A remote command unlocks the cuffs. The guard pulls the cuffs away. Virens wrists are deeply bruised.\n\nHe rubs them, eyes still fixed on you.",
+      "vi": "Người lính gác tiến tới chỗ Virens, giữ lấy chiếc còng rồi gật đầu ra hiệu cho lính canh trực qua màn hình giám sát. Một lệnh từ xa mở khóa chiếc còng. Người lính gác tháo còng ra. Cổ tay Virens bầm tím nặng.\n\nÔng ta xoa nhẹ cổ tay, mắt vẫn ghim chặt vào bạn."
+    },
+    "lkeVirensRaidTeaDrinkCuffed": {
+      "en": "He uses the cuffs to shove one teacup toward you, and takes the other in his hands and lifts it, a splash escaping onto the table.",
+      "vi": "Ông ta dùng chiếc còng đẩy một chén trà sang phía bạn, rồi dùng hai tay nâng chén còn lại lên, làm bắn một giọt trà ra mặt bàn."
+    },
+    "lkeVirensRaidTeaDrinkUncuffed": {
+      "en": "Virens picks up his teacup. His grip is unsteady, and he splashes some tea onto his hand and the table.",
+      "vi": "Virens cầm chén trà lên. Tay ông ta cầm không vững, làm sánh một ít trà lên tay và mặt bàn."
+    },
+    "lkeVirensRaidTeaDrinkOut": {
+      "en": "He blows on the tea and takes a sip. ",
+      "vi": "Ông ta thổi nhẹ vào chén trà rồi nhấp một ngụm."
+    },
+    "lkeVirensRaidTeaDrinkSip": {
+      "en": "The tea is very hot, and not very good. Some concoction of genmod yeasts grown in a vat spinning around some Persean world or other.\n\nVirens matches your action and shows no sign of noticing the quality of the tea.",
+      "vi": "Trà rất nóng, và chẳng ngon lành gì. Một thứ men biến đổi gen nào đó nuôi cấy trong bồn quay quanh một thế giới Persean nào đấy.\n\nVirens cũng làm y như bạn và chẳng tỏ ra dấu hiệu gì là để tâm đến chất lượng chén trà."
+    },
+    "LKEvirensRaidToBusiness": {
+      "en": "\"No.\"",
+      "vi": "\"Không.\""
+    },
+    "LKEvirensRaidNotPather": {
+      "en": "\"I see no need to perform for you, captain.\"\n\nHe sighs, \"You want Jethro Bornanew, I want to return to my home. Let us speak of business.\"",
+      "vi": "\"Tôi không thấy cần phải diễn kịch cho ngài xem, thưa thuyền trưởng.\"\n\nÔng ta thở dài, \"Ngài muốn Jethro Bornanew, còn tôi muốn trở về nhà mình. Hãy bàn chuyện làm ăn đi.\""
+    },
+    "LKEvirensRaidCotton": {
+      "en": "This he didn't expect. He looks at you, searching, now.\n\n\"I know of him,\" he says. \"I would not say I know him. If you are looking for him, I will not be of much use. We... follow different Paths.\"",
+      "vi": "Điều này thì ông ta không ngờ tới. Lúc này ông ta nhìn bạn đầy dò xét.\n\n\"Tôi có nghe danh ông ấy,\" ông ta nói. \"Tôi không dám nhận là quen biết ông ấy. Nếu ngài đang tìm ông ấy, tôi sẽ không giúp ích được nhiều đâu. Chúng tôi... bước đi trên những Con đường khác nhau.\""
+    },
+    "LKEvirensRaidCotton2a": {
+      "en": "Virens shrugs awkwardly, the cuffs restraining his movement.\n\n\"As I said, Livewell Cotton is no associate of mine, nor am I a packet-carrier. I have ways of sending him messages, and I can do so if that is what you demand.\"",
+      "vi": "Virens nhún vai vụng về vì chiếc còng cản trở cử động.\n\n\"Như tôi đã nói, Livewell Cotton không phải đồng sự của tôi, và tôi cũng chẳng phải kẻ đưa thư. Tôi có cách gửi thông điệp cho ông ấy, và tôi có thể làm vậy nếu đó là điều ngài yêu cầu.\""
+    },
+    "LKEvirensRaidCotton2b": {
+      "en": "Virens shrugs.\n\n\"As I said, Livewell Cotton is no associate of mine. Nor am I a packet-carrier. I do have ways of sending him messages, and I can do so if that is what you demand.\"",
+      "vi": "Virens nhún vai.\n\n\"Như tôi đã nói, Livewell Cotton không phải đồng sự của tôi. Tôi cũng chẳng phải kẻ đưa thư. Tôi có cách gửi thông điệp cho ông ấy, và tôi có thể làm vậy nếu đó là điều ngài yêu cầu.\""
+    },
+    "LKEvirensRaidCotton3": {
+      "en": "\"It shall bring me great pleasure to do so,\" Virens says, the bilious undercurrent impossible to miss, \"upon my return to what is left of my home.\"",
+      "vi": "\"Tôi sẽ vô cùng hân hạnh làm việc đó,\" Virens nói với mạch ngầm cay độc chẳng thể nào nhầm lẫn, \"ngay khi tôi trở về với những gì còn sót lại của ngôi nhà mình.\""
+    },
+    "LKEvirensRaidJethro2": {
+      "en": "\"I believe I can answer your questions,\" Virens says, \"If you would allow me to explain the situation.\"\n\nHe clears his throat, ending in an uncomfortable cough, then begins. \"Bornanew came to this world asking about the Luddic Path. He had asked similar questions on Chalcedon.\"",
+      "vi": "\"Tôi tin mình có thể trả lời những câu hỏi của ngài,\" Virens nói, \"Nếu ngài cho phép tôi giải thích đầu đuôi tình hình.\"\n\nÔng ta hắng giọng, kết thúc bằng một tràng ho khó nhọc, rồi bắt đầu. \"Bornanew tới thế giới này để hỏi thăm về Luddic Path. Anh ta cũng đã hỏi những câu tương tự trên Chalcedon.\"",
+      "opts_en": [
+        "\"He met with Sedge.\"",
+        "Let him tell it"
+      ],
+      "opts_vi": [
+        "\"Anh ta đã gặp Sedge.\"",
+        "Để ông ta kể tiếp"
+      ]
+    },
+    "LKEvirensRaidJethro2a": {
+      "en": "He raises an eyebrow. \"Yes. He met with Sedge. I did not know this when he came here, but it was soon confirmed by my people.\"",
+      "vi": "Ông ta nhướn mày. \"Phải. Anh ta đã gặp Sedge. Khi anh ta tới đây tôi chưa biết chuyện đó, nhưng người của tôi đã sớm xác nhận.\""
+    },
+    "LKEvirensRaidJethro2b": {
+      "en": "He raises an eyebrow. \"Yes. He met with Sedge. The man you shot in the back, in a teahouse catering to spacers.\"\n\nVirens doesn't seem to infuse his last words with any particular judgment.",
+      "vi": "Ông ta nhướn mày. \"Phải. Anh ta đã gặp Sedge. Người đàn ông mà ngài đã bắn vào sau lưng, trong một quán trà phục vụ dân vũ trụ.\"\n\nVirens dường như chẳng đặt chút phán xét đặc biệt nào vào mấy lời cuối đó."
+    },
+    "LKEvirensRaidJethro2c": {
+      "en": "He raises an eyebrow. \"Yes. He met with Sedge. The man you... saw dead in the alley behind a teahouse catering to spacers.\"\n\nVirens doesn't seem to infuse his last words with any particular judgment.",
+      "vi": "Ông ta nhướn mày. \"Phải. Anh ta đã gặp Sedge. Người đàn ông mà ngài đã... chứng kiến nằm chết trong con hẻm sau một quán trà phục vụ dân vũ trụ.\"\n\nVirens dường như chẳng đặt chút phán xét đặc biệt nào vào mấy lời cuối đó."
+    },
+    "LKEvirensRaidJethro3a": {
+      "en": "\"I invited Bornanew for tea.\" He pauses, \"You could learn much from the hospitality of the Luddic Faithful.\"",
+      "vi": "\"Tôi đã mời Bornanew dùng trà.\" Ông ta ngừng một nhịp, \"Ngài có thể học được nhiều điều từ lòng hiếu khách của các Tín hữu Luddic đấy.\""
+    },
+    "LKEvirensRaidJethro3b": {
+      "en": "\"I invited Bornanew for tea.\" He pauses, \"My hospitality was not quite like yours. We do things differently among the Faithful.\"",
+      "vi": "\"Tôi đã mời Bornanew dùng trà.\" Ông ta ngừng một nhịp, \"Lòng hiếu khách của tôi không giống kiểu của ngài lắm. Giữa các Tín hữu chúng tôi hành xử khác.\""
+    },
+    "LKEvirensRaidJethro3c": {
+      "en": "\"I invited Bornanew for tea.\" He pauses, \"Much like you have invited me, though I must confess that my 'invitation' was gentler by far.\"",
+      "vi": "\"Tôi đã mời Bornanew dùng trà.\" Ông ta ngừng một nhịp, \"Cũng giống như cách ngài mời tôi vậy, dù tôi phải thú nhận 'lời mời' của tôi nhẹ nhàng hơn nhiều.\""
+    },
+    "LKEvirensRaidJethro4": {
+      "en": "\"Anyway; we spoke. He told me why he came to Mazalot - the real reason - and who sent him.\" He gives you a moment to take that in. \"I did not offer him employment in any respect. Nor, as it happens, did he want it.\"",
+      "vi": "\"Dù sao đi nữa; chúng tôi đã nói chuyện. Anh ta kể cho tôi lý do thực sự anh ta tới Mazalot và ai là người cử đi.\" Ông ta dừng lại một chút để bạn thấm ý đó. \"Tôi không hề mời anh ta làm việc dưới bất kỳ hình thức nào. Và hóa ra, anh ta cũng chẳng muốn.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LKEvirensRaidJethro5": {
+      "en": "\"We come now to the crux of our dealing, captain. I know where Bornanew went next. I am willing to tell you, provided you give me my freedom.\"",
+      "vi": "\"Giờ chúng ta đi vào trọng tâm thỏa thuận, thưa thuyền trưởng. Tôi biết điểm đến tiếp theo của Bornanew. Tôi sẵn sàng nói cho ngài, với điều kiện ngài trả lại tự do cho tôi.\"",
+      "opts_en": [
+        "\"Agreed. Bornanew for your freedom.\" (truth)",
+        "\"Agreed. Bornanew for your freedom.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Đồng ý. Bornanew đổi lấy tự do của ông.\" (nói thật)",
+        "\"Đồng ý. Bornanew đổi lấy tự do của ông.\" (nói dối)"
+      ]
+    },
+    "LKEvirensRaidJethroFreeA": {
+      "en": "In response, Virens drops his cuffed hands on the table with a clunk. He looks to you expectantly.",
+      "vi": "Đáp lại, Virens đặt cạch đôi tay bị còng xuống bàn. Ông ta nhìn bạn đầy chờ đợi.",
+      "opts_en": [
+        "\"Guard, uncuff him.\""
+      ],
+      "opts_vi": [
+        "\"Lính gác, tháo còng cho ông ta.\""
+      ]
+    },
+    "LKEvirensRaidJethroFreeB": {
+      "en": "He nods slowly, watching your face.\n\nHe rubs his bruised wrists. \"I don't know the coordinates by heart. I shall need a datapad and a standard map of Mazalot.\"",
+      "vi": "Ông ta chậm rãi gật đầu, quan sát nét mặt bạn.\n\nÔng ta xoa cổ tay bầm tím. \"Tôi không nhớ thuộc lòng tọa độ. Tôi sẽ cần một chiếc máy tính bảng và bản đồ tiêu chuẩn của Mazalot.\"",
+      "opts_en": [
+        "\"Guard, get a datapad.\"",
+        "Pull out your personal datapad"
+      ],
+      "opts_vi": [
+        "\"Lính gác, lấy một chiếc máy tính bảng.\"",
+        "Rút chiếc máy tính bảng cá nhân của bạn ra"
+      ]
+    },
+    "LKEvirensRaidJethroLie": {
+      "en": "You tell him he'll go free, and he is a fool to trust you.",
+      "vi": "Bạn bảo ông ta sẽ được tự do, và ông ta thật ngốc nếu tin bạn."
+    },
+    "LKEvirensRaidJethroFree2b": {
+      "en": "He takes the datapad and manipulates the digital map with skill born of familiarity.\n\nAfter but a moment, he pushes the datapad back across the table to you. A marker has been set on a blur outside of a minor settlement in the southern hemisphere; some homestead. The Luddic settlers did not see fit to submit their names to the Mazalot Unification Authority's survey, so it is named only by a code assigned by a software interpreter.\n\n\"That is where he went after we spoke. My watchers in the transport hub have not seen him leave the municipality,\" he shrugs at this; there are other modes of transport, of course.\n\n\"You should speak with Bornanew.\"",
+      "vi": "Ông ta nhận chiếc máy tính bảng và thao tác trên bản đồ số với sự thành thạo của người quá đỗi quen thuộc.\n\nChỉ sau một thoáng, ông ta đẩy chiếc máy tính bảng ngược qua bàn về phía bạn. Một điểm đánh dấu đã được ghim lên một vùng mờ nhòe bên ngoài một khu định cư nhỏ ở nam bán cầu; một trang trại nào đó. Những người khai hoang Luddic không thấy cần nộp tên nơi ở cho cuộc khảo sát của Chính quyền Thống nhất Mazalot, nên nó chỉ được đặt tên bằng một mã số do phần mềm biên dịch tự gán.\n\n\"Đó là nơi anh ta đi tới sau khi chúng tôi nói chuyện. Tai mắt của tôi tại trạm trung chuyển vận tải chưa thấy anh ta rời khỏi khu tự quản,\" ông ta nhún vai; tất nhiên vẫn còn nhiều phương thức di chuyển khác.\n\n\"Ngài nên nói chuyện với Bornanew.\""
+    },
+    "LKEvirensRaidJethroFree3a": {
+      "opts_en": [
+        "\"Guard, take Virens to a shuttle.\"",
+        "\"Thank you.\"",
+        "\"For a Pather, you turn remarkably easily.\"",
+        "\"That wasn't so hard.\""
+      ],
+      "opts_vi": [
+        "\"Lính gác, đưa Virens ra tàu con thoi.\"",
+        "\"Cảm ơn ông.\"",
+        "\"Với một tên Pather thì ông xoay chiều dễ đến đáng ngạc nhiên đấy.\"",
+        "\"Có khó khăn gì đâu.\""
+      ]
+    },
+    "LKEvirensRaidJethroEndThanks": {
+      "en": "He simply stares at you as if this isn't worth a response.",
+      "vi": "Ông ta chỉ nhìn chằm chằm vào bạn như thể câu đó chẳng đáng để đáp lời."
+    },
+    "LKEvirensRaidJethroNotSoBad": {
+      "en": "He sighs impatiently. \"Your vision is narrow, I'm afraid. And I shall not be the man to correct it.\"",
+      "vi": "Ông ta thở dài sốt ruột. \"Tôi e rằng tầm nhìn của ngài hơi hạn hẹp. Và tôi sẽ không phải người uốn nắn nó.\""
+    },
+    "LKEvirensRaidJethroForAPather": {
+      "en": "He crosses his arms. \"I am no use to my people dead.\"",
+      "vi": "Ông ta khoanh tay lại. \"Chết rồi thì tôi chẳng giúp ích gì được cho người dân của mình.\""
+    },
+    "LKEvirensRaidJethroFree3b": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "LKEvirensRaidJethroLie2": {
+      "en": "\"Wait!\" Virens tries to stand, \"We had a deal.\"",
+      "vi": "\"Khoan đã!\" Virens cố đứng bật dậy, \"Chúng ta đã thỏa thuận rồi mà.\"",
+      "opts_en": [
+        "Shoot him",
+        "\"You're going free... into the custody of the MUA. Guard, take Virens to a shuttle.\"",
+        "Reconsider your lie"
+      ],
+      "opts_vi": [
+        "Bắn ông ta",
+        "\"Ông sẽ được tự do... trong sự giam giữ của MUA. Lính gác, đưa Virens ra tàu con thoi.\"",
+        "Cân nhắc lại lời nói dối của bạn"
+      ]
+    },
+    "LKEvirensRaidJethroLie2a": {
+      "en": "He sees your weapon and relaxes. Like he understands what you're doing, and accepts it.\n\nIt's over in a moment.",
+      "vi": "Ông ta nhìn thấy vũ khí của bạn và thả lỏng người. Như thể ông ta hiểu bạn sắp làm gì, và chấp nhận nó.\n\nMọi chuyện kết thúc trong chớp mắt.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    }
+  }
+}

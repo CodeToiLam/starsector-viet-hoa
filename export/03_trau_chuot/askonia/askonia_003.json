@@ -1,0 +1,368 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_003",
+    "count": 42
+  },
+  "items": {
+    "SD7SstartHackHubHegBack": {
+      "opts_en": [
+        "Consider your other options"
+      ],
+      "opts_vi": [
+        "Cân nhắc các lựa chọn khác"
+      ]
+    },
+    "SD7SstartHackHubTT2": {
+      "en": "Is there anyone in Tri-Tachyon you could trust? They're almost certain to use the information for their own game. Perhaps it is worth the risk.",
+      "vi": "Có ai ở Tri-Tachyon mà bạn tin tưởng được không? Họ gần như chắc chắn sẽ dùng thông tin này cho ván cờ của riêng mình. Có lẽ điều đó đáng để mạo hiểm."
+    },
+    "SD7SstartHackHubTTcom": {
+      "en": "You bear a commission of the Tri-Tachyon Corporation. This should provide an 'in' to corporate officers of influence, perhaps with access to unique black-site resources.",
+      "vi": "Bạn mang giấy ủy nhiệm của Tập đoàn Tri-Tachyon. Điều này hẳn sẽ mở ra 'cửa vào' tới những nhân vật tập đoàn có tầm ảnh hưởng, thậm chí có quyền tiếp cận những nguồn lực tuyệt mật phi pháp."
+    },
+    "SD7SstartHackHubTTcomNo": {
+      "en": "You do not bear a commission with the Tri-Tachyon Corporation, though this is no great barrier - credits and loyalty are generally considered fungible to Tri-Tachyon executives. You would need to leverage a relationship with a well-connected contact on the 'inside' to have any hope of gaining access to the Company's black-site capabilities.",
+      "vi": "Bạn không mang giấy ủy nhiệm của Tập đoàn Tri-Tachyon, dù đây cũng chẳng phải rào cản lớn - đối với các giám đốc Tri-Tachyon, Credits và lòng trung thành nhìn chung đều quy đổi được cho nhau. Bạn sẽ cần tận dụng mối quan hệ với một đầu mối có mạng lưới tốt ở 'bên trong' nếu muốn có hy vọng tiếp cận năng lực các cơ sở ngầm của Công ty."
+    },
+    "SD7SstartHackHubTTcontact": {
+      "en": "You have a contact in The Company who may be able to help. Anyone with ambition in Tri-Tachyon - and that ought to be everyone - will leap at an opportunity to get an edge on the competition, whether inside the company or out.",
+      "vi": "Bạn có một đầu mối trong Công ty có thể giúp được. Bất cứ ai có tham vọng ở Tri-Tachyon - mà đó hẳn là tất cả mọi người - đều sẽ chớp lấy cơ hội giành lợi thế trước đối thủ, dù là trong hay ngoài công ty.",
+      "opts_en": [
+        "Take the files to your Tri-Tachyon contact"
+      ],
+      "opts_vi": [
+        "Mang các tệp đến cho đầu mối Tri-Tachyon của bạn"
+      ]
+    },
+    "SD7SstartHackHubTTvip": {
+      "opts_en": [
+        "Take the files to a senior Tri-Tachyon executive"
+      ],
+      "opts_vi": [
+        "Mang các tệp đến cho một giám đốc cấp cao của Tri-Tachyon"
+      ]
+    },
+    "SD7SstartHackHubTTzgr": {
+      "en": "This matter could be of interest to Director Zunya Glamor-Rotanev. She has credits to throw around, after all, and this might be an opportunity to earn a few more.",
+      "vi": "Chuyện này có thể sẽ khiến Giám đốc Zunya Glamor-Rotanev hứng thú. Xét cho cùng, bà ta thừa Credits để vung ra, và đây biết đâu lại là cơ hội kiếm thêm vài khoản nữa.",
+      "opts_en": [
+        "Take the files to Director Glamor-Rotanev"
+      ],
+      "opts_vi": [
+        "Mang các tệp đến cho Giám đốc Glamor-Rotanev"
+      ]
+    },
+    "SD7SstartHackHubTTinesis": {
+      "en": "Faro Inesis is a consummate spymaster. He might be just the man for a job involving decryption and exploitation.",
+      "vi": "Faro Inesis là một bậc thầy tình báo lão luyện. Ông ta rất có thể là người thích hợp nhất cho phi vụ giải mã và khai thác thông tin này.",
+      "opts_en": [
+        "Take the files to Faro Inesis"
+      ],
+      "opts_vi": [
+        "Mang các tệp đến cho Faro Inesis"
+      ]
+    },
+    "SD7SstartHackHubTTarroyo": {
+      "en": "Rayan Arroyo might be persuaded of the financial benefits of decrypting key intel concerning what appears to be an increasing unstable Sindrian Diktat.",
+      "vi": "Rayan Arroyo có thể sẽ bị thuyết phục trước lợi ích tài chính từ việc giải mã tin tình báo then chốt về một Sindrian Diktat xem chừng ngày càng bất ổn.",
+      "opts_en": [
+        "Take the files to Rayan Arroyo"
+      ],
+      "opts_vi": [
+        "Mang các tệp đến cho Rayan Arroyo"
+      ]
+    },
+    "SD7SstartHackHubTTback": {
+      "opts_en": [
+        "Consider your other options"
+      ],
+      "opts_vi": [
+        "Cân nhắc các lựa chọn khác"
+      ]
+    },
+    "SD7SstartHackHubGargoyleDevSel": {
+      "en": "The hacker is mercurial, but Gargoyle's curiosity can be counted on, to say nothing of the opportunity to disgrace and annoy one or more powerful factions by revealing secrets.\n\nIt is clear, then, that you must take the ANDRADA files to Gargoyle at the Galatia Academy.\n\n(DEV or maybe Tse Franchise Station)",
+      "vi": "Tay tin tặc ấy tính khí thất thường, nhưng trí tò mò của Gargoyle thì luôn đáng tin cậy, chưa kể cơ hội làm bẽ mặt và chọc tức một hay nhiều thế lực lớn bằng cách phanh phui bí mật của chúng.\n\nVậy đã rõ, bạn phải mang các tệp ANDRADA đến cho Gargoyle tại Học viện Galatia.\n\n(DEV or maybe Tse Franchise Station)",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartHackHubGargoyleSel": {
+      "en": "The hacker is mercurial, but Gargoyle's curiosity can be counted on - to say nothing of the opportunity to disgrace and annoy one or more powerful factions by revealing their secrets.\n\nIt is clear, then, that you must take the ANDRADA files to Gargoyle.",
+      "vi": "Tay tin tặc ấy tính khí thất thường, nhưng trí tò mò của Gargoyle thì luôn đáng tin cậy - chưa kể cơ hội làm bẽ mặt và chọc tức một hay nhiều thế lực lớn bằng cách phanh phui bí mật của chúng.\n\nVậy đã rõ, bạn phải mang các tệp ANDRADA đến cho Gargoyle.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartHackArroyoSel": {
+      "en": "Rayan Arroyo would know how to exploit an intelligence breakthrough concerning the Sindrian Diktat. Shorting volatiles futures, stockpiling fuel; one way or another he'll take his cut without getting caught up in any mess.\n\nThe trick will be convincing him to pull the strings necessary to access Tri-Tachyon's AI assets. They must exist, though the Company keeps them very, very quiet in the aftermath of the two AI Wars.",
+      "vi": "Rayan Arroyo chắc chắn biết cách khai thác một đột phá tình báo về Sindrian Diktat. Bán khống hợp đồng tương lai chất dễ bay hơi, tích trữ nhiên liệu; bằng cách này hay cách khác ông ta sẽ ăn phần của mình mà không vướng vào rắc rối.\n\nKhó khăn duy nhất là thuyết phục ông ta giật dây để tiếp cận các tài sản AI của Tri-Tachyon. Chúng chắc chắn vẫn tồn tại, dù Công ty giữ kín như bưng sau hậu quả của hai cuộc Chiến tranh AI.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartHackZGRSel": {
+      "en": "Director Glamor-Rotanev seems to have set her sights higher than factional politics, but perhaps the opportunity to exploit knowledge about Macario's scheming could pique her interest.",
+      "vi": "Giám đốc Glamor-Rotanev dường như đặt tầm mắt cao hơn chuyện chính trị phe phái, nhưng biết đâu cơ hội khai thác hiểu biết về mưu đồ của Macario lại khơi gợi hứng thú của bà ta.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartHackInesisSel": {
+      "en": "Besides, Inesis' operations must be very well-funded by Director Glamor-Rotanev - and well-protected from the Company itself. If anyone can do this, Inesis can.",
+      "vi": "Hơn nữa, các chiến dịch của Inesis hẳn được Giám đốc Glamor-Rotanev tài trợ rất hậu hĩnh - và được che chắn kỹ lưỡng trước chính nội bộ Công ty. Nếu có ai làm được việc này, đó chính là Inesis.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartHackTTcontactSel": {
+      "en": "Your contact will know what to do with such important intel.",
+      "vi": "Đầu mối của bạn sẽ biết phải làm gì với nguồn tin tình báo quan trọng đến vậy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartHackTTvipSel": {
+      "en": "A high-level executive or administrator will know how to access the resources required to decrypt such important intel.",
+      "vi": "Một giám đốc hoặc quản trị viên cấp cao sẽ biết cách tiếp cận nguồn lực cần thiết để giải mã nguồn tin tình báo quan trọng đến vậy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubPLreynard": {
+      "en": "You will place your trust in the ambitions of Reynard Hannan. If he knows what's good for him he'll recognize your value.",
+      "vi": "Bạn sẽ đặt niềm tin vào tham vọng của Reynard Hannan. Nếu ông ta đủ khôn ngoan, ông ta sẽ nhận ra giá trị của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubPLhorus": {
+      "en": "You will take these files to Horus Yaribay and place your trust in him as he placed his trust in you.",
+      "vi": "Bạn sẽ mang những tệp này đến cho Horus Yaribay và đặt niềm tin vào ông ấy cũng như ông ấy đã tin tưởng bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubPLcontact": {
+      "en": "Your contact will know what to do with such important intel.",
+      "vi": "Đầu mối của bạn sẽ biết phải làm gì với nguồn tin tình báo quan trọng đến vậy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubPLsiyavong": {
+      "en": "You will take these files to Finlay Siyavong and place your trust in him to do the best thing for the Persean League.",
+      "vi": "Bạn sẽ mang những tệp này đến cho Finlay Siyavong và tin rằng ông ấy sẽ làm điều tốt nhất cho Persean League.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubPLvip": {
+      "en": "A high-level officer or administrator will know what to do with such important intel.",
+      "vi": "Một sĩ quan hoặc quản trị viên cấp cao sẽ biết phải làm gì với nguồn tin tình báo quan trọng đến vậy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubHegOrcus": {
+      "en": "If this intel is legitimate and as important as Dolos Macario acts like it is, it should prove to be an invaluable weapon to Admiral Rao.",
+      "vi": "Nếu nguồn tin tình báo này là thật và quan trọng đúng như thái độ của Dolos Macario, nó chắc chắn sẽ trở thành một thứ vũ khí vô giá trong tay Đô đốc Rao.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubHegDaud": {
+      "en": "High Hegemon Daud must recognize the value of what you'll bring him. Key intel from the heart of the Sindrian Diktat can only help his position.",
+      "vi": "High Hegemon Daud hẳn phải nhận ra giá trị của thứ bạn sắp mang tới. Tin tình báo then chốt từ ngay trái tim Sindrian Diktat chỉ có lợi cho vị thế của ông ta.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubHegContact": {
+      "en": "Your contact will know what to do with such important intel.",
+      "vi": "Đầu mối của bạn sẽ biết phải làm gì với nguồn tin tình báo quan trọng đến vậy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubHegVIP": {
+      "en": "A high-level officer or administrator will know what to do with such important intel.",
+      "vi": "Một sĩ quan hoặc quản trị viên cấp cao sẽ biết phải làm gì với nguồn tin tình báo quan trọng đến vậy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShackHubOwnAIsel": {
+      "en": "Your colony of $sd7s_aiColonyName, in the $sd7s_aiColonySystemName, has an Alpha Core safely and securely optimizing many key functions.\n\nThe 'executive consultant team' that oversees interfacing between the core and colonial operations could insert the task of analyzing the ANDRADA files into the AI's usual work queue.\n\nPerhaps it would even 'enjoy' solving this unique problem.",
+      "vi": "Thuộc địa $sd7s_aiColonyName của bạn ở $sd7s_aiColonySystemName hiện có một Alpha Core đang vận hành an toàn và bảo mật để tối ưu hóa nhiều chức năng then chốt.\n\n'Đội ngũ cố vấn điều hành' phụ trách kết nối giữa AI Core và hoạt động thuộc địa có thể chèn tác vụ phân tích các tệp ANDRADA vào hàng đợi công việc thường ngày của AI.\n\nBiết đâu nó thậm chí còn thấy 'thích thú' khi giải quyết bài toán độc đáo này."
+    },
+    "SD7SstartFinish1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SstartFinish2conv": {
+      "en": "\"Captain?\" $PersonName looks almost concerned.\n\n\"Captain $playerLastName, is this signal good? I'm getting received-confirm but... can you hear me now?\"",
+      "vi": "\"Thuyền trưởng?\" $PersonName trông gần như có chút lo ngại.\n\n\"Thuyền trưởng $playerLastName, tín hiệu có ổn không? Bên tôi báo đã xác nhận tiếp nhận nhưng... ngài có nghe tôi nói không?\"",
+      "opts_en": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ],
+      "opts_vi": [
+        "\"Ờ. Kênh rõ, tín hiệu xanh. Chắc bị trễ gói tin trong bộ đệm thôi.\""
+      ]
+    },
+    "SD7SstartFinish2convEnd": {
+      "en": "\"Glad that's resolved,\" $heOrShe says impatiently. \"You were about to say something?\"",
+      "vi": "\"May là xử lý xong rồi,\" đối phương nói với giọng thiếu kiên nhẫn. \"Ngài vừa định nói gì nhỉ?\""
+    },
+    "SD7SstartFinish2convInesis": {
+      "en": "\"Captain?\" Inesis looks perfectly patient.\n\n\"Captain $playerLastName. Checking signal.\" His eye twitches. \"Got received-confirm... can you hear me now?\"",
+      "vi": "\"Thuyền trưởng?\" Inesis trông kiên nhẫn tuyệt đối.\n\n\"Thuyền trưởng $playerLastName. Đang kiểm tra tín hiệu.\" Mắt ông ta giật nhẹ. \"Báo đã xác nhận tiếp nhận... ngài nghe rõ tôi nói chứ?\"",
+      "opts_en": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ],
+      "opts_vi": [
+        "\"Ờ. Kênh rõ, tín hiệu xanh. Chắc bị trễ gói tin trong bộ đệm thôi.\""
+      ]
+    },
+    "SD7SstartFinish2convEndInesis": {
+      "en": "\"I'm glad that's been resolved,\" $heOrShe says pleasantly. \"You were about to say something?\"",
+      "vi": "\"Tôi mừng là đã xử lý xong,\" ông ta nói bằng giọng dễ chịu. \"Ngài vừa định nói gì nhỉ?\""
+    },
+    "SD7SstartFinish2convArroyo": {
+      "en": "\"Captain?\" Arroyo looks annoyed.\n\n\"Captain $playerLastName, is this signal good? I got a received-confirm from this stupid thing... can you hear me now?\"",
+      "vi": "\"Thuyền trưởng?\" Arroyo trông bực bội.\n\n\"Thuyền trưởng $playerLastName, tín hiệu ổn không đấy? Cái thứ ngu ngốc này báo đã xác nhận tiếp nhận rồi... ngài nghe thấy tôi nói không?\"",
+      "opts_en": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ],
+      "opts_vi": [
+        "\"Ờ. Kênh rõ, tín hiệu xanh. Chắc bị trễ gói tin trong bộ đệm thôi.\""
+      ]
+    },
+    "SD7SstartFinish2convEndArroyo": {
+      "en": "\"Okay,\" $heOrShe says impatiently. \"You were about to say something?\"",
+      "vi": "\"Được rồi,\" ông ta nói với giọng thiếu kiên nhẫn. \"Ngài vừa định nói gì nhỉ?\""
+    },
+    "SD7SstartFinish2convSiyavong": {
+      "en": "\"Captain?\" Siyavong looks concerned.\n\n\"Captain $playerLastName, is this signal good? I got a received-confirm. Can you hear me now?\"",
+      "vi": "\"Thuyền trưởng?\" Siyavong trông có vẻ lo ngại.\n\n\"Thuyền trưởng $playerLastName, tín hiệu ổn chứ? Bên tôi báo đã xác nhận tiếp nhận. Ngài nghe rõ tôi nói không?\"",
+      "opts_en": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ],
+      "opts_vi": [
+        "\"Ờ. Kênh rõ, tín hiệu xanh. Chắc bị trễ gói tin trong bộ đệm thôi.\""
+      ]
+    },
+    "SD7SstartFinish2convEndSiyavong": {
+      "en": "\"I see,\" $heOrShe says with more than a tinge of skepticism. \"You were about to say... ?\"",
+      "vi": "\"Ra vậy,\" đối phương nói với không ít vẻ hoài nghi. \"Ngài vừa định nói... ?\""
+    },
+    "SD7SstartFinish2convRao": {
+      "en": "\"Captain?\" Rao looks annoyed.\n\n\"Captain $playerLastName. Is this signal good? Got received-confirm... can you hear me now?\"",
+      "vi": "\"Thuyền trưởng?\" Rao trông bực bội.\n\n\"Thuyền trưởng $playerLastName. Tín hiệu ổn không? Đã báo xác nhận tiếp nhận... ngài có nghe tôi nói không?\"",
+      "opts_en": [
+        "\"Uh. Comms clear, receiving green. Must have been a lag-spike in the buffer.\""
+      ],
+      "opts_vi": [
+        "\"Ờ. Kênh rõ, tín hiệu xanh. Chắc bị trễ gói tin trong bộ đệm thôi.\""
+      ]
+    },
+    "SD7SstartFinish2convEndRao": {
+      "en": "\"Acknowledged,\" $heOrShe says impatiently. \"You were about to say something. Speak.\"",
+      "vi": "\"Đã rõ,\" ông ta nói với giọng thiếu kiên nhẫn. \"Ngài vừa định nói gì đó. Nói đi.\""
+    },
+    "SD7SendingCheck": {
+      "en": "You've discovered the fate of each of the seven sons of Philip Andrada.\n\nScattered to the small worlds of the Persean Sector, some died by the hand of assassins, others never truly lived.\n\nBut enough survived. The blood of Andrada lives on.",
+      "vi": "Bạn đã khám phá ra số phận của từng người trong bảy người con trai của Phillip Andrada.\n\nRải rác khắp những thế giới nhỏ bé của Persean Sector, có kẻ bỏ mạng dưới tay sát thủ, có kẻ chưa từng thực sự sống một cuộc đời trọn vẹn.\n\nNhưng chừng đó vẫn đủ sống sót. Dòng máu Andrada vẫn còn tiếp nối.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7Sending1mystery": {
+      "en": "You've discovered the seven Andradas and found Macario's contingency plan for control of the Sindrian Diktat in the form of Hector Andrada. It is clear, too, that he does not fully control the situation and perhaps never did. He would have never allowed Achilles to live.\n\nHistory waits in fine balance as each presumptive heir builds strength.\n\nIt will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "vi": "Bạn đã tìm ra bảy người mang họ Andrada và phát hiện phương án dự phòng của Macario nhằm kiểm soát Sindrian Diktat dưới hình hài Hector Andrada. Cũng rõ ràng rằng gã không hoàn toàn kiểm soát được tình hình và có lẽ chưa từng làm được. Gã sẽ chẳng bao giờ để Achilles sống sót.\n\nLịch sử đang chênh vênh trên cán cân mong manh khi từng người thừa kế tiềm năng tích tụ sức mạnh.\n\nChỉ cần một mồi lửa nhỏ là xung đột sẽ bùng phát công khai.\n\nCông khai - và sớm thôi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7Sending1macario": {
+      "en": "You've discovered what so troubled Macario, and discovered his contingency plan for control of the Sindrian Diktat in the form of Hector Andrada. It is clear, too, that he does not fully control the situation and perhaps never did. He would have never allowed Achilles to live.\n\nHistory waits in fine balance as each presumptive heir builds strength.\n\nIt will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "vi": "Bạn đã khám phá ra điều khiến Macario bất an đến thế, cùng phương án dự phòng của gã nhằm kiểm soát Sindrian Diktat dưới hình hài Hector Andrada. Cũng rõ ràng rằng gã không hoàn toàn kiểm soát được tình hình và có lẽ chưa từng làm được. Gã sẽ chẳng bao giờ để Achilles sống sót.\n\nLịch sử đang chênh vênh trên cán cân mong manh khi từng người thừa kế tiềm năng tích tụ sức mạnh.\n\nChỉ cần một mồi lửa nhỏ là xung đột sẽ bùng phát công khai.\n\nCông khai - và sớm thôi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7Sending1downfall": {
+      "en": "You've discovered what so troubled Macario, and found his contingency plan for control of the Sindrian Diktat in the form of Hector Andrada. It is clear, too, that he does not fully control the situation and perhaps never did. He would have never allowed Achilles to live.\n\nHistory waits in fine balance as each presumptive heir builds strength. Macario will soon gamble everything; he will be exposed.\n\nAnd it will take very little for the conflict to ignite openly.\n\nOpenly - and soon.",
+      "vi": "Bạn đã khám phá ra điều khiến Macario bất an đến thế, cùng phương án dự phòng của gã nhằm kiểm soát Sindrian Diktat dưới hình hài Hector Andrada. Cũng rõ ràng rằng gã không hoàn toàn kiểm soát được tình hình và có lẽ chưa từng làm được. Gã sẽ chẳng bao giờ để Achilles sống sót.\n\nLịch sử đang chênh vênh trên cán cân mong manh khi từng người thừa kế tiềm năng tích tụ sức mạnh. Macario sẽ sớm đánh cược tất cả; gã sẽ tự để lộ sơ hở.\n\nVà chỉ cần một mồi lửa nhỏ là xung đột sẽ bùng phát công khai.\n\nCông khai - và sớm thôi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

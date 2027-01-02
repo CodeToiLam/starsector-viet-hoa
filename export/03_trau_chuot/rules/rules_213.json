@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_213",
+    "count": 45
+  },
+  "items": {
+    "raoMetNeriene3Lost": {
+      "en": "He pauses. \n\n\"I trust you weren't hurt too badly? The night of the ball.\"",
+      "vi": "Ông ngừng lại.\n\n\"Tôi hy vọng bạn không bị thương quá nặng? Đêm vũ hội ấy.\""
+    },
+    "raoMetNeriene3Won": {
+      "en": "\"You made some enemies that night with your display during the ball, I think.\"",
+      "vi": "\"Tôi nghĩ bạn đã gây thù chuốc oán kha khá trong đêm vũ hội đó với màn thể hiện của mình đấy.\""
+    },
+    "raoMetNeriene3Left": {
+      "en": "\"You avoided a bit of trouble that night of the ball, I think. Mostly.\"",
+      "vi": "\"Tôi nghĩ bạn đã tránh được chút rắc rối trong đêm vũ hội đó. Phần lớn là vậy.\""
+    },
+    "raoNerieneOptsWonBlade": {
+      "opts_en": [
+        "\"And easily. Those brutes did not realize that I had studied the blade.\""
+      ],
+      "opts_vi": [
+        "\"Và rất dễ dàng. Lũ cục súc đó không nhận ra rằng tôi đã luyện kiếm thuật.\""
+      ]
+    },
+    "raoNerieneOptsLostBlade": {
+      "opts_en": [
+        "\"It was a shame to lose... for I have studied the blade.\""
+      ],
+      "opts_vi": [
+        "\"Thật tiếc khi để thua... bởi tôi đã luyện kiếm thuật.\""
+      ]
+    },
+    "raoNerieneOptsLostB": {
+      "opts_en": [
+        "\"No. I've had worse.\""
+      ],
+      "opts_vi": [
+        "\"Không. Tôi từng bị nặng hơn nhiều.\""
+      ]
+    },
+    "raoNerieneOptsLostA": {
+      "opts_en": [
+        "\"No. I've had worse.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Không. Tôi từng bị nặng hơn nhiều.\" (nói dối)"
+      ]
+    },
+    "raoNerieneOptsLostC": {
+      "opts_en": [
+        "\"Just my pride, perhaps. But don't worry, it's more than recovered.\""
+      ],
+      "opts_vi": [
+        "\"Có lẽ chỉ là lòng tự tôn thôi. Nhưng đừng lo, nó đã hồi phục hơn cả trước rồi.\""
+      ]
+    },
+    "raoNerieneOptsLostD": {
+      "opts_en": [
+        "\"What matters is I stood to their insults and fought. My honor is intact.\""
+      ],
+      "opts_vi": [
+        "\"Quan trọng là tôi đã đứng lên trước lời sỉ nhục của họ và chiến đấu. Danh dự của tôi vẫn nguyên vẹn.\""
+      ]
+    },
+    "raoNerieneOptsWonA": {
+      "opts_en": [
+        "\"They chose to make me their enemy long before that night.\""
+      ],
+      "opts_vi": [
+        "\"Họ đã chọn trở thành kẻ thù của tôi từ rất lâu trước đêm đó rồi.\""
+      ]
+    },
+    "raoNerieneOptsWonB": {
+      "opts_en": [
+        "\"I simply defended my honor against some thugs.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ bảo vệ danh dự của mình trước vài tên côn đồ thôi.\""
+      ]
+    },
+    "raoNerieneOptsWonC": {
+      "opts_en": [
+        "\"Someone had to put those aristocratic bullies in their place.\""
+      ],
+      "opts_vi": [
+        "\"Phải có ai đó dạy cho lũ quý tộc bắt nạt đó một bài học.\""
+      ]
+    },
+    "raoNerieneOptsLeftA": {
+      "opts_en": [
+        "\"I did not go to House Rao to start a brawl, sir.\""
+      ],
+      "opts_vi": [
+        "\"Thưa ngài, tôi đến Gia tộc Rao không phải để gây ẩu đả.\""
+      ]
+    },
+    "raoNerieneOptsLeftB": {
+      "opts_en": [
+        "\"Did I? It was a cowardly exit.\""
+      ],
+      "opts_vi": [
+        "\"Thật sao? Đó là một màn rút lui hèn nhát.\""
+      ]
+    },
+    "raoNerieneOptsLeftC": {
+      "opts_en": [
+        "\"It was looked upon poorly, but I had to think of Neriene.\""
+      ],
+      "opts_vi": [
+        "\"Người ta đánh giá không hay, nhưng tôi phải nghĩ cho Neriene.\""
+      ]
+    },
+    "raoNerieneOptsLeftD": {
+      "opts_en": [
+        "\"It's a stupid tradition anyway. Who fights with oversized knives in this age?\""
+      ],
+      "opts_vi": [
+        "\"Dù sao cũng là một truyền thống ngu ngốc. Thời đại này còn ai đánh nhau bằng mấy con dao quá khổ nữa chứ?\""
+      ]
+    },
+    "raoNerieneSelLostA": {
+      "en": "He raises an eyebrow.\n\n\"Well. It's a mark on the Rao name that it came to that. Augusta let things get out of hand.\"\n\nOrcus Rao sighs, and looking distant, says \"I cannot apologize for her, as she's never sought my council in the matter of 'her' house.\"",
+      "vi": "Ông nhướng một bên mày.\n\n\"Chà. Chuyện đi đến mức đó là một vết nhơ cho danh tiếng nhà Rao. Augusta đã để mọi thứ vượt tầm kiểm soát.\"\n\nOrcus Rao thở dài, ánh mắt xa xăm, nói \"Tôi không thể xin lỗi thay bà ấy, vì bà ấy chưa bao giờ hỏi ý kiến tôi về việc của 'gia tộc bà ấy'.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelLostB": {
+      "en": "\"I do believe Augusta let things get out of hand, but she never sought my council in the matters of 'her' house. So I can't very well apologize for her- it's a mark on the Rao name.\"",
+      "vi": "\"Tôi thực sự tin Augusta đã để mọi thứ vượt tầm kiểm soát, nhưng bà ấy chưa bao giờ hỏi ý kiến tôi về chuyện trong 'gia tộc bà ấy'. Nên tôi chẳng thể xin lỗi thay bà ấy được - đó là một vết nhơ cho danh tiếng nhà Rao.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelLostC": {
+      "en": "A smile appears. \"I am glad to hear it.\"\n\nThe smile fades. \"But it is a mark on the Rao name that it came to that. Augusta let things get out of hand.\"\n\nOrcus Rao sighs, and looking distant, says \"I cannot apologize for her, as she's never sought my council in the matter of 'her' house.\"",
+      "vi": "Một nụ cười hiện lên. \"Tôi rất vui khi nghe vậy.\"\n\nNụ cười vụt tắt. \"Nhưng chuyện đi đến mức đó là một vết nhơ cho danh tiếng nhà Rao. Augusta đã để mọi thứ vượt tầm kiểm soát.\"\n\nOrcus Rao thở dài, ánh mắt xa xăm, nói \"Tôi không thể xin lỗi thay bà ấy, vì bà ấy chưa bao giờ hỏi ý kiến tôi về việc của 'gia tộc bà ấy'.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelLostD": {
+      "en": "\"That you did,\" he says approvingly. \"Some would say you were foolish, but it was an act of bravery to face a blooding as you did.\"\n\nHe looks aside, troubled. \"Still, it is a mark on the Rao name that it came to that. Augusta let things get out of hand. I cannot apologize for her, as she's never sought my council in the matter of 'her' house...\"",
+      "vi": "\"Bạn quả thực đã làm vậy,\" ông nói với vẻ tán thưởng. \"Một số người sẽ cho rằng bạn dại dột, nhưng đối mặt với một trận đổ máu danh dự như thế là một hành động dũng cảm.\"\n\nÔng quay mặt đi, vẻ ưu tư. \"Dẫu vậy, chuyện đi đến mức đó vẫn là một vết nhơ cho danh tiếng nhà Rao. Augusta đã để mọi thứ vượt tầm kiểm soát. Tôi không thể xin lỗi thay bà ấy, vì bà ấy chưa bao giờ hỏi ý kiến tôi về việc của 'gia tộc bà ấy'...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelWonA": {
+      "en": "\"Mm. I suppose the fact that it wasn't truly a personal matter is little consolation for the provocation which Augusta allowed in 'our' family home.\"\n\nOrcus Rao sighs, and looks distant for a moment. \"But I won't apologize for her. She's never sought my council in the matters of 'her' house...\"",
+      "vi": "\"Ừm. Tôi cho rằng việc đó vốn không phải chuyện thù oán cá nhân cũng chẳng an ủi được bao nhiêu cho sự khiêu khích mà Augusta đã cho phép xảy ra ngay trong 'tư gia của chúng tôi'.\"\n\nOrcus Rao thở dài, ánh mắt xa xăm một thoáng. \"Nhưng tôi sẽ không xin lỗi thay bà ấy. Bà ấy chưa bao giờ hỏi ý kiến tôi về việc trong 'gia tộc bà ấy'...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelWonA2": {
+      "en": "\"Regardless,\" he claps his hands together. \"The seasonal ball is a lovely time to visit Eventide, and I recall such occasions at House Rao fondly. Setting aside the unpleasantness, I'm sure there was some proper revelry.\"",
+      "vi": "\"Dù sao đi nữa,\" ông vỗ hai tay vào nhau. \"Vũ hội theo mùa là dịp tuyệt đẹp để ghé thăm Eventide, và tôi vẫn nhớ rất rõ những dịp như vậy tại Gia tộc Rao. Gác lại sự khó chịu đó sang một bên, tôi chắc chắn vẫn có những cuộc vui ra trò.\""
+    },
+    "raoNerieneSelWonC": {
+      "en": "\"And impressively so, I hear. Not from Neriene, of course.\" He smirks. Though there's a touch of... sadness? He speaks before you're certain.\n\n\"Though mind, captain, those were no mere 'thugs'. The Cardonas hold a grudge, and one of their own sits on the Strategic Assembly.\"",
+      "vi": "\"Và rất ấn tượng nữa, tôi nghe nói thế. Dĩ nhiên không phải từ Neriene.\" Ông cười nhếch mép. Dẫu có thoáng chút... buồn bã chăng? Ông đã nói tiếp trước khi bạn kịp chắc chắn.\n\n\"Nhưng hãy nhớ, thuyền trưởng, họ không chỉ là lũ 'côn đồ' đâu. Nhà Cardona thù dai lắm, và một người trong số họ ngồi trong Hội đồng Chiến lược đấy.\"",
+      "opts_en": [
+        "\"The Strategic Assembly of the Hegemony? That could be inconvenient.\"",
+        "\"I'm not worried about the Strategic Assembly.\""
+      ],
+      "opts_vi": [
+        "\"Hội đồng Chiến lược của Hegemony ư? Chuyện đó có thể gây phiền phức đấy.\"",
+        "\"Tôi chẳng lo về Hội đồng Chiến lược đâu.\""
+      ]
+    },
+    "raoNerieneSelWonC2a": {
+      "en": "\"It could,\" Rao concedes. \"Though they're a faction known to have little favor from Baikal.\" His eyes dart to you, \"The High Hegemon of course. Nonetheless, he must make concessions from time to time...\"\n\nHe pauses, thoughtful. \"Say what you will of Baikal. He won't do it lightly, but he knows when to sacrifice a pawn.\"",
+      "vi": "\"Có thể lắm,\" Rao thừa nhận. \"Dù phe đó nổi tiếng chẳng được lòng Baikal mấy.\" Mắt ông liếc sang bạn, \"High Hegemon ấy mà. Tuy nhiên, thỉnh thoảng ông ấy vẫn phải nhân nhượng...\"\n\nÔng ngừng lại, trầm ngâm. \"Nói gì về Baikal cũng được. Ông ấy không hành động tùy tiện đâu, nhưng ông ấy biết lúc nào cần thí một quân tốt.\"",
+      "opts_en": [
+        "\"I'll keep that in mind.\"",
+        "\"What's a 'pawn'?\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ ghi nhớ điều đó.\"",
+        "\"'Quân tốt' là gì?\""
+      ]
+    },
+    "raoNerieneSelWonC2a2a": {
+      "en": "He waits a moment, his look grim. As if he might say more. But he holds back, quite deliberately.",
+      "vi": "Ông chờ một thoáng, sắc mặt nghiêm trọng. Như thể định nói thêm điều gì. Nhưng ông cố tình kìm lại."
+    },
+    "raoNerieneSelWonC2a2b": {
+      "en": "\"Someone easily spent when the cost is dear,\" he says. \"They are not generally aware of their status.\"\n\nHe waits out the moment, his look grim. As if he might say more. But he holds back, quite deliberately.",
+      "vi": "\"Một kẻ dễ dàng bị đem ra tiêu hao khi cái giá trở nên đắt đỏ,\" ông nói. \"Thường thì họ chẳng hề hay biết địa vị của mình.\"\n\nÔng lặng đi một thoáng, sắc mặt nghiêm trọng. Như thể định nói thêm điều gì. Nhưng ông cố tình kìm lại."
+    },
+    "raoNerieneSelWonC2b": {
+      "en": "Rao seems to examine you. \"I have always found that putting an enemy out of mind is like walking into an ambush of your own making.\"\n\nHe shrugs, \"But perhaps you'll be lucky.\" He gets a sly look. \"I was.\"",
+      "vi": "Rao dường như đang quan sát kỹ bạn. \"Tôi luôn thấy rằng gạt một kẻ thù ra khỏi đầu cũng giống như tự bước vào ổ phục kích do chính mình dựng lên vậy.\"\n\nÔng nhún vai, \"Nhưng biết đâu bạn sẽ gặp may.\" Ánh mắt ông thoáng vẻ tinh ranh. \"Tôi thì đã gặp may.\"",
+      "opts_en": [
+        "\"I'll watch my back.\"",
+        "\"I'll be sure to decline the next invitation to House Rao's seasonal ball.\"",
+        "\"'Perhaps'? I'm counting on it!\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ coi chừng sau lưng mình.\"",
+        "\"Tôi chắc chắn sẽ từ chối lời mời tới vũ hội mùa tới của Gia tộc Rao.\"",
+        "\"'Biết đâu' ư? Tôi đang trông cậy vào nó đấy!\""
+      ]
+    },
+    "raoNerieneSelWonC3a": {
+      "en": "He nods. \"To be true, it was Augusta who should never have allowed that to happen. The seasonal ball is a lovely time to visit Eventide, and I recall such occasions at House Rao fondly. Setting aside the unpleasantness, I'm sure there was some proper revelry.\"",
+      "vi": "Ông gật đầu. \"Nói thật lòng, chính Augusta lẽ ra không bao giờ nên để chuyện đó xảy ra. Vũ hội theo mùa là dịp tuyệt đẹp để ghé thăm Eventide, và tôi vẫn nhớ rất rõ những dịp như vậy tại Gia tộc Rao. Gác lại sự khó chịu đó sang một bên, tôi chắc chắn vẫn có những cuộc vui ra trò.\""
+    },
+    "raoNerieneSelWonC3b": {
+      "en": "He laughs. \"Even with Augusta doing her best to spoil it, I recall such times at House Rao fondly. Setting aside the unpleasantness, I'm sure there was some proper revelry.\"",
+      "vi": "Ông bật cười. \"Ngay cả khi Augusta cố hết sức phá hỏng nó, tôi vẫn nhớ rất rõ những dịp như thế tại Gia tộc Rao. Gác lại sự khó chịu đó sang một bên, tôi chắc chắn vẫn có những cuộc vui ra trò.\""
+    },
+    "raoNerieneSelWonC3c": {
+      "en": "Orcus Rao shakes his head. \"It's clear you're of your own mind. So let us speak of other matters.\"",
+      "vi": "Orcus Rao lắc đầu. \"Rõ ràng bạn có chính kiến riêng. Vậy hãy nói chuyện khác thôi.\""
+    },
+    "raoNerieneSelWonD": {
+      "en": "\"You have? Neriene made no mention.\" He leans forward. \"How interesting. It is something of a lost art outside of the more traditional families of Eventide.\"\n\n\"Tell me, do you prefer the Hadi-style hilt or the Andreas?",
+      "vi": "\"Bạn luyện rồi sao? Neriene chẳng nhắc gì cả.\" Ông nghiêng người tới trước. \"Thú vị thật. Đó gần như là môn nghệ thuật thất truyền bên ngoài các gia tộc cổ ở Eventide.\"\n\n\"Nói tôi nghe, bạn chuộng chuôi kiếm kiểu Hadi hay Andreas hơn?\"",
+      "opts_en": [
+        "\"Hadi, naturally. I'm a little old-school that way.\"",
+        "\"Andreas, of course. The flexibility is paramount.\"",
+        "\"The Jung-Sook, actually. I believe it's been unfairly discounted.\""
+      ],
+      "opts_vi": [
+        "\"Tất nhiên là Hadi. Tôi có hơi cổ điển ở khoản đó.\"",
+        "\"Andreas, dĩ nhiên rồi. Linh hoạt mới là tối thượng.\"",
+        "\"Thực ra là Jung-Sook. Tôi tin nó đang bị đánh giá thấp oan uổng.\""
+      ]
+    },
+    "raoNerieneSelWonDa": {
+      "en": "\"The Hadi is a fine choice, and my own in fact,\" he says, pleased. \"Now let me tell you...\"",
+      "vi": "\"Hadi là một lựa chọn tuyệt vời, và thực ra cũng là lựa chọn của chính tôi,\" ông nói, có vẻ hài lòng. \"Giờ để tôi kể bạn nghe...\""
+    },
+    "raoNerieneSelWonDb": {
+      "en": "He gives a laugh. \"I daresay, $playerSirOrMadam, I am not the least bit surprised to hear you say that. Let me tell you...\"",
+      "vi": "Ông bật cười. \"Tôi dám chắc, $playerSirOrMadam, tôi chẳng lấy làm ngạc nhiên chút nào khi nghe câu đó đâu. Để tôi kể bạn nghe...\""
+    },
+    "raoNerieneSelWonDc": {
+      "en": "\"How unusual!\" He looks perplexed, and intrigued.\n\n\"I've only ever met one, maybe two, who shared your preference, but let me tell you...\" ",
+      "vi": "\"Lạ thật đấy!\" Ông trông vừa bối rối vừa thích thú.\n\n\"Tôi mới chỉ gặp một, cùng lắm là hai người có cùng sở thích với bạn, nhưng để tôi kể bạn nghe...\""
+    },
+    "raoNerieneSelWonD2": {
+      "en": "* * *\n\nYou proceed to have a lengthy discussion on the finer points of hardware and technique with Orcus Rao.\n\nHe is more than an enthusiast, showing great depths of knowledge and obvious practical experience on the subject. Your own perspective is a worthy match for his, and you find that you have more to agree than disagree about. \n\nIt is satisfying to meet a mind as sharp as Rao's on a favored subject. The feeling is mutual, you can tell. ",
+      "vi": "* * *\n\nBạn bước vào một cuộc thảo luận dài về những điểm tinh tế của vũ khí và kỹ thuật cùng Orcus Rao.\n\nÔng không chỉ là một người đam mê suông, mà còn thể hiện kiến thức sâu rộng cùng kinh nghiệm thực chiến rõ ràng trong lĩnh vực này. Góc nhìn của chính bạn hoàn toàn xứng tầm với ông, và bạn nhận ra hai người đồng tình với nhau nhiều hơn là bất đồng.\n\nThật thỏa mãn khi gặp một trí óc sắc bén như Rao về một chủ đề ưa thích. Bạn có thể thấy cảm giác ấy là từ cả hai phía.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelWonD3": {
+      "en": "After some time, your talk lulls. Admiral Rao speaks, idly, \"How ever did we get here?\"",
+      "vi": "Sau một hồi, cuộc trò chuyện lắng xuống. Đô đốc Rao buông lời bâng quơ, \"Làm thế nào mà chúng ta lại đi tới chủ đề này nhỉ?\"",
+      "opts_en": [
+        "\"The duel.\""
+      ],
+      "opts_vi": [
+        "\"Trận đấu tay đôi.\""
+      ]
+    },
+    "raoNerieneSelWonD4": {
+      "en": "\"Of course,\" he says with a sigh.",
+      "vi": "\"Phải rồi,\" ông nói kèm một tiếng thở dài."
+    },
+    "raoNerieneSelLeftA": {
+      "en": "\"To your credit, captain, I'm sure,\" he says. \"Though it is a mark on the Rao name that it came to that. Augusta let things get out of hand.\"\n\nOrcus Rao sighs, and looking distant, says \"I cannot apologize for her, as she's never sought my council in the matter of 'her' house.\"",
+      "vi": "\"Đáng khen cho bạn, thuyền trưởng, tôi chắc chắn thế,\" ông nói. \"Dù chuyện đi đến mức đó là một vết nhơ cho danh tiếng nhà Rao. Augusta đã để mọi thứ vượt tầm kiểm soát.\"\n\nOrcus Rao thở dài, ánh mắt xa xăm, nói \"Tôi không thể xin lỗi thay bà ấy, vì bà ấy chưa bao giờ hỏi ý kiến tôi về việc của 'gia tộc bà ấy'.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelLeftAz2": {
+      "en": "\"Still. I recall such times at House Rao fondly. Setting aside the unpleasantness, I'm sure there was some proper revelry.\"",
+      "vi": "\"Dẫu vậy. Tôi vẫn nhớ rất rõ những dịp như thế tại Gia tộc Rao. Gác lại sự khó chịu đó sang một bên, tôi chắc chắn vẫn có những cuộc vui ra trò.\""
+    },
+    "raoNerieneSelLeftA2a": {
+      "en": "He pauses. \"At least, that is how Neriene described it.\"\n\nHe's watching you closely.",
+      "vi": "Ông ngừng lại. \"Ít nhất, đó là cách Neriene mô tả.\"\n\nÔng đang quan sát bạn rất kỹ.",
+      "opts_en": [
+        "\"Then she spoke to you... about me?\"",
+        "\"Not my concern.\""
+      ],
+      "opts_vi": [
+        "\"Vậy cô ấy đã kể với ông... về tôi à?\"",
+        "\"Không phải việc của tôi.\""
+      ]
+    },
+    "raoNerieneSelLeftA2b": {
+      "en": "He pauses a moment. \"Though Neriene doesn't quite see it that way. She had... some words.\"",
+      "vi": "Ông ngừng lại một thoáng. \"Dù Neriene không hẳn nhìn nhận theo cách đó. Con bé có nói... vài lời.\"",
+      "opts_en": [
+        "\"Bad words?\"",
+        "\"Not my concern.\""
+      ],
+      "opts_vi": [
+        "\"Những lời không hay à?\"",
+        "\"Không phải việc của tôi.\""
+      ]
+    },
+    "raoNerieneSelLeftA2bb": {
+      "en": "He pauses a moment. \"And about you- Neriene was not entirely forthcoming. She had... words.\"",
+      "vi": "Ông ngừng lại một thoáng. \"Còn về bạn - Neriene không hoàn toàn cởi mở. Con bé có nói... vài lời.\"",
+      "opts_en": [
+        "\"Bad words?\"",
+        "\"Not my concern.\""
+      ],
+      "opts_vi": [
+        "\"Những lời không hay à?\"",
+        "\"Không phải việc của tôi.\""
+      ]
+    },
+    "raoNerieneSelLeftA2c": {
+      "en": "He pauses. \"At least, that is how Neriene described it.\"",
+      "vi": "Ông ngừng lại. \"Ít nhất, đó là cách Neriene mô tả.\"",
+      "opts_en": [
+        "\"She spoke to you about... that evening?\"",
+        "\"Not my concern.\""
+      ],
+      "opts_vi": [
+        "\"Cô ấy đã kể với ông về... buổi tối hôm đó à?\"",
+        "\"Không phải việc của tôi.\""
+      ]
+    },
+    "raoNerieneSelLeftB": {
+      "en": "He half-shrugs, his expression charitable despite the fact that he appears to agree with your words.\n\n\"I heard that certain young men were keen to provoke you to a confrontation. It is a mark upon the House of Rao that it was allowed to go as far as it did.\"",
+      "vi": "Ông hơi nhún vai, vẻ mặt khoan dung dù dường như đồng tình với lời bạn nói.\n\n\"Tôi nghe nói một vài thanh niên rất hăng hái khiêu khích bạn đối đầu. Để chuyện đi xa đến vậy là một vết nhơ đối với Gia tộc Rao.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoNerieneSelLeftC": {
+      "en": "\"Oh, I assure you it was a wasted gesture. Neriene Rao can handle herself- with the blade, or without.\"\n\nHe looks away, smiling. It quickly fades.",
+      "vi": "\"Ồ, tôi đảm bảo với bạn đó là một cử chỉ thừa thãi. Neriene Rao có thể tự lo cho bản thân - có kiếm hay không có kiếm cũng thế.\"\n\nÔng ngoảnh đi, mỉm cười. Nụ cười nhanh chóng tắt lịm.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

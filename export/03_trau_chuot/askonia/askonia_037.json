@@ -1,0 +1,448 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_037",
+    "count": 60
+  },
+  "items": {
+    "SD7SachillesStartHubCopt": {
+      "opts_en": [
+        "\"Your life is in danger, lieutenant. I'm here to help you.\""
+      ],
+      "opts_vi": [
+        "\"Tính mạng anh đang gặp nguy hiểm, trung úy. Tôi ở đây để giúp anh.\""
+      ]
+    },
+    "SD7SachillesStartHubDopt": {
+      "opts_en": [
+        "\"Your life is in danger, lieutenant. I'm here to help you.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tính mạng anh đang gặp nguy hiểm, trung úy. Tôi ở đây để giúp anh.\" (nói dối)"
+      ]
+    },
+    "SD7SachillesStartHubEopt": {
+      "opts_en": [
+        "\"You're a clone of Philip Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Anh là bản sao nhân bản của Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesBarFight": {
+      "en": "He looks over you for a long moment before responding.\n\n\"That's what lots of people heard.\"",
+      "vi": "Anh ta đánh giá bạn một lúc lâu trước khi đáp lời.\n\n\"Đó là chuyện rất nhiều người đã nghe.\"",
+      "opts_en": [
+        "\"You're saying it didn't happen?\""
+      ],
+      "opts_vi": [
+        "\"Ý anh là chuyện đó không xảy ra sao?\""
+      ]
+    },
+    "SD7SachillesBarFightB": {
+      "en": "He looks over you for a long moment before responding.\n\n\"They told everyone it was a bar fight.\" After another pause, he speaks, \"What is it you want, spacer.\"\n\nThe latent irritation makes his question into a demand: explain yourself.",
+      "vi": "Anh ta đánh giá bạn một lúc lâu trước khi đáp lời.\n\n\"Họ nói với mọi người đó là một vụ ẩu đả ở quán bar.\" Sau một khoảng dừng nữa, anh ta lên tiếng, \"Ngươi muốn gì, dân vũ trụ.\"\n\nSự bực dọc ẩn giấu biến câu hỏi của anh ta thành một mệnh lệnh: giải thích đi."
+    },
+    "SD7SachillesBarFight2": {
+      "en": "\"Not like that.\" He pauses for a moment, then says, \"What is it you want, spacer.\"\n\nThe latent irritation makes his question into a demand: explain yourself.",
+      "vi": "\"Không phải theo kiểu đó.\" Anh ta dừng lại một thoáng, rồi nói, \"Ngươi muốn gì, dân vũ trụ.\"\n\nSự bực dọc ẩn giấu biến câu hỏi của anh ta thành một mệnh lệnh: giải thích đi."
+    },
+    "SD7SachillesStartHubAsel": {
+      "en": "\"I am well aware,\" he says, unflinching.\n\n\"And who are you to come here, to Yesod, and tell me this?\"",
+      "vi": "\"Tôi biết rất rõ,\" anh ta đáp, không hề nao núng.\n\n\"Và ngài là ai mà tới tận Yesod này để nói với tôi điều đó?\""
+    },
+    "SD7SachillesWarnYouOptsA": {
+      "opts_en": [
+        "\"Did someone already come for you? An assassin?\""
+      ],
+      "opts_vi": [
+        "\"Đã có kẻ tìm tới anh rồi phải không? Một tên sát thủ?\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsB": {
+      "opts_en": [
+        "\"That was one assassin. Do you have any idea what you're up against?\""
+      ],
+      "opts_vi": [
+        "\"Đó mới chỉ là một tên sát thủ. Anh có hình dung nổi mình đang đối đầu với thứ gì không?\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsC": {
+      "opts_en": [
+        "\"I am $playerName. The question is who you are.\""
+      ],
+      "opts_vi": [
+        "\"Tôi là $playerName. Câu hỏi phải là anh là ai.\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsD": {
+      "opts_en": [
+        "\"Because you're a clone of Philip Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Bởi vì anh là bản sao nhân bản của Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesWarnYouOptsE": {
+      "opts_en": [
+        "\"I am $playerName. And you know you're a clone of Philip Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Tôi là $playerName. Và anh biết rõ mình là bản sao nhân bản của Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesAlready": {
+      "en": "He tilts his head ever so slightly, gaze locked through the comms.\n\nMaking a point of giving you no answer.",
+      "vi": "Anh ta khẽ nghiêng đầu rất nhẹ, ánh mắt khóa chặt qua đường truyền.\n\nCố tình không cho bạn bất kỳ câu trả lời nào."
+    },
+    "SD7SachillesHelpYou": {
+      "en": "\"Help me.\" His words are deadpan, unbelieving.\n\n\"Why would you help me? Who even are you?\"",
+      "vi": "\"Giúp tôi.\" Giọng anh ta lạnh tanh, đầy ngờ vực.\n\n\"Tại sao ngài lại giúp tôi? Mà ngài thậm chí là ai?\""
+    },
+    "SD7SachillesHelpYouLie": {
+      "en": "\"Help me.\" His words are deadpan, unbelieving.\n\n\"Why would you help me? Who even are you?\"",
+      "vi": "\"Giúp tôi.\" Giọng anh ta lạnh tanh, đầy ngờ vực.\n\n\"Tại sao ngài lại giúp tôi? Mà ngài thậm chí là ai?\""
+    },
+    "SD7SachillesWho1": {
+      "opts_en": [
+        "\"I am $playerName. The question is, who are you.\"",
+        "\"Because you're a clone of Philip Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Tôi là $playerName. Câu hỏi là, anh là ai.\"",
+        "\"Bởi vì anh là bản sao nhân bản của Philip Andrada.\""
+      ]
+    },
+    "SD7SachillesWho2": {
+      "en": "His eyes drill into you.\n\nIt's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.\n\nHe knows.",
+      "vi": "Ánh mắt anh ta xoáy sâu vào bạn.\n\nĐó chính là cái nhìn dữ dội kiểu Andrada, quen thuộc từ các đoạn phim tuyên truyền ba chiều. Tự tin đến mức ngạo mạn. Đôi mắt từng dõi theo những hạm đội bốc cháy trên bầu trời Askonia.\n\nAnh ta đã biết."
+    },
+    "SD7SachillesWho2know": {
+      "en": "His eyes drill into you.\n\nIt's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.",
+      "vi": "Ánh mắt anh ta xoáy sâu vào bạn.\n\nĐó chính là cái nhìn dữ dội kiểu Andrada, quen thuộc từ các đoạn phim tuyên truyền ba chiều. Tự tin đến mức ngạo mạn. Đôi mắt từng dõi theo những hạm đội bốc cháy trên bầu trời Askonia."
+    },
+    "SD7SachillesSiyavong": {
+      "en": "\"Everyone is someone's pawn, captain,\" he says. A touch of amusement appears on his lips. \"Until they're not.\"\n\nHis eyes drill into you. It's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.",
+      "vi": "\"Ai mà chẳng là con tốt của ai đó, thuyền trưởng,\" anh ta nói. Một thoáng thích thú vương trên môi. \"Cho đến khi họ không còn là con tốt nữa.\"\n\nÁnh mắt anh ta xoáy sâu vào bạn. Đó chính là cái nhìn dữ dội kiểu Andrada, quen thuộc từ các đoạn phim tuyên truyền ba chiều. Tự tin đến mức ngạo mạn. Đôi mắt từng dõi theo những hạm đội bốc cháy trên bầu trời Askonia."
+    },
+    "SD7SachillesWhoOptsA": {
+      "opts_en": [
+        "\"Did Fleet Intelligence tell you? Was it Siyavong?\""
+      ],
+      "opts_vi": [
+        "\"Tình báo Hạm đội đã nói cho anh biết à? Có phải Siyavong không?\""
+      ]
+    },
+    "SD7SachillesWhoOptsB": {
+      "opts_en": [
+        "\"You already know, don't you.\""
+      ],
+      "opts_vi": [
+        "\"Anh đã biết rồi, phải không.\""
+      ]
+    },
+    "SD7SachillesTellBlood1": {
+      "en": "He barely reacts to your assertion.\n\nInstead, his eyes drill into you. It's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.",
+      "vi": "Anh ta hầu như không phản ứng gì trước lời khẳng định của bạn.\n\nThay vào đó, ánh mắt anh ta xoáy sâu vào bạn. Đó chính là cái nhìn dữ dội kiểu Andrada, quen thuộc từ các đoạn phim tuyên truyền ba chiều. Tự tin đến mức ngạo mạn. Đôi mắt từng dõi theo những hạm đội bốc cháy trên bầu trời Askonia.",
+      "opts_en": [
+        "\"You... already know. Of course you do.\""
+      ],
+      "opts_vi": [
+        "\"Anh... đã biết rồi. Tất nhiên là anh biết.\""
+      ]
+    },
+    "SD7SachillesTellClone1": {
+      "en": "He barely reacts to your revelation.\n\nInstead, his eyes drill into you. It's that intense Andrada look, familiar from the propaganda holos. Self-confident to the point of hubris. The eyes that watched as fleets burned in the skies of Askonia.",
+      "vi": "Anh ta hầu như không phản ứng gì trước tiết lộ của bạn.\n\nThay vào đó, ánh mắt anh ta xoáy sâu vào bạn. Đó chính là cái nhìn dữ dội kiểu Andrada, quen thuộc từ các đoạn phim tuyên truyền ba chiều. Tự tin đến mức ngạo mạn. Đôi mắt từng dõi theo những hạm đội bốc cháy trên bầu trời Askonia.",
+      "opts_en": [
+        "\"You already know.\""
+      ],
+      "opts_vi": [
+        "\"Anh đã biết rồi.\""
+      ]
+    },
+    "SD7SachillesTellClone2": {
+      "en": "The touch of a self-satisfied smile appears on his lips, and Achilles nods; a gesture of respect for catching on.\n\n\"I suspected,\" he says. \"So did Fleet Intel, for some time. Their agent contacted me and confirmed it.\"",
+      "vi": "Thoáng một nụ cười tự đắc xuất hiện trên môi, và Achilles gật đầu; một cử chỉ tôn trọng vì bạn đã hiểu ra.\n\n\"Tôi đã nghi ngờ,\" anh ta nói. \"Tình báo Hạm đội cũng vậy, từ lâu rồi. Đặc vụ của họ đã liên hệ và xác nhận với tôi.\""
+    },
+    "SD7SachillesFinlayTell": {
+      "en": "The touch of a self-satisfied smile appears. Achilles nods; a gesture of respect for catching on so quickly.\n\n\"I suspected,\" he says. \"So did Fleet Intel, for quite some time. Siyavong confirmed it when he finally contacted me.\"",
+      "vi": "Thoáng một nụ cười tự đắc xuất hiện. Achilles gật đầu; một cử chỉ tôn trọng vì bạn đã nắm bắt quá nhanh.\n\n\"Tôi đã nghi ngờ,\" anh ta nói. \"Tình báo Hạm đội cũng vậy, từ khá lâu rồi. Siyavong đã xác nhận khi ông ta cuối cùng chịu liên hệ với tôi.\""
+    },
+    "SD7SachillesOutOptsSDblood": {
+      "opts_en": [
+        "\"You've the blood of Andrada. Do you understand what that means?\""
+      ],
+      "opts_vi": [
+        "\"Anh mang dòng máu của Andrada. Anh có hiểu chuyện đó có ý nghĩa thế nào không?\""
+      ]
+    },
+    "SD7SachillesOutOptsSDCom": {
+      "opts_en": [
+        "\"The Sindrian Diktat needs a leader. You could be the one.\""
+      ],
+      "opts_vi": [
+        "\"Sindrian Diktat cần một người lãnh đạo. Anh có thể là người đó.\""
+      ]
+    },
+    "SD7SachillesOutOptsPerCom": {
+      "opts_en": [
+        "\"You need to go into hiding. Fleet Intel is sure to help you.\""
+      ],
+      "opts_vi": [
+        "\"Anh cần phải lẩn trốn. Tình báo Hạm đội chắc chắn sẽ giúp anh.\""
+      ]
+    },
+    "SD7SachillesOutOptsFleetIntTT": {
+      "opts_en": [
+        "\"You can't do this without serious financial backing, Achilles.\""
+      ],
+      "opts_vi": [
+        "\"Anh không thể làm chuyện này nếu thiếu hậu thuẫn tài chính nghiêm túc đâu, Achilles.\""
+      ]
+    },
+    "SD7SachillesOutOptsFleetInt": {
+      "opts_en": [
+        "\"Kazeron is going to use you up. Like it uses everyone.\"",
+        "\"You're going to need help, Achilles. Allies.\""
+      ],
+      "opts_vi": [
+        "\"Kazeron sẽ vắt kiệt anh. Giống như cách họ lợi dụng tất cả mọi người.\"",
+        "\"Anh sẽ cần sự giúp đỡ đấy, Achilles. Cần đồng minh.\""
+      ]
+    },
+    "SD7SachillesOutOptsFleetFallback": {
+      "opts_en": [
+        "\"Kazeron is going to use you up. Like it uses everyone.\"",
+        "\"You're going to need help, Achilles. Allies.\""
+      ],
+      "opts_vi": [
+        "\"Kazeron sẽ vắt kiệt anh. Giống như cách họ lợi dụng tất cả mọi người.\"",
+        "\"Anh sẽ cần sự giúp đỡ đấy, Achilles. Cần đồng minh.\""
+      ]
+    },
+    "SD7SachillesOutOpts": {
+      "opts_en": [
+        "\"Is the Persean League going to back you? Do you trust them?\""
+      ],
+      "opts_vi": [
+        "\"Persean League có định hậu thuẫn cho anh không? Anh có tin họ không?\""
+      ]
+    },
+    "SD7SachillesOutOptsHegCom": {
+      "opts_en": [
+        "\"You need to go into hiding. The Hegemony would be willing to assist.\""
+      ],
+      "opts_vi": [
+        "\"Anh cần phải lẩn trốn. Hegemony sẵn sàng hỗ trợ.\""
+      ]
+    },
+    "SD7SachillesOutOptsHector": {
+      "opts_en": [
+        "\"Another one of you is already making a move. Macario's pawn.\""
+      ],
+      "opts_vi": [
+        "\"Một người khác giống anh đã bắt đầu hành động rồi. Con tốt của Macario.\""
+      ]
+    },
+    "SD7SachOutOptsUse": {
+      "en": "\"Let them try,\" he says softly.",
+      "vi": "\"Cứ để họ thử xem,\" anh ta nói khẽ."
+    },
+    "SD7SachOutOptsAlliesB": {
+      "en": "His brow raises fractionally, as if to say, you?",
+      "vi": "Lông mày anh ta khẽ nhướng lên một chút, như muốn hỏi, ngài á?"
+    },
+    "SD7SachOutOptsAllies": {
+      "en": "His brow raises fractionally, as if to say, you?",
+      "vi": "Lông mày anh ta khẽ nhướng lên một chút, như muốn hỏi, ngài á?"
+    },
+    "SD7SachOutOptsTrust": {
+      "en": "He does not answer; his expression is stern.",
+      "vi": "Anh ta không trả lời; vẻ mặt nghiêm nghị."
+    },
+    "SD7SachOutOptsHide": {
+      "en": "\"I will not hide.\"",
+      "vi": "\"Tôi sẽ không lẩn trốn.\""
+    },
+    "SD7SachOutOptsHeg": {
+      "en": "\"The Hegemony,\" he says with a scowl. \"Don't be naive. I will not hide.\"\n\nHe re-examines you.",
+      "vi": "\"Hegemony sao,\" anh ta cau có nói. \"Đừng ngây thơ thế. Tôi sẽ không lẩn trốn.\"\n\nAnh ta đánh giá lại bạn."
+    },
+    "SD7SachOutOptsLeader": {
+      "en": "His expression is level, and stern.",
+      "vi": "Vẻ mặt anh ta điềm tĩnh và nghiêm nghị."
+    },
+    "SD7SachOutOptsLeaderB": {
+      "en": "His expression is level, and stern. Truly a young Andrada in the flesh.",
+      "vi": "Vẻ mặt anh ta điềm tĩnh và nghiêm nghị. Quả thực là một Andrada thời trẻ bằng xương bằng thịt."
+    },
+    "SD7SachOutOptsMacario": {
+      "en": "His lip twitches once, but he remains collected.",
+      "vi": "Môi anh ta giật nhẹ một cái, nhưng anh ta vẫn giữ nguyên vẻ điềm tĩnh."
+    },
+    "SD7SachOutSDcom": {
+      "en": "\"I am going to ask you a question.\" He asserts his right to shift the conversation, lifting his gaze slightly.\n\n\"I know you bear a commission of the Sindrian Diktat. A pledge of loyalty to the Supreme Executor, my father.\"\n\n\"I understand that he is insensible and close to death.\"\n\nAchilles betrays no particular emotion as he says this.\n\n\"When the time comes, will you honor your pledge - to me? Don't answer yet,\" he says sharply. \"It would be premature.\"",
+      "vi": "\"Tôi sẽ hỏi ngài một câu.\" Anh ta giành lấy quyền xoay chuyển cuộc trò chuyện, hơi ngẩng mắt lên.\n\n\"Tôi biết ngài mang giấy ủy nhiệm của Sindrian Diktat. Một lời thề trung thành với Đấng Chấp chính Tối cao, cha tôi.\"\n\n\"Tôi hiểu rằng ông ấy đang bất tỉnh và cận kề cái chết.\"\n\nAchilles không để lộ cảm xúc đặc biệt nào khi nói điều này.\n\n\"Khi thời khắc đến, ngài có giữ trọn lời thề đó - với tôi không? Đừng trả lời vội,\" anh ta nói sắc lạnh. \"Còn quá sớm.\"",
+      "opts_en": [
+        "Continue",
+        "\"Yes! I pledge to you!\""
+      ],
+      "opts_vi": [
+        "Tiếp tục",
+        "\"Có! Tôi xin thề trung thành với ngài!\""
+      ]
+    },
+    "SD7SachOut1": {
+      "en": "\"We should meet,\" he says. \"I find you can only truly sense one's measure in the flesh.\"\n\nHe holds up a hand. \"A public place. On Yesod Station.\"",
+      "vi": "\"Chúng ta nên gặp mặt,\" anh ta nói. \"Tôi thấy chỉ có gặp trực tiếp bằng xương bằng thịt mới thực sự đo lường được con người.\"\n\nAnh ta giơ một tay lên. \"Một nơi công cộng. Trên Trạm Yesod.\"",
+      "opts_en": [
+        "\"I know of a spacer bar...\"",
+        "\"It's too risky. You need armed guards.\"",
+        "\"It's too risky. We'll be overheard.\""
+      ],
+      "opts_vi": [
+        "\"Tôi biết một quán bar cho dân du hành...\"",
+        "\"Quá mạo hiểm. Anh cần lính gác có vũ trang.\"",
+        "\"Quá mạo hiểm. Chúng ta sẽ bị nghe lén.\""
+      ]
+    },
+    "SD7SachOut1b": {
+      "en": "He closes his eyes for a moment, frustration managing to break through his poise.\n\n\"No. You don't,\" he says, the voice of command. \"Not yet. Be calm and listen.\"",
+      "vi": "Anh ta nhắm mắt lại trong giây lát, sự bực bội thoáng xuyên qua vẻ điềm tĩnh.\n\n\"Không. Ngài chưa thể,\" anh ta nói bằng giọng chỉ huy. \"Chưa phải lúc. Hãy bình tĩnh và lắng nghe.\"",
+      "opts_en": [
+        "Listen",
+        "\"Yes, sir. I shall listen.\""
+      ],
+      "opts_vi": [
+        "Lắng nghe",
+        "\"Rõ, thưa ngài. Tôi sẽ lắng nghe.\""
+      ]
+    },
+    "SD7SachOut1c": {
+      "en": "He releases a short breath, giving you a reprimanding look.",
+      "vi": "Anh ta thở hắt ra một hơi ngắn, nhìn bạn đầy khiển trách."
+    },
+    "SD7SachOut1riskyA": {
+      "en": "\"I have them,\" he says.",
+      "vi": "\"Tôi có sẵn rồi,\" anh ta nói."
+    },
+    "SD7SachOut1riskyB": {
+      "en": "\"I have means, captain.\"",
+      "vi": "\"Tôi có cách của mình, thuyền trưởng.\""
+    },
+    "SD7SachOut2": {
+      "en": "\"There's a spacer bar,\" he continues. \"You'll know of it. And if you don't, you'll be directed to it. We shall settle what is to be done.\"\n\nHe hits the comms shut-off.",
+      "vi": "\"Có một quán bar của dân du hành,\" anh ta tiếp tục. \"Ngài sẽ biết chỗ đó. Mà nếu không biết, sẽ có người chỉ đường cho ngài. Chúng ta sẽ định đoạt xem phải làm gì.\"\n\nAnh ta bấm nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link and shuttle to Yesod Station"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền và đi tàu con thoi sang Trạm Yesod"
+      ]
+    },
+    "SD7SachOutBar": {
+      "en": "\"I know of it as well,\" he says. \"We shall settle what is to be done.\"\n\nHe hits the comms shut-off.",
+      "vi": "\"Tôi cũng biết quán đó,\" anh ta nói. \"Chúng ta sẽ định đoạt xem phải làm gì.\"\n\nAnh ta bấm nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link and shuttle to Yesod Station"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền và đi tàu con thoi sang Trạm Yesod"
+      ]
+    },
+    "SD7SyesodAskVIPopt": {
+      "opts_en": [
+        "\"Do you know a Lieutenant Achilles Kalian?\""
+      ],
+      "opts_vi": [
+        "\"Ngài có biết Trung úy Achilles Kalian không?\""
+      ]
+    },
+    "SD7SyesodAskVIPpm": {
+      "en": "$Post $personLastName considers the name for a moment.\n\n\"Nope, don't know him.\"",
+      "vi": "$Post $personLastName ngẫm nghĩ cái tên đó một thoáng.\n\n\"Không, tôi không biết cậu ta.\"",
+      "opts_en": [
+        "Recent transfer. Awaiting assignment?\"",
+        "\"Well, thanks anyway.\""
+      ],
+      "opts_vi": [
+        "\"Mới chuyển công tác. Đang chờ phân công?\"",
+        "\"Ừm, dù sao cũng cảm ơn.\""
+      ]
+    },
+    "SD7SyesodAskVIPpmBarfight": {
+      "en": "$Post $personLastName considers the name for a moment.\n\n\"Nope, don't know him.\"",
+      "vi": "$Post $personLastName ngẫm nghĩ cái tên đó một thoáng.\n\n\"Không, tôi không biết cậu ta.\"",
+      "opts_en": [
+        "Recent transfer. Awaiting assignment. Got in a bar fight?\"",
+        "\"Well, thanks anyway.\""
+      ],
+      "opts_vi": [
+        "\"Mới chuyển công tác. Đang chờ phân công. Vừa dính vào vụ ẩu đả ở quán bar?\"",
+        "\"Ừm, dù sao cũng cảm ơn.\""
+      ]
+    },
+    "SD7SyesodAskVIPpmA": {
+      "en": "\"No problem,\" $heOrShe says.",
+      "vi": "\"Không có gì,\" người đó nói."
+    },
+    "SD7SyesodAskVIPpmB": {
+      "en": "\"Oh, of course,\" $heOrShe says, nodding. \"Got into a bar fight. I heard about that.\"",
+      "vi": "\"Ồ, tất nhiên rồi,\" người đó nói, gật đầu. \"Dính vào một vụ ẩu đả ở quán bar. Tôi có nghe về chuyện đó.\"",
+      "opts_en": [
+        "\"So you know Lieutenant Kalian?\"",
+        "\"What'd you hear about it?\""
+      ],
+      "opts_vi": [
+        "\"Vậy ngài có biết Trung úy Kalian?\"",
+        "\"Ngài nghe được gì về chuyện đó?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmBbar": {
+      "en": "\"Oh, of course,\" $heOrShe says, nodding.\n\n\"I heard about that.\"",
+      "vi": "\"Ồ, tất nhiên rồi,\" người đó nói, gật đầu.\n\n\"Tôi có nghe về chuyện đó.\"",
+      "opts_en": [
+        "\"So you know Lieutenant Kalian?\"",
+        "\"What'd you hear about it?\""
+      ],
+      "opts_vi": [
+        "\"Vậy ngài có biết Trung úy Kalian?\"",
+        "\"Ngài nghe được gì về chuyện đó?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmBb": {
+      "en": "\"Oh, of course,\" $heOrShe says, nodding. \"I heard about that.\"\n\n$HeOrShe looks you over. \"And you... you got into one too, didn't you?\" $HeOrShe shakes $hisOrHer head.",
+      "vi": "\"Ồ, tất nhiên rồi,\" người đó nói, gật đầu. \"Tôi có nghe về chuyện đó.\"\n\nĐối phương đánh giá bạn từ đầu đến chân. \"Còn ngài... ngài cũng vừa dính vào một vụ rồi, phải không?\" Người đó lắc đầu.",
+      "opts_en": [
+        "\"Let's focus on Kalian. What'd you hear about the fight?\"",
+        "\"So you know Lieutenant Kalian?\""
+      ],
+      "opts_vi": [
+        "\"Hãy tập trung vào Kalian. Ngài nghe được gì về vụ ẩu đả?\"",
+        "\"Vậy ngài có biết Trung úy Kalian?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmC": {
+      "en": "\"That he was in a bar fight, yes,\" $heOrShe says. \"That's it.\"",
+      "vi": "\"Rằng cậu ta dính vào một vụ ẩu đả ở quán bar, phải,\" đối phương đáp. \"Chỉ thế thôi.\"",
+      "opts_en": [
+        "\"What'd you hear about it?\""
+      ],
+      "opts_vi": [
+        "\"Ngài nghe được gì về chuyện đó?\""
+      ]
+    },
+    "SD7SyesodAskVIPpmD": {
+      "en": "\"That it happened,\" $heOrShe says. \"Kalian and some spacer, I think? The station commander was not happy, sent out a memo about military-civil relations.\"",
+      "vi": "\"Rằng chuyện đó đã xảy ra,\" đối phương nói. \"Kalian với một tay dân vũ trụ nào đó, tôi nghĩ thế? Chỉ huy trạm chẳng vui vẻ gì đâu, gửi hẳn thông báo về quan hệ quân-dân.\"",
+      "opts_en": [
+        "\"So you do know Lieutenant Kalian!\""
+      ],
+      "opts_vi": [
+        "\"Vậy là ngài CÓ biết Trung úy Kalian!\""
+      ]
+    }
+  }
+}

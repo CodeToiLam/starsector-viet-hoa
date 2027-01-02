@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_166",
+    "count": 23
+  },
+  "items": {
+    "gaProbeMissionReturn": {
+      "en": "\"Wonderful! I've just confirmed that the $gaProbe_department team has received the instrument package and they're, oh. Um. I mean, they are very... happy? And um, they wanted me to... thank you for ensuring that it is almost completely intact.\" \n\nSebestyen has that look of trying to avoid telling the full story here. Probably best to let him off the hook with this one. He clears his throat to fill the growing silence as you maintain a strictly professional expression. \"I've confirmed with the finance office and your payment should be released now.\"\nOR\n\"Hello captain, I just got the news!\" Sebestyen pauses a moment, as if expecting you to know exactly what he's talking about. \"Um, from Logistics? They just received the instrument package from your $shipOrFleet. For $gaProbe_department?\"\n\nYou nod to acknowledge the transfer of material as per your mission requirements. \n\n\"Um, good job. No, great job! The finance department should release payment immediately.\" He seems a little disappointed that you aren't as excited as he is, but he shrugs and soldiers on.",
+      "vi": "\"Tuyệt vời! Tôi vừa xác nhận rằng nhóm $gaProbe_department đã nhận được cụm thiết bị đo và họ, ồ. Um. Ý tôi là, họ rất... vui? Và um, họ muốn tôi... cảm ơn thuyền trưởng vì đã đảm bảo nó gần như còn nguyên vẹn.\"\n\nSebestyen mang vẻ mặt của một người đang cố né tránh không nói hết sự thật. Có lẽ tốt nhất cứ cho ông thoát khỏi tình huống này. Ông hắng giọng để lấp đầy khoảng lặng đang kéo dài khi bạn vẫn giữ vẻ mặt hoàn toàn chuyên nghiệp. \"Tôi đã xác nhận với phòng tài chính và khoản thanh toán của thuyền trưởng sẽ được giải ngân ngay bây giờ.\"\nOR\n\"Chào thuyền trưởng, tôi vừa nhận được tin!\" Sebestyen ngừng lại một lát, như thể mong bạn biết chính xác ông đang nói về chuyện gì. \"Um, từ bên Hậu cần đó? Họ vừa tiếp nhận cụm thiết bị đo từ $shipOrFleet của thuyền trưởng. Cho nhóm $gaProbe_department đó?\"\n\nBạn gật đầu xác nhận đã bàn giao vật tư đúng theo yêu cầu nhiệm vụ.\n\n\"Um, làm tốt lắm. Không, tuyệt vời mới đúng! Phòng tài chính sẽ giải ngân thanh toán ngay lập tức.\" Ông có vẻ hơi thất vọng vì bạn không hào hứng như ông, nhưng vẫn nhún vai rồi nói tiếp.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeMissionReturnFinish": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeMissionReturnHazard": {
+      "en": "Sebestyen lights up as the comms channel opens, \"Captain, hello! Logistics just received the instrument package, and even despite minor damage they've decided... um, is something the matter?\"",
+      "vi": "Sebestyen rạng rỡ ngay khi kênh liên lạc mở ra: \"Thuyền trưởng, xin chào! Bên Hậu cần vừa nhận được cụm thiết bị đo, và dù có hư hại nhẹ nhưng họ đã quyết định... um, có chuyện gì sao?\"",
+      "opts_en": [
+        "Calmly explain the concept of a hazard bonus",
+        "\"It's nothing. You were saying?\""
+      ],
+      "opts_vi": [
+        "Bình tĩnh giải thích về khái niệm phụ cấp nguy hiểm",
+        "\"Không có gì. Ông đang nói dở chuyện gì?\""
+      ]
+    },
+    "gaProbeMissionReturnHazardNothing": {
+      "en": "He clears his throat as you maintain a strictly professional expression, and continues \"I've confirmed with the finance office and your payment should be released now. Great work!\"",
+      "vi": "Ông hắng giọng trước vẻ mặt hoàn toàn chuyên nghiệp của bạn, rồi nói tiếp: \"Tôi đã xác nhận với phòng tài chính và khoản thanh toán của thuyền trưởng sẽ được giải ngân ngay bây giờ. Làm tốt lắm!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeMissionReturnHazardBonus": {
+      "en": "You explain that the instrument package in the probe turned out to be exceptionally dangerous and that, as a professional, you expect to be informed of the possibility of such danger. A hazard bonus added to mission payment seems like a fair compromise in this case, with the amount proportionate to the danger faced. \n\nTo emphasize your request, you tap a key and transmit documentation of the blasted derelicts surrounding the probe; and the spinning debris- if you look closely, is that... no, don't look too closely.\n\nAcademician Sebestyen looks queasy. \"Um. Pardon me captain; just a moment.\"",
+      "vi": "Bạn giải thích rằng cụm thiết bị trong tàu thăm dò hóa ra cực kỳ nguy hiểm, và với tư cách một người làm nghề chuyên nghiệp, bạn mong được báo trước về mọi rủi ro như thế. Một khoản phụ cấp nguy hiểm cộng thêm vào thù lao nhiệm vụ là thỏa thuận công bằng trong trường hợp này, tương xứng với mức độ hiểm nguy đã đối mặt.\n\nĐể nhấn mạnh đề nghị, bạn chạm phím và gửi đi hồ sơ hình ảnh những xác tàu tan nát quanh tàu thăm dò; và cả đám mảnh vỡ đang quay tròn - nếu nhìn kỹ, đó có phải là... thôi, đừng nhìn kỹ quá thì hơn.\n\nHọc giả Sebestyen trông có vẻ buồn nôn. \"Um. Xin phép thuyền trưởng một lát nhé.\"",
+      "opts_en": [
+        "Continue "
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeMissionReturnHazardBonus1": {
+      "en": "A few minutes later Sebestyen re-activates the on-hold comms line. Out of professional courtesy you stop drumming your fingers on the console.\n\n\"I'm very, very, very sorry about the whole situation, captain,\" he stammers, \"I um, had a quick chat with finance and they've agreed to add a fifty percent, um, hazard bonus? To your payment. So that makes it $gaProbe_reward credits. I really, really hope you choose to continue to work with us.\"",
+      "vi": "Vài phút sau, Sebestyen bật lại kênh liên lạc đang giữ máy. Vì phép lịch sự nghề nghiệp, bạn thôi gõ ngón tay lên bảng điều khiển.\n\n\"Tôi vô cùng, vô cùng, vô cùng xin lỗi về toàn bộ sự việc, thưa thuyền trưởng,\" ông lắp bắp, \"tôi um, vừa trao đổi nhanh với phòng tài chính và họ đồng ý cộng thêm năm mươi phần trăm, um, phụ cấp nguy hiểm? Vào tiền công của thuyền trưởng. Tổng cộng sẽ là $gaProbe_reward Credits. Tôi thực sự, thực sự mong thuyền trưởng sẽ tiếp tục hợp tác với chúng tôi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeMissionReturnMissing": {
+      "en": "Sebestyen looks up from a datapad as the comms open. \"Captain! Back so soon? I thought you were, ah- \" He trails off at your look.\n\nYou explain the situation surrounding the probe's missing instrument package to the academician.\n\n\"Fascinating! Ooh, it's even better than I ever expected.\" He claps his hands once in excitement, \"I can't wait to see what the $gaProbe_department group makes of this. Um. If it's okay I'll just forward this file to them now-\"",
+      "vi": "Sebestyen ngước lên khỏi chiếc datapad khi kênh liên lạc mở. \"Thuyền trưởng! Đã về sớm thế sao? Tôi tưởng thuyền trưởng đang, à-\" Ông ngập ngừng trước ánh mắt của bạn.\n\nBạn kể lại sự việc về cụm thiết bị đo bị mất tích trên tàu thăm dò cho vị học giả.\n\n\"Hấp dẫn thật! Ooh, còn tuyệt hơn cả những gì tôi từng mong đợi.\" Ông vỗ tay một cái đầy phấn khích, \"Tôi nóng lòng muốn xem nhóm $gaProbe_department sẽ rút ra điều gì từ chuyện này. Um. Nếu được thì tôi sẽ chuyển tiếp tệp tin này cho họ ngay-\"",
+      "opts_en": [
+        "\"About the payment.\""
+      ],
+      "opts_vi": [
+        "\"Về khoản thanh toán.\""
+      ]
+    },
+    "gaProbeMissionReturnMissing1": {
+      "en": "\"Oh yes, of course,\" he says. \"Payment first, then the data transfer.\"\n\nSebestyen taps at a display and you note the ping of incoming funds on your personal TriPad.",
+      "vi": "\"Ồ phải, tất nhiên rồi,\" ông nói. \"Thanh toán trước, chuyển dữ liệu sau.\"\n\nSebestyen chạm vào màn hình và bạn nghe tiếng ting báo tiền về trên chiếc TriPad cá nhân.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbePatherOpenComm": {
+      "en": "The comms channel buzzes and crackles to reveal the Pather commander. $HeOrShe is not quite what you expected; it is not burning zeal you see in their eyes, but something else.\n\n\"Captain. By the stars, I come to you on the path of peace.\" $HisOrHer voice rasps with what you recognize as vacuum damage. \n\n\"Beware yon spore of Moloch. Some evil science is at work here in that probe, it has unleashed power beyond... beyond all reckoning. It took many of my fellow walkers. Spilled their life into the holy void. I warn you now, leave this cursed place.\"",
+      "vi": "Kênh liên lạc rè lên tiếng nhiễu rồi hiện ra hình ảnh viên chỉ huy Pather. Người này không hẳn giống với những gì bạn tưởng tượng; không phải ngọn lửa cuồng tín đang cháy trong đôi mắt ấy, mà là một thứ gì đó khác.\n\n\"Thuyền trưởng. Nhân danh những vì sao, tôi tìm đến người trên con đường hòa bình.\" Giọng nói khàn đặc mang dấu vết mà bạn nhận ra ngay là tổn thương do chân không.\n\n\"Hãy coi chừng mầm mống của Moloch. Một thứ khoa học tà ác nào đó đang ẩn náu trong con tàu thăm dò kia, nó đã giải phóng sức mạnh vượt qua... vượt qua mọi sức tưởng tượng. Nó đã cướp đi nhiều đồng hành của tôi. Đổ máu họ vào khoảng không linh thiêng. Tôi cảnh báo người ngay bây giờ, hãy rời khỏi chốn bị nguyền rủa này.\"",
+      "opts_en": [
+        "Thank them for the warning and close comms",
+        "Snap off the comm link",
+        "Offer fuel and supplies to the crippled Pather fleet",
+        "Attack now, while they are weakened"
+      ],
+      "opts_vi": [
+        "Cảm ơn lời cảnh báo và ngắt kênh liên lạc",
+        "Tắt phụt kênh liên lạc",
+        "Đề nghị chia sẻ nhiên liệu và vật tư cho hạm đội Pather tan tác",
+        "Tấn công ngay khi chúng đang suy yếu"
+      ]
+    },
+    "gaProbeOfferAid": {
+      "en": "In the spirit of the sacred peace with which they approach, you ask the Pather if they could use fuel and supplies to aid their survival.\n\n$HeOrShe is confused by your charity, and you see a look of hostility on $hisOrHer face for a moment. But it breaks into genuine gratitude. \"We- yes, we would accept your aid in sacred peace. If you could spare $patherFuel units of fuel and $patherSupplies units of supplies, it would allow us to return to... to home.\"",
+      "vi": "Theo đúng tinh thần hòa bình thiêng liêng mà họ dùng để tiếp cận, bạn hỏi người Pather liệu họ có cần nhiên liệu và vật tư để sống sót không.\n\nNgười kia sững sờ trước lòng tử tế của bạn, và một nét thù địch lóe lên trên gương mặt ấy trong chốc lát. Nhưng rồi nó tan ra thành lòng biết ơn chân thành. \"Chúng tôi - phải, chúng tôi xin đón nhận sự giúp đỡ của người trong hòa bình thiêng liêng. Nếu người có thể san sẻ $patherFuel đơn vị nhiên liệu và $patherSupplies đơn vị vật tư, chúng tôi sẽ đủ sức quay về... về quê nhà.\"",
+      "opts_en": [
+        "Give them the supplies and fuel",
+        "Deny them aid"
+      ],
+      "opts_vi": [
+        "Chuyển cho họ vật tư và nhiên liệu",
+        "Từ chối cứu trợ"
+      ]
+    },
+    "gaProbeOfferAidCanDoIt": {
+      "en": "You have $player.fuel fuel and $player.supplies supplies.",
+      "vi": "Bạn hiện có $player.fuel nhiên liệu và $player.supplies vật tư."
+    },
+    "gaProbeOfferAidNotEnough": {
+      "en": "You only have $player.fuel fuel and $player.supplies supplies - not enough to provide meaningful help.",
+      "vi": "Bạn chỉ có $player.fuel nhiên liệu và $player.supplies vật tư - không đủ để giúp đỡ đáng kể."
+    },
+    "gaProbeGiveAid": {
+      "en": "You order your logistics officer to dispatch the requested fuel and supplies by cargo drone.\n\nThe Pather leader awkwardly thanks you, and says \"May the stars show you Ludd's path, captain... $playerName. I will not forget this.\" \n\nThe comms link closes with a crackle of static.",
+      "vi": "Bạn ra lệnh cho sĩ quan hậu cần điều drone vận tải chuyển số nhiên liệu và vật tư được yêu cầu.\n\nNgười lãnh đạo Pather lúng túng cảm ơn bạn, rồi nói: \"Cầu xin những vì sao soi đường cho người đến với con đường của Ludd, thuyền trưởng... $playerName. Tôi sẽ không quên ân tình này.\"\n\nKênh liên lạc đóng lại cùng một tiếng rè nhiễu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeDenyAid": {
+      "en": "As you tell $himOrHer of your decision to deny them aid, you see the Pather's eyes harden. This is once more the familiar face of the Luddic Path.\n\n\"Then the only mercy left to us is the Creator's holy void,\" $heOrShe says bitterly. \"May the stars guide you to... to Ludd's path. Someday.\" The Pather turns away and the comms link cuts to static.",
+      "vi": "Khi bạn báo cho người kia biết quyết định từ chối cứu trợ, bạn thấy ánh mắt vị Pather cứng rắn lại. Đây lại là gương mặt quen thuộc của Luddic Path.\n\n\"Vậy thì lòng thương xót duy nhất còn lại cho chúng tôi là khoảng không linh thiêng của Đấng Sáng Tạo,\" người ấy cay đắng nói. \"Cầu xin những vì sao dẫn lối người về... về con đường của Ludd. Một ngày nào đó.\" Người Pather quay đi và kênh liên lạc tắt lịm trong tiếng nhiễu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeAttackNow": {
+      "en": "You cut the transmission and order the bridge crew to power up combat systems. Your tactical officer reports the Pather ships are accelerating to attack speed - choosing a death in battle over slowly expiring in the void.",
+      "vi": "Bạn ngắt đường truyền và ra lệnh cho tổ đài chỉ huy nạp năng lượng cho hệ thống chiến đấu. Sĩ quan chiến thuật báo cáo những con tàu Pather đang tăng tốc lao vào trận đánh - chọn cái chết trên chiến trường thay vì héo hon dần trong khoảng không.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeScavengerDefeated": {
+      "en": "Your sensors officer reports that an ejected cargo pod floating in a spray of post-battle debris contains a hulless instrument chassis that matches the specs from the Galatia Academy hyperspace research group which Coureuse was a part of.",
+      "vi": "Sĩ quan cảm biến báo cáo một khoang hàng thoát hiểm trôi giữa đám mảnh vỡ hậu chiến có chứa một khung thiết bị đo không vỏ khớp với thông số của nhóm nghiên cứu Hyperspace thuộc Galatia Academy mà Coureuse từng tham gia."
+    },
+    "gaProbeScavCommBefore": {
+      "en": "The comms link crackles with static, then clears to an image of the scavenger captain. \n\n\"Greetings fellow starfarer,\" $heOrShe says. \"What brings you out here? Can't say we've found much worth salvaging lately, ha-ha.\"\n\nSomething seems a little off. It doesn't feel like pirates this time. What is it?",
+      "vi": "Kênh liên lạc rè lên tiếng nhiễu, rồi hiện rõ hình ảnh viên thuyền trưởng tàu nhặt rác.\n\n\"Chào người bạn du hành giữa các vì sao,\" người kia nói. \"Gió nào thổi bác đến đây thế? Không dám nói dạo này bọn tôi tìm được nhiều thứ đáng trục vớt đâu, ha ha.\"\n\nCó gì đó hơi lạ. Lần này không có cảm giác như hải tặc. Nhưng là chuyện gì nhỉ?",
+      "opts_en": [
+        "Probably nothing. Exchange pleasantries and sign off.",
+        "Request that they transfer the probe's instrument package to you. Immediately."
+      ],
+      "opts_vi": [
+        "Chắc không có gì. Chào hỏi xã giao rồi ngắt máy.",
+        "Yêu cầu họ bàn giao cụm thiết bị đo của tàu thăm dò cho bạn. Ngay lập tức."
+      ]
+    },
+    "gaProbeConfront": {
+      "en": "$HeOrShe looks shocked. \"I... \" $heOrShe swallows. With a dry throat; you can tell. \"The package? I mean, what probe? Dammit.\"\n\nThe pretense drops under your withering stare. \"It's ours fair and square,\" $heOrShe stammers, \"Right of salvage. We all know how it works.\"",
+      "vi": "Viên thuyền trưởng tỏ ra sốc nặng. \"Tôi...\" Người kia nuốt khan. Cổ họng khô khốc, bạn nhìn là biết ngay. \"Cụm thiết bị nào? Ý tôi là, tàu thăm dò nào cơ chứ? Chết tiệt.\"\n\nVẻ ngoài giả vờ sụp đổ dưới ánh mắt sắc lẹm của bạn. \"Nó là của bọn tôi, hợp pháp hẳn hoi,\" đối phương lắp bắp, \"Quyền trục vớt. Ai chẳng biết luật chơi là thế.\"",
+      "opts_en": [
+        "Ask if the probe's transponder was active when this \"salvage\" took place"
+      ],
+      "opts_vi": [
+        "Hỏi xem Transponder của tàu thăm dò có đang bật khi cuộc \"trục vớt\" này diễn ra không"
+      ]
+    },
+    "gaProbeConfront1": {
+      "en": "You explain that, as every scavenger knows, an uncrewed probe with an operational transponder is not legal salvage. And the Galatia Academy is a very well connected institution. And the Academy has been known to be rather litigious when it comes to their research equipment. \n\nGuilt is written across the captain's face. \"We just... we were going to-\"",
+      "vi": "Bạn giải thích rằng, như bất kỳ thợ nhặt rác nào cũng biết, một tàu thăm dò không người lái có Transponder đang hoạt động không phải là đồ trục vớt hợp pháp. Và Galatia Academy là một tổ chức có quan hệ cực kỳ sâu rộng. Chưa kể Viện nổi tiếng hay kiện tụng đến tận xương mỗi khi ai đó đụng tới thiết bị nghiên cứu của họ.\n\nVẻ tội lỗi hiện rõ trên gương mặt viên thuyền trưởng. \"Bọn tôi chỉ... bọn tôi định-\"",
+      "opts_en": [
+        "\"Immediately transfer the instrument package to my ship.\""
+      ],
+      "opts_vi": [
+        "\"Bàn giao ngay cụm thiết bị đo sang tàu của tôi.\""
+      ]
+    },
+    "gaProbeConfront2": {
+      "en": "\"Yes, of course.\" $HeOrShe turns to an underling and says something that isn't quite picked up by the comms. \"It'll be in-transit in just a moment, captain.\"\n\n$HeOrShe mumbles an abashed farewell platitude and signs off just as your logistics officer reports an incoming cargo drone.",
+      "vi": "\"Vâng, tất nhiên rồi.\" Viên thuyền trưởng quay sang một thuộc hạ và nói điều gì đó mà kênh liên lạc không thu rõ. \"Nó sẽ được chuyển đi ngay đây, thưa thuyền trưởng.\"\n\nNgười kia lí nhí vài câu tạm biệt xã giao đầy ngượng ngùng rồi ngắt máy, đúng lúc sĩ quan hậu cần báo cáo có một drone vận tải đang tiến tới.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeScavCommAfter": {
+      "en": "The comms link crackles with static, then clears to an image of the scavenger captain. \n\n\"Greetings fellow starfarer,\" $heOrShe says. \"What brings you out here? Can't say we've found much worth salvaging lately, ha-ha.\"",
+      "vi": "Kênh liên lạc rè lên tiếng nhiễu, rồi hiện rõ hình ảnh viên thuyền trưởng tàu nhặt rác.\n\n\"Chào người bạn du hành giữa các vì sao,\" người kia nói. \"Gió nào thổi bác đến đây thế? Không dám nói dạo này bọn tôi tìm được nhiều thứ đáng trục vớt đâu, ha ha.\"",
+      "opts_en": [
+        "Confront them about the probe",
+        "\"I'm sorry to hear it. Burn bright.\""
+      ],
+      "opts_vi": [
+        "Chất vấn đối phương về con tàu thăm dò",
+        "\"Tiếc thật đấy. Burn bright.\""
+      ]
+    },
+    "gaProbeConfrontAfter": {
+      "en": "$HeOrShe looks shocked. \"I... \" $heOrShe swallows. With a dry throat; you can tell. \"The package? I mean, what probe? Dammit.\"\n\nThe pretense drops under your withering stare, replaced with defiance. \"It's ours fair and square. Right of salvage. We all know how it works.\"",
+      "vi": "Viên thuyền trưởng tỏ ra sốc nặng. \"Tôi...\" Người kia nuốt khan. Cổ họng khô khốc, bạn nhìn là biết ngay. \"Cụm thiết bị nào? Ý tôi là, tàu thăm dò nào cơ chứ? Chết tiệt.\"\n\nVẻ ngoài giả vờ sụp đổ dưới ánh mắt sắc lẹm của bạn, nhưng nhanh chóng được thay bằng sự ngang bướng. \"Nó là của bọn tôi, hợp pháp hẳn hoi. Quyền trục vớt. Ai chẳng biết luật chơi là thế.\"",
+      "opts_en": [
+        "Ask if the probe's transponder was active when this \"salvage\" took place"
+      ],
+      "opts_vi": [
+        "Hỏi xem Transponder của tàu thăm dò có đang bật khi cuộc \"trục vớt\" này diễn ra không"
+      ]
+    },
+    "gaProbeConfrontAfter1": {
+      "en": "\"Well.\" $HeOrShe glances to one side, as if someone over there might have a better answer than the truth.",
+      "vi": "\"Thì...\" Đối phương liếc mắt sang một bên, như thể có ai ở đó đưa ra được câu trả lời khá hơn sự thật.",
+      "opts_en": [
+        "Explain \"how it works\" to the scavenger"
+      ],
+      "opts_vi": [
+        "Giải thích \"luật chơi\" cho thợ nhặt rác"
+      ]
+    }
+  }
+}

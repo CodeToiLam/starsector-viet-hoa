@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_045",
+    "count": 52
+  },
+  "items": {
+    "SD7SfortunaSDuncomfortable": {
+      "en": "\"Uncomfortable,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Achilles is a man grown and can see to his own comfort and compromise, captain. See to it that you mind your own.\"",
+      "vi": "\"Không thoải mái,\" bà ta lặp lại lời bạn, một nét băng giá thấm vào giọng nói.\n\nBà ta đứng dậy.\n\n\"Achilles đã trưởng thành và có thể tự lo cho sự thoải mái cũng như những thỏa hiệp của riêng mình, thuyền trưởng. Hãy lo giữ lấy phần việc của ngài đi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SfortunaHowOptIsel": {
+      "en": "\"Your own business,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Then I too shall mind to my own. See to it that you do not interfere.\"",
+      "vi": "\"Việc riêng của ngài,\" bà ta lặp lại lời bạn, một nét băng giá thấm vào giọng nói.\n\nBà ta đứng dậy.\n\n\"Vậy tôi cũng sẽ lo việc riêng của mình. Đảm bảo là ngài đừng xen vào.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SfortunaHowOptIselTT": {
+      "en": "\"Your own business,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Then I shall mind my own. See to it that you, and your bosses at Tri-Tachyon, mind yours.\"",
+      "vi": "\"Việc riêng của ngài,\" bà ta lặp lại lời bạn, một nét băng giá thấm vào giọng nói.\n\nBà ta đứng dậy.\n\n\"Vậy tôi sẽ lo việc riêng của mình. Đảm bảo là ngài và mấy ông chủ của ngài ở Tri-Tachyon cũng lo việc của họ đi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SfortunaHowOptIselHeg": {
+      "en": "\"Your own business,\" she repeats your words, a touch of frost entering her tone.\n\nShe stands.\n\n\"Then I shall mind my own. See to it that you, and your spymaster Orcus, mind yours.\"",
+      "vi": "\"Việc riêng của ngài,\" bà ta lặp lại lời bạn, một nét băng giá thấm vào giọng nói.\n\nBà ta đứng dậy.\n\n\"Vậy tôi sẽ lo việc riêng của mình. Đảm bảo là ngài và tên trùm gián điệp Orcus của ngài cũng lo việc của mình đi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SfortunaOut": {
+      "en": "She leaves, gilded silhouette followed by ranks of attendants.\n\nThe bartender lets out a sigh. Business this shift is ruined... but the next will be filled with gawkers and rumor-mongers.\n\nYou take your leave, followed by your bodyguards.",
+      "vi": "Bà ta rời đi, bóng dáng dát vàng được hộ tống bởi hàng dài tùy tùng.\n\nNgười pha chế thở hắt ra. Ca làm việc này coi như hỏng bét chuyện buôn bán... nhưng ca tới chắc chắn sẽ chật kín kẻ hóng chuyện và tung tin đồn.\n\nBạn đứng dậy rời đi, đội vệ sĩ theo sát phía sau."
+    },
+    "DEVnomiosOption": {
+      "opts_en": [
+        "DEV options for Nomios"
+      ],
+      "opts_vi": [
+        "DEV options for Nomios"
+      ]
+    },
+    "DEVnomiosOptA": {
+      "opts_en": [
+        "SD7S set global.sd7s_foundPerseus = true"
+      ],
+      "opts_vi": [
+        "SD7S set global.sd7s_foundPerseus = true"
+      ]
+    },
+    "DEVnomiosOptB": {
+      "opts_en": [
+        "SD7S set player.sd7s_gotBlancOnPerseus = true (to confront Cydonia)"
+      ],
+      "opts_vi": [
+        "SD7S set player.sd7s_gotBlancOnPerseus = true (to confront Cydonia)"
+      ]
+    },
+    "DEVnomiosOptC": {
+      "opts_en": [
+        "SD7S set player.sd7s_gotNomiosSOstory = true"
+      ],
+      "opts_vi": [
+        "SD7S set player.sd7s_gotNomiosSOstory = true"
+      ]
+    },
+    "DEVnomiosOptD": {
+      "opts_en": [
+        "SD7S set player.sd7s_gotNomiosPMstory = true"
+      ],
+      "opts_vi": [
+        "SD7S set player.sd7s_gotNomiosPMstory = true"
+      ]
+    },
+    "DEVnomiosOptE": {
+      "opts_en": [
+        "DEV make Gallu Blanc purge his VIPs"
+      ],
+      "opts_vi": [
+        "DEV make Gallu Blanc purge his VIPs"
+      ]
+    },
+    "DEVnomiosOptF": {
+      "opts_en": [
+        "SD7S finish Perseus discovery - got the truth on Perseus, etc (will fire end check)"
+      ],
+      "opts_vi": [
+        "SD7S finish Perseus discovery - got the truth on Perseus, etc (will fire end check)"
+      ]
+    },
+    "DEVnomiosOptBack": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi": [
+        "Back"
+      ]
+    },
+    "DEVnomiosAsel": {
+      "en": "set global.foundPerseus = true",
+      "vi": "set global.foundPerseus = true"
+    },
+    "DEVnomiosCsel": {
+      "en": "You can confront Gallu Blanc with the Quartermaster's info now",
+      "vi": "You can confront Gallu Blanc with the Quartermaster's info now"
+    },
+    "DEVnomiosDsel": {
+      "en": "You can confront Gallu Blanc with the Portmaster's info now",
+      "vi": "You can confront Gallu Blanc with the Portmaster's info now"
+    },
+    "DEVnomiosEsel": {
+      "en": "Gallu Blanc is having a 'chat' with HR right now...",
+      "vi": "Gallu Blanc is having a 'chat' with HR right now..."
+    },
+    "DEVnomiosFsel": {
+      "en": "Here's what happens:\nSomehow you get Blanc to spill the beans: Cydonia was attempting a consciousness transfer operation from old Andrada to young Perseus 'Saturnian' Andrada. It failed. \n\nset player.sd7s_gotBlancOnPerseus = true too, so you can confront Cydonia\nalso did global.sd7s_foundPerseus = true",
+      "vi": "Here's what happens:\nSomehow you get Blanc to spill the beans: Cydonia was attempting a consciousness transfer operation from old Andrada to young Perseus 'Saturnian' Andrada. It failed. \n\nset player.sd7s_gotBlancOnPerseus = true too, so you can confront Cydonia\nalso did global.sd7s_foundPerseus = true"
+    },
+    "NomiosFormerSO": {
+      "opts_en": [
+        "\"Didn't you used to be the quartermaster?\""
+      ],
+      "opts_vi": [
+        "\"Không phải anh từng là sĩ quan quân nhu sao?\""
+      ]
+    },
+    "NomiosFormerSO2": {
+      "en": "$PersonName sighs. \"Yeah. Was a good gig for a while, wasn't it.\"\n\n\"Mister Blanc took exception to my talking with you,\" $heOrShe says with a shrug. \"Never seen him that mad. Probably good for his circulation, if you ask me.\"\n\n$HeOrShe trails off, looking downcast.",
+      "vi": "$PersonName thở dài. \"Ừ. Cũng là một công việc ngon lành suốt một thời gian dài đấy chứ.\"\n\n\"Ông Blanc nổi giận vì tôi đã nói chuyện với ngài,\" người đó nhún vai nói. \"Chưa bao giờ thấy ông ta điên tiết đến thế. Theo tôi chắc cũng tốt cho tuần hoàn máu của ông ta.\"\n\nNgười đó bỏ lửng câu nói, vẻ mặt ủ rũ.",
+      "opts_en": [
+        "\"Well. Sorry.\"",
+        "\"Need a job? You could crew with me.\"",
+        "\"Good luck, I'm sure you'll find a good orbit soon.\""
+      ],
+      "opts_vi": [
+        "\"Ừm. Xin lỗi nhé.\"",
+        "\"Cần việc làm không? Anh có thể gia nhập thủy thủ đoàn của tôi.\"",
+        "\"Chúc may mắn, tôi chắc anh sẽ sớm tìm được một quỹ đạo tốt thôi.\""
+      ]
+    },
+    "NomiosFormerSO3a": {
+      "en": "\"Way the stars fall sometimes.\" $HeOrShe shrugs.\n\n\"Well, I've gotta get on with packing up my berth. Burn bright, captain.\"",
+      "vi": "\"Đôi khi các vì sao rơi theo cách đó mà.\" Đối phương nhún vai.\n\n\"Thôi, tôi phải thu dọn khoang ngủ đây. Cháy sáng lên nhé, thuyền trưởng.\"",
+      "opts_en": [
+        "\"Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Cháy sáng nhé.\""
+      ]
+    },
+    "NomiosFormerSO3b": {
+      "en": "$HeOrShe looks up.\n\n\"Yeah. Yeah, wouldn't mind that. That's very decent of you, captain.\"",
+      "vi": "Đối phương ngước lên.\n\n\"Được. Được chứ, tôi chẳng nề hà gì đâu. Ngài thật tử tế quá, thuyền trưởng ạ.\"",
+      "opts_en": [
+        "Comms your purser and make the arrangements"
+      ],
+      "opts_vi": [
+        "Liên lạc với sĩ quan quản trị để thu xếp"
+      ]
+    },
+    "NomiosFormerSO3b2": {
+      "en": "The arrangements are made and $personName joins your crew. You make sure that the seniority $heOrShe earned working for Mbaye-Gogol is respected.",
+      "vi": "Mọi thủ tục được thu xếp xong xuôi và $personName gia nhập thủy thủ đoàn của bạn. Bạn đảm bảo thâm niên họ tích lũy khi làm việc cho Mbaye-Gogol được tôn trọng.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "NomiosFormerSO3c": {
+      "en": "\"Yeah.\" $HeOrShe shrugs. \"Maybe.\"\n\n\"Well, I've gotta get on with packing up my berth. Burn bright, captain.\"",
+      "vi": "\"Ừ.\" Đối phương nhún vai. \"Có lẽ vậy.\"\n\n\"Thôi, tôi phải thu dọn khoang ngủ đây. Cháy sáng lên nhé, thuyền trưởng.\"",
+      "opts_en": [
+        "\"Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Cháy sáng nhé.\""
+      ]
+    },
+    "NomiosFormerPM": {
+      "opts_en": [
+        "\"Weren't you the portmaster for Nomios? What happened?\""
+      ],
+      "opts_vi": [
+        "\"Không phải ngài từng là cảng trưởng của Nomios sao? Chuyện gì đã xảy ra?\""
+      ]
+    },
+    "NomiosFormerPM2": {
+      "en": "\"You,\" $heOrShe says. $HisOrHer anger is obvious. \"You happened.\n\n\"You ruined everything. My career, the lawsuit... I should never have answered the comms.\"\n\n\"Don't speak to me ever again.\"\n\n$HeOrShe slams the comms cut-off.",
+      "vi": "Người đó gằn giọng: \"Chính ngươi. Chính ngươi đã gây ra chuyện này.\n\nNgươi hủy hoại tất cả: sự nghiệp của ta, vụ kiện... Đáng lẽ ta không bao giờ nên trả lời cuộc gọi.\n\nĐừng bao giờ nói chuyện với ta nữa.\"\n\nNgười đó đập mạnh nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "GalluBlancAskAboutFormers": {
+      "opts_en": [
+        "\"It's not fair that you fired your employees that helped me.\""
+      ],
+      "opts_vi": [
+        "\"Thật không công bằng khi ông sa thải những nhân viên đã giúp tôi.\""
+      ]
+    },
+    "GalluBlancAskAboutFormers2": {
+      "en": "\"Captain $playerName. Listen to your words.\"\n\nBlanc gives you a look like you should know better.\n\n\"You would not hesitate to do the same to one of your employees who betrayed your trust.\"\n\n\"Or worse.\" He raises an eyebrow. \"Let us speak no more of it,\" he concludes with cold finality.",
+      "vi": "\"Thuyền trưởng $playerName. Hãy nghe lại lời mình nói đi.\"\n\nBlanc nhìn bạn như thể bạn lẽ ra phải hiểu rõ hơn.\n\n\"Ngài cũng sẽ chẳng ngần ngại làm điều tương tự với bất kỳ nhân viên nào phản bội lòng tin của ngài.\"\n\n\"Hoặc tệ hơn.\" Ông ta nhướng một bên mày. \"Đừng bàn thêm về chuyện này nữa,\" ông ta kết luận với sự dứt khoát lạnh băng."
+    },
+    "SD7SnomiosConfirmPerseusCheckA": {
+      "en": "You have independent verification of the fate of Perseus, for what it's worth, and a few gruesome details besides. Everyone involved in Mbaye-Gogol seems to blame Doctor Cydonia for what went wrong.",
+      "vi": "Bạn đã có xác minh độc lập về số phận của Perseus, dù có ý nghĩa đến đâu đi nữa, kèm theo vài chi tiết rợn người. Tất cả những người liên quan ở Mbaye-Gogol dường như đều đổ lỗi cho Bác sĩ Cydonia về những gì đã hỏng bét.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SnomiosConfirmCheck2a": {
+      "en": "Cydonia may provide additional information when confronted with these accusations - if you decide to pursue the matter further.",
+      "vi": "Cydonia có thể sẽ tiết lộ thêm thông tin khi bị chất vấn bằng những cáo buộc này - nếu bạn quyết định truy cứu chuyện này tới cùng."
+    },
+    "SD7SnomiosConfirmCheck2c": {
+      "en": "What you've gleaned of Cydonia's self-image suggests that he might take offense when confronted with these accusations - he is proud, after all.\n\nMaybe that's what it'll take to make him talk.",
+      "vi": "Những gì bạn nắm được về cái tôi của Cydonia cho thấy hắn có thể sẽ nổi đóa khi bị chất vấn bằng những cáo buộc này - xét cho cùng, hắn rất kiêu ngạo.\n\nCó lẽ đó chính là thứ cần thiết để buộc hắn mở miệng."
+    },
+    "SD7SnomiosConfirmCheckOpts": {
+      "opts_en": [
+        "Perhaps you should pay Cydonia a visit",
+        "You've got your answer - dead is dead"
+      ],
+      "opts_vi": [
+        "Có lẽ bạn nên ghé thăm Cydonia một chuyến",
+        "Bạn đã có câu trả lời - chết là hết"
+      ]
+    },
+    "SD7SnomiosConfirmCheckOutA": {
+      "en": "Perhaps you should.\n\nKanta's Den, in the Magec system.\n\nIt's not truly over until you have his story, however distorted.",
+      "vi": "Có lẽ bạn nên đi thật.\n\nKanta's Den, trong hệ sao Magec.\n\nChuyện này chưa thực sự kết thúc cho đến khi bạn nghe được phiên bản câu chuyện của hắn, dù nó méo mó đến đâu."
+    },
+    "SD7SnomiosConfirmCheckOutB": {
+      "en": "Dead is dead.\n\nIt's the living you're going to have to worry about.",
+      "vi": "Chết là hết.\n\nNhững người còn sống mới là điều bạn phải bận tâm."
+    },
+    "SD7SgalluBlancGreetingAgain": {
+      "en": "\"Captain $PlayerLastName.\"\n\n$personName's voice is as calm as quiet death.\n\n\"I hope we are not here to repeat any provocative fabrications.\"",
+      "vi": "\"Thuyền trưởng $PlayerLastName.\"\n\nGiọng của $personName bình lặng như cái chết êm đềm.\n\n\"Tôi hy vọng chúng ta không có mặt ở đây để lặp lại những câu chuyện bịa đặt mang tính khiêu khích.\""
+    },
+    "SD7SblancAskPerseus": {
+      "opts_en": [
+        "\"I'm looking for a young man called Perseus Saturnian.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một thanh niên tên là Perseus Saturnian.\""
+      ]
+    },
+    "SD7SblancAskPerseusSD": {
+      "opts_en": [
+        "\"I'm looking for Perseus Andrada, heir to the Supreme Executor.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Perseus Andrada, người kế vị của Đấng Chấp chính Tối cao.\""
+      ]
+    },
+    "SD7SblancAskCydoniaOpt": {
+      "opts_en": [
+        "\"I have questions about an operation performed here by a Doctor Cydonia.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có vài câu hỏi về một ca phẫu thuật do Bác sĩ Cydonia thực hiện tại đây.\""
+      ]
+    },
+    "SD7SblancJaccuseOpt": {
+      "opts_en": [
+        "\"I'm forced to be direct. Perseus Andrada died here. Because of Doctor Cydonia.\""
+      ],
+      "opts_vi": [
+        "\"Tôi buộc phải nói thẳng. Perseus Andrada đã chết tại đây. Vì Bác sĩ Cydonia.\""
+      ]
+    },
+    "SD7SblancSOnarc": {
+      "opts_en": [
+        "\"I had an interesting conversation with your quartermaster.\""
+      ],
+      "opts_vi": [
+        "\"Tôi vừa có một cuộc trò chuyện thú vị với sĩ quan quân nhu của ông.\""
+      ]
+    },
+    "SD7SblancPMnarc": {
+      "opts_en": [
+        "\"I had an interesting conversation with your portmaster.\""
+      ],
+      "opts_vi": [
+        "\"Tôi vừa có một cuộc trò chuyện thú vị với cảng trưởng của ông.\""
+      ]
+    },
+    "SD7SblancPMnarc1": {
+      "en": "\"Our portmaster upholds Mbaye-Gogol safety standards to my satisfaction,\" he says with forced nonchalance. \"I have no need to be involved in such matters.\"",
+      "vi": "\"Cảng trưởng của chúng tôi duy trì các tiêu chuẩn an toàn của Mbaye-Gogol hoàn toàn khiến tôi hài lòng,\" ông ta nói với vẻ thản nhiên gượng gạo. \"Tôi không cần thiết phải can dự vào những chuyện như vậy.\"",
+      "opts_en": [
+        "\"It was confirmed that Doctor Cydonia worked as a contractor for Mbaye-Gogol.\""
+      ],
+      "opts_vi": [
+        "\"Họ đã xác nhận rằng Bác sĩ Cydonia từng làm nhà thầu cho Mbaye-Gogol.\""
+      ]
+    },
+    "SD7SblancPMnarc2": {
+      "en": "\"Oh?\" His voice is calm.\n\n\"We employ many contractors, captain, and their work is - as you surely know - a private matter between Mbaye-Gogol and our guests.\"",
+      "vi": "\"Ồ vậy sao?\" Giọng ông ta bình thản.\n\n\"Chúng tôi thuê rất nhiều nhà thầu, thuyền trưởng ạ, và công việc của họ - như ngài chắc chắn biết rõ - là chuyện riêng tư giữa Mbaye-Gogol và các vị khách của chúng tôi.\"",
+      "opts_en": [
+        "\"It corroborates a disturbing report in my possession concerning Perseus Saturnian.\""
+      ],
+      "opts_vi": [
+        "\"Nó khớp với một bản báo cáo đáng lo ngại tôi đang nắm giữ liên quan tới Perseus Saturnian.\""
+      ]
+    },
+    "SD7SblancNarcSO": {
+      "en": "\"Oh?\" He barely raises an eyebrow.",
+      "vi": "\"Ồ vậy sao?\" Ông ta hầu như chẳng nhướng mày.",
+      "opts_en": [
+        "\"I've confirmed that Doctor Cydonia attempted an operation on Perseus Saturnian.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã xác nhận rằng Bác sĩ Cydonia đã thử tiến hành một ca phẫu thuật lên Perseus Saturnian.\""
+      ]
+    },
+    "SD7SblancNarcSO2": {
+      "en": "He blinks, once.",
+      "vi": "Ông ta chớp mắt một cái.",
+      "opts_en": [
+        "\"And it failed. Perseus was sent to 'bioprocessing'. His parts were sold off.\""
+      ],
+      "opts_vi": [
+        "\"Và nó đã thất bại. Perseus bị đưa đi 'xử lý sinh học'. Nội tạng của cậu ta bị đem bán.\""
+      ]
+    },
+    "SD7SblancNarcCheckB": {
+      "en": "Blanc sighs a long, drawn out sigh.",
+      "vi": "Blanc thở ra một hơi dài lê thê."
+    },
+    "SD7SblancNarcCheckC": {
+      "en": "Blanc sighs a long, drawn out sigh. Centers himself, his face settling into a shape of deep disapproval, and draws a breath-",
+      "vi": "Blanc thở ra một hơi dài lê thê. Trấn tĩnh lại, khuôn mặt ông ta định hình thành vẻ cực kỳ không hài lòng, rồi hít vào một hơi-",
+      "opts_en": [
+        "\"I've also had an interesting conversation with your portmaster...\""
+      ],
+      "opts_vi": [
+        "\"Tôi cũng đã có một cuộc trò chuyện thú vị với cảng trưởng của ông...\""
+      ]
+    },
+    "SD7SblancNarcCheckD": {
+      "en": "Blanc sighs a long, drawn out sigh. Centers himself, his face settling into a shape of deep disapproval, and draws a breath-",
+      "vi": "Blanc thở ra một hơi dài lê thê. Trấn tĩnh lại, khuôn mặt ông ta định hình thành vẻ cực kỳ không hài lòng, rồi hít vào một hơi-",
+      "opts_en": [
+        "\"I've also had an interesting conversation with your quartermaster...\""
+      ],
+      "opts_vi": [
+        "\"Tôi cũng đã có một cuộc trò chuyện thú vị với sĩ quan quân nhu của ông...\""
+      ]
+    },
+    "SD7SblancNarcFirstOut1": {
+      "en": "\"What a grotesque imagination you have,\" he says blandly.\n\n\"As executive representative of the Mbaye-Gogol corporation, I cannot comment on our relationship with a particular client, real or hypothetical. However,\" his voice grows deeper. \"We hold client corpus integrity among our core values. Mbaye-Gogol takes defamation very, very seriously due to the sacred relationship we hold with all of our clients.\"",
+      "vi": "\"Trí tưởng tượng của ngài thật quái đản,\" ông ta nói nhạt nhẽo.\n\n\"Với tư cách đại diện điều hành của tập đoàn Mbaye-Gogol, tôi không thể bình luận về mối quan hệ giữa chúng tôi với một khách hàng cụ thể nào, dù có thật hay giả định. Tuy nhiên,\" giọng ông ta trầm xuống. \"Chúng tôi coi sự toàn vẹn thi thể khách hàng là một trong những giá trị cốt lõi. Mbaye-Gogol xử lý tội phỉ báng cực kỳ, cực kỳ nghiêm khắc vì mối quan hệ thiêng liêng chúng tôi giữ gìn với mọi khách hàng của mình.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SblancNarcFirstOut1b": {
+      "en": "\"I expect that with your not insubstantial assets exposed to legal action, you will avoid repeating this... speculation.\"\n\nHis face twitches itself into an automatic customer-facing approximation of a smile.\n\n\"That will be all for today, I think, Captain $PlayerName,\" he says, then cuts the link with a block-and-terminate command.",
+      "vi": "\"Tôi tin rằng khi khối tài sản không hề nhỏ của ngài có nguy cơ bị kiện tụng, ngài sẽ tránh lặp lại những... suy đoán này.\"\n\nGương mặt ông ta giật nhẹ tạo thành một nụ cười máy móc kiểu chăm sóc khách hàng.\n\n\"Tôi nghĩ hôm nay thế là đủ rồi, Thuyền trưởng $PlayerName,\" ông ta nói, rồi ngắt kết nối bằng lệnh chặn và chấm dứt liên lạc.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "SD7SblancNarcFirstOut2": {
+      "en": "You watch the ghostly afterimagine of Gallu Blanc fade into blackness.\n\nIf the man has nerves, you may have just struck one. He's scared, but not scared enough to crack.\n\nPerhaps he'll speak with you again in a day or so. After he's cooled off.",
+      "vi": "Bạn nhìn dư ảnh ma quái của Gallu Blanc mờ dần vào bóng tối.\n\nNếu gã này có dây thần kinh cảm xúc, có lẽ bạn vừa chạm trúng một dây rồi. Ông ta đang sợ, nhưng chưa đủ sợ để sụp đổ.\n\nCó lẽ ông ta sẽ chịu nói chuyện lại với bạn sau khoảng một ngày. Sau khi đã nguôi giận."
+    },
+    "SD7SblancNarcSuccess": {
+      "en": "\"Enough!\"\n\nIt's not quite a shout, but Blanc's anger has almost drawn color to his cheeks. Almost.\n\nYou've crossed a threshold.\n\n\"I see, captain, that your persistence is not easily diverted. So let us 'clear the air', as they say, and lay rest to your alleged concerns.\" \n\nThere is threat in his voice; cool, slow, and patient.",
+      "vi": "\"Đủ rồi!\"\n\nChưa hẳn là tiếng hét, nhưng cơn giận gần như đã làm đôi má Blanc ửng sắc máu. Gần như thôi.\n\nBạn đã vượt qua một ranh giới.\n\n\"Tôi thấy rồi, thuyền trưởng, sự dai dẳng của ngài không dễ đánh lạc hướng. Vậy hãy 'nói cho rõ ràng', như người ta vẫn nói, và dập tắt những mối quan ngại mà ngài nêu ra.\"\n\nTrong giọng ông ta ẩn chứa sự đe dọa; lạnh lẽo, chậm rãi và kiên nhẫn.",
+      "opts_en": [
+        "\"I'd like nothing more.\""
+      ],
+      "opts_vi": [
+        "\"Tôi còn mong gì hơn thế nữa.\""
+      ]
+    }
+  }
+}

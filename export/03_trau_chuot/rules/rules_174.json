@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_174",
+    "count": 21
+  },
+  "items": {
+    "ttwi_declineGABA": {
+      "en": "\"Ah. Well then.\" The Tri-Tach captain displays $hisOrHer disappointment in $hisOrHer face - but not so much as to be unseemly. A sadly missed opportunity, $heOrShe seems to say with a small gesture.\n\n\"I'm sure we can do business again in the future,\" $heOrShe says. \"For now, captain, I bid you safe travels. Be sure to add me on TriLink when you receive my request, yes?\"\n\nYou close the channel, then dismiss the notification on your TriPad without reading it.",
+      "vi": "\"À. Ra là vậy.\" Vị thuyền trưởng Tri-Tachyon thoáng vẻ thất vọng trên gương mặt - nhưng vừa đủ để không mất vẻ thanh lịch. Một cơ hội đáng tiếc bị bỏ lỡ, cử chỉ nhỏ của đối phương như muốn nói thế.\n\n\"Tôi tin chúng ta sẽ còn làm ăn với nhau trong tương lai,\" vị thuyền trưởng nói. \"Còn giờ, thuyền trưởng, chúc ngài thượng lộ bình an. Nhớ đồng ý kết bạn trên TriLink khi nhận được lời mời của tôi nhé?\"\n\nBạn đóng kênh liên lạc, rồi gạt bỏ thông báo trên TriPad mà chẳng buồn đọc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRRBlurbPirate": {
+      "en": "\"A key academician from $gaRR_department was, um, kidnapped while performing research by pirates based out of $gaRR_marketName and, well, we need someone to retrieve them now that a ransom has been negotiated.\"\n",
+      "vi": "\"Một học giả chủ chốt thuộc $gaRR_department, um, đã bị hải tặc có căn cứ tại $gaRR_marketName bắt cóc khi đang nghiên cứu. Chuyện là chúng tôi cần người đưa họ trở về vì tiền chuộc đã được thương lượng xong xuôi rồi.\"\n"
+    },
+    "gaRROfferOptionPirate": {
+      "opts_en": [
+        "Ask about the kidnapped researcher"
+      ],
+      "opts_vi": [
+        "Hỏi về nhà nghiên cứu bị bắt cóc"
+      ]
+    },
+    "gaRRBlurbChurch": {
+      "en": "\"A key academician from $gaRR_department was, um, imprisoned by the Luddic Church on $gaRR_marketName for performing... research. We need someone to pay the, uh, tithe so they can be released.\"",
+      "vi": "\"Một học giả chủ chốt thuộc $gaRR_department, um, đã bị Luddic Church giam giữ tại $gaRR_marketName vì tội thực hiện... nghiên cứu. Chúng tôi cần người đến nộp, uh, khoản tiền dâng cúng để họ được thả ra.\""
+    },
+    "gaRROfferOptionChurch": {
+      "opts_en": [
+        "Ask about the imprisoned researcher"
+      ],
+      "opts_vi": [
+        "Hỏi về nhà nghiên cứu bị giam giữ"
+      ]
+    },
+    "gaRRMissionTextPirate": {
+      "en": "\"Um, what happened is Academician $gaRR_researcherName from $gaRR_department was on a research mission outside the core worlds and was... kidnapped by pirates.\"\n\n\"It's so dangerous out there\", Sebestyen looks upset at the thought, \"pirates, space battles, cannibals, meteorites...\" he shudders. \"Just awful, awful.\"",
+      "vi": "\"Um, chuyện là Học giả $gaRR_researcherName thuộc $gaRR_department đang đi nghiên cứu ngoài Core Worlds thì bị... hải tặc bắt cóc.\"\n\n\"Ngoài đó nguy hiểm lắm,\" Sebestyen bất an ra mặt khi nghĩ tới, \"hải tặc, giao chiến không gian, kẻ ăn thịt người, thiên thạch...\" ông rùng mình. \"Kinh khủng quá, thật sự kinh khủng.\"",
+      "opts_en": [
+        "\"Cannibals?\"",
+        "\"Pirates?\""
+      ],
+      "opts_vi": [
+        "\"Kẻ ăn thịt người?\"",
+        "\"Hải tặc?\""
+      ]
+    },
+    "gaRRMissionTextPirateCannibals": {
+      "en": "\"Oh. I read about it. There was a, a desperate situation, outside the core. Nothing was ever really proven, depending on which report you're going by, but it's more likely the records were destroyed. The way it goes is the crew ran out of supplies, and the captain...\" \n\nThe Academician realizes with a start that he's become rather sidetracked. He picks up his datapad and squints, \"Uh, where was I?\"",
+      "vi": "\"Ồ. Tôi có đọc qua rồi. Ngoài Core Worlds từng có một, một tình cảnh tuyệt vọng. Chưa gì được chứng minh hẳn hoi, còn tùy báo cáo nào, nhưng khả năng cao hồ sơ bị tiêu hủy rồi. Nghe đâu thủy thủ đoàn hết sạch vật tư, rồi vị thuyền trưởng...\"\n\nVị Học giả giật thót nhận ra mình lạc đề quá xa. Ông vồ lấy datapad, nheo mắt: \"À, tôi đang nói tới đâu rồi nhỉ?\"",
+      "opts_en": [
+        "\"Pirates.\""
+      ],
+      "opts_vi": [
+        "\"Hải tặc.\""
+      ]
+    },
+    "gaRRMissionTextPirate1": {
+      "en": "\"Right, yes. Pirates.\" He clears his throat, and looks down to read his datapad.\n\n\"Academician $gaRR_researcherName was taken by them. They know that the Galatia Academy looks after its own,\" he looks only slightly relieved by this, \"and will pay a reasonable ransom. In this case they're demanding $gaRR_costNormal credits, which we'll release to you so you can pay the pirates' contact. Um, and their name is $gaRR_contactName, and they can be found $gaRR_onOrAt $gaRR_marketName.\" \n\n\"We'll give you their comm code so all you have to do is sneak into the port somehow, contact $gaRR_contactName, pay the ransom, then return Academician $gaRR_researcherName here to the Galatia Academy for an honorarium of $gaRR_reward credits.\"",
+      "vi": "\"Phải, đúng rồi. Hải tặc.\" Ông tằng hắng rồi cúi xuống đọc datapad.\n\n\"Học giả $gaRR_researcherName đã bị chúng bắt đi. Chúng biết Galatia Academy luôn bảo vệ người của mình,\" vẻ mặt ông chỉ nhẹ nhõm đôi chút khi nghĩ tới điều đó, \"và sẽ trả một khoản tiền chuộc hợp lý. Trong trường hợp này chúng đòi $gaRR_costNormal Credits, chúng tôi sẽ giải ngân cho bạn để thanh toán cho đầu mối hải tặc. Um, tên của người đó là $gaRR_contactName, hiện có thể tìm thấy $gaRR_onOrAt $gaRR_marketName.\"\n\n\"Chúng tôi sẽ giao mã liên lạc, bạn chỉ cần tìm cách lẻn vào cảng, gọi cho $gaRR_contactName, trả tiền chuộc, rồi đưa Học giả $gaRR_researcherName về đây tại Galatia Academy để nhận thù lao $gaRR_reward Credits.\"",
+      "opts_en": [
+        "\"If I find some other way to free the researcher, can I keep the ransom credits?\""
+      ],
+      "opts_vi": [
+        "\"Nếu tôi tìm được cách khác để cứu nhà nghiên cứu, tôi có được giữ tiền chuộc không?\""
+      ]
+    },
+    "gaRRMissionTextPirate2": {
+      "en": "\"Um.\" This flusters Sebestyen, \"Oh, stars. I, let me check.\" \n\nJudging by the sudden illumination of his face, Sebestyen has pulled up a thick block of legal text, which he proceeds to scroll rapidly for a minute or so, speed-reading legal clauses.\n\n\"Well, technically,\" he smiles brightly, \"the funds are released to you as 'working capital appropriated to hiree' - that's you - 'pursuant to recovering deliverables listed in addendum A'. So it looks like you would keep the extra funds if you complete the job without using them. Hopefully not by, um. Um.\" he looks queasy, and closes his eyes, and takes a deep breath.",
+      "vi": "\"Um.\" Câu hỏi khiến Sebestyen bối rối ra mặt. \"Ôi, trời ơi. Tôi, để tôi kiểm tra đã.\"\n\nNhìn ánh sáng màn hình bật lên hắt vào khuôn mặt ông, hẳn là Sebestyen vừa mở một văn bản pháp lý dày cộm. Ông cuộn nhanh chừng một phút, đọc lướt hàng loạt điều khoản.\n\n\"Chà, về mặt kỹ thuật,\" ông mỉm cười rạng rỡ, \"khoản kinh phí được cấp cho bạn dưới dạng 'vốn lưu động tạm ứng cho bên nhận thầu' - tức là bạn - 'phục vụ việc thu hồi hạng mục bàn giao nêu tại phụ lục A'. Nên có vẻ như bạn được giữ phần dư nếu hoàn thành nhiệm vụ mà không cần dùng đến nó. Chỉ mong không phải bằng cách, um. Um.\" Ông trông hơi buồn nôn, nhắm mắt hít thở một hơi sâu.",
+      "opts_en": [
+        "\"Don't worry, I can be very persuasive.\""
+      ],
+      "opts_vi": [
+        "\"Đừng lo, tôi có thể rất giàu sức thuyết phục đấy.\""
+      ]
+    },
+    "gaRRMissionTextPirate3": {
+      "en": "Academician Sebestyen looks up, reassured.\n\n\"So you'll do it?\"",
+      "vi": "Học giả Sebestyen ngẩng lên, vẻ mặt yên tâm hẳn.\n\n\"Vậy bạn nhận lời chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaRRMissionTextChurch": {
+      "en": "\"Well uh, what happened is Academician $gaRR_researcherName from $gaRR_department was on a research mission, possibly near volumes patrolled by the Luddic- I mean, the Church of Galactic Redemption and was kidna- er, interred by the Knights of Ludd.\"\n\n\"They're, um.\" Sebestyen ponders for a moment, \"Enthusiastic about enforcing certain prescripts. Between you and me, their understanding of theory is a bit loose at best, so there can be... misunderstandings. We- that is, the $gaRR_department department - was assured that the project was cleared by the exarch liaison who runs a shrine here on the Academy Station.\"",
+      "vi": "\"Chà uh, chuyện là Học giả $gaRR_researcherName thuộc $gaRR_department đi nghiên cứu gần vùng tuần tra của Luddic - ý tôi là, Giáo hội Cứu chuộc Thiên hà - rồi bị bắt có- ờ, bị Hiệp sĩ Ludd giam giữ.\"\n\n\"Họ, um.\" Sebestyen ngẫm nghĩ giây lát. \"Nhiệt tình thái quá trong chuyện thực thi mấy giáo luật nhất định. Nói riêng với nhau nhé, họ nắm lý thuyết khá lơ mơ, nên dễ sinh... hiểu lầm. Chúng tôi - tức khoa $gaRR_department - đã được vị giám mục liên lạc coi đền ngay trên Trạm Học viện đảm bảo là dự án đã được thông qua.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRRMissionTextChurch1": {
+      "en": "\"So um. We're not sure what went wrong. This might be an inter- um, inter-departmental conflict within the Church?\" Sebestyen stops himself and looks again at his datapad.\n\n\"Right! We need a representative - that'll be you - to travel to $gaRR_marketName and make arrangements with the representative from the Knights of Ludd. It was, um, hinted that a tithe of $gaRR_costNormal credits would smooth things over, so the finance department will give you that cash up-front. Your payment for performing the mission itself would be $gaRR_reward credits.\"",
+      "vi": "\"Nên um. Chúng tôi không rõ vướng ở khâu nào. Có lẽ lục đục nội bộ - um, giữa các ban bệ trong Giáo hội?\" Sebestyen khựng lại, liếc lại datapad.\n\n\"Phải rồi! Chúng tôi cần một đại diện - là bạn đấy - tới $gaRR_marketName dàn xếp với phía Hiệp sĩ Ludd. Có người, um, bắn tin là một khoản dâng cúng $gaRR_costNormal Credits sẽ êm xuôi mọi chuyện, nên phòng tài chính ứng trước khoản đó cho bạn. Tiền công riêng của bạn sẽ là $gaRR_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "\"If I free the researcher without paying, do I keep the ransom credits?\""
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối",
+        "\"Nếu tôi giải thoát nhà nghiên cứu mà không trả tiền, tôi có được giữ tiền chuộc không?\""
+      ]
+    },
+    "gaRRMissionTextChurch2": {
+      "en": "\"Um.\" This concept flusters the Academician somewhat, \"Oh, stars. I, uh, let me check.\" \n\nJudging by the illumination on his face, Sebestyen has pulled up a thick block of legal text, which he proceeds to scroll rapidly for a minute, speed-reading legal clauses.\n\n\"Technically,\" he smiles brightly, \"the funds are released to you as 'working capital appropriated to hiree' - that's you - 'pursuant to recovering deliverables listed in addendum A'. So it looks like, yes, you would be able to keep the extra funds if you can complete the job without using them. Hopefully not by, um. Um.\" he looks queasy, and closes his eyes, and takes a deep breath.",
+      "vi": "\"Um.\" Ý tưởng này khiến vị Học giả có phần bối rối. \"Ôi, trời ơi. Tôi, uh, để tôi kiểm tra.\"\n\nNhìn ánh sáng màn hình hắt lên khuôn mặt ông, Sebestyen đã mở một văn bản pháp lý dày cộm. Ông cuộn nhanh chừng một phút, đọc lướt từng điều khoản.\n\n\"Về mặt kỹ thuật,\" ông mỉm cười rạng rỡ, \"khoản kinh phí được cấp cho bạn dưới dạng 'vốn lưu động tạm ứng cho bên nhận thầu' - tức là bạn - 'phục vụ việc thu hồi hạng mục bàn giao nêu tại phụ lục A'. Nên có vẻ như đúng vậy, bạn sẽ được giữ phần dư nếu hoàn thành nhiệm vụ mà không cần dùng đến nó. Chỉ mong không phải bằng cách, um. Um.\" Ông trông hơi buồn nôn, nhắm mắt hít thở một hơi sâu.",
+      "opts_en": [
+        "\"Don't worry, I can be very persuasive.\""
+      ],
+      "opts_vi": [
+        "\"Đừng lo, tôi có thể rất giàu sức thuyết phục đấy.\""
+      ]
+    },
+    "gaRRMissionTextChurch3": {
+      "en": "Academician Sebestyen looks up, reassured.\n\n\"So you'll do it?\"",
+      "vi": "Học giả Sebestyen ngẩng lên, vẻ mặt yên tâm hẳn.\n\n\"Vậy bạn nhận lời chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaRRChurchGreeting": {
+      "en": "The comms open on a Knight of Ludd bearing the handweave and wooden sigil of a knight-captain. \"Blessings of Ludd be upon you,\" $heOrShe says, looking you over with obvious suspicion. $HeOrShe nonetheless maintains a civil tone.\n\n\"How may I serve, $playerBrotherOrSister?\"",
+      "vi": "Kênh liên lạc mở ra trước một Hiệp sĩ Ludd mang áo vải dệt tay và huy hiệu gỗ của chức đại đội trưởng. \"Phước lành của Ludd ở cùng ngươi,\" người đó nói, ánh mắt soi mói bạn đầy nghi kỵ. Nhưng giọng điệu vẫn giữ vẻ lịch sự.\n\n\"Ta có thể giúp gì, $playerBrotherOrSister?\"",
+      "opts_en": [
+        "Ask about a certain prisoner associated with the Galatia Academy",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Hỏi về một tù nhân liên quan đến Galatia Academy",
+        "Ngắt kết nối"
+      ]
+    },
+    "gaRRChurchGreeting1": {
+      "en": "\"Ah, you're from the Academy. Or not quite- they hired you, is that right?\" $HeOrShe gives you just a glance, \"It is.\"\n\n\"First, I would like to assure you that the individual on whose behalf you are petitioning the Knights has been treated well, though considering their crimes, has been confined to a guest dormitory and had technological privileges... limited.\"\n\nThe Knight flips a page in some kind of real-paper notebook, reading. \"I see here that this academician was caught with a number of... devices, 'research equipment', they say. These devices have been destroyed.\" $HeOrShe looks up to see how you react, then nods to $himOrHerself.",
+      "vi": "\"À, ngươi đến từ Học viện. Hoặc không hẳn - họ thuê ngươi, phải vậy không?\" Người đó chỉ liếc bạn một cái, \"Đúng là vậy.\"\n\n\"Trước tiên, ta xin đảm bảo rằng kẻ mà ngươi đang thay mặt xin cho đã được đối đãi tử tế. Tuy nhiên, xét đến tội trạng của hắn, hắn bị giam trong khu nhà khách và bị hạn chế... đặc quyền công nghệ.\"\n\nVị Hiệp sĩ lật một trang trong cuốn sổ tay bằng giấy thật, đọc lướt qua. \"Ta thấy ghi ở đây rằng vị học giả này bị bắt cùng một số... thiết bị, 'dụng cụ nghiên cứu', như họ nói. Những thứ đó đã bị tiêu hủy.\" Người đó ngẩng lên dò xét phản ứng của bạn, rồi khẽ gật gù một mình.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRRChurchGreeting1faithful": {
+      "en": "\"You're here on behalf of the Academy. You, who appear to wish to count yourself among the Faithful.\" $HeOrShe does not look impressed. \"You walk a treacherous Path, $playerBrotherOrSister.\"\n\n$HisOrHer eyes turn down toward some kind of real-paper notebook, \"Accept now my assurance that the individual on whose behalf you are petitioning the Knights has been treated well. Though considering their crimes, has been confined to a guest dormitory and had technological privileges... limited.\"\n\nThe Knight flips a page, eyes scanning the text. \"I see here that this academician was caught with a number of devices, 'research equipment', they claim. These devices have been destroyed.\" $HeOrShe looks up to see how you react, then nods to $himOrHerself.",
+      "vi": "\"Ngươi đến đây thay mặt cho Học viện. Một kẻ vốn ra vẻ muốn được xếp vào hàng ngũ những người Có Đức Tin.\" Vẻ mặt vị Hiệp sĩ chẳng mấy ấn tượng. \"Ngươi đang bước trên một Con Đường hiểm trở, $playerBrotherOrSister.\"\n\nÁnh mắt đó cúi xuống cuốn sổ tay bằng giấy thật: \"Hãy yên tâm rằng kẻ mà ngươi đang thay mặt cầu xin vẫn được đối đãi tử tế. Nhưng xét đến tội trạng, hắn bị giam trong khu nhà khách và bị hạn chế... đặc quyền công nghệ.\"\n\nVị Hiệp sĩ lật sang trang khác, lướt mắt theo dòng chữ. \"Ta thấy ghi ở đây rằng vị học giả này bị bắt cùng một số thiết bị, 'dụng cụ nghiên cứu', theo lời hắn khai. Chúng đã bị tiêu hủy.\" Người đó ngẩng lên dò xét phản ứng của bạn, rồi khẽ gật gù một mình.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRRChurchGreeting2": {
+      "en": "\"We understand the need for stable relations between our respective institutions,\" $heOrShe says, \"and the mother Church has emphasized this point very precisely to our order. Excubitor Orbis Oak has agreed to waive the usual procedures in place of a generous donation to the Church.\"\n\n\"I trust you have brought the Academy's silver?\" $HeOrShe gives just the hint of a wry smile.",
+      "vi": "\"Chúng ta hiểu rõ sự cần thiết của mối quan hệ ổn định giữa hai thiết chế,\" vị Hiệp sĩ nói, \"và Giáo hội mẹ đã nhấn mạnh điểm này hết sức rõ ràng với dòng tu chúng ta. Excubitor Orbis Oak đã đồng ý bỏ qua các thủ tục thông thường để đổi lấy một khoản công đức hào phóng cho Giáo hội.\"\n\n\"Ta tin là ngươi đã mang theo ngân lượng của Học viện chứ?\" Một nụ cười châm biếm rất khẽ lướt qua khóe môi.",
+      "opts_en": [
+        "Pay $gaRR_costNormal credits for the academician's release",
+        "Negotiate to avoid paying",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Trả $gaRR_costNormal Credits để chuộc học giả",
+        "Đàm phán để khỏi phải trả tiền",
+        "Ngắt kết nối"
+      ]
+    },
+    "gaRRChurchAccept1": {
+      "en": "The $post nods. \"You may transfer the credits to the port exchanger. Just tell them the sum is to be delivered to the Knights of Ludd.\"\n\nYou nod, and motion for your logistics officer to take care of the transaction.\n\n\"Which leaves us with your wayward academician,\" $heOrShe sighs. \"We shall have them escorted to the outsiders' concourse immediately for your pick-up.\"",
+      "vi": "Vị $post gật đầu. \"Ngươi có thể chuyển Credits tới trạm trao đổi ngoài cảng. Cứ bảo số tiền này nộp cho Hiệp sĩ Ludd.\"\n\nBạn gật đầu, ra hiệu cho sĩ quan hậu cần lo giao dịch.\n\n\"Vậy là chỉ còn vị học giả lầm đường lạc lối của ngươi,\" vị Hiệp sĩ thở dài. \"Chúng ta sẽ áp giải họ ra sảnh đón khách ngoài ngay để ngươi nhận.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRRChurchAccept2": {
+      "en": "The Knight claps $hisOrHer notebook shut. \"-Which concludes our business,\" $heOrShe says, and pauses as if considering $hisOrHer words. \n\n\"I will pray for you, captain. And please, prevail upon the Academy to be more... considerate. Providence guide you.\"",
+      "vi": "Vị Hiệp sĩ gập mạnh cuốn sổ lại. \"-Thế là xong việc của chúng ta,\" người đó nói, rồi ngừng lại như đang cân nhắc lời kế tiếp.\n\n\"Ta sẽ cầu nguyện cho ngươi, thuyền trưởng. Và làm ơn, hãy thuyết phục Học viện sống biết... ý tứ hơn. Xin Thiên ý dẫn đường cho ngươi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRRChurchAccept3": {
+      "en": "You dispatch a shuttle to pick up the freed academician.\n\nOn-board, they appear in good health and - now away from the brooding Knights of Ludd - complains bitterly about lost data.\n\n\"Those fanatics smashed my new TriPad. Simply barbaric! And it can't be my imagination, but I suspect that they hardly bathe down there.\"\n\nYou nod politely and motion for your security chief to escort the academician to their quarters so you can avoid them on the long trip back to the Galatia Academy.",
+      "vi": "Bạn cử tàu con thoi sang đón vị học giả vừa được thả.\n\nVừa đặt chân lên tàu, họ vẫn khỏe re - và hễ tách khỏi đám Hiệp sĩ Ludd u ám - liền rên rỉ cay đắng chuyện mất dữ liệu.\n\n\"Lũ cuồng tín đó đập nát cái TriPad mới của tôi. Đúng đồ man rợ! Mà chắc không phải tôi tưởng tượng đâu, tôi nghi dưới đó họ chẳng bao giờ tắm rửa.\"\n\nBạn gật đầu cho qua rồi nháy mắt bảo trưởng an ninh dẫn vị học giả về buồng nghỉ để được yên tai suốt đường dài về Galatia Academy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

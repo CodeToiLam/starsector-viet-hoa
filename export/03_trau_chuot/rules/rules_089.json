@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_089",
+    "count": 45
+  },
+  "items": {
+    "aem_runSensorPackageOption": {
+      "en": "Your $shipOrFleet gets within range of the $nameInText that you've been contracted to run a black-box sensor package on.",
+      "vi": "$shipOrFleet của bạn tiến vào tầm hoạt động của $nameInText mà bạn được thuê chạy gói cảm biến hộp đen.",
+      "opts_en": [
+        "Run the sensor package",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Chạy gói cảm biến",
+        "Rời đi"
+      ]
+    },
+    "aem_runSensorPackageOptionSel": {
+      "en": "You tap a button to execute the black-box sensor package and wait for it to finish. On completion, it provides an escrow key that authorizes the agreed-upon payment to be transferred to your account.\n\nPresumably, it will transmit the scan results on a secure channel when you're near a comm relay, and then delete itself from your systems.",
+      "vi": "Bạn nhấn nút kích hoạt gói cảm biến hộp đen và chờ nó chạy xong. Khi hoàn tất, nó xuất ra một mã khóa ký quỹ cho phép chuyển khoản thù lao đã thỏa thuận vào tài khoản của bạn.\n\nCó lẽ nó sẽ truyền kết quả quét qua kênh bảo mật khi bạn ở gần trạm tiếp sóng liên lạc, rồi tự xóa khỏi hệ thống của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "spm_planetApproach": {
+      "en": "It's the planet you've been contracted to run a full survey on.",
+      "vi": "Đây là hành tinh mà bạn đã nhận hợp đồng khảo sát toàn diện."
+    },
+    "cmsn_askForCommissionOpt": {
+      "opts_en": [
+        "\"I'd like to be commissioned by $theFaction\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn xin giấy ủy nhiệm của $theFaction\""
+      ]
+    },
+    "cmsn_resignCommissionOpt": {
+      "opts_en": [
+        "\"I'd like to resign my $faction commission\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn từ bỏ giấy ủy nhiệm $faction của mình\""
+      ]
+    },
+    "cmsn_hasLeagueMembership": {
+      "en": "\"Well,\" $Rank $personLastName looks at you for a long moment. \"That might be difficult.\"\n\n\"Due to the fact that you hold primary executive authority over a polity which itself holds a form of membership status in the Persean League, you cannot resign your commission until that status is revoked. In fact,\" $heOrShe twitches subtly, apparently performing an infonet query, \"It would be illegal, barring certain extreme conditions.\"",
+      "vi": "\"Chà,\" $Rank $personLastName nhìn bạn một lúc lâu. \"Chuyện đó có thể sẽ hơi khó đấy.\"\n\n\"Do bạn nắm giữ quyền điều hành tối cao đối với một chính thể vốn đang giữ tư cách thành viên trong Persean League, bạn không thể từ bỏ giấy ủy nhiệm cho đến khi tư cách đó bị thu hồi. Thực ra,\" người đó khẽ giật mình, rõ ràng đang truy vấn mạng thông tin, \"làm vậy là trái pháp luật, trừ một số điều kiện cực đoan nhất định.\""
+    },
+    "cmsn_meetsCriteria": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "cmsn_meetsCriteria2": {
+      "opts_en": [
+        "Accept $factionAOrAn $faction commission",
+        "\"Perhaps I'm not quite ready for this.\""
+      ],
+      "opts_vi": [
+        "Chấp nhận giấy ủy nhiệm ($factionAOrAn $faction)",
+        "\"Có lẽ tôi vẫn chưa thực sự sẵn sàng cho việc này.\""
+      ]
+    },
+    "cmsn_resignShowOptions": {
+      "opts_en": [
+        "\"Yes, I'm sure.\"",
+        "\"Never mind, I've reconsidered.\""
+      ],
+      "opts_vi": [
+        "\"Phải, tôi chắc chắn.\"",
+        "\"Thôi bỏ đi, tôi đã suy nghĩ lại rồi.\""
+      ]
+    },
+    "CMSNTextRejectHostile_default": {
+      "en": "\"Is this some kind of joke? If you are who you say you are, you're on several $faction wanted lists.\"",
+      "vi": "\"Đây là trò đùa gì vậy? Nếu ngươi đúng là kẻ mà ngươi tự nhận, ngươi đang nằm trên cả loạt danh sách truy nã của $faction đấy.\""
+    },
+    "CMSNTextHasOther_default": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction. You'll have to resign that commission before you can be commissioned by $theFaction.\"",
+      "vi": "\"Bạn đã nhận giấy ủy nhiệm của $theOtherCommissionFaction rồi. Bạn sẽ phải từ bỏ giấy ủy nhiệm đó trước khi có thể được $theFaction ủy nhiệm.\""
+    },
+    "CMSNTextUnsuited_default": {
+      "en": "\"I'm sorry, but you don't meet our criteria for receiving a commission.\"",
+      "vi": "\"Tôi xin lỗi, nhưng bạn chưa đáp ứng các tiêu chí của chúng tôi để nhận giấy ủy nhiệm.\""
+    },
+    "CMSNTextSuitedPart1_default": {
+      "en": "\"Hmm, yes, you're a suitable candidate.\n\nAccepting a commission is a serious matter. You will be required to fight enemies of $theFaction, wherever they may be found.\n\nYou'll be able to resign your commission at any time, though I don't imagine doing so would win you any friends.\"",
+      "vi": "\"Ừm, đúng vậy, bạn là một ứng viên phù hợp.\n\nChấp nhận giấy ủy nhiệm là một việc hệ trọng. Bạn sẽ có nghĩa vụ chiến đấu chống lại kẻ thù của $theFaction ở bất cứ nơi đâu chúng xuất hiện.\n\nBạn có thể từ bỏ giấy ủy nhiệm bất cứ lúc nào, dù tôi không nghĩ làm vậy sẽ giúp bạn kết thêm được bạn bè đâu.\""
+    },
+    "CMSNTextSuitedPart2_default": {
+      "en": "\"So, how about it? Still want to sign on?\"",
+      "vi": "\"Vậy thế nào? Vẫn muốn ký kết chứ?\""
+    },
+    "CMSNTextWelcomePart1_default": {
+      "en": "\"Excellent! Welcome to the service.\"",
+      "vi": "\"Tuyệt vời! Chào mừng gia nhập lực lượng.\""
+    },
+    "CMSNTextWelcomePart2_default": {
+      "en": "\"Anything else I can do for you?\"",
+      "vi": "\"Còn việc gì khác tôi có thể giúp bạn không?\""
+    },
+    "CMSNTextChangeMind_default": {
+      "en": "\"Yes, not everyone has it in them to uphold the values of $theFaction to such a high standard. No shame in it.\n\nAnything else I can do for you?\"",
+      "vi": "\"Phải, không phải ai cũng đủ bản lĩnh để giữ vững các giá trị của $theFaction theo tiêu chuẩn cao như vậy. Chẳng có gì đáng xấu hổ cả.\n\nCòn việc gì khác tôi có thể giúp bạn không?\""
+    },
+    "CMSNResignAskToConfirm_default": {
+      "en": "\"Are you sure? $TheFaction needs people it can rely on, and turning your back like this won't be easily forgotten.\"",
+      "vi": "\"Bạn chắc chắn chứ? $TheFaction cần những người có thể tin cậy được, và việc quay lưng thế này sẽ không dễ dàng bị lãng quên đâu.\""
+    },
+    "CMSNResignConfirmed_default": {
+      "en": "\"I can see there's no changing your mind. Well, at least you had the courtesy to tender your resignation in person.\"",
+      "vi": "\"Tôi thấy không gì có thể khiến bạn đổi ý được. Thôi được, ít nhất bạn cũng đủ lịch sự để trực tiếp xin rút lui.\""
+    },
+    "CMSNResignCancelled_default": {
+      "en": "\"A good decision. We can use people like you.\"",
+      "vi": "\"Một quyết định sáng suốt. Chúng tôi rất cần những người như bạn.\""
+    },
+    "CMSNTextRejectHostile_luddic": {
+      "en": "\"Is this some kind of joke? If you are truly whom you claim to be, you've been condemned in multiple writs by the Most Holy Presbyteriat.\"",
+      "vi": "\"Đây là trò đùa gì thế? Nếu bạn thật sự là người như lời mình nói, Hội đồng Trưởng lão Chí Thánh đã lên án bạn trong nhiều sắc lệnh rồi.\""
+    },
+    "CMSNTextHasOther_luddic": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction. The heart holds but one faith; until you resign that commission, it would be quite unthinkable to be commissioned by the Church.\"",
+      "vi": "\"Bạn đã nhận giấy ủy nhiệm của $theOtherCommissionFaction. Trái tim chỉ có thể giữ một đức tin; chừng nào bạn chưa từ bỏ giấy ủy nhiệm ấy, việc nhận ủy nhiệm từ Giáo hội sẽ hoàn toàn không thể nghĩ tới.\""
+    },
+    "CMSNTextUnsuited_luddic": {
+      "en": "\"I am sorry, but you are not worthy of receiving a commission from the Church.\"",
+      "vi": "\"Tôi rất tiếc, nhưng bạn chưa xứng đáng nhận giấy ủy nhiệm từ Giáo hội.\""
+    },
+    "CMSNTextSuitedPart1_luddic": {
+      "en": "\"Hmm, yes, you have proven your faith through good works.\n\nAccepting a commission is a serious matter. You will be required to fight enemies of the Church wherever they may be found; to uphold the Eleven Virtues; to condemn and abhor vice.\n\nYour commission may be resigned at any time, though it would be a very poor sign of faith in the Church. And in terms of worldly matters, it would be considered a black mark indeed by Ludd's faithful.\"",
+      "vi": "\"Ừm, phải, bạn đã chứng tỏ đức tin qua những việc thiện.\n\nNhận giấy ủy nhiệm là một việc hệ trọng. Bạn sẽ phải chiến đấu chống lại kẻ thù của Giáo hội ở bất cứ nơi đâu chúng xuất hiện; gìn giữ Mười Một Đức Hạnh; lên án và ghê tởm mọi thói hư tật xấu.\n\nBạn có thể từ bỏ giấy ủy nhiệm bất cứ lúc nào, dù đó sẽ là dấu hiệu rất tồi tệ về đức tin dành cho Giáo hội. Xét về chuyện thế tục, các tín hữu của Ludd hẳn sẽ xem đó là một vết nhơ.\""
+    },
+    "CMSNTextSuitedPart2_luddic": {
+      "en": "\"Will you accept this righteous mantle with the blessings of Ludd?\"",
+      "vi": "\"Bạn có sẵn lòng đón nhận trọng trách chính nghĩa này cùng phước lành của Ludd không?\""
+    },
+    "CMSNTextWelcomePart1_luddic": {
+      "en": "\"Praise be to the spirit of the stars! I am blessed to be the first to welcome you to this righteous service.\"",
+      "vi": "\"Ngợi ca linh hồn của muôn vì sao! Tôi thật có phúc khi được là người đầu tiên chào đón bạn vào sự nghiệp chính nghĩa này.\""
+    },
+    "CMSNTextWelcomePart2_luddic": {
+      "en": "\"I shall not detain you from your holy work, but please do not hesitate to ask if there is anything I can do for you.\"",
+      "vi": "\"Tôi sẽ không giữ chân bạn khỏi công việc thiêng liêng nữa, nhưng xin đừng ngần ngại hỏi nếu có điều gì tôi có thể giúp.\""
+    },
+    "CMSNTextChangeMind_luddic": {
+      "en": "\"Indeed, not everyone is called to walk this path, beset as it is by violence, temptation, and hardship. Be not shamed to find a humbler path toward the spiritual love the Blessed Ludd has brought to our unworthy souls.   \n\nLet me set aside the glorious and terrible to ask if there is anything else I can do for you?\"",
+      "vi": "\"Quả thật, không phải ai cũng được kêu gọi bước đi trên con đường đầy bạo lực, cám dỗ và gian truân này. Đừng hổ thẹn nếu bạn chọn lối đi khiêm nhường hơn để tìm đến tình yêu thiêng liêng mà Đức Ludd Đáng Kính đã ban cho những linh hồn bất xứng của chúng ta.\n\nXin tạm gác những điều vinh quang lẫn khắc nghiệt ấy sang một bên. Còn việc gì khác tôi có thể giúp bạn không?\""
+    },
+    "CMSNResignAskToConfirm_luddic": {
+      "en": "\"Are you sure, child of Earth? The Church of Galactic Redemption is the worldly expression of Ludd's holy teachings, the only path to salvation not only of your own soul, but the means by which all humanity may raise itself from the scourge of collective sin.\n\nI cannot sit in judgment of your soul; the spiritual consequence of your choice is between you and the Divine. But the faithful are but women and men of these fallen worlds, and they may see in you one who has turned their back on the path of the Blessed Ludd. You would be scorned by the Faithful.\"",
+      "vi": "\"Bạn chắc chứ, hỡi người con của Trái Đất? Giáo hội Cứu chuộc Thiên hà là biểu hiện trần thế cho giáo lý thiêng liêng của Ludd, con đường duy nhất dẫn đến sự cứu rỗi không chỉ cho linh hồn bạn, mà còn là phương tiện để toàn nhân loại thoát khỏi tai ương của tội lỗi chung.\n\nTôi không thể phán xét linh hồn bạn; hệ quả tâm linh từ lựa chọn ấy là chuyện giữa bạn và Đấng Thiêng Liêng. Nhưng các tín hữu cũng chỉ là những con người bình phàm nơi các thế giới sa ngã này, và họ có thể xem bạn là người đã quay lưng với con đường của Đức Ludd Đáng Kính. Các tín hữu sẽ khinh miệt bạn.\""
+    },
+    "CMSNResignConfirmed_luddic": {
+      "en": "\"I can see there's no changing your mind. Be wary of the path you tread, but remember that Ludd loved even those who were betrayers in that final day.\"",
+      "vi": "\"Tôi hiểu bạn đã quyết ý. Hãy thận trọng trên con đường mình chọn, nhưng hãy nhớ rằng Ludd đã yêu thương cả những kẻ phản bội Ngài trong ngày cuối cùng ấy.\""
+    },
+    "CMSNResignCancelled_luddic": {
+      "en": "\"A wise choice. Our spirits are tested in this work we do, and sometimes our faith falters. But remember always that the light of Ludd illuminates the righteous path, however dim it may seem in times of great difficulty.\"",
+      "vi": "\"Một lựa chọn khôn ngoan. Tinh thần chúng ta luôn bị thử thách trong công việc này, và đôi khi đức tin cũng lung lay. Nhưng hãy luôn ghi nhớ rằng ánh sáng của Ludd soi rọi con đường chính nghĩa, dù nó có mờ ảo đến đâu trong những lúc gian nan cùng cực.\""
+    },
+    "CMSNTextRejectHostile_hegemony": {
+      "en": "\"Is this some kind of joke, citizen? If you are who you are claiming to be, you'd be on several top-level Ministry wanted lists. In fact, I'm going to have to report this entire conversation to Hegemony COMSEC.\"",
+      "vi": "\"Đây là trò đùa gì vậy, công dân? Nếu ngươi đúng là kẻ ngươi tự nhận, ngươi hẳn đang nằm trong hàng loạt danh sách truy nã cấp cao của Bộ. Thực tế là tôi sẽ phải báo cáo toàn bộ cuộc hội thoại này cho COMSEC của Hegemony.\""
+    },
+    "CMSNTextHasOther_hegemony": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction. I don't know if loyalty means anything to you, citizen, but it is a core pillar of our values. You would have to resign that commission before you'd even be considered for commission as an Auxiliary by the Hegemony.\"",
+      "vi": "\"Ngươi đang giữ ủy nhiệm của $theOtherCommissionFaction. Tôi không biết lòng trung thành có ý nghĩa gì với ngươi không, công dân, nhưng đó là trụ cột cốt lõi trong các giá trị của chúng tôi. Ngươi sẽ phải từ bỏ giấy ủy nhiệm đó trước khi được xem xét trở thành lực lượng Bổ trợ cho Hegemony.\""
+    },
+    "CMSNTextUnsuited_hegemony": {
+      "en": "\"You do not meet the criteria for receiving a commission, citizen.\"",
+      "vi": "\"Ngươi không đáp ứng các tiêu chí để nhận giấy ủy nhiệm, công dân.\""
+    },
+    "CMSNTextSuitedPart1_hegemony": {
+      "en": "\"Hmm, Fleet Intelligence has been watching you for some time it seems, and it says here that you clear the checks.\"\n\n\"Accepting a commission with the Hegemony is a serious matter, citizen. You will be required to fight enemies of the Hegemony and assist in upholding law and order where the official apparatus cannot reach. Above all, you will dedicate yourself to fighting for the restoration of the Domain over human space.\"\n\n\"I must inform you that you have the right to resign your commission at any time. And while there have been honorable circumstances for resignation in the past, between us, let me add that doing so would be considered highly suspicious by Fleet Intelligence, to say nothing of what the loyal Hegemony officer corps would think.\"",
+      "vi": "\"Ừm, Tình báo Hạm đội dường như đã theo dõi bạn một thời gian, và hồ sơ ở đây ghi bạn vượt qua các bước thẩm tra.\"\n\n\"Nhận giấy ủy nhiệm với Hegemony là một chuyện hệ trọng, công dân. Bạn sẽ có nghĩa vụ chiến đấu với kẻ thù của Hegemony và hỗ trợ duy trì luật pháp cùng trật tự ở những nơi bộ máy chính thức không thể vươn tới. Trên hết, bạn sẽ hiến dâng bản thân để chiến đấu nhằm khôi phục Domain trên khắp không gian nhân loại.\"\n\n\"Tôi phải thông báo rằng bạn có quyền từ bỏ giấy ủy nhiệm bất cứ lúc nào. Và dù trong quá khứ từng có những trường hợp rút lui trong danh dự, nói riêng giữa chúng ta thôi, làm vậy sẽ bị Tình báo Hạm đội xem là hết sức khả nghi, chưa kể giới sĩ quan trung thành của Hegemony sẽ nghĩ gì nữa.\""
+    },
+    "CMSNTextSuitedPart2_hegemony": {
+      "en": "\"By the power invested in me by the office of the High Hegemon, I offer you commission as Auxiliary to the Hegemony Navy. Do you wish to sign on?\"",
+      "vi": "\"Với quyền hạn được văn phòng High Hegemon trao phó, tôi đề nghị cấp cho bạn giấy ủy nhiệm với tư cách Bổ trợ cho Hải quân Hegemony. Bạn có muốn ký kết không?\""
+    },
+    "CMSNTextWelcomePart1_hegemony": {
+      "en": "\"Excellent! Welcome to the service.\"",
+      "vi": "\"Xuất sắc! Chào mừng gia nhập quân ngũ.\""
+    },
+    "CMSNTextWelcomePart2_hegemony": {
+      "en": "\"Is there anything else I can do for you, citizen?\"",
+      "vi": "\"Còn việc gì khác tôi có thể giúp không, công dân?\""
+    },
+    "CMSNTextChangeMind_hegemony": {
+      "en": "\"Yes, not everyone has the strength of character to uphold the values of the Hegemony to the standards that are required. The Sector has need of merchants and shuttle pilots, after all. Those are also honorable careers in their own small way.\n\nAnything else I can do for you?\"",
+      "vi": "\"Phải, không phải ai cũng có bản lĩnh để giữ vững các giá trị của Hegemony ở mức tiêu chuẩn bắt buộc. Dù sao Khu vực vẫn cần thương nhân và phi công tàu con thoi. Những nghề đó cũng đáng trân trọng theo cách nhỏ bé của riêng chúng.\n\nCòn việc gì khác tôi có thể giúp bạn không?\""
+    },
+    "CMSNResignAskToConfirm_hegemony": {
+      "en": "\"Do you affirm to that, citizen, and agree that your recorded affirmation stand as record of your commitment? The Hegemony needs people it can rely on, and if you were to let us down it would not soon be forgotten.\"",
+      "vi": "\"Bạn có xác nhận điều đó không, công dân, và đồng ý để lời xác nhận được ghi âm này lưu làm bằng chứng về cam kết của bạn? Hegemony cần những người có thể tin cậy, và nếu bạn làm chúng tôi thất vọng, chuyện đó sẽ không sớm bị quên lãng đâu.\""
+    },
+    "CMSNResignConfirmed_hegemony": {
+      "en": "\"I see. At least you were brave enough to tender your resignation in person.\"",
+      "vi": "\"Tôi hiểu rồi. Ít nhất bạn cũng đủ can đảm để trực tiếp đệ đơn rút lui.\""
+    },
+    "CMSNResignCancelled_hegemony": {
+      "en": "\"A good decision. Despite what dissident agitprop may claim, the Hegemony does not ask blind obedience. It takes courage to first question then choose to reaffirm a commitment. We can use people like you in this troubled age.\"",
+      "vi": "\"Một quyết định đúng đắn. Bất chấp những lời tuyên truyền xuyên tạc của phe bất đồng chính kiến, Hegemony không đòi hỏi sự phục tùng mù quáng. Phải có dũng khí mới dám đặt câu hỏi trước rồi mới chọn tái khẳng định cam kết. Chúng tôi rất cần những người như bạn trong thời buổi nhiễu nhương này.\""
+    },
+    "CMSNTextRejectHostile_tritachyon": {
+      "en": "\"I'm surprised you initiated comms,\" $heOrShe says, taken aback. \"More than a handful of high-level directors have put personal bounties on a verified holo of your destruction.\"\n\n\"A bit of free advice: get your ugly face off my comm-link and e-burn away from here immediately.\"",
+      "vi": "\"Tôi ngạc nhiên là bạn dám mở liên lạc đấy,\" người đó nói, tỏ vẻ sững sờ. \"Không ít các giám đốc cấp cao đã treo thưởng cá nhân cho một bản ghi hình xác thực cảnh bạn bị tiêu diệt.\"\n\n\"Một lời khuyên miễn phí nhé - biến ngay cái mặt xấu xí của bạn khỏi kênh liên lạc của tôi và kích động cơ khẩn cấp chuồn khỏi đây lập tức đi.\""
+    },
+    "CMSNTextHasOther_tritachyon": {
+      "en": "\"You're already commissioned by $theOtherCommissionFaction,\" the $post says crisply.\n\n\"Due to the nature of the standard Tri-Tachyon non-compete agreement, you would be required to resign that commission before you could sign on with Tri-Tachyon. Please return when your outstanding obligations are dissolved.\"",
+      "vi": "\"Bạn hiện đã nhận ủy nhiệm của $theOtherCommissionFaction,\" vị $post nói dứt khoát.\n\n\"Do bản chất của thỏa thuận không cạnh tranh tiêu chuẩn của Tri-Tachyon, bạn buộc phải từ bỏ giấy ủy nhiệm đó trước khi có thể ký hợp đồng với Tri-Tachyon. Xin hãy quay lại khi các nghĩa vụ tồn đọng của bạn đã được thanh lý.\""
+    },
+    "CMSNTextUnsuited_tritachyon": {
+      "en": "\"I'm afraid that our human capital department reports that you simply don't meet the standards we expect from commissioned contractors at this time.\"",
+      "vi": "\"Tôi e rằng bộ phận nguồn nhân lực của chúng tôi báo cáo rằng hiện tại bạn đơn giản chưa đáp ứng tiêu chuẩn mà chúng tôi kỳ vọng ở các nhà thầu ủy nhiệm.\""
+    }
+  }
+}

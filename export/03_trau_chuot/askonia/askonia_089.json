@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_089",
+    "count": 49
+  },
+  "items": {
+    "AchillesGreetingPreSDRwait": {
+      "en": "You review a few reports from your senior officers, supply and fuel levels. A bizarre suggestion from a junior officer to switch to a four shift rotation...\n\n\"$PlayerSirOrMadam,\" you hear your comms officer. \"I have Achilles... Achilles Andrada for you.\"",
+      "vi": "Bạn xem qua vài báo cáo từ các sĩ quan cấp cao, lượng tiếp tế và nhiên liệu. Một đề xuất kỳ quặc từ một sĩ quan cấp dưới về việc chuyển sang lịch xoay bốn ca trực...\n\n\"$PlayerSirOrMadam,\" bạn nghe tiếng sĩ quan liên lạc. \"Tôi có cuộc gọi từ Achilles... Achilles Andrada cho ngài.\"",
+      "opts_en": [
+        "\"Put him through.\""
+      ],
+      "opts_vi": [
+        "\"Chuyển anh ta vào đi.\""
+      ]
+    },
+    "AchillesGreetingPreSDRwait2": {
+      "en": "He appears before you, posture rigid, uniform perfectly ordered.",
+      "vi": "Anh xuất hiện trước mặt bạn, tư thế ngay ngắn cứng cáp, quân phục chỉnh tề hoàn hảo."
+    },
+    "AchillesPreSDRGreetingDefault": {
+      "en": "\"Captain $playerLastName,\" Achilles says in stoic acknowledgement. \"My time is in great demand.\"",
+      "vi": "\"Thuyền trưởng $playerLastName,\" Achilles chào đón với vẻ điềm tĩnh khắc kỷ. \"Thời gian của tôi hiện rất eo hẹp.\""
+    },
+    "AchillesPreSDRGreetingHostile": {
+      "en": "\"Captain $playerLastName,\" Achilles says in stoic acknowledgement. \"I do not welcome your conversation, so make it quick.\"",
+      "vi": "\"Thuyền trưởng $playerLastName,\" Achilles chào đón với vẻ điềm tĩnh khắc kỷ. \"Tôi không hoan nghênh cuộc trò chuyện với ngài, nên hãy nói nhanh lên.\""
+    },
+    "AchillesGreetingHostileSD": {
+      "en": "\"Captain $playerLastName,\" Achilles says in stoic acknowledgement. \"You are sworn to my lost brother and we shall soon do battle. What have you to say?\"",
+      "vi": "\"Thuyền trưởng $playerLastName,\" Achilles chào đón với vẻ điềm tĩnh khắc kỷ. \"Ngài đã tuyên thệ theo người anh lầm lạc của tôi và chúng ta sẽ sớm giao chiến. Ngài còn gì để nói sao?\""
+    },
+    "AchillesGreetingFakeSupport": {
+      "en": "\"Captain $playerLastName,\" Achilles says stoically. \"Your presence at the announcement of my Supreme Executorship was not unnoticed.\"\n\nHe lowers his head slightly, a slow nod. An acknowledgement that you acted as honorably as the situation allowed, even if you are no friend, much less an ally.",
+      "vi": "\"Thuyền trưởng $playerLastName,\" Achilles nói với vẻ khắc kỷ. \"Tôi có ghi nhận việc ngài có mặt tại lễ công bố ngôi vị Chấp chính Tối cao của tôi.\"\n\nAnh khẽ cúi đầu, gật chậm rãi. Một cái gật ghi nhận bạn đã hành xử trọn danh dự trong giới hạn hoàn cảnh cho phép, dù bạn chẳng phải bạn bè, càng không phải đồng minh."
+    },
+    "SDRAchillesTauntA": {
+      "opts_en": [
+        "\"The Persean League has made you weak. Hector is going to crush you.\""
+      ],
+      "opts_vi": [
+        "\"Persean League đã khiến anh yếu đuối rồi. Hector sẽ nghiền nát anh thôi.\""
+      ]
+    },
+    "SDRAchillesTauntB": {
+      "opts_en": [
+        "\"The blood of Andrada runs thin in you. Perhaps your cloning was botched?\""
+      ],
+      "opts_vi": [
+        "\"Dòng máu Andrada chảy trong anh loãng quá rồi. Có khi nào quá trình nhân bản của anh bị lỗi không?\""
+      ]
+    },
+    "SDRAchillesTauntAsel": {
+      "en": "\"I think not,\" Achilles says, a distinct chill entering his voice. \"On both counts.\"\n\nAchilles reaches for the comms cut off.\n\n\"This conversation serves no purpose. Consider it terminated.\"",
+      "vi": "\"Tôi không nghĩ vậy,\" Achilles nói, một luồng lạnh lẽo rõ rệt thấm vào giọng anh. \"Ở cả hai điểm.\"\n\nAchilles đưa tay tới nút ngắt liên lạc.\n\n\"Cuộc trò chuyện này chẳng có mục đích gì. Coi như nó đã chấm dứt.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDRAchillesTauntBsel": {
+      "en": "\"That's not how it works, captain,\" he says.\n\n\"Perhaps you've been reading too much into the more esoteric sections of my father's 'transcendent philosophy'. He trained as an admiral, not a cloning technician; to be great at one field does not give mastery of all others.\"\n\n\"He forgot that, in time.\"\n\nAchilles reaches for the comms cut off.\n\n\"I shall not.\"",
+      "vi": "\"Chuyện đó không vận hành như vậy đâu, thuyền trưởng,\" anh nói.\n\n\"Có lẽ ngài đã đọc quá nhiều mấy chương huyền bí trong cái gọi là 'triết lý siêu việt' của cha tôi rồi. Ông ấy được đào tạo làm đô đốc chứ không phải kỹ thuật viên nhân bản; xuất chúng trong một lĩnh vực không ban cho ai sự tinh thông ở mọi lĩnh vực khác.\"\n\n\"Theo thời gian, ông ấy đã quên mất điều đó.\"\n\nAchilles đưa tay tới nút ngắt liên lạc.\n\n\"Tôi thì sẽ không quên.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDRAchillesTauntOut": {
+      "en": "The link terminates rather abruptly.",
+      "vi": "Đường truyền ngắt khá đột ngột."
+    },
+    "AchillesSupport1optsSiyavong": {
+      "opts_en": [
+        "\"I've come to pledge my support for your cause. Because Finlay Siyavong told me to.\"",
+        "\"I've come to pledge my support. Because it's what the Persean League wants.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để cam kết ủng hộ sự nghiệp của anh. Vì Finlay Siyavong bảo tôi làm vậy.\"",
+        "\"Tôi đến để cam kết ủng hộ. Vì đó là điều Persean League mong muốn.\""
+      ]
+    },
+    "AchillesSupport1optsFortunaMerc": {
+      "opts_en": [
+        "\"Fortuna Kato is paying me to pledge you my support. So here I am.\""
+      ],
+      "opts_vi": [
+        "\"Fortuna Kato đang trả tiền để tôi cam kết ủng hộ anh. Nên tôi có mặt ở đây.\""
+      ]
+    },
+    "AchillesSupport1optsFortuna": {
+      "opts_en": [
+        "\"I've come to pledge my support for your cause. Because Fortuna Kato asked.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để cam kết ủng hộ sự nghiệp của anh. Vì Fortuna Kato nhờ vậy.\""
+      ]
+    },
+    "AchillesSupportPledgeViaPatron": {
+      "opts_en": [
+        "\"I have come to pledge my support to your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để cam kết ủng hộ sự nghiệp của anh.\""
+      ]
+    },
+    "AchillesSupportPledgeViaRelayFirst": {
+      "opts_en": [
+        "\"I have come to pledge my support to your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để cam kết ủng hộ sự nghiệp của anh.\""
+      ]
+    },
+    "AchillesSupportPledgeNoGens": {
+      "opts_en": [
+        "\"I have come to pledge my support to your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để cam kết ủng hộ sự nghiệp của anh.\""
+      ]
+    },
+    "AchillesSupportPledgeOptGeneric": {
+      "opts_en": [
+        "\"I have decided to pledge my support to your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã quyết định cam kết ủng hộ sự nghiệp của anh.\""
+      ]
+    },
+    "AchillesSupportPledgeOptCheckLie": {
+      "opts_en": [
+        "\"I have come to pledge my support to your cause.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi đến để cam kết ủng hộ sự nghiệp của anh.\" (nói dối)"
+      ]
+    },
+    "AchillesSupport1optsHorusFake": {
+      "opts_en": [
+        "\"I agreed to pledge to you, but I cannot truly support your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đồng ý tuyên bố ủng hộ anh, nhưng tôi không thể thực sự hậu thuẫn sự nghiệp của anh.\""
+      ]
+    },
+    "AchillesSupport1optsReynardA": {
+      "opts_en": [
+        "\"I agreed to pledge to you, but I cannot truly support your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đồng ý tuyên bố ủng hộ anh, nhưng tôi không thể thực sự hậu thuẫn sự nghiệp của anh.\""
+      ]
+    },
+    "AchillesSupport1optsReynardB": {
+      "opts_en": [
+        "\"The Prime Demarchon, Reynard Hannan, is conspiring against you.\""
+      ],
+      "opts_vi": [
+        "\"Prime Demarchon, Reynard Hannan, đang âm mưu chống lại anh.\""
+      ]
+    },
+    "AchillesSupport1optionsInesis": {
+      "opts_en": [
+        "\"I've secured support for your cause from a Tri-Tach agent on Achaman Station.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã thu xếp nguồn hậu thuẫn cho sự nghiệp của anh từ một đặc vụ Tri-Tach tại Trạm Achaman.\""
+      ]
+    },
+    "AchillesSupport1optionsArroyo": {
+      "opts_en": [
+        "\"I've secured a line of support for you from a wealthy Tri-Tachyon executive.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã thu xếp một đường dây hậu thuẫn cho anh từ một giám đốc giàu có của Tri-Tachyon.\""
+      ]
+    },
+    "AchillesCommsTookYouOpt": {
+      "opts_en": [
+        "\"Took you long enough to answer your comms.\""
+      ],
+      "opts_vi": [
+        "\"Anh bắt tôi chờ hơi lâu mới chịu bắt máy đấy.\""
+      ]
+    },
+    "SDRachillesAskVSDCopt": {
+      "opts_en": [
+        "\"I've come to ask you to make a compromise with the Volturnian Self Defense Covenant.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để đề nghị anh đạt thỏa hiệp với Giao ước Tự vệ Volturn.\""
+      ]
+    },
+    "SDRachillesSupportColony": {
+      "opts_en": [
+        "\"You will have the support of my organization, my colony, as well.\""
+      ],
+      "opts_vi": [
+        "\"Anh cũng sẽ có sự ủng hộ từ tổ chức của tôi, thuộc địa của tôi.\""
+      ]
+    },
+    "SDRachillesSupportColonies": {
+      "opts_en": [
+        "\"You will have the support of my organization, my colonies, as well.\""
+      ],
+      "opts_vi": [
+        "\"Anh cũng sẽ có sự ủng hộ từ tổ chức của tôi, các thuộc địa của tôi.\""
+      ]
+    },
+    "SDRachillesSupportColonyDEVadd": {
+      "opts_en": [
+        ">> (dev) add to colony count (can repeat)"
+      ],
+      "opts_vi": [
+        ">> (dev) add to colony count (can repeat)"
+      ]
+    },
+    "AchillesSupport1optsCutComms": {
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "SDRachillesAskVSDCsel": {
+      "en": "\"Unthinkable,\" he snaps.\n\n\"Those Pather terrorists have been carrying out a campaign of sabotage and assassination to directly undermine my cause. And for what? One would hope that they recognize that I am not my father - or my brother - and am not to fault for the excesses of either.\"\n\nAchilles takes a deep breath. \"I've already shown considerable restraint, captain. Considerable.\"\n\nHis tone makes his feelings about further discussion of the topic quite clear.",
+      "vi": "\"Không thể tưởng tượng nổi,\" anh đáp gắt.\n\n\"Lũ khủng bố Pather đó đã tiến hành chiến dịch phá hoại và ám sát nhằm trực tiếp phá hoại sự nghiệp của tôi. Để làm gì chứ? Đáng lẽ họ phải nhận ra tôi không phải cha tôi - hay anh trai tôi - và không phải chịu trách nhiệm cho những hành động quá khích của cả hai người đó.\"\n\nAchilles hít một hơi sâu. \"Tôi đã tỏ ra hết sức kiềm chế rồi, thuyền trưởng. Hết sức kiềm chế.\"\n\nGiọng điệu của anh thể hiện rất rõ thái độ về việc tiếp tục bàn chuyện này."
+    },
+    "SDRachillesPledgeColonySel": {
+      "en": "\"$TitlePL.\" Achilles begins to speak, then falters.\n\nIt's the first time you've seen him like this. He seems uncomfortable owing anyone such gratitude as would be appropriate.\n\n\"I'll assign a liaison officer, and,\" he pauses again. \"I should say... thank you, $titlePL.\"",
+      "vi": "\"$TitlePL.\" Achilles định nói, rồi ngập ngừng.\n\nĐây là lần đầu bạn thấy anh như vậy. Anh có vẻ không thoải mái khi phải mang ơn ai đó một lòng biết ơn lớn đến mức xứng đáng.\n\n\"Tôi sẽ cử một sĩ quan liên lạc, và,\" anh lại ngừng một chút. \"Tôi nên nói... cảm ơn ngài, $titlePL.\""
+    },
+    "SDRachillesPledgeColony3": {
+      "en": "\"I expect you'll want something,\" he says, flashing a cynical look. \"But first we're going to have a war to win.\"",
+      "vi": "\"Tôi đoán ngài sẽ muốn thứ gì đó đổi lại,\" anh nói, thoáng một ánh nhìn hoài nghi. \"Nhưng trước hết chúng ta còn một cuộc chiến phải thắng.\""
+    },
+    "SDRachillesPledgeColony3early": {
+      "en": "\"I expect you'll want something,\" he says, flashing a cynical look. \"But first we're going to have a war to win.\"",
+      "vi": "\"Tôi đoán ngài sẽ muốn thứ gì đó đổi lại,\" anh nói, thoáng một ánh nhìn hoài nghi. \"Nhưng trước hết chúng ta còn một cuộc chiến phải thắng.\""
+    },
+    "SDRachillesPledgeSupport": {
+      "en": "Achilles almost smiles, then acknowledges your words with a nod, not a bow.\n\n\"This is becoming quite the motley coalition. Your support is welcome and you shall find that I am not ungrateful.\"",
+      "vi": "Achilles suýt thì mỉm cười, rồi ghi nhận lời bạn bằng một cái gật đầu chứ không cúi chào.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Sự ủng hộ của ngài rất được hoan nghênh và ngài sẽ thấy tôi không phải kẻ vô ơn.\""
+    },
+    "SDRachillesPledgeSupportLie": {
+      "en": "Achilles watches you carefully, acknowledging your words with a nod, not a bow.\n\n\"This is becoming quite the motley coalition. Your support is welcome and you shall find that I am not ungrateful.\"",
+      "vi": "Achilles quan sát bạn cẩn thận, ghi nhận lời bạn bằng một cái gật đầu chứ không cúi chào.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Sự ủng hộ của ngài rất được hoan nghênh và ngài sẽ thấy tôi không phải kẻ vô ơn.\""
+    },
+    "SDRachillesPledgeSupportGeneric": {
+      "en": "Achilles almost smiles, then acknowledges your words with a nod, not a bow.\n\n\"This is becoming quite the motley coalition. Your support is welcome and you shall find that I am not ungrateful.\"",
+      "vi": "Achilles suýt thì mỉm cười, rồi ghi nhận lời bạn bằng một cái gật đầu chứ không cúi chào.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Sự ủng hộ của ngài rất được hoan nghênh và ngài sẽ thấy tôi không phải kẻ vô ơn.\""
+    },
+    "SDSEachillesOpenComms2": {
+      "en": "You review a few reports from your senior officers, supply and fuel levels, a bizarre suggestion to switch to a four shift rotation...\n\n\"$PlayerSirOrMadam, I have Achilles... Achilles Andrada for you.\"\n\nYour comms officer.",
+      "vi": "Bạn xem qua vài báo cáo từ các sĩ quan cấp cao, lượng tiếp tế và nhiên liệu, một đề xuất kỳ quặc về việc chuyển sang lịch xoay bốn ca trực...\n\n\"$PlayerSirOrMadam, tôi có cuộc gọi từ Achilles... Achilles Andrada cho ngài.\"\n\nSĩ quan liên lạc của bạn báo.",
+      "opts_en": [
+        "\"Put him through.\""
+      ],
+      "opts_vi": [
+        "\"Chuyển anh ta vào đi.\""
+      ]
+    },
+    "SDSEachillesTalkSupport1": {
+      "en": "He appears before you, posture rigid, uniform perfectly ordered.\n\nAchilles acknowledges you with a look, content to wait for you to speak first.",
+      "vi": "Anh xuất hiện trước mặt bạn, tư thế ngay ngắn cứng cáp, quân phục chỉnh tề hoàn hảo.\n\nAchilles ra hiệu nhận diện bạn bằng một ánh nhìn, bình thản chờ bạn mở lời trước."
+    },
+    "SDSEachillesTalkSupport1b": {
+      "en": "He appears before you, wearing his new uniform.\n\nAchilles acknowledges you with a look, content to wait for you to speak first.",
+      "vi": "Anh xuất hiện trước mặt bạn, khoác bộ quân phục mới.\n\nAchilles ra hiệu nhận diện bạn bằng một ánh nhìn, bình thản chờ bạn mở lời trước."
+    },
+    "SDSEachillesTalkSupTookYou": {
+      "en": "He blinks, expressionless.\n\nSaying nothing for several moments more. As if to drive the point home that he does not owe you an explanation or even a reaction.\n\n\"Captain,\" he says finally. \"You did not come here to whine, I hope.\"",
+      "vi": "Anh chớp mắt, không chút biểu cảm.\n\nKhông nói gì thêm trong vài giây nữa. Như thể muốn nhấn mạnh rằng anh không nợ bạn bất kỳ lời giải thích hay thậm chí là phản ứng nào.\n\n\"Thuyền trưởng,\" cuối cùng anh lên tiếng. \"Tôi hy vọng ngài đến đây không phải để than vãn.\""
+    },
+    "SDSEachillesTalkSupPL2a": {
+      "en": "He nods, as if this was expected.\n\n\"This is becoming quite the motley coalition.\" Achilles almost smiles. \"Your support is welcome; I am not ungrateful.\"",
+      "vi": "Anh gật đầu, như thể đã lường trước điều này.\n\n\"Liên minh này đang trở nên khá tạp nham đấy.\" Achilles suýt thì mỉm cười. \"Sự ủng hộ của ngài rất được hoan nghênh; tôi không phải kẻ vô ơn.\""
+    },
+    "SDSEachillesTalkSupPL2b": {
+      "en": "\"Agent Siyavong.\" Achilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. Your support is welcome; I am not ungrateful.\"",
+      "vi": "\"Đặc vụ Siyavong.\" Achilles suýt thì mỉm cười, đưa mắt nhìn chỗ khác rồi quay lại nhìn bạn.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Sự ủng hộ của ngài rất được hoan nghênh; tôi không phải kẻ vô ơn.\""
+    },
+    "SDSEachillesTalkSupFortuna": {
+      "en": "\"Fortuna. Of course.\"\n\nAchilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. Your support is welcome, and I am not ungrateful.\"",
+      "vi": "\"Fortuna. Tất nhiên rồi.\"\n\nAchilles suýt thì mỉm cười, đưa mắt nhìn chỗ khác rồi quay lại nhìn bạn.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Sự ủng hộ của ngài rất được hoan nghênh, và tôi không phải kẻ vô ơn.\""
+    },
+    "SDSEachillesTalkSupFortunaMerc": {
+      "en": "\"Fortuna. Of course.\" Achilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. Your support is welcome, whatever its motive, and I am not ungrateful.\"",
+      "vi": "\"Fortuna. Tất nhiên rồi.\" Achilles suýt thì mỉm cười, đưa mắt nhìn chỗ khác rồi quay lại nhìn bạn.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Sự ủng hộ của ngài rất được hoan nghênh, bất kể động cơ là gì, và tôi không phải kẻ vô ơn.\""
+    },
+    "SDSEachillesTalkSupPL2c": {
+      "en": "\"The work of Agent Siyavong, no doubt.\" Achilles almost smiles, focusing his eyes elsewhere, then back to you.\n\n\"This is becoming quite the motley coalition. But your support is welcome, whatever the means by which it was obtained; I am not ungrateful.\"",
+      "vi": "\"Chắc chắn là tay của Đặc vụ Siyavong rồi.\" Achilles suýt thì mỉm cười, đưa mắt nhìn chỗ khác rồi quay lại nhìn bạn.\n\n\"Liên minh này đang trở nên khá tạp nham đấy. Nhưng sự ủng hộ của ngài rất được hoan nghênh, bất kể nó đạt được bằng cách nào; tôi không phải kẻ vô ơn.\""
+    },
+    "SDSEachillesTalkSupport2b": {
+      "en": "He blinks, slowly. Expressionless.\n\nSaying nothing for several moments more. As if to drive the point home that he does not owe you an explanation or even a reaction.\n\n\"Captain,\" he says finally.",
+      "vi": "Anh chớp mắt chậm rãi. Không chút biểu cảm.\n\nKhông nói gì thêm trong vài giây nữa. Như thể muốn nhấn mạnh rằng anh không nợ bạn bất kỳ lời giải thích hay thậm chí là phản ứng nào.\n\n\"Thuyền trưởng,\" cuối cùng anh lên tiếng.",
+      "opts_en": [
+        "\"I've secured a line of support for you from... an agent on Achaman Station.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã thu xếp một đường dây hậu thuẫn cho anh từ... một đặc vụ tại Trạm Achaman.\""
+      ]
+    },
+    "SDSEachillesTalkSupPL2notSupport": {
+      "en": "He nods, as if this was expected. He doesn't look pleased, however, and understandably.\n\n\"I can only assume this is more bedamned Gens politicking,\" he says. \"It has the smell of Reynard Hannan about it.\"",
+      "vi": "Anh gật đầu, như thể đã lường trước điều này. Tuy nhiên anh trông chẳng hề hài lòng, và điều đó cũng dễ hiểu thôi.\n\n\"Tôi chỉ có thể đoán đây lại là thêm mấy trò chính trị chết tiệt của các Gia tộc,\" anh nói. \"Có mùi của Reynard Hannan trong chuyện này.\"",
+      "opts_en": [
+        "\"I tell you this because it would be dishonorable to deceive you.\"",
+        "\"I tell you this because I don't like being manipulated.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với anh điều này vì lừa dối anh là điều trái với danh dự.\"",
+        "\"Tôi nói với anh điều này vì tôi không thích bị thao túng.\""
+      ]
+    },
+    "SDSEachillesTalkSupPL2notSupportH": {
+      "en": "He nods, as if this was expected. He doesn't look pleased, however, and understandably.\n\n\"I can only assume this is more bedamned Gens politicking,\" he says. \"It has the smell of Reynard Hannan about it.\"",
+      "vi": "Anh gật đầu, như thể đã lường trước điều này. Tuy nhiên anh trông chẳng hề hài lòng, và điều đó cũng dễ hiểu thôi.\n\n\"Tôi chỉ có thể đoán đây lại là thêm mấy trò chính trị chết tiệt của các Gia tộc,\" anh nói. \"Có mùi của Reynard Hannan trong chuyện này.\"",
+      "opts_en": [
+        "\"No, actually I am working with Horus Yaribay.\""
+      ],
+      "opts_vi": [
+        "\"Không, thực ra tôi đang làm việc với Horus Yaribay.\""
+      ]
+    }
+  }
+}

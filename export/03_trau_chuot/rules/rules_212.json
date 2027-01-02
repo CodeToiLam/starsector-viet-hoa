@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_212",
+    "count": 50
+  },
+  "items": {
+    "SD7SconfrontRaoAboutKillingSelC": {
+      "en": "You recognize Rao's expression - the stoic face of a commanding officer who is disappointed - but more than that, angry - with a civilian who has risked the mission through not only ignorance but poor fundamental judgment and character.\n\n\"Captain. You've mingled with a Persean League spy. Then come to me and you pour his lies onto my desk.\"",
+      "vi": "Bạn nhận ra vẻ mặt của Rao - khuôn mặt khắc khổ của một sĩ quan chỉ huy thất vọng - thậm chí hơn thế, tức giận - trước một thường dân đã đặt nhiệm vụ vào nguy hiểm không chỉ vì ngu dốt mà còn vì sự yếu kém về phán đoán và nhân cách cốt lõi.\n\n\"Thuyền trưởng. Bạn đã giao du với một gián điệp của Persean League. Rồi mò tới đây đổ lời dối trá của hắn lên bàn tôi.\""
+    },
+    "SD7SconfrontRaoAboutKillingOpts": {
+      "en": "He takes a slow breath, eyes fixed on your through the link.",
+      "vi": "Ông hít một hơi chậm rãi, đôi mắt khóa chặt vào bạn qua đường truyền.",
+      "opts_en": [
+        "\"I'm only looking for the truth.\"",
+        "\"I apologize. It was an innappropriate inquiry.\"",
+        "\"So did you order the assassination of Andrada's clones?\"",
+        "\"I'm giving you a chance to deny the allegations.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ đang tìm kiếm sự thật.\"",
+        "\"Tôi xin lỗi. Đó là một câu hỏi không phù hợp.\"",
+        "\"Vậy ông có ra lệnh ám sát các bản sao của Andrada không?\"",
+        "\"Tôi đang cho ông cơ hội phủ nhận những cáo buộc đó.\""
+      ]
+    },
+    "RaoConfrontAboutKilling2aHeg": {
+      "en": "\"That's a luxury we have not been able to afford for a long, long time, $titleHeg,\" he says, almost a growl.",
+      "vi": "\"Đó là thứ xa xỉ mà chúng ta đã không thể chi trả từ rất, rất lâu rồi, $titleHeg,\" ông nói, gần như gầm gừ."
+    },
+    "RaoConfrontAboutKilling2aPL": {
+      "en": "\"Then you'll be looking for a long time, $titlePL,\" he says, almost a growl.",
+      "vi": "\"Vậy thì bạn sẽ còn phải tìm lâu đấy, $titlePL,\" ông nói, gần như gầm gừ."
+    },
+    "RaoConfrontAboutKilling2a": {
+      "en": "\"Keep looking, spacer,\" he says, almost a growl.",
+      "vi": "\"Cứ tìm tiếp đi, dân đi không gian,\" ông nói, gần như gầm gừ."
+    },
+    "RaoConfrontAboutKilling2b": {
+      "en": "\"Correct,\" he says, almost a growl.",
+      "vi": "\"Chính xác,\" ông nói, gần như gầm gừ."
+    },
+    "RaoConfrontAboutKilling2d": {
+      "en": "\"Your condescension is unwelcome, spacer,\" he says, almost a growl.",
+      "vi": "\"Cái thái độ trịch thượng của bạn không được chào đón đâu, dân đi không gian,\" ông nói, gần như gầm gừ."
+    },
+    "RaoConfrontAboutKillingOut": {
+      "en": "\"This conversation is over.\"\n\nThe link cuts.\n\n* * *\n\nIt might be wise to wait a day or so before trying to contact Admiral Rao again.\"",
+      "vi": "\"Cuộc trò chuyện này kết thúc tại đây.\"\n\nĐường truyền bị ngắt.\n\n* * *\n\nCó lẽ nên đợi khoảng một ngày trước khi thử liên lạc lại với Đô đốc Rao."
+    },
+    "raoWarHero": {
+      "opts_en": [
+        "\"What's a war hero doing at this insignificant outpost?\""
+      ],
+      "opts_vi": [
+        "\"Một anh hùng chiến tranh đang làm gì ở cái tiền đồn tầm thường này thế?\""
+      ]
+    },
+    "raoWarHero1": {
+      "en": "He blows some air out through his nostrils, barely a laugh.\n\n\"Trading tired banter with you, it appears.\" He makes a show of checking a secondary display. For the time, perhaps.\n\n\"I am busy, if you can believe it. Perhaps you had something useful, or at least interesting to say?\"",
+      "vi": "Ông phì hơi qua mũi, chẳng hẳn là một tiếng cười.\n\n\"Đang đấu khẩu nhạt nhẽo với bạn, xem ra là thế.\" Ông làm bộ kiểm tra màn hình phụ. Có lẽ để xem giờ.\n\n\"Tôi bận đấy, nếu bạn tin nổi. Có lẽ bạn có chuyện gì hữu ích, hoặc ít nhất là thú vị để nói chứ?\""
+    },
+    "RaoDevOption": {
+      "opts_en": [
+        ">> (dev) Rao test options"
+      ],
+      "opts_vi": [
+        ">> (dev) Rao test options"
+      ]
+    },
+    "RaoDevOptionHubA": {
+      "en": "RaoDevOptionHub1",
+      "vi": "RaoDevOptionHub1",
+      "opts_en": [
+        "make Rao offer contact status",
+        "set player.gaKAbluffedViaOrcusRao = true",
+        "set global.sdtu_hintedRaoInvolvement = true",
+        "max out Rao points for SDR",
+        "make Hyder not trust player",
+        "make Hyder trust player",
+        "go to options page 2",
+        "go to options page 3",
+        "return to Orcus Rao"
+      ],
+      "opts_vi": [
+        "make Rao offer contact status",
+        "set player.gaKAbluffedViaOrcusRao = true",
+        "set global.sdtu_hintedRaoInvolvement = true",
+        "max out Rao points for SDR",
+        "make Hyder not trust player",
+        "make Hyder trust player",
+        "go to options page 2",
+        "go to options page 3",
+        "return to Orcus Rao"
+      ]
+    },
+    "RaoDevOptionHubB": {
+      "en": "RaoDevOptionHub2",
+      "vi": "RaoDevOptionHub2",
+      "opts_en": [
+        "set player did Daud-Yaribay connection AND good heg rep",
+        "set player's colony (fake) is member of Persean League",
+        "set player is paying off Hannan personally",
+        "set Studied The Blade to true",
+        "set player.metNeriene to true",
+        "go to options page 1",
+        "go to options page 3"
+      ],
+      "opts_vi": [
+        "set player did Daud-Yaribay connection AND good heg rep",
+        "set player's colony (fake) is member of Persean League",
+        "set player is paying off Hannan personally",
+        "set Studied The Blade to true",
+        "set player.metNeriene to true",
+        "go to options page 1",
+        "go to options page 3"
+      ]
+    },
+    "RaoDevOptionHubC": {
+      "en": "RaoDevOptionHub3",
+      "vi": "RaoDevOptionHub3",
+      "opts_en": [
+        "DEV set player met Neriene",
+        "DEV set player was nice to Neriene",
+        "DEV set player was mean to Neriene",
+        "DEV set player was neither to Neriene",
+        "DEV lost duel",
+        "DEV won duel",
+        "DEV left duel",
+        "go to options page 1",
+        "go to options page 2"
+      ],
+      "opts_vi": [
+        "DEV set player met Neriene",
+        "DEV set player was nice to Neriene",
+        "DEV set player was mean to Neriene",
+        "DEV set player was neither to Neriene",
+        "DEV lost duel",
+        "DEV won duel",
+        "DEV left duel",
+        "go to options page 1",
+        "go to options page 2"
+      ]
+    },
+    "raoDevOptionHubHyderNotTrust": {
+      "en": "set Hyder trust to 0",
+      "vi": "set Hyder trust to 0"
+    },
+    "raoDevOptionHubHyderTrust": {
+      "en": "set Hyder trust to TRUE and 3",
+      "vi": "set Hyder trust to TRUE and 3"
+    },
+    "raoDevOptionHubMakeContact": {
+      "en": "Done.\n\n(Now you have to go into intel and 'accept' him as a contact.)",
+      "vi": "Done.\n\n(Now you have to go into intel and 'accept' him as a contact.)"
+    },
+    "raoDevOptionHubHegSDR": {
+      "en": "Set\nplayer.sd7s_tookLeonidasToOrcus = true\nglobal.sd7s_gaveHerculesOrcusEscape = true\nglobal.sd7s_toldRaoAboutFortunaAchilles = true\nglobal.sdse_offeredToAskRaoForHyderDefection = true\nglobal.sdse_uploadedAskoniaCommsHackRao = true\nplayer.sd7s_affirmedSupportingRaoAgainstAchilles = true",
+      "vi": "Set\nplayer.sd7s_tookLeonidasToOrcus = true\nglobal.sd7s_gaveHerculesOrcusEscape = true\nglobal.sd7s_toldRaoAboutFortunaAchilles = true\nglobal.sdse_offeredToAskRaoForHyderDefection = true\nglobal.sdse_uploadedAskoniaCommsHackRao = true\nplayer.sd7s_affirmedSupportingRaoAgainstAchilles = true"
+    },
+    "raoDevOptionHubA1": {
+      "en": "player.gaKAbluffedViaOrcusRao = true\ndone (but just for this dialog, it'll end once you close)",
+      "vi": "player.gaKAbluffedViaOrcusRao = true\ndone (but just for this dialog, it'll end once you close)"
+    },
+    "raoDevOptionHubA2": {
+      "en": "global.sdtu_hintedRaoInvolvement = true\ndone (but just for this dialog, it'll end once you close)",
+      "vi": "global.sdtu_hintedRaoInvolvement = true\ndone (but just for this dialog, it'll end once you close)"
+    },
+    "raoDevOptionHubA3": {
+      "en": "done",
+      "vi": "done"
+    },
+    "raoDevOptionHubA4": {
+      "en": "player.metStandfast set to true 0\ndone (but just for this dialog, it'll end once you close it)",
+      "vi": "player.metStandfast set to true 0\ndone (but just for this dialog, it'll end once you close it)"
+    },
+    "raoDevOptionHubA5": {
+      "en": "player.mostLuddicEthosFaithful= true 0\ndone (but just for this dialog, it'll end once you close it)",
+      "vi": "player.mostLuddicEthosFaithful= true 0\ndone (but just for this dialog, it'll end once you close it)"
+    },
+    "raoDevOptionHubA6": {
+      "en": "player.gaveStandfastGuns++",
+      "vi": "player.gaveStandfastGuns++"
+    },
+    "raoDevOptionHubB1": {
+      "en": "player set to have given Daud the Yaribay contact\nalso PC is now good friends w/ Hegemony",
+      "vi": "player set to have given Daud the Yaribay contact\nalso PC is now good friends w/ Hegemony"
+    },
+    "raoDevOptionHubB2": {
+      "en": "player.isLeagueMember = true 0\ndone (but just for this dialog, it'll end once you close)",
+      "vi": "player.isLeagueMember = true 0\ndone (but just for this dialog, it'll end once you close)"
+    },
+    "raoDevOptionHubB3": {
+      "en": "player.payingHouseHannan = true 0\ndone (but just for this dialog, it'll end once you close)",
+      "vi": "player.payingHouseHannan = true 0\ndone (but just for this dialog, it'll end once you close)"
+    },
+    "raoDevOptionHubB4": {
+      "en": "DEV set player.bladeSkill = true 0",
+      "vi": "DEV set player.bladeSkill = true 0"
+    },
+    "raoDevOptionHubB5": {
+      "en": "DEV set player.metNeriene = true 0",
+      "vi": "DEV set player.metNeriene = true 0"
+    },
+    "raoDevOptionHubC0": {
+      "en": "DEV set player.metNeriene = true",
+      "vi": "DEV set player.metNeriene = true"
+    },
+    "raoDevOptionHubC1": {
+      "en": "DEV set player.soe_wasNiceToNeriene = true 0\nDEV unset player.soe_wasRudeToNeriene",
+      "vi": "DEV set player.soe_wasNiceToNeriene = true 0\nDEV unset player.soe_wasRudeToNeriene"
+    },
+    "raoDevOptionHubC2": {
+      "en": "DEV set player.soe_wasRudeToNeriene = true 0\nDEV unset player.soe_wasNiceToNeriene",
+      "vi": "DEV set player.soe_wasRudeToNeriene = true 0\nDEV unset player.soe_wasNiceToNeriene"
+    },
+    "raoDevOptionHubC3": {
+      "en": "DEV unset player.soe_wasRudeToNeriene\nDEV unset player.soe_wasNiceToNeriene",
+      "vi": "DEV unset player.soe_wasRudeToNeriene\nDEV unset player.soe_wasNiceToNeriene"
+    },
+    "raoDevOptionHubC4": {
+      "en": "DEV set player.soe_lostDuel = true 0 ",
+      "vi": "DEV set player.soe_lostDuel = true 0 "
+    },
+    "raoDevOptionHubC5": {
+      "en": "DEV set player.soe_wonDuel = true 0",
+      "vi": "DEV set player.soe_wonDuel = true 0"
+    },
+    "raoDevOptionHubC6": {
+      "en": "did \nunset player.soe_lostDuel\nunset player.soe_wonDuel",
+      "vi": "did \nunset player.soe_lostDuel\nunset player.soe_wonDuel"
+    },
+    "raoGreetingFastOne": {
+      "en": "The link opens with a surprisingly brief wait for an officer of Rao's rank. He appears with the hint of an amused smile.\n\n\"$PlayerName! I see you've carried out my orders to the letter. Great work,\" he says, seemingly earnest.\n\n\"Perhaps I should award you a medal for your service?\"",
+      "vi": "Đường truyền kết nối sau thời gian chờ ngắn đến ngạc nhiên đối với một sĩ quan cỡ cấp bậc của Rao. Ông hiện ra với thoáng nụ cười thích thú.\n\n\"$PlayerName! Tôi thấy bạn đã thi hành mệnh lệnh của tôi chuẩn xác từng chữ. Làm tốt lắm,\" ông nói, trông có vẻ nghiêm túc.\n\n\"Hay là tôi nên thưởng cho bạn một tấm huân chương vì công trạng này nhỉ?\"",
+      "opts_en": [
+        "\"What in the worlds are you talking about?\"",
+        "\"Yes, I think a medal would be in order.\""
+      ],
+      "opts_vi": [
+        "\"Ông đang nói cái quái gì vậy?\"",
+        "\"Phải, tôi nghĩ một tấm huân chương là rất xứng đáng.\""
+      ]
+    },
+    "raoFastOneA": {
+      "en": "His eyes glitter frostily.\n\n\"I'm talking about a liar.\" His finger flicks to point at you.\n\n\"The one with the gall to open a comm link to my face after I received a most fascinating report from one of our fleet commanders about an encounter during an emergency intercept near Tse Franchise Station.\"",
+      "vi": "Đôi mắt ông lóe lên tia lạnh lẽo.\n\n\"Tôi đang nói về một kẻ dối trá.\" Ngón tay ông búng lên chỉ thẳng vào bạn.\n\n\"Kẻ cả gan mở kênh liên lạc thẳng mặt tôi sau khi tôi nhận được một bản báo cáo hết sức thú vị từ một chỉ huy hạm đội của chúng ta về cuộc chạm trán trong đợt đánh chặn khẩn cấp gần Trạm Nhượng quyền Tse.\"",
+      "opts_en": [
+        "\"Oh, I remember now.\"",
+        "\"That must have been a different $playerName.\""
+      ],
+      "opts_vi": [
+        "\"Ồ, giờ tôi nhớ ra rồi.\"",
+        "\"Chắc hẳn đó là một $playerName khác rồi.\""
+      ]
+    },
+    "raoFastOneB": {
+      "en": "\"No.\" His amused tone grows a touch of frost.\n\nHe looks aside as he speaks. \"I think not. They don't give medals for lying in the Hegemony...\"\n\nThen he holds a finger to his lips, thoughtfully. \"No, that's not true. Not at all. They don't give medals for lying TO the Hegemony.\"\n\nHe smiles again, turning back to you.",
+      "vi": "\"Không.\" Giọng điệu thích thú của ông pha thêm chút băng giá.\n\nÔng ngoảnh sang một bên khi nói. \"Tôi không nghĩ vậy. Trong Hegemony người ta không trao huân chương cho việc nói dối...\"\n\nRồi ông đưa một ngón tay lên môi, suy tư. \"Không, không đúng. Hoàn toàn không đúng. Người ta không trao huân chương cho việc nói dối VỚI Hegemony.\"\n\nÔng lại mỉm cười, quay về phía bạn.",
+      "opts_en": [
+        "\"When did I ever lie to the Hegemony?\" (feign innocence)",
+        "\"Is this about that fleet looking for Gargoyle after I left Tse Franchise Station?\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã bao giờ nói dối Hegemony đâu?\" (giả vờ ngây thơ)",
+        "\"Chuyện này là về hạm đội truy lùng Gargoyle sau khi tôi rời Trạm Nhượng quyền Tse phải không?\""
+      ]
+    },
+    "raoFastOneB2a": {
+      "en": "He breaks out in a hearty laugh, taking a moment before he rubs his eyes. \n\n\"Yes, yes, very good.\" Rao lets his hands fall deliberately to his console.\n\n\"You lied when you encountered the absolute oaf in command of the fleet ordered to intercept you, transporting a hacker wanted by the Hegemony, away from Tse Franchise Station.\"",
+      "vi": "Ông bật cười sảng khoái, mất một lúc rồi mới dụi mắt.\n\n\"Phải, phải, hay lắm.\" Rao cố tình hạ hai tay xuống bảng điều khiển.\n\n\"Bạn đã nói dối khi đụng độ tên ngốc hoàn hảo chỉ huy hạm đội nhận lệnh đánh chặn bạn - lúc bạn đang chở một tin tặc bị Hegemony truy nã - rời khỏi Trạm Nhượng quyền Tse.\"",
+      "opts_en": [
+        "\"Oh, I remember now.\"",
+        "\"That must have been a different $playerName.\""
+      ],
+      "opts_vi": [
+        "\"Ồ, giờ tôi nhớ ra rồi.\"",
+        "\"Chắc hẳn đó là một $playerName khác rồi.\""
+      ]
+    },
+    "raoFastOneB2b": {
+      "en": "\"It is, yes,\" he says. \"And the absolute oaf in command who believed your ruse.\"",
+      "vi": "\"Đúng thế,\" ông nói. \"Và cái tên ngốc hoàn hảo làm chỉ huy đã tin sái cổ trò bịp của bạn.\"",
+      "opts_en": [
+        "Withhold comment",
+        "\"Well. Sorry.\"",
+        "\"Don't blame them too much, I can be pretty convincing when I want to be.\""
+      ],
+      "opts_vi": [
+        "Không bình luận",
+        "\"Chà. Xin lỗi nhé.\"",
+        "\"Đừng trách họ quá, khi tôi muốn thì tôi thuyết phục được lắm đấy.\""
+      ]
+    },
+    "raoFastOneCd": {
+      "en": "He waves the thought away, then takes in a deep breath, quiet now, and drums his fingers on his console. Staring at you. Assessing.\n\n\"Let us speak plainly,\" he says.",
+      "vi": "Ông phẩy tay gạt bỏ ý nghĩ đó, rồi hít một hơi sâu, trở nên trầm tĩnh, gõ nhịp ngón tay lên bảng điều khiển. Nhìn chằm chằm vào bạn. Đánh giá.\n\n\"Hãy nói thẳng với nhau đi,\" ông nói.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoFastOneCe": {
+      "en": "\"Don't apologize for winning,\" he says. \"It's unbecoming.\"\n\nRao takes in a deep breath, quiet now, and drums his fingers on his console. Staring at you. Assessing.\n\n\"Let us speak plainly,\" he says.",
+      "vi": "\"Đừng xin lỗi vì đã thắng,\" ông nói. \"Trông khó coi lắm.\"\n\nRao hít một hơi sâu, trở nên trầm tĩnh, gõ nhịp ngón tay lên bảng điều khiển. Nhìn chằm chằm vào bạn. Đánh giá.\n\n\"Hãy nói thẳng với nhau đi,\" ông nói.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoFastOneCc": {
+      "en": "He snorts at that.\n\nRao takes a quiet moment then drums his fingers on his console. Staring at you. Assessing.\n\n\"Let us speak plainly,\" he says.",
+      "vi": "Ông khịt mũi trước câu đó.\n\nRao lặng đi một thoáng rồi gõ nhịp ngón tay lên bảng điều khiển. Nhìn chằm chằm vào bạn. Đánh giá.\n\n\"Hãy nói thẳng với nhau đi,\" ông nói.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoFastOneCa": {
+      "en": "\"I'm glad to hear it, captain,\" he says. \"Now we may speak plainly.\"\n\n\"From captain to... what have they made me, an $rank? My, it makes you wonder who's in charge, doesn't it.\"",
+      "vi": "\"Tôi mừng khi nghe vậy, thuyền trưởng,\" ông nói. \"Giờ chúng ta có thể nói thẳng với nhau rồi.\"\n\n\"Từ thuyền trưởng đến... họ đã phong tôi làm gì nhỉ, một $rank à? Chà, khiến người ta tự hỏi rốt cuộc ai mới là kẻ cầm trịch đấy.\"",
+      "opts_en": [
+        "Let him get to his point, whatever it is",
+        "\"That'd be the High Hegemon, Baikal Daud.\""
+      ],
+      "opts_vi": [
+        "Để ông ta đi thẳng vào vấn đề, dù đó là gì",
+        "\"Người đó hẳn là High Hegemon, Baikal Daud.\""
+      ]
+    },
+    "raoFastOneCa2": {
+      "en": "\"One should think,\" he says pointedly. \"But never mind- what I mean to say is that you played the ruse well.\"\n\n\"Better than a puffed-up uniform of the sort Eventide seems to spawn each cycle would. You remind me a bit of myself when I was younger and didn't have to sit at a desk.\"",
+      "vi": "\"Người ta hẳn sẽ nghĩ thế,\" ông nói đầy ẩn ý. \"Nhưng thôi bỏ đi - điều tôi muốn nói là bạn đã diễn vở kịch đó rất khéo.\"\n\n\"Khéo hơn hẳn cái đám quân phục hợm hĩnh mà Eventide dường như sản sinh ra thêm mỗi chu kỳ. Bạn khiến tôi nhớ phần nào đến chính mình thời trẻ, lúc chưa phải ngồi bàn giấy.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoFastOneCb": {
+      "en": "Rao laughs, though there's more of an edge...\n\nYou take a moment to try to form a judgement - if he really thinks this is funny, he can't be too angry, right? Or is he one of those officers that keeps others off guard with calculated shifts in mood? From what you know - mostly holodocs - Rao has a cunning streak and a bit of a mixed reputation among the more respectable segments of the Hegemony.\n\nRao takes in a deep breath, quiet now, and drums his fingers on his console. Staring at you. Assessing.\n\n\"Let us speak plainly,\" he says.",
+      "vi": "Rao bật cười, nhưng ẩn chứa chút sắc lạnh...\n\nBạn dành một thoáng để phán đoán - nếu ông ta thực sự thấy chuyện này buồn cười thì chắc không quá giận đâu nhỉ? Hay ông ta là kiểu sĩ quan chuyên khiến người khác mất cảnh giác bằng những màn đổi sắc mặt có tính toán? Theo những gì bạn biết - chủ yếu qua phim tài liệu holo - Rao có máu ranh mãnh và danh tiếng khá phức tạp trong giới thượng lưu đứng đắn của Hegemony.\n\nRao hít một hơi sâu, trở nên trầm tĩnh, gõ nhịp ngón tay lên bảng điều khiển. Nhìn chằm chằm vào bạn. Đánh giá.\n\n\"Hãy nói thẳng với nhau đi,\" ông nói.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "raoFastOneSpeak": {
+      "en": "\"You played it well,\" he says.\n\n\"Outsmarted a puffed-up uniform of the sort Eventide seems to spawn more of each cycle. You remind me a bit of myself when I was younger and didn't have to sit at a desk.\"\n\nHe pauses a moment, studying you. \"I had the thought...\"",
+      "vi": "\"Bạn đã diễn rất khéo,\" ông nói.\n\n\"Qua mặt một gã quân phục hợm hĩnh kiểu mà Eventide dường như đẻ ra thêm mỗi chu kỳ. Bạn khiến tôi nhớ phần nào đến chính mình thời trẻ, lúc chưa phải ngồi bàn giấy.\"\n\nÔng ngừng một lát, quan sát bạn. \"Tôi chợt nảy ra một ý...\"",
+      "opts_en": [
+        "\"Yes?\""
+      ],
+      "opts_vi": [
+        "\"Vâng?\""
+      ]
+    },
+    "raoMetNeriene": {
+      "opts_en": [
+        "\"I met your... niece. Grandniece? Neriene Rao. On Eventide.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã gặp... cháu gái. Cháu gọi bằng ông? Neriene Rao. Ở Eventide.\""
+      ]
+    },
+    "raoMetNeriene2": {
+      "en": "\"She's a promising young woman.\" His voice fills with pride. \"She's got the talent, I think.\" ",
+      "vi": "\"Con bé là một cô gái trẻ đầy triển vọng.\" Giọng ông tràn đầy tự hào. \"Tôi nghĩ nó có tài năng đấy.\""
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_233",
+    "count": 39
+  },
+  "items": {
+    "HyderGreetingStart": {
+      "en": "Deputy Star Marshal Hyder appears, her face impassive. ",
+      "vi": "Phó Nguyên soái Sao Hyder xuất hiện, gương mặt vô cảm."
+    },
+    "HyderGreetDefault": {
+      "en": "\"Contact identified, maintain course,\" she speaks to another bridge officer before turning to comms.\n\n\"Independent fleet, hear me: stay clear of our operational volume and you will not be fired upon.\"\n\nShe motions for an underling to cut the comms.\n\n\"Hyder out.\"",
+      "vi": "\"Đã xác định mục tiêu, giữ nguyên hải trình,\" bà nói với một sĩ quan cầu tàu khác trước khi quay sang màn hình liên lạc.\n\n\"Hạm đội độc lập, nghe đây: tránh xa khu vực tác chiến của chúng tôi thì các người sẽ không bị khai hỏa.\"\n\nBà ra hiệu cho cấp dưới ngắt liên lạc.\n\n\"Hyder kết thúc.\""
+    },
+    "HyderGreetDefaultHostile": {
+      "en": "\"Hostile identified, prepare battlestations,\" she speaks to another bridge officer before turning to comms.\n\n\"Independent fleet, hear me: your opportunity for honorable surrender has passed. Prepare to be destroyed in battle.\"\n\n\"Hyder out.\" The comms snap off before you have a chance to speak.",
+      "vi": "\"Đã xác định quân địch, vào vị trí chiến đấu,\" bà nói với một sĩ quan cầu tàu khác trước khi quay sang màn hình liên lạc.\n\n\"Hạm đội độc lập, nghe đây: cơ hội đầu hàng trong danh dự của các người đã qua rồi. Chuẩn bị bị tiêu diệt trong giao chiến đi.\"\n\n\"Hyder kết thúc.\" Đường truyền ngắt phụt trước khi bạn kịp lên tiếng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "HyderGreetDefaultSD": {
+      "en": "\"Contact identified, maintain course,\" she speaks to another bridge officer before turning to comms.\n\n\"Commission-bearing fleet, hear me: you are directed to stay clear of our operational volume as we perform official maneuvers.\"\n\nShe motions for an underling to cut the comms.\n\n\"Hyder out.\"",
+      "vi": "\"Đã xác định mục tiêu, giữ nguyên hải trình,\" bà nói với một sĩ quan cầu tàu khác trước khi quay sang màn hình liên lạc.\n\n\"Hạm đội mang giấy ủy nhiệm, nghe đây: các vị được lệnh tránh xa khu vực tác chiến của chúng tôi khi chúng tôi tiến hành diễn tập chính thức.\"\n\nBà ra hiệu cho cấp dưới ngắt liên lạc.\n\n\"Hyder kết thúc.\""
+    },
+    "HyderGreetDefaultTrustPostSTDU": {
+      "en": "\"Captain,\" she says, unexpressive but with a carefully respectful tone. \"Please stay clear of our operational volume.\" \n\nAnd pause. \"We have nothing further to discuss at this time.\n\nShe motions for an underling to cut the comms.\n\n\"Hyder out.\"",
+      "vi": "\"Thuyền trưởng,\" bà nói, vô cảm nhưng giữ giọng điệu tôn trọng cẩn mật. \"Xin hãy tránh xa khu vực tác chiến của chúng tôi.\"\n\nMột khoảng lặng. \"Hiện tại chúng ta không còn gì để trao đổi thêm.\"\n\nBà ra hiệu cho cấp dưới ngắt liên lạc.\n\n\"Hyder kết thúc.\""
+    },
+    "HyderGreetDefaultPostSTDU": {
+      "en": "\"Independent fleet,\" she says, not acknowledging your previous contact, \"Hear me: stay clear of our operational volume and you will not be fired upon.\"\n\n\"Hyder out.\"\n\nShe motions for an underling to cut the comms.",
+      "vi": "\"Hạm đội độc lập,\" bà nói, phớt lờ hoàn toàn lần tiếp xúc trước của bạn, \"nghe đây: tránh xa khu vực tác chiến của chúng tôi thì các người sẽ không bị khai hỏa.\"\n\n\"Hyder kết thúc.\"\n\nBà ra hiệu cho cấp dưới ngắt liên lạc."
+    },
+    "HyderGreetDefaultSDPostSTDU": {
+      "en": "\"Commission-bearing fleet,\" she says, not acknowledging your previous contact, \"Hear me: your are directed to stay clear of our operational volume as we perform official maneuvers.\"\n\n\"Hyder out.\"\n\nShe motions for an underling to cut the comms.",
+      "vi": "\"Hạm đội mang giấy ủy nhiệm,\" bà nói, phớt lờ hoàn toàn lần tiếp xúc trước của bạn, \"nghe đây: các vị được lệnh tránh xa khu vực tác chiến của chúng tôi khi chúng tôi tiến hành diễn tập chính thức.\"\n\n\"Hyder kết thúc.\"\n\nBà ra hiệu cho cấp dưới ngắt liên lạc."
+    },
+    "DEVhyderMenuOption": {
+      "opts_en": [
+        ">> (dev) dev options for Hyder"
+      ],
+      "opts_vi": [
+        ">> (dev) tùy chọn dev cho Hyder"
+      ]
+    },
+    "DEVhyderMenuOptionSel": {
+      "en": "Hyder's trust is: $trust",
+      "vi": "Độ tin tưởng của Hyder là: $trust",
+      "opts_en": [
+        "Increase trust",
+        "Lower trust",
+        "Back"
+      ],
+      "opts_vi": [
+        "Tăng độ tin tưởng",
+        "Giảm độ tin tưởng",
+        "Quay lại"
+      ]
+    },
+    "defaultCadenGreeting": {
+      "en": "Guard High Deputy Executor Caden appears; he barely looks at the comms.\n\n\"Independent fleet: maintain distance and you will not be fired upon. Hear and obey,\" he declares.\n\n\"Final victory to the Supreme Executor!\" Caden shouts with genuine enthusiasm.",
+      "vi": "Phó Chấp chính Cấp cao Cận vệ Caden hiện ra; ông ta hầu như chẳng buồn nhìn vào màn hình liên lạc.\n\n\"Hạm đội độc lập: giữ nguyên khoảng cách thì sẽ không bị khai hỏa. Nghe và tuân lệnh,\" ông ta tuyên bố.\n\n\"Chiến thắng tối hậu thuộc về Chấp chính Tối cao!\" Caden hét lên đầy nhiệt huyết thật sự."
+    },
+    "defaultCadenGreetHostile": {
+      "en": "Guard High Deputy Executor Caden appears, face red, eyes staring with blank hatred.\n\n\"You shall be extinguished by the might of the Lion's Guard!\" he shouts. \"Glory to the Sindrian Diktat, eternal victory to the Supreme Executor!\"\n\nThe comms snap off.",
+      "vi": "Phó Chấp chính Cấp cao Cận vệ Caden hiện ra, mặt đỏ gay, mắt trợn trừng đầy căm hận vô hồn.\n\n\"Ngươi sẽ bị xóa sổ dưới uy lực của Cận vệ Sư tử!\" ông ta quát lên. \"Vinh quang cho Sindrian Diktat, chiến thắng vĩnh cửu thuộc về Chấp chính Tối cao!\"\n\nKênh liên lạc phụt tắt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "defaultCadenGreetPostSDTU": {
+      "en": "The image of Guard High Deputy Executor Caden appears. He is not even looking at the comms-feed.\n\n\"Independent fleet: maintain distance and you will not be fired upon. Hear and obey,\" Caden declares, taking a breath.\n\n\"Final victory to the Supreme Executor!\" he shouts.",
+      "vi": "Hình ảnh Phó Chấp chính Cấp cao Cận vệ Caden hiện lên. Ông ta thậm chí còn chẳng nhìn vào luồng liên lạc.\n\n\"Hạm đội độc lập: giữ nguyên khoảng cách thì sẽ không bị khai hỏa. Nghe và tuân lệnh,\" Caden tuyên bố rồi lấy hơi.\n\n\"Chiến thắng tối hậu thuộc về Chấp chính Tối cao!\" ông ta hô lớn."
+    },
+    "defaultCadenGreetPostSDTUcom": {
+      "en": "Guard High Deputy Executor Caden appears before you. \n\n\"Glory to the Sindrian Diktat, captain!\" he booms enthusiastically. \"It stirs the heart to see another proud follower of the Supreme Executor's vision upholding the Great Cause.\" \n\nHe blinks, perhaps realizing that he doesn't actually have anything to say to you. \"Stay strong and stay vigilant just as Supreme Executor Andrada taught us. Glory to the Sindrian Diktat!\"",
+      "vi": "Phó Chấp chính Cấp cao Cận vệ Caden hiện ra trước mắt bạn.\n\n\"Vinh quang cho Sindrian Diktat, thuyền trưởng!\" ông ta vang giọng đầy phấn khởi. \"Thật xúc động khi thấy thêm một tín đồ kiêu hãnh theo đuổi tầm nhìn của Chấp chính Tối cao đang giương cao Đại nghiệp.\"\n\nÔng ta chớp mắt, có lẽ chợt nhận ra mình chẳng thực sự có gì để nói với bạn. \"Hãy luôn vững mạnh và cảnh giác đúng như Chấp chính Tối cao Andrada đã răn dạy. Vinh quang cho Sindrian Diktat!\""
+    },
+    "defaultCadenGreetPostSDTUbacker": {
+      "en": "Guard High Deputy Executor Caden appears before you.\n\n\"Ah, Captain $playerName. Glory to the Sindrian Diktat!\" he booms enthusiastically. \"It stirs the heart to see a loyal follower of the Supreme Executor's vision, and,\" he leans in, \"One who will stand with me when the time comes, when strength and loyalty will be required to secure the future of the Persean Sector.\"\n\nHe leans back, satisfied. \"Stay strong and vigilant - as Supreme Executor Andrada taught us. Glory to the Sindrian Diktat!\"",
+      "vi": "Phó Chấp chính Cấp cao Cận vệ Caden hiện ra trước mắt bạn.\n\n\"À, thuyền trưởng $playerName. Vinh quang cho Sindrian Diktat!\" ông ta vang giọng đầy phấn khởi. \"Thật xúc động khi thấy một tín đồ trung thành với tầm nhìn của Chấp chính Tối cao, và,\" ông ta nghiêng người lại gần, \"một người sẽ sát cánh cùng tôi khi thời khắc điểm, lúc sức mạnh và lòng trung thành cần thiết để bảo đảm tương lai của Persean Sector.\"\n\nÔng ta ngả người ra sau, mãn nguyện. \"Hãy luôn vững mạnh và cảnh giác - như Chấp chính Tối cao Andrada đã răn dạy. Vinh quang cho Sindrian Diktat!\""
+    },
+    "postSDTUMacarioGreeting": {
+      "en": "Dolos Macario, the Spider of Sindria, appears before you. He looks bored.\n\n\"Captain, o captain,\" he greets you, his tone bored. \"Not yet.\" He winks and hits the shut-off.\n\nThe crest of the Sindrian Diktat internal security ministry slowly turns. ",
+      "vi": "Dolos Macario, Con Nhện của Sindria, hiện ra trước mắt bạn. Hắn trông đầy chán chường.\n\n\"Thuyền trưởng ơi là thuyền trưởng,\" hắn chào bạn bằng giọng chán ngắt. \"Chưa tới lúc đâu.\" Hắn nháy mắt rồi bấm ngắt máy.\n\nHuy hiệu Bộ An ninh Nội bộ Sindrian Diktat chậm rãi xoay tròn.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "PostSD7SMacarioStart": {
+      "en": "The comms request idles, repeating. \n\nFinally, some young flunky in a perfectly pressed black uniform appears.\n\n\"Glory to Andrada, the Lion of Sindria. This is the Ministry of Internal Security, office of the Chief High Inspector-General.\"\n\nThe officer eyes you suspiciously.\n\n\"If you have subversion to report, please terminate this link and connect to the Patriotic Citizen-Security Reports section.\"",
+      "vi": "Yêu cầu liên lạc treo máy, đổ chuông lặp đi lặp lại.\n\nCuối cùng, một tên tay sai trẻ tuổi trong bộ quân phục đen được là phẳng phiu không tì vết hiện lên.\n\n\"Vinh quang cho Andrada, Sư tử của Sindria. Đây là Bộ An ninh Nội bộ, văn phòng Tổng Thanh tra Cấp cao.\"\n\nViên sĩ quan nheo mắt nhìn bạn đầy nghi ngờ.\n\n\"Nếu bạn có hành vi lật đổ cần tố giác, vui lòng ngắt kênh liên lạc này và kết nối tới bộ phận Báo cáo An ninh Công dân Yêu nước.\""
+    },
+    "SD7SmacarioUrgentMatter": {
+      "opts_en": [
+        "\"There is an urgent matter. I must speak with the Chief Inspector.\""
+      ],
+      "opts_vi": [
+        "\"Có việc khẩn cấp. Tôi phải nói chuyện với Tổng Thanh tra Trưởng.\""
+      ]
+    },
+    "SD7SmacarioBringMatter": {
+      "opts_en": [
+        "\"I bring a matter of highest importance regarding the Sindrian Diktat.\""
+      ],
+      "opts_vi": [
+        "\"Tôi mang đến một vấn đề tối quan trọng liên quan đến Sindrian Diktat.\""
+      ]
+    },
+    "SD7SmacarioFoundSons": {
+      "opts_en": [
+        "\"Tell Dolos I found the sons.\""
+      ],
+      "opts_vi": [
+        "\"Nhắn với Dolos là tôi đã tìm thấy những người con trai.\""
+      ]
+    },
+    "SD7SmacarioEarlyCut": {
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "SD7SmacarioUrgentMatter1": {
+      "en": "\"Acknowledged,\" he says impatiently.\n\n\"As I explained, all subversion should be reported to an appropriate officer of the Patriotic Citizen-Security Reports section. The Chief High Inspector-General does not answer to,\" now the sneer, \"random spacers.\"",
+      "vi": "\"Đã ghi nhận,\" gã nói đầy sốt ruột.\n\n\"Như ta đã giải thích, mọi hành vi lật đổ cần được trình báo cho sĩ quan phù hợp của ban Báo cáo An ninh Công dân Yêu nước. Tổng Thanh tra Tối cao không tiếp chuyện với,\" giờ là cái nhếch mép khinh khỉnh, \"mấy tay đi không gian vớ vẩn.\""
+    },
+    "SD7SmacarioUrgentMatter2Opt": {
+      "opts_en": [
+        "\"I am no random 'spacer'. I've performed work for Macario.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không phải 'tay đi không gian' vớ vẩn. Tôi từng làm việc cho Macario.\""
+      ]
+    },
+    "SD7SmacarioUrgentMatter2OptSD": {
+      "opts_en": [
+        "\"I am no random 'spacer'. I bear a commission of the Sindrian Diktat!\""
+      ],
+      "opts_vi": [
+        "\"Tôi không phải 'tay đi không gian' vớ vẩn. Tôi có giấy ủy nhiệm của Sindrian Diktat!\""
+      ]
+    },
+    "SD7SmacarioBringMatter2SDcom": {
+      "en": "\"Your status has already been noted. This conversation is concluded.\"\n\nHis eyes narrow ever so slightly. As if he might say something more, but he chooses not to. Instead-\n\n\"Glory to the Sindrian Diktat.\"\n\nThe comms cut.",
+      "vi": "\"Địa vị của ngươi đã được ghi nhận rồi. Cuộc trò chuyện này kết thúc tại đây.\"\n\nMắt gã hơi nheo lại. Như thể định nói thêm gì đó, nhưng rồi quyết định thôi. Thay vào đó-\n\n\"Vinh quang cho Sindrian Diktat.\"\n\nĐường truyền bị ngắt.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "SD7SmacarioBringMatter2": {
+      "en": "His eyes flicker, indicating something. Likely annoyance.\n\n\"Noted. If the Chief High Inspector-General wishes to contact you, you will be contacted.\" He turns away. \"This conversation is concluded.\"\n\n\"Glory to the Sindrian Diktat.\"\n\nThe comms cut.",
+      "vi": "Mắt gã khẽ chớp, biểu lộ điều gì đó. Chắc là sự khó chịu.\n\n\"Đã ghi nhận. Nếu Tổng Thanh tra Tối cao muốn liên hệ với ngươi, ngươi sẽ được liên hệ.\" Gã quay đi. \"Cuộc trò chuyện này kết thúc tại đây.\"\n\n\"Vinh quang cho Sindrian Diktat.\"\n\nĐường truyền bị ngắt.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "SD7SmacarioTellFoundSons": {
+      "en": "An annoyed look flashes on his face.\n\n\"Wasting my time may be seen as hindering official duties of an officer of the Ministry of Internal Security which, in turn, may be treated as an act of terroristic insubordination and-\"\n\nHe pauses, reaching for his ear. Indignant expression frozen.\n\n\"I-\" His voice catches, and he clears his throat. The blood has drained from his face.\n\n\"Acknowledged. Forwarding comms.\"",
+      "vi": "Vẻ bực bội lóe lên trên mặt gã.\n\n\"Làm lãng phí thời gian của ta có thể bị coi là cản trở công vụ của sĩ quan Bộ An ninh Nội bộ, và điều đó lại có thể bị xử lý như hành vi bất tuân mang tính khủng bố và-\"\n\nGã khựng lại, đưa tay chạm lên tai. Vẻ phẫn nộ đông cứng trên mặt.\n\n\"Tôi-\" Giọng gã nghẹn lại, rồi gã hắng giọng. Máu rút sạch khỏi gương mặt gã.\n\n\"Rõ. Đang chuyển tiếp liên lạc.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SmacarioTellFoundSons2": {
+      "en": "A silhouette appears.\n\nMacario moves forward, revealing an amused smirk.\n\nHe moves to speak and an odd sound seems to escape from his mouth before he can contain it.\n\nA cough; a pause. He looks up and begins again.\n\n\"My, my, we've been busy busy, Captain $playerLastName. I've been watching you, of course.\"\n\nHe inhales sharply. \"Closely.\"",
+      "vi": "Một bóng người hiện ra.\n\nMacario tiến lại gần, để lộ nụ cười nhếch mép đầy thích thú.\n\nHắn mở miệng định nói thì một âm thanh kỳ quái dường như bật ra trước khi hắn kịp nén lại.\n\nMột tiếng ho; một khoảng lặng. Hắn ngước lên và bắt đầu lại.\n\n\"Chà, chà, chúng ta bận rộn ghê nhỉ, Thuyền trưởng $playerLastName. Tất nhiên ta vẫn luôn dõi theo ngươi.\"\n\nHắn hít mạnh một hơi. \"Rất sát sao.\""
+    },
+    "SD7SmacarioFoundSonsOptsA": {
+      "opts_en": [
+        "\"I need to know what you're doing. What's your goal?\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần biết ông đang làm gì. Mục tiêu của ông là gì?\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsB": {
+      "opts_en": [
+        "\"I want you to leave me alone. I don't care about any of this.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn ông để yên cho tôi. Tôi chẳng quan tâm đến mấy chuyện này.\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsC": {
+      "opts_en": [
+        "\"I want you to pay me to forget about all of this...\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn ông trả tiền để tôi quên hết chuyện này đi...\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsD": {
+      "opts_en": [
+        "\"Macario. We need to save the Sindrian Diktat - together.\""
+      ],
+      "opts_vi": [
+        "\"Macario. Chúng ta cần cứu Sindrian Diktat - cùng nhau.\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsE": {
+      "opts_en": [
+        "\"Have you betrayed Philip Andrada? Are you behind the assassins?\""
+      ],
+      "opts_vi": [
+        "\"Ông đã phản bội Philip Andrada sao? Ông đứng sau lũ sát thủ à?\""
+      ]
+    },
+    "SD7SmacarioFoundSonsOptsF": {
+      "opts_en": [
+        "\"I'm going to stop whatever you're doing, Dolos.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ ngăn chặn bất cứ thứ gì ông đang làm, Dolos.\""
+      ]
+    },
+    "SD7SmacarioTellFoundSons3": {
+      "en": "\"Shh, shh.\" He hushes you, like an infant. \"Nothing you say matters. So much rotting air.\"",
+      "vi": "\"Suỵt, suỵt.\" Hắn dỗ bạn im như dỗ trẻ con. \"Ngươi nói gì cũng vô nghĩa thôi. Toàn là thứ không khí thối rữa.\""
+    },
+    "SD7SmacarioTellFoundSons3check": {
+      "en": "\"You lied to me, $playerName. Of course I could tell. Every time,\" his voice is thin, animated by hate. \"You fool. You insect. You pathetic, faithless spacer.\"",
+      "vi": "\"Ngươi đã nói dối ta, $playerName. Dĩ nhiên ta nhận ra. Lần nào cũng vậy,\" giọng hắn mỏng dính, rung lên vì căm hận. \"Đồ ngu xuẩn. Đồ sâu bọ. Thứ dân đi không gian thảm hại, bất tín.\""
+    },
+    "SD7SmacarioTellFoundSons4": {
+      "en": "\"You will receive what you deserve...\"\n\nHe trails off, mouth hanging open. Idly, he wipes a drop of spittle with the sleeve of his uniform.\n\nThen he turns away, as if he's forgotten he was talking to you.",
+      "vi": "\"Ngươi sẽ nhận lấy những gì ngươi đáng phải nhận...\"\n\nGiọng hắn nhỏ dần, miệng há hốc. Hắn hờ hững lấy tay áo quân phục quệt giọt nước dãi.\n\nRồi hắn quay lưng đi, như thể đã quên bẵng mình vừa nói chuyện với bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SmacarioTellFoundSons5": {
+      "en": "The comms go dark.",
+      "vi": "Màn hình liên lạc tối đen.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "sdBarRaid0": {
+      "en": "As you start to take in the clientele, the lights flicker. The sundry holos and screens fuzz and go blank as EM interference scrambles their inputs. ",
+      "vi": "Khi bạn vừa bắt đầu quan sát khách khứa trong quán, ánh đèn bỗng chập chờn. Các màn hình và ảnh chiếu holo đủ loại nhòe nhiễu rồi tắt ngóm khi sóng nhiễu điện từ phá rối tín hiệu đầu vào của chúng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdBarRaid1": {
+      "en": "With a series of bangs, troopers in light combat frames burst through every entrance, shouting amplified orders, waving vicious little guns. \n\nRandom INTSEC raid; you know enough to appear calm and keep your hands away from your sidearm.\n\nEach patron is scanned and, in-turn, their fate is revealed by a subtle movement of the lead INTSEC officer signaling whether they are to be left alone or arrested. Most are spared.",
+      "vi": "Cùng hàng loạt tiếng nổ rầm, binh lính mặc giáp chiến đấu hạng nhẹ ập vào từ mọi lối ra vào, quát tháo mệnh lệnh qua loa phóng thanh, vung vẩy những khẩu súng nhỏ ác hiểm.\n\nCuộc đột kích ngẫu nhiên của INTSEC; bạn hiểu đủ rõ để giữ vẻ điềm tĩnh và để tay tránh xa súng ngắn bên hông.\n\nTừng vị khách bị quét kiểm tra, và lần lượt số phận họ được định đoạt chỉ qua một cử chỉ kín đáo của viên sĩ quan chỉ huy INTSEC ra hiệu tha hay bắt. Phần lớn được bỏ qua.",
+      "opts_en": [
+        "Keep cool"
+      ],
+      "opts_vi": [
+        "Giữ bình tĩnh"
+      ]
+    }
+  }
+}

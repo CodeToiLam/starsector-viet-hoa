@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_047",
+    "count": 36
+  },
+  "items": {
+    "LKEmazalotAskPortmasterPath": {
+      "en": "\"Ah,\" $heOrShe reads something off a datapad. \"Captain $playerName? May your time on Mazalot be one of blessed peace.\"",
+      "vi": "\"À,\" đối phương đọc gì đó trên chiếc máy tính bảng. \"Thuyền trưởng $playerName phải không? Chúc quãng thời gian ngài ở Mazalot ngập tràn bình an phước lành.\"",
+      "opts_en": [
+        "\"I'm looking for a man who may be involved in the Luddic Path.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người đàn ông có thể dính líu tới Luddic Path.\""
+      ]
+    },
+    "LKEmazalotAskPortmasterPath2": {
+      "en": "\"Is there anything else I can help you with?\"",
+      "vi": "\"Tôi còn có thể giúp gì cho ngài nữa không?\"",
+      "opts_en": [
+        "\"I'm looking for a man who may be involved in the Luddic Path.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người đàn ông có thể dính líu tới Luddic Path.\""
+      ]
+    },
+    "LKEmazalotAskPortmasterLP": {
+      "en": "$HeOrShe gives you a hard look.\n\n\"The Luddic Path, you say. 'May be involved'? Look, I can see where you're going and I don't believe it is a good idea.\"\n\n$personLastName sighs. \"The security forces are occupied with hunting the most extreme militants already and, say what you will, but they have a... sense of professionalism about it. They know to respect most of us Faithful. Usually.\"",
+      "vi": "Đối phương nhìn bạn nghiêm khắc.\n\n\"Ngài bảo Luddic Path ư. 'Có thể dính líu'? Nghe này, tôi hiểu ngài định đi hướng nào và tôi không tin đó là ý hay đâu.\"\n\n$personLastName thở dài. \"Lực lượng an ninh vốn đã bận tối mắt truy lùng những tay súng cực đoan nhất rồi, và nói gì thì nói, họ vẫn giữ được... sự chuyên nghiệp nhất định. Họ biết cách tôn trọng phần đông chúng tôi - những Tín hữu. Thường là vậy.\""
+    },
+    "LKEmazalotAskPMresp1": {
+      "opts_en": [
+        "\"This is very important. His name is Jethro Bornanew.\""
+      ],
+      "opts_vi": [
+        "\"Chuyện này rất quan trọng. Tên anh ta là Jethro Bornanew.\""
+      ]
+    },
+    "LKEmazalotAskPMresp2": {
+      "opts_en": [
+        "\"I share your desire to both respect the Faith... and handle this matter quietly. With your help.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cũng muốn vừa tôn trọng Đức tin... vừa xử lý êm thấm việc này. Với sự giúp đỡ của ngài.\""
+      ]
+    },
+    "LKEmazalotAskPMresp3": {
+      "opts_en": [
+        "\"I have credentials from Gens Yaribay. Horus Yaribay personally asked me to investigate this matter.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi mang giấy ủy nhiệm từ Gens Yaribay. Chính Horus Yaribay đã nhờ tôi điều tra vụ này.\" (nói dối)"
+      ]
+    },
+    "LKEmazalotAskPMresp4": {
+      "opts_en": [
+        "\"I am pursuing this matter for an archcurate of the Church.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang theo đuổi việc này thay mặt cho một vị Đại Quản nhiệm của Giáo hội.\""
+      ]
+    },
+    "LKEmazalotAskPMresp5": {
+      "opts_en": [
+        "\"I understand. Let us speak of other things.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu rồi. Hãy nói sang chuyện khác vậy.\""
+      ]
+    },
+    "LKEmazalotAskPMYaribay": {
+      "en": "\"Gens Yaribay?\" $HeOrShe sits up straight, \"I, er, yes of course.\"\n\nAfter a pause, as if $heOrShe was expecting more from you, $heOrShe adds quietly, \"It was my understanding that Gens Kato was ah, most involved with the situation here on Mazalot?\"",
+      "vi": "\"Gens Yaribay ư?\" Đối phương ngồi thẳng lưng dậy ngay, \"Tôi, ờ, vâng tất nhiên rồi.\"\n\nSau một thoáng im lặng như thể đang chờ bạn nói thêm, đối phương hạ giọng hỏi, \"Theo hiểu biết của tôi thì Gens Kato mới là bên, ờm, can dự sâu nhất vào tình hình tại Mazalot mà?\"",
+      "opts_en": [
+        "\"Kato, Yaribay, what difference does it make?\"",
+        "\"Yaribay wants to find Jethro Bornanew. He may be involved with Pathers.\""
+      ],
+      "opts_vi": [
+        "\"Kato hay Yaribay thì có khác gì nhau?\"",
+        "\"Yaribay muốn tìm Jethro Bornanew. Anh ta có thể dính líu tới đám Pather.\""
+      ]
+    },
+    "LKEmazalotAskPMYaribayA1": {
+      "en": "\"Well, er,\" $heOrShe seems to be gauging whether your question was figurative or literal, then goes with the safe answer.\n\n\"It depends a lot on who you ask, er, $playerSirOrMadam. If I was asking the administrator here, Dardan Kato, I would... not emphasize my connection with gens Yaribay.\"",
+      "vi": "\"Chà, ờm,\" đối phương có vẻ đang đắn đo xem câu hỏi của bạn mang nghĩa bóng hay nghĩa đen, rồi chọn phương án an toàn.\n\n\"Chuyện đó tùy thuộc rất nhiều vào việc ngài hỏi ai, ờ, thưa $playerSirOrMadam. Nếu tôi hỏi quản trị viên ở đây là Dardan Kato, tôi sẽ... không nhấn mạnh mối liên hệ của mình với Gens Yaribay đâu.\"",
+      "opts_en": [
+        "\"I'm looking for Jethro Bornanew. He may be involved with the Path.\"",
+        "\"Is there some kind of problem?\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Jethro Bornanew. Anh ta có thể dính líu tới Luddic Path.\"",
+        "\"Có vấn đề gì sao?\""
+      ]
+    },
+    "LKEmazalotAskPMYaribayB1": {
+      "en": "\"I understand completely, $playerSirOrMadam,\" $heOrShe gets that blank-faced look of someone who intends to obey your inquiries to the letter - and no further. \"You'll be the first to know if I hear anything about a Jeffery Bornanew.\"",
+      "vi": "\"Tôi hoàn toàn hiểu, thưa $playerSirOrMadam,\" đối phương mang vẻ mặt vô cảm của kẻ chỉ định làm đúng từng chữ yêu cầu của bạn - không hơn một ly. \"Ngài sẽ là người đầu tiên được báo nếu tôi nghe thấy tin tức gì về một Jeffery Bornanew.\"",
+      "opts_en": [
+        "\"Jethro. Jethro Bornanew.\"",
+        "\"Is there some kind of problem?\""
+      ],
+      "opts_vi": [
+        "\"Jethro. Jethro Bornanew.\"",
+        "\"Có vấn đề gì sao?\""
+      ]
+    },
+    "LKEmazalotAskPMYaribayB2": {
+      "en": "\"Jethro. Of course,\" $heOrShe says smoothly. \"I'll write it down so I remember.\"\n\nYou hear tapping at a datapad.\n\n\"Will you be needing anything else from the port authority today, captain?\"",
+      "vi": "\"Jethro. Tất nhiên rồi,\" đối phương đáp trơn tru. \"Tôi sẽ ghi lại để khỏi quên.\"\n\nBạn nghe thấy tiếng gõ trên máy tính bảng.\n\n\"Hôm nay ngài còn cần gì khác từ ban quản lý cảng nữa không, thưa thuyền trưởng?\""
+    },
+    "LKEmazalotAskPMYaribayB3": {
+      "en": "\"I'm not sure I understand,\" $heOrShe says smoothly. \"My office will do everything it can to facilitate your commercial activities within the Mazalot Unification Authority's sphere of interest, as well as the nearby League trade-lanes.\"\n\nYou hear tapping at a datapad.\n\n\"Will you be needing anything else from the port authority today, captain?\"",
+      "vi": "\"Tôi không chắc mình hiểu ý ngài,\" đối phương đáp trơn tru. \"Văn phòng tôi sẽ làm mọi cách để tạo điều kiện cho hoạt động thương mại của ngài trong phạm vi lợi ích của Chính quyền Thống nhất Mazalot, cũng như các tuyến giao thương của Liên minh lân cận.\"\n\nBạn nghe thấy tiếng gõ trên máy tính bảng.\n\n\"Hôm nay ngài còn cần gì khác từ ban quản lý cảng nữa không, thưa thuyền trưởng?\""
+    },
+    "LKEmazalotAskPMresp5Opt": {
+      "en": "\"Yes,\" $heOrShe looks relieved. \"My office is happy to assist in facilitating commerce within the sphere of the Mazalot Unification Authority and associated League-regulated space lanes.\"",
+      "vi": "\"Vâng,\" đối phương trông nhẹ nhõm hẳn. \"Văn phòng tôi rất sẵn lòng hỗ trợ thúc đẩy giao thương trong phạm vi Chính quyền Thống nhất Mazalot và các tuyến bay liên quan do Liên minh quản lý.\""
+    },
+    "LKEmazalotAskPMresp1Opt": {
+      "en": "\"I am sorry,\" $heOrShe says, something shifting in $hisOrHer demeanor, \"But I cannot help you.\"\n\n$HeOrShe looks like $heOrShe might say more, but instead says \"I pray your visit to Mazalot is peaceful, captain,\" before cutting the comm-link.",
+      "vi": "\"Tôi rất tiếc,\" đối phương nói, thần sắc thoáng thay đổi, \"Nhưng tôi không thể giúp ngài.\"\n\nNgười đó trông như định nói thêm điều gì, nhưng rốt cuộc chỉ buông câu \"Tôi cầu chúc chuyến thăm Mazalot của ngài được bình an, thưa thuyền trưởng,\" rồi ngắt đường truyền.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền"
+      ]
+    },
+    "LKEmazalotAskPMchurch": {
+      "en": "\"Oh, blessed void,\" $heOrShe looks upset.\n\n\"The Church should not... it is not my place to say what the Church should or should not do, particularly if a Reverend Archcurate ordered it, but... you haven't told anyone in the MUA about Church involvement, right?\" \n\n$HisOrHer eyes shift away from the feed, seeing some unfortunate vision, \"I can only imagine what Administrator Kato would say if he found out.\"",
+      "vi": "\"Ôi, hư không phước lành,\" đối phương lộ rõ vẻ lo âu.\n\n\"Giáo hội không nên... tôi không có quyền nói Giáo hội nên hay không nên làm gì, nhất là khi có lệnh từ một Đức Đại Quản nhiệm tôn kính, nhưng... ngài chưa nói với ai trong MUA về sự dính líu của Giáo hội đúng không?\"\n\nÁnh mắt đối phương rời khỏi màn hình như vừa thấy một viễn cảnh chẳng lành, \"Tôi chỉ tưởng tượng thôi cũng biết Quản trị viên Kato sẽ nói gì nếu ông ấy phát hiện ra.\""
+    },
+    "LKEmazalotAskPMchurchResp1": {
+      "opts_en": [
+        "\"I share your desire to both respect the Faith... and handle this matter quietly. With your help.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cũng muốn vừa tôn trọng Đức tin... vừa xử lý êm thấm việc này. Với sự giúp đỡ của ngài.\""
+      ]
+    },
+    "LKEmazalotAskPMchurchResp2": {
+      "opts_en": [
+        "\"Jethro Bornanew must be found. If not by me, another will come.\""
+      ],
+      "opts_vi": [
+        "\"Jethro Bornanew nhất định phải được tìm thấy. Nếu không phải tôi, sẽ có người khác tới.\""
+      ]
+    },
+    "LKEmazalotAskPMchurchResp3": {
+      "opts_en": [
+        "\"I understand. I won't tell the administrator.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu. Tôi sẽ không nói với quản trị viên.\" (nói dối)"
+      ]
+    },
+    "LKEmazalotAskPMchurchResp4": {
+      "opts_en": [
+        "\"I understand. I won't tell the administrator.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu. Tôi sẽ không nói với quản trị viên.\""
+      ]
+    },
+    "LKEmazalotPMquietly": {
+      "en": "$PersonName looks at you for a long time before $heOrShe relents. \"You would have my thanks for not mentioning who gave you this information.\"\n\n\"It is common knowledge that Luddic Path activity on Mazalot goes through a man named Nile Virens. The MUA has never got enough evidence to convict him of anything. And if they did, there would be another uprising, anyway. Virens... takes care of people. Charity, of a sort.\"\n\n\"Virens owns a series of compounds located in a few of the larger Luddic-majority settlements, and several in the former-frontiers. He does have a public comms ID, though I can't say whether he'll speak with you.\"",
+      "vi": "$PersonName nhìn bạn rất lâu trước khi chịu nhượng bộ. \"Tôi rất cảm kích nếu ngài không nhắc tới người đã cung cấp thông tin này.\"\n\n\"Ai cũng biết hoạt động của Luddic Path trên Mazalot đều qua tay một người tên là Nile Virens. MUA chưa bao giờ gom đủ bằng chứng để kết tội ông ta. Mà dù có làm được, kiểu gì cũng sẽ nổ ra một cuộc nổi dậy nữa thôi. Virens... chăm lo cho dân chúng. Một kiểu làm từ thiện.\"\n\n\"Virens sở hữu hàng loạt khu nhà khép kín tại một vài khu định cư lớn có đa số dân Luddic, cùng vài nơi ở vùng biên cũ. Ông ta có mã liên lạc công khai, dù tôi không dám chắc liệu ông ta có chịu nói chuyện với ngài không.\""
+    },
+    "LKEmazalotPMwontTell": {
+      "en": "\"Thank Providence,\" $heOrShe lets out a breath. \"And thank you. The last thing Mazalot needs - the Faithful and the rest, both - is another crackdown. Or an uprising.\" \n\n\"Little difference,\" $heOrShe muses idly, \"One always leads to the other.\"\n\n\"But um, where were we? My office is happy to assist in facilitating commerce within the sphere of the MUA and associated League-regulated space lanes.\"",
+      "vi": "\"Tạ ơn Đấng Quan Phòng,\" đối phương thở phào. \"Và cảm ơn ngài. Điều cuối cùng mà Mazalot cần - cả Tín hữu lẫn những người còn lại - là thêm một đợt đàn áp nữa. Hoặc một cuộc nổi dậy nữa.\"\n\n\"Cũng chẳng khác nhau mấy,\" người đó lẩm bẩm vu vơ, \"Cái này luôn kéo theo cái kia.\"\n\n\"Nhưng ờm, chúng ta đang nói tới đâu nhỉ? Văn phòng tôi rất sẵn lòng hỗ trợ giao thương trong phạm vi MUA và các tuyến bay liên quan do Liên minh quản lý.\""
+    },
+    "LKEmazalotAskQuartermaster1": {
+      "opts_en": [
+        "\"I'm looking for a man called Jethro Bornanew.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người tên là Jethro Bornanew.\""
+      ]
+    },
+    "LKEmazalotAskQuartermaster2": {
+      "opts_en": [
+        "\"I'm looking for whoever is in charge of the Luddic Path around here.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm người đứng đầu Luddic Path ở khu vực này.\""
+      ]
+    },
+    "LKEmazalotAskQuartermaster3": {
+      "opts_en": [
+        "\"I have credentials from Gens Yaribay. Horus Yaribay personally asked me to investigate this matter.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi mang giấy ủy nhiệm từ Gens Yaribay. Chính Horus Yaribay đã nhờ tôi điều tra vụ này.\" (nói dối)"
+      ]
+    },
+    "LKEmazQMTryYaribay": {
+      "en": "\"Gens Yaribay?\" $HeOrShe immediately sits up straighter. \"Yes, $playerSirOrMadam, how can I help?\"\n\n$HeOrShe glances around, then leans a little closer to the comms, \"If the administrator finds out you're working for Yaribay, well. He'll make your life difficult. Just so you know. I got nothing against them personally. Even think they're the way to go, right? Peace with the Hegemony? I'll take that over war any shift of the week.\"",
+      "vi": "\"Gens Yaribay ư?\" Đối phương lập tức ngồi thẳng lưng hơn. \"Vâng, thưa $playerSirOrMadam, tôi có thể giúp gì?\"\n\nNgười đó liếc nhìn xung quanh rồi ghé sát vào máy liên lạc hơn, \"Nếu quản trị viên biết ngài làm việc cho Yaribay thì, chà. Ông ấy sẽ gây khó dễ cho ngài đấy. Nói trước cho ngài biết. Cá nhân tôi chẳng có ác cảm gì với họ cả. Thậm chí còn nghĩ hướng đi của họ mới đúng cơ, phải không? Hòa bình với Hegemony ư? Ca trực nào trong tuần tôi cũng chọn thế thay vì chiến tranh.\"",
+      "opts_en": [
+        "\"I need to make contact with the Luddic Path on Mazalot.\"",
+        "\"You know what, forget I said anything about Yaribay.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần liên lạc với Luddic Path trên Mazalot.\"",
+        "\"Thôi, cứ quên hết những gì tôi vừa nói về Yaribay đi.\""
+      ]
+    },
+    "LKEmazQMTryYaribayA": {
+      "en": "\"Okay. Look though- I don't want to start any trouble, and you gotta remember I didn't tell you any of this. I'm only sticking my neck out because... I'm just doing my part. You'll mention that to the Yaribays?\"",
+      "vi": "\"Được thôi. Cơ mà nghe này - tôi không muốn rước họa vào thân, và ngài phải nhớ là tôi chưa hề kể chuyện này nhé. Tôi chỉ liều mạng thò cổ ra vì... tôi đang làm tròn bổn phận của mình. Ngài sẽ nhắc tới chuyện đó với nhà Yaribay chứ?\"",
+      "opts_en": [
+        "\"I'm afraid not. I have to protect your identity.\"",
+        "\"Sure.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi e là không được. Tôi phải bảo vệ danh tính của anh.\"",
+        "\"Chắc chắn rồi.\" (nói dối)"
+      ]
+    },
+    "LKEmazQMTryYaribayA1": {
+      "en": "$PersonName smiles obediently.",
+      "vi": "$PersonName mỉm cười đầy phục tùng."
+    },
+    "LKEmazQMTryYaribayA2": {
+      "en": "$PersonName looks disappointed, but says \"I understand, $playerSirOrMadam.\"",
+      "vi": "$PersonName trông có vẻ thất vọng, nhưng đáp \"Tôi hiểu, thưa $playerSirOrMadam.\""
+    },
+    "LKEmazQMTryYaribayA3": {
+      "en": "\"Everyone knows the Path comes through here. They say, don't touch that crate? You don't touch that crate. Gotta be careful or they make sure you remember who runs things. And who's that? Nile Virens.\"",
+      "vi": "\"Ai cũng biết đám Path đi qua lối này. Họ bảo đừng đụng vào thùng hàng kia? Thì đừng có đụng vào. Phải cẩn thận, nếu không họ sẽ nhắc cho nhớ ai mới là kẻ nắm quyền. Mà kẻ đó là ai? Nile Virens.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LKEmazQMTryYaribayA3b": {
+      "en": "\"Virens is the Path on Mazalot. It all goes through him. He's got compounds on the surface. Sometimes we make shipments. I'll give you the locations.\" $HeOrShe taps at a datapad. \"The Authority can't nail him down on any of this. Or won't. Too scared.\"\n\n\"But you're not,\" $heOrShe looks at you, eyes gleaming. \"Not too scared I mean, right? Hope you find your man. And if Virens goes down a peg or two? Wouldn't mind a bit.\"",
+      "vi": "\"Virens chính là Luddic Path ở Mazalot. Mọi thứ đều qua tay hắn. Hắn có các khu căn cứ trên bề mặt. Thi thoảng chúng tôi có chuyển hàng xuống. Tôi sẽ gửi vị trí cho ngài.\" Đối phương gõ trên máy tính bảng. \"Chính quyền không tóm được hắn vì mấy chuyện này. Hoặc không dám. Quá nhát gan.\"\n\n\"Nhưng ngài thì không,\" người đó nhìn bạn, đôi mắt sáng rực. \"Ý tôi là không quá nhát gan ấy, đúng không? Mong ngài tìm thấy người mình cần. Mà nếu Virens bị giáng cho một hai cú đau điếng? Tôi chẳng phiền lòng chút nào đâu.\"",
+      "opts_en": [
+        "\"Thank you for your service.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn vì sự phục vụ của anh.\""
+      ]
+    },
+    "LKEmazQMTryYaribayA4": {
+      "en": "\"Don't mention it, $playerSirOrMadam,\" $personName says almost bashfully.",
+      "vi": "\"Không có gì đâu, thưa $playerSirOrMadam,\" $personName đáp với vẻ gần như e thẹn."
+    },
+    "LKEmazQMTryYaribayForget": {
+      "en": "\"Er,\" $heOrShe says, looking confused for a moment before deciding to play along. \"Of course, $playerSirOrMadam. I heard nothing.\"",
+      "vi": "\"Ờ,\" đối phương thoáng bối rối một giây rồi quyết định hùa theo. \"Tất nhiên rồi, thưa $playerSirOrMadam. Tôi không nghe thấy gì cả.\""
+    },
+    "LKEmazalotAskQMBornanew": {
+      "en": "\"Jethro?\" $HeOrShe thinks for a moment. \"Don't know 'em, sorry. I'm more in logistics and requisition, so if you have a question about that...\"\n\n$HeOrShe looks hopeful that you'll stop asking questions.",
+      "vi": "\"Jethro à?\" Đối phương ngẫm nghĩ một lát. \"Không quen, xin lỗi nhé. Tôi chuyên bên hậu cần và trưng thu, nên nếu ngài có câu hỏi gì về mảng đó...\"\n\nNgười đó nhìn bạn đầy hy vọng rằng bạn sẽ ngừng hỏi han."
+    },
+    "LKEmazalotAskQMPath": {
+      "en": "\"The Luddic... Ah.\" $HeOrShe glances around self-consciously.\n\n\"Look, I don't mess with those types. The Unification Authority put 'em on the terrorist list. You know what the punishment is for 'aiding and abetting'? Ain't worth it.\"",
+      "vi": "\"Luddic... À.\" Đối phương liếc quanh đầy vẻ đề phòng.\n\n\"Nghe này, tôi không dây dưa với hạng người đó. Chính quyền Thống nhất xếp bọn chúng vào danh sách khủng bố rồi. Ngài biết hình phạt cho tội 'tiếp tay và bao che' là gì không? Chẳng đáng đâu.\"",
+      "opts_en": [
+        "\"Sounds serious. I'll keep my nose clean.\"",
+        "\"'Worth it'? So you know what the Path will pay for collaboration?\""
+      ],
+      "opts_vi": [
+        "\"Nghe nghiêm trọng đấy. Tôi sẽ không nhúng chàm đâu.\"",
+        "\"'Chẳng đáng'? Hóa ra anh biết rõ phía Path trả bao nhiêu cho kẻ hợp tác cơ à?\""
+      ]
+    },
+    "LKEmazalotAskQMPath2a": {
+      "en": "\"You so do, so do,\" $heOrShe says.\n\n\"Look, word of advice. If a mudboot comes all sneaky to you, and they make an offer - big number credits - just say, no way, not interested. Probably an Authority agent or could be FleetSec. Testing loyalty, is what that is. I mean sure, there's Pathers sneaking through all the time, but how do you know?\"\n\n$HeOrShe shrugs, \"If the MUA questioned every Luddic who spoke against the polity, they'd have to arrest half the planet. It'd be another uprising! No one wants that.\"",
+      "vi": "\"Phải lắm, phải lắm,\" đối phương gật gù.\n\n\"Nghe này, lời khuyên thật lòng đấy. Nếu có gã dân cày nào lén lút tiếp cận ngài rồi đưa ra lời đề nghị - cả đống Credits - thì cứ nói luôn là không đời nào, không hứng thú. Khả năng cao là đặc vụ Chính quyền hoặc bên FleetSec đấy. Thử lòng trung thành cả thôi. Ý tôi là đúng là đám Pather vẫn lẻn qua suốt, nhưng biết đâu mà lần?\"\n\nNgười đó nhún vai, \"Nếu MUA thẩm vấn mọi người Luddic nào dám mở miệng chê trách chính thể, họ sẽ phải bắt giam nửa hành tinh mất. Lại nổi dậy ngay! Chẳng ai muốn chuyện đó cả.\""
+    }
+  }
+}

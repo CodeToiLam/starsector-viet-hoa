@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "source": "data/strings/descriptions.csv",
+    "mode": "polish_current",
+    "part": "descriptions_019",
+    "count": 89
+  },
+  "items": {
+    "SHIP_SYSTEM::flarelauncher::text1": {
+      "en": "Launches flares that distract the guidance systems of incoming missiles and PD weapons. Any missile hitting a flare will be destroyed.",
+      "vi": "Bắn pháo sáng lừa dẫn đường tên lửa và phòng thủ (PD) địch. Tên lửa đâm trúng pháo sáng sẽ tự nổ."
+    },
+    "SHIP_SYSTEM::flarelauncher::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::flarelauncher::text3": {
+      "en": "Launches flares to confuse the guidance systems of nearby enemy missiles.",
+      "vi": "Bắn pháo sáng lừa tên lửa địch ở gần."
+    },
+    "SHIP_SYSTEM::flarelauncher_active::text1": {
+      "en": "Launches flares that distract the guidance systems of incoming missiles and PD weapons. The flares also track missiles and any missile impacting a flare will be destroyed.",
+      "vi": "Bắn pháo sáng lừa tên lửa và phòng thủ (PD) địch. Pháo sáng còn chủ động lao theo tên lửa và tiêu hủy khi va chạm."
+    },
+    "SHIP_SYSTEM::flarelauncher_active::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::flarelauncher_active::text3": {
+      "en": "Launches flares to confuse the guidance systems of nearby enemy missiles. The flares are fast and actively track the missiles.",
+      "vi": "Phóng pháo sáng để đánh lạc hướng hệ thống dẫn đường của tên lửa địch ở gần. Những quả pháo sáng này bay nhanh và chủ động bám đuổi các quả tên lửa."
+    },
+    "SHIP_SYSTEM::flarelauncher_fighter::text1": {
+      "en": "Launches flares that interfere with point-defenses, attracting their fire.",
+      "vi": "Bắn pháo sáng hút hỏa lực phòng thủ (PD) của địch."
+    },
+    "SHIP_SYSTEM::flarelauncher_fighter::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::flarelauncher_fighter::text3": {
+      "en": "Launches flares that interfere with point-defenses, attracting their fire.",
+      "vi": "Bắn pháo sáng gây nhiễu và hút hỏa lực phòng thủ (PD)."
+    },
+    "SHIP_SYSTEM::flarelauncher_single::text1": {
+      "en": "Launches flares that interfere with point-defenses, attracting their fire.",
+      "vi": "Bắn pháo sáng hút hỏa lực phòng thủ (PD) của địch."
+    },
+    "SHIP_SYSTEM::flarelauncher_single::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::flarelauncher_single::text3": {
+      "en": "Launches flares that interfere with point-defenses, attracting their fire.",
+      "vi": "Bắn pháo sáng gây nhiễu và hút hỏa lực phòng thủ (PD)."
+    },
+    "SHIP_SYSTEM::burndrive::text1": {
+      "en": "Temporarily engages a primary burn on the system travel drive of the ship. Provides a massive speed boost for a fixed time at the expense of being able to use shields. The ship runs the risk of full engine flameout on any significant collision.",
+      "vi": "Tạm thời kích hoạt nhịp đốt sơ cấp trên động cơ du hành nội hệ của tàu. Đem lại mức tăng tốc khổng lồ trong một khoảng thời gian cố định, đổi lại tàu không thể bật khiên. Con tàu đối mặt nguy cơ tắt sạch toàn bộ động cơ (flameout) khi xảy ra bất kỳ va chạm mạnh nào."
+    },
+    "SHIP_SYSTEM::burndrive::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::burndrive::text3": {
+      "en": "Provides a massive speed boost at the expense of being unable to turn or use shields. Collisions can cause a flameout while the system is active.",
+      "vi": "Đem lại mức tăng tốc khổng lồ, đổi lại tàu không thể xoay hướng hay bật khiên. Va chạm khi hệ thống đang kích hoạt có thể gây tắt sạch động cơ (flameout)."
+    },
+    "SHIP_SYSTEM::burndrive::text5": {
+      "en": "The ship's top speed is increased by {{200}}.",
+      "vi": "Tốc độ tối đa của tàu tăng thêm {{200}}."
+    },
+    "SHIP_SYSTEM::combat_burn::text1": {
+      "en": "Engages a low-grade primary burn on the system travel drive of the ship. This burn can be maintained indefinitely.",
+      "vi": "Bật mức tốc độ bay (Burn) thấp trong trận. Duy trì vô thời hạn."
+    },
+    "SHIP_SYSTEM::combat_burn::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::combat_burn::text3": {
+      "en": "Engages a low-grade primary burn on the system travel drive of the ship. This burn can be maintained indefinitely.",
+      "vi": "Bật tốc độ bay (Burn) thấp. Duy trì vô thời hạn."
+    },
+    "SHIP_SYSTEM::combat_burn::text5": {
+      "en": "The ship's top speed is increased by {{100}}.",
+      "vi": "Tốc độ tối đa của tàu tăng thêm {{100}}."
+    },
+    "SHIP_SYSTEM::maneuveringjets::text1": {
+      "en": "Engages extra thrusters to greatly improve the ship's maneuverability. Also provides a slight boost to the ship's top speed.",
+      "vi": "Kích hoạt các động cơ đẩy phụ nhằm cải thiện vượt trội khả năng cơ động của chiến hạm. Đồng thời giúp tăng nhẹ tốc độ tối đa của tàu."
+    },
+    "SHIP_SYSTEM::maneuveringjets::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::maneuveringjets::text3": {
+      "en": "Provides a brief boost to maneuverability and top speed.",
+      "vi": "Tăng ngắn hạn độ cơ động và tốc độ tối đa."
+    },
+    "SHIP_SYSTEM::maneuveringjets::text5": {
+      "en": "The ship's top speed is increased by {{50}}.",
+      "vi": "Tốc độ tối đa của tàu tăng thêm {{50}}."
+    },
+    "SHIP_SYSTEM::plasmajets::text1": {
+      "en": "Provides a brief but extreme boost to top speed, along with a slight maneuverability boost.",
+      "vi": "Tăng vọt tốc độ tối đa trong thời gian ngắn, kèm tăng nhẹ độ cơ động."
+    },
+    "SHIP_SYSTEM::plasmajets::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::plasmajets::text3": {
+      "en": "Provides a massive increase to top speed and a slight maneuverability boost.",
+      "vi": "Tăng cực mạnh tốc độ tối đa và tăng nhẹ độ cơ động."
+    },
+    "SHIP_SYSTEM::plasmajets::text5": {
+      "en": "The ship's top speed is increased by {{125}}. The ship also receives a significant boost to its turn and acceleration rates.",
+      "vi": "Tốc độ tối đa của tàu tăng thêm {{125}}. Tàu cũng được tăng đáng kể tốc độ xoay trở và gia tốc."
+    },
+    "SHIP_SYSTEM::microburn::text1": {
+      "en": "Provides a brief engine boost, propelling the ship forward at an extreme velocity.",
+      "vi": "Phụt động cơ cực mạnh trong tích tắc, phóng thẳng tàu về phía trước."
+    },
+    "SHIP_SYSTEM::microburn::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::microburn::text3": {
+      "en": "Provides a brief engine boost, propelling the ship forward at an extreme velocity.",
+      "vi": "Tăng lực đẩy ngắn hạn, phóng tàu lao nhanh về phía trước."
+    },
+    "SHIP_SYSTEM::microburn::text5": {
+      "en": "The ship's top speed is briefly increased to approximately {{600}} su/second.\n\nAfter system deactivation, residual plasma in the engine manifolds provides greatly increased maneuverability for several seconds.",
+      "vi": "Tốc độ tối đa của tàu được tăng thoáng chốc lên khoảng {{600}} su/giây.\n\nSau khi hệ thống tắt, lượng plasma tồn dư trong ống góp động cơ giúp tăng mạnh độ cơ động trong vài giây."
+    },
+    "SHIP_SYSTEM::microburn_omega::text1": {
+      "en": "Provides a brief engine boost, propelling the ship forward at an extreme velocity.",
+      "vi": "Phụt động cơ cực mạnh trong tích tắc, phóng thẳng tàu về phía trước."
+    },
+    "SHIP_SYSTEM::microburn_omega::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::microburn_omega::text3": {
+      "en": "Provides a brief engine boost, propelling the ship forward at an extreme velocity.",
+      "vi": "Tăng lực đẩy ngắn hạn, phóng tàu lao nhanh về phía trước."
+    },
+    "SHIP_SYSTEM::fastmissileracks::text1": {
+      "en": "Additional servos and ordnance conveyors allow the ship to quickly reload missile weapons. Activating the system generates significant flux.",
+      "vi": "Hệ thống mô-tơ trợ lực và băng tải đạn bổ sung cho phép chiến hạm nạp lại nhanh vũ khí tên lửa. Kích hoạt hệ thống này sinh ra lượng Flux đáng kể."
+    },
+    "SHIP_SYSTEM::fastmissileracks::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::fastmissileracks::text3": {
+      "en": "Reloads all missile weapons quickly. Generates flux when used.",
+      "vi": "Nạp nhanh mọi tên lửa. Sinh Flux khi bật."
+    },
+    "SHIP_SYSTEM::fortressshield::text1": {
+      "en": "Redirects all power from the weapon systems to shields, greatly increasing the efficiency at which damage is absorbed. This process generates hard flux at a steady rate even if the shields are not taking any fire.",
+      "vi": "Chuyển hướng toàn bộ điện năng từ các hệ thống vũ khí sang khiên, giúp tăng vượt trội hiệu suất hấp thụ sát thương. Quá trình này sinh hard Flux ở tốc độ ổn định ngay cả khi khiên không hề hứng chịu hỏa lực."
+    },
+    "SHIP_SYSTEM::fortressshield::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::fortressshield::text3": {
+      "en": "Reduces the damage taken by shields to a minimum, but generates hard flux while active.",
+      "vi": "Giảm tối thiểu sát thương lên khiên, nhưng sinh hard Flux khi bật."
+    },
+    "SHIP_SYSTEM::fortressshield::text5": {
+      "en": "The ship's shields take {{90%}} reduced damage.",
+      "vi": "Khiên của tàu giảm {{90%}} sát thương nhận vào."
+    },
+    "SHIP_SYSTEM::highenergyfocus::text1": {
+      "en": "Briefly increases the damage dealt by all energy weapons. The capacitor array stores multiple charges, which are slowly regenerated.",
+      "vi": "Tạm tăng sát thương cho mọi vũ khí năng lượng. Tích được nhiều lượt dùng và hồi chậm."
+    },
+    "SHIP_SYSTEM::highenergyfocus::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::highenergyfocus::text3": {
+      "en": "Briefly increases the damage dealt by all energy weapons.",
+      "vi": "Tạm tăng sát thương cho mọi vũ khí năng lượng."
+    },
+    "SHIP_SYSTEM::highenergyfocus::text5": {
+      "en": "The damage dealt by all energy weapons is increased by {{50%}}.",
+      "vi": "Sát thương gây ra bởi mọi vũ khí năng lượng tăng thêm {{50%}}."
+    },
+    "SHIP_SYSTEM::drone_strike::text1": {
+      "en": "Supercharges one of the Terminator drones with a brief energy transfer. The drone tracks a nearby target like a missile, dealing massive damage on impact.",
+      "vi": "Nạp quá tải cho một drone Terminator bằng một đợt truyền năng lượng ngắn. Chiếc drone lao theo mục tiêu gần đó tựa như một quả tên lửa, gây sát thương khủng khiếp khi va chạm."
+    },
+    "SHIP_SYSTEM::drone_strike::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::drone_strike::text3": {
+      "en": "Supercharges one of the Terminator drones and sends it after a target. The drone deals 1200 Energy damage and 600 EMP damage on impact, and charging it generates 600 flux.",
+      "vi": "Phóng 1 drone Terminator quá tải: gây 1200 sát thương năng lượng và 600 EMP khi trúng; sạc tốn 600 Flux."
+    },
+    "SHIP_SYSTEM::drone_strike::text4": {
+      "en": "1200 Energy | 600 EMP | 600",
+      "vi": "1200 sát thương năng lượng | 600 EMP | 600"
+    },
+    "SHIP_SYSTEM::drone_strike::text5": {
+      "en": "Each drone deals {{1200 Energy}} damage and {{600 EMP}} damage on impact.",
+      "vi": "Mỗi drone gây {{1200 sát thương năng lượng}} và {{600 sát thương EMP}} khi va chạm."
+    },
+    "SHIP_SYSTEM::lidararray::text1": {
+      "en": "Greatly increases the range, rate of fire, and accuracy of hardpoint weapons while temporarily standing down turrets and all beam weapons. When not in use, provides a smaller passive boost to the range of all weapons.",
+      "vi": "Tăng mạnh tầm bắn, tốc độ bắn và độ chính xác cho vũ khí gắn cứng (hardpoint), nhưng tạm tắt tháp pháo (turret) và beam. Bị động: tăng nhẹ tầm bắn mọi vũ khí."
+    },
+    "SHIP_SYSTEM::lidararray::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::lidararray::text3": {
+      "en": "Greatly increases the range, rate of fire, and accuracy of hardpoint weapons while temporarily standing down turrets and all beam weapons. When not in use, provides a smaller passive boost to the range of all weapons.",
+      "vi": "Tăng mạnh tầm bắn, tốc độ bắn và độ chính xác của các vũ khí gắn cứng (hardpoint), đồng thời tạm ngưng toàn bộ tháp pháo (turret) và mọi vũ khí tia (beam). Khi không kích hoạt, hệ thống vẫn tăng nhẹ tầm bắn thụ động cho tất cả vũ khí."
+    },
+    "SHIP_SYSTEM::lidararray::text5": {
+      "en": "While the system is active, hardpoint weapons receive {{100%}} increased range and {{200%}} increased rate of fire. Recoil is reduced by {{75%}}, and projectile speed is increased by {{50%}}.\n\nWhile the system is in passive mode, the range of all non-missile weapons is increased by {{35%}}.",
+      "vi": "Khi hệ thống đang kích hoạt, vũ khí gắn cứng (hardpoint) được tăng {{100%}} tầm bắn và tăng {{200%}} tốc độ bắn. Độ giật giảm {{75%}}, còn tốc độ đạn tăng {{50%}}.\n\nKhi hệ thống ở chế độ bị động, tầm bắn của mọi vũ khí không phải tên lửa tăng thêm {{35%}}."
+    },
+    "SHIP_SYSTEM::orion_device::text1": {
+      "en": "Deploys a shaped antimatter charge behind the ship. The explosion applies force to a massive push-plate, which absorbs the shock and spreads the resulting acceleration over a timeframe where it can be handled by the ship's inertial compensators. The ship is briefly propelled forward at a rate very few more \"advanced\" technologies can hope to match.",
+      "vi": "Khai triển một khối thuốc nổ phản vật chất định hướng phía sau tàu. Vụ nổ đẩy vào một tấm phản lực khổng lồ, hấp thụ chấn động và phân bổ gia tốc trong khoảng thời gian mà bộ bù quán tính của tàu có thể xử lý. Con tàu được đẩy vọt về phía trước trong chốc lát, với tốc độ mà rất ít công nghệ \"tiên tiến\" hơn có thể sánh kịp."
+    },
+    "SHIP_SYSTEM::orion_device::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::orion_device::text3": {
+      "en": "Explodes a shaped antimatter charge behind the ship, propelling it forward at extreme speed.",
+      "vi": "Kích nổ phản vật chất sau đuôi, phóng tàu lao tới cực nhanh."
+    },
+    "SHIP_SYSTEM::nova_burst::text1": {
+      "en": "A version of Orion Device freed from the constraints imposed by human frailty. Explodes a massive antimatter charge behind the ship, causing the ship to leap forward.",
+      "vi": "Bản Orion Device không khóa an toàn cho người: kích nổ cực lớn phía sau, hất tàu vọt mạnh về phía trước."
+    },
+    "SHIP_SYSTEM::nova_burst::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::nova_burst::text3": {
+      "en": "Explodes a massive antimatter charge behind the ship, causing the ship to leap forward.",
+      "vi": "Kích nổ phản vật chất cực lớn sau đuôi, hất tàu vọt mạnh về phía trước."
+    },
+    "SHIP_SYSTEM::canister_flak::text1": {
+      "en": "Fires a large number of flak canisters with variable-timed proximity fuses all around the ship.",
+      "vi": "Xả hàng loạt hộp đạn Flak có ngòi tiếp cận ra xung quanh tàu."
+    },
+    "SHIP_SYSTEM::canister_flak::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::canister_flak::text3": {
+      "en": "Fires a large number of flak canisters with variable-timed proximity fuses all around the ship. Each canister deals 200 High Explosive damage in an area and is targeted to avoid friendly fire.",
+      "vi": "Bắn ra hàng loạt hộp đạn Flak gắn ngòi nổ cận đích hẹn giờ biến thiên ra khắp xung quanh tàu. Mỗi hộp đạn gây 200 sát thương nổ phá giáp (High Explosive) trên diện rộng và tự căn chỉnh mục tiêu để tránh bắn nhầm đồng minh."
+    },
+    "SHIP_SYSTEM::canister_flak::text4": {
+      "en": "200 High Explosive",
+      "vi": "200 sát thương nổ"
+    },
+    "SHIP_SYSTEM::canister_flak::text5": {
+      "en": "Each canister deals {{200 High Explosive}} damage in an area and is targeted to avoid friendly fire.",
+      "vi": "Mỗi hộp đạn gây {{200 sát thương nổ}} trên diện rộng và được ngắm tránh bắn nhầm đồng minh."
+    },
+    "SHIP_SYSTEM::phaseteleporter::text1": {
+      "en": "The ship instantly teleports to any desired nearby location.",
+      "vi": "Dịch chuyển tức thời tàu tới điểm chọn ở gần."
+    },
+    "SHIP_SYSTEM::phaseteleporter::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::phaseteleporter::text3": {
+      "en": "The ship instantly teleports to any desired nearby location.",
+      "vi": "Dịch chuyển tức thời tới điểm chọn ở gần."
+    },
+    "SHIP_SYSTEM::phaseteleporter::text5": {
+      "en": "The target location can be up to {{1500}} su away.",
+      "vi": "Vị trí đích có thể cách xa tối đa {{1500}} su."
+    },
+    "SHIP_SYSTEM::displacer::text1": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system slowly builds up to three charges which can then be expended in short order.",
+      "vi": "Dịch chuyển tức thời chiến hạm một đoạn ngắn theo hướng nó đang bay. Hệ thống từ từ tích lũy tối đa ba lượt sử dụng và có thể xả liên tiếp trong thời gian ngắn."
+    },
+    "SHIP_SYSTEM::displacer::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::displacer::text3": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system can store up to three charges at once.",
+      "vi": "Dịch chuyển ngắn theo hướng đang bay. Tích tối đa 3 lượt."
+    },
+    "SHIP_SYSTEM::displacer::text5": {
+      "en": "The ship is teleported {{300}} units.",
+      "vi": "Tàu được dịch chuyển tức thời {{300}} đơn vị."
+    },
+    "SHIP_SYSTEM::displacer_degraded::text1": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system slowly builds up to two charges which can then be expended in short order.",
+      "vi": "Dịch chuyển tức thời chiến hạm một đoạn ngắn theo hướng nó đang bay. Hệ thống từ từ tích lũy tối đa hai lượt sử dụng và có thể xả liên tiếp trong thời gian ngắn."
+    },
+    "SHIP_SYSTEM::displacer_degraded::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::displacer_degraded::text3": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system can store up to two charges at once.",
+      "vi": "Dịch chuyển ngắn theo hướng đang bay. Tích tối đa 2 lượt."
+    },
+    "SHIP_SYSTEM::displacer_degraded::text5": {
+      "en": "The ship is teleported {{300}} units.",
+      "vi": "Tàu được dịch chuyển tức thời {{300}} đơn vị."
+    },
+    "SHIP_SYSTEM::drone_pd::text1": {
+      "en": "Deploys a large number of laser-armed defensive drones. The drones can be ordered to closely guard the ship or roam freely around it.",
+      "vi": "Thả nhiều drone phòng thủ (PD) gắn laser; có thể chọn bay sát bảo vệ hay tuần tra tự do."
+    },
+    "SHIP_SYSTEM::drone_pd::text2": {
+      "en": "Drones (high tech)",
+      "vi": "Drone (công nghệ cao)"
+    },
+    "SHIP_SYSTEM::drone_pd::text3": {
+      "en": "Deploys a large number of laser-armed defensive drones.",
+      "vi": "Thả nhiều drone phòng thủ (PD) gắn laser."
+    },
+    "SHIP_SYSTEM::drone_pd_x2::text1": {
+      "en": "Deploys several defensive drones armed with light machine guns. The drones can be ordered to closely guard the ship or roam freely around it.",
+      "vi": "Triển khai một nhóm drone phòng thủ trang bị súng máy hạng nhẹ. Những drone này có thể nhận lệnh bám sát bảo vệ tàu hoặc tuần tra tự do xung quanh."
+    },
+    "SHIP_SYSTEM::drone_pd_x2::text2": {
+      "en": "Drones (midline)",
+      "vi": "Drone (tầm trung)"
+    },
+    "SHIP_SYSTEM::drone_pd_x2::text3": {
+      "en": "Deploys several defensive drones armed with light machine guns.",
+      "vi": "Thả nhiều drone phòng thủ (PD) gắn súng máy nhẹ."
+    },
+    "SHIP_SYSTEM::drone_borer::text1": {
+      "en": "Deploys several combat-modified mining drones. The drones are highly autonomous and capable of operating far from the mothership.",
+      "vi": "Triển khai một nhóm drone khai mỏ đã qua cải biên chiến đấu. Các drone này có tính tự chủ cao và đủ khả năng hoạt động cách xa tàu mẹ."
+    },
+    "SHIP_SYSTEM::drone_borer::text2": {
+      "en": "Drones (low tech)",
+      "vi": "Drone (công nghệ thấp)"
+    },
+    "SHIP_SYSTEM::drone_borer::text3": {
+      "en": "Deploys several combat-modified drones armed with mining lasers. Drones have long operating range.",
+      "vi": "Thả các drone gắn laser đào mỏ. Tầm hoạt động rộng."
+    },
+    "SHIP_SYSTEM::drone_sensor::text1": {
+      "en": "Deploys a pair of drones whose on-board sensors improve the ship's weapon and sensor range. Each drone is also armed with an ion cannon.",
+      "vi": "Thả cặp drone tăng tầm bắn vũ khí và tầm radar cho tàu. Mỗi drone kèm 1 Ion Cannon."
+    },
+    "SHIP_SYSTEM::drone_sensor::text2": {
+      "en": "Drones (high tech)",
+      "vi": "Drone (công nghệ cao)"
+    }
+  }
+}

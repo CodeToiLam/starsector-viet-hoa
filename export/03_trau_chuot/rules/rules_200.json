@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_200",
+    "count": 28
+  },
+  "items": {
+    "locrlfToldReturningHereticsImportant": {
+      "en": "$personName sighs, deeply, as if you've brought $hisOrHer rather more trouble than the signed up for. Because you have.\n\n\"I cannot imagine what, by Ludd's hammer, compelled you to bring the heretics here. So here's what we're going to do.\"\n\n\"I,\" $heOrShe pauses, giving you a stern look, \"I know nothing about them. You delivered your news to me, now I shall tell the archcurate that's all you told me. You will dispose of those faithless ingrates however you see fit, and I'll have had nothing to do with it, good-day.\"\n\nThe comms cut out.",
+      "vi": "$personName thở dài một hơi sâu, như thể bạn vừa mang đến rắc rối lớn hơn nhiều so với những gì người đó liệu trước. Mà đúng là vậy thật.\n\n\"Tôi không thể hiểu nổi, lạy cây búa của Ludd, cái gì đã xui khiến bạn đưa đám dị giáo đến đây. Nên đây là cách chúng ta sẽ xử lý.\"\n\n\"Tôi,\" người đó ngừng lại, nhìn bạn bằng ánh mắt nghiêm nghị, \"tôi không biết gì về họ hết. Bạn đã chuyển tin tức cho tôi, giờ tôi sẽ báo với vị tổng giáo sĩ rằng bạn chỉ nói tới đó thôi. Bạn muốn xử trí đám vô ơn mất đức tin đó ra sao thì tùy bạn, tôi hoàn toàn không dính líu gì đến chuyện này. Chào tạm biệt.\"\n\nLiên lạc bị cắt đứt.",
+      "opts_en": [
+        "Cut the commlink"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "lptBlurbBar1": {
+      "en": "A $lpt_manOrWoman in finely made Luddic pilgrimage robes seems to be speaking to various ship captains.",
+      "vi": "Một $lpt_manOrWoman khoác áo choàng hành hương Luddic cắt may tinh xảo đang bắt chuyện với vài vị thuyền trưởng."
+    },
+    "lptOfferOptionBar1": {
+      "opts_en": [
+        "Approach the pilgrim wearing fine Luddic robes"
+      ],
+      "opts_vi": [
+        "Tiếp cận người hành hương mặc áo choàng Luddic sang trọng"
+      ]
+    },
+    "lptBlurbBar2": {
+      "en": "A $manOrWoman in the ragged robes of a Luddic pilgrim seems to be approaching ship captains only to be turned away.",
+      "vi": "Một $manOrWoman trong bộ áo choàng rách rưới của người hành hương Luddic đang tiếp cận các thuyền trưởng nhưng cứ bị xua đuổi."
+    },
+    "lptOfferOptionBar2": {
+      "opts_en": [
+        "Approach the Luddic pilgrim wearing ragged robes"
+      ],
+      "opts_vi": [
+        "Tiếp cận người hành hương Luddic mặc áo choàng rách rưới"
+      ]
+    },
+    "lptOfferTextBarRich": {
+      "en": "You approach the pilgrim, who smiles and puts $lpt_hisOrHer hands together. From $lpt_hisOrHer confident disposition and quality clothing it is clear that $lpt_heOrShe comes from wealth somewhat at odds with Ludd's ascetic reputation.\n\n\"Blessed day. Captain, I presume?\" $lpt_heOrShe says. \"I wish to arrange transport for myself and my party to the $lpt_visitTargetName - on $lpt_entityName, of course - in the $lpt_systemName. Naturally I shall provide payment. Would $lpt_reward credits be worth a journey of $lpt_dist light-years?\"",
+      "vi": "Bạn tiến lại gần người hành hương. Người đó mỉm cười, chắp hai tay của $lpt_hisOrHer lại. Từ phong thái tự tin và trang phục đắt tiền của $lpt_hisOrHer, rõ ràng $lpt_heOrShe xuất thân từ gia thế giàu có, khác hẳn với vẻ kham khổ vốn có của giáo phái Ludd.\n\n\"Chúc một ngày phước lành. Thuyền trưởng, phải không?\" $lpt_heOrShe nói. \"Tôi muốn thuê tàu đưa mình và đoàn tùy tùng tới $lpt_visitTargetName - tất nhiên là trên $lpt_entityName - thuộc hệ $lpt_systemName. Dĩ nhiên tôi sẽ trả công đầy đủ. Liệu $lpt_reward Credits có xứng đáng cho chuyến đi dài $lpt_dist năm ánh sáng không?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "lptOfferTextBarPoor": {
+      "en": "You approach the pilgrim. Finally seeing someone who looks like they want to talk, $lpt_heOrShe produces a crooked smile and puts $lpt_hisOrHer calloused hands together.\n\n\"May Ludd bless you, $playerSirOrMadam,\" $lpt_heOrShe says, bowing. \"I beg of you for passage for myself and a small party to the shrine of $lpt_entityName. We are but poor pilgrims and cannot pay, so we beg this as charity from you.\"  \n\n\"Perhaps you are already traveling to the $lpt_systemName? The $lpt_visitTargetName would be but a short detour.\" $lpt_HeOrShe looks up at you hopefully. \"We will cause no trouble, and will pray for Providence to bless you with prosperity and health.\"",
+      "vi": "Bạn tiến lại gần người hành hương. Cuối cùng cũng thấy có người chịu lắng nghe, $lpt_heOrShe nở một nụ cười gượng gạo rồi chắp đôi tay chai sần của $lpt_hisOrHer lại.\n\n\"Cầu Ludd ban phước cho $playerSirOrMadam,\" $lpt_heOrShe nói, cúi đầu thật thấp. \"Tôi cầu xin một chuyến quá giang cho mình và một nhóm nhỏ tới đền thờ trên $lpt_entityName. Chúng tôi chỉ là những người hành hương nghèo khó, không có tiền trả, nên chỉ biết xin ngài thương tình giúp đỡ.\"\n\n\"Có lẽ ngài cũng đang tiến về hệ $lpt_systemName? Rẽ ngang qua $lpt_visitTargetName chỉ mất một đoạn ngắn thôi.\" $lpt_HeOrShe ngước nhìn bạn đầy hy vọng. \"Chúng tôi sẽ không gây rắc rối đâu, và sẽ cầu nguyện để Providence ban cho ngài sự thịnh vượng và sức khỏe.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "lptPostAccept": {
+      "en": "You have your purser make arrangements, with instructions to keep the pilgrims from interfering in $shipOrFleet operations.",
+      "vi": "Bạn giao cho viên phụ trách hậu cần thu xếp chỗ ở, kèm chỉ thị giữ đám người hành hương không được cản trở hoạt động của $shipOrFleet."
+    },
+    "LPTcheckCompletionBeholder2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckCompletion": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckCompletionContGeneric": {
+      "en": "Your purser reports that the pilgrims you picked up on $lpt_sourceName to transport to the local Luddic shrine have been offloaded to a civilian shuttle. ",
+      "vi": "Viên hậu cần báo cáo rằng nhóm người hành hương bạn đón tại $lpt_sourceName để chở tới đền thờ Luddic ở đây đã được chuyển sang một tàu con thoi dân sự.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckCompletionContRich": {
+      "en": "Your purser reports that the pilgrims you picked up from $lpt_sourceName have been offloaded to a private shuttle and are on their way to the $lpt_visitTargetName. Their payment has forwarded to your accounts.",
+      "vi": "Viên hậu cần báo cáo rằng nhóm người hành hương bạn đón từ $lpt_sourceName đã được đưa lên tàu con thoi riêng để tiến về $lpt_visitTargetName. Tiền công đã được chuyển vào tài khoản của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckCompletionContRichOneOff": {
+      "en": "The leader of the pilgrims you have transported from $lpt_sourceName insists on having the 'excellent captain' see $lpt_hisOrHer group off.\n\n\"You should visit the $lpt_visitTargetNameShort, captain,\" $lpt_heOrShe insists. \"I was once an unbeliever; the experience is quite transformational.\"\n\n\"Of course, I understand that this is a journey you must choose to undertake for yourself.\" $lpt_HeOrShe flashes a perfect smile and makes a pious gesture, then offloads to a private shuttle $lpt_heOrShe has hired to transport $lpt_himOrHer and $lpt_hisOrHer party to the shrine.",
+      "vi": "Người đứng đầu nhóm hành hương bạn chở từ $lpt_sourceName nhất quyết đòi 'vị thuyền trưởng tuyệt vời' ra tiễn đoàn của $lpt_hisOrHer.\n\n\"Thuyền trưởng nên ghé thăm $lpt_visitTargetNameShort đi,\" $lpt_heOrShe khuyên nhủ. \"Tôi từng là kẻ vô đạo; trải nghiệm đó thực sự làm thay đổi con người.\"\n\n\"Tất nhiên, tôi hiểu đây là hành trình mà mỗi người phải tự mình chọn lựa.\" $lpt_HeOrShe nở một nụ cười hoàn hảo và làm một cử chỉ thành kính, rồi bước lên chiếc tàu con thoi riêng mà $lpt_heOrShe đã thuê để chở $lpt_himOrHer và đoàn của $lpt_hisOrHer về đền thờ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckCompletionContPoor": {
+      "en": "You receive report that the pilgrims you transported here from $lpt_sourceName have been offloaded to a civilian shuttle dedicated to charitable service for Faithful of humble means.\n\nWhether you like it or not, they promised to pray for you for your act of charity.",
+      "vi": "Bạn nhận được báo cáo rằng nhóm người hành hương bạn chở từ $lpt_sourceName tới đây đã được chuyển sang một tàu con thoi dân sự chuyên chở miễn phí cho các tín đồ nghèo khó.\n\nDù bạn muốn hay không, họ cũng đã hứa sẽ cầu nguyện cho bạn vì nghĩa cử hào hiệp đó.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckNonMarketContGeneric": {
+      "en": "Your purser reports that the pilgrims you picked up on $lpt_sourceName to transport to the local $lpt_visitTargetNameShort have been offloaded to a civilian shuttle. ",
+      "vi": "Viên hậu cần báo cáo rằng nhóm người hành hương bạn đón tại $lpt_sourceName để chở tới $lpt_visitTargetNameShort ở đây đã được chuyển sang một tàu con thoi dân sự.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckNonMarketContRich": {
+      "en": "Your purser reports that the pilgrims you picked up from $lpt_sourceName have been offloaded to a private shuttle and are on their way to the $lpt_visitTargetName. Their payment has forwarded to your accounts.",
+      "vi": "Viên hậu cần báo cáo rằng nhóm người hành hương bạn đón từ $lpt_sourceName đã được đưa lên tàu con thoi riêng để tiến về $lpt_visitTargetName. Tiền công đã được chuyển vào tài khoản của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckNonMarketContRichOneOff": {
+      "en": "The leader of the pilgrims you have transported from $lpt_sourceName insists on having the 'excellent captain' see $lpt_hisOrHer group off. \"You should see the shrine, captain,\" $lpt_heOrShe insists. \"I was once an unbeliever; the experience is quite transformational.\"\n\n$lpt_HeOrShe flashes a perfect smile, \"Of course, I understand that this is a journey one must choose for oneself.\" $lpt_HeOrShe makes a pious gesture, then offloads to a private shuttle $lpt_heOrShe has hired to transport $lpt_himOrHer and $lpt_hisOrHer party to the shrine.",
+      "vi": "Người đứng đầu nhóm hành hương bạn chở từ $lpt_sourceName nhất quyết đòi 'vị thuyền trưởng tuyệt vời' ra tiễn đoàn của $lpt_hisOrHer. \"Thuyền trưởng nên ghé đền thờ đi,\" $lpt_heOrShe khuyên nhủ. \"Tôi từng là kẻ vô đạo; trải nghiệm đó thực sự làm thay đổi con người.\"\n\n$lpt_HeOrShe nở một nụ cười hoàn hảo: \"Tất nhiên, tôi hiểu đây là hành trình mà mỗi người phải tự mình chọn lựa.\" $lpt_HeOrShe làm một cử chỉ thành kính, rồi bước lên chiếc tàu con thoi riêng mà $lpt_heOrShe đã thuê để chở $lpt_himOrHer và đoàn của $lpt_hisOrHer về đền thờ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTcheckNonMarketContPoor": {
+      "en": "You receive report that the pilgrims you transported here from $lpt_sourceName have been offloaded to a civilian shuttle dedicated to charitable service for Faithful of humble means.\n\nWhether you like it or not, they promised to pray for you for your act of charity.",
+      "vi": "Bạn nhận được báo cáo rằng nhóm người hành hương bạn chở từ $lpt_sourceName tới đây đã được chuyển sang một tàu con thoi dân sự chuyên chở miễn phí cho các tín đồ nghèo khó.\n\nDù bạn muốn hay không, họ cũng đã hứa sẽ cầu nguyện cho bạn vì nghĩa cử hào hiệp đó.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LPTendingOut": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "AVIPTblurbBar": {
+      "en": "A very well-dressed $manOrWoman is regaling the subdued bartender with complaints about a missed transport of some kind.",
+      "vi": "Một $manOrWoman ăn mặc cực kỳ sang trọng đang thao thao bất tuyệt ca thán với người pha chế về một chuyến tàu bị lỡ hẹn nào đó."
+    },
+    "AVIPToptionBar": {
+      "opts_en": [
+        "Try to calm the well-dressed $manOrWoman bothering the bartender"
+      ],
+      "opts_vi": [
+        "Cố trấn an vị khách $manOrWoman ăn mặc sang trọng đang làm phiền người pha chế"
+      ]
+    },
+    "AVIPTtextBar1": {
+      "en": "You manage to insert yourself into the $manOrWoman's field of attention with a friendly greeting. The bartender gives you a thankful nod behind $hisOrHer back.\n\n\"These people, these space-pilots, are so addled by rocket fuel and zero-g that they simply cannot comprehend respectful! Customer! Service!\"\n\nEach of these three words is accompanied by an open handed slap on the bar. You watch as a small splash leaps over the rim of an otherwise untouched drink at each impact.",
+      "vi": "Bạn khéo léo xen vào tầm mắt của $manOrWoman đó bằng một lời chào thân thiện. Phía sau lưng vị khách, người pha chế gật đầu với bạn đầy biết ơn.\n\n\"Lũ người này, đám phi công vũ trụ này, đầu óc bị nhiên liệu tên lửa với tình trạng không trọng lực làm lú lẫn hết cả rồi, đến nỗi chẳng hiểu nổi thế nào là Tôn! Trọng! Khách!\"\n\nMỗi từ trong ba từ đó đều đi kèm một cú đập tay thẳng xuống mặt quầy bar. Bạn nhìn từng giọt rượu bắn tung tóe khỏi miệng ly chưa ai đụng tới sau mỗi nhịp đập.",
+      "opts_en": [
+        "Perform an act of leadership",
+        "Disengage while you still can"
+      ],
+      "opts_vi": [
+        "Thể hiện phong thái lãnh đạo",
+        "Rút lui khi còn kịp"
+      ]
+    },
+    "AVIPTtextBar2": {
+      "en": "You put on a look of stern and stoic authority, that look your bridge officers whisper about as your 'captain face' when they think you can't hear them.\n\nThis seems to do the trick.\n\nThis individual - wealthy, important, and well-connected, by their own description - paid $avipt_reward credits upfront for priority transport within $avipt_timelimit days to $avipt_marketName, but the ship left port early last night without a word for reasons you cannot fathom. This is 'a shocking disgrace' which 'besmirches the already dubious name of all space-captainry'.\n\nYou nod, your expression suitably grim at hearing of such terrible treatment.",
+      "vi": "Bạn bày ra vẻ uy nghiêm lạnh lùng và vững chãi - cái bộ mặt mà các sĩ quan trên đài chỉ huy vẫn xì xầm gọi là 'gương mặt thuyền trưởng' mỗi khi nghĩ bạn không nghe thấy.\n\nXem ra chiêu này có tác dụng.\n\nCon người này - theo lời tự kể thì vừa giàu có, vừa quan trọng, lại quen biết rộng - đã trả trước $avipt_reward Credits để được chở ưu tiên tới $avipt_marketName trong vòng $avipt_timelimit ngày, nhưng con tàu lại nhổ neo sớm từ tối qua mà chẳng nói một lời vì lý do trời ơi đất hỡi nào đó. Đây là 'một sự sỉ nhục khó chấp nhận' làm 'hoen ố thêm thanh danh vốn đã đáng ngờ của cả giới thuyền trưởng vũ trụ'.\n\nBạn gật đầu, nét mặt tỏ vẻ nghiêm trọng vừa đủ khi nghe về sự đối xử tệ bạc như vậy.",
+      "opts_en": [
+        "Offer to transport the VIP for the same fee",
+        "Try to withdraw from the conversation",
+        "Explain to the VIP that they probably deserved this"
+      ],
+      "opts_vi": [
+        "Đề nghị chở vị VIP với cùng mức phí",
+        "Tìm cách rút khỏi cuộc trò chuyện",
+        "Giải thích cho vị VIP rằng chắc họ cũng đáng bị như vậy"
+      ]
+    },
+    "AVIPTtextBarAccept": {
+      "en": "Your offer manages to stop the $manOrWoman from talking at you for several seconds as $heOrShe considers your demeanor and your offer. \n\n\"I accept,\" $heOrShe says with the enunciation of royalty, \"Though I shall only be paying after we arrive at $avipt_marketName. And I shall require some of your crew to handle my luggage. I need not remind you that these are my valuable personal goods, not crates of... of common space-bolts to be tossed about by half-drunken dockworkers.\"\n\nAs you confirm final details over a free round from the bartender, you consider which of your junior officers to assign to babysitting duty...",
+      "vi": "Lời đề nghị của bạn khiến $manOrWoman đó ngừng nói mất vài giây để đánh giá phong thái cũng như lời mời của bạn.\n\n\"Tôi chấp nhận,\" vị khách nhả từng chữ với giọng điệu của bậc hoàng gia, \"Nhưng tôi sẽ chỉ thanh toán sau khi chúng ta cập bến $avipt_marketName. Và tôi cần một vài thủy thủ của ngươi khuân hành lý. Chắc tôi không cần nhắc rằng đây là đồ dùng cá nhân quý giá, chứ không phải mấy thùng... ốc vít vũ trụ rẻ tiền để đám phu khuân vác say xỉn quăng quật lung tung.\"\n\nTrong lúc chốt lại các chi tiết cuối cùng bên ly rượu miễn phí từ người pha chế, bạn bắt đầu cân nhắc nên giao sĩ quan cấp dưới nào đi làm nhiệm vụ trông trẻ..."
+    },
+    "AVIPTtextBarDecline": {
+      "en": "You stand as if at attention, give the alleged VIP a formal farewell, and march to the other end of the bar without a backward glance. \n\n$HeOrShe is too confused by your formality to express outrage until it is too late and you are well out of range.\n\nFrom the corner of your eye, you can see the well-dressed $manOrWoman slowly start working $himOrHerself into another, slightly different rage.",
+      "vi": "Bạn đứng thẳng như đang trong tư thế nghiêm, chào từ biệt vị VIP tự xưng theo đúng nghi thức, rồi sải bước sang đầu bên kia quầy bar mà không ngoảnh đầu lại.\n\nVị khách quá ngỡ ngàng trước sự trang trọng đột ngột của bạn nên đến khi kịp nổi giận thì bạn đã đi xa khỏi tầm với.\n\nTừ khóe mắt, bạn thấy vị khách $manOrWoman ăn mặc sang trọng kia đang dần tự đẩy mình vào một cơn thịnh nộ khác, hơi khác kiểu một chút.",
+      "opts_en": [
+        "Avert your eyes before you are forced to re-engage"
+      ],
+      "opts_vi": [
+        "Đảo mắt đi trước khi bị kéo lại vào chuyện"
+      ]
+    },
+    "AVIPTtextBarDeclineRude": {
+      "en": "The VIP stares at you, appalled at your manners. Behind, the bartender is doing an admirable job suppressing a grin. \n\nThe well-dressed $manOrWoman, confronted directly, seems to be at a complete loss. $HisOrHer mouth opens, then closes, opens again - and then $heOrShe storms out of the bar. \n\nThere's a pause as your ears adjust to the relatively muted din of the establishment before cheers and hurrahs erupt from the other patrons.",
+      "vi": "Vị VIP trợn mắt nhìn bạn, kinh hãi trước thái độ xấc láo của bạn. Phía sau, người pha chế đang cố hết sức để nhịn cười.\n\nBị phản pháo thẳng mặt, vị khách $manOrWoman ăn mặc sang trọng kia hoàn toàn cứng họng. Miệng mở ra, rồi ngậm lại, lại mở ra - và cuối cùng vị khách hầm hầm lao thẳng khỏi quán bar.\n\nCó một khoảng lặng khi tai bạn kịp quen với âm thanh yên ả hơn của quán, rồi tiếng hò reo và chúc tụng vỡ òa từ đám khách xung quanh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "AVIPTcheckCompletion": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "AVIPTcompletedButNoDocking": {
+      "en": "You're unable to safely deliver your very important passenger right now.",
+      "vi": "Hiện tại bạn chưa thể đưa vị hành khách cực kỳ quan trọng này đến nơi an toàn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_146",
+    "count": 43
+  },
+  "items": {
+    "gaATGhegFleetStory6": {
+      "en": "\"Then the mission is a go. Please proceed, captain.\" says the Hegemony $rank with a little smile, and cuts the comm.",
+      "vi": "\"Vậy chiến dịch bắt đầu. Xin hãy tiến hành, thuyền trưởng.\" vị $rank Hegemony nói kèm theo một nụ cười nhẹ, rồi ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "gaATGhegFleetScanTransmit2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGhegFleetScanTransmit3": {
+      "en": "After the scan is completed you order your comms officer to transmit a copy of the data to the nearby Hegemony fleet using the operational frequency provided. \n\nWith only one good data set, it's not like they'll have a major leg-up on Gate research compared to the Galatia Academy. Or Tri-Tachyon, for that matter.",
+      "vi": "Sau khi việc quét hoàn tất, bạn ra lệnh cho sĩ quan liên lạc truyền một bản sao dữ liệu sang hạm đội Hegemony gần đó qua tần số tác chiến đã được cung cấp.\n\nChỉ với một bộ dữ liệu tốt, họ cũng chẳng thể tạo được lợi thế lớn nào trong nghiên cứu Gate so với Galatia Academy. Hay cả Tri-Tachyon cũng vậy."
+    },
+    "gaATGttScanGate": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYour sensors officer calls for your attention. \"Captain, there's some kind of hyperwave interference coming from the nearby Tri-Tachyon fleet. Our scanner can't make a lock while they're... doing whatever they're doing.\"",
+      "vi": "Một vòng tròn câm lặng bằng vật liệu adamantine, di tích của một thời đại đã qua.\n\nSĩ quan cảm biến gọi bạn. \"Thuyền trưởng, có một dạng nhiễu sóng hyperwave nào đó phát ra từ hạm đội Tri-Tachyon gần đây. Máy quét của chúng ta không thể khóa mục tiêu khi họ đang... làm cái gì đó mà họ đang làm.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaATGttScanFleet": {
+      "en": "Before you open comms, your sensors officer calls your attention and links their display to yours. \"Captain, look at how they're modulating their drive fields. They've got their own version of a Gate scanner. Slower than ours, maybe, but similar principles.\" \n\nClearly, Tri-Tachyon has a parallel Gate research initiative.",
+      "vi": "Trước khi bạn mở kênh liên lạc, sĩ quan cảm biến gọi bạn và chuyển màn hình hiển thị sang bảng điều khiển của bạn. \"Thuyền trưởng, nhìn cách họ điều biến trường động cơ kìa. Họ có phiên bản máy quét Gate riêng. Có thể chậm hơn của chúng ta, nhưng nguyên lý tương tự.\"\n\nRõ ràng, Tri-Tachyon cũng đang chạy song song một dự án nghiên cứu Gate."
+    },
+    "gaATGttScanFleetOpenComm": {
+      "en": "\"A fine day, captain,\" says the Tri-Tachyon $post. \"We're just going about our lawful business. If you don't mind, please keep your drive field set to a minimum, thank you.\"",
+      "vi": "\"Một ngày tốt lành, thuyền trưởng,\" vị $post của Tri-Tachyon nói. \"Chúng tôi chỉ đang lo công việc hợp pháp của mình thôi. Nếu bạn không phiền, vui lòng hạ trường động cơ xuống mức tối thiểu, cảm ơn.\""
+    },
+    "gaATGttScanFleetHub1": {
+      "opts_en": [
+        "\"Please move your fleet clear of the Gate.\""
+      ],
+      "opts_vi": [
+        "\"Vui lòng di chuyển hạm đội ra khỏi khu vực Gate.\""
+      ]
+    },
+    "gaATGttScanFleetHub2": {
+      "opts_en": [
+        "\"What is a Tri-Tachyon fleet doing out here?\""
+      ],
+      "opts_vi": [
+        "\"Một hạm đội Tri-Tachyon đang làm gì ở tận ngoài này vậy?\""
+      ]
+    },
+    "gaATGttScanFleetHub3": {
+      "opts_en": [
+        "\"Leave the vicinity of the Gate or I shall open fire.\""
+      ],
+      "opts_vi": [
+        "\"Rời khỏi vùng lân cận Gate nếu không tôi sẽ khai hỏa.\""
+      ]
+    },
+    "gaATGttScanFleetHub4": {
+      "opts_en": [
+        "\"About purchasing that data ...\""
+      ],
+      "opts_vi": [
+        "\"Về việc mua lại bộ dữ liệu đó...\""
+      ]
+    },
+    "gaATGttScanFleetHub5": {
+      "opts_en": [
+        "\"I was just leaving, actually.\""
+      ],
+      "opts_vi": [
+        "\"Thực ra tôi cũng đang định rời đi đây.\""
+      ]
+    },
+    "gaATGttScanFleet1": {
+      "en": "$personLastName looks at you with politely restrained surprise. \"I'm sorry,\" $heOrShe says unapologetically, \"But we must turn down your request. We are attending to Tri-Tachyon business and I would ask that you, instead, move your fleet clear of the Gate.\"\n\n$HeOrShe crosses $hisOrHer arms and awaits your response.",
+      "vi": "$personLastName nhìn bạn với vẻ ngạc nhiên được kiềm chế đầy lịch thiệp. \"Tôi xin lỗi,\" vị này nói không chút ăn năn, \"nhưng chúng tôi buộc phải từ chối yêu cầu của bạn. Chúng tôi đang giải quyết công việc của Tri-Tachyon và tôi muốn đề nghị ngược lại, rằng bạn hãy đưa hạm đội ra xa khỏi Gate.\"\n\nĐối phương khoanh tay trước ngực, chờ đợi phản hồi của bạn."
+    },
+    "gaATGttScanFleet2": {
+      "en": "\"Tri-Tachyon business,\" $heOrShe says. \"A standard survey. You are of course familiar with Tri-Tachyon's line of proprietary star charts, the TriStar Smart Navigation Suite? It is important to provide up-to-date data on potential navigational hazards to our customers.\"\n\n\"Now, we need you to remove your fleet from the vicinity because, ah, your drive fields will interfere with our proprietary sensor suite.\"",
+      "vi": "\"Công việc của Tri-Tachyon,\" giọng nói trầm tĩnh. \"Một cuộc khảo sát tiêu chuẩn. Tất nhiên bạn quen thuộc với dòng bản đồ sao độc quyền của Tri-Tachyon rồi chứ, TriStar Smart Navigation Suite? Việc cung cấp dữ liệu cập nhật về các hiểm họa hàng hải tiềm ẩn cho khách hàng là rất quan trọng.\"\n\n\"Bây giờ, chúng tôi cần bạn đưa hạm đội rời khỏi khu vực này vì, à, trường động cơ của bạn sẽ gây nhiễu cho bộ cảm biến độc quyền của chúng tôi.\"",
+      "opts_en": [
+        "\"Sounds like a precise survey. And this Gate has been inert for 200 cycles.\"",
+        "\"Safety first, that's what I always say. Good luck with the survey.\""
+      ],
+      "opts_vi": [
+        "\"Nghe như một cuộc khảo sát tỉ mỉ đấy. Mà cái Gate này đã bất động 200 chu kỳ rồi.\"",
+        "\"An toàn là trên hết, tôi luôn nói vậy. Chúc khảo sát may mắn.\""
+      ]
+    },
+    "gaATGttScanFleet21": {
+      "en": "\"Indeed,\" $heOrShe says evasively. \"We ah, need to make absolutely sure of that. Our customers demand no less.\"",
+      "vi": "\"Đúng vậy,\" người đó đáp, ánh mắt lảng tránh. \"Chúng tôi, à, phải đảm bảo tuyệt đối chuyện đó. Khách hàng của chúng tôi không chấp nhận bất kỳ sai sót nào.\"",
+      "opts_en": [
+        "\"I can't help but wonder about the nature of this survey.\"",
+        "\"Safety first, that's what I always say. Good luck with the survey.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không khỏi tò mò về bản chất thực sự của đợt khảo sát này.\"",
+        "\"An toàn là trên hết, tôi lúc nào cũng nói vậy. Chúc khảo sát thuận lợi.\""
+      ]
+    },
+    "gaATGttScanFleet22": {
+      "en": "The Tri-Tachyon $rank looks like $heOrShe is gritting $hisOrHer perfect teeth.\n\n\"I've told you what we're doing, and time is money. What is it you want, captain?\"",
+      "vi": "Vị $rank của Tri-Tachyon trông như đang nghiến chặt hàm răng trắng đều hoàn hảo.\n\n\"Tôi đã nói rõ chúng tôi đang làm gì rồi, mà thời gian là tiền bạc. Thuyền trưởng, anh chỉ muốn gì đây?\"",
+      "opts_en": [
+        "\"Perhaps I could purchase a copy of your 'very precise' survey results.\"",
+        "\"Sorry, I just like to be sure. Good luck with the survey.\""
+      ],
+      "opts_vi": [
+        "\"Có lẽ tôi nên mua một bản sao kết quả khảo sát 'chính xác tuyệt đối' của các người.\"",
+        "\"Xin lỗi, tôi chỉ muốn chắc chắn thôi. Chúc khảo sát thuận lợi.\""
+      ]
+    },
+    "gaATGttScanFleet23": {
+      "en": "$HeOrShe looks at you for a moment, calculating, then taps something on $hisOrHer console. Turning the comms record off? \n\n\"We could arrange something. No need to go through the TriStar Smart Navigation Suite. Direct data from me to you, direct payment from you to me.\" $HeOrShe smiles with undisguised avarice. \"$gaATG_ttScanCost credits, let's say. Deal?\"",
+      "vi": "Người đó nhìn bạn một thoáng, tính toán, rồi chạm vài nút trên bảng điều khiển. Tắt ghi âm kênh liên lạc chăng?\n\n\"Chúng ta có thể thương lượng riêng. Không cần thông qua hệ thống TriStar Smart Navigation Suite. Dữ liệu trực tiếp từ tôi sang anh, tiền trực tiếp từ anh sang tôi.\" Một nụ cười tham lam không chút che giấu nở trên môi. \"Cứ cho là $gaATG_ttScanCost Credits đi. Chốt chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaATGttScanFleet2end": {
+      "en": "\"Thanks,\" $heOrShe says flatly.",
+      "vi": "\"Cảm ơn,\" người đó đáp gọn lỏn."
+    },
+    "gaATGttScanFleet2accept": {
+      "en": "$personLastName performs the data transfer with admirable customer service.\n\n\"A pleasure doing business with you, captain,\" $heOrShe says before terminating the comm link.",
+      "vi": "$personLastName chuyển giao dữ liệu với phong thái chăm sóc khách hàng đáng nể.\n\n\"Rất hân hạnh được làm ăn với anh, thuyền trưởng,\" người đó nói rồi ngắt kênh liên lạc."
+    },
+    "gaATGttScanFleet2decline": {
+      "en": "$personLastName shrugs, \"That's the price. The offer stands if you change your mind.\"",
+      "vi": "$personLastName nhún vai. \"Giá đó là chốt rồi. Lời đề nghị vẫn còn hiệu lực nếu anh đổi ý.\""
+    },
+    "gaATGttScanFleet3strong": {
+      "en": "The Tri-Tachyon $post watches you for a moment, calculating. You can feel the cold anger radiating from $hisOrHer seemingly impassive visage.\n\n$HeOrShe turns and calmly says to $hisOrHer bridge. \"Tactical, go to orange.\"\n\nBack to you, $heOrShe says $hisOrHer challenge, \"If you're making a move, do it now. We're ready.\"",
+      "vi": "Vị $post của Tri-Tachyon lặng lẽ quan sát bạn một nhịp, cân đo đong đếm. Dù khuôn mặt kia tỏ ra lạnh lùng vô cảm, bạn vẫn cảm nhận rõ cơn giận dữ lạnh buốt đang tỏa ra.\n\nNgười đó quay sang đài chỉ huy, bình thản ra lệnh. \"Phòng tác chiến, nâng báo động lên mức cam.\"\n\nRồi quay lại phía bạn, buông lời thách thức - \"Nếu muốn ra tay thì làm ngay đi. Chúng tôi sẵn sàng rồi.\"",
+      "opts_en": [
+        "Attack",
+        "Back down"
+      ],
+      "opts_vi": [
+        "Tấn công",
+        "Rút lui"
+      ]
+    },
+    "gaATGttScanFleet3attack": {
+      "en": "The Tri-Tachyon $post notes your fleet powering up weapons, and nods. \n\n\"This could have been easy, captain,\" $heOrShe says, \"But we'll do it your way.\"\n\nThe comm like terminates with a snap.",
+      "vi": "Vị $post của Tri-Tachyon nhận thấy Hạm đội bạn đang nạp năng lượng cho vũ khí, khẽ gật đầu.\n\n\"Chuyện này vốn có thể giải quyết êm đẹp, thuyền trưởng,\" người đó nói. \"Nhưng thôi, cứ theo cách của anh.\"\n\nKênh liên lạc ngắt phụt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối"
+      ]
+    },
+    "gaATGttScanFleet3backDown": {
+      "en": "\"I thought so,\" the Tri-Tachyon $post says. \"Go find your own Gate, captain.\"\n\nThe comm link terminates with a snap.",
+      "vi": "\"Tôi biết ngay mà,\" vị $post của Tri-Tachyon buông một câu. \"Đi mà tìm Gate khác cho mình đi, thuyền trưởng.\"\n\nKênh liên lạc ngắt phụt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối"
+      ]
+    },
+    "gaATGttScanFleet3weak": {
+      "en": "The Tri-Tachyon $post watches you for a moment, calculating. You can feel the cold anger radiating from $hisOrHer seemingly impassive visage.\n\n\"Nav, set course away from here,\" $heOrShe turns and speaks calmly to $hisOrHer bridge. \"We need to preserve company assets from brigandage.\"\n\n$HeOrShe turns back to you, \"I won't forget this, captain. The company won't, either.\"\n\nThe link terminates with a snap.",
+      "vi": "Vị $post của Tri-Tachyon lặng lẽ quan sát bạn một nhịp, cân đo đong đếm. Dù khuôn mặt kia tỏ ra lạnh lùng vô cảm, bạn vẫn cảm nhận rõ cơn giận dữ lạnh buốt đang tỏa ra.\n\n\"Hoa tiêu, đặt hướng rời khỏi đây,\" người đó quay sang đài chỉ huy, giọng vẫn bình thản. \"Phải bảo toàn tài sản công ty khỏi lũ cướp bóc.\"\n\nÁnh mắt đó lại khóa chặt vào bạn. \"Tôi sẽ không quên chuyện này đâu, thuyền trưởng. Công ty cũng vậy.\"\n\nKênh liên lạc ngắt phụt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối"
+      ]
+    },
+    "gaATGttScanFleet4": {
+      "en": "\"Direct data from me to you, direct payment from you to me.\" $HeOrShe smiles with undisguised avarice. \"$gaATG_ttScanCost\n credits, let's say. Deal?\"",
+      "vi": "\"Dữ liệu trực tiếp từ tôi sang anh, tiền trực tiếp từ anh sang tôi.\" Một nụ cười tham lam không chút che giấu nở trên môi. \"Cứ cho là $gaATG_ttScanCost Credits đi. Chốt chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaATGluddicScanGate": {
+      "en": "A silent ring of adamantine material, derelict of a former age.\n\nYou use your command interface to query the status of the Gate scanning instrument package. The target-finder hangs as it tries to lock on to the anomaly at the center of the Gate's ring. ABORT, RETRY, FAIL? it asks in bold amber letters.\n\n\"Captain, there's a fleet of civilian ships right on top of the Gate,\" your sensors officer says, shaking their head. \"There's just too much interference.\"",
+      "vi": "Một vòng tròn khổng lồ bằng hợp kim bất diệt, lặng lẽ trôi dạt - di tích từ một thời đại đã mất.\n\nBạn truy vấn tình trạng bộ thiết bị quét Gate qua giao diện chỉ huy. Hệ thống bắt mục tiêu bị treo khi cố khóa vào dị thường ở tâm vòng Gate. Dòng chữ màu hổ phách in đậm hiện lên trên màn hình - ABORT, RETRY, FAIL?\n\n\"Thuyền trưởng, có cả một Hạm đội gồm các tàu dân sự đang bám ngay sát Gate,\" sĩ quan cảm biến lắc đầu báo cáo. \"Nhiễu sóng nặng quá, không quét nổi.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaATGluddicScanFleet": {
+      "en": "Someone from the Luddic fleet has noticed you and is hailing.\n\nBefore you can respond, your sensors officer calls your attention. \"The Luddic fleet is in poor repair. Some of their hyperdrives are causing a lot of interference, even in low-power mode. They're why we can't scan the nearby Gate.\"",
+      "vi": "Ai đó bên Hạm đội Luddic đã phát hiện ra bạn và đang phát tín hiệu gọi.\n\nChưa kịp trả lời thì sĩ quan cảm biến đã lên tiếng lưu ý. \"Hạm đội Luddic này xuống cấp trầm trọng. Một vài động cơ hyperdrive của họ đang gây nhiễu dữ dội, kể cả khi chạy ở chế độ công suất thấp. Chính họ là lý do ta không thể quét Gate gần đây.\""
+    },
+    "gaATGluddicScanHubOptionsA": {
+      "en": "\"Blessings upon you, space traveler,\" the Luddic $rank says. \"Have you come to join our holy vigil? There is room here for all. And provided you share, we shall share alike.\"",
+      "vi": "\"Cầu phúc lành đến với người, kẻ lữ hành giữa các vì sao,\" vị $rank Luddic cất lời. \"Người đến để cùng chúng tôi tham dự buổi canh thức thánh thiện sao? Nơi đây luôn rộng mở cho tất cả. Chỉ cần biết sẻ chia, chúng ta cũng sẽ chia đều.\""
+    },
+    "gaATGluddicScanHubOptionsB": {
+      "en": "\"Oh,\" the Luddic $rank says, \"It is you again. Please, respect the blessed peace we have built here. There is room here for all, and we have little worth taking.\"",
+      "vi": "\"Ồ,\" vị $rank Luddic nói, \"Lại là người sao. Xin hãy tôn trọng sự bình yên phước lành mà chúng tôi đã gây dựng nơi đây. Nơi này vẫn đủ chỗ cho mọi người, và chúng tôi cũng chẳng có bao nhiêu thứ đáng để cướp đâu.\""
+    },
+    "gaATGluddicScanHubOptionsC": {
+      "en": "\"Blessed $playerName! May the light of Ludd guide you always. Thanks to your assistance, we are continuing our holy vigil.\"\n\n\"I'm sure the Prophet Returned will come soon,\" $heOrShe says and smiles radiantly.",
+      "vi": "\"Phước lành cho $playerName! Cầu mong ánh sáng của Ludd luôn soi đường cho người. Nhờ sự trợ giúp của người, chúng tôi vẫn có thể tiếp tục buổi canh thức thánh thiện.\"\n\n\"Tôi tin chắc Nhà Tiên Tri Trở Về sẽ sớm giáng lâm thôi,\" người đó nói kèm một nụ cười rạng rỡ."
+    },
+    "gaATGluddicScanHub1": {
+      "opts_en": [
+        "\"What is this 'holy vigil'?\""
+      ],
+      "opts_vi": [
+        "\"'Buổi canh thức thánh thiện' này là sao?\""
+      ]
+    },
+    "gaATGluddicScanHub2": {
+      "opts_en": [
+        "\"I need you to move your fleet away from the Gate.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần các người di chuyển Hạm đội ra xa Gate.\""
+      ]
+    },
+    "gaATGluddicScanHub21": {
+      "opts_en": [
+        "\"Look, you can come right back after I'm done the scan.\""
+      ],
+      "opts_vi": [
+        "\"Nghe này, các người có thể quay lại ngay sau khi tôi quét xong.\""
+      ]
+    },
+    "gaATGluddicScanHub22": {
+      "opts_en": [
+        "\"Perhaps some kind of charitable donation could help?\""
+      ],
+      "opts_vi": [
+        "\"Có lẽ một khoản đóng góp từ thiện sẽ giải quyết được chứ?\""
+      ]
+    },
+    "gaATGluddicScanHub23": {
+      "opts_en": [
+        "\"This is impossible. Enjoy your 'vigil'.\""
+      ],
+      "opts_vi": [
+        "\"Hết thuốc chữa rồi. Cứ tiếp tục 'canh thức' đi.\""
+      ]
+    },
+    "gaATGluddicScanHub4a": {
+      "opts_en": [
+        "\"As a servant of the Church, I have a proposal.\""
+      ],
+      "opts_vi": [
+        "\"Với tư cách là người phụng sự Giáo hội, tôi có một đề xuất.\""
+      ]
+    },
+    "gaATGluddicScanHub4b": {
+      "opts_en": [
+        "\"As a servant of the faith, I have a proposal.\""
+      ],
+      "opts_vi": [
+        "\"Với tư cách là người phụng sự đức tin, tôi có một đề xuất.\""
+      ]
+    },
+    "gaATGluddicScanHub4": {
+      "opts_en": [
+        "\"As a, um, servant of the faith, I have a proposal.\""
+      ],
+      "opts_vi": [
+        "\"Với tư cách là, à, một người của đức tin, tôi có một đề xuất.\""
+      ]
+    },
+    "gaATGluddicScanHub5": {
+      "opts_en": [
+        "\"Move from the Gate or I shall open fire.\""
+      ],
+      "opts_vi": [
+        "\"Rời khỏi Gate, không tôi sẽ nổ súng.\""
+      ]
+    },
+    "gaATGluddicScanHubLeave": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối"
+      ]
+    },
+    "gaATGluddicScan1": {
+      "en": "\"You haven't heard? I am blessed to deliver you the good word!\" \n\n\"We await the return of Ludd! Blessed Sister Fear-not, our spiritual leader, was given a vision by the grace of cosmic pneuma that Ludd would return here from unearthly exile, to this very spot, after many cycles spent in spiritual battle for the soul of humanity.\"\n\n\"We await with joyous hearts and hymns upon our lips. Won't you join us?\"",
+      "vi": "\"Người chưa nghe sao? Thật vinh hạnh cho tôi khi được truyền tin mừng này!\"\n\n\"Chúng tôi đang chờ ngày Ludd trở về! Thánh Nữ Sister Fear-not, vị lãnh đạo tinh thần của chúng tôi, đã được linh khí vũ trụ ban cho một khải tượng. Sau bao chu kỳ chiến đấu về mặt tâm linh để giành lấy linh hồn nhân loại, Ludd sẽ từ cõi lưu đày trở về ngay tại điểm này.\"\n\n\"Chúng tôi chờ đợi với trái tim hân hoan và lời thánh ca trên môi. Người không muốn tham gia cùng sao?\"",
+      "opts_en": [
+        "\"Thank you, but I have, uh, worldly obligations.\"",
+        "\"I'd rather not.\"",
+        "\"This sounds like a complete waste of time.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn, nhưng tôi còn vài, ừ, nghĩa vụ trần tục phải lo.\"",
+        "\"Tôi xin phép từ chối.\"",
+        "\"Nghe đúng là trò phí thời gian.\""
+      ]
+    },
+    "gaATGluddicScan11": {
+      "en": "$HeOrShe nods with understanding. \"Nonetheless, captain, the path of Ludd's blessing is always before us. You may surprise yourself to find that you have been walking with Ludd all along.\"",
+      "vi": "Người đó gật đầu thông cảm. \"Dù sao đi nữa, thuyền trưởng à, con đường phước lành của Ludd vẫn luôn mở ra trước mắt ta. Biết đâu một ngày người sẽ ngỡ ngàng nhận ra mình đã song hành cùng Ludd từ bao giờ.\""
+    },
+    "gaATGluddicScan12": {
+      "en": "$HeOrShe nods with acceptance, and says \"Perhaps in time.\"",
+      "vi": "Người đó gật đầu chấp nhận và khẽ nói. \"Có lẽ thời gian sẽ trả lời.\""
+    },
+    "gaATGluddicScan13": {
+      "en": "$HeOrShe nods with understanding, and says \"Look inward, my child. One day you may understand.\"",
+      "vi": "Người đó gật đầu thấu hiểu. \"Hãy nhìn sâu vào lòng mình đi, con của ta. Rồi một ngày người sẽ hiểu.\""
+    }
+  }
+}

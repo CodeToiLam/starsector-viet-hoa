@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "polish_current",
+    "part": "hull_mods_003",
+    "count": 96
+  },
+  "items": {
+    "hull_mods.csv::expanded_cargo_holds::desc": {
+      "en": "Increases maximum cargo capacity by %s/%s/%s/%s, depending on hull size, or by %s, whichever is higher.\n\nFor civilian-grade hulls, also increases maintenance supply use by %s.",
+      "vi": "Tăng %s/%s/%s/%s sức chứa hàng hóa tùy cỡ thân tàu, hoặc %s (lấy mức cao hơn).\n\nVới tàu dân sự, tăng thêm %s vật tư bảo trì."
+    },
+    "hull_mods.csv::expanded_cargo_holds::short": {
+      "en": "Increases cargo capacity.",
+      "vi": "Tăng sức chứa hàng hóa."
+    },
+    "hull_mods.csv::expanded_cargo_holds::sModDesc": {
+      "en": "Doubles the cargo capacity increase and, for civilian hulls, negates the maintenance cost increase.",
+      "vi": "Gấp đôi mức tăng sức chứa hàng hóa; với tàu dân sự còn xóa mức tăng chi phí bảo trì."
+    },
+    "hull_mods.csv::hiressensors::name": {
+      "en": "High Resolution Sensors",
+      "vi": "Cảm Biến Phân Giải Cao"
+    },
+    "hull_mods.csv::hiressensors::short": {
+      "en": "Increases fleet's sensor range.",
+      "vi": "Tăng tầm radar hạm đội."
+    },
+    "hull_mods.csv::hiressensors::sModDesc": {
+      "en": "Increases the ship's in-combat vision range by %s/%s/%s/%s, based on hull size.",
+      "vi": "Tăng %s/%s/%s/%s tầm nhìn trong trận của tàu tùy cỡ thân tàu."
+    },
+    "hull_mods.csv::insulatedengine::name": {
+      "en": "Insulated Engine Assembly",
+      "vi": "Cụm Động Cơ Cách Nhiệt"
+    },
+    "hull_mods.csv::insulatedengine::desc": {
+      "en": "Increases the durability of the ship's engines by %s, and the ship's hull integrity by %s.\n\nThe ship's sensor profile is also reduced by %s.",
+      "vi": "Tăng %s độ bền động cơ của tàu và tăng %s độ bền thân tàu.\n\nTín hiệu cảm biến của tàu cũng được giảm %s."
+    },
+    "hull_mods.csv::insulatedengine::short": {
+      "en": "Makes engines harder to disable, lowers sensor profile.",
+      "vi": "Động cơ khó hỏng, giảm độ lộ radar."
+    },
+    "hull_mods.csv::insulatedengine::sModDesc": {
+      "en": "Increases engine durability by a further %s, and Increases the sensor profile reduction to %s.",
+      "vi": "Tăng thêm %s độ bền động cơ và nâng mức giảm độ lộ radar lên %s."
+    },
+    "hull_mods.csv::militarized_subsystems::name": {
+      "en": "Militarized Subsystems",
+      "vi": "Hệ Thống Quân Sự Hóa"
+    },
+    "hull_mods.csv::militarized_subsystems::desc": {
+      "en": "Removes the penalties from a civilian-grade hull, and increases maximum burn level by %s.\n\nIncreases minimum crew required by %s.",
+      "vi": "Xóa điểm trừ của thân tàu dân sự và tăng %s tốc độ bay (Burn) tối đa.\n\nTăng %s số thủy thủ tối thiểu."
+    },
+    "hull_mods.csv::militarized_subsystems::short": {
+      "en": "Removes sensor penalties, increases maximum burn level, increases crew required.",
+      "vi": "Bỏ điểm trừ radar, tăng tốc độ bay (Burn) và thủy thủ tối thiểu."
+    },
+    "hull_mods.csv::militarized_subsystems::sModDesc": {
+      "en": "Negates the increased crew requirements.",
+      "vi": "Xóa bỏ mức tăng thủy thủ yêu cầu."
+    },
+    "hull_mods.csv::recovery_shuttles::name": {
+      "en": "Recovery Shuttles",
+      "vi": "Thuyền Trục Vớt"
+    },
+    "hull_mods.csv::recovery_shuttles::desc": {
+      "en": "Allows up to an extra %s/%s/%s/%s fighter pilots to be recovered after combat, depending on hull size. Not all pilots are guaranteed to be recovered.\n\nThe ship does not need to be deployed into combat to participate in fighter pilot recovery.",
+      "vi": "Cứu thêm tối đa %s/%s/%s/%s phi công tiêm kích sau trận tùy cỡ thân tàu (không đảm bảo cứu hết).\n\nKhông cần cho tàu ra trận vẫn có tác dụng."
+    },
+    "hull_mods.csv::recovery_shuttles::short": {
+      "en": "Reduces fleetwide fighter pilot casualties.",
+      "vi": "Giảm thương vong phi công tiêm kích toàn hạm đội."
+    },
+    "hull_mods.csv::recovery_shuttles::sModDesc": {
+      "en": "Increases number of fighter pilots recovered by %s.",
+      "vi": "Tăng thêm %s số phi công tiêm kích được cứu."
+    },
+    "hull_mods.csv::solar_shielding::name": {
+      "en": "Solar Shielding",
+      "vi": "Tấm Chắn Bức Xạ"
+    },
+    "hull_mods.csv::solar_shielding::desc": {
+      "en": "Originally developed by Diktat engineers after spending cycles dealing with the unique conditions of the inner Askonia system. Decreases the effect operating in a solar corona has on combat readiness by %s; also has the same effect against storms in deep hyperspace.\n\nIn combat, reduces energy damage taken by %s.",
+      "vi": "Ban đầu do các kỹ sư Diktat phát triển sau nhiều chu kỳ vật lộn với điều kiện khắc nghiệt vùng lõi hệ Askonia. Giảm %s tác động tiêu cực lên độ sẵn sàng chiến đấu (CR) khi hoạt động trong vành nhật hoa; đồng thời có tác dụng tương tự trước các cơn bão sâu trong Hyperspace.\n\nTrong giao tranh, giảm %s sát thương năng lượng nhận vào."
+    },
+    "hull_mods.csv::solar_shielding::short": {
+      "en": "Reduces effect of being in corona and energy damage taken.",
+      "vi": "Kháng bão/corona và giảm sát thương năng lượng."
+    },
+    "hull_mods.csv::solar_shielding::sModDesc": {
+      "en": "Increases the protection from solar coronae and similar hazards to %s.",
+      "vi": "Nâng mức chống chịu corona và mối nguy hiểm tương tự lên %s."
+    },
+    "hull_mods.csv::surveying_equipment::name": {
+      "en": "Surveying Equipment",
+      "vi": "Thiết Bị Khảo Sát"
+    },
+    "hull_mods.csv::surveying_equipment::desc": {
+      "en": "Reduces the heavy machinery and supplies required to perform surveys by %s/%s/%s/%s depending on hull size, down to a minimum of %s for each.",
+      "vi": "Giảm %s/%s/%s/%s máy móc hạng nặng và vật tư khi khảo sát hành tinh tùy cỡ thân tàu (tối thiểu %s mỗi loại)."
+    },
+    "hull_mods.csv::surveying_equipment::short": {
+      "en": "Reduces resource requirements for surveying.",
+      "vi": "Giảm tài nguyên tốn khi khảo sát."
+    },
+    "hull_mods.csv::surveying_equipment::sModDesc": {
+      "en": "Increases the survey cost reduction by %s.",
+      "vi": "Tăng thêm %s mức giảm chi phí khảo sát."
+    },
+    "hull_mods.csv::terminator_core::name": {
+      "en": "Terminator Core",
+      "vi": "Lõi Terminator"
+    },
+    "hull_mods.csv::terminator_core::desc": {
+      "en": "Gives all point-defense weapons the ability to identify - and ignore - decoy flares. In addition, all weapons get the best possible target leading, regardless of combat readiness, all damage to missiles and fighters is increased by %s, and beam weapon range is increased by %s units.",
+      "vi": "Mọi vũ khí phòng thủ (PD) bỏ qua pháo sáng. Mọi vũ khí ngắm đón đầu chuẩn nhất bất kể độ sẵn sàng chiến đấu (CR), tăng %s sát thương lên tên lửa và tiêm kích, và tăng %s đơn vị tầm bắn beam."
+    },
+    "hull_mods.csv::shared_flux_sink::name": {
+      "en": "Shared Flux Sink",
+      "vi": "Bộ Tản Flux Dùng Chung"
+    },
+    "hull_mods.csv::shared_flux_sink::desc": {
+      "en": "Handles %s of the flux dissipation of all attached modules. If modules are lost during battle, the extra flux dissipation is redistributed among the remaining modules. Up to %s of this extra dissipation applies to hard flux.",
+      "vi": "Gánh %s tốc độ xả Flux của các module gắn kèm. Khi module vỡ, phần xả Flux dư được chia cho các module còn lại (tối đa %s áp dụng cho hard Flux)."
+    },
+    "hull_mods.csv::shared_flux_sink::short": {
+      "en": "Flux/hard flux dissipation bonus as modules are lost.",
+      "vi": "Tăng tốc độ xả Flux/hard Flux khi mất module."
+    },
+    "hull_mods.csv::stealth_minefield::name": {
+      "en": "Stealth Minefield",
+      "vi": "Bãi Mìn Tàng Hình"
+    },
+    "hull_mods.csv::stealth_minefield::desc": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi": "Mìn tự động tấn công tàu địch trong trận."
+    },
+    "hull_mods.csv::stealth_minefield::short": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi": "Mìn tấn công tàu địch trong trận."
+    },
+    "hull_mods.csv::stealth_minefield_lt::name": {
+      "en": "Stealth Minefield - Low Tech",
+      "vi": "Bãi Mìn Tàng Hình - Low Tech"
+    },
+    "hull_mods.csv::stealth_minefield_lt::desc": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi": "Mìn tự động tấn công tàu địch trong trận."
+    },
+    "hull_mods.csv::stealth_minefield_lt::short": {
+      "en": "Mines attack enemy ships during battle.",
+      "vi": "Mìn tấn công tàu địch trong trận."
+    },
+    "hull_mods.csv::bdeck::name": {
+      "en": "B-Deck",
+      "vi": "Tầng B"
+    },
+    "hull_mods.csv::bdeck::desc": {
+      "en": "Once per combat, when the fighter replacement rate reaches %s, the fighter launch bays are switched over to operate from a \"B-Deck\".\n\nStandby fighters are launched to rapidly bring the wings back up to full strength, and the fighter replacement rate is set to %s.",
+      "vi": "Mỗi trận 1 lần, khi tỷ lệ thay thế tiêm kích tụt xuống %s, boong chuyển sang \"B-Deck\".\n\nLập tức phóng phi đội dự bị cho đủ quân số và đặt lại tỷ lệ thay thế thành %s."
+    },
+    "hull_mods.csv::bdeck::short": {
+      "en": "Launches fresh wing once per combat and replenishes the replacement rate.",
+      "vi": "Xả phi đội dự bị 1 lần mỗi trận và hồi tỷ lệ thay thế."
+    },
+    "hull_mods.csv::chassis_storage::name": {
+      "en": "Fighter Chassis Storage",
+      "vi": "Kho Khung Fighter"
+    },
+    "hull_mods.csv::chassis_storage::desc": {
+      "en": "Fighter replacement rate does not go down when fighters are lost.",
+      "vi": "Tỷ lệ thay thế tiêm kích không tụt khi mất tiêm kích."
+    },
+    "hull_mods.csv::chassis_storage::short": {
+      "en": "Fighter replacement rate does not go down.",
+      "vi": "Tỷ lệ thay thế tiêm kích không bao giờ tụt."
+    },
+    "hull_mods.csv::shield_always_on::name": {
+      "en": "Shield Always On",
+      "vi": "Khiên Luôn Bật"
+    },
+    "hull_mods.csv::shield_always_on::short": {
+      "en": "Forces shield to stay on. Hidden, doesn't need description or icon.",
+      "vi": "Ép khiên luôn bật. Ẩn, không cần mô tả hay icon."
+    },
+    "hull_mods.csv::missile_reload::name": {
+      "en": "Missile Autoforge",
+      "vi": "Lò Đúc Tên Lửa"
+    },
+    "hull_mods.csv::missile_reload::desc": {
+      "en": "An autoforge inside the ship periodically fully reloads the magazines of all missile weapons.",
+      "vi": "Autoforge trong tàu định kỳ nạp đầy lại đạn cho mọi tên lửa."
+    },
+    "hull_mods.csv::missile_reload::short": {
+      "en": "Periodically reloads all missile weapons.",
+      "vi": "Định kỳ nạp đầy lại mọi tên lửa."
+    },
+    "hull_mods.csv::shielded_holds::name": {
+      "en": "Shielded Cargo Holds",
+      "vi": "Khoang Hàng Có Chắn"
+    },
+    "hull_mods.csv::shielded_holds::desc": {
+      "en": "Commonly found on ships that can't always rely on shields to protect their cargo from cosmic radiation. Only a few tweaks are needed to have the shielding confound long-range cargo scans, reducing the probability of contraband being detected.",
+      "vi": "Thường thấy trên những tàu không thể lúc nào cũng trông cậy vào khiên để bảo vệ hàng hóa khỏi bức xạ vũ trụ. Chỉ cần vài tinh chỉnh nhỏ là lớp che chắn này có thể làm nhiễu máy quét hàng tầm xa, giảm xác suất hàng cấm bị phát hiện."
+    },
+    "hull_mods.csv::shielded_holds::short": {
+      "en": "Improves chance to avoid detection of contraband.",
+      "vi": "Giảm nguy cơ bị soi thấy hàng cấm."
+    },
+    "hull_mods.csv::repair_gantry::name": {
+      "en": "Salvage Gantry",
+      "vi": "Giàn Trục Vớt"
+    },
+    "hull_mods.csv::repair_gantry::desc": {
+      "en": "Increases the resources gained from salvaging abandoned stations, derelicts, floating hulks, and other such by %s/%s/%s/%s, depending on hull size. Only affects the recovery of common resources such as fuel and supplies, and not rare items like blueprints. In addition, %s of the bonus applies to post-battle salvage.",
+      "vi": "Tăng %s/%s/%s/%s tài nguyên thu được khi trục vớt (trạm bỏ hoang, xác tàu...) tùy cỡ thân tàu. Chỉ tính tài nguyên thường (nhiên liệu, vật tư...), không tính đồ hiếm như blueprint. Cộng thêm %s bonus cho trục vớt sau trận."
+    },
+    "hull_mods.csv::repair_gantry::short": {
+      "en": "Increases resources gained from salvage.",
+      "vi": "Tăng tài nguyên khi trục vớt."
+    },
+    "hull_mods.csv::phasefield::name": {
+      "en": "Phase Field",
+      "vi": "Trường Phase"
+    },
+    "hull_mods.csv::phasefield::desc": {
+      "en": "The ship is able to run a low-grade phase field for extended periods of time, reducing its effective sensor profile by %s.",
+      "vi": "Tàu có thể duy trì một trường Phase cường độ thấp trong thời gian dài, giúp giảm %s tín hiệu cảm biến thực tế."
+    },
+    "hull_mods.csv::phasefield::short": {
+      "en": "Reduces fleetwide sensor profile.",
+      "vi": "Giảm độ lộ radar toàn hạm đội."
+    },
+    "hull_mods.csv::fluxshunt::name": {
+      "en": "Flux Shunt",
+      "vi": "Mạch Rẽ Flux"
+    },
+    "hull_mods.csv::fluxshunt::desc": {
+      "en": "Allows the ship to dissipate hard flux at %s of the normal rate while shields are on.",
+      "vi": "Cho phép xả hard Flux ở mức %s tốc độ thường ngay cả khi đang bật khiên."
+    },
+    "hull_mods.csv::fluxshunt::short": {
+      "en": "Allows dissipation of hard flux while shields are up.",
+      "vi": "Vẫn xả được hard Flux khi bật khiên."
+    },
+    "hull_mods.csv::civgrade::name": {
+      "en": "Civilian-grade Hull",
+      "vi": "Thân Tàu Dân Sự"
+    },
+    "hull_mods.csv::civgrade::desc": {
+      "en": "Increases sensor profile by %s. Reduces sensor strength by %s.",
+      "vi": "Tăng %s độ lộ radar và giảm %s sức mạnh radar."
+    },
+    "hull_mods.csv::civgrade::short": {
+      "en": "Increases sensor profile, reduces sensor strength.",
+      "vi": "Tăng độ lộ radar, giảm tầm radar."
+    },
+    "hull_mods.csv::high_maintenance::name": {
+      "en": "High Maintenance",
+      "vi": "Bảo Trì Cao"
+    },
+    "hull_mods.csv::high_maintenance::desc": {
+      "en": "Increases the monthly maintenance supply cost by %s.",
+      "vi": "Tăng %s vật tư bảo trì hàng tháng."
+    },
+    "hull_mods.csv::high_maintenance::short": {
+      "en": "Increases maintenance cost.",
+      "vi": "Tăng chi phí bảo trì."
+    },
+    "hull_mods.csv::low_maintenance::name": {
+      "en": "Low Maintenance",
+      "vi": "Bảo Trì Thấp"
+    },
+    "hull_mods.csv::low_maintenance::desc": {
+      "en": "Reduces the monthly maintenance supply cost by %s.",
+      "vi": "Giảm %s vật tư bảo trì hàng tháng."
+    },
+    "hull_mods.csv::low_maintenance::short": {
+      "en": "Reduces maintenance cost.",
+      "vi": "Giảm chi phí bảo trì."
+    },
+    "hull_mods.csv::manual_systems::name": {
+      "en": "Manual Systems",
+      "vi": "Hệ Thống Thủ Công"
+    },
+    "hull_mods.csv::manual_systems::desc": {
+      "en": "A number of crew positions are classified as low-skilled, resulting in a reducation of %s to overall crew salary for this ship.",
+      "vi": "Một số vị trí dùng nhân sự tay nghề thấp, giảm %s lương thủy thủ của tàu."
+    },
+    "hull_mods.csv::manual_systems::short": {
+      "en": "Reduces crew salary.",
+      "vi": "Giảm lương thủy thủ."
+    },
+    "hull_mods.csv::coherer::name": {
+      "en": "Energy Bolt Coherer",
+      "vi": "Bộ Hội Tụ Năng Lượng"
+    },
+    "hull_mods.csv::coherer::short": {
+      "en": "Increases base range of non-beam energy weapons.",
+      "vi": "Tăng tầm bắn gốc cho vũ khí năng lượng không phải beam."
+    },
+    "hull_mods.csv::design_compromises::name": {
+      "en": "Design Compromises",
+      "vi": "Thiết Kế Thỏa Hiệp"
+    },
+    "hull_mods.csv::design_compromises::desc": {
+      "en": "The ship's performance suffers from competing design priorities, with multiple bleeding-edge projects integrated too late in the design cycle.\n\nThe ship's flux dissipation and capacity, even the nominal base values, are reduced by %s, and the effectiveness of its Temporal Shell system is reduced to %s time flow rate.\n\nThe range of ballistic weapons is reduced by %s, the rate of fire of missile weapons is reduced by %s, and the flux generation of energy weapons is increased by %s.\n\nOn the plus side, extra nanoforge capacity can be brought online more easily, allowing the installation of a %s despite the ship already having a fighter bay, increasing the number of operational fighter bays to %s.",
+      "vi": "Hiệu suất của tàu bị ảnh hưởng vì nhiều ưu tiên thiết kế xung đột và các dự án tiên tiến được tích hợp quá muộn.\n\nTốc độ xả Flux và sức chứa Flux (kể cả giá trị cơ bản) giảm %s; hệ thống Temporal Shell chỉ còn đạt tốc độ thời gian %s.\n\nTầm bắn vũ khí đạn đạo giảm %s, tốc độ bắn của vũ khí tên lửa giảm %s, còn lượng Flux sinh ra từ vũ khí năng lượng tăng %s.\n\nBù lại, có thể dễ dàng đưa thêm công suất nanoforge vào hoạt động, cho phép lắp %s dù tàu đã có khoang tiêm kích, nâng tổng số khoang hoạt động lên %s."
+    },
+    "hull_mods.csv::design_compromises::short": {
+      "en": "Reduces missile and ballistic weapon range, and flux dissipation / capacity.",
+      "vi": "Giảm tầm bắn của tên lửa và vũ khí đạn đạo, đồng thời giảm tốc độ xả và sức chứa Flux."
+    },
+    "hull_mods.csv::tow_cable::name": {
+      "en": "Monofilament Tow Cable",
+      "vi": "Cáp Kéo Đơn Sợi"
+    },
+    "hull_mods.csv::tow_cable::desc": {
+      "en": "Improves the maximum burn level of the slowest ship in the fleet by 1. Multiple tugs can not be used to speed up the same ship by more than 1.\n\nCannot be used in combat.",
+      "vi": "Tăng 1 tốc độ bay (Burn) tối đa cho tàu chậm nhất hạm đội. Nhiều tàu kéo không cộng dồn lên cùng 1 tàu.\n\nKhông dùng được trong trận."
+    },
+    "hull_mods.csv::tow_cable::short": {
+      "en": "Increases burn level of another ship.",
+      "vi": "Tăng tốc độ bay (Burn) cho 1 tàu khác."
+    },
+    "hull_mods.csv::drive_field_stabilizer::name": {
+      "en": "Drive Field Stabilizer",
+      "vi": "Ổn Định Trường Động Cơ"
+    },
+    "hull_mods.csv::drive_field_stabilizer::desc": {
+      "en": "Stabilizes the fleet's drive bubble, increasing the maximum burn of the fleet by %s. The effect of multiple stabilizers is cumulative.\n\nIncreases the ship's sensor profile by %s.",
+      "vi": "Ổn định trường bay, tăng %s tốc độ bay (Burn) tối đa cho cả hạm đội (có cộng dồn).\n\nTăng %s độ lộ radar của tàu."
+    },
+    "hull_mods.csv::drive_field_stabilizer::short": {
+      "en": "Reduces fleetwide fuel use.",
+      "vi": "Tăng tốc độ bay (Burn) tối đa cho hạm đội."
+    },
+    "hull_mods.csv::ground_support::name": {
+      "en": "Ground Support Package",
+      "vi": "Gói Hỗ Trợ Mặt Đất"
+    },
+    "hull_mods.csv::ground_support::desc": {
+      "en": "Close support weapons and counter-measures for ground defenses. Increases the effective strength of planetary raids by %s, up to the total number of marines in the fleet.",
+      "vi": "Hỏa lực chi viện mặt đất. Tăng %s sức mạnh đột kích hành tinh (raid), không vượt quá tổng số thủy quân."
+    },
+    "hull_mods.csv::ground_support::short": {
+      "en": "Improves effectiveness of raids.",
+      "vi": "Tăng sức mạnh đột kích hành tinh."
+    },
+    "hull_mods.csv::advanced_ground_support::name": {
+      "en": "Advanced Ground Support",
+      "vi": "Hỗ Trợ Mặt Đất Cao Cấp"
+    },
+    "hull_mods.csv::advanced_ground_support::desc": {
+      "en": "Close support weapons and counter-measures for ground defenses. Increases the effective strength of planetary raids by %s, up to the total number of marines in the fleet.",
+      "vi": "Hỏa lực chi viện mặt đất. Tăng %s sức mạnh đột kích hành tinh (raid), không vượt quá tổng số thủy quân."
+    },
+    "hull_mods.csv::advanced_ground_support::short": {
+      "en": "Improves effectiveness of raids.",
+      "vi": "Tăng sức mạnh đột kích hành tinh."
+    },
+    "hull_mods.csv::delicate::name": {
+      "en": "Delicate Machinery",
+      "vi": "Máy Móc Mong Manh"
+    },
+    "hull_mods.csv::delicate::desc": {
+      "en": "The ship systems require excessive maintenance and do not stand up well under the rigours of prolonged engagements.\n\nIncreases the rate of in-combat CR decay after peak performance time runs out by %s.",
+      "vi": "Hệ thống trên tàu đòi hỏi bảo trì quá mức và không chịu nổi cường độ khắc nghiệt của các trận đánh kéo dài.\n\nTăng %s tốc độ tụt độ sẵn sàng chiến đấu (CR) trong trận sau khi hết thời gian hoạt động đỉnh (peak time)."
+    },
+    "hull_mods.csv::delicate::short": {
+      "en": "Increases CR decay rate after peak time runs out.",
+      "vi": "Độ sẵn sàng chiến đấu (CR) tụt nhanh hơn sau khi hết peak time."
+    },
+    "hull_mods.csv::hbi::name": {
+      "en": "Heavy Ballistics Integration",
+      "vi": "Tích Hợp Đạn Đạo Nặng"
+    },
+    "hull_mods.csv::hbi::desc": {
+      "en": "Reduces the ordnance point cost of large ballistic weapons by %s.",
+      "vi": "Giảm %s điểm OP của vũ khí đạn đạo cỡ lớn."
+    },
+    "hull_mods.csv::hbi::short": {
+      "en": "Reduces ordnance point cost of large ballistic weapons.",
+      "vi": "Giảm OP của vũ khí đạn đạo cỡ lớn."
+    },
+    "hull_mods.csv::vast_hangar::name": {
+      "en": "Vast Hangar",
+      "vi": "Khoang Tàu Lớn"
+    }
+  }
+}

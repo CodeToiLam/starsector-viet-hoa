@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_131",
+    "count": 21
+  },
+  "items": {
+    "gaPZ_calHamatsu5a": {
+      "en": "Ibrahim nods, frowning. \"It would mean a lot.\"",
+      "vi": "Ibrahim gật đầu, mặt vẫn cau lại. \"Điều đó có ý nghĩa rất lớn với tôi.\""
+    },
+    "gaPZ_calHamatsu5b": {
+      "en": "Ibrahim nods. \"I would not expect it. I only ask that you try.\"",
+      "vi": "Ibrahim gật đầu. \"Tôi cũng đâu dám kỳ vọng chắc chắn. Chỉ mong cậu cố gắng thử thôi.\""
+    },
+    "gaPZ_calHamatsu5c": {
+      "en": "Ibrahim looks at you, frowning. After what feels like a half minute of thought, she finally sighs and says \"I'll take a chance with you, captain. It's not like any faction authorities are going to help me with this one.\"",
+      "vi": "Ibrahim nhìn bạn, cau mày. Sau khoảng nửa phút suy nghĩ nặng nề, cuối cùng bà thở dài và nói: \"Tôi cứ đánh cược với cậu vậy, thuyền trưởng. Cũng chẳng có nhà chức trách phe phái nào thực sự chịu giúp tôi trong vụ này đâu.\""
+    },
+    "GAPZCallisttoCont": {
+      "en": "She returns her focus to the schematics, zooming in.\n\n\"I've had my techs have a look. It seems to be an addition, an enhancement, to the drive field. Press a button and it pumps in a lot of energy all at once, pushes the envelope into a strange harmonic. Theoretically it won't do anything hazardous to the ship, but messing with the default settings of the hyperdrive is never a good way to stay in this business.\"\n\n\"Or alive.\"",
+      "vi": "Bà quay lại tập trung vào bản vẽ, phóng to lên.\n\n\"Tôi đã nhờ thợ kỹ thuật của mình xem qua. Nó giống như một bộ phận bổ sung, một cơ chế cường hóa cho trường động cơ. Bấm nút một cái là nó bơm một lượng năng lượng khổng lồ cùng lúc, ép khung trường nhảy sang một dao động điều hòa kỳ lạ. Về lý thuyết thì không gây hại gì cho tàu, nhưng chọc ngoáy vào thiết lập mặc định của động cơ hyperdrive chưa bao giờ là cách khôn ngoan để trụ vững trong cái nghề này cả.\"\n\n\"Hoặc để giữ được mạng sống.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZ_calHamatsu6": {
+      "en": "Ibrahim shakes her head, \"I figured, Tri-Tachyon engineer? Maybe she knows what she's doing and I could get a cut in on it. What a fool I was. Anyway, I've sent you the schematics in case it helps with the search.\"\n\n\"That's all I have, captain,\" she says, not hopeful, but not resigned. \"All I can say is burn hard, burn bright.\"",
+      "vi": "Ibrahim lắc đầu. \"Lúc đầu tôi nghĩ, kỹ sư Tri-Tachyon mà? Biết đâu cô ta biết mình đang làm gì và tôi có thể kiếm chút lợi nhuận từ đó. Đúng là tôi ngu thật. Dù sao thì tôi cũng gửi cho cậu bản vẽ rồi, phòng khi nó có ích cho việc tìm kiếm.\"\n\n\"Tôi chỉ có bấy nhiêu thôi, thuyền trưởng,\" bà nói, không quá hy vọng nhưng cũng chưa hẳn bỏ cuộc. \"Tôi chỉ biết chúc cậu một câu - Burn thật mạnh, cháy thật sáng.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZmercOpenComm": {
+      "en": "The comms open and you are faced with a dead-eyed mercenary captain.\n\n\"$PlayerName,\" $heOrShe says, \"You have been looking in places that you should not be looking. Talking to people you should not be talking to. Asking questions that you should not be asking. Your death will be a lesson for others.\"\n\n$HeOrShe moves with unconcerned deliberation to switch off the comms.",
+      "vi": "Kênh liên lạc mở ra, đối diện với bạn là một tên thuyền trưởng lính đánh thuê với đôi mắt vô hồn.\n\n\"$PlayerName,\" hắn cất giọng. \"Ngươi đã nhìn vào những nơi không nên nhìn. Nói chuyện với những kẻ không nên nói chuyện. Hỏi những câu không nên hỏi. Cái chết của ngươi sẽ là bài học cho những kẻ khác.\"\n\nHắn thản nhiên, chậm rãi đưa tay về phía nút ngắt liên lạc.",
+      "opts_en": [
+        "\"Wait! Who are you working for?\"",
+        "\"Stop! I can pay you off.\"",
+        "Cut comm link and prepare for combat"
+      ],
+      "opts_vi": [
+        "\"Khoan đã! Ngươi đang làm việc cho ai?\"",
+        "\"Dừng lại! Tôi có thể trả tiền để ngươi bỏ qua.\"",
+        "Ngắt liên lạc và chuẩn bị chiến đấu"
+      ]
+    },
+    "gaPZ_mercWait": {
+      "en": "The merc pauses at your words, and you see a wave of consternation pass over $hisOrHer face at your lack of understanding. $HeOrShe reproaches you, \"The Company of course. The only one that matters.\"\n\nTri-Tachyon, naturally.",
+      "vi": "Tên lính đánh thuê khựng lại khi nghe bạn nói, và một thoáng sửng sốt lướt qua khuôn mặt hắn trước sự ngây thơ của bạn. Hắn nhắc nhở bằng giọng trách móc: \"Công ty, tất nhiên rồi. Cái công ty duy nhất có ý nghĩa.\"\n\nTri-Tachyon, còn ai vào đây nữa.",
+      "opts_en": [
+        "\"Stop! I can pay you off.\"",
+        "Cut comm link and prepare for combat"
+      ],
+      "opts_vi": [
+        "\"Dừng lại! Tôi có thể trả tiền để ngươi bỏ qua.\"",
+        "Ngắt liên lạc và chuẩn bị chiến đấu"
+      ]
+    },
+    "gaPZ_mercPay": {
+      "en": "\"You could pay me $playerName, all the credits in the Sector,\" $heOrShe says in near-monotone, \"But you do not understand: I am a weapon. I have been bought, aimed, and fired toward you. Nothing can change that.\"\n\nThe merc reaches for the comms-disconnect switch again. \"Good-bye, captain.\"",
+      "vi": "\"Ngươi có thể trả cho ta, $playerName, toàn bộ số Credits trong cả Sector này,\" hắn nói bằng chất giọng gần như đều đều vô cảm, \"Nhưng ngươi không hiểu: ta là một vũ khí. Ta đã được mua, được ngắm bắn, và đã bị bóp cò phóng thẳng về phía ngươi. Không gì có thể thay đổi điều đó.\"\n\nTên lính đánh thuê lại với tay đến công tắc ngắt kết nối. \"Vĩnh biệt, thuyền trưởng.\"",
+      "opts_en": [
+        "Cut comm link and prepare for combat"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc và chuẩn bị chiến đấu"
+      ]
+    },
+    "gaPZRelayPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, preventing you from sending an EVA team to examine the probe.",
+      "vi": "Một hạm đội địch gần đó đang bám sát mọi chuyển động của bạn, khiến bạn không thể cử đội EVA ra kiểm tra thiết bị thăm dò.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaPZRelayInteractionWrongStage": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaPZRelayInteractionStart": {
+      "en": "At first scan, this appears to be a utilitarian probe or instrument platform of the sort used for commercial navigation signaling, staking mining claims, and intra-system comm relays. \n\nCloser approach reveals a crumbled mass of stealth cladding torn from the hull and drifting in near orbit. Whoever put this platform here did not want it to be found - but a small meteor swarm or, perhaps, light weapons fire thwarted their efforts. Radiation sensors indicate a damaged nuclear battery within. No significant artificial EM activity is apparent.",
+      "vi": "Qua lượt quét đầu tiên, đây trông giống một thiết bị thăm dò hoặc trạm đo đạc thô sơ dùng cho việc phát tín hiệu dẫn đường thương mại, đánh dấu khu vực khai thác mỏ, và làm trạm tiếp sóng nội hệ.\n\nKhi tiếp cận gần hơn, bạn thấy một mảng lớp vỏ tàng hình đã nát vụn bị xé toạc khỏi thân thiết bị, trôi dạt quanh quỹ đạo gần đó. Bất kể ai đặt trạm này ở đây đều không muốn nó bị phát hiện - nhưng một cơn mưa thiên thạch nhỏ, hoặc có lẽ là loạt đạn vũ khí hạng nhẹ, đã phá hỏng nỗ lực che giấu của họ. Cảm biến phóng xạ cho thấy bên trong có một pin hạt nhân bị hư hại. Không ghi nhận hoạt động điện từ nhân tạo nào đáng kể.",
+      "opts_en": [
+        "Investigate the instrument platform",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Kiểm tra trạm thiết bị đo đạc",
+        "Rời đi"
+      ]
+    },
+    "gaPZ_investigateRelay": {
+      "en": "Your bridge display focuses on figures in hardsuits deploying from a work-drone to swarm the probe, equipment cases and feed-lines trailing. Your operations chief grumbles over the comms, enforcing strict call-and-response procedure in accordance with safety protocols.\n\nThe salvage team soon discovers a nonstandard miniaturized hypercommunications relay core at the center of the probe's structure. Your ops chief turns from the console to give you that look which says this salvage job just got a lot more interesting.",
+      "vi": "Màn hình cầu tàu của bạn tập trung vào những bóng người trong bộ giáp EVA rời khỏi drone công tác để vây quanh thiết bị thăm dò, kéo theo vali thiết bị và dây dẫn. Trưởng bộ phận tác vụ của bạn lầm bầm qua kênh liên lạc, bắt buộc thực hiện nghiêm ngặt quy trình gọi - đáp theo đúng giao thức an toàn.\n\nKhông lâu sau, đội trục vớt phát hiện một lõi tiếp sóng hypercomm thu nhỏ phi tiêu chuẩn nằm ngay trung tâm cấu trúc thiết bị. Trưởng bộ phận tác vụ rời mắt khỏi bảng điều khiển, nhìn bạn bằng cái ánh mắt quen thuộc: phi vụ trục vớt này vừa trở nên thú vị hơn nhiều rồi.",
+      "opts_en": [
+        "\"What've you found, chief?\""
+      ],
+      "opts_vi": [
+        "\"Tìm thấy gì rồi, trưởng phòng?\""
+      ]
+    },
+    "gaPZ_investigateRelay1": {
+      "en": "Your ops chief leads you through a live compilation of the salvors' investigation: The hypercomm core is formed from once-carefully arranged loops of dense superconducting material, now bent and punctured by small impacts, its delicate conduits seared by radiation.\n\nThe sophisticated post-Collapse engineering is junked but its presence indicates the involvement of a major power-player in Sector politics.",
+      "vi": "Trưởng bộ phận tác vụ dẫn dắt bạn qua bản tổng hợp trực tiếp từ đội trục vớt: lõi hypercomm được cấu tạo từ những vòng vật liệu siêu dẫn dày đặc từng được sắp xếp tỉ mỉ, nay đã bị bẻ cong và thủng lỗ chỗ vì các va chạm nhỏ, còn những ống dẫn tinh vi bên trong thì cháy xém do bức xạ.\n\nCông nghệ tinh vi thời hậu-Collapse này đã thành đống sắt vụn, nhưng việc nó xuất hiện ở đây cho thấy có một thế lực lớn trên chính trường Sector nhúng tay vào.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZ_investigateRelay2A": {
+      "en": "On a hunch, you summon schematics of the Galatia Academy probe relays you recovered while searching for Scylla Coureuse. Understanding the implication of your request, your bridge officers pull copies to their personal workstations and begin looking for analogous structures. \n\nWithin minutes they come to the conclusion that the architecture is wildly different, though the underlying principles are similar. \"If I were to guess, espionage got early-stage specs, then this gadget was developed in parallel,\" your sensors officer says. Interesting.\n\nYou nod, then return the bridge display to an external view of the instrument platform. Salvors have re-attached shielded equipment cases to cargo drones, their work complete.",
+      "vi": "Theo một linh cảm, bạn gọi lại bản vẽ kỹ thuật của các trạm tiếp sóng thăm dò Galatia Academy mà bạn đã thu hồi khi truy tìm Scylla Coureuse. Hiểu rõ hàm ý trong yêu cầu của bạn, các sĩ quan trên cầu tàu lập tức chép bản sao về máy trạm cá nhân để đối chiếu cấu trúc tương đồng.\n\nChỉ vài phút sau, họ đi đến kết luận rằng kiến trúc hoàn toàn khác biệt, dù nguyên lý nền tảng thì giống nhau. \"Nếu được đoán, tôi nghĩ tình báo đã chộp được thông số giai đoạn đầu, rồi thứ này được phát triển song song,\" sĩ quan cảm biến nhận định. Thú vị đấy.\n\nBạn gật đầu, rồi chuyển màn hình cầu tàu về lại góc nhìn bên ngoài trạm thiết bị. Đội trục vớt đã cố định xong các thùng thiết bị có bọc chống bức xạ lên drone chở hàng, hoàn tất công việc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZ_investigateRelay2B": {
+      "en": "After the salvage team returns, their attendant cargo drone packed with recovered data cores, your technicians get to work pulling data from damaged memory.\n\nThe results are scrambled. Mostly. \n\nYour techs manage to find a few archives frozen in unencrypted temporary memory: logistics requests for basic supplies, fuel, construction material typical of remote outposts. Your comms officer proudly presents you with two mentions of the surname \"Astraia\" - presumably Kelise Astraia - in the comm logs and, even better, the last target of this comm-link: a seemingly insignificant point in hyperspace.",
+      "vi": "Sau khi đội trục vớt quay về cùng chiếc drone chở đầy các lõi dữ liệu thu hồi được, các kỹ thuật viên bắt tay vào trích xuất dữ liệu từ bộ nhớ hư hại.\n\nKết quả bị nhiễu loạn gần hết. Gần như là vậy.\n\nCác kỹ thuật viên vẫn kịp tìm thấy vài tệp lưu trữ đóng băng trong bộ nhớ tạm không mã hóa: các yêu cầu hậu cần về vật tư cơ bản, nhiên liệu và vật liệu xây dựng đặc trưng cho một tiền đồn xa xôi. Sĩ quan liên lạc tự hào trình lên bạn hai lần xuất hiện của họ \"Astraia\" - nhiều khả năng là Kelise Astraia - trong nhật ký liên lạc, và tuyệt hơn nữa, đích đến cuối cùng của kênh liên lạc này: một tọa độ Hyperspace tưởng chừng vô nghĩa.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZ_investigateRelay3": {
+      "en": "\"It looks like she was in the core worlds, at the other end of these requests,\" your comm officer reports. This confirms that the black project was operating in this system, and Kelise Astraia was involved. And what of the destination of the Hamatsu and Astraia's current location?\n\nThe hyperspace coordinates beckon.",
+      "vi": "\"Xem ra cô ta đã ở trong khu vực Core Worlds, ở đầu bên kia của những yêu cầu hậu cần này,\" sĩ quan liên lạc báo cáo. Điều này xác nhận dự án mật đã hoạt động ngay trong hệ sao này, và Kelise Astraia có dính líu. Còn đích đến của con Hamatsu và vị trí hiện tại của Astraia thì sao?\n\nNhững tọa độ Hyperspace đang vẫy gọi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaPZ_baseRuinsOpt": {
+      "en": "\"Captain, there's something you should see.\" Your sensors officer calls attention to their display, zoomed to a portion of the planet's surface.",
+      "vi": "\"Thuyền trưởng, có thứ này người nên xem qua.\" Sĩ quan cảm biến gọi sự chú ý của bạn về phía màn hình, nơi đang phóng to một khu vực trên bề mặt hành tinh.",
+      "opts_en": [
+        "See what your sensors officer has found"
+      ],
+      "opts_vi": [
+        "Xem sĩ quan cảm biến phát hiện được gì"
+      ]
+    },
+    "gaPZ_baseRuins1": {
+      "en": "\"Here, here, and here. Fusion scorch. Says heavy lifters, a big operation. But why? There's no settlement, no facilities, no mining. Except-\" they pull up the visualization of a graduated radar scan of the vast slope of scree adjacent to the lifter-scorch, \"Surface is sharp fragments, even distribution gradient. Suggests intentional demolition debris, and recent. And,\" with a smile, \"-then it gets good.\" \n\nThe view is overlaid with a deep radar scan. The shapes are blurry, but there are distinct rectilinear forms beneath the debris. \n\nYour sensors officer sits back, and not without a little pride says \"I'd say someone's hiding something, captain.\"",
+      "vi": "\"Ở đây, ở đây, và ở đây nữa. Vết cháy nhiệt hạch. Dấu hiệu của tàu vận tải hạng nặng, một chiến dịch quy mô lớn. Nhưng để làm gì? Không có khu định cư, không có cơ sở hạ tầng, không có khai thác mỏ. Ngoại trừ-\" người đó gọi hình ảnh quét radar phân cấp của sườn đá vụn rộng lớn ngay sát vết cháy động cơ. \"Bề mặt là những mảnh vỡ sắc cạnh, mật độ phân bố rất đều. Đây là dấu tích đổ vỡ do phá dỡ có chủ đích, và khá mới. Và,\" một nụ cười hé ra, \"-phần hay ho nằm ngay sau đó.\"\n\nMột lớp quét radar xuyên sâu được chồng lên khung hình. Các đường nét còn mờ nhòe, nhưng bên dưới lớp đất đá lộ rõ những khối cấu trúc thẳng góc rất đặc trưng.\n\nSĩ quan cảm biến ngả người ra sau, nói với chút tự hào không giấu giếm: \"Tôi dám chắc có kẻ đang che giấu thứ gì đó, thuyền trưởng.\"",
+      "opts_en": [
+        "Investigate the hidden structures"
+      ],
+      "opts_vi": [
+        "Điều tra các cấu trúc bị chôn giấu"
+      ]
+    },
+    "gaPZ_baseRuins2": {
+      "en": "You order the hidden structures investigated. Deep scans are run, and salvor teams along with heavy equipment are shuttled to the surface, overseen by your ops chief.\n\nThe digging is easy; deep scans from orbit direct the work toward the most promising sites. Salvage crews burrow through the loose material, shoring up the working face with temporary structural foam.",
+      "vi": "Bạn ra lệnh điều tra những cấu trúc bị giấu kín. Các lượt quét xuyên sâu được tiến hành, đội trục vớt cùng trang thiết bị hạng nặng được đưa xuống bề mặt dưới sự giám sát của trưởng bộ phận tác vụ.\n\nViệc đào bới diễn ra thuận lợi; dữ liệu quét sâu từ quỹ đạo dẫn lối thẳng đến những vị trí tiềm năng nhất. Đội trục vớt đục xuyên qua lớp đất đá xốp, gia cố mặt vách khai thác bằng bọt xốp kết cấu tạm thời.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZ_baseRuins3": {
+      "en": "After significant progress is made, your ops chief gives you an overview of the situation: whoever covered this place up, they were thorough. Most of what's left are concrete foundations and paving made from local material, a few embedded foametal slabs with sheared-off anchor-points, and a smattering of garbage in small cracks and rifts.",
+      "vi": "Sau khi đạt được tiến triển đáng kể, trưởng bộ phận tác vụ trình bày tổng quan tình hình: bất kể ai đã chôn lấp nơi này, chúng làm việc rất triệt để. Những gì còn sót lại chủ yếu là móng bê tông và nền lát làm từ vật liệu địa phương, vài tấm kim loại xốp còn dính lại với các chốt neo bị cắt phẳng, cùng một ít rác vụn trong các khe nứt nhỏ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaPZ_baseRuins4": {
+      "en": "\"We can tell it's mostly of recent make- talking decades, not centuries. Probably younger,\" your ops chief explains, waving a four-fingered hand through the display holo. \"You can see we excavated the structure with the density anomalies here,\" they give a bright spot in the display a solid jab, \"-looks like a few cheap crawler-drones were left to collect and dump rubbish in a slag-pit. Then they drove themselves in before setting off the demo-charges on the cliff face.\" \n\nYour ops chief steps back and nods respectfully, \"Pro cleanup. No stray datacores, no shiny baubles. Rarely see anyone bother putting in this much effort. S'all I've got, captain.\" \n\nYour ops chief gives a gruff salute and leaves you to ponder the diagram of the hidden base wormed now with several barren salvage tunnels.\n\nTri-Tachyon. They can afford to be thorough when they want to be, and they are when it matters.",
+      "vi": "\"Chúng tôi xác định được phần lớn công trình được dựng lên khá gần đây - tính bằng thập kỷ, không phải thế kỷ. Có khi còn mới hơn nữa,\" trưởng bộ phận tác vụ giải thích, phẩy bàn tay bốn ngón qua hình holo. \"Người thấy đấy, chúng tôi đã khai quật cấu trúc có bất thường về mật độ ở đây,\" người đó chỉ thẳng ngón tay vào một điểm sáng trên màn hình, \"-xem ra một vài drone đào xúc rẻ tiền được để lại để gom và đổ rác xuống hố thải xỉ lò. Sau đó chúng tự lao mình xuống đó trước khi kích nổ khối thuốc phá trên vách đá.\"\n\nTrưởng bộ phận tác vụ lùi lại một bước và gật đầu đầy nể phục. \"Dọn dẹp kiểu dân chuyên. Không sót lại một lõi dữ liệu nào, không một món đồ sáng loáng nào. Hiếm khi thấy ai chịu bỏ công sức đến mức này. Hết báo cáo rồi đấy, thuyền trưởng.\"\n\nTrưởng bộ phận tác vụ chào ngắn gọn rồi để lại bạn suy ngẫm trước sơ đồ căn cứ bí mật này, giờ đã bị đục xuyên bởi vài đường hầm trục vớt trống rỗng.\n\nTri-Tachyon. Chúng đủ tiền để làm việc triệt để bất cứ khi nào chúng muốn, và với những chuyện quan trọng, chúng luôn làm thế."
+    }
+  }
+}

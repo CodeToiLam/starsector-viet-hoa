@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_022",
+    "count": 35
+  },
+  "items": {
+    "pods_breakOption2": {
+      "en": "Unfortunately, the pods were wired to explode unless the correct authorization code was given, and the cargo is destroyed in its entirety.",
+      "vi": "Đáng tiếc, khoang hàng được gài để phát nổ nếu không nhập đúng mã ủy quyền, khiến toàn bộ hàng hóa bị phá hủy.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "pods_stabilizeSel": {
+      "opts_en": [
+        "Proceed",
+        "Never mind"
+      ],
+      "opts_vi": [
+        "Tiến hành",
+        "Thôi vậy"
+      ],
+      "highlights": [
+        "will destabilize the orbit"
+      ]
+    },
+    "ceyxOverride": {
+      "en": "Your $shipOrFleet approaches $entityName.",
+      "vi": "$shipOrFleet của bạn tiếp cận $entityName.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "ceyxOverride2": {
+      "en": "Your $shipOrFleet approaches $entityName.",
+      "vi": "$shipOrFleet của bạn tiếp cận $entityName.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "lppHookStart": {
+      "en": "You notice a young novice watching you. As you accidentally meet their eyes, their smile widens; target acquired. They approach, keen on proselytization to a spacer captain.\n\nThese enthusiastic missionaries are a common enough affliction of spacedocks, so you are not unprepared. As they first draw breath to speak, you seize the initiative and say-",
+      "vi": "Bạn nhận thấy một tu sinh trẻ đang dõi theo mình. Khi bạn vô tình chạm mắt họ, nụ cười của người đó liền rộng mở; đã khóa mục tiêu. Họ bước tới, háo hức muốn truyền đạo cho một thuyền trưởng vũ trụ.\n\nĐám truyền giáo nhiệt tình kiểu này là nỗi phiền toái quá quen thuộc ở các bến cảng không gian, nên bạn chẳng hề bất ngờ. Đúng lúc họ vừa lấy hơi định cất tiếng, bạn lập tức giành thế chủ động nói-"
+    },
+    "lppHookStartAgain": {
+      "en": "Without making eye contact, you notice one of those youthful proselytizing types attempting to engage with the occasional hard-case spacer. If you wanted to chat, you'd only have to give the subtlest sign and they'd be filling your ears with hymns of Ludd.\n\nBehind, a humbly yet splendidly robed shadow lurks in a candle-lit alcove. The shrine's Curate, you must assume.",
+      "vi": "Không cần chạm mắt, bạn vẫn nhận ra một trong những tay truyền giáo trẻ tuổi kiểu đó đang cố bắt chuyện với vài phi hành gia cứng đầu vãng lai. Nếu muốn trò chuyện, bạn chỉ cần ra một dấu hiệu nhỏ nhất là họ sẽ lập tức rót đầy tai bạn những bài thánh ca của Ludd.\n\nPhía sau, một bóng người khoác áo choàng giản dị nhưng trang trọng đang nép trong hốc tường lập lòe ánh nến. Hẳn là vị Quản nhiệm của thánh điện.",
+      "opts_en": [
+        "Why not. Look over to the young missionary.",
+        "Keep walking"
+      ],
+      "opts_vi": [
+        "Sao lại không nhỉ. Nhìn sang phía người truyền giáo trẻ.",
+        "Tiếp tục bước đi"
+      ]
+    },
+    "lppHookStartAgain2": {
+      "en": "As you meet their eyes, their smile widens; target acquired. They approach, keen to recite the unabridged Sacred Texts of Ludd to you.\n\nThey first draw breath to speak and you seize the initiative to say-",
+      "vi": "Khi bạn chạm mắt họ, nụ cười của người đó liền rộng mở; đã khóa mục tiêu. Họ bước tới, háo hức muốn đọc thuộc lòng trọn bộ Thánh Kinh Ludd không cắt xén cho bạn nghe.\n\nHọ vừa lấy hơi cất tiếng và bạn lập tức giành thế chủ động nói-"
+    },
+    "lppHookResponsePolite": {
+      "opts_en": [
+        "\"Thank you, but I'm already familiar with your religion.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn, nhưng tôi đã quen thuộc với tôn giáo của các vị rồi.\""
+      ]
+    },
+    "lppHookResponseLearn": {
+      "opts_en": [
+        "\"I'd like to learn more about your faith.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn tìm hiểu thêm về đức tin của các vị.\""
+      ]
+    },
+    "lppHookResponseYesAnd": {
+      "opts_en": [
+        "\"I have felt myself drawn to the Path.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cảm thấy bản thân bị thu hút về phía Đạo lộ.\""
+      ]
+    },
+    "lppHookResponseProAI": {
+      "opts_en": [
+        "\"Look. I'm a supporter of AI rights, so...\" (truth)"
+      ],
+      "opts_vi": [
+        "\"Nghe này. Tôi là người ủng hộ quyền của AI, nên...\" (nói thật)"
+      ]
+    },
+    "lppHookResponseTroll": {
+      "opts_en": [
+        "\"I'm a strong supporter of AI rights.\" (provoke)"
+      ],
+      "opts_vi": [
+        "\"Tôi là người ủng hộ mãnh liệt quyền của AI.\" (khiêu khích)"
+      ]
+    },
+    "lppHookResponseNope": {
+      "opts_en": [
+        "\"Not interested. Bye.\" "
+      ],
+      "opts_vi": [
+        "\"Không hứng thú. Tạm biệt.\""
+      ]
+    },
+    "lppHookNope": {
+      "en": "Their mouth shuts, attack-routine shunting to another approach pattern in response to your spoiling feint, then opens again. \n\n\"If-\" they begin, but you've already turned away.\n",
+      "vi": "Miệng họ khép lại, chuỗi phản xạ công kích lập tức chuyển sang phương án tiếp cận khác trước cú đánh lạc hướng của bạn, rồi lại mở ra.\n\n\"Nếu-\" họ cất tiếng, nhưng bạn đã quay lưng bước đi mất rồi."
+    },
+    "lppHookPolite": {
+      "en": "Your polite rebuff only kindles their pious urge to engage. \n\n\"So you've already heard the Good News,\" the novice says eagerly. \"Blessed are you in the eyes of Ludd, already and truly. Do you count yourself among the Faithful or has a sense of spiritual longing brought you to this shrine?\"",
+      "vi": "Lời từ chối lịch sự của bạn chỉ càng thổi bùng nhiệt huyết mộ đạo muốn bắt chuyện của họ.\n\n\"Vậy là ngài đã nghe Tin Lành rồi,\" người tu sinh háo hức nói. \"Phước lành thay cho ngài dưới ánh mắt của Ludd, thực sự là vậy. Ngài có tự nhận mình thuộc về hàng ngũ Tín hữu không, hay chính nỗi khát khao tâm linh đã đưa ngài đến thánh điện này?\"",
+      "opts_en": [
+        "\"I was simply curious about the shrine.\"",
+        "\"I... may have some spiritual questions.\"",
+        "\"You misunderstand; I already walk the Path.\"",
+        "\"No. What good is a religion that hates technology?\"",
+        "\"Sorry, but I'm busy. Very busy. Good-bye.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ đơn giản là tò mò về thánh điện thôi.\"",
+        "\"Tôi... có lẽ có vài câu hỏi về tâm linh.\"",
+        "\"Vị hiểu nhầm rồi; tôi vốn đã bước đi trên Đạo lộ.\"",
+        "\"Không. Một tôn giáo căm ghét công nghệ thì có ích gì chứ?\"",
+        "\"Xin lỗi, nhưng tôi bận lắm. Rất bận. Tạm biệt.\""
+      ]
+    },
+    "lppHookWalkAlready": {
+      "en": "\"Oh! Pardon my presumption, $playerBrotherOrSister. May... may I pray with you for a safe journey through the holy vacuum?\" \n\nThe novice perhaps asked this rhetorically, for they're already clasping their hands, eyes closed, and calling for submission before divine providence that you may navigate holy Creation to better serve in carrying out Ludd's teachings, and so on.",
+      "vi": "\"Ồ! Xin thứ lỗi vì sự đường đột của tôi, $playerBrotherOrSister. Tôi... tôi có thể cùng ngài cầu nguyện cho một chuyến đi bình an xuyên qua khoảng chân không linh thiêng không?\"\n\nCó lẽ người tu sinh chỉ hỏi cho có lệ, bởi họ đã chắp chặt hai tay, nhắm nghiền mắt, và bắt đầu cất lời khẩn cầu quy phục trước Thiên ý để ngài có thể vượt qua Sáng thế linh thiêng nhằm phụng sự tốt hơn lời dạy của Ludd, vân vân.",
+      "opts_en": [
+        "Pretend to join the novice in prayer",
+        "Join the novice in prayer",
+        "Politely pretend to join the novice in prayer",
+        "Take this opportunity to sneak away"
+      ],
+      "opts_vi": [
+        "Giả vờ cùng cầu nguyện với người tu sinh",
+        "Cùng cầu nguyện với người tu sinh",
+        "Lịch sự giả vờ cùng cầu nguyện với người tu sinh",
+        "Nhân cơ hội này lẻn đi"
+      ]
+    },
+    "lppHookJoinPrayer": {
+      "en": "You join the novice in prayer, repeating the words as best you can with hands clasped. At first it feels silly to partake in this naive ritual led by a cloistered child of the Church. It is like a lamb leading the lion. \n\nAnd yet.\n\nPerhaps there is value in the unblushing faith held by such an innocent.\n\nWhen the prayer finishes, the novice beams a bright smile at you. Behind, you notice that the shrine's Curate Sacraria - the priest of highest authority here - has been watching your exchange from a candle-lit alcove.",
+      "vi": "Bạn cùng cầu nguyện với người tu sinh, chắp tay lặp lại lời kinh hết sức có thể. Thoạt đầu thấy thật ngớ ngẩn khi tham gia nghi thức ngây thơ này dưới sự dẫn dắt của một đứa trẻ kín cổng cao tường thuộc Giáo hội. Cứ như cừu non dẫn lối cho sư tử vậy.\n\nThế nhưng.\n\nBiết đâu đức tin thuần khiết không chút e ngại của một tâm hồn trong sáng như thế lại có giá trị riêng.\n\nKhi lời cầu kết thúc, người tu sinh nở nụ cười rạng rỡ với bạn. Phía sau, bạn nhận thấy vị Quản nhiệm Thánh đường (Curate Sacraria) - giáo sĩ có thẩm quyền cao nhất nơi đây - đã dõi theo cuộc trao đổi của bạn từ một hốc tường lập lòe ánh nến.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookPretendPrayer": {
+      "en": "You keep quiet and let the youth rattle on while you get in a good eye-roll. \n\nLetting out a sigh, you happen to spot the shrine's Curate Sacraria, the priest of highest authority here, watching your interaction from a candle-lit alcove. They make eye contact and raise an eyebrow.",
+      "vi": "Bạn giữ im lặng để cậu trẻ thao thao bất tuyệt trong lúc tranh thủ đảo mắt ngán ngẩm.\n\nKhẽ thở dài, bạn tình cờ bắt gặp vị Quản nhiệm Thánh đường, giáo sĩ có thẩm quyền cao nhất nơi đây, đang dõi theo cuộc trò chuyện của bạn từ một hốc tường lập lòe ánh nến. Ánh mắt hai người chạm nhau và vị ấy nhướng một bên mày.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookPretendPolite": {
+      "en": "You politely hold your hands together and mumble something prayer-like, taking a moment to appreciate the poetry of the quoted scripture despite the naive delivery.\n\nWhen the prayer finishes, the novice beams a bright smile at you. Behind them, you notice that the shrine's Curate Sacraria - the priest of highest authority here - has been watching your exchange from a candle-lit alcove.",
+      "vi": "Bạn lịch sự chắp tay và lẩm bẩm vài lời na ná kinh cầu, dành một thoáng thưởng thức chất thơ trong đoạn thánh kinh được trích dẫn bất chấp lối đọc ngây ngô.\n\nKhi lời cầu kết thúc, người tu sinh nở nụ cười rạng rỡ với bạn. Phía sau họ, bạn nhận thấy vị Quản nhiệm Thánh đường - giáo sĩ có thẩm quyền cao nhất nơi đây - đã dõi theo cuộc trao đổi của bạn từ một hốc tường lập lòe ánh nến.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookLearn": {
+      "en": "\"Wonderful! Blessed already are those whose spirit of reason calls them to the Church.\"\n\nThis is everything they could have hoped for, everything they've been training for. You're given an earful and more about sin, forgiveness, redemption, and the spiritual salve of a simple life. Lots about walking a path and stories about how all sorts of people were impressed with things Ludd said and did.\n\nThe novice winds down, and, noticing your endurance flagging, says \"May... may I pray with you for a safe journey through the holy vacuum?\"",
+      "vi": "\"Tuyệt vời quá! Phước lành thay cho những ai có tinh thần lý trí thôi thúc tìm về với Giáo hội.\"\n\nĐây chính là tất cả những gì họ từng mong đợi, tất cả những gì họ được đào tạo để làm. Bạn được nghe thao thao bất tuyệt về tội lỗi, sự tha thứ, cứu chuộc, và liều thuốc xoa dịu tâm hồn của cuộc sống giản dị. Rất nhiều lời về việc bước đi trên đạo lộ cùng những câu chuyện đủ hạng người từng khâm phục lời nói và hành động của Ludd.\n\nNgười tu sinh dần hạ giọng, và nhận thấy sức chịu đựng của bạn đang cạn kiệt, liền hỏi: \"Tôi... tôi có thể cùng ngài cầu nguyện cho một chuyến đi bình an xuyên qua khoảng chân không linh thiêng không?\"",
+      "opts_en": [
+        "Politely pretend to join the novice in prayer",
+        "Join the novice in prayer",
+        "Pretend to join the novice in prayer",
+        "Just walk away"
+      ],
+      "opts_vi": [
+        "Lịch sự giả vờ cùng cầu nguyện với người tu sinh",
+        "Cùng cầu nguyện với người tu sinh",
+        "Giả vờ cùng cầu nguyện với người tu sinh",
+        "Cứ thế quay đi"
+      ]
+    },
+    "lppHookYesAnd": {
+      "en": "\"Oh, praise Ludd!\" the novice exclaims, \"That you would be so drawn to spiritual salvation, $playerBrotherOrSister. May... may I pray with you for a safe journey through the holy vacuum?\"",
+      "vi": "\"Ôi, ngợi khen Ludd!\" người tu sinh reo lên, \"Thật mừng khi ngài được thôi thúc hướng về sự cứu rỗi tâm linh, $playerBrotherOrSister. Tôi... tôi có thể cùng ngài cầu nguyện cho một chuyến đi bình an xuyên qua khoảng chân không linh thiêng không?\"",
+      "opts_en": [
+        "Politely pretend to join the novice in prayer",
+        "Join the novice in prayer",
+        "Pretend to join the novice in prayer",
+        "Just walk away"
+      ],
+      "opts_vi": [
+        "Lịch sự giả vờ cùng cầu nguyện với người tu sinh",
+        "Cùng cầu nguyện với người tu sinh",
+        "Giả vờ cùng cầu nguyện với người tu sinh",
+        "Cứ thế quay đi"
+      ]
+    },
+    "lppHookProAI": {
+      "en": "This stops the novice short with a look just this side of panic. It is as if hearing you blaspheme so might sully their own faith. You notice their hands unconsciously motion a sign of contrition.\n\n\"Ah, that is not- pardon me, I mean to say, 'Blessed are the ignorant', so Ludd said, 'that they might be led on their first steps toward the path to righteousness.' And I believe that, t-truly,\" the novice stammers.\n\nYou see movement now, from the candle-lit alcove behind the novice.",
+      "vi": "Câu nói này khiến người tu sinh khựng lại, gương mặt thoáng nét gần như hoảng loạn. Cứ như việc nghe bạn buông lời báng bổ có thể làm vấy bẩn đức tin của chính họ. Bạn thấy tay họ vô thức làm dấu sám hối.\n\n\"À, điều đó không- xin thứ lỗi, ý tôi là, 'Phước lành thay cho kẻ vô minh', Ludd từng dạy thế, 'để họ được dẫn dắt những bước đầu tiên trên con đường chính nghĩa.' Và tôi tin điều đó, th-thật lòng đấy,\" người tu sinh lắp bắp.\n\nGiờ bạn thấy có chuyển động phát ra từ hốc tường lập lòe ánh nến phía sau người tu sinh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookTroll": {
+      "en": "This stops the novice short with a look just this side of panic. It is as if hearing you blaspheme so might sully their own faith. You notice their hands unconsciously motion a sign of contrition.\n\n\"Ah, that is not- pardon me, I mean to say, 'Blessed are the ignorant', so Ludd said, 'that they might be led on their first steps toward the path to righteousness.' And I believe that, t-truly,\" the novice stammers.\n\nYou see movement now, from the candle-lit alcove behind the novice.",
+      "vi": "Câu nói này khiến người tu sinh khựng lại, gương mặt thoáng nét gần như hoảng loạn. Cứ như việc nghe bạn buông lời báng bổ có thể làm vấy bẩn đức tin của chính họ. Bạn thấy tay họ vô thức làm dấu sám hối.\n\n\"À, điều đó không- xin thứ lỗi, ý tôi là, 'Phước lành thay cho kẻ vô minh', Ludd từng dạy thế, 'để họ được dẫn dắt những bước đầu tiên trên con đường chính nghĩa.' Và tôi tin điều đó, th-thật lòng đấy,\" người tu sinh lắp bắp.\n\nGiờ bạn thấy có chuyển động phát ra từ hốc tường lập lòe ánh nến phía sau người tu sinh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookAntiTech1": {
+      "en": "The novice seems to brighten up at this. \"It's actually a misunderstanding that the teachings of Ludd are anti-technological, after all...\" They see the look on your face at the threat of another scripture reading. \n\n\"Ahem. In other words, we believe the problem with advanced technology is not necessarily intrinsic. Well, some technologies are abhorrent- planet-killers, mind-interfacing, crass immortality. Anyway, the six industrial sins are committed when the human spirit is corrupted by technology used without virtue.\"",
+      "vi": "Người tu sinh dường như bừng tỉnh trước câu hỏi này. \"Thực ra đó là một sự hiểu lầm khi cho rằng giáo lý của Ludd chống lại công nghệ, bởi suy cho cùng...\" Họ bắt gặp vẻ mặt bạn trước viễn cảnh sắp phải nghe thêm một bài đọc kinh nữa.\n\n\"Khụ. Nói cách khác, chúng tôi tin vấn đề của công nghệ tối tân không nhất thiết nằm ở bản chất của nó. Chà, một số công nghệ đúng là ghê tởm - vũ khí diệt hành tinh, giao diện cấy tâm trí, sự bất tử dung tục. Dù sao thì, sáu đại tội công nghiệp chỉ xảy ra khi linh hồn con người bị tha hóa bởi thứ công nghệ được sử dụng mà thiếu đức hạnh.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookAntiTech2": {
+      "en": "Point made, they nod emphatically. \"You fly a space-ship, right? There are many good reasons to do this. To deliver charity, to unite families, to feed the hungry...\"\n\nThe novice rattles off some extremely optimistic scenarios, and you're forced to concede - to yourself - that it's not unlikely that some of these causes have been inadvertently served in the course of your career.",
+      "vi": "Nêu xong luận điểm, họ gật đầu đầy quả quyết. \"Ngài lái tàu vũ trụ, đúng không? Có rất nhiều lý do tốt đẹp để làm vậy. Để chuyên chở đồ từ thiện, đoàn tụ gia đình, nuôi sống kẻ đói khát...\"\n\nNgười tu sinh tuôn ra hàng loạt viễn cảnh lạc quan tếu, và bạn buộc phải tự thừa nhận với bản thân rằng cũng chẳng phải bất khả thi nếu vài mục đích trong số đó từng vô tình được đáp ứng trong suốt sự nghiệp của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookLeaveA": {
+      "en": "\"Wait,\" says the novice, \"I-\"\n\nAnd you're gone.",
+      "vi": "\"Khoan đã,\" người tu sinh gọi với theo, \"Tôi-\"\n\nNhưng bạn đã đi mất rồi."
+    },
+    "lppHookLeaveB": {
+      "en": "\"Oh,\" says the novice, \"I-\"\n\nAnd you're gone.",
+      "vi": "\"Ồ,\" người tu sinh thốt lên, \"Tôi-\"\n\nNhưng bạn đã đi mất rồi."
+    },
+    "lppHookCurateStart": {
+      "en": "As if on cue - or perhaps because they were hovering nearby the whole time - the curate of the shrine steps up to you and the novice.",
+      "vi": "Như thể đã hẹn trước - hoặc có lẽ vì họ vẫn luôn đứng chờ ngay gần đó suốt từ đầu - vị Quản nhiệm của thánh điện bước tới chỗ bạn và người tu sinh."
+    },
+    "lppHookCurateStartIntroA": {
+      "en": "\"That's quite enough, my child,\" they say with iron concealed beneath soft words, \"Perhaps you should undertake a prayer of contrition in the chapel while I speak with the captain.\"\n\nAbashed, the novice bows and flees. The curate turns to you, face worn with lines of more than just patience.",
+      "vi": "\"Đủ rồi, con à,\" họ nói, giọng mềm mỏng nhưng ẩn chứa chất thép. \"Có lẽ con nên vào nhà nguyện cầu sám hối trong lúc tôi trò chuyện với thuyền trưởng.\"\n\nXấu hổ, người tu sinh cúi chào rồi vội vã rời đi. Vị Quản nhiệm quay sang bạn, gương mặt hằn những nếp nhăn của nhiều điều hơn chỉ là sự kiên nhẫn."
+    },
+    "lppHookCurateStartIntroB": {
+      "en": "\"Ah, the blessed faith of the young,\" the curate dismisses the novice with a nod. \"Forthright and, I'm afraid, tactless.\"\n\n\"My name is $personName, and I am entrusted with the care of this shrine. I felt called to personally welcome you, captain.\"",
+      "vi": "\"À, đức tin đáng quý của tuổi trẻ,\" vị Quản nhiệm gật đầu cho phép người tu sinh lui ra. \"Thẳng thắn và, tôi e là hơi thiếu tinh tế.\"\n\n\"Tên tôi là $personName, người được giao trọng trách chăm lo thánh điện này. Tôi thấy mình được thôi thúc phải đích thân chào đón ngài, thưa thuyền trưởng.\""
+    },
+    "lppHookCurateResponse0": {
+      "opts_en": [
+        "\"I'm not a pilgrim, I just wanted to see the shrine.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không phải khách hành hương, tôi chỉ muốn ghé xem thánh điện.\""
+      ]
+    },
+    "lppHookCurateResponse1": {
+      "opts_en": [
+        "\"Thank you. It's very nice.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn. Nơi này rất đẹp.\""
+      ]
+    },
+    "lppHookCurateResponse2": {
+      "opts_en": [
+        "\"What do you mean 'called'?\""
+      ],
+      "opts_vi": [
+        "\"'Được thôi thúc' là ý gì?\""
+      ]
+    },
+    "lppHookCurateResponse4": {
+      "opts_en": [
+        "\"Blessings be, curate.\""
+      ],
+      "opts_vi": [
+        "\"Nguyện phước lành đến với ngài, vị Quản nhiệm.\""
+      ]
+    },
+    "lppHookCurateResponse5": {
+      "opts_en": [
+        "\"I bet you use that line with everyone.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cá là vị dùng câu đó với tất cả mọi người.\""
+      ]
+    }
+  }
+}

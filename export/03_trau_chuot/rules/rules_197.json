@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_197",
+    "count": 45
+  },
+  "items": {
+    "LOCRLstartAgain": {
+      "en": "Your comms officer reports that the comms signal from the surface is still active.\n\nYour sensors officer confirms that there is still some kind of unregistered colony site, complete with decorative earthworks, underground habitation, and a feeble attempt at agriculture.",
+      "vi": "Sĩ quan liên lạc báo cáo tín hiệu từ bề mặt vẫn đang hoạt động.\n\nSĩ quan cảm biến xác nhận vẫn còn một khu thuộc địa không đăng ký ở đó, gồm những công trình đất đá trang trí, khu ở dưới lòng đất, và một nỗ lực canh tác yếu ớt."
+    },
+    "LOCRLstartAgainContacted": {
+      "en": "Your comms officer reports the comms signal from the rogue Luddic sect on the surface is still active.",
+      "vi": "Sĩ quan liên lạc báo cáo tín hiệu từ giáo phái Luddic bất hảo trên bề mặt vẫn đang hoạt động."
+    },
+    "LOCRLstartOption": {
+      "opts_en": [
+        "Connect comms to the signal from the surface"
+      ],
+      "opts_vi": [
+        "Kết nối liên lạc với tín hiệu từ bề mặt"
+      ]
+    },
+    "LOCRLcontact1": {
+      "en": "\"-llo? Oh, oh blessings of Ludd! Thank Providence you're receiving! We are a community of, of faithful settlers who were... led astray from the true Church of Galactic Redemption.\"\n\n$HeOrShe clasps $hisOrHer hands together. \"We wish now to repent, and to return, and beg the holy Church for forgiveness.\"",
+      "vi": "\"-lô? Ôi, ôi phước lành của Ludd! Tạ ơn Quan Phòng vì ngài đã nhận tin! Chúng tôi là một cộng đồng các, các tín đồ định cư đã... bị dẫn dắt lạc lối khỏi Church of Galactic Redemption chân chính.\"\n\nNgười đó chắp hai tay lại. \"Nay chúng tôi muốn sám hối, muốn quay trở về, và cầu xin Giáo hội tha thứ.\""
+    },
+    "LOCRLcontact1again": {
+      "en": "With a crackle, the comms sync into a working connection.\n\n\"Blessing of Ludd, you have returned!\" $PersonRank $personLastName clasps $hisOrHer hands together in thanks.\n\n\"This penance we suffer is harsh and hungry, $playerSirOrMadam. We beg of you, will you do us the charity of transporting to a world of the Church so that we may repent our heresy?\"",
+      "vi": "Kèm theo tiếng rè lạo xạo, kênh liên lạc đồng bộ thành kết nối ổn định.\n\n\"Phước lành của Ludd, ngài đã quay lại!\" $PersonRank $personLastName chắp hai tay tạ ơn.\n\n\"Hình phạt sám hối mà chúng tôi đang chịu quá khắc nghiệt và đói khát, $playerSirOrMadam. Chúng tôi cầu xin ngài, ngài có thể làm phúc đưa chúng tôi về một thế giới của Giáo hội để chúng tôi sám hối tội dị giáo không?\""
+    },
+    "LOCRLFmissionFoundOpt": {
+      "opts_en": [
+        "\"An agent of the Church hired me to find you.\""
+      ],
+      "opts_vi": [
+        "\"Một người của Giáo hội đã thuê tôi tìm các người.\""
+      ]
+    },
+    "LOCRLFmissionBringNews": {
+      "opts_en": [
+        "\"I shall bring word of you to my contact, to the Church.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ báo tin về các người cho đầu mối của mình, cho Giáo hội.\""
+      ]
+    },
+    "LOCRLFmissionBringNewsMaybe": {
+      "opts_en": [
+        "\"I could bring word of you to my contact, to the Church...\""
+      ],
+      "opts_vi": [
+        "\"Tôi có thể báo tin về các người cho đầu mối của mình, cho Giáo hội...\""
+      ],
+      "highlights": [
+        "Luddic Path"
+      ]
+    },
+    "LOCRLaskWhatDoingOpt": {
+      "opts_en": [
+        "\"What are you doing out on the fringe?\""
+      ],
+      "opts_vi": [
+        "\"Các người đang làm gì ngoài vùng biên này?\""
+      ]
+    },
+    "LOCRLsayLuddicOpt": {
+      "opts_en": [
+        "\"How can you crawl back to the Church when there is a Path more righteous?\""
+      ],
+      "opts_vi": [
+        "\"Sao các người lại bò về cầu xin Giáo hội khi vẫn có một Con Đường chính trực hơn?\""
+      ],
+      "highlights": [
+        "Luddic Path"
+      ]
+    },
+    "LOCRLsayChurchOpt": {
+      "opts_en": [
+        "\"You have strayed far, $brotherOrSister, but the Church is rich in mercy\""
+      ],
+      "opts_vi": [
+        "\"Các người đã lạc bước quá xa, $brotherOrSister, nhưng Giáo hội luôn giàu lòng thương xót\""
+      ],
+      "highlights": [
+        "Church of Galactic Redemption"
+      ]
+    },
+    "LOCRLhubAskHowManyOpt": {
+      "opts_en": [
+        "\"How many of you need transport?\""
+      ],
+      "opts_vi": [
+        "\"Có bao nhiêu người cần được vận chuyển?\""
+      ]
+    },
+    "LOCRLhubAskPaymentOpt": {
+      "opts_en": [
+        "\"Can you pay for passage?\""
+      ],
+      "opts_vi": [
+        "\"Các người có trả nổi phí quá giang không?\""
+      ]
+    },
+    "LOCRLhubOfferTransportOpt": {
+      "opts_en": [
+        "Offer to transport them to a Luddic Church world"
+      ],
+      "opts_vi": [
+        "Đề nghị chở họ đến một thế giới của Luddic Church"
+      ]
+    },
+    "LOCRLhubOfferTransportChurchOpt": {
+      "opts_en": [
+        "Transport them to a Luddic Church world, for forgiveness"
+      ],
+      "opts_vi": [
+        "Chở họ đến một thế giới của Luddic Church để xin tha thứ"
+      ]
+    },
+    "LOCRLhubOfferTransportPathOpt": {
+      "opts_en": [
+        "Transport them to the Luddic Path, to start anew"
+      ],
+      "opts_vi": [
+        "Chở họ đến với Luddic Path để bắt đầu lại từ đầu"
+      ]
+    },
+    "LOCRLFhubLeaveThemMission": {
+      "opts_en": [
+        "Leave them for the Church to deal with."
+      ],
+      "opts_vi": [
+        "Để mặc họ cho Giáo hội xử lý."
+      ]
+    },
+    "LOCRLhubCutCommsOpt": {
+      "opts_en": [
+        "Make an excuse and cut the comms"
+      ],
+      "opts_vi": [
+        "Viện một cái cớ rồi ngắt liên lạc"
+      ]
+    },
+    "LOCRLaskWhatDoing": {
+      "en": "\"We were followers of, a, a...\"\n\nRealizing that $heOrShe is falling over $hisOrHer words, $heOrShe takes a moment to collect $himOrHerself, and begins again.\n\n\"We believed a new revelation had been given, like that revealed unto Ludd. Our false prophet claimed to hear a choir of angels, and the song told him that a great cleansing would fall upon the Sector. A war between angels and demons to end the world. Any who did not follow our exodus would be destroyed by the wrath of God.\"",
+      "vi": "\"Chúng tôi từng là tín đồ của, một, một...\"\n\nNhận ra mình đang nói vấp, người đó dừng lại một nhịp để trấn tĩnh, rồi bắt đầu lại.\n\n\"Chúng tôi từng tin rằng một lời mặc khải mới đã được ban xuống, giống như lời mặc khải dành cho Ludd. Tên tiên tri giả của chúng tôi tuyên bố hắn nghe thấy dàn hợp xướng thiên thần, và bài ca ấy bảo rằng một cuộc thanh lọc vĩ đại sắp giáng xuống Sector. Một cuộc chiến giữa thiên thần và ác quỷ sẽ chấm dứt thế giới. Bất kỳ ai không đi theo cuộc di cư này sẽ bị cơn thịnh nộ của Chúa hủy diệt.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LOCRLaskWhatDoing2": {
+      "en": "\"So we followed him, a handful of hundreds, to this place.\"\n\n\"Though this world is rich, it was not... it is no paradise. And the demands of our false prophet became... bizarre. Unreasonable. Impious. He grew wroth at any questioning, claiming the angels commanded him, and then. Um.\"\n\n\"There was an accident.\" $PersonRank $PersonName looks aside, avoiding the gaze of the comms, \"He is... I pray that his restless spirit might find a peace now which it did not know in life.\"",
+      "vi": "\"Thế là chúng tôi đi theo hắn, vài trăm con người, đến tận nơi này.\"\n\n\"Dù thế giới này trù phú, nó không phải... nó chẳng phải thiên đường. Và những đòi hỏi của tên tiên tri giả ngày càng... kỳ quặc. Vô lý. Bất kính. Hắn nổi cơn thịnh nộ trước mọi câu hỏi chất vấn, cứ khăng khăng là các thiên thần ra lệnh cho hắn, và rồi. Ừm.\"\n\n\"Đã xảy ra một tai nạn.\" $PersonRank $PersonName nhìn sang bên, né tránh ống kính liên lạc, \"Hắn đã... tôi cầu mong linh hồn bất an của hắn tìm được chốn yên nghỉ mà khi còn sống hắn chưa từng biết đến.\""
+    },
+    "LOCRLFsayLookingFor": {
+      "en": "\"Oh, I... I see.\" $HisOrHer contenance shifts between relief and worry. \"The Church, they- we are repentant! I swear it, even before you arrived.\" \n\n\"The false prophet who, who seduced us - his proclamations became bizarre. Unreasonable. Impious. He grew wroth at any questioning, claiming the angels commanded him, and then. Um.\"\n\n\"There was an accident.\" $PersonRank $PersonName looks aside, avoiding the gaze of the comms, \"He is... I pray that his restless spirit might find a peace now which it did not know in life.\"",
+      "vi": "\"Ồ, tôi... tôi hiểu rồi.\" Nét mặt đối phương thay đổi liên tục giữa nhẹ nhõm và lo sợ. \"Giáo hội, họ- chúng tôi thực lòng ăn năn! Tôi thề đấy, ngay cả trước khi ngài đến.\"\n\n\"Tên tiên tri giả đã, đã mê hoặc chúng tôi - những lời tuyên bố của hắn trở nên kỳ quặc. Vô lý. Bất kính. Hắn nổi cơn thịnh nộ trước mọi câu hỏi chất vấn, cứ khăng khăng là các thiên thần ra lệnh cho hắn, và rồi. Ừm.\"\n\n\"Đã xảy ra một tai nạn.\" $PersonRank $PersonName nhìn sang bên, né tránh ống kính liên lạc, \"Hắn đã... tôi cầu mong linh hồn bất an của hắn tìm được chốn yên nghỉ mà khi còn sống hắn chưa từng biết đến.\""
+    },
+    "LOCRLjudgeOptionA": {
+      "opts_en": [
+        "\"I see. That is an unfortunate course of events.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu. Đó là một chuỗi sự kiện đáng tiếc.\""
+      ]
+    },
+    "LOCRLjudgeOptionB": {
+      "opts_en": [
+        "\"I'm afraid that this all sounds like brazen heresy.\""
+      ],
+      "opts_vi": [
+        "\"Tôi e rằng tất cả những điều này nghe như một tội dị giáo trắng trợn.\""
+      ]
+    },
+    "LOCRLjudgeOptionC": {
+      "opts_en": [
+        "\"So you rubes got tricked until someone did the sensible thing and murdered the conman.\""
+      ],
+      "opts_vi": [
+        "\"Vậy là lũ nhà quê các người bị lừa cho đến khi có kẻ làm điều hợp lý là khử tên bịp bợm.\""
+      ]
+    },
+    "LOCRLjudgeOptionD": {
+      "opts_en": [
+        "\"You're far from the true Path. Thank Ludd what had to be done was done.\""
+      ],
+      "opts_vi": [
+        "\"Các ngươi đã đi xa khỏi Luddic Path chân chính. Ta tạ ơn Ludd vì việc phải làm đã được làm.\""
+      ]
+    },
+    "LOCRLjudgeOptionE": {
+      "opts_en": [
+        "\"I take no pleasure in observing that your faith blinded you.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chẳng vui vẻ gì khi thấy đức tin đã làm mờ mắt các người.\""
+      ]
+    },
+    "LOCRLjudgeOptionF": {
+      "opts_en": [
+        "\"It's a good thing someone finally stood up and murdered the scum, eh?\""
+      ],
+      "opts_vi": [
+        "\"Cuối cùng cũng có người đứng lên giết chết tên cặn bã đó là chuyện tốt, nhỉ?\""
+      ]
+    },
+    "LOCRLjudgeResponseA": {
+      "en": "$PersonRank $personLastName bows slightly, hands clasped. \"Yes. Our poor fortune is punishment for our foolishness, and faithlessness.\"",
+      "vi": "$PersonRank $personLastName cúi đầu khẽ, hai tay chắp lại. \"Vâng. Cảnh khốn khó này là hình phạt cho sự ngu muội và thiếu đức tin của chúng tôi.\""
+    },
+    "LOCRLjudgeResponseB": {
+      "en": "$PersonRank $personLastName looks only more defeated by your words.\n\n\"It is true,\" $heOrShe chokes out, not quite a sob. \"We have been punished for our faithlessness.\"",
+      "vi": "Vẻ mặt $PersonRank $personLastName càng thêm suy sụp trước lời của bạn.\n\n\"Sự thật là vậy,\" người đó nghẹn ngào thốt lên, gần như muốn òa khóc. \"Chúng tôi đang bị trừng phạt vì đã đánh mất đức tin.\""
+    },
+    "LOCRLjudgeResponseC": {
+      "en": "$PersonRank $personLastName bristles at your words, but represses $hisOrHer instinct to react with anger.\n\n\"We were fools, yes,\" $heOrShe says, eyes downcast. \"But it was... it was an accident. A terrible accident, nothing more.\"\n\n$HisOrHer voice cracks with desperation, clinging to an agreed-upon truth.",
+      "vi": "$PersonRank $personLastName khựng lại giận dữ trước lời nói của bạn, nhưng kìm nén bản năng phản ứng nóng nảy.\n\n\"Đúng là chúng tôi ngu muội,\" người đó nói, mắt nhìn xuống. \"Nhưng đó là... đó là một tai nạn. Một tai nạn khủng khiếp, không gì hơn.\"\n\nGiọng nói lạc đi vì tuyệt vọng, bám víu lấy một sự thật đã thống nhất trước."
+    },
+    "LOCRLjudgeResponseD": {
+      "en": "$PersonRank $personLastName shifts uncomfortably at your words.\n\n\"It was an accident. A terrible accident, nothing more.\" $HisOrHer voice cracks with desperation, clinging to an agreed-upon truth. \"We're not murderers! We seek only the peace of Ludd. And, and to atone.\"",
+      "vi": "$PersonRank $personLastName cựa quậy khó chịu trước lời của bạn.\n\n\"Đó là một tai nạn. Một tai nạn khủng khiếp, không gì hơn.\" Giọng nói lạc đi vì tuyệt vọng, bám víu lấy một sự thật đã thống nhất trước. \"Chúng tôi không phải kẻ sát nhân! Chúng tôi chỉ mong sự bình an của Ludd. Và, và được chuộc tội.\""
+    },
+    "LOCRLjudgeResponseE": {
+      "en": "\"Pride!\" The word bursts from $PersonRank $personLastName.\n\n\"It was pride that blinded us. A false revelation made us feel above all others, blessed with special knowledge. Had we but kept the true faith...\" \n\n$HeOrShe shakes $hisOrHer head. \"We have been punished for straying from the Church and seek now to repent.\"",
+      "vi": "\"Sự kiêu ngạo!\" Tiếng thốt bật ra từ $PersonRank $personLastName.\n\n\"Chính sự kiêu ngạo đã làm mờ mắt chúng tôi. Một lời mặc khải giả khiến chúng tôi tự cho mình cao hơn thiên hạ, được ban tặng tri thức đặc biệt. Giá mà chúng tôi cứ giữ vững đức tin chân chính...\"\n\nNgười đó lắc đầu. \"Chúng tôi đã bị trừng phạt vì lạc lối khỏi Giáo hội và giờ chỉ mong được sám hối.\""
+    },
+    "LOCRLjudgeResponseF": {
+      "en": "$PersonRank $personLastName looks horrified. \"We're not... no... it was an accident! A terrible accident, nothing more.\"\n\n$HisOrHer voice cracks with desperation, clinging to an agreed-upon truth.\n\n\"We seek only the peace of Ludd. And, and to atone.\"",
+      "vi": "$PersonRank $personLastName trông kinh hãi. \"Chúng tôi không phải... không... đó là một tai nạn! Một tai nạn khủng khiếp, không gì hơn.\"\n\nGiọng nói lạc đi vì tuyệt vọng, bám víu lấy một sự thật đã thống nhất trước.\n\n\"Chúng tôi chỉ mong sự bình an của Ludd. Và, và được chuộc tội.\""
+    },
+    "LOCRLFbringNews1": {
+      "en": "\"For that, ah, we would be most blessed and thankful to you. We shall pray for forgiveness,\" $heOrShe says solemnly, \"And await the judgment of the Church.\"\n\n$PersonName looks like $heOrShe badly wants to ask you something, and is considering if $heOrShe should.",
+      "vi": "\"Vì điều đó, à, chúng tôi sẽ vô cùng mang ơn và biết ơn ngài. Chúng tôi sẽ cầu nguyện xin tha thứ,\" người đó trang trọng nói, \"Và chờ đợi sự phán xét của Giáo hội.\"\n\n$PersonName trông như rất muốn hỏi bạn điều gì đó, và đang cân nhắc xem có nên mở lời không.",
+      "opts_en": [
+        "\"Know that I follow the Path. It may well lead not where the Church preaches.\"",
+        "\"You have a question?\"",
+        "\"The Church will tend to its flock.\"",
+        "\"I don't know what the Church intends, if that is what you wanted to ask.\""
+      ],
+      "opts_vi": [
+        "\"Hãy biết rằng tôi đi theo Con Đường. Có khi nó chẳng dẫn đến nơi Giáo hội rao giảng đâu.\"",
+        "\"Ngươi có câu hỏi gì sao?\"",
+        "\"Giáo hội sẽ chăm lo cho đàn chiên của mình.\"",
+        "\"Tôi không biết Giáo hội định làm gì, nếu đó là điều ngươi muốn hỏi.\""
+      ]
+    },
+    "LOCRLFbringNews1path": {
+      "en": "\"The Church! Yes for that, ah, we would be most blessed and thankful to you. We shall pray for forgiveness,\" $heOrShe says solemnly, \"And await the mercy of the Church.\"\n\n$PersonName looks like $heOrShe badly wants to ask you something, and is considering if $heOrShe should.",
+      "vi": "\"Giáo hội! Vâng, vì điều đó, à, chúng tôi sẽ vô cùng mang ơn và biết ơn ngài. Chúng tôi sẽ cầu nguyện xin tha thứ,\" người đó trang trọng nói, \"Và chờ đợi lòng thương xót của Giáo hội.\"\n\n$PersonName trông như rất muốn hỏi bạn điều gì đó, và đang cân nhắc xem có nên mở lời không.",
+      "opts_en": [
+        "\"Know that I follow the Path. It may well lead not where the Church preaches.\"",
+        "\"You have a question?\"",
+        "\"The Church will tend to its flock.\"",
+        "\"I don't know what the Church intends, if that is what you wish to ask.\""
+      ],
+      "opts_vi": [
+        "\"Hãy biết rằng tôi đi theo Con Đường. Có khi nó chẳng dẫn đến nơi Giáo hội rao giảng đâu.\"",
+        "\"Ngươi có câu hỏi gì sao?\"",
+        "\"Giáo hội sẽ chăm lo cho đàn chiên của mình.\"",
+        "\"Tôi không biết Giáo hội định làm gì, nếu đó là điều ngươi định hỏi.\""
+      ]
+    },
+    "LOCRLFbringNews1respA": {
+      "en": "\"Do you know what is intended for us?\" $HeOrShe looks at you fearfully, \"Will the Knight Inquisitors be sent?\"",
+      "vi": "\"Ngài có biết họ định làm gì với chúng tôi không?\" Đối phương nhìn bạn đầy sợ hãi, \"Liệu các Knight Inquisitors có bị cử đến không?\"",
+      "opts_en": [
+        "\"Know that I follow the Path. It may well lead not where the Church preaches.\"",
+        "\"Truly, I don't know what the Church intends.\"",
+        "\"The Church will tend to its flock.\"",
+        "\"I could only assume so. Heresy is a serious crime.\""
+      ],
+      "opts_vi": [
+        "\"Hãy biết rằng tôi đi theo Con Đường. Có khi nó chẳng dẫn đến nơi Giáo hội rao giảng đâu.\"",
+        "\"Thực lòng, tôi không biết Giáo hội định làm gì.\"",
+        "\"Giáo hội sẽ chăm lo cho đàn chiên của mình.\"",
+        "\"Tôi chỉ có thể đoán là vậy. Dị giáo là một trọng tội.\""
+      ]
+    },
+    "LOCRLFbringNewsRespPather": {
+      "en": "\"I... I see, $playerSirOrMadam.\"",
+      "vi": "\"Ta... ta hiểu rồi, $playerSirOrMadam.\""
+    },
+    "LOCRLFbringNews1respA-A": {
+      "en": "$HeOrShe bows with uneasy acceptance, hands held together.",
+      "vi": "Đối phương cúi đầu cam chịu trong nỗi bất an, hai tay chắp lại trước ngực."
+    },
+    "LOCRLFbringNews1respA-C": {
+      "en": "$HeOrShe bows with fearful acceptance, hands held together. Not quite shaking.",
+      "vi": "Đối phương cúi đầu chấp nhận trong nỗi sợ hãi, hai tay chắp lại. Gần như run rẩy."
+    },
+    "LOCRLFbringNews1respB": {
+      "en": "$HeOrShe bows in acceptance, hands held together.",
+      "vi": "Đối phương cúi đầu chấp nhận, hai tay chắp lại."
+    },
+    "LOCRLFbringNews1respC": {
+      "en": "$HeOrShe bows in acceptance, embarrassed that you saw $hisOrHer intent so easily.",
+      "vi": "Đối phương cúi đầu chấp nhận, ngại ngùng vì bạn nhìn thấu ý định quá dễ dàng."
+    },
+    "LOCRLsayPather": {
+      "en": "\"The...\" $HeOrShe hesitates before saying the words. \"The Path.\"\n\n\"You represent the Luddic Path?\" $HeOrShe blinks, rubbing $hisOrHer eyes. \"They have a... strong reputation. Despite what the Church says, it seems the Path is everywhere.\"\n\n\"Um,\" $PersonRank $personLastName looks to you nervously. \"Do I understand correctly your... offer?\"",
+      "vi": "\"Con...\" Đối phương ngập ngừng trước khi thốt ra. \"Con Đường.\"\n\n\"Ngài đại diện cho Luddic Path sao?\" Người đó chớp mắt, đưa tay dụi mắt. \"Họ có... tiếng tăm rất dữ dội. Bất chấp những gì Giáo hội nói, dường như Con Đường ở khắp mọi nơi.\"\n\n\"Ừm,\" $PersonRank $personLastName nhìn bạn đầy lo âu. \"Tôi có hiểu đúng... lời đề nghị của ngài không?\"",
+      "opts_en": [
+        "\"Yes, I will take you to the Path. There you will discover true faith.\"",
+        "\"No, we're just discussing faith. Just words.\""
+      ],
+      "opts_vi": [
+        "\"Phải, tôi sẽ đưa các người đến với Con Đường. Ở đó các người sẽ tìm thấy đức tin chân chính.\"",
+        "\"Không, chúng ta chỉ bàn chuyện đức tin thôi. Lời nói suông ấy mà.\""
+      ]
+    },
+    "LOCRLsayPatherYes": {
+      "en": "Grim-faced, $heOrShe clasps $hisOrHer hands and bows in submission.\n\n\"Anything to free us of this false paradise.\"",
+      "vi": "Khuôn mặt căng thẳng, đối phương chắp tay rồi cúi đầu khuất phục.\n\n\"Bất cứ điều gì để thoát khỏi thiên đường giả tạo này.\""
+    },
+    "LOCRLsayPatherNo": {
+      "en": "$HeOrShe sputters, \"Of course. Just words. I didn't mean to imply...\"\n\n$HeOrShe clears $hisOrHer throat nervously, letting $hisOrHer words trail off.",
+      "vi": "Người đó lắp bắp, \"Tất nhiên rồi. Chỉ là lời nói suông thôi. Tôi không có ý ám chỉ...\"\n\nĐối phương hắng giọng đầy lo âu, để câu nói tắt dần."
+    },
+    "LOCRLsayChurch": {
+      "en": "You explain that although you have no spiritual or secular power within the Church of Galactic Redemption, you could perhaps provide transport to a place where they could atone for their heresy. \n\n\"Yes,\" $heOrShe looks hopefully at you. \"We seek to repent, and keep to the true faith.\"",
+      "vi": "Bạn giải thích rằng dù bạn không có quyền lực tâm linh hay thế tục nào trong Church of Galactic Redemption, có lẽ bạn vẫn có thể chở họ đến nơi họ có thể chuộc lại tội dị giáo.\n\n\"Vâng,\" đối phương nhìn bạn đầy hy vọng. \"Chúng tôi chỉ mong được sám hối và giữ vững đức tin chân chính.\""
+    }
+  }
+}

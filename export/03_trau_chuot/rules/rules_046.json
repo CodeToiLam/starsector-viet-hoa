@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_046",
+    "count": 45
+  },
+  "items": {
+    "lkePatherFleetStartCotton": {
+      "en": "\"I was told to cut you from the sky, to burn your fleet and scatter your ashes to the blessed vacuum.\" $HeOrShe smiles grimly, \"But then I received a message. Brother Cotton believes that Providence has sung of your role in the final battle.\"\n\n$HeOrShe shakes $hisOrHer head, dropping the smile. \"I know not what to make of this. Nonetheless, I... ask... that you cease your search for this 'missing' recruit.\" $HeOrShe sighs, recognizing how pathetic this sounds. \n\n\"Ask yourself,\" $heOrShe pleads, \"Who do you serve by this action? What lies at the end of this Path?\"",
+      "vi": "\"Ta nhận lệnh bắn hạ ngươi khỏi bầu trời, thiêu rụi hạm đội ngươi và rải tro cốt ngươi vào khoảng chân không phước lành.\" Đối phương mỉm cười u ám, \"Nhưng rồi ta nhận được một thông điệp. Sư huynh Cotton tin rằng Đấng Quan Phòng đã cất lời ca về vai trò của ngươi trong trận chiến cuối cùng.\"\n\nNgười đó lắc đầu, tắt nụ cười đi. \"Ta chẳng biết phải nghĩ sao về chuyện này nữa. Dẫu vậy, ta... đề nghị... ngươi hãy dừng việc tìm kiếm tên tân binh 'mất tích' kia lại.\" Người đó thở dài, tự thấy giọng mình nghe mới thảm hại làm sao.\n\n\"Hãy tự vấn bản thân đi,\" đối phương khẩn khoản, \"Hành động này của ngươi đang phục vụ cho ai? Điều gì đang chờ ở cuối Con đường này?\""
+    },
+    "lkePatherFleetFaithOption": {
+      "en": "\"You tread a dangerous path, $playerBrotherOrSister. I was sent here to cut you from the sky and scatter your ashes to the blessed vacuum. I pray that this shall not be necessary.\" ",
+      "vi": "\"Ngươi đang bước trên một lối đi nguy hiểm đấy, $playerBrotherOrSister. Ta được cử tới đây để bắn hạ ngươi khỏi bầu trời và rải tro cốt ngươi vào khoảng chân không phước lành. Ta cầu nguyện rằng điều đó sẽ không cần phải xảy ra.\""
+    },
+    "lkePatherFleetDefault": {
+      "en": "\"I will cut you from the sky, burn your fleet and scatter your ashes to the blessed vacuum.\" $HeOrShe smiles grimly, \"This is where your path ends, for you have asked forbidden questions and searched for forbidden things.\"",
+      "vi": "\"Ta sẽ bắn hạ ngươi khỏi bầu trời, thiêu rụi hạm đội ngươi và rải tro cốt ngươi vào khoảng chân không phước lành.\" Đối phương mỉm cười u ám, \"Con đường của ngươi chấm dứt tại đây, vì ngươi đã hỏi những câu cấm kỵ và tìm kiếm những thứ cấm kỵ.\""
+    },
+    "lkePatherFleetRespA": {
+      "opts_en": [
+        "\"I'm not going to stop my search.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ không dừng cuộc tìm kiếm của mình đâu.\""
+      ]
+    },
+    "lkePatherFleetRespB": {
+      "opts_en": [
+        "\"If that is what the Path demands, I will cease.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Nếu đó là điều Con đường đòi hỏi, tôi sẽ dừng lại.\" (nói dối)"
+      ]
+    },
+    "lkePatherFleetRespC": {
+      "opts_en": [
+        "\"I serve the Faith, and I search for a servant of the Faith. What would battle serve?\""
+      ],
+      "opts_vi": [
+        "\"Tôi phụng sự Đức tin, và tôi đang tìm một bề tôi của Đức tin. Giao chiến thì ích gì?\""
+      ]
+    },
+    "lkePatherFleetRespD": {
+      "opts_en": [
+        "\"I wish to serve the Path; finding Bornanew will serve the cause we share.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn phụng sự Con đường; tìm thấy Bornanew sẽ phục vụ cho đại nghiệp chung của chúng ta.\""
+      ]
+    },
+    "lkePatherFleetRespE": {
+      "opts_en": [
+        "\"Finding Bornanew will serve the Path. Have faith.\""
+      ],
+      "opts_vi": [
+        "\"Tìm thấy Bornanew sẽ phục vụ cho Con đường. Hãy có đức tin.\""
+      ]
+    },
+    "lkePatherFleetRespF": {
+      "opts_en": [
+        "\"What else did Brother Cotton say? Is that all?\""
+      ],
+      "opts_vi": [
+        "\"Sư huynh Cotton còn nói gì khác không? Chỉ thế thôi sao?\""
+      ]
+    },
+    "lkePatherFleetRespG": {
+      "opts_en": [
+        "\"I need to contact Brother Cotton. I have something for him.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần liên lạc với Sư huynh Cotton. Tôi có thứ muốn giao cho ông ấy.\""
+      ]
+    },
+    "lkePatherFleetRespH": {
+      "opts_en": [
+        "\"You demand what your puny fleet cannot impose. Flee now.\""
+      ],
+      "opts_vi": [
+        "\"Ngươi đang đòi hỏi điều mà cái hạm đội tép riu của ngươi không đủ sức áp đặt. Biến ngay đi.\""
+      ]
+    },
+    "lkePatherFleetRespI": {
+      "opts_en": [
+        "\"You talk a lot. Sure you're up for this?\""
+      ],
+      "opts_vi": [
+        "\"Ngươi nói nhiều phết đấy. Chắc là đủ sức chơi tới cùng không?\""
+      ]
+    },
+    "lkePatherFleetRespK": {
+      "opts_en": [
+        "\"Stand down, $brotherOrSister. I am following the orders of Livewell Cotton.\""
+      ],
+      "opts_vi": [
+        "\"Hạ vũ khí xuống, $brotherOrSister. Tôi đang làm theo mệnh lệnh của Livewell Cotton.\""
+      ]
+    },
+    "lkePatherFleetRespJ": {
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "LKEpatherFleetNotStopping": {
+      "en": "\"But you must,\" $heOrShe says, almost perplexed. \"I shall attack if you do not desist.\"",
+      "vi": "\"Nhưng ngươi buộc phải dừng,\" đối phương nói, gần như khó hiểu. \"Ta sẽ tấn công nếu ngươi không ngừng lại.\""
+    },
+    "LKEpatherFleetNotStoppingB": {
+      "en": "\"But you must,\" $heOrShe says unhappily.",
+      "vi": "\"Nhưng ngươi buộc phải dừng,\" đối phương buồn bực đáp."
+    },
+    "LKEpatherFleetAskCottonSay": {
+      "en": "\"I did not speak with Brother Cotton directly. A message was relayed,\" $heOrShe looks at you with curiosity and concern as $heOrShe speaks.\n\n\"My Path is to obey, so I obey.\"",
+      "vi": "\"Ta không nói chuyện trực tiếp với Sư huynh Cotton. Chỉ là thông điệp được chuyển tiếp lại,\" đối phương vừa nói vừa nhìn bạn đầy tò mò xen lẫn lo âu.\n\n\"Con đường của ta là tuân lệnh, nên ta tuân lệnh.\""
+    },
+    "LKEpatherFleetAskCottonContact": {
+      "en": "\"I... it is not my place.\" $HeOrShe rubs $hisOrHer forehead nervously. \"I will... report your words to my superior. I can promise nothing.\"",
+      "vi": "\"Ta... đó không phải phận sự của ta.\" Đối phương lo lắng xoa trán. \"Ta sẽ... báo cáo lời của ngươi lên cấp trên. Ta không thể hứa trước điều gì.\""
+    },
+    "LKEpatherFleetThreatNope": {
+      "en": "\"I but asked,\" $heOrShe says, distressed. \"And I shall not disobey Brother Cotton's orders. If you will not listen to my words, then I beg you pray. Pray! And listen for the song of the angels, because you will hear no more from me.\"\n\n$HeOrShe cuts the comms.",
+      "vi": "\"Ta chỉ đề nghị thôi,\" đối phương nói đầy đau khổ. \"Và ta sẽ không cãi lệnh Sư huynh Cotton. Nếu ngươi không chịu nghe lời ta, thì ta cầu xin ngươi hãy cầu nguyện đi. Cầu nguyện đi! Và hãy lắng nghe khúc ca của các thiên thần, bởi vì ngươi sẽ không còn nghe thêm lời nào từ ta nữa đâu.\"\n\nNgười đó ngắt liên lạc."
+    },
+    "LKEpatherFleetThreatA": {
+      "en": "The Pather shakes $hisOrHer head; grim, determined. \n\n\"In that, you are mistaken. I prayed that our Paths would align, and a fellow $playerBrotherOrSister could walk with me. But here it ends for you- in God's holy vacuum.\"\n\nThe comms are cut.",
+      "vi": "Viên Pather lắc đầu; u ám, kiên định.\n\n\"Về điểm đó thì ngươi nhầm rồi. Ta đã cầu nguyện rằng Con đường của chúng ta sẽ đồng hành, để một người $playerBrotherOrSister đồng đạo có thể bước cùng ta. Nhưng mọi chuyện chấm dứt cho ngươi tại đây - giữa khoảng chân không thánh thiện của Thượng Đế.\"\n\nĐường truyền bị ngắt."
+    },
+    "LKEpatherFleetThreatB": {
+      "en": "The Pather shakes $hisOrHer head; grim, determined.\n\n\"I obey, and I obey unto a righteous death in God's holy vacuum.\"\n\nThat said, $heOrShe cuts the comms.",
+      "vi": "Viên Pather lắc đầu; u ám, kiên định.\n\n\"Ta tuân lệnh, và ta tuân lệnh cho tới cái chết chính nghĩa giữa khoảng chân không thánh thiện của Thượng Đế.\"\n\nNói xong, người đó ngắt liên lạc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LKEpatherFleetCeaseLie": {
+      "en": "\"Well decided, $playerBrotherOrSister. We share Faith, if not our Path, but that is enough. We must do all in our worldly and spiritual power to halt that so-called church's perversion of Ludd's teachings.\"\n\n$HeOrShe holds $hisOrHer hands together, \"Blessed be this day; may your Path lead you to righteous glory.\"",
+      "vi": "\"Quyết định sáng suốt đấy, $playerBrotherOrSister. Chúng ta chung một Đức tin, dù không chung Con đường, nhưng thế là đủ. Chúng ta phải dốc hết sức mạnh trần thế lẫn tâm linh để chặn đứng cái giáo hội tự xưng kia bóp méo lời dạy của Ludd.\"\n\nĐối phương chắp hai tay lại, \"Chúc ngày hôm nay phước lành; cầu mong Con đường của ngươi dẫn tới vinh quang chính nghĩa.\""
+    },
+    "LKEpatherFleetCeaseLie2": {
+      "en": "\"Well decided, $playerBrotherOrSister. We share Faith and a Path, and that must be enough. We must do all in our worldly and spiritual power to halt that so-called church's perversion of Ludd's teachings.\"\n\n$HeOrShe holds $hisOrHer hands together, \"Blessed be this day; may your Path lead you to righteous glory.\"",
+      "vi": "\"Quyết định sáng suốt đấy, $playerBrotherOrSister. Chúng ta chung Đức tin và chung một Con đường, thế là phải đủ rồi. Chúng ta phải dốc hết sức mạnh trần thế lẫn tâm linh để chặn đứng cái giáo hội tự xưng kia bóp méo lời dạy của Ludd.\"\n\nĐối phương chắp hai tay lại, \"Chúc ngày hôm nay phước lành; cầu mong Con đường của ngươi dẫn tới vinh quang chính nghĩa.\""
+    },
+    "LKEpatherFleetCeaseLie3": {
+      "en": "\"I pray that I could believe you,\" $HeOrShe holds $hisOrHer hands together for a moment, \"But you are not of the Faith, nor of the Path. What value is the word of one who so denies the light of Ludd?\"\n\n$HeOrShe lets $hisOrHer hands drop. \"Nothing. It is worth nothing. Even the truth, if indeed it is truth, is a lie in your heretic's mouth.\"",
+      "vi": "\"Ta cầu nguyện giá mà mình có thể tin ngươi,\" đối phương chắp hai tay trong giây lát, \"Nhưng ngươi không thuộc về Đức tin, cũng chẳng thuộc về Con đường. Lời hứa của một kẻ chối bỏ ánh sáng của Ludd thì có giá trị gì cơ chứ?\"\n\nNgười đó buông tay xuống. \"Vô giá trị. Chẳng đáng một xu. Ngay cả sự thật, nếu đó thực sự là sự thật, thốt ra từ miệng kẻ dị giáo như ngươi cũng hóa thành lời dối trá.\""
+    },
+    "LKEpatherFleetServeFaith": {
+      "en": "\"You too must pray on this, $playerBrotherOrSister,\" $heOrShe says with genuine concern. \"It is a narrow Path we tread, and easily lost by those who pervert the teachings of Ludd and name their heresy Truth.\"\n\n\"Let me speak truth to you; I wish not to battle you. The strength of the Faithful is wasted when we fight amongst ourselves; and the devil-spawn of the Domain laugh as they watch. They think we're misguided fools, you know.\"",
+      "vi": "\"Ngươi cũng phải cầu nguyện về chuyện này, $playerBrotherOrSister,\" đối phương nói với vẻ lo lắng chân thành. \"Con đường chúng ta bước đi vô cùng hẹp, rất dễ bị đánh mất bởi những kẻ xuyên tạc lời dạy của Ludd rồi gọi thứ dị giáo của chúng là Chân lý.\"\n\n\"Để ta nói thật với ngươi; ta không muốn giao chiến với ngươi. Sức mạnh của các Tín hữu bị lãng phí khi chúng ta tự chém giết lẫn nhau, còn lũ quỷ con của Domain thì đứng xem mà cười nhạo. Ngươi biết đấy, chúng coi chúng ta là lũ ngốc lạc lối.\"",
+      "opts_en": [
+        "\"We are no fools. Save your strength, $brotherOrSister.\"",
+        "\"You would be a fool, and a heretic besides, to stand in my way.\""
+      ],
+      "opts_vi": [
+        "\"Chúng ta không phải lũ ngốc. Hãy giữ lấy sức lực đi, $brotherOrSister.\"",
+        "\"Ngươi mới là kẻ ngốc, lại còn là dị giáo nữa, nếu dám cản đường ta.\""
+      ]
+    },
+    "LKEpatherFleetServeFaithA1": {
+      "en": "$HeOrShe stares hard into your eyes, at least the holo-image of them, then brings $hisOrHer hands together. \"May Providence show me the way; by the stars and the pneuma and the revelation.\"\n\nAfter a moment, $personName opens $hisOrHer eyes. \n\n\"Let me speak plainly now: I shall trust your Path. Wherever it leads you, remember what we fight for.\"",
+      "vi": "Đối phương nhìn xoáy vào mắt bạn - ít nhất là hình ảnh nổi của đôi mắt bạn - rồi chắp hai tay lại. \"Cầu Đấng Quan Phòng chỉ lối cho con; nhân danh các vì sao, Thánh Khí Pneuma và mặc khải.\"\n\nSau một thoáng, $personName mở mắt ra.\n\n\"Giờ để ta nói thẳng: ta sẽ tin vào Con đường của ngươi. Dù nó dẫn ngươi tới đâu, hãy nhớ điều chúng ta đang chiến đấu vì nó.\""
+    },
+    "LKEpatherFleetServeFaithB1": {
+      "en": "$HisOrHer eyes go hard. \"It is as I fear. The false Church has corrupted you. It was said that the Adversary would cloak their lies in the sacrament, and here it is before me.\"\n\n\"May God's holy vacuum purify you,\" $heOrShe hisses.",
+      "vi": "Ánh mắt đối phương đanh lại. \"Đúng như ta lo sợ. Thứ Giáo hội giả tạo kia đã làm mục ruỗng ngươi rồi. Người ta từng nói Kẻ Nghịch Thù sẽ khoác lớp áo bí tích lên lời dối trá của chúng, và nay nó đang sờ sờ trước mắt ta.\"\n\n\"Cầu khoảng chân không thánh thiện của Thượng Đế thanh tẩy ngươi,\" người đó rít lên."
+    },
+    "LKEpatherFleetServePath": {
+      "en": "\"You must pray on this, $playerBrotherOrSister,\" $heOrShe says with genuine concern. \"It is a narrow and perilous Path we tread, beset by the false teachings of the Church on one side, and by the devil-spawn of the Domain on the other.\"\n\n$HeOrShe sighs, and brings $hisOrHer hands together. \"May Providence show me the way; by the stars and the pneuma and the revelation.\"",
+      "vi": "\"Ngươi phải cầu nguyện về chuyện này, $playerBrotherOrSister,\" đối phương nói với vẻ lo lắng chân thành. \"Con đường chúng ta bước đi vừa hẹp vừa đầy hiểm nguy, một bên bị bủa vây bởi giáo lý giả tạo của Giáo hội, bên kia là lũ quỷ con của Domain.\"\n\nNgười đó thở dài rồi chắp hai tay lại. \"Cầu Đấng Quan Phòng chỉ lối cho con; nhân danh các vì sao, Thánh Khí Pneuma và mặc khải.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LKEpatherFleetServePath2": {
+      "en": "After a moment, $personName opens $hisOrHer eyes. \n\n\"Let me speak plainly now: I shall trust your Path. Wherever it leads you, remember what we fight for.\"",
+      "vi": "Sau một thoáng, $personName mở mắt ra.\n\n\"Giờ để ta nói thẳng: ta sẽ tin vào Con đường của ngươi. Dù nó dẫn ngươi tới đâu, hãy nhớ điều chúng ta đang chiến đấu vì nó.\""
+    },
+    "LKEpatherFleetSPOpt": {
+      "en": "\"Brother Cotton spoke to you?\" $HisOrHer eyes narrow.\n",
+      "vi": "\"Sư huynh Cotton đã nói chuyện với ngươi ư?\" Đôi mắt đối phương nheo lại.\n",
+      "opts_en": [
+        "\"Yes, over tea. Would that we all could serve the Path with such grace and charm.\""
+      ],
+      "opts_vi": [
+        "\"Phải, bên ấm trà. Ước gì tất cả chúng ta đều có thể phụng sự Con đường bằng phong thái tao nhã và lôi cuốn đến thế.\""
+      ]
+    },
+    "LKEpatherFleetSPOpt2": {
+      "en": "\"Would that we could indeed,\" $heOrShe says, perhaps thinking to some slight or misstep $heOrShe observed in the fellow Faithful. \n\n\"It is said that Brother Cotton hears the song of the angels, the whisper of pneuma itself. It is not for human ears, they say.\" $HeOrShe looks away wistfully, \"He is like a prophet of old; touched by the divine.\" \n\nAware of how this sounds, $heOrShe quickly adds, \"Not like Ludd, of course. The Word, that is another matter. What I mean to say is that, truly, it must be blessedly glorious.\"",
+      "vi": "\"Đúng là ước gì chúng ta làm được thế,\" đối phương đáp, có lẽ đang nghĩ tới sai sót hay sự sơ suất nào đó từng thấy ở các Tín hữu đồng đạo.\n\n\"Người ta kể rằng Sư huynh Cotton nghe được khúc ca của các thiên thần, lời thì thầm của chính Thánh Khí Pneuma. Họ bảo thứ đó không dành cho đôi tai phàm trần.\" Người đó nhìn xa xăm đầy mơ màng, \"Ông ấy tựa như một vị tiên tri thuở xưa; được thần linh chạm tới.\"\n\nSực nhận ra lời mình vừa nói nghe có vẻ thế nào, người đó vội bổ sung, \"Tất nhiên không giống Ludd. Lời Thánh lại là chuyện khác. Ý ta là, thực sự điều đó hẳn phải vinh quang và phước lành biết bao.\"",
+      "opts_en": [
+        "\"It must; truly we are blessed to walk aside him.\""
+      ],
+      "opts_vi": [
+        "\"Hẳn rồi; chúng ta thực sự có phúc khi được bước đi bên cạnh ông ấy.\""
+      ]
+    },
+    "LKEpatherFleetSPOpt3": {
+      "en": "\"Truly! Oh, I am overcome- forgive me, I must pray.\"\n\nPutting $hisOrHer hands together, the Pather goes on for some time about how wonderful Brother Cotton is, and how we should all follow his example and be so blessed.\n\nAnd so on; you put your hands together and mumble something to keep up the act. Soon enough, the show is over, and persuade the Pather that $heOrShe may close the comms without yet another blessing.",
+      "vi": "\"Thực sự vậy! Ôi, ta xúc động quá - thứ lỗi cho ta, ta phải cầu nguyện ngay.\"\n\nChắp hai tay lại, viên Pather cứ thế thao thao hồi lâu về việc Sư huynh Cotton tuyệt vời ra sao, và tất cả chúng ta nên noi gương ông ấy để được ban phước thế nào.\n\nCứ thế kéo dài mãi; bạn cũng chắp tay lầm rầm vài câu cho tròn vai diễn. Chẳng mấy chốc màn kịch kết thúc, và bạn thuyết phục được viên Pather ngắt đường truyền mà không cần đọc thêm một bài chúc phúc nào nữa."
+    },
+    "lkeDevMazMenuOption": {
+      "opts_en": [
+        ">> (dev) LKE Mazalot testing menu"
+      ],
+      "opts_vi": [
+        ">> (dev) Menu thử nghiệm LKE Mazalot"
+      ]
+    },
+    "LKEmazTestSetting1": {
+      "opts_en": [
+        "set $player.gotYaribayCredentials true"
+      ],
+      "opts_vi": [
+        "đặt $player.gotYaribayCredentials thành true"
+      ]
+    },
+    "LKEmazTestSetting2": {
+      "opts_en": [
+        "set $player.metSiyavong true"
+      ],
+      "opts_vi": [
+        "đặt $player.metSiyavong thành true"
+      ]
+    },
+    "LKEmazTestSetting3": {
+      "opts_en": [
+        "Test Bornanew end convo"
+      ],
+      "opts_vi": [
+        "Thử nghiệm hội thoại kết thúc Bornanew"
+      ]
+    },
+    "LKEmazTestOptionD": {
+      "opts_en": [
+        "Test post Virens raid unrest"
+      ],
+      "opts_vi": [
+        "Thử nghiệm bất ổn sau cuộc đột kích Virens"
+      ]
+    },
+    "LKEmazTestSetting4": {
+      "opts_en": [
+        "lke_virensKillSedgeBruteB",
+        "Return"
+      ],
+      "opts_vi": [
+        "lke_virensKillSedgeBruteB",
+        "Quay lại"
+      ]
+    },
+    "DEVmazalotUnrestTest": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "LKEmazConvOptionLeaveAuto": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền"
+      ]
+    },
+    "LKEmazConvOptionLeavePoliteAuto": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền"
+      ]
+    },
+    "LKEmazConvEnd": {
+      "en": "You cut the comm link.",
+      "vi": "Bạn ngắt đường truyền."
+    },
+    "LKEmazConvEndPolite": {
+      "en": "You cut the comm link after exchanging a few pleasantries.",
+      "vi": "Bạn ngắt đường truyền sau khi trao đổi vài câu xã giao."
+    },
+    "LKEmazalotAskPortmasterDardan": {
+      "opts_en": [
+        "\"Your administrator, Dardan Kato, seems to have a low opinion of 'Luddies'.\""
+      ],
+      "opts_vi": [
+        "\"Quản trị viên của các vị, Dardan Kato, có vẻ không mấy thiện cảm với 'đám Luddic' nhỉ.\""
+      ]
+    },
+    "LKEmazalotAskPMdardan": {
+      "en": "You see $personName wince at the mention of 'Luddies'. $HeOrShe takes a moment. Composing diplomatic words, perhaps.\n\n\"It cannot be denied. I pray that he would not be so casual with his scorn. It is... unseemly. If the Mazalot Unification Authority is to be seen as serious about its purpose...\"\n\n\"Um,\" $heOrShe is momentarily self-conscious, \"But this is no time to talk politics. So. Are you having any trouble with commercial logistics on Mazalot?\"",
+      "vi": "Bạn thấy $personName khẽ nhăn mặt khi nghe cụm từ 'đám Luddic'. Người đó dừng lại một nhịp, có lẽ để sắp xếp câu chữ ngoại giao.\n\n\"Không thể phủ nhận. Tôi cầu mong ông ấy đừng tỏ vẻ khinh miệt bừa bãi như thế. Thật... không phải phép. Nếu Chính quyền Thống nhất Mazalot muốn được nhìn nhận là nghiêm túc với sứ mệnh của mình...\"\n\n\"Ờm,\" đối phương thoáng chút bối rối, \"Nhưng đây không phải lúc bàn chuyện chính trị. Vậy, ngài có gặp rắc rối gì với khâu hậu cần thương mại ở Mazalot không?\""
+    }
+  }
+}

@@ -6,10 +6,11 @@
     "max_items": 100,
     "max_chars_approx": 19000
   },
-  "total_files": 399,
+  "total_files": 991,
   "total_items_by_mode": {
     "add_diacritics": 8065,
-    "translate_new": 11450
+    "translate_new": 11450,
+    "polish_current": 23295
   },
   "sections": {
     "export/01_them_dau/ui_vi": {
@@ -74,7 +75,68 @@
     },
     "export/02_dich_moi/6_secondary": {
       "files": 12,
-      "items": 427
+      "items": 427,
+      "chars": 66898
+    },
+    "export/03_trau_chuot/ui_vi": {
+      "files": 12,
+      "items": 1096,
+      "chars": 94383
+    },
+    "export/03_trau_chuot/java_text_vi": {
+      "files": 50,
+      "items": 3911,
+      "chars": 999392
+    },
+    "export/03_trau_chuot/json_data": {
+      "files": 9,
+      "items": 358,
+      "chars": 99048
+    },
+    "export/03_trau_chuot/codex": {
+      "files": 1,
+      "items": 58,
+      "chars": 19353
+    },
+    "export/03_trau_chuot/csv_data": {
+      "files": 30,
+      "items": 1795,
+      "chars": 402561
+    },
+    "export/03_trau_chuot/descriptions": {
+      "files": 44,
+      "items": 1230,
+      "chars": 839486
+    },
+    "export/03_trau_chuot/rules": {
+      "files": 305,
+      "items": 9424,
+      "chars": 6163254
+    },
+    "export/03_trau_chuot/askonia": {
+      "files": 128,
+      "items": 4871,
+      "chars": 2641828
+    },
+    "export/03_trau_chuot/missions": {
+      "files": 4,
+      "items": 32,
+      "chars": 62145
+    },
+    "export/03_trau_chuot/skins": {
+      "files": 2,
+      "items": 65,
+      "chars": 32694
+    },
+    "export/03_trau_chuot/labels": {
+      "files": 4,
+      "items": 169,
+      "chars": 20535
+    },
+    "export/03_trau_chuot/factions": {
+      "files": 3,
+      "items": 286,
+      "chars": 37156
     }
   },
   "notes": {
@@ -83,7 +145,8 @@
       "data/codex/spacers_manual_campaign.txt": "Empty (0 bytes) in Starsector 0.98.5a-RC10",
       "data/codex/text_codex_entries.csv": "Filename index only, no translatable prose"
     },
-    "local_v250_status": "Mod VietHoa local v2.5.0 da hoan tat 100% them dau cho Goi 1, 2 va 3A (4,117 rule). export/01_them_dau/ duoc trich tu ban goc v2.4.0 khong dau de Cloud AI co the doi chieu / danh bong lai neu muon; trong tam dich moi la export/02_dich_moi/."
+    "local_v250_status": "Mod VietHoa local v2.5.0 da hoan tat 100% them dau cho Goi 1, 2 va 3A (4,117 rule). export/01_them_dau/ duoc trich tu ban goc v2.4.0 khong dau de Cloud AI co the doi chieu / danh bong lai neu muon; trong tam dich moi la export/02_dich_moi/.",
+    "local_v340_polish_status": "Mod VietHoa local v3.4.0 (ngay 2026-01-02) da hoan tat 100% ban dich co dau NFC tren toan bo rules.csv (9,424 rule), askoniaCrisis2.csv (4,871 rule), ui_vi.json (1,067 exact + 29 pattern), java_text_vi.json (3,423 exact + 488 pattern), descriptions.csv (1,230 o), 15 CSV, 3 Codex, 16 missions, 66 .skin, planets/channels/custom_entities, 17 file faction. export/03_trau_chuot/ chua nguyen van tung cap en + vi hien tai de Cloud AI (Claude) trau chuot van phong; import/03_trau_chuot/ la noi ghi ket qua toi gian de import_from_external.py nhap nguoc vao mod."
   },
   "files": [
     {
@@ -3277,6 +3340,4742 @@
       "mode": "translate_new",
       "count": 1,
       "chars": 284
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_001.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_001.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 8693
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_002.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_002.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 9491
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_003.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_003.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 7251
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_004.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_004.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 8050
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_005.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_005.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 8070
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_006.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_006.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 8165
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_007.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_007.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 7961
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_008.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_008.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 8271
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_009.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_009.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 9172
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_010.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_010.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 8961
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_exact_011.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_exact_011.json",
+      "source": "ui_vi.json:exact",
+      "mode": "polish_current",
+      "count": 67,
+      "chars": 6495
+    },
+    {
+      "export": "export/03_trau_chuot/ui_vi/ui_pat_001.json",
+      "import": "import/03_trau_chuot/ui_vi/ui_pat_001.json",
+      "source": "ui_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 3803
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_001.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_001.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 98,
+      "chars": 21172
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_002.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_002.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 58,
+      "chars": 20262
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_003.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_003.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20832
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_004.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_004.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 21343
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_005.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_005.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 19369
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_006.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_006.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 89,
+      "chars": 20789
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_007.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_007.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 99,
+      "chars": 21305
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_008.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_008.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 93,
+      "chars": 20872
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_009.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_009.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 76,
+      "chars": 20487
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_010.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_010.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 71,
+      "chars": 20457
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_011.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_011.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 68,
+      "chars": 20583
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_012.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_012.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 89,
+      "chars": 21076
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_013.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_013.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 18254
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_014.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_014.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 19679
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_015.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_015.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20841
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_016.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_016.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 19526
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_017.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_017.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20583
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_018.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_018.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20687
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_019.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_019.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 18127
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_020.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_020.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20427
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_021.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_021.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 76,
+      "chars": 20582
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_022.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_022.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 83,
+      "chars": 20973
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_023.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_023.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20867
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_024.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_024.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 81,
+      "chars": 20916
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_025.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_025.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 74,
+      "chars": 20219
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_026.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_026.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 73,
+      "chars": 20398
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_027.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_027.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 16436
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_028.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_028.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 92,
+      "chars": 20903
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_029.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_029.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20029
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_030.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_030.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 79,
+      "chars": 20771
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_031.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_031.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 72,
+      "chars": 20732
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_032.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_032.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 72,
+      "chars": 20637
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_033.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_033.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 17876
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_034.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_034.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 18780
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_035.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_035.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 97,
+      "chars": 21258
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_036.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_036.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 86,
+      "chars": 20966
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_037.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_037.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 20904
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_038.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_038.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 90,
+      "chars": 21009
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_exact_039.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_exact_039.json",
+      "source": "java_text_vi.json:exact",
+      "mode": "polish_current",
+      "count": 64,
+      "chars": 17223
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_001.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_001.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 12,
+      "chars": 18852
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_002.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_002.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 13,
+      "chars": 19008
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_003.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_003.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 13,
+      "chars": 18577
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_004.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_004.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 14,
+      "chars": 19467
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_005.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_005.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 18656
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_006.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_006.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 19385
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_007.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_007.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20049
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_008.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_008.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 75,
+      "chars": 21219
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_009.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_009.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 96,
+      "chars": 21707
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_010.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_010.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 18310
+    },
+    {
+      "export": "export/03_trau_chuot/java_text_vi/java_pat_011.json",
+      "import": "import/03_trau_chuot/java_text_vi/java_pat_011.json",
+      "source": "java_text_vi.json:patterns",
+      "mode": "polish_current",
+      "count": 96,
+      "chars": 16012
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/strings_001.json",
+      "import": "import/03_trau_chuot/json_data/strings_001.json",
+      "source": "data/strings/strings.json",
+      "mode": "polish_current",
+      "count": 77,
+      "chars": 20670
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/strings_002.json",
+      "import": "import/03_trau_chuot/json_data/strings_002.json",
+      "source": "data/strings/strings.json",
+      "mode": "polish_current",
+      "count": 59,
+      "chars": 20296
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/strings_003.json",
+      "import": "import/03_trau_chuot/json_data/strings_003.json",
+      "source": "data/strings/strings.json",
+      "mode": "polish_current",
+      "count": 67,
+      "chars": 20511
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/strings_004.json",
+      "import": "import/03_trau_chuot/json_data/strings_004.json",
+      "source": "data/strings/strings.json",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 9420
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/tooltips_001.json",
+      "import": "import/03_trau_chuot/json_data/tooltips_001.json",
+      "source": "data/strings/tooltips.json",
+      "mode": "polish_current",
+      "count": 59,
+      "chars": 11361
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/tips_001.json",
+      "import": "import/03_trau_chuot/json_data/tips_001.json",
+      "source": "data/strings/tips.json",
+      "mode": "polish_current",
+      "count": 54,
+      "chars": 14983
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/tag_data_001.json",
+      "import": "import/03_trau_chuot/json_data/tag_data_001.json",
+      "source": "data/config/tag_data.json",
+      "mode": "polish_current",
+      "count": 9,
+      "chars": 895
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/contact_tag_data_001.json",
+      "import": "import/03_trau_chuot/json_data/contact_tag_data_001.json",
+      "source": "data/config/contact_tag_data.json",
+      "mode": "polish_current",
+      "count": 4,
+      "chars": 479
+    },
+    {
+      "export": "export/03_trau_chuot/json_data/battle_objectives_001.json",
+      "import": "import/03_trau_chuot/json_data/battle_objectives_001.json",
+      "source": "data/config/battle_objectives.json",
+      "mode": "polish_current",
+      "count": 3,
+      "chars": 433
+    },
+    {
+      "export": "export/03_trau_chuot/codex/codex_001.json",
+      "import": "import/03_trau_chuot/codex/codex_001.json",
+      "source": "data/codex/*.txt",
+      "mode": "polish_current",
+      "count": 58,
+      "chars": 19353
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/abilities_001.json",
+      "import": "import/03_trau_chuot/csv_data/abilities_001.json",
+      "source": "data/campaign/abilities.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 4181
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/submarkets_001.json",
+      "import": "import/03_trau_chuot/csv_data/submarkets_001.json",
+      "source": "data/campaign/submarkets.csv",
+      "mode": "polish_current",
+      "count": 8,
+      "chars": 3054
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/commodities_001.json",
+      "import": "import/03_trau_chuot/csv_data/commodities_001.json",
+      "source": "data/campaign/commodities.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 3201
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/industries_001.json",
+      "import": "import/03_trau_chuot/csv_data/industries_001.json",
+      "source": "data/campaign/industries.csv",
+      "mode": "polish_current",
+      "count": 66,
+      "chars": 20002
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/market_conditions_001.json",
+      "import": "import/03_trau_chuot/csv_data/market_conditions_001.json",
+      "source": "data/campaign/market_conditions.csv",
+      "mode": "polish_current",
+      "count": 86,
+      "chars": 21065
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/market_conditions_002.json",
+      "import": "import/03_trau_chuot/csv_data/market_conditions_002.json",
+      "source": "data/campaign/market_conditions.csv",
+      "mode": "polish_current",
+      "count": 78,
+      "chars": 20802
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/market_conditions_003.json",
+      "import": "import/03_trau_chuot/csv_data/market_conditions_003.json",
+      "source": "data/campaign/market_conditions.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 9513
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/special_items_001.json",
+      "import": "import/03_trau_chuot/csv_data/special_items_001.json",
+      "source": "data/campaign/special_items.csv",
+      "mode": "polish_current",
+      "count": 61,
+      "chars": 20417
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/special_items_002.json",
+      "import": "import/03_trau_chuot/csv_data/special_items_002.json",
+      "source": "data/campaign/special_items.csv",
+      "mode": "polish_current",
+      "count": 14,
+      "chars": 7049
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/skill_data_001.json",
+      "import": "import/03_trau_chuot/csv_data/skill_data_001.json",
+      "source": "data/characters/skills/skill_data.csv",
+      "mode": "polish_current",
+      "count": 90,
+      "chars": 21080
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/skill_data_002.json",
+      "import": "import/03_trau_chuot/csv_data/skill_data_002.json",
+      "source": "data/characters/skills/skill_data.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 3655
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/hull_mods_001.json",
+      "import": "import/03_trau_chuot/csv_data/hull_mods_001.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "polish_current",
+      "count": 98,
+      "chars": 21236
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/hull_mods_002.json",
+      "import": "import/03_trau_chuot/csv_data/hull_mods_002.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "polish_current",
+      "count": 75,
+      "chars": 20485
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/hull_mods_003.json",
+      "import": "import/03_trau_chuot/csv_data/hull_mods_003.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "polish_current",
+      "count": 96,
+      "chars": 21233
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/hull_mods_004.json",
+      "import": "import/03_trau_chuot/csv_data/hull_mods_004.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "polish_current",
+      "count": 82,
+      "chars": 20922
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/hull_mods_005.json",
+      "import": "import/03_trau_chuot/csv_data/hull_mods_005.json",
+      "source": "data/hullmods/hull_mods.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 13380
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/aptitude_data_001.json",
+      "import": "import/03_trau_chuot/csv_data/aptitude_data_001.json",
+      "source": "data/characters/skills/aptitude_data.csv",
+      "mode": "polish_current",
+      "count": 8,
+      "chars": 1674
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/reports_001.json",
+      "import": "import/03_trau_chuot/csv_data/reports_001.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "polish_current",
+      "count": 63,
+      "chars": 20447
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/reports_002.json",
+      "import": "import/03_trau_chuot/csv_data/reports_002.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "polish_current",
+      "count": 72,
+      "chars": 20642
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/reports_003.json",
+      "import": "import/03_trau_chuot/csv_data/reports_003.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "polish_current",
+      "count": 90,
+      "chars": 20896
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/reports_004.json",
+      "import": "import/03_trau_chuot/csv_data/reports_004.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "polish_current",
+      "count": 78,
+      "chars": 20739
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/reports_005.json",
+      "import": "import/03_trau_chuot/csv_data/reports_005.json",
+      "source": "data/campaign/reports.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 8876
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/personalities_001.json",
+      "import": "import/03_trau_chuot/csv_data/personalities_001.json",
+      "source": "data/characters/personalities.csv",
+      "mode": "polish_current",
+      "count": 10,
+      "chars": 2457
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/ship_systems_001.json",
+      "import": "import/03_trau_chuot/csv_data/ship_systems_001.json",
+      "source": "data/shipsystems/ship_systems.csv",
+      "mode": "polish_current",
+      "count": 63,
+      "chars": 7425
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/weapon_data_001.json",
+      "import": "import/03_trau_chuot/csv_data/weapon_data_001.json",
+      "source": "data/weapons/weapon_data.csv",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 13142
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/weapon_data_002.json",
+      "import": "import/03_trau_chuot/csv_data/weapon_data_002.json",
+      "source": "data/weapons/weapon_data.csv",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 16337
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/weapon_data_003.json",
+      "import": "import/03_trau_chuot/csv_data/weapon_data_003.json",
+      "source": "data/weapons/weapon_data.csv",
+      "mode": "polish_current",
+      "count": 92,
+      "chars": 17540
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/wing_data_001.json",
+      "import": "import/03_trau_chuot/csv_data/wing_data_001.json",
+      "source": "data/hulls/wing_data.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 1848
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/ship_data_001.json",
+      "import": "import/03_trau_chuot/csv_data/ship_data_001.json",
+      "source": "data/hulls/ship_data.csv",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 11676
+    },
+    {
+      "export": "export/03_trau_chuot/csv_data/ship_data_002.json",
+      "import": "import/03_trau_chuot/csv_data/ship_data_002.json",
+      "source": "data/hulls/ship_data.csv",
+      "mode": "polish_current",
+      "count": 57,
+      "chars": 7587
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_001.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_001.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 18023
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_002.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_002.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 13,
+      "chars": 19076
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_003.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_003.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 17680
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_004.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_004.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 19538
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_005.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_005.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 13,
+      "chars": 18975
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_006.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_006.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19482
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_007.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_007.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 19061
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_008.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_008.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 9,
+      "chars": 18092
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_009.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_009.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 12,
+      "chars": 19121
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_010.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_010.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 13,
+      "chars": 18896
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_011.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_011.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19144
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_012.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_012.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 18547
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_013.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_013.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19392
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_014.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_014.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 81,
+      "chars": 20902
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_015.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_015.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 18703
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_016.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_016.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19343
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_017.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_017.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 19457
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_018.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_018.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 53,
+      "chars": 20062
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_019.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_019.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 89,
+      "chars": 21075
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_020.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_020.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 63,
+      "chars": 19853
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_021.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_021.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 19765
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_022.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_022.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19668
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_023.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_023.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 19077
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_024.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_024.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 18972
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_025.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_025.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19067
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_026.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_026.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 19498
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_027.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_027.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 18113
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_028.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_028.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 17697
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_029.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_029.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19398
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_030.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_030.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 18782
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_031.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_031.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19609
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_032.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_032.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19215
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_033.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_033.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19300
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_034.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_034.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19144
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_035.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_035.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 19123
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_036.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_036.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 19279
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_037.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_037.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 18396
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_038.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_038.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19704
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_039.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_039.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 19649
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_040.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_040.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 19714
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_041.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_041.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 19917
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_042.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_042.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 19757
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_043.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_043.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 19376
+    },
+    {
+      "export": "export/03_trau_chuot/descriptions/descriptions_044.json",
+      "import": "import/03_trau_chuot/descriptions/descriptions_044.json",
+      "source": "data/strings/descriptions.csv",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 12844
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_001.json",
+      "import": "import/03_trau_chuot/rules/rules_001.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 49,
+      "chars": 21130
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_002.json",
+      "import": "import/03_trau_chuot/rules/rules_002.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 19783
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_003.json",
+      "import": "import/03_trau_chuot/rules/rules_003.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 19990
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_004.json",
+      "import": "import/03_trau_chuot/rules/rules_004.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 19845
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_005.json",
+      "import": "import/03_trau_chuot/rules/rules_005.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20945
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_006.json",
+      "import": "import/03_trau_chuot/rules/rules_006.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19366
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_007.json",
+      "import": "import/03_trau_chuot/rules/rules_007.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20669
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_008.json",
+      "import": "import/03_trau_chuot/rules/rules_008.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19841
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_009.json",
+      "import": "import/03_trau_chuot/rules/rules_009.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19543
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_010.json",
+      "import": "import/03_trau_chuot/rules/rules_010.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 59,
+      "chars": 21001
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_011.json",
+      "import": "import/03_trau_chuot/rules/rules_011.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20569
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_012.json",
+      "import": "import/03_trau_chuot/rules/rules_012.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20567
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_013.json",
+      "import": "import/03_trau_chuot/rules/rules_013.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 18886
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_014.json",
+      "import": "import/03_trau_chuot/rules/rules_014.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 19969
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_015.json",
+      "import": "import/03_trau_chuot/rules/rules_015.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 19901
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_016.json",
+      "import": "import/03_trau_chuot/rules/rules_016.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 19685
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_017.json",
+      "import": "import/03_trau_chuot/rules/rules_017.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 19940
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_018.json",
+      "import": "import/03_trau_chuot/rules/rules_018.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 63,
+      "chars": 20789
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_019.json",
+      "import": "import/03_trau_chuot/rules/rules_019.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 20611
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_020.json",
+      "import": "import/03_trau_chuot/rules/rules_020.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 21274
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_021.json",
+      "import": "import/03_trau_chuot/rules/rules_021.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 49,
+      "chars": 21161
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_022.json",
+      "import": "import/03_trau_chuot/rules/rules_022.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 21155
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_023.json",
+      "import": "import/03_trau_chuot/rules/rules_023.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20589
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_024.json",
+      "import": "import/03_trau_chuot/rules/rules_024.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20870
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_025.json",
+      "import": "import/03_trau_chuot/rules/rules_025.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20328
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_026.json",
+      "import": "import/03_trau_chuot/rules/rules_026.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20197
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_027.json",
+      "import": "import/03_trau_chuot/rules/rules_027.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20014
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_028.json",
+      "import": "import/03_trau_chuot/rules/rules_028.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19688
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_029.json",
+      "import": "import/03_trau_chuot/rules/rules_029.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19833
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_030.json",
+      "import": "import/03_trau_chuot/rules/rules_030.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20677
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_031.json",
+      "import": "import/03_trau_chuot/rules/rules_031.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20532
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_032.json",
+      "import": "import/03_trau_chuot/rules/rules_032.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 21024
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_033.json",
+      "import": "import/03_trau_chuot/rules/rules_033.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20374
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_034.json",
+      "import": "import/03_trau_chuot/rules/rules_034.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20191
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_035.json",
+      "import": "import/03_trau_chuot/rules/rules_035.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19789
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_036.json",
+      "import": "import/03_trau_chuot/rules/rules_036.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20526
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_037.json",
+      "import": "import/03_trau_chuot/rules/rules_037.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20428
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_038.json",
+      "import": "import/03_trau_chuot/rules/rules_038.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 21015
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_039.json",
+      "import": "import/03_trau_chuot/rules/rules_039.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20792
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_040.json",
+      "import": "import/03_trau_chuot/rules/rules_040.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 40,
+      "chars": 20314
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_041.json",
+      "import": "import/03_trau_chuot/rules/rules_041.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20199
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_042.json",
+      "import": "import/03_trau_chuot/rules/rules_042.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20170
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_043.json",
+      "import": "import/03_trau_chuot/rules/rules_043.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20848
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_044.json",
+      "import": "import/03_trau_chuot/rules/rules_044.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 21228
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_045.json",
+      "import": "import/03_trau_chuot/rules/rules_045.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 20897
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_046.json",
+      "import": "import/03_trau_chuot/rules/rules_046.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20645
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_047.json",
+      "import": "import/03_trau_chuot/rules/rules_047.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20828
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_048.json",
+      "import": "import/03_trau_chuot/rules/rules_048.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20592
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_049.json",
+      "import": "import/03_trau_chuot/rules/rules_049.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20949
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_050.json",
+      "import": "import/03_trau_chuot/rules/rules_050.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20055
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_051.json",
+      "import": "import/03_trau_chuot/rules/rules_051.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 40,
+      "chars": 21014
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_052.json",
+      "import": "import/03_trau_chuot/rules/rules_052.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20862
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_053.json",
+      "import": "import/03_trau_chuot/rules/rules_053.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20869
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_054.json",
+      "import": "import/03_trau_chuot/rules/rules_054.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 20249
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_055.json",
+      "import": "import/03_trau_chuot/rules/rules_055.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 21387
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_056.json",
+      "import": "import/03_trau_chuot/rules/rules_056.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 50,
+      "chars": 21157
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_057.json",
+      "import": "import/03_trau_chuot/rules/rules_057.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 21094
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_058.json",
+      "import": "import/03_trau_chuot/rules/rules_058.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20444
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_059.json",
+      "import": "import/03_trau_chuot/rules/rules_059.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20825
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_060.json",
+      "import": "import/03_trau_chuot/rules/rules_060.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19556
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_061.json",
+      "import": "import/03_trau_chuot/rules/rules_061.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20611
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_062.json",
+      "import": "import/03_trau_chuot/rules/rules_062.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 48,
+      "chars": 20626
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_063.json",
+      "import": "import/03_trau_chuot/rules/rules_063.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20415
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_064.json",
+      "import": "import/03_trau_chuot/rules/rules_064.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20167
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_065.json",
+      "import": "import/03_trau_chuot/rules/rules_065.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 19962
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_066.json",
+      "import": "import/03_trau_chuot/rules/rules_066.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20160
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_067.json",
+      "import": "import/03_trau_chuot/rules/rules_067.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20049
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_068.json",
+      "import": "import/03_trau_chuot/rules/rules_068.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 19588
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_069.json",
+      "import": "import/03_trau_chuot/rules/rules_069.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20842
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_070.json",
+      "import": "import/03_trau_chuot/rules/rules_070.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20249
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_071.json",
+      "import": "import/03_trau_chuot/rules/rules_071.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20741
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_072.json",
+      "import": "import/03_trau_chuot/rules/rules_072.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20269
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_073.json",
+      "import": "import/03_trau_chuot/rules/rules_073.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20564
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_074.json",
+      "import": "import/03_trau_chuot/rules/rules_074.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 20388
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_075.json",
+      "import": "import/03_trau_chuot/rules/rules_075.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19599
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_076.json",
+      "import": "import/03_trau_chuot/rules/rules_076.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20425
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_077.json",
+      "import": "import/03_trau_chuot/rules/rules_077.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20062
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_078.json",
+      "import": "import/03_trau_chuot/rules/rules_078.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 20490
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_079.json",
+      "import": "import/03_trau_chuot/rules/rules_079.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19696
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_080.json",
+      "import": "import/03_trau_chuot/rules/rules_080.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 19630
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_081.json",
+      "import": "import/03_trau_chuot/rules/rules_081.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 19756
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_082.json",
+      "import": "import/03_trau_chuot/rules/rules_082.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20323
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_083.json",
+      "import": "import/03_trau_chuot/rules/rules_083.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19823
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_084.json",
+      "import": "import/03_trau_chuot/rules/rules_084.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 20060
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_085.json",
+      "import": "import/03_trau_chuot/rules/rules_085.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20769
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_086.json",
+      "import": "import/03_trau_chuot/rules/rules_086.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 21273
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_087.json",
+      "import": "import/03_trau_chuot/rules/rules_087.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20374
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_088.json",
+      "import": "import/03_trau_chuot/rules/rules_088.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20285
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_089.json",
+      "import": "import/03_trau_chuot/rules/rules_089.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20206
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_090.json",
+      "import": "import/03_trau_chuot/rules/rules_090.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 19741
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_091.json",
+      "import": "import/03_trau_chuot/rules/rules_091.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 20595
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_092.json",
+      "import": "import/03_trau_chuot/rules/rules_092.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20733
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_093.json",
+      "import": "import/03_trau_chuot/rules/rules_093.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 21454
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_094.json",
+      "import": "import/03_trau_chuot/rules/rules_094.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 19499
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_095.json",
+      "import": "import/03_trau_chuot/rules/rules_095.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 19642
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_096.json",
+      "import": "import/03_trau_chuot/rules/rules_096.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 20178
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_097.json",
+      "import": "import/03_trau_chuot/rules/rules_097.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20083
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_098.json",
+      "import": "import/03_trau_chuot/rules/rules_098.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 19124
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_099.json",
+      "import": "import/03_trau_chuot/rules/rules_099.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 20271
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_100.json",
+      "import": "import/03_trau_chuot/rules/rules_100.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19746
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_101.json",
+      "import": "import/03_trau_chuot/rules/rules_101.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19409
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_102.json",
+      "import": "import/03_trau_chuot/rules/rules_102.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 19953
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_103.json",
+      "import": "import/03_trau_chuot/rules/rules_103.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20563
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_104.json",
+      "import": "import/03_trau_chuot/rules/rules_104.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19520
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_105.json",
+      "import": "import/03_trau_chuot/rules/rules_105.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20576
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_106.json",
+      "import": "import/03_trau_chuot/rules/rules_106.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 19900
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_107.json",
+      "import": "import/03_trau_chuot/rules/rules_107.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20375
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_108.json",
+      "import": "import/03_trau_chuot/rules/rules_108.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19567
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_109.json",
+      "import": "import/03_trau_chuot/rules/rules_109.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20515
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_110.json",
+      "import": "import/03_trau_chuot/rules/rules_110.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 19939
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_111.json",
+      "import": "import/03_trau_chuot/rules/rules_111.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19570
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_112.json",
+      "import": "import/03_trau_chuot/rules/rules_112.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 19089
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_113.json",
+      "import": "import/03_trau_chuot/rules/rules_113.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20723
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_114.json",
+      "import": "import/03_trau_chuot/rules/rules_114.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20150
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_115.json",
+      "import": "import/03_trau_chuot/rules/rules_115.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19116
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_116.json",
+      "import": "import/03_trau_chuot/rules/rules_116.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20711
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_117.json",
+      "import": "import/03_trau_chuot/rules/rules_117.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 20053
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_118.json",
+      "import": "import/03_trau_chuot/rules/rules_118.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20231
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_119.json",
+      "import": "import/03_trau_chuot/rules/rules_119.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20497
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_120.json",
+      "import": "import/03_trau_chuot/rules/rules_120.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20645
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_121.json",
+      "import": "import/03_trau_chuot/rules/rules_121.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20415
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_122.json",
+      "import": "import/03_trau_chuot/rules/rules_122.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20576
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_123.json",
+      "import": "import/03_trau_chuot/rules/rules_123.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20308
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_124.json",
+      "import": "import/03_trau_chuot/rules/rules_124.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20616
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_125.json",
+      "import": "import/03_trau_chuot/rules/rules_125.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20039
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_126.json",
+      "import": "import/03_trau_chuot/rules/rules_126.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20238
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_127.json",
+      "import": "import/03_trau_chuot/rules/rules_127.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 19724
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_128.json",
+      "import": "import/03_trau_chuot/rules/rules_128.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20216
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_129.json",
+      "import": "import/03_trau_chuot/rules/rules_129.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19005
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_130.json",
+      "import": "import/03_trau_chuot/rules/rules_130.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 20256
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_131.json",
+      "import": "import/03_trau_chuot/rules/rules_131.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 20015
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_132.json",
+      "import": "import/03_trau_chuot/rules/rules_132.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20164
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_133.json",
+      "import": "import/03_trau_chuot/rules/rules_133.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19839
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_134.json",
+      "import": "import/03_trau_chuot/rules/rules_134.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19829
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_135.json",
+      "import": "import/03_trau_chuot/rules/rules_135.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20700
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_136.json",
+      "import": "import/03_trau_chuot/rules/rules_136.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 19440
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_137.json",
+      "import": "import/03_trau_chuot/rules/rules_137.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19024
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_138.json",
+      "import": "import/03_trau_chuot/rules/rules_138.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 19938
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_139.json",
+      "import": "import/03_trau_chuot/rules/rules_139.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20834
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_140.json",
+      "import": "import/03_trau_chuot/rules/rules_140.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19810
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_141.json",
+      "import": "import/03_trau_chuot/rules/rules_141.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 19458
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_142.json",
+      "import": "import/03_trau_chuot/rules/rules_142.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20109
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_143.json",
+      "import": "import/03_trau_chuot/rules/rules_143.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20020
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_144.json",
+      "import": "import/03_trau_chuot/rules/rules_144.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20516
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_145.json",
+      "import": "import/03_trau_chuot/rules/rules_145.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 20830
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_146.json",
+      "import": "import/03_trau_chuot/rules/rules_146.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20893
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_147.json",
+      "import": "import/03_trau_chuot/rules/rules_147.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 20049
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_148.json",
+      "import": "import/03_trau_chuot/rules/rules_148.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20102
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_149.json",
+      "import": "import/03_trau_chuot/rules/rules_149.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19451
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_150.json",
+      "import": "import/03_trau_chuot/rules/rules_150.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20464
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_151.json",
+      "import": "import/03_trau_chuot/rules/rules_151.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20237
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_152.json",
+      "import": "import/03_trau_chuot/rules/rules_152.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 20005
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_153.json",
+      "import": "import/03_trau_chuot/rules/rules_153.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19283
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_154.json",
+      "import": "import/03_trau_chuot/rules/rules_154.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20337
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_155.json",
+      "import": "import/03_trau_chuot/rules/rules_155.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20026
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_156.json",
+      "import": "import/03_trau_chuot/rules/rules_156.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 21050
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_157.json",
+      "import": "import/03_trau_chuot/rules/rules_157.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20631
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_158.json",
+      "import": "import/03_trau_chuot/rules/rules_158.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 20981
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_159.json",
+      "import": "import/03_trau_chuot/rules/rules_159.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 19778
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_160.json",
+      "import": "import/03_trau_chuot/rules/rules_160.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19376
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_161.json",
+      "import": "import/03_trau_chuot/rules/rules_161.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 18895
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_162.json",
+      "import": "import/03_trau_chuot/rules/rules_162.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 19257
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_163.json",
+      "import": "import/03_trau_chuot/rules/rules_163.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19019
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_164.json",
+      "import": "import/03_trau_chuot/rules/rules_164.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 20235
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_165.json",
+      "import": "import/03_trau_chuot/rules/rules_165.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 17961
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_166.json",
+      "import": "import/03_trau_chuot/rules/rules_166.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20424
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_167.json",
+      "import": "import/03_trau_chuot/rules/rules_167.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19952
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_168.json",
+      "import": "import/03_trau_chuot/rules/rules_168.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20774
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_169.json",
+      "import": "import/03_trau_chuot/rules/rules_169.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19887
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_170.json",
+      "import": "import/03_trau_chuot/rules/rules_170.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19894
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_171.json",
+      "import": "import/03_trau_chuot/rules/rules_171.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19988
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_172.json",
+      "import": "import/03_trau_chuot/rules/rules_172.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19707
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_173.json",
+      "import": "import/03_trau_chuot/rules/rules_173.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 20,
+      "chars": 19637
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_174.json",
+      "import": "import/03_trau_chuot/rules/rules_174.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 20455
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_175.json",
+      "import": "import/03_trau_chuot/rules/rules_175.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 14,
+      "chars": 19029
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_176.json",
+      "import": "import/03_trau_chuot/rules/rules_176.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19442
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_177.json",
+      "import": "import/03_trau_chuot/rules/rules_177.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19901
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_178.json",
+      "import": "import/03_trau_chuot/rules/rules_178.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 18643
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_179.json",
+      "import": "import/03_trau_chuot/rules/rules_179.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20706
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_180.json",
+      "import": "import/03_trau_chuot/rules/rules_180.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19870
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_181.json",
+      "import": "import/03_trau_chuot/rules/rules_181.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 21738
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_182.json",
+      "import": "import/03_trau_chuot/rules/rules_182.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 19937
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_183.json",
+      "import": "import/03_trau_chuot/rules/rules_183.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 20655
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_184.json",
+      "import": "import/03_trau_chuot/rules/rules_184.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 18970
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_185.json",
+      "import": "import/03_trau_chuot/rules/rules_185.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20198
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_186.json",
+      "import": "import/03_trau_chuot/rules/rules_186.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20220
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_187.json",
+      "import": "import/03_trau_chuot/rules/rules_187.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20386
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_188.json",
+      "import": "import/03_trau_chuot/rules/rules_188.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20601
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_189.json",
+      "import": "import/03_trau_chuot/rules/rules_189.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20600
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_190.json",
+      "import": "import/03_trau_chuot/rules/rules_190.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 20119
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_191.json",
+      "import": "import/03_trau_chuot/rules/rules_191.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 19070
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_192.json",
+      "import": "import/03_trau_chuot/rules/rules_192.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 19606
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_193.json",
+      "import": "import/03_trau_chuot/rules/rules_193.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20002
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_194.json",
+      "import": "import/03_trau_chuot/rules/rules_194.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 19403
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_195.json",
+      "import": "import/03_trau_chuot/rules/rules_195.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 19621
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_196.json",
+      "import": "import/03_trau_chuot/rules/rules_196.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20429
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_197.json",
+      "import": "import/03_trau_chuot/rules/rules_197.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 21113
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_198.json",
+      "import": "import/03_trau_chuot/rules/rules_198.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 19218
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_199.json",
+      "import": "import/03_trau_chuot/rules/rules_199.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 19878
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_200.json",
+      "import": "import/03_trau_chuot/rules/rules_200.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19727
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_201.json",
+      "import": "import/03_trau_chuot/rules/rules_201.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 18814
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_202.json",
+      "import": "import/03_trau_chuot/rules/rules_202.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 20370
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_203.json",
+      "import": "import/03_trau_chuot/rules/rules_203.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 18818
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_204.json",
+      "import": "import/03_trau_chuot/rules/rules_204.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20466
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_205.json",
+      "import": "import/03_trau_chuot/rules/rules_205.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20384
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_206.json",
+      "import": "import/03_trau_chuot/rules/rules_206.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20243
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_207.json",
+      "import": "import/03_trau_chuot/rules/rules_207.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 20011
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_208.json",
+      "import": "import/03_trau_chuot/rules/rules_208.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 19520
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_209.json",
+      "import": "import/03_trau_chuot/rules/rules_209.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20133
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_210.json",
+      "import": "import/03_trau_chuot/rules/rules_210.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20267
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_211.json",
+      "import": "import/03_trau_chuot/rules/rules_211.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 19903
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_212.json",
+      "import": "import/03_trau_chuot/rules/rules_212.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 50,
+      "chars": 21385
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_213.json",
+      "import": "import/03_trau_chuot/rules/rules_213.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20874
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_214.json",
+      "import": "import/03_trau_chuot/rules/rules_214.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 54,
+      "chars": 21456
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_215.json",
+      "import": "import/03_trau_chuot/rules/rules_215.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20333
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_216.json",
+      "import": "import/03_trau_chuot/rules/rules_216.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 50,
+      "chars": 21431
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_217.json",
+      "import": "import/03_trau_chuot/rules/rules_217.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 20490
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_218.json",
+      "import": "import/03_trau_chuot/rules/rules_218.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20105
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_219.json",
+      "import": "import/03_trau_chuot/rules/rules_219.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20210
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_220.json",
+      "import": "import/03_trau_chuot/rules/rules_220.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 54,
+      "chars": 20993
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_221.json",
+      "import": "import/03_trau_chuot/rules/rules_221.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 59,
+      "chars": 21163
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_222.json",
+      "import": "import/03_trau_chuot/rules/rules_222.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 20966
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_223.json",
+      "import": "import/03_trau_chuot/rules/rules_223.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 21006
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_224.json",
+      "import": "import/03_trau_chuot/rules/rules_224.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 50,
+      "chars": 20597
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_225.json",
+      "import": "import/03_trau_chuot/rules/rules_225.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 49,
+      "chars": 20331
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_226.json",
+      "import": "import/03_trau_chuot/rules/rules_226.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 20008
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_227.json",
+      "import": "import/03_trau_chuot/rules/rules_227.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20816
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_228.json",
+      "import": "import/03_trau_chuot/rules/rules_228.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20352
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_229.json",
+      "import": "import/03_trau_chuot/rules/rules_229.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 20372
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_230.json",
+      "import": "import/03_trau_chuot/rules/rules_230.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20081
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_231.json",
+      "import": "import/03_trau_chuot/rules/rules_231.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 21089
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_232.json",
+      "import": "import/03_trau_chuot/rules/rules_232.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20674
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_233.json",
+      "import": "import/03_trau_chuot/rules/rules_233.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20125
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_234.json",
+      "import": "import/03_trau_chuot/rules/rules_234.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 73,
+      "chars": 21862
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_235.json",
+      "import": "import/03_trau_chuot/rules/rules_235.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20434
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_236.json",
+      "import": "import/03_trau_chuot/rules/rules_236.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20671
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_237.json",
+      "import": "import/03_trau_chuot/rules/rules_237.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 53,
+      "chars": 20541
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_238.json",
+      "import": "import/03_trau_chuot/rules/rules_238.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20288
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_239.json",
+      "import": "import/03_trau_chuot/rules/rules_239.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20559
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_240.json",
+      "import": "import/03_trau_chuot/rules/rules_240.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 21167
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_241.json",
+      "import": "import/03_trau_chuot/rules/rules_241.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20598
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_242.json",
+      "import": "import/03_trau_chuot/rules/rules_242.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 51,
+      "chars": 21167
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_243.json",
+      "import": "import/03_trau_chuot/rules/rules_243.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 19729
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_244.json",
+      "import": "import/03_trau_chuot/rules/rules_244.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20077
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_245.json",
+      "import": "import/03_trau_chuot/rules/rules_245.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20622
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_246.json",
+      "import": "import/03_trau_chuot/rules/rules_246.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19988
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_247.json",
+      "import": "import/03_trau_chuot/rules/rules_247.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20156
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_248.json",
+      "import": "import/03_trau_chuot/rules/rules_248.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 21184
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_249.json",
+      "import": "import/03_trau_chuot/rules/rules_249.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20822
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_250.json",
+      "import": "import/03_trau_chuot/rules/rules_250.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 40,
+      "chars": 21011
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_251.json",
+      "import": "import/03_trau_chuot/rules/rules_251.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19649
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_252.json",
+      "import": "import/03_trau_chuot/rules/rules_252.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 20821
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_253.json",
+      "import": "import/03_trau_chuot/rules/rules_253.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20254
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_254.json",
+      "import": "import/03_trau_chuot/rules/rules_254.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20917
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_255.json",
+      "import": "import/03_trau_chuot/rules/rules_255.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 20601
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_256.json",
+      "import": "import/03_trau_chuot/rules/rules_256.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19969
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_257.json",
+      "import": "import/03_trau_chuot/rules/rules_257.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20630
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_258.json",
+      "import": "import/03_trau_chuot/rules/rules_258.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20400
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_259.json",
+      "import": "import/03_trau_chuot/rules/rules_259.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19812
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_260.json",
+      "import": "import/03_trau_chuot/rules/rules_260.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20983
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_261.json",
+      "import": "import/03_trau_chuot/rules/rules_261.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 19995
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_262.json",
+      "import": "import/03_trau_chuot/rules/rules_262.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19654
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_263.json",
+      "import": "import/03_trau_chuot/rules/rules_263.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 19613
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_264.json",
+      "import": "import/03_trau_chuot/rules/rules_264.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 20137
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_265.json",
+      "import": "import/03_trau_chuot/rules/rules_265.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20904
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_266.json",
+      "import": "import/03_trau_chuot/rules/rules_266.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19572
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_267.json",
+      "import": "import/03_trau_chuot/rules/rules_267.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19610
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_268.json",
+      "import": "import/03_trau_chuot/rules/rules_268.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19769
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_269.json",
+      "import": "import/03_trau_chuot/rules/rules_269.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19982
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_270.json",
+      "import": "import/03_trau_chuot/rules/rules_270.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 19808
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_271.json",
+      "import": "import/03_trau_chuot/rules/rules_271.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 20700
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_272.json",
+      "import": "import/03_trau_chuot/rules/rules_272.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20745
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_273.json",
+      "import": "import/03_trau_chuot/rules/rules_273.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 19218
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_274.json",
+      "import": "import/03_trau_chuot/rules/rules_274.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 21448
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_275.json",
+      "import": "import/03_trau_chuot/rules/rules_275.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20650
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_276.json",
+      "import": "import/03_trau_chuot/rules/rules_276.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 18991
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_277.json",
+      "import": "import/03_trau_chuot/rules/rules_277.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 20395
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_278.json",
+      "import": "import/03_trau_chuot/rules/rules_278.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 20553
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_279.json",
+      "import": "import/03_trau_chuot/rules/rules_279.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19616
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_280.json",
+      "import": "import/03_trau_chuot/rules/rules_280.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19847
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_281.json",
+      "import": "import/03_trau_chuot/rules/rules_281.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19645
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_282.json",
+      "import": "import/03_trau_chuot/rules/rules_282.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20009
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_283.json",
+      "import": "import/03_trau_chuot/rules/rules_283.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19939
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_284.json",
+      "import": "import/03_trau_chuot/rules/rules_284.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 11,
+      "chars": 18510
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_285.json",
+      "import": "import/03_trau_chuot/rules/rules_285.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 9,
+      "chars": 17339
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_286.json",
+      "import": "import/03_trau_chuot/rules/rules_286.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 14,
+      "chars": 19338
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_287.json",
+      "import": "import/03_trau_chuot/rules/rules_287.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 19656
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_288.json",
+      "import": "import/03_trau_chuot/rules/rules_288.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 66,
+      "chars": 22108
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_289.json",
+      "import": "import/03_trau_chuot/rules/rules_289.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 19555
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_290.json",
+      "import": "import/03_trau_chuot/rules/rules_290.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 20083
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_291.json",
+      "import": "import/03_trau_chuot/rules/rules_291.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19378
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_292.json",
+      "import": "import/03_trau_chuot/rules/rules_292.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 19966
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_293.json",
+      "import": "import/03_trau_chuot/rules/rules_293.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20100
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_294.json",
+      "import": "import/03_trau_chuot/rules/rules_294.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19758
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_295.json",
+      "import": "import/03_trau_chuot/rules/rules_295.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 20688
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_296.json",
+      "import": "import/03_trau_chuot/rules/rules_296.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20680
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_297.json",
+      "import": "import/03_trau_chuot/rules/rules_297.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20918
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_298.json",
+      "import": "import/03_trau_chuot/rules/rules_298.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 21112
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_299.json",
+      "import": "import/03_trau_chuot/rules/rules_299.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20578
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_300.json",
+      "import": "import/03_trau_chuot/rules/rules_300.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20291
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_301.json",
+      "import": "import/03_trau_chuot/rules/rules_301.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20913
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_302.json",
+      "import": "import/03_trau_chuot/rules/rules_302.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 20256
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_303.json",
+      "import": "import/03_trau_chuot/rules/rules_303.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20876
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_304.json",
+      "import": "import/03_trau_chuot/rules/rules_304.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 70,
+      "chars": 22581
+    },
+    {
+      "export": "export/03_trau_chuot/rules/rules_305.json",
+      "import": "import/03_trau_chuot/rules/rules_305.json",
+      "source": "data/campaign/rules.csv",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 12084
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_001.json",
+      "import": "import/03_trau_chuot/askonia/askonia_001.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 64,
+      "chars": 21216
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_002.json",
+      "import": "import/03_trau_chuot/askonia/askonia_002.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 21202
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_003.json",
+      "import": "import/03_trau_chuot/askonia/askonia_003.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 21452
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_004.json",
+      "import": "import/03_trau_chuot/askonia/askonia_004.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20765
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_005.json",
+      "import": "import/03_trau_chuot/askonia/askonia_005.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 21605
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_006.json",
+      "import": "import/03_trau_chuot/askonia/askonia_006.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 20964
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_007.json",
+      "import": "import/03_trau_chuot/askonia/askonia_007.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 21401
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_008.json",
+      "import": "import/03_trau_chuot/askonia/askonia_008.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20620
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_009.json",
+      "import": "import/03_trau_chuot/askonia/askonia_009.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 21658
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_010.json",
+      "import": "import/03_trau_chuot/askonia/askonia_010.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20977
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_011.json",
+      "import": "import/03_trau_chuot/askonia/askonia_011.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20689
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_012.json",
+      "import": "import/03_trau_chuot/askonia/askonia_012.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20943
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_013.json",
+      "import": "import/03_trau_chuot/askonia/askonia_013.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 21052
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_014.json",
+      "import": "import/03_trau_chuot/askonia/askonia_014.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 19237
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_015.json",
+      "import": "import/03_trau_chuot/askonia/askonia_015.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 19913
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_016.json",
+      "import": "import/03_trau_chuot/askonia/askonia_016.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19696
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_017.json",
+      "import": "import/03_trau_chuot/askonia/askonia_017.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 54,
+      "chars": 21233
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_018.json",
+      "import": "import/03_trau_chuot/askonia/askonia_018.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 19122
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_019.json",
+      "import": "import/03_trau_chuot/askonia/askonia_019.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 77,
+      "chars": 22718
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_020.json",
+      "import": "import/03_trau_chuot/askonia/askonia_020.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 20724
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_021.json",
+      "import": "import/03_trau_chuot/askonia/askonia_021.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 21371
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_022.json",
+      "import": "import/03_trau_chuot/askonia/askonia_022.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 50,
+      "chars": 20839
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_023.json",
+      "import": "import/03_trau_chuot/askonia/askonia_023.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20539
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_024.json",
+      "import": "import/03_trau_chuot/askonia/askonia_024.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20814
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_025.json",
+      "import": "import/03_trau_chuot/askonia/askonia_025.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20349
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_026.json",
+      "import": "import/03_trau_chuot/askonia/askonia_026.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 21081
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_027.json",
+      "import": "import/03_trau_chuot/askonia/askonia_027.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 19365
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_028.json",
+      "import": "import/03_trau_chuot/askonia/askonia_028.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20699
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_029.json",
+      "import": "import/03_trau_chuot/askonia/askonia_029.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 21151
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_030.json",
+      "import": "import/03_trau_chuot/askonia/askonia_030.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 49,
+      "chars": 21427
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_031.json",
+      "import": "import/03_trau_chuot/askonia/askonia_031.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 19,
+      "chars": 19806
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_032.json",
+      "import": "import/03_trau_chuot/askonia/askonia_032.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 20633
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_033.json",
+      "import": "import/03_trau_chuot/askonia/askonia_033.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 21265
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_034.json",
+      "import": "import/03_trau_chuot/askonia/askonia_034.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 20410
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_035.json",
+      "import": "import/03_trau_chuot/askonia/askonia_035.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 20912
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_036.json",
+      "import": "import/03_trau_chuot/askonia/askonia_036.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 49,
+      "chars": 21696
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_037.json",
+      "import": "import/03_trau_chuot/askonia/askonia_037.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 60,
+      "chars": 21841
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_038.json",
+      "import": "import/03_trau_chuot/askonia/askonia_038.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20355
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_039.json",
+      "import": "import/03_trau_chuot/askonia/askonia_039.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20741
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_040.json",
+      "import": "import/03_trau_chuot/askonia/askonia_040.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 47,
+      "chars": 20896
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_041.json",
+      "import": "import/03_trau_chuot/askonia/askonia_041.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 57,
+      "chars": 21609
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_042.json",
+      "import": "import/03_trau_chuot/askonia/askonia_042.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 20581
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_043.json",
+      "import": "import/03_trau_chuot/askonia/askonia_043.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 20837
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_044.json",
+      "import": "import/03_trau_chuot/askonia/askonia_044.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 53,
+      "chars": 21083
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_045.json",
+      "import": "import/03_trau_chuot/askonia/askonia_045.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 52,
+      "chars": 21809
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_046.json",
+      "import": "import/03_trau_chuot/askonia/askonia_046.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 19133
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_047.json",
+      "import": "import/03_trau_chuot/askonia/askonia_047.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 51,
+      "chars": 21192
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_048.json",
+      "import": "import/03_trau_chuot/askonia/askonia_048.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 40,
+      "chars": 20961
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_049.json",
+      "import": "import/03_trau_chuot/askonia/askonia_049.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20474
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_050.json",
+      "import": "import/03_trau_chuot/askonia/askonia_050.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20614
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_051.json",
+      "import": "import/03_trau_chuot/askonia/askonia_051.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 21072
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_052.json",
+      "import": "import/03_trau_chuot/askonia/askonia_052.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20854
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_053.json",
+      "import": "import/03_trau_chuot/askonia/askonia_053.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20927
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_054.json",
+      "import": "import/03_trau_chuot/askonia/askonia_054.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20572
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_055.json",
+      "import": "import/03_trau_chuot/askonia/askonia_055.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20715
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_056.json",
+      "import": "import/03_trau_chuot/askonia/askonia_056.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 19960
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_057.json",
+      "import": "import/03_trau_chuot/askonia/askonia_057.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 20814
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_058.json",
+      "import": "import/03_trau_chuot/askonia/askonia_058.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 88,
+      "chars": 22186
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_059.json",
+      "import": "import/03_trau_chuot/askonia/askonia_059.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20389
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_060.json",
+      "import": "import/03_trau_chuot/askonia/askonia_060.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20332
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_061.json",
+      "import": "import/03_trau_chuot/askonia/askonia_061.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 20190
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_062.json",
+      "import": "import/03_trau_chuot/askonia/askonia_062.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 21212
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_063.json",
+      "import": "import/03_trau_chuot/askonia/askonia_063.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 21083
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_064.json",
+      "import": "import/03_trau_chuot/askonia/askonia_064.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20689
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_065.json",
+      "import": "import/03_trau_chuot/askonia/askonia_065.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20873
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_066.json",
+      "import": "import/03_trau_chuot/askonia/askonia_066.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 21209
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_067.json",
+      "import": "import/03_trau_chuot/askonia/askonia_067.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 51,
+      "chars": 21476
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_068.json",
+      "import": "import/03_trau_chuot/askonia/askonia_068.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 48,
+      "chars": 21143
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_069.json",
+      "import": "import/03_trau_chuot/askonia/askonia_069.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 22,
+      "chars": 20405
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_070.json",
+      "import": "import/03_trau_chuot/askonia/askonia_070.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20596
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_071.json",
+      "import": "import/03_trau_chuot/askonia/askonia_071.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 21221
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_072.json",
+      "import": "import/03_trau_chuot/askonia/askonia_072.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 21238
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_073.json",
+      "import": "import/03_trau_chuot/askonia/askonia_073.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20762
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_074.json",
+      "import": "import/03_trau_chuot/askonia/askonia_074.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20611
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_075.json",
+      "import": "import/03_trau_chuot/askonia/askonia_075.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20383
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_076.json",
+      "import": "import/03_trau_chuot/askonia/askonia_076.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 41,
+      "chars": 21338
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_077.json",
+      "import": "import/03_trau_chuot/askonia/askonia_077.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20249
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_078.json",
+      "import": "import/03_trau_chuot/askonia/askonia_078.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20448
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_079.json",
+      "import": "import/03_trau_chuot/askonia/askonia_079.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20694
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_080.json",
+      "import": "import/03_trau_chuot/askonia/askonia_080.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20460
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_081.json",
+      "import": "import/03_trau_chuot/askonia/askonia_081.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20794
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_082.json",
+      "import": "import/03_trau_chuot/askonia/askonia_082.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 21142
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_083.json",
+      "import": "import/03_trau_chuot/askonia/askonia_083.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 53,
+      "chars": 21215
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_084.json",
+      "import": "import/03_trau_chuot/askonia/askonia_084.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20148
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_085.json",
+      "import": "import/03_trau_chuot/askonia/askonia_085.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20926
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_086.json",
+      "import": "import/03_trau_chuot/askonia/askonia_086.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 19834
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_087.json",
+      "import": "import/03_trau_chuot/askonia/askonia_087.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 37,
+      "chars": 20715
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_088.json",
+      "import": "import/03_trau_chuot/askonia/askonia_088.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20376
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_089.json",
+      "import": "import/03_trau_chuot/askonia/askonia_089.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 49,
+      "chars": 20814
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_090.json",
+      "import": "import/03_trau_chuot/askonia/askonia_090.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20864
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_091.json",
+      "import": "import/03_trau_chuot/askonia/askonia_091.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20235
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_092.json",
+      "import": "import/03_trau_chuot/askonia/askonia_092.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 24,
+      "chars": 20093
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_093.json",
+      "import": "import/03_trau_chuot/askonia/askonia_093.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 40,
+      "chars": 20766
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_094.json",
+      "import": "import/03_trau_chuot/askonia/askonia_094.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 44,
+      "chars": 20980
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_095.json",
+      "import": "import/03_trau_chuot/askonia/askonia_095.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20232
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_096.json",
+      "import": "import/03_trau_chuot/askonia/askonia_096.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 43,
+      "chars": 20803
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_097.json",
+      "import": "import/03_trau_chuot/askonia/askonia_097.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 46,
+      "chars": 20395
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_098.json",
+      "import": "import/03_trau_chuot/askonia/askonia_098.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20784
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_099.json",
+      "import": "import/03_trau_chuot/askonia/askonia_099.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 29,
+      "chars": 20487
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_100.json",
+      "import": "import/03_trau_chuot/askonia/askonia_100.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20324
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_101.json",
+      "import": "import/03_trau_chuot/askonia/askonia_101.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 39,
+      "chars": 21340
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_102.json",
+      "import": "import/03_trau_chuot/askonia/askonia_102.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 45,
+      "chars": 20705
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_103.json",
+      "import": "import/03_trau_chuot/askonia/askonia_103.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 34,
+      "chars": 19702
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_104.json",
+      "import": "import/03_trau_chuot/askonia/askonia_104.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 25,
+      "chars": 20633
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_105.json",
+      "import": "import/03_trau_chuot/askonia/askonia_105.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 15,
+      "chars": 20050
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_106.json",
+      "import": "import/03_trau_chuot/askonia/askonia_106.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 13,
+      "chars": 19336
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_107.json",
+      "import": "import/03_trau_chuot/askonia/askonia_107.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 14,
+      "chars": 19683
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_108.json",
+      "import": "import/03_trau_chuot/askonia/askonia_108.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 21,
+      "chars": 19246
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_109.json",
+      "import": "import/03_trau_chuot/askonia/askonia_109.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 33,
+      "chars": 20766
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_110.json",
+      "import": "import/03_trau_chuot/askonia/askonia_110.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20650
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_111.json",
+      "import": "import/03_trau_chuot/askonia/askonia_111.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 26,
+      "chars": 20471
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_112.json",
+      "import": "import/03_trau_chuot/askonia/askonia_112.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20450
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_113.json",
+      "import": "import/03_trau_chuot/askonia/askonia_113.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20961
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_114.json",
+      "import": "import/03_trau_chuot/askonia/askonia_114.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20485
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_115.json",
+      "import": "import/03_trau_chuot/askonia/askonia_115.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20350
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_116.json",
+      "import": "import/03_trau_chuot/askonia/askonia_116.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 31,
+      "chars": 20702
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_117.json",
+      "import": "import/03_trau_chuot/askonia/askonia_117.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20449
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_118.json",
+      "import": "import/03_trau_chuot/askonia/askonia_118.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20313
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_119.json",
+      "import": "import/03_trau_chuot/askonia/askonia_119.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20239
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_120.json",
+      "import": "import/03_trau_chuot/askonia/askonia_120.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 32,
+      "chars": 20690
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_121.json",
+      "import": "import/03_trau_chuot/askonia/askonia_121.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 36,
+      "chars": 20691
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_122.json",
+      "import": "import/03_trau_chuot/askonia/askonia_122.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 30,
+      "chars": 20749
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_123.json",
+      "import": "import/03_trau_chuot/askonia/askonia_123.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 53,
+      "chars": 21078
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_124.json",
+      "import": "import/03_trau_chuot/askonia/askonia_124.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 23,
+      "chars": 20237
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_125.json",
+      "import": "import/03_trau_chuot/askonia/askonia_125.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 42,
+      "chars": 20713
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_126.json",
+      "import": "import/03_trau_chuot/askonia/askonia_126.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 28,
+      "chars": 20741
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_127.json",
+      "import": "import/03_trau_chuot/askonia/askonia_127.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 20303
+    },
+    {
+      "export": "export/03_trau_chuot/askonia/askonia_128.json",
+      "import": "import/03_trau_chuot/askonia/askonia_128.json",
+      "source": "data/campaign/rules/askoniaCrisis2.csv",
+      "mode": "polish_current",
+      "count": 17,
+      "chars": 12397
+    },
+    {
+      "export": "export/03_trau_chuot/missions/missions_001.json",
+      "import": "import/03_trau_chuot/missions/missions_001.json",
+      "source": "data/missions/*:text",
+      "mode": "polish_current",
+      "count": 9,
+      "chars": 18562
+    },
+    {
+      "export": "export/03_trau_chuot/missions/missions_002.json",
+      "import": "import/03_trau_chuot/missions/missions_002.json",
+      "source": "data/missions/*:text",
+      "mode": "polish_current",
+      "count": 10,
+      "chars": 15131
+    },
+    {
+      "export": "export/03_trau_chuot/missions/missions_003.json",
+      "import": "import/03_trau_chuot/missions/missions_003.json",
+      "source": "data/missions/*:text",
+      "mode": "polish_current",
+      "count": 8,
+      "chars": 14847
+    },
+    {
+      "export": "export/03_trau_chuot/missions/missions_004.json",
+      "import": "import/03_trau_chuot/missions/missions_004.json",
+      "source": "data/missions/*:text",
+      "mode": "polish_current",
+      "count": 5,
+      "chars": 13605
+    },
+    {
+      "export": "export/03_trau_chuot/skins/skins_001.json",
+      "import": "import/03_trau_chuot/skins/skins_001.json",
+      "source": "data/hulls/skins/*.skin:descriptionPrefix",
+      "mode": "polish_current",
+      "count": 38,
+      "chars": 20001
+    },
+    {
+      "export": "export/03_trau_chuot/skins/skins_002.json",
+      "import": "import/03_trau_chuot/skins/skins_002.json",
+      "source": "data/hulls/skins/*.skin:descriptionPrefix",
+      "mode": "polish_current",
+      "count": 27,
+      "chars": 12693
+    },
+    {
+      "export": "export/03_trau_chuot/labels/planet_lbl_001.json",
+      "import": "import/03_trau_chuot/labels/planet_lbl_001.json",
+      "source": "data/config/planets.json:name",
+      "mode": "polish_current",
+      "count": 35,
+      "chars": 3898
+    },
+    {
+      "export": "export/03_trau_chuot/labels/channel_lbl_001.json",
+      "import": "import/03_trau_chuot/labels/channel_lbl_001.json",
+      "source": "data/campaign/channels.json:labels",
+      "mode": "polish_current",
+      "count": 18,
+      "chars": 2320
+    },
+    {
+      "export": "export/03_trau_chuot/labels/entity_lbl_001.json",
+      "import": "import/03_trau_chuot/labels/entity_lbl_001.json",
+      "source": "data/config/custom_entities.json:labels",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 12235
+    },
+    {
+      "export": "export/03_trau_chuot/labels/entity_lbl_002.json",
+      "import": "import/03_trau_chuot/labels/entity_lbl_002.json",
+      "source": "data/config/custom_entities.json:labels",
+      "mode": "polish_current",
+      "count": 16,
+      "chars": 2082
+    },
+    {
+      "export": "export/03_trau_chuot/factions/factions_001.json",
+      "import": "import/03_trau_chuot/factions/factions_001.json",
+      "source": "data/world/factions/*",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 12928
+    },
+    {
+      "export": "export/03_trau_chuot/factions/factions_002.json",
+      "import": "import/03_trau_chuot/factions/factions_002.json",
+      "source": "data/world/factions/*",
+      "mode": "polish_current",
+      "count": 100,
+      "chars": 12968
+    },
+    {
+      "export": "export/03_trau_chuot/factions/factions_003.json",
+      "import": "import/03_trau_chuot/factions/factions_003.json",
+      "source": "data/world/factions/*",
+      "mode": "polish_current",
+      "count": 86,
+      "chars": 11260
     }
   ]
 }

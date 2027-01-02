@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_190",
+    "count": 22
+  },
+  "items": {
+    "extrBlurbBar1": {
+      "en": "A nervous cadet holding a drink approaches you, \"Um, captain. My uh- I mean, the $extr_manOrWoman over there wants a word.\" The cadet glances at a dark corner of the bar.",
+      "vi": "Một học viên sĩ quan vẻ mặt căng thẳng cầm ly rượu tiến lại gần bạn: \"À, thưa thuyền trưởng. Chỉ huy c- ý tôi là, $extr_manOrWoman ngồi đằng kia muốn nói vài lời.\" Cậu học viên liếc về một góc tối của quán bar."
+    },
+    "extrOfferOptionBar1": {
+      "opts_en": [
+        "Talk to the $extr_manOrWoman who ordered the cadet to apprehend you"
+      ],
+      "opts_vi": [
+        "Trò chuyện với $extr_manOrWoman đã sai cậu học viên chặn bạn lại"
+      ]
+    },
+    "extrBlurbBar2": {
+      "en": "A nervous cadet holding a drink approaches you, \"Um, captain. My uh- I mean, the $extr_manOrWoman over there wants a word.\" The cadet glances at a dark corner of the bar.",
+      "vi": "Một học viên sĩ quan vẻ mặt căng thẳng cầm ly rượu tiến lại gần bạn: \"À, thưa thuyền trưởng. Chỉ huy c- ý tôi là, $extr_manOrWoman ngồi đằng kia muốn nói vài lời.\" Cậu học viên liếc về một góc tối của quán bar."
+    },
+    "extrOfferOptionBar2": {
+      "opts_en": [
+        "Talk to the $extr_manOrWoman who ordered the cadet to apprehend you"
+      ],
+      "opts_vi": [
+        "Trò chuyện với $extr_manOrWoman đã sai cậu học viên chặn bạn lại"
+      ]
+    },
+    "extrBlurbBar3": {
+      "en": "A nervous cadet holding a drink approaches you, \"Um, captain. My uh- I mean, the $extr_manOrWoman over there wants a word.\" The cadet glances at a dark corner of the bar.",
+      "vi": "Một học viên sĩ quan vẻ mặt căng thẳng cầm ly rượu tiến lại gần bạn: \"À, thưa thuyền trưởng. Chỉ huy c- ý tôi là, $extr_manOrWoman ngồi đằng kia muốn nói vài lời.\" Cậu học viên liếc về một góc tối của quán bar."
+    },
+    "extrOfferOptionBar3": {
+      "opts_en": [
+        "Talk to the $extr_manOrWoman who ordered the cadet to apprehend you"
+      ],
+      "opts_vi": [
+        "Trò chuyện với $extr_manOrWoman đã sai cậu học viên chặn bạn lại"
+      ]
+    },
+    "extrOfferTextBar1": {
+      "en": "The $manOrWoman sits in the dark. $HeOrShe is dressed as a common tech, but speaks as though $heOrShe holds, or has held, command.\n\n\"Captain $playerName,\" $heOrShe says. \"My superiors recognize that your unique talents could serve our faction.\" There is no drink on the table, and no invitation to sit. \"We need an agent extracted from $extr_marketFactionArticle $extr_marketFaction colony $extr_marketOnOrAt $extr_marketName. A flagged taskforce cannot do this due to... political considerations. Our offer is $extr_reward credits.\"\n\n\"The oppo may be expecting you. We have intel on their defenses,\" the $manOrWoman places a datapad on the table for your inspection.\n\nYou quickly review the contents and estimate that you'd need around $extr_marines marines to carry off the operation.",
+      "vi": "$manOrWoman kia ngồi chìm trong bóng tối. Người đó mặc đồ thợ kỹ thuật bình thường, nhưng giọng nói lại mang uy quyền của người đang - hoặc từng - nắm quyền chỉ huy.\n\n\"Thuyền trưởng $playerName,\" đối phương cất tiếng. \"Cấp trên của tôi nhận thấy tài năng đặc thù của bạn có thể phục vụ phe chúng tôi.\" Trên bàn không hề có đồ uống, cũng chẳng có lời mời ngồi. \"Chúng tôi cần giải cứu một đặc vụ khỏi thuộc địa của $extr_marketFactionArticle $extr_marketFaction, $extr_marketOnOrAt $extr_marketName. Một biên đội chính quy không thể ra mặt vì những... cân nhắc chính trị. Chúng tôi trả bạn $extr_reward Credits.\"\n\n\"Đối phương có thể đang đợi sẵn bạn. Chúng tôi có tình báo về hệ thống phòng thủ của họ,\" $manOrWoman kia đặt một chiếc datapad lên bàn để bạn kiểm tra.\n\nBạn xem nhanh nội dung và ước tính cần khoảng $extr_marines thủy quân để thực hiện phi vụ.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "extrOfferTextContact1": {
+      "en": "\"Captain $playerName,\" $heOrShe says. \"As I said, we need the agent extracted from $extr_marketName. Command has authorized a payment of $extr_reward credits for a successful mission.\"\n\n\"The oppo may be expecting you. I suggest you go in quiet because, as you know, it's $extr_marketFactionArticle $extr_marketFaction colony. The situation is enough of a mess as it is.\" \n\n$HeOrShe pauses a moment. Some hidden frustration? \"We do, however, have a fair piece of intel on their defensive capabilities,\" $personLastName says, fingers moving rapidly to transfer a datafile for your inspection - a detailed tactical report.\n\nYou quickly review the contents and estimate that you'd need around $extr_marines marines to carry off the operation.",
+      "vi": "\"Thuyền trưởng $playerName,\" đối phương nói. \"Như tôi đã trình bày, chúng tôi cần đưa đặc vụ đó thoát khỏi $extr_marketName. Bộ chỉ huy đã phê duyệt khoản thanh toán $extr_reward Credits nếu nhiệm vụ thành công.\"\n\n\"Đối phương có thể đang chờ sẵn. Tôi khuyên bạn hành động kín đáo vì đó là thuộc địa của $extr_marketFactionArticle $extr_marketFaction. Tình hình vốn đã đủ rối ren rồi.\"\n\nNgười đó ngừng lại một lúc. Có vẻ đang cố nén bực bội. \"Dẫu sao, chúng tôi nắm khá nhiều thông tin về năng lực phòng thủ của họ,\" $personLastName nói, ngón tay thoăn thoắt truyền cho bạn một tập tin - bản báo cáo chiến thuật chi tiết.\n\nBạn xem nhanh nội dung và ước tính cần khoảng $extr_marines thủy quân để thực hiện chiến dịch.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "extrOfferTextBar2": {
+      "en": "The $manOrWoman sits in the dark at a table with no drink. $HeOrShe is dressed as a common tech, but speaks as though $heOrShe holds, or has held, command.\n\n\"Captain $playerName,\" $heOrShe says. \"One of our top agents infiltrated the retinue of a pirate warlord $extr_marketOnOrAt $extr_marketName. They have been apprehended. Extraction by any means is now our mission objective, though political considerations make use of the flagged navy in this operation... awkward. Our offer to you is $extr_reward credits for successful return of our agent.\"\n\n\"The pirates will be expecting you, but we have intel on their defenses,\" the $manOrWoman places a datapad on the table.\n\nYou quickly review the contents and estimate that around $extr_marines marines are needed to execute the operation.",
+      "vi": "$manOrWoman kia ngồi trong bóng tối trước chiếc bàn trống. Người đó mặc đồ thợ kỹ thuật bình thường, nhưng cách nói chuyện toát lên uy quyền của người chỉ huy.\n\n\"Thuyền trưởng $playerName,\" đối phương nói. \"Một trong những đặc vụ hàng đầu của chúng tôi đã thâm nhập vào đội tùy vệ của một trùm hải tặc $extr_marketOnOrAt $extr_marketName. Người đó đã bị bắt. Mục tiêu của chúng tôi là giải cứu bằng mọi giá, dù những cân nhắc chính trị khiến việc điều hạm đội chính quy vào đây trở nên... bất tiện. Chúng tôi trả $extr_reward Credits nếu bạn đưa đặc vụ trở về an toàn.\"\n\n\"Bọn Pirates chắc đang chờ bạn, nhưng chúng tôi có tình báo về phòng tuyến của chúng,\" $manOrWoman kia nói rồi đặt datapad lên bàn.\n\nBạn xem nhanh nội dung và ước tính cần khoảng $extr_marines thủy quân để thực hiện chiến dịch.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "extrOfferTextContact2": {
+      "en": "\"One of our agents infiltrated the retinue of a pirate warlord $extr_marketOnOrAt $extr_marketName. We know that they have been apprehended. Extraction by any means necessary is now our mission objective, and I believe you are best suited to carry out this mission.\" $HeOrShe sighs, \"We cannot use the flagged navy in this operation due to... politics. So we come to you. Retrieve the agent and we will pay you $extr_reward credits.\"\n\nWith a few taps at $hisOrHer console you receive an incoming data stream, \"Intel on the pirates' defenses. We won't be sending you in blind, at least.\"\n\nYou quickly review the intel and estimate that you'd need around $extr_marines marines to carry off this operation.",
+      "vi": "\"Một đặc vụ của chúng tôi đã thâm nhập vào đội tùy vệ của một lãnh chúa hải tặc $extr_marketOnOrAt $extr_marketName. Chúng tôi biết người đó đã bị bắt. Mục tiêu lúc này là giải cứu bằng mọi giá, và tôi tin bạn là người thích hợp nhất cho nhiệm vụ này.\" Đối phương thở dài. \"Vì... chuyện chính trị, chúng tôi không thể dùng hải quân chính quy. Vậy nên chúng tôi tìm đến bạn. Đưa được đặc vụ về, bạn sẽ nhận $extr_reward Credits.\"\n\nSau vài thao tác trên bảng điều khiển, một luồng dữ liệu gửi đến: \"Tình báo về hệ thống phòng thủ của Pirates. Ít nhất chúng tôi sẽ không để bạn xông vào mà chẳng biết gì.\"\n\nBạn xem nhanh tình báo và ước tính cần khoảng $extr_marines thủy quân để thực hiện chiến dịch.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "extrOfferTextBar3": {
+      "en": "The $manOrWoman sits in the dark at a table with no drink. $HeOrShe is dressed as a common tech, but speaks as though $heOrShe holds, or has held, command.\n\n\"Captain $playerName,\" $heOrShe says. \"One of our top agents infiltrated a militant Luddic sect $extr_marketOnOrAt $extr_marketName. They have been apprehended. Extraction by any means is now our mission objective, though religious considerations make use of the flagged navy in this operation... awkward. Our offer to you is $extr_reward credits for successful return of our agent.\"\n\n\"The Pathers will be expecting you, but we have intel on their defenses,\" the $manOrWoman places a datapad on the table.\n\nYou quickly review the contents and estimate that around $extr_marines marines are needed to execute the operation.",
+      "vi": "$manOrWoman kia ngồi trong bóng tối trước chiếc bàn trống. Người đó mặc đồ thợ kỹ thuật bình thường, nhưng giọng nói toát lên uy quyền của người đang hoặc từng nắm quyền chỉ huy.\n\n\"Thuyền trưởng $playerName,\" đối phương nói. \"Một trong những đặc vụ hàng đầu của chúng tôi đã thâm nhập vào một giáo phái Luddic hiếu chiến $extr_marketOnOrAt $extr_marketName. Người đó đã bị bắt. Mục tiêu lúc này là giải cứu bằng mọi giá, dù những cân nhắc tôn giáo khiến việc dùng hải quân chính quy trở nên... bất tiện. Chúng tôi trả $extr_reward Credits nếu bạn đưa đặc vụ về an toàn.\"\n\n\"Bọn Pathers chắc đang chờ bạn, nhưng chúng tôi có tình báo về phòng tuyến của chúng,\" $manOrWoman kia nói rồi đặt datapad lên bàn.\n\nBạn xem nhanh nội dung và ước tính cần khoảng $extr_marines thủy quân để thực hiện chiến dịch.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "extrOfferTextContact3": {
+      "en": "\"One of our agents infiltrated a militant Luddic sect $extr_marketOnOrAt $extr_marketName.\" $HeOrShe meets your eyes, \"Yes, Pathers. We know our agent was apprehended. Extraction by any means necessary is now our mission objective, and I believe you are best suited to carry out this mission.\" $HeOrShe sighs, \"We cannot use the flagged navy in this operation due to... religious considerations. So we come to you. Retrieve the agent and we will pay you $extr_reward credits.\"\n\nWith a few taps at $hisOrHer console you receive an incoming data stream, \"Intel on the Pathers' defenses. We won't be sending you in blind, at least.\"\n\nYou quickly review the intel and estimate that you'd need around $extr_marines marines to carry off this operation.",
+      "vi": "\"Một đặc vụ của chúng tôi đã cài cắm vào một giáo phái Luddic hiếu chiến $extr_marketOnOrAt $extr_marketName.\" Đối phương nhìn thẳng vào mắt bạn. \"Đúng vậy, Pathers. Chúng tôi biết đặc vụ của mình đã sa lưới. Mục tiêu là giải cứu bằng mọi giá, và tôi tin bạn phù hợp nhất với nhiệm vụ này.\" Người đó thở dài. \"Vì... những cân nhắc tôn giáo, chúng tôi không thể dùng hải quân chính quy. Vậy nên chúng tôi tìm đến bạn. Đưa được đặc vụ về, bạn sẽ nhận $extr_reward Credits.\"\n\nSau vài thao tác trên bảng điều khiển, một luồng dữ liệu gửi đến: \"Tình báo về phòng thủ của Pathers. Ít nhất chúng tôi sẽ không đẩy bạn vào đó mà chẳng biết gì.\"\n\nBạn xem nhanh tình báo và ước tính cần khoảng $extr_marines thủy quân cho chiến dịch này.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "extrRaidFinished1": {
+      "en": "You feel a twitch through the agrav plates as the assault shuttle docks. You nod your approval to the medic and marines escorting the rescued agent - they return a salute. The agent is too dazed to recognize you as their savior. \n\nNo matter.",
+      "vi": "Bạn cảm nhận một cú giật nhẹ qua các tấm phản trọng lực khi tàu đổ bộ cập bến. Bạn gật đầu tán thưởng với nhân viên quân y và đội thủy quân hộ tống đặc vụ vừa được giải cứu; họ chào nghiêm đáp lễ. Vị đặc vụ còn quá choáng váng để nhận ra bạn là ân nhân của mình.\n\nCũng chẳng sao."
+    },
+    "extrRaidFinished2": {
+      "en": "The extracted agent, bloodied but alive, is escorted to secure quarters by a medic and two guards. \n\nCurses and impotent oaths of vengeance come in over the comms. You nod to your comms officer, who terminates the open channel.",
+      "vi": "Vị đặc vụ được giải cứu, người đầy máu nhưng vẫn còn sống, được một nhân viên y tế và hai lính gác đưa thẳng vào phòng an ninh.\n\nNhững lời nguyền rủa và thề thốt trả thù bất lực dội tới qua kênh liên lạc. Bạn ra hiệu cho sĩ quan thông tin, người đó lập tức cắt đứt kênh mở."
+    },
+    "extrRaidFinished3": {
+      "en": "The extracted agent, exhausted, alive, and in need of a long shower is escorted to secure quarters by a medic and two guards. \n\nCurses and impotent oaths of vengeance come in over the comms. You nod to your comms officer, who terminates the open channel.",
+      "vi": "Vị đặc vụ được giải cứu, kiệt sức, vẫn còn thở và rất cần một trận tắm rửa sạch sẽ, được nhân viên y tế cùng hai lính gác hộ tống vào khoang an ninh.\n\nNhững lời chửi rủa và lời thề báo thù bất lực vang lên trên kênh liên lạc. Bạn gật đầu ra hiệu, sĩ quan thông tin lập tức tắt hẳn kênh mở."
+    },
+    "extr_barIntercept": {
+      "en": "The shuttle makes its final approach to the port district, the pilot overseeing small pings of attitude thrusters.\n\nYour comm link chimes. An incoming request appears - an encrypted voice-only connection from source unknown.",
+      "vi": "Chiếc tàu con thoi bắt đầu tiếp cận khu cảng, phi công khẽ chạm vào các ống đẩy điều chỉnh tư thế.\n\nThiết bị liên lạc của bạn reng chuông. Một yêu cầu kết nối đến - đường truyền thoại mã hóa không rõ nguồn gốc.",
+      "opts_en": [
+        "Accept the connection request",
+        "Ignore it and head to the bar"
+      ],
+      "opts_vi": [
+        "Chấp nhận yêu cầu kết nối",
+        "Bỏ qua và đi thẳng tới quán bar"
+      ]
+    },
+    "extr_barPickUp": {
+      "en": "You accept the comm request. A voice crackles from the staticy display of your TriPad.\n\n\"Captain $playerName. I know why you're really here. I believe you and I can resolve this situation personally, though I must remain anonymous due to political considerations.\"\n\n\"I recognize that your capability to employ deadly force is not insignificant. I wish to propose a path of least bloodshed.\"\n\n\"You will have to trust me, captain. And, naturally, I cannot simply give you what you want; it will come at the price of $extr_storyCost credits. I hope you find this an acceptable compromise, given the alternative.\"",
+      "vi": "Bạn mở kết nối. Một giọng nói rè rè vang lên từ màn hình đầy nhiễu của chiếc TriPad.\n\n\"Thuyền trưởng $playerName. Tôi biết lý do thực sự anh đến đây. Tôi tin anh và tôi có thể tự giải quyết việc này giữa hai chúng ta, dù tôi phải giữ ẩn danh vì những cân nhắc chính trị.\"\n\n\"Tôi hiểu khả năng dùng vũ lực sát thương của anh không hề tầm thường. Nhưng tôi muốn đề xuất một lối đi ít đổ máu nhất.\"\n\n\"Anh sẽ phải tin tôi, thuyền trưởng. Và tất nhiên, tôi không thể trao không thứ anh muốn; cái giá là $extr_storyCost Credits. Hy vọng anh thấy đây là một sự thỏa hiệp chấp nhận được so với lựa chọn còn lại.\"",
+      "opts_en": [
+        "Cooperate with the voice and pay the credits",
+        "Close the connection and head to the bar"
+      ],
+      "opts_vi": [
+        "Hợp tác với giọng nói và chuyển tiền",
+        "Ngắt kết nối và tiến về quán bar"
+      ]
+    },
+    "extr_barStoryOption1": {
+      "en": "The voice provides you with a numbered burner account for the credits transfer. \n\n\"Excellent, captain,\" the anonymized  voice says, \"I confirm receipt of your payment. From this point it'll take only a short time for the arrangements to be made.\"\n\nThe voice gives you instructions to head to a particular bar, $extr_barName, near the concourse. \"Goodbye, Captain $playerName,\" it says one last time.\n\nWith the sinking feeling that your target - and credits -might be further away from you with each passing minute, you enter the bar.",
+      "vi": "Đầu dây kia gửi cho bạn một tài khoản chuyển tiền dùng một lần có đánh số.\n\n\"Tuyệt vời, thuyền trưởng,\" giọng nói ẩn danh vang lên. \"Xác nhận đã nhận tiền. Từ giờ chỉ chờ thêm lát nữa là thu xếp xong.\"\n\nNgười đó dặn bạn tới quán bar $extr_barName gần sảnh chính. \"Tạm biệt, thuyền trưởng $playerName,\" giọng nói cất lên lần cuối.\n\nÔm theo cảm giác bất an rằng cả mục tiêu lẫn số Credits vừa bay có thể đang trôi xa dần từng phút, bạn bước vào quán bar.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "extr_barStoryOption2": {
+      "en": "The proprietor looks up as soon as you step into the dim tube-lit interior. \"Hey!\" You tense, at the tone. \"You can't just let your friend sleep here, I'm not running a hotel yeah?\" This must be $extr_barOwner.\n\n$extr_barOwner pulls you toward a dark end of the bar where a figure appears to be passed out drunk; a rad-reflective hood has fallen over their face. You pull it back, and it is indeed your extraction target. Looking a little pale, unconscious, and drooling, but the face matches your intel.\n\n\"I don't want any trouble, maybe your friend's on chems, I don't ask questions. But see, I took care of 'em right? No call to municipal. Now you take your friend and go now. Go, get out!\" He tries to shoo you toward the door as you lift the slack body.",
+      "vi": "Chủ quán ngẩng lên ngay khi bạn bước vào không gian tối mờ dưới ánh đèn ống leo lét. \"Này!\" Bạn bỗng căng người trước giọng điệu đó. \"Anh không thể cứ để bạn mình lăn ra ngủ ở đây được, tôi có mở khách sạn đâu hả?\" Hình như đây chính là $extr_barOwner.\n\n$extr_barOwner kéo bạn về phía góc tối của quán, nơi một bóng người như đang say quắc cần câu nằm bệt xuống; chiếc mũ trùm phản xạ bức xạ che lấp mặt người đó. Bạn lật mũ ra - đúng là mục tiêu giải cứu của bạn. Sắc mặt hơi tái nhợt, bất tỉnh nhân sự, khóe miệng còn ướt dãi, nhưng khuôn mặt khớp chính xác với hồ sơ tình báo.\n\n\"Tôi chẳng muốn rắc rối đâu, biết đâu bạn anh dính thuốc, tôi không hỏi han gì. Nhưng thấy đấy, tôi lo cho nó tử tế rồi phải không? Không hề báo an ninh trạm. Giờ anh xách bạn anh biến khỏi đây đi. Đi ngay, cút nhanh!\" Gã ra sức xua bạn về phía cửa khi bạn xốc cơ thể mềm nhũn kia lên."
+    },
+    "extr_barStoryOptionHubA": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "extr_barStoryOptionHubB": {
+      "opts_en": [
+        "\"Wait, how did you recognize me?\""
+      ],
+      "opts_vi": [
+        "\"Khoan đã, sao ông nhận ra tôi?\""
+      ]
+    },
+    "extr_barStoryOptionHubC": {
+      "opts_en": [
+        "\"How'd my 'friend' get here?\""
+      ],
+      "opts_vi": [
+        "\"Bằng cách nào mà 'bạn' tôi lại dạt đến đây?\""
+      ]
+    }
+  }
+}

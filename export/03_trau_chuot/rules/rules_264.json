@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_264",
+    "count": 21
+  },
+  "items": {
+    "ttcrBH_butSelDerelict": {
+      "en": "\"Oh then I must be the High Hegemon!\" $HeOrShe laughs. \"But, forgive me, forgive me - it's a virtue, you know; forgiveness,\" $heOrShe says. \"I'll check.\"\n\nThe $post turns and shouts, \"Peregrine, anything in the comms log about a contract recall?\"\n\n$HeOrShe looks back at the comms for a quick second to give you a skeptical smirk, then seems to listen carefully. There's some kind of shouted reply, impossible to make out through the crackle of the comms hardware.",
+      "vi": "\"Ồ thế thì tôi hẳn là High Hegemon mất!\" Người đó bật cười. \"Nhưng mà, thứ lỗi nhé, thứ lỗi nhé - tha thứ là một đức hạnh mà, ngươi biết đấy. Để tôi kiểm tra xem.\"\n\nViên $post quay người hét lên, \"Peregrine, có gì trong nhật ký liên lạc nói về lệnh thu hồi hợp đồng không?\"\n\nĐối phương quay lại màn hình thoáng chốc để ném cho bạn một nụ cười nhếch mép đầy hoài nghi, rồi có vẻ lắng nghe chăm chú. Vọng lại tiếng hét đáp trả nào đó, không sao nghe rõ qua tiếng lạo xạo của thiết bị liên lạc.",
+      "opts_en": [
+        "\"Well?\""
+      ],
+      "opts_vi": [
+        "\"Thế sao rồi?\""
+      ]
+    },
+    "ttcrBH_butSelDerelict2": {
+      "en": "\"Bad news.\"\n\n$HeOrShe shrugs, \"For you, anyway. I'll say a prayer once it's over, and I'll make it quick. Why, by next shift you'll be sipping tea with Ludd and the holy Pneuma! I'm almost jealous.\"\n\n$HeOrShe stretches, then sits back upright. \"Let's to it, shall we?\" ",
+      "vi": "\"Tin xấu đây.\"\n\nĐối phương nhún vai, \"Ít ra là đối với ngươi. Tôi sẽ cầu nguyện một lời sau khi xong việc, và tôi sẽ kết thúc thật nhanh thôi. Ôi chao, đến ca trực sau là ngươi đã được nhâm nhi trà cùng Ludd và thánh Pneuma rồi! Tôi gần như thấy ghen tị đấy.\"\n\nNgười đó vươn vai, rồi ngồi thẳng lưng trở lại. \"Bắt đầu thôi nhỉ?\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "ttcrBH_butSelDerelictFaith": {
+      "en": " $HeOrShe isn't even taken aback. \"For a large enough bounty, of course!\"\n\n\"I have a family, $playerBrotherOrSister. A very large family. And think of the good works! Mammon's lucre does much to soothe such suffering.\"\n\n$PersonName puts $hisOrHer hands together piously, \"I think - no, I have faith! - Ludd will understand.\" $HeOrShe closes $hisOrHer eyes to mutter a prayer through a beatific smile.",
+      "vi": "Đối phương thậm chí còn chẳng lấy làm bất ngờ. \"Nếu tiền thưởng đủ lớn thì dĩ nhiên rồi!\"\n\n\"Tôi có gia đình, $playerBrotherOrSister à. Một gia đình rất đông. Và hãy nghĩ tới những việc thiện nữa! Tiền của bẩn thỉu của Mammon làm được nhiều điều để xoa dịu nỗi khổ lắm đấy.\"\n\n$PersonName chắp hai tay lại đầy thành kính, \"Tôi nghĩ - không, tôi có đức tin! - Ludd sẽ hiểu thôi.\" Người đó nhắm mắt lẩm bẩm lời cầu nguyện sau nụ cười thánh thiện."
+    },
+    "ttMakeDealOptNotContact": {
+      "opts_en": [
+        "\"I've experienced some recent 'friction' with Tri-Tachyon. It's time we made a mutually beneficial deal.\""
+      ],
+      "opts_vi": [
+        "\"Gần đây tôi có chút 'xích mích' với Tri-Tachyon. Đã đến lúc đôi bên đạt một thỏa thuận cùng có lợi.\""
+      ]
+    },
+    "ttMakeDealOptContact": {
+      "opts_en": [
+        "\"Perhaps we can work together to solve my ongoing 'problems' with Tri-Tachyon.\""
+      ],
+      "opts_vi": [
+        "\"Có lẽ chúng ta có thể hợp tác để giải quyết những 'rắc rối' dai dẳng giữa tôi và Tri-Tachyon.\""
+      ]
+    },
+    "ttMakeDealOptContactArroyo": {
+      "opts_en": [
+        "\"Rayan, do you think you could arrange a deal to solve my ongoing 'friction' with Tri-Tachyon?\""
+      ],
+      "opts_vi": [
+        "\"Rayan, anh nghĩ mình có thể dàn xếp một thỏa thuận để giải quyết 'xích mích' hiện tại giữa tôi và Tri-Tachyon không?\""
+      ]
+    },
+    "ttMakeDealOptNotContactArroyo": {
+      "opts_en": [
+        "\"I'd like to discuss the possibility of a deal to solve my ongoing 'friction' with Tri-Tachyon.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn bàn về khả năng đạt một thỏa thuận nhằm giải quyết 'xích mích' hiện tại với Tri-Tachyon.\""
+      ]
+    },
+    "ttMakeDealOptSelNoHostile": {
+      "en": "\"I'm sorry,\" $Post $personLastName says, \"but you appear to be engaged in a state of overt hostility with the Tri-Tachyon Corporation.\"\n\n\"Corporate guidelines expressly forbid official negotiation with polities, corporations, and entities which are actively engaged in destructive acts against Company property and human resources.\" \n\n$HeOrShe produces an insincere smile.",
+      "vi": "\"Tôi rất tiếc,\" $Post $personLastName nói, \"nhưng bạn dường như đang trong tình trạng thù địch công khai với Tập đoàn Tri-Tachyon.\"\n\n\"Quy chế của tập đoàn nghiêm cấm tuyệt đối việc đàm phán chính thức với các chính thể, tập đoàn hay thực thể đang tích cực thực hiện hành vi phá hoại tài sản và nhân sự của Công ty.\"\n\nĐối phương nở một nụ cười gượng gạo giả tạo."
+    },
+    "ttMakeDealOptSelNoHostileArroyo": {
+      "en": "\"Really?\" Arroyo's tone is irritated. \"You're in the middle of a declared open war with Tri-Tachyon and you expect them to listen to some clever little deal I bring to them on your behalf?\" \n\n\"Star above,\" he shakes his head almost disbelieving. \"The PR hit alone...\" ",
+      "vi": "\"Thật đấy à?\" Giọng Arroyo đầy bực bội. \"Bạn đang ở giữa một cuộc chiến công khai với Tri-Tachyon mà còn mong họ chịu lắng nghe cái thỏa thuận khôn vặt nào đó tôi mang đến thay mặt bạn ư?\"\n\n\"Trời sao trên cao,\" ông ta lắc đầu gần như không tin nổi. \"Riêng cú đánh vào hình ảnh truyền thông thôi đã...\""
+    },
+    "ttMakeDealOptSelNoHostileArroyoContact": {
+      "en": "\"Really?\" Arroyo looks irritated. \"First things first: you don't call me 'Rayan'.\"\n\n\"Second, how can you possibly believe it would be that simple? You're in the middle of a declared open war with Tri-Tachyon. They aren't going to simply cut a deal with you through me.\" \n\nHe shakes his head. \"Just imagine. The PR would be terrible.\"",
+      "vi": "\"Thật đấy à?\" Arroyo trông đầy bực bội. \"Trước hết: đừng có gọi tôi là 'Rayan'.\"\n\n\"Thứ hai, làm sao bạn có thể nghĩ mọi chuyện đơn giản đến thế được? Bạn đang ở giữa một cuộc chiến công khai với Tri-Tachyon. Họ sẽ chẳng đời nào ký một thỏa thuận với bạn chỉ thông qua tôi đâu.\"\n\nÔng ta lắc đầu. \"Thử tưởng tượng xem. Khủng hoảng truyền thông sẽ kinh khủng đến mức nào.\""
+    },
+    "ttMakeDealOptSelNoContact": {
+      "en": "\"I'm sorry,\" $Post $personLastName says, \"I'm afraid I can't help you with that request. I must also inform you that Company guidelines require that I report this conversation to my superior; I'm sure they will... take care of you.\"\n\n$HeOrShe produces an insincere smile.",
+      "vi": "\"Tôi rất tiếc,\" $Post $personLastName nói, \"tôi e là không thể giúp bạn với yêu cầu đó. Tôi cũng phải thông báo rằng quy chế Công ty yêu cầu tôi báo cáo cuộc trò chuyện này lên cấp trên; tôi tin chắc họ sẽ... chăm lo chu đáo cho bạn.\"\n\nĐối phương nở một nụ cười gượng gạo giả tạo."
+    },
+    "ttMakeDealOptSelNoContactArroyo": {
+      "en": "\"No,\" he says.\n\nArroyo doesn't quite smile, but seems somehow satisfied with himself.",
+      "vi": "\"Không,\" ông ta nói.\n\nArroyo không hẳn là cười, nhưng trông có vẻ khá hài lòng với bản thân."
+    },
+    "ttMakeDealOptSelNoUnimportant": {
+      "en": "\"Ah,\" $HeOrShe begins. \"Your proposal is intriguing. The trouble is...  hmm.\" $HeOrShe thinks for a moment.\n\n\"I'd like to help you, I really would. However it is my sincerely held belief that bringing this proposal to my superiors is substantially more likely to impede my career than promote it.\"\n\n\"I'm sure you both understand and empathize with my predicament.\" $HeOrShe shrugs as if apologizing.",
+      "vi": "\"À,\" đối phương mở lời. \"Đề xuất của bạn khá thú vị đấy. Chỉ có điều... hừm.\" Người đó suy nghĩ một lát.\n\n\"Tôi muốn giúp bạn lắm, thật lòng đấy. Tuy nhiên tôi thành thật tin rằng mang đề xuất này lên trình cấp trên có khả năng cản trở sự nghiệp của tôi nhiều hơn là thúc đẩy nó.\"\n\n\"Tôi chắc rằng bạn vừa hiểu vừa thông cảm cho tình thế khó xử của tôi.\" Đối phương nhún vai như thể xin lỗi."
+    },
+    "ttMakeDealOptSelContact": {
+      "en": "You explain your perspective on the situation, and the Tri-Tachyon $Post nods along, nothing seeming to come as a surprise.\n\n\"I see you, I hear you, and I believe that together we can solve this misunderstanding,\" $heOrShe says, voice warmed by client-relations protocol training. $HeOrShe shifts to an apologetic look, \"Of course I wouldn't want you to think that I was behind any of this. Tri-Tachyon is a big believer in healthy internal competition, and some executives become... overenthusiastic.\" $HeOrShe shakes her head, \"Terribly misjudged and disrespectful of the business relationship you and I have built together.\" \n\n$HisOrHer contenance shifts seamlessly to negotiation-mode, \"So if you'll allow me to walk you through a modest proposal...\"",
+      "vi": "Bạn trình bày góc nhìn của mình về tình hình, và vị $Post của Tri-Tachyon vừa nghe vừa gật gù, chẳng có vẻ gì là bất ngờ.\n\n\"Tôi thấy bạn, tôi nghe bạn, và tôi tin rằng cùng nhau chúng ta có thể giải quyết hiểu lầm này,\" đối phương nói, giọng ấm áp nhờ được huấn luyện bài bản theo quy trình quan hệ khách hàng. Nét mặt đối phương chuyển sang vẻ áy náy, \"Tất nhiên tôi không muốn bạn nghĩ rằng tôi đứng sau bất kỳ chuyện nào trong số này. Tri-Tachyon rất tin tưởng vào sự cạnh tranh nội bộ lành mạnh, và vài vị giám đốc đôi khi trở nên... quá nhiệt tình.\" Người đó lắc đầu, \"Thật đánh giá sai lầm nghiêm trọng và thiếu tôn trọng mối quan hệ hợp tác mà tôi và bạn đã gây dựng.\"\n\nVẻ mặt đối phương chuyển sang chế độ đàm phán mượt mà không tì vết, \"Vậy nên nếu bạn cho phép tôi trình bày sơ qua một đề xuất khiêm tốn...\"",
+      "opts_en": [
+        "Review the proposal"
+      ],
+      "opts_vi": [
+        "Xem xét đề xuất"
+      ]
+    },
+    "ttMakeDealOptSelContactLowTrust": {
+      "en": "You explain your perspective on the situation. The Tri-Tachyon $Post looks, if anything, more and more skeptical.\n\n\"What we have is a bit of a 'trust gap'. You've broken some very important agreements made with various parties. This complicates the pitch. But I do believe that we can downplay this misunderstanding,\" $heOrShe explains, voice warmed by client-relations protocol training.\n\n\"The Tri-Tachyon corporation has working experience with post-crisis PR difficulties, and I suspect that certain executives could be persuaded to come to an understanding about your past actions.\" $HeOrShe smiles brightly. \"After all, one of our core values is 'thinking outside the box'.\"\n\n$HisOrHer contenance shifts seamlessly to negotiation-mode, \"So if you'll allow me to walk you through a modest proposal...\"",
+      "vi": "Bạn trình bày góc nhìn của mình về tình hình. Vị $Post của Tri-Tachyon, nếu có thay đổi gì, thì chỉ càng tỏ ra hoài nghi hơn.\n\n\"Vấn đề chúng ta đang gặp phải là một chút 'khoảng cách niềm tin'. Bạn đã phá vỡ vài thỏa thuận rất quan trọng với nhiều bên khác nhau. Điều này khiến việc thuyết phục trở nên phức tạp. Nhưng tôi vẫn tin chúng ta có thể xoa dịu hiểu lầm này,\" đối phương giải thích, giọng ấm áp nhờ được huấn luyện bài bản theo quy trình quan hệ khách hàng.\n\n\"Tập đoàn Tri-Tachyon có kinh nghiệm thực tiễn trong xử lý khủng hoảng truyền thông hậu biến cố, và tôi đoán vài vị giám đốc có thể bị thuyết phục để thông cảm cho những hành động trong quá khứ của bạn.\" Đối phương mỉm cười rạng rỡ. \"Suy cho cùng, một trong những giá trị cốt lõi của chúng tôi là 'tư duy đột phá'.\"\n\nVẻ mặt đối phương chuyển sang chế độ đàm phán mượt mà không tì vết, \"Vậy nên nếu bạn cho phép tôi trình bày sơ qua một đề xuất khiêm tốn...\"",
+      "opts_en": [
+        "Review the proposal"
+      ],
+      "opts_vi": [
+        "Xem xét đề xuất"
+      ]
+    },
+    "ttMakeDealOptSelContact2": {
+      "en": "$PersonName reviews a package of terms. Data-sharing of certain nav charts and commodity futures projections, mutual safety protocols for trade fleets, shared field and in-dock servicing arrangements. What it amounts to is increased accessibility for your colonies' trade based on market size- and, proportionally, for Tri-Tachyon as well. \n\n\"'Cartel' is such an unpleasant word,\" $heOrShe says. \"I prefer - and Marketing agrees with this - to think of our proposal to you as a strategic partnership which will enhance Tri-Tachyon shareholder value, increase customer satisfaction, and,\" $heOrShe smiles hungrily, \"make us both a lot of credits.\"",
+      "vi": "$PersonName rà soát một gói điều khoản: chia sẻ dữ liệu về một số hải đồ và dự báo giá hàng hóa tương lai, quy trình an toàn chung cho các hạm đội thương mại, cùng thỏa thuận bảo trì ngoài thực địa và tại ụ tàu. Tóm lại, các thuộc địa của bạn sẽ dễ tiếp cận thị trường hơn (increased accessibility), tùy theo quy mô thị trường; Tri-Tachyon cũng được hưởng lợi tương ứng.\n\n\"'Cartel' là một từ thật khó nghe,\" đối phương nói. \"Tôi thích hơn - và bộ phận Tiếp thị cũng đồng tình - gọi đề xuất này là quan hệ đối tác chiến lược, giúp nâng cao giá trị cổ đông Tri-Tachyon, tăng sự hài lòng của khách hàng, và,\" đối phương mỉm cười đầy tham vọng, \"mang lại thật nhiều Credits cho cả hai bên.\"",
+      "opts_en": [
+        "Confirm the deal",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Xác nhận thỏa thuận",
+        "Ngắt liên lạc"
+      ],
+      "highlights": [
+        "increased accessibility"
+      ]
+    },
+    "ttMakeDealOptSelContactConfirm": {
+      "en": "\"It's been a pleasure doing business with you, $playerName. I'm glad we can profitably put all of that unpleasantness behind us.\"",
+      "vi": "\"Rất vui được làm ăn với bạn, $playerName. Tôi mừng vì chúng ta có thể khép lại toàn bộ những chuyện khó chịu kia mà cả hai vẫn sinh lời.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "ttMakeDealOptSelContactArroyo": {
+      "en": "\"Hm,\" Arroyo leans back, thoughtful.\n\n\"First,\" he says. \"You don't call me 'Rayan'.\"\n\nHe drums his fingers on his onyx desk, thinking. \"There may be a way to make this work,\" he says speculatively. \"Tri-Tachyon believes in internal competition, and if the reports I'm reading are any indication, the senior execs behind your 'friction' have somewhat overplayed their hand. The Financial Predictor section is seeing a lot of red coming up despite their best efforts to cover it up, and that means blood will spill.\"\n\n\"Figuratively, of course.\" A fierce smile begins to grow on Rayan's face. \"Unless... well, let's talk details.\"",
+      "vi": "\"Hừm,\" Arroyo ngả người ra sau, trầm tư.\n\n\"Thứ nhất,\" ông ta nói. \"Đừng gọi tôi là 'Rayan'.\"\n\nÔng ta gõ nhẹ ngón tay lên mặt bàn đá mã não, suy tính. \"Có lẽ vẫn có cách để dàn xếp chuyện này,\" ông ta nói đầy vẻ tính toán. \"Tri-Tachyon tin vào sự cạnh tranh nội bộ, và nếu các báo cáo tôi đọc không sai lệch, đám giám đốc cấp cao đứng sau 'xích mích' của bạn đã hơi quá tay rồi. Bộ phận Dự báo Tài chính đang thấy rất nhiều con số đỏ xuất hiện bất chấp mọi nỗ lực che giấu của bọn họ, và thế nghĩa là máu sẽ đổ.\"\n\n\"Theo nghĩa bóng thôi, tất nhiên.\" Một nụ cười sắc lạnh dần nở trên gương mặt Rayan. \"Trừ khi... thôi, hãy bàn chi tiết đi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ttMakeDealOptSelContactArroyoLowTrust": {
+      "en": "\"First order of business,\" Arroyo says. \"You don't call me 'Rayan'.\"\n\n\"Second, you must think pretty highly of yourself to think you've got a chance after the agreements you've broken.\" He drums his fingers on his onyx desk, considering your reputation perhaps, then stops.\n\n\"There may be a way to play this,\" he says. \"Tri-Tachyon believes in internal competition, and if the reports I'm reading are any indication, the senior execs behind your 'friction' have somewhat overplayed their hand. The Financial Predictor array is seeing a lot of red coming up despite their best efforts to cover it up, and that means blood will spill.\"\n\n\"Figuratively, of course.\" A fierce smile begins to grow on Rayan's face. \"Unless... well, let's talk details.\"",
+      "vi": "\"Nguyên tắc đầu tiên,\" Arroyo nói. \"Đừng có gọi tôi là 'Rayan'.\"\n\n\"Thứ hai, hẳn cậu tự đánh giá mình cao lắm mới nghĩ còn có cơ hội sau những thỏa thuận cậu đã phá bỏ.\" Ông ta gõ ngón tay lên mặt bàn đá mã não đen, có lẽ đang cân nhắc danh tiếng của bạn, rồi dừng lại.\n\n\"Có lẽ vẫn còn cách lật ngược ván cờ này,\" ông ta nói. \"Tri-Tachyon luôn đề cao cạnh tranh nội bộ, và nếu những báo cáo tôi đang đọc không sai, thì mấy tay sếp cấp cao đứng sau mớ 'xích mích' của cậu đã ra tay hơi quá đà rồi. Mảng Dự báo Tài chính đang báo đỏ hàng loạt bất chấp nỗ lực bưng bít hết mức của chúng, và thế nghĩa là máu sẽ phải đổ.\"\n\n\"Tất nhiên là theo nghĩa bóng thôi.\" Một nụ cười sắc lạnh dần nở trên gương mặt Rayan. \"Trừ khi... thôi được, bàn chuyện chi tiết đi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ttMakeDealOptSelContactArroyo2": {
+      "en": "Arroyo pulls up a shared document context and rapidly assembles a package of terms to present to his contacts at the highest levels of Tri-Tachyon: Data-sharing of certain nav charts and commodity futures projections, mutual safety protocols for trade fleets, shared field and in-dock servicing arrangements. \n\nWhat it amounts to is increased accessibility for your colonies' proportional to their market size. And, in turn, proportional gains to Tri-Tachyon's trade access.\n\n\"It's not exactly a cartel, but it's a good first step,\" Rayan says. \"You both gain opportunities and, of course,\" his smile returns, \"I get my percentage for arranging the deal while cutting down a few upjumped vac-heads in the executive corps. Win-win-win.\"\n\nHe leans back, admiring his work. \"It's a good deal, $playerName. I suggest you take it.\"",
+      "vi": "Arroyo mở một khung tài liệu dùng chung và nhanh chóng soạn gói điều khoản để trình các đầu mối cấp cao nhất của Tri-Tachyon: chia sẻ dữ liệu về một số hải đồ và dự báo giá hàng hóa tương lai, quy trình an toàn chung cho các hạm đội thương mại, cùng thỏa thuận bảo trì ngoài thực địa và tại ụ tàu.\n\nVề bản chất, các thuộc địa của bạn sẽ được tăng khả năng tiếp cận (increased accessibility) tương ứng với quy mô thị trường. Đổi lại, khả năng tiếp cận thương mại của Tri-Tachyon cũng tăng tương xứng.\n\n\"Chưa hẳn là cartel, nhưng đây là bước khởi đầu tốt,\" Rayan nói. \"Đôi bên đều có thêm cơ hội, và dĩ nhiên,\" nụ cười lại hiện trên môi ông ta, \"tôi được hưởng phần trăm hoa hồng nhờ dàn xếp thương vụ, tiện thể hạ bệ vài tên óc chân không mới phất trong ban điều hành. Ba bên cùng có lợi.\"\n\nÔng ta ngả lưng, ngắm nghía thành quả. \"Đây là một thương vụ tốt đấy, $playerName. Tôi khuyên bạn nên nhận.\"",
+      "opts_en": [
+        "Confirm the deal",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Xác nhận thương vụ",
+        "Ngắt liên lạc"
+      ],
+      "highlights": [
+        "increased accessibility"
+      ]
+    },
+    "ttMakeDealOptSelContactArroyoConfirm": {
+      "en": "\"Smart move,\" he says as you upload your encrypted signature to confirm the terms.\n\n\"Now I've got some calls to make. Get out of here and stay out of trouble. You can thank me when the credits start rolling in.\"",
+      "vi": "\"Quyết định khôn ngoan,\" ông ta nói khi bạn tải lên chữ ký mã hóa để xác nhận các điều khoản.\n\n\"Giờ tôi có vài cuộc gọi phải xử lý. Biến đi và đừng gây thêm rắc rối đấy. Cứ để dành lời cảm ơn khi Credits bắt đầu chảy vào túi cậu.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    }
+  }
+}

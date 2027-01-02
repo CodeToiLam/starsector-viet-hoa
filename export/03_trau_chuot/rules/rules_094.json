@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_094",
+    "count": 38
+  },
+  "items": {
+    "cob_salvageOtherOwnedDomain": {
+      "en": "$TheFaction will certainly regard such an attack on vital infrastructure as an act of war.",
+      "vi": "$TheFaction chắc chắn sẽ xem vụ phá hoại hạ tầng trọng yếu này là hành động tuyên chiến."
+    },
+    "cob_ownedButNoImpact": {
+      "en": "$TheFaction has no presence in this system, and destroying this $shortName will have no impact on your standing.",
+      "vi": "$TheFaction không hiện diện trong hệ sao này, nên phá hủy $shortName sẽ không ảnh hưởng đến uy tín của bạn."
+    },
+    "cob_takeControlPrompt": {
+      "en": "Taking control of the $shortName will grant your in-system fleets and colonies the benefits it provides.",
+      "vi": "Kiểm soát $shortName sẽ giúp hạm đội và thuộc địa của bạn trong hệ sao hưởng trọn lợi ích từ nó."
+    },
+    "cob_takeControlWarning": {
+      "en": "$TheFaction will certainly regard such a takeover of vital infrastructure as an act of war.",
+      "vi": "$TheFaction chắc chắn sẽ xem việc chiếm đoạt hạ tầng trọng yếu này là hành động tuyên chiến."
+    },
+    "cob_ownedButNoImpactControl": {
+      "en": "$TheFaction has no presence in this system, and taking control of this $shortName will have no impact on your standing.",
+      "vi": "$TheFaction không hiện diện trong hệ sao này, nên tiếp quản $shortName sẽ không ảnh hưởng đến uy tín của bạn."
+    },
+    "cob_hackPrompt": {
+      "en": "Hacking $aOrAn $shortName will surreptitiously provide your fleets with the same benefits as the faction that currently controls it.\n\nThe hack will eventually be picked up and cleared out by maintenance subroutines, but should remain effective for at least three months.",
+      "vi": "Xâm nhập $shortName sẽ bí mật đem lại cho hạm đội của bạn những lợi ích giống phe đang kiểm soát nơi này.\n\nCác chương trình bảo trì cuối cùng sẽ phát hiện và xóa dấu vết xâm nhập, nhưng nó sẽ duy trì hiệu lực ít nhất ba tháng."
+    },
+    "cob_resetPrompt": {
+      "en": "Introducing false readings into the outbound data feed is likely to distract patrols and similar fleets by making them chase what isn't actually there.\n\nEventually, the firmware auto-calibration routines will clean out the corruption, but the process will take at least a month.",
+      "vi": "Bơm dữ liệu sai lệch sẽ làm nhiễu loạn các đội tuần tra, khiến chúng đuổi theo những mục tiêu không hề tồn tại.\n\nVề sau quy trình tự hiệu chuẩn sẽ xóa sạch lỗi này, nhưng mất ít nhất một tháng."
+    },
+    "cob_hackPrompt2": {
+      "en": "Installing a comm sniffer will give you access to local intel as if you were in this star system.\n\nThe comm sniffer will remain active until it is detected and cleared out by the comm network's maintenance subroutines. The odds of this happening increase drastically when comm sniffers are installed on multiple relays in the network.",
+      "vi": "Cài thiết bị nghe lén liên lạc sẽ cho phép bạn truy cập tin tình báo tại địa phương như thể đang ở trong hệ sao này.\n\nThiết bị sẽ hoạt động cho đến khi bị các chương trình bảo trì của mạng liên lạc phát hiện và gỡ bỏ. Khả năng bị phát hiện tăng mạnh nếu cài thiết bị nghe lén trên nhiều trạm tiếp sóng trong mạng."
+    },
+    "cob_hackPrompt3": {
+      "en": "Uninstalling this comm sniffer will reduce the overall detectability of your other sniffers by the comm network maintenance protocols.",
+      "vi": "Gỡ thiết bị nghe lén này sẽ giảm nguy cơ bị phát hiện đối với các thiết bị khác còn lại trong mạng lưới."
+    },
+    "cob_neutrinoBurstDescPre": {
+      "en": "The operation is successful, and your sensors officer is poring over the incoming data in short order. Any nearby slipstreams will now be visible on the map.",
+      "vi": "Chiến dịch thành công. Sĩ quan cảm biến nhanh chóng phân tích dữ liệu mới nhận; mọi sóng trượt gần đó giờ sẽ hiện trên bản đồ."
+    },
+    "cob_controlDesc": {
+      "en": "Your crews quickly complete a physical takeover of the structure, removing automated safeguards and installing black-box transmitters tuning its output frequency to your transponder codes.",
+      "vi": "Thủy thủ đoàn nhanh chóng chiếm giữ cấu trúc, gỡ khóa tự động và lắp bộ phát hộp đen chỉnh tần số theo mã transponder của bạn."
+    },
+    "cob_controlDesc2": {
+      "en": "Your crews quickly complete an assessment of the structure. Replacing several common burned-out components seems to bring the $shortName back to operational status.",
+      "vi": "Thủy thủ đoàn đánh giá nhanh cấu trúc. Chỉ cần thay vài linh kiện cháy xém thông dụng là $shortName đã hoạt động trở lại."
+    },
+    "cob_snifferDesc": {
+      "en": "A quick scan on the maintenance shortwave reveals several common vulnerabilities to choose from, and the sniffer script is uploaded within a few minutes.",
+      "vi": "Quét nhanh sóng ngắn bảo trì lộ ra vài lỗ hổng phổ biến, và đoạn mã nghe lén được tải lên chỉ trong vài phút."
+    },
+    "cob_snifferDesc2": {
+      "en": "A soft chime from the comms console indicates the sniffer is installed and fully operational.",
+      "vi": "Một tiếng chuông nhẹ báo hiệu thiết bị nghe lén đã cài đặt xong và đang hoạt động."
+    },
+    "cob_snifferDesc3": {
+      "en": "A soft chime from the comms console indicates the sniffer is offline.",
+      "vi": "Một tiếng chuông nhẹ báo hiệu thiết bị nghe lén đã ngắt kết nối."
+    },
+    "cob_hackDesc": {
+      "en": "A quick scan on the maintenance shortwave reveals several common vulnerabilities to choose from. Your comms officer installs the data-collection script, and confirms receipt of telemetry from the $shortName.",
+      "vi": "Quét nhanh sóng ngắn bảo trì lộ ra vài lỗ hổng phổ biến. Sĩ quan liên lạc cài đoạn mã thu thập và xác nhận đã nhận tín hiệu từ $shortName."
+    },
+    "cob_resetDesc": {
+      "en": "A quick scan on the maintenance shortwave reveals several common vulnerabilities to choose from. Your comms officer uploads the virus, which you elect not to question the provenance of.",
+      "vi": "Quét nhanh dải sóng ngắn bảo trì cho thấy vài lỗ hổng phổ biến. Sĩ quan liên lạc tải virus lên, còn bạn quyết định không hỏi nó từ đâu ra."
+    },
+    "scavBuyHTDataOpt": {
+      "opts_en": [
+        "Offer to pay for charts of local hyperspace and slipstream routes"
+      ],
+      "opts_vi": [
+        "Đề nghị trả tiền mua bản đồ các tuyến Hyperspace và slipstream quanh đây"
+      ]
+    },
+    "scavBuyHTDataSel1": {
+      "en": "You discuss the data the scavenger has available in the roundabout telling-but-not-telling these sorts of negotiations entail, and eventually settle on a price of $ht_dataCost credits.\n\nThe dataset includes the locations of all slipstreams within $ht_dataRange lights of your current location, and useful information about hyperspace topography.",
+      "vi": "Bạn bàn về dữ liệu tay thu gom phế liệu đang có, đôi bên vòng vo như thường thấy trong những cuộc ngã giá kiểu này, rồi chốt mức $ht_dataCost Credits.\n\nBộ dữ liệu ghi lại vị trí mọi dòng slipstream trong phạm vi $ht_dataRange năm ánh sáng quanh vị trí hiện tại của bạn, cùng thông tin hữu ích về địa hình Hyperspace.",
+      "opts_en": [
+        "Transfer the payment",
+        "Never mind"
+      ],
+      "opts_vi": [
+        "Chuyển tiền thanh toán",
+        "Thôi bỏ qua"
+      ]
+    },
+    "scavBuyHTDataSel2": {
+      "en": "You discuss the data the scavenger has available in the roundabout way these sorts of negotiations entail, eventually settling on a price of $ht_dataCost credits. The dataset includes the locations of all slipstreams within $ht_dataRange lights of your current location.\n\nYou've recently acquired hypertopographic data not too far from your current hyperspace location, so this new data would not meaningfully contribute to your overall charts.",
+      "vi": "Bạn bàn về dữ liệu tay thu gom phế liệu đang có, đôi bên vòng vo như thường thấy trong những cuộc ngã giá kiểu này, rồi chốt mức $ht_dataCost Credits. Bộ dữ liệu ghi lại vị trí mọi dòng slipstream trong phạm vi $ht_dataRange năm ánh sáng quanh vị trí hiện tại của bạn.\n\nBạn vừa thu thập dữ liệu địa hình Hyperspace không xa vị trí hiện tại, nên gói dữ liệu mới không bổ sung được gì đáng kể cho hải đồ tổng thể.",
+      "opts_en": [
+        "Transfer the payment anyway",
+        "Never mind"
+      ],
+      "opts_vi": [
+        "Vẫn chuyển tiền thanh toán",
+        "Thôi bỏ qua"
+      ]
+    },
+    "buyHTDataConfirmSel": {
+      "en": "The $post nods approval as your payment is transferred, and immediately executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi": "Vị $post gật đầu hài lòng khi khoản thanh toán được chuyển tới, rồi lập tức kích hoạt luồng truyền dữ liệu Hyperspace và slipstream theo đúng thỏa thuận."
+    },
+    "buyHTDataConfirmSelSpacer": {
+      "en": "\"It's good to share what we know out here, ya never know what ghosties are hiding nor where,\" $heOrShe says, nodding as your payment is transferred. \"And I don't mind the credits,\" $heOrShe adds with a wink, then executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi": "\"Ngoài này chia sẻ được gì cứ chia sẻ, biết đâu có mấy thứ ma quái nào đang nấp sẵn chỗ nào,\" người kia gật đầu khi tiền về tài khoản. \"Và thêm ít Credits thì càng hay,\" người kia nháy mắt nói thêm, rồi kích hoạt luồng truyền dữ liệu Hyperspace và slipstream theo đúng thỏa thuận."
+    },
+    "buyHTDataConfirmSelFaithful": {
+      "en": "The $post nods approval as your payment is transferred, and says \"May your path be blessed and, by Providence, be a safer one hereon.\" \n\n$HeOrShe executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi": "Vị $post gật đầu hài lòng khi khoản thanh toán được chuyển tới, rồi nói \"Cầu cho hành trình của ngươi được ban phước và, nhờ sự Quan Phòng, từ nay được bình an hơn.\"\n\nNgười kia kích hoạt luồng truyền dữ liệu Hyperspace và slipstream theo đúng thỏa thuận."
+    },
+    "buyHTDataConfirmSelAristo": {
+      "en": "The $post nods approval as your payment is transferred, \"A fine move, my good captain,\" $heOrShe says, then executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi": "Vị $post gật đầu hài lòng khi khoản thanh toán được chuyển tới. \"Một nước đi sáng suốt, thuyền trưởng quý mến,\" người kia nói, rồi kích hoạt luồng truyền dữ liệu Hyperspace và slipstream theo đúng thỏa thuận."
+    },
+    "buyHTDataConfirmSelVillain": {
+      "en": "The $post nods approval as your payment is transferred, and says \"A wise choice, my... friend. One can never be too careful out here. \"\n\nAfter a slightly long pause and a strange smile $heOrShe executes the datastream to transfer the agreed-upon hyperspace and slipstream data.",
+      "vi": "Vị $post gật đầu hài lòng khi khoản thanh toán được chuyển tới, rồi nói \"Lựa chọn khôn ngoan đấy, bạn... hiền của ta. Ra ngoài đó chẳng bao giờ là quá cẩn thận cả.\"\n\nSau một khoảng lặng hơi lâu cùng nụ cười kỳ quặc, người kia kích hoạt luồng truyền dữ liệu Hyperspace và slipstream theo đúng thỏa thuận."
+    },
+    "buyHTDataConfirmSelBusiness": {
+      "en": "\"A good deal,\" the $post says as your payment is transferred. $HeOrShe immediately executes the datastream to transfer the agreed-upon hyperspace and slipstream data.\n\n\"Pleasure doing business with you,\" $heOrShe adds.",
+      "vi": "\"Giao dịch đẹp,\" vị $post nói khi khoản thanh toán được chuyển tới, rồi lập tức kích hoạt luồng truyền dữ liệu Hyperspace và slipstream theo đúng thỏa thuận.\n\n\"Hân hạnh được làm ăn với bạn,\" người kia nói thêm."
+    },
+    "buyHTDataNeverMindSel": {
+      "en": "$HeOrShe takes your denial in good spirit and asks if there is anything else you wished to discuss.",
+      "vi": "Người kia vui vẻ chấp nhận lời từ chối của bạn và hỏi xem còn việc gì khác bạn muốn trao đổi không."
+    },
+    "buyHTDataNeverMindSelSpacer": {
+      "en": "\"Now don't be blaming me if you get lost out here,\" $heOrShe says with good humor.",
+      "vi": "\"Đừng có đổ lỗi cho tôi nếu bạn bị lạc ngoài đó đấy nhé,\" người kia cười vui vẻ."
+    },
+    "buyHTDataNeverMindSelFaithful": {
+      "en": "\"Providence provides for those that provide for themselves, you know.\" $heOrShe says charitably.",
+      "vi": "\"Sự Quan Phòng chỉ che chở cho những ai tự biết chăm lo cho mình thôi, bạn biết đấy,\" người kia nói với giọng khoan dung."
+    },
+    "buyHTDataNeverMindSelAristo": {
+      "en": "$HeOrShe sniffs. \"I was only contemplating it as a favor to you, of course.\"",
+      "vi": "Người kia khịt mũi. \"Dĩ nhiên tôi chỉ cân nhắc chuyện này như một ân huệ dành cho bạn thôi.\""
+    },
+    "buyHTDataNeverMindSelVillain": {
+      "en": "\"Pity,\" $heOrShe says. \"Now you be careful out here; you wouldn't want to get eaten by ghosts.\"",
+      "vi": "\"Tiếc thật,\" người kia nói. \"Nhớ đi đứng cẩn thận ngoài đó đấy; chẳng ai muốn bị lũ ma quái nuốt chửng đâu.\""
+    },
+    "buyHTDataNeverMindSelBusiness": {
+      "en": "\"I hate missing out on a profitable deal, but I respect your position,\" $heOrShe says.",
+      "vi": "\"Tôi ghét để vuột mất một phi vụ sinh lời, nhưng tôi tôn trọng quyết định của bạn,\" người kia nói."
+    },
+    "bar_shuttleDescGeneric": {
+      "en": "You take a shuttle down to the main concourse and quickly find a likely-looking establishment.",
+      "vi": "Bạn bắt một chuyến tàu con thoi xuống sảnh chính và nhanh chóng tìm thấy một quán bar trông khá ổn."
+    },
+    "bar_descGeneric": {
+      "en": "As you enter the bar you are buffeted by the human white-noise of conversation and revelry. Ad-holos buzz softly from ceiling-mounted units, shining garish highlights through glasses and bottles as spacer crews mingle with merchants and locals trading drinks for rumor, jobs, and opportunities.",
+      "vi": "Vừa bước vào quán, bạn lập tức bị cuốn vào tiếng ồn rì rầm của những cuộc chuyện trò và cuộc vui. Các bảng quảng cáo holo gắn trên trần phát tiếng rè khe khẽ, ánh sáng lòe loẹt xuyên qua ly tách và chai rượu. Thủy thủ ngoài không gian hòa vào đám thương nhân và dân địa phương, vừa uống vừa trao đổi tin đồn, việc làm và cơ hội."
+    },
+    "bar_descGenericInfamous": {
+      "en": "As you enter the bar you are buffeted by the white-noise of conversation. A spacer at a cheap table looks at you and shock crosses their face. They nudge the merchant on the seat beside, and point. A hush falls over the bar. The ad-holos buzz softly, shining garish highlights through glasses.\n\nSeveral groups rise and leave, glaring acidly; one spacer spits at your feet, muttering curses. Your guards' hands find their weapons, but nothing more is necessary. You enter the bar, quieter than you found it; most drinkers do their best to pretend they didn't see you.",
+      "vi": "Vừa bước vào quán, bạn bị bao vây bởi tiếng ồn rì rầm của những cuộc chuyện trò. Một tay thủy thủ ngồi ở chiếc bàn rẻ tiền nhìn bạn, sững sờ nhận ra bạn. Hắn hích tay tên thương nhân ngồi bên cạnh rồi chỉ về phía bạn. Cả quán chợt lặng ngắt. Mấy bảng quảng cáo holo vẫn rè rè nhẹ, hắt ánh sáng lòe loẹt qua các ly rượu.\n\nVài nhóm đứng dậy bỏ đi, liếc nhìn bạn đầy cay nghiệt; một tay thủy thủ nhổ toẹt xuống trước chân bạn, lẩm bẩm chửi rủa. Cận vệ của bạn đặt tay lên vũ khí, nhưng chẳng cần làm gì thêm. Bạn bước vào quán, giờ yên tĩnh hơn trước khi bạn tới; hầu hết khách đều cố giả vờ như không thấy bạn."
+    },
+    "bar_descLeviathanCalvesPulsed": {
+      "en": "As you enter the bar you are buffeted by the white-noise of conversation. A spacer at a cheap table looks at you with a double-take of recognition. They elbow their drinking companions, stand, and aggressively - unsteadily - approach you. At three meters they halt as they just now spot your guards, who have made themselves less inconspicuous.\n\n\"You! You can't go doing what you're doing,\" the spacer finds words are preferable now to a physical altercation. \"Throwing i-pulses at the hyperspace beasties and the ghosties. It's bad luck. Bad, bad luck going shoutin' at things yer not meant to!\" They've begun shouting at you, which you feel violates the generalized principle. \"-'ll be the death of us all!\"\n\nThe spacer's comrades, eyeing you, pull their loud companion back toward a quiet corner. A few onlookers make corrupted motions of Luddic blessing; spacer signs against ill-omen.",
+      "vi": "Vừa bước vào quán, bạn bị bao vây bởi tiếng ồn rì rầm của những cuộc chuyện trò. Một tay thủy thủ ngồi ở chiếc bàn rẻ tiền nhìn bạn, giật mình nhận ra. Hắn huých khuỷu tay vào đám bạn nhậu, đứng bật dậy rồi hung hăng - dù loạng choạng - tiến về phía bạn. Còn cách ba mét, hắn khựng lại khi vừa để ý thấy đội cận vệ của bạn đã chủ động để lộ diện.\n\n\"Này! Bạn không thể cứ làm thế được,\" tay thủy thủ lên tiếng, chợt nhận ra nói suông vẫn hơn là choảng nhau. \"Bắn xung-i vào mấy con quái vật Hyperspace và lũ ma quái ấy. Xui xẻo lắm. Cứ gào ầm lên với những thứ không nên đụng tới là rước họa đấy!\" Hắn bắt đầu hét vào mặt bạn, chuyện mà bạn thấy trái với nguyên tắc chung. \"-sẽ giết chết cả lũ chúng ta mất!\"\n\nĐám chiến hữu của hắn liếc nhìn bạn rồi vội kéo gã bạn ồn ào về một góc khuất. Vài người đứng xem làm dấu ban phước Luddic méo mó - cử chỉ dân đi tàu dùng để xua đuổi điềm gở."
+    },
+    "bar_descTriTach": {
+      "en": "The lounge is adorned on all surfaces in richly gilt geometrics; black marble columns underlit by cool light-tubes seem to hang effortlessly in the air. Corporate climbers, either slick Tri-Tachyon careerists or wannabes in crisp suits, negotiate deals while buying one another increasingly unlikely cocktails. A few spacers engage in subdued drinking in the low seats, glancing uneasily at what is either abstract art or some kind of holo-projection rig looming from the ceiling.",
+      "vi": "Phòng chờ được trang hoàng khắp nơi bằng các họa tiết hình học dát vàng lộng lẫy; những cột đá cẩm thạch đen chiếu sáng từ dưới lên bằng ống đèn lạnh lẽo, trông như đang lơ lửng nhẹ nhàng giữa không trung. Đám thợ săn thăng tiến doanh nghiệp - hoặc là tay chân lão luyện của Tri-Tachyon, hoặc là kẻ học đòi diện đồ vest phẳng phiu - vừa ngã giá phi vụ vừa gọi cho nhau những ly cocktail ngày càng kỳ dị. Vài thủy thủ ngồi co ro uống rượu ở mấy ghế thấp, mắt cứ liếc đầy bất an về phía một thứ gì đó phía trần nhà: hoặc là tác phẩm nghệ thuật trừu tượng, hoặc là giàn máy chiếu holo nào đó."
+    },
+    "bar_descPirate": {
+      "en": "The space is dark and filled with shouts, sweat, and pulsing music. Every wall and surface is pitted and stained by rough spacers banging their mugs and laughing as a couple of pirate crews posture for a fight. You can only assume that one of the heavily augmented bouncers will spoil the fun before weapons are drawn. Gangers and pirate captains watch the scene smugly from smoke-filled booths at the back.",
+      "vi": "Không gian tối tăm, đặc quánh tiếng la hét, mùi mồ hôi và nhạc đập thình thịch. Mọi bức tường và mặt bàn đều loang lổ, đầy vết trầy và ố bẩn do đám thủy thủ thô lỗ đập ly rượu và cười ha hả khi hai băng hải tặc đang gầm ghè đọ mắt chuẩn bị lao vào ẩu đả. Bạn chỉ biết mong một trong mấy tay bảo kê cấy ghép nặng kia sẽ phá cuộc vui trước khi súng dao được rút ra. Đám du côn và thuyền trưởng hải tặc ngồi trong mấy khoang ghế đầy khói phía sau, cười khẩy theo dõi màn kịch."
+    }
+  }
+}

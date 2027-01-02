@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_007",
+    "count": 32
+  },
+  "items": {
+    "gsVambraceSalvors3b": {
+      "en": "\"Judging by the battle damage...\" Your technology officer looks back at the specs, struggling. \"There was a battle.\"\n\nA look of concern grows. \"It has been here for a long time, but from the debris cloud... and just one vambrace, abandoned here? The conditions are strange enough, but I would speculate that this is not an untouched site. It doesn't look like salvagers or scrappers, they've got distinctive patterns. I couldn't say who, or what, but I suspect the site has been disturbed. Or moved.\"\n\n\"If only it had datacores, buffers, something to analyze!\" Tech looks at your ops chief, who gives a single shake of their head.",
+      "vi": "\"Nhìn dấu vết tổn hại chiến đấu thì...\" Sĩ quan công nghệ ngoái lại nhìn bảng thông số, chật vật suy đoán. \"Đã có một trận chiến.\"\n\nNét lo âu dần lộ rõ. \"Nó đã nằm đây rất lâu, nhưng nhìn đám mây mảnh vỡ... mà lại chỉ có đúng một mảng giáp cánh tay bị bỏ lại đây? Điều kiện ở đây vốn đã kỳ lạ, nhưng tôi đoán đây không phải hiện trường nguyên vẹn. Không giống dân trục vớt hay nhặt phế liệu - họ có dấu vết đặc trưng lắm. Tôi không biết ai, hay thứ gì, nhưng tôi nghi hiện trường này đã bị xáo trộn. Hoặc bị di dời.\"\n\n\"Giá mà nó có lõi dữ liệu, bộ đệm hay thứ gì để phân tích!\" Sĩ quan công nghệ nhìn sang trưởng ban tác chiến, người chỉ lắc đầu đúng một cái."
+    },
+    "DEVnanoforgeEngineerOption": {
+      "opts_en": [
+        "DEV talk to nanoforge engineer about samples",
+        "DEV do BFFI_TALK_TO_ENGINEER convo (janky)"
+      ],
+      "opts_vi": [
+        "DEV nói chuyện với kỹ sư nanoforge về mẫu vật",
+        "DEV chạy hội thoại BFFI_TALK_TO_ENGINEER (thô)"
+      ]
+    },
+    "oyaTanaicaAskSampleOption": {
+      "opts_en": [
+        "\"I'd like you to look at a material sample. I'll pay.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn cô xem giúp một mẫu vật liệu. Tôi sẽ trả tiền.\""
+      ]
+    },
+    "oyaTanaicaAskSampleResp": {
+      "en": "\"Hmm,\" she gives you a renewed look of interest. \"You're the one who had the glove. Right.\" \n\n\"Well you had me at 'pay', captain. Come on down and we'll have a look at... what did you say you had?\"",
+      "vi": "\"Hừm,\" cô nhìn bạn với vẻ hứng thú trở lại. \"Anh là người từng có cái găng tay đó nhỉ. Đúng rồi.\"\n\n\"Nghe thấy chữ 'trả tiền' là tôi gật ngay, thuyền trưởng. Xuống đây đi rồi ta xem thử... lúc nãy anh bảo có cái gì cơ?\""
+    },
+    "oyaTanaicaAskSampleVambraceOpt": {
+      "opts_en": [
+        "\"A piece of modular armor found in the Abyss.\""
+      ],
+      "opts_vi": [
+        "\"Một mảnh giáp mô-đun tìm thấy trong Vực thẳm.\""
+      ]
+    },
+    "oyaTanaicaAskSampleBack": {
+      "opts_en": [
+        "\"Never mind.\""
+      ],
+      "opts_vi": [
+        "\"Thôi bỏ đi.\""
+      ]
+    },
+    "oyaTanaicaAskSampleBack2": {
+      "en": "She shrugs. \"It's your credits.\"",
+      "vi": "Cô nhún vai. \"Credits của anh mà.\""
+    },
+    "oyaTanaicaAskSampleVambrace": {
+      "en": "\"The Abyss?\" Her eyes widen. \"You're braver than you look. Or stupider.\"\n\n\"Anyway, come on down. I'll feed some excuse to traffic control.\"",
+      "vi": "\"Vực thẳm á?\" Mắt cô mở tròn xoe. \"Anh liều hơn vẻ ngoài đấy. Hoặc ngốc hơn.\"\n\n\"Dù sao thì cứ xuống đi. Tôi sẽ bịa cái cớ nào đó báo cho kiểm soát không lưu.\"",
+      "opts_en": [
+        "Shuttle down with the armor sample",
+        "\"Never mind.\""
+      ],
+      "opts_vi": [
+        "Đáp tàu con thoi xuống cùng mẫu giáp",
+        "\"Thôi bỏ đi.\""
+      ]
+    },
+    "oyaTanaicaAskNeverMind": {
+      "en": "\"Alright.\"\n\nShe glances aside, not bothering to hide that she's checking the time.",
+      "vi": "\"Được thôi.\"\n\nCô liếc sang bên, chẳng buồn giấu vẻ mình đang xem giờ."
+    },
+    "oyaTanaicaAskSampleShuttle": {
+      "en": "Descending to Asher, you glance out the viewport of your shuttle.\n\nStars disappear from the black tapestry of space as it begins to glow with a deep violet-blue before sinking into dim, ruddy brown.\n\nThe thick clouds of suspended fines are whipped away by the shuttle's flight through cold winds, and the shadow is replaced by the generalized sandy murk of Asher.",
+      "vi": "Hạ độ cao xuống Asher, bạn nhìn ra ngoài cửa sổ tàu con thoi.\n\nNhững vì sao biến mất khỏi tấm thảm đen vũ trụ khi bầu trời chuyển sang sắc xanh tím thẫm rồi chìm vào màu nâu đỏ u ám.\n\nNhững đám mây bụi mịn lơ lửng dày đặc bị thân tàu xé toạc giữa làn gió lạnh, và bóng tối nhường chỗ cho màn bụi cát mịt mù quen thuộc của Asher.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "oyaTanaicaVambrace0": {
+      "en": "* * *\n\n\"Doesn't look like much, does it,\" says Senior Engineer Tanaica as she takes the sample from you - a block of armor composite, edges rough from the salvors' plasma cutters.\n\nShe places the sample onto a shelf which retracts into the towering white casing of the analysis suite. Transparent panes reveal the machine's arcane inner workings.\n\n\"You found it in the Abyss, you said?\"\n\nA containment shield drops over the sample port with a satisfying clunk.",
+      "vi": "* * *\n\n\"Trông chẳng có gì ghê gớm nhỉ,\" Kỹ sư Cấp cao Tanaica nói khi nhận mẫu vật từ tay bạn - một khối giáp tổng hợp, các cạnh còn nham nhở vết máy cắt plasma của đội trục vớt.\n\nCô đặt mẫu vật lên chiếc khay trượt thụt vào bên trong lớp vỏ trắng cao ngất của dàn máy phân tích. Các ô kính trong suốt để lộ những cơ cấu bên trong đầy bí ẩn của cỗ máy.\n\n\"Lúc nãy anh bảo tìm thấy nó trong Vực thẳm à?\"\n\nMột tấm khiên cách ly sập xuống che khoang mẫu vật đánh cạch đầy chắc chắn.",
+      "opts_en": [
+        "\"A planetoid in the Abyss. Some nameless rock.\""
+      ],
+      "opts_vi": [
+        "\"Một tiểu hành tinh trong Vực thẳm. Một tảng đá vô danh nào đó.\""
+      ]
+    },
+    "oyaTanaicaVambrace1": {
+      "en": "\"Most of 'em are, aren't they.\"\n\nShe manipulates the controls, evacuating the atmo from the sample container. Then she stops to look at you.\n\n\"If this is just a chunk of starship armor, I can tell you that for free. Saves you 10,000 credits.\"\n\n\"But if you want me to look real close and do some professional speculation,\" she holds out her datapad, ready to receive payment.",
+      "vi": "\"Đa số chúng đều thế cả mà.\"\n\nCô thao tác bảng điều khiển, rút sạch không khí khỏi khoang chứa mẫu. Rồi cô dừng tay nhìn bạn.\n\n\"Nếu đây chỉ là một mẩu giáp tàu bình thường, tôi có thể nói không công cho anh biết. Tiết kiệm cho anh 10,000 Credits.\"\n\n\"Còn nếu anh muốn tôi soi thật kỹ rồi đưa ra nhận định chuyên môn,\" cô giơ chiếc datapad ra, sẵn sàng nhận thanh toán.",
+      "opts_en": [
+        "Pay 10,000 credits",
+        "\"It's a piece of armor. I'll take it and go.\""
+      ],
+      "opts_vi": [
+        "Trả 10,000 Credits",
+        "\"Nó chỉ là một mảnh giáp thôi. Tôi lấy lại rồi đi.\""
+      ],
+      "highlights": [
+        "10,000"
+      ]
+    },
+    "oyaTanaicaVambraceEarlyOut": {
+      "en": "She shrugs, and reverses the sample insertion procedure. \n\nSenior Engineer Tanaica sends you on your way back to orbit with no more farewell than a succinct \"Right then.\"",
+      "vi": "Cô nhún vai rồi đảo ngược quy trình đưa mẫu vào máy.\n\nKỹ sư Cấp cao Tanaica tiễn bạn trở về quỹ đạo mà chẳng buồn nói lời từ biệt nào ngoài câu cộc lốc: \"Thế nhé.\""
+    },
+    "oyaTanaicaVambrace2": {
+      "en": "Your TriPad pings confirmation, and hers responds cheerfully.\n\n\"Right then,\" she says, equally cheerful.\n\nTanaica's datapad disappears as she turns back to the controls. A loud humming grows - it feels almost ticklish in your teeth for a moment as she adjusts power levels.\n\nDisplays bloom with readouts, cheerful greens abounding. A holo of the sample flickers into being.",
+      "vi": "TriPad của bạn báo xác nhận thanh toán, và máy của cô kêu tít đáp lại đầy vui vẻ.\n\n\"Được rồi đấy,\" cô nói, giọng cũng vui vẻ không kém.\n\nChiếc datapad biến mất khi Tanaica quay lại bảng điều khiển. Tiếng ù lớn dần - có thoáng bạn thấy hơi tê tê ở kẽ răng khi cô tăng mức công suất.\n\nCác màn hình rực sáng thông số, ngập tràn sắc xanh lục êm ả. Hình ảnh toàn ảnh của mẫu vật chớp sáng hiện ra.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "oyaTanaicaVambrace3": {
+      "en": "The machine's hum drops an octave, and loses some of its urgency.\n\n\"Huh,\" she says. She wears a look of blank unease.\n\n\"Weird.\"",
+      "vi": "Tiếng ù của cỗ máy hạ xuống một quãng tám, bớt vẻ gấp gáp.\n\n\"Hả,\" cô thốt lên. Nét mặt thoáng vẻ bất an ngơ ngác.\n\n\"Lạ thật.\"",
+      "opts_en": [
+        "\"What's weird?\""
+      ],
+      "opts_vi": [
+        "\"Có gì lạ?\""
+      ]
+    },
+    "oyaTanaicaVambrace4": {
+      "en": "Tanaica manipulates her controls and a small cutaway pulls out of the rough block of armor. It scales to fill the volume of the holo.\n\nAnother segmentation of scale iterates, then another as Tanaica brings the resolution to the nearly-atomic. Patterns of false colour flash highlighting pseudo-crystals, various regular - and irregular - structures, as well as flaws.\n\n\"It's the damnedest thing, isn't it,\" she says, attention focused on the display.",
+      "vi": "Tanaica thao tác trên bảng điều khiển và một lát cắt nhỏ tách ra khỏi khối giáp thô ráp, phóng to phủ kín không gian hình ảnh toàn ảnh.\n\nThêm một lần chia tỷ lệ nữa, rồi lần nữa khi Tanaica đẩy độ phân giải xuống gần cấp độ nguyên tử. Những mảng màu giả lập nhấp nháy làm nổi bật các giả tinh thể, đủ loại cấu trúc đều đặn - lẫn bất quy tắc - cùng các khuyết tật vật liệu.\n\n\"Đúng là chuyện quái đản nhất đời, phải không,\" cô nói, mắt vẫn dán chặt vào màn hình.",
+      "opts_en": [
+        "\"Is it?\"",
+        "\"Definitely. Wow. Look at that. The... ah...\""
+      ],
+      "opts_vi": [
+        "\"Thế cơ à?\"",
+        "\"Chắc chắn rồi. Chà. Nhìn kìa. Cái... à...\""
+      ]
+    },
+    "oyaTanaicaVambrace5a": {
+      "en": "She turns to look at you, raising an eyebrow.",
+      "vi": "Cô quay sang nhìn bạn, nhướng một bên mày."
+    },
+    "oyaTanaicaVambrace5": {
+      "en": "\"Sorry, cap,\" she says. \"I should be thinking out loud, you paid good credits for this after all.\"\n\nShe licks her lips, then releases a breath.",
+      "vi": "\"Xin lỗi, thuyền trưởng,\" cô nói. \"Đáng lẽ tôi phải vừa nghĩ vừa nói thành tiếng, dù sao anh cũng trả bộn Credits cho vụ này.\"\n\nCô liếm môi rồi thở hắt ra một hơi.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "oyaTanaicaVambrace5b": {
+      "en": "\"It's nanoforged. Obvious stuff, look at that drift,\" she taps something and a distortion in the material structure becomes exaggerated.\n\n\"Crude, relatively speaking. Modern forges won't do it like this. Hm. 'Modern' meaning anything from the last thousand cycles. Seems like you found a genuine museum piece. Not unheard of 'course. Scavengers pull in bits of old sporeships and Explorarium junk often enough. Saw a bit of cryosleeper scanned when I was in training. Fascinating stuff.\"\n\nShe taps not the controls, but the casing of the analysis suite. \"So it's old, but that's not what's strange.\"",
+      "vi": "\"Nó được đúc bằng nanoforge. Rõ rành rành, nhìn độ lệch kia kìa,\" cô gõ một lệnh và biến dạng trong cấu trúc vật liệu được phóng đại lên.\n\n\"Khá thô, xét tương đối thì vậy. Lò rèn hiện đại không làm kiểu này đâu. Hừm. 'Hiện đại' ý tôi là bất cứ thứ gì trong khoảng ngàn chu kỳ trở lại đây. Có vẻ anh đào được đồ bảo tàng thứ thiệt rồi. Tất nhiên chẳng phải chuyện chưa từng nghe. Dân nhặt phế liệu vẫn hay lôi về mấy mảnh tàu bào tử cổ hay đồng nát Explorarium đấy thôi. Hồi còn học việc tôi từng thấy người ta quét một mảnh tàu ngủ đông. Mê lắm.\"\n\nCô gõ không phải lên bảng điều khiển mà lên vỏ dàn máy phân tích. \"Nó cổ thật, nhưng đó chưa phải chỗ kỳ lạ.\"",
+      "opts_en": [
+        "\"You like drawing this out for maximum drama, don't you.\"",
+        "\"So what makes it strange?\""
+      ],
+      "opts_vi": [
+        "\"Cô thích kéo dài để tăng kịch tính lắm nhỉ.\"",
+        "\"Vậy điểm kỳ lạ là gì?\""
+      ]
+    },
+    "oyaTanaicaVambrace6a": {
+      "en": "\"Ha!\" She smiles, if uneasily. \"Got me. It's boring as dirt here in Luddie-land, gotta make my own fun.\"\n\n\"Still, this really is interesting... There's no embedded fabrication-rights!\"\n\nShe looks at you significantly, as if this means something important.",
+      "vi": "\"Ha!\" Cô mỉm cười, dù hơi gượng. \"Bị anh bắt bài rồi. Ở đất Luddic này chán như đất ấy, phải tự tạo niềm vui chứ.\"\n\n\"Nhưng mà, thứ này thú vị thật sự đấy... Nó không hề có mã bản quyền chế tạo nhúng bên trong!\"\n\nCô nhìn bạn đầy ẩn ý, như thể điều đó mang ý nghĩa trọng đại lắm.",
+      "opts_en": [
+        "\"So? A hacked pirate forge will strip out the FRM.\""
+      ],
+      "opts_vi": [
+        "\"Thì sao? Lò rèn hải tặc bị hack cũng gỡ sạch FRM thôi.\""
+      ]
+    },
+    "oyaTanaicaVambrace6b": {
+      "en": "\"There are no embedded fabrication-rights!\"\n\nShe looks at you as if this means something important, and you're supposed to respond.",
+      "vi": "\"Nó không hề có mã bản quyền chế tạo nhúng bên trong!\"\n\nCô nhìn bạn như thể điều đó cực kỳ hệ trọng và chờ bạn phản ứng.",
+      "opts_en": [
+        "\"So? A hacked pirate forge will strip out the FRM.\""
+      ],
+      "opts_vi": [
+        "\"Thì sao? Lò rèn hải tặc bị hack cũng gỡ sạch FRM thôi.\""
+      ]
+    },
+    "oyaTanaicaVambrace7": {
+      "en": "\"Sure. And they've been churning out garbage for 200 cycles. But what we see here is that this was made by a very old, very large forge. Probably top of the line for the time. And your sample has been exposed to space for a long, long time. And no FRM.\"\n\n\"Haven't seen this before.\" She rubs her fingers together, thinking. \"Either someone was running a starsystem polity-level illicit forge a couple thousand cycles ago and you found the results, or... hm, you found something really weird.\"\n\nShe turns to you. \"Where'd you find this? Some rock in the Abyss?\"",
+      "vi": "\"Phải. Và bọn chúng đúc ra toàn rác suốt 200 chu kỳ qua. Nhưng thứ ta thấy ở đây được chế tạo bởi một lò rèn cực kỳ cổ, cực kỳ khổng lồ. Chắc hẳn thuộc hàng tối tân nhất thời bấy giờ. Mẫu của anh cũng đã phơi ngoài vũ trụ cực kỳ, cực kỳ lâu rồi. Mà lại không có FRM.\"\n\n\"Tôi chưa từng thấy thứ này bao giờ.\" Cô xoa xoa các ngón tay suy nghĩ. \"Hoặc là vài ngàn chu kỳ trước có kẻ vận hành hẳn một lò rèn lậu tầm cỡ cả một chính thể hệ sao rồi anh tình cờ nhặt được sản phẩm của họ, hoặc... hừm, anh vừa vớ phải thứ gì đó cực kỳ quái dị.\"\n\nCô quay sang bạn: \"Anh bảo tìm thấy cái này ở đâu nhỉ? Tảng đá nào trong Vực thẳm à?\"",
+      "opts_en": [
+        "\"Some rock. Why can't it have been legally forged with no FRM?\""
+      ],
+      "opts_vi": [
+        "\"Một tảng đá nào đó. Sao nó không thể được đúc hợp pháp mà không cần FRM chứ?\""
+      ]
+    },
+    "oyaTanaicaVambrace8": {
+      "en": "\"That's... that'd be insane. The whole point of the Domain was to control this stuff! Well,\" she concedes to herself, \"Maybe the Gate Network was point number one.\"\n\n\"But regulating the nanoforges would have been two. Maybe three. Definitely important. Everything is stamped and tracked, that way you know who made what, where it ends up, when to collect forge-taxes, and who to blame when things go wrong.\"\n\n\"It was...\" She shakes her hands at the analysis suite in an odd gesture, emphasizing the size of the concept. \"It was the basis for interstellar civilization itself!\"",
+      "vi": "\"Chuyện đó... điên rồ lắm. Toàn bộ mục đích tồn tại của Domain là để kiểm soát mấy thứ này! Chà,\" cô tự nhượng bộ, \"Có lẽ Mạng lưới Cổng nhảy mới là mục đích số một.\"\n\n\"Nhưng quản lý các nanoforge phải là số hai. Hoặc số ba. Chắc chắn là tối quan trọng. Mọi thứ đều phải đóng dấu và truy vết, để còn biết ai làm ra cái gì, nó đi về đâu, lúc nào thu thuế lò rèn, và quy trách nhiệm cho ai khi có sự cố.\"\n\n\"Nó từng là...\" Cô vung tay về phía dàn máy phân tích bằng cử chỉ lạ lùng để nhấn mạnh tầm vóc của khái niệm ấy. \"Nó từng là nền móng của cả nền văn minh liên sao!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "oyaTanaicaVambrace9": {
+      "en": "She takes a deep breath, looking self-conscious at her own outburst, then busies herself with flicking at some controls; the machine slows its hum to a dull whine and then a sudden unsettling absence of a background noise you weren't even conscious of hearing.\n\n\"Some rebel polity in the Domain-era I guess? Maybe they had some frontier-freedom notions before the Domain Armada re-stomped them into compliance. I'd pay good credits myself to learn how in Ludd's seven hells it ended up on some rock in the Abyss!\"\n\nShe catches herself, then grins. \"Uh, not that I wouldn't appreciate that answer for free if you happen to solve it.\"",
+      "vi": "Cô hít sâu một hơi, có vẻ hơi ngượng vì màn bộc phát của mình, rồi vội quay sang gạt vài nút điều khiển; tiếng ù của cỗ máy hạ xuống thành tiếng rít trầm rồi đột ngột tắt hẳn, để lại sự im ắng khó chịu của thứ tạp âm nền mà trước đó bạn thậm chí chẳng để ý mình đang nghe.\n\n\"Chắc là một chính thể nổi loạn nào đó thời Domain chăng? Biết đâu họ nuôi mộng tự do vùng biên trước khi Hạm đội Domain quay lại nghiền nát họ về quy củ. Chính tôi cũng sẵn sàng trả bộn Credits để biết bằng bảy tầng địa ngục của Ludd thế quái nào nó lại nằm trên một tảng đá trong Vực thẳm!\"\n\nCô chợt khựng lại rồi toe toét cười: \"À, nhưng tất nhiên tôi vẫn rất hoan nghênh câu trả lời miễn phí nếu anh tình cờ giải mã được.\""
+    },
+    "oyaTanaicaVambrace10optsA": {
+      "opts_en": [
+        "\"I'll consider it. If I find out more\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ cân nhắc. Nếu tôi tìm hiểu được thêm\""
+      ]
+    },
+    "oyaTanaicaVambrace10optsB": {
+      "opts_en": [
+        "\"I'll consider your request.\"",
+        "\"Have you heard of the Onslaught mk.I?\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ cân nhắc đề nghị của cô.\"",
+        "\"Cô từng nghe về chiếc Onslaught mk.I chưa?\""
+      ]
+    },
+    "oyaTanaicaVambrace11": {
+      "en": "The sample emerges, and - more gingerly, now - Senior Engineer Tanaica pulls on some gloves and places it back in your sample container.\n\n\"You find some interesting stuff out there if you don't mind me saying so, captain.\"\n\nShe nods approvingly. \"Thank you for the subsidy. I'll be sure to enjoy myself once I wrap up this miserable Asher contract.\"",
+      "vi": "Mẫu vật trượt ra, và - lần này dè dặt hơn hẳn - Kỹ sư Cấp cao Tanaica đeo găng tay rồi đặt nó lại vào hộp chứa mẫu của bạn.\n\n\"Không ngại tôi nói thẳng chứ thuyền trưởng, anh hay tìm ra mấy thứ thú vị ngoài kia thật đấy.\"\n\nCô gật đầu hài lòng. \"Cảm ơn khoản trợ cấp nhé. Tôi nhất định sẽ tự thưởng thật đã khi xong cái hợp đồng khốn khổ ở Asher này.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "oyaTanaicaVambraceOneslaught1": {
+      "en": "\"Oh sure,\" she says.\n\nThe sample emerges, and - more gingerly, now - Senior Engineer Tanaica pulls on some gloves and places it back in your sample container.\n\n\"Wait.\" She looks at the sample container. \"Really?\"",
+      "vi": "\"Ồ chắc rồi,\" cô đáp.\n\nMẫu vật trượt ra, và - lần này dè dặt hơn hẳn - Kỹ sư Cấp cao Tanaica đeo găng tay rồi đặt nó lại vào hộp chứa mẫu của bạn.\n\n\"Khoan đã.\" Cô nhìn chằm chằm vào hộp mẫu. \"Thật sao?\""
+    },
+    "oyaTanaicaVambraceOneslaught2a": {
+      "opts_en": [
+        "\"Really.\""
+      ],
+      "opts_vi": [
+        "\"Thật.\""
+      ]
+    },
+    "oyaTanaicaVambraceOneslaught2b": {
+      "opts_en": [
+        "\"Really. I have one in orbit.\""
+      ],
+      "opts_vi": [
+        "\"Thật. Tôi đang có một chiếc trên quỹ đạo kia kìa.\""
+      ]
+    },
+    "oyaTanaica_vambraceOneslaught3a": {
+      "en": "\"Wow.\" She hands the sample container back to you.",
+      "vi": "\"Chà.\" Cô trao trả hộp chứa mẫu cho bạn."
+    },
+    "oyaTanaica_vambraceOneslaught3b": {
+      "en": "\"Wow. Guess that explains why the newscasts have been so boring today. Luddics, right?\" She hands the sample container back to you.",
+      "vi": "\"Chà. Thảo nào bản tin hôm nay chán ngắt. Đám Luddic mà, đúng không?\" Cô trao trả hộp chứa mẫu cho bạn."
+    }
+  }
+}

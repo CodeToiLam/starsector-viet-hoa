@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_191",
+    "count": 29
+  },
+  "items": {
+    "extr_barStoryOption3a": {
+      "en": "$extr_barOwner rolls his eyes, \"Your other friend showed me your holo, said look, my other friend the space captain is coming to pick this one up.\"\n\n\"Now you get going, I don't want people thinking my drinks are bad or maybe $extr_barOwner runs a place with no class. Go, go!\"",
+      "vi": "$extr_barOwner đảo mắt ngán ngẩm: \"Người bạn kia của anh cho tôi xem ảnh holo của anh, bảo này, thằng bạn thuyền trưởng của tôi sẽ tới đón đứa này về.\"\n\n\"Giờ thì đi cho tôi nhờ, tôi không muốn khách tưởng rượu của mình dởm hay chỗ của $extr_barOwner làm ăn rẻ tiền. Đi đi, nhanh lên!\""
+    },
+    "extr_barStoryOption3b": {
+      "en": "$extr_barOwner sighs loudly, \"I tell you, then you go right? Now here's what I tell you: I didn't see anything. I'm running a spacer bar, not a children's creche. People come in, people go out. I don't look too close, I don't ask important questions, it's 'good run?', or 'price of fuel ain't what it was eh?'. That's the business.\"\n\n\"We made a deal, now you're leaving. Out, out!\"",
+      "vi": "$extr_barOwner thở dài thườn thượt: \"Tôi nói xong là anh biến liền nghe chưa? Nghe đây, tôi chẳng thấy gì hết. Tôi mở quán cho dân vũ trụ chứ không phải nhà trẻ. Người ta đến, người ta đi. Tôi không soi mói, tôi không hỏi những câu quan trọng, chỉ có 'chuyến bay ngon chứ?', hay 'giá nhiên liệu dạo này chán quá hả?'. Nghề này nó vậy.\"\n\n\"Chốt kèo xong rồi, giờ mời anh cút. Ra ngoài, ra ngoài!\""
+    },
+    "extr_barStoryOption3": {
+      "en": "Outside the bar you pass the unconscious form to one of your bodyguards, whose subtle augments make carrying the limp form a matter of casual ease.\n\nThe automedic on the shuttle back reports that the agent was heavily and expertly sedated.\n\nReturned to consciousness in secure quarters on your flagship, the agent is suspicious and uncooperative until you give the confirmation phrase you were provided. Calmer now, they have no explanation for how they ended up in $extr_barName.\n\nMaybe it doesn't matter; you just have to get them back, get your pay, and the job is done.",
+      "vi": "Ra khỏi quán bar, bạn giao người bất tỉnh cho một vệ sĩ. Các bộ phận cường hóa kín đáo giúp hắn dễ dàng vác cơ thể mềm nhũn kia.\n\nMáy y tế tự động trên tàu con thoi đưa về báo cáo rằng đặc vụ đã bị đánh thuốc mê kỹ lưỡng.\n\nKhi tỉnh lại trong khoang an ninh trên soái hạm, đặc vụ tỏ ra dè chừng và bất hợp tác cho đến khi bạn đọc mật khẩu xác nhận được cung cấp. Bình tĩnh lại, người đó cũng không giải thích được vì sao mình lại ở $extr_barName.\n\nCó lẽ chuyện đó chẳng quan trọng; bạn chỉ cần đưa người này về, nhận tiền là xong việc."
+    },
+    "extrMissionReturn1": {
+      "en": "\"Impressive work, captain,\" the $faction $post says. \"I'm told that you've helped us perform quite a coup on the intel front. The analysts are terribly excited.\"",
+      "vi": "\"Làm tốt lắm, thuyền trưởng,\" đại diện $faction, người giữ chức $post, nói. \"Tôi nghe nói bạn vừa lập công lớn trong lĩnh vực tình báo. Các chuyên viên phân tích phấn khởi lắm.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "extrMissionReturn2": {
+      "en": "\"You've done some good work, captain,\" the $faction $rank says. \"Our agent... will recover.\"\n\n$HeOrShe leans back, eyes focusing on something abstract. \"The pirates on the other hand, with the intel we've gained on their organization, their movements, their patsies in the civil service - we shall bring them the swift justice they've earned.\"",
+      "vi": "\"Bạn làm được việc tốt đấy, thuyền trưởng,\" vị $rank của $faction nói. \"Đặc vụ của chúng tôi... sẽ sớm bình phục.\"\n\nĐối phương ngả lưng ra sau, ánh mắt xa xăm như nhìn vào một điều gì vô hình. \"Còn bọn Pirates thì khác - với lượng tình báo thu được về tổ chức, hành tung, lẫn đám tay chân bù nhìn của chúng trong bộ máy hành chính - chúng tôi sẽ giáng xuống chúng công lý nhanh chóng mà chúng xứng đáng nhận.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "extrMissionReturn3": {
+      "en": "\"Good work captain,\" the $faction $rank says, \"I must admit that I was not fully convinced that our agent could be safely extracted. The Pathers... it's never a proper stand-up battle with them.\" $HeOrShe shakes $hisOrHer head.\n\n\"Intel tells me our agent will provide information that shall let us roll up a great number of Pather infiltrator rings. No details of course, you know how this business is. I need not tell you how many lives you've saved.\"",
+      "vi": "\"Làm tốt lắm, thuyền trưởng,\" viên $rank phe $faction nói. \"Thú thật tôi không chắc đặc vụ của ta rút ra an toàn nổi đâu. Lũ Pathers... chưa bao giờ chịu đánh nhau sòng phẳng.\" Người đó lắc đầu.\n\n\"Bên tình báo báo rằng đặc vụ của ta sẽ cung cấp đầu mối giúp bứng sạch hàng loạt đường dây nằm vùng của Pathers. Tất nhiên không có chi tiết đâu, bạn rành nghề này mà. Khỏi cần nói bạn cứu được bao nhiêu mạng.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "mcbBlurb": {
+      "en": "\"Some new targets have come up on the docket,\" $heOrShe says with a sigh. \"If you took a contract to handle one of these bounties, it might just get the brass off my case.\"",
+      "vi": "\"Lại có vài mục tiêu mới xuất hiện trong danh sách,\" đối phương thở dài. \"Nếu bạn nhận hợp đồng xử lý một trong các lệnh truy nã này, có khi cấp trên sẽ đỡ làm phiền tôi hơn.\""
+    },
+    "mcbBlurbHighImport": {
+      "en": "\"New targets have come up from intel,\" $heOrShe says. \"I would like them handled with more initiative and discretion than my subordinates are accustomed to.\"",
+      "vi": "\"Tình báo vừa chuyển về một số mục tiêu mới,\" đối phương nói. \"Tôi muốn chúng được xử lý chủ động và kín đáo hơn những gì cấp dưới của tôi quen làm.\""
+    },
+    "mcbBlurbTT": {
+      "en": "\"Some new targets have come up on the docket,\" $heOrShe says with a sigh. \"If you took a contract to handle one of these bounties, it might just get a senior VP off my case.\"",
+      "vi": "\"Lại có vài mục tiêu mới xuất hiện trong danh sách,\" đối phương thở dài. \"Nếu bạn nhận hợp đồng xử lý một trong các lệnh truy nã này, có khi một phó chủ tịch cấp cao sẽ tha cho tôi yên thân.\""
+    },
+    "mcbBlurbTTHighImport": {
+      "en": "\"New targets have come up from intel\" $heOrShe says. \"I would like them handled with more initiative and discretion than my subordinates are accustomed to.\"",
+      "vi": "\"Tình báo vừa chuyển về một số mục tiêu mới,\" đối phương nói. \"Tôi muốn chúng được xử lý chủ động và kín đáo hơn những gì cấp dưới của tôi quen làm.\""
+    },
+    "mcbOfferOption": {
+      "opts_en": [
+        "Ask about what's available on the bounty docket"
+      ],
+      "opts_vi": [
+        "Hỏi xem có lệnh truy nã nào đang mở"
+      ]
+    },
+    "mcbBlurbBar": {
+      "en": "A military officer is holding court at one of the nicer tables; you watch a merc captain approach for a perfunctory exchange of words and mutual tap of datapads. They appear to be acting as some kind of system patrol liaison contracting out bounties.",
+      "vi": "Một sĩ quan quân đội đang tiếp chuyện ở chiếc bàn sang trọng; bạn thấy một thuyền trưởng lính đánh thuê tiến lại, trao đổi vài câu ngắn rồi áp datapad để xác nhận với đối phương. Có vẻ viên sĩ quan này làm đầu mối cho lực lượng tuần tra hệ sao, chuyên giao các hợp đồng truy nã."
+    },
+    "mcbOfferOptionBar": {
+      "opts_en": [
+        "Talk to the $mcb_manOrWoman from the military offering bounties"
+      ],
+      "opts_vi": [
+        "Nói chuyện với sĩ quan quân đội ($mcb_manOrWoman) đang giao lệnh truy nã"
+      ]
+    },
+    "mcbOfferTextContact": {
+      "en": "\"We've got a few options here,\" $personLastName says, pulling up a shared display with a table of intel reports.\n\n\"We've got an op timeslot coming up for an HK squadron that'll handle whatever you don't, so it's really your pick of the bunch. What sort of job do you think you can handle?\"",
+      "vi": "\"Chúng tôi có vài lựa chọn ở đây,\" $personLastName nói, mở một màn hình chung hiển thị bảng báo cáo tình báo.\n\n\"Sắp tới có khung giờ tác chiến của một phi đội HK. Họ sẽ dọn dẹp bất kỳ mục tiêu nào bạn bỏ qua, nên bạn cứ tùy ý chọn. Bạn nghĩ mình kham nổi loại hợp đồng nào?\""
+    },
+    "mcbOfferTextContactHighImport": {
+      "en": "\"We have several options,\" $personLastName says, pulling up a shared display with a table of intel reports.\n\n\"An operation timeslot for a realiable HK squadron, another merc, is coming up and they'll handle whatever you don't. You may pick any target you consider appropriate.\"",
+      "vi": "\"Chúng tôi có nhiều lựa chọn,\" $personLastName nói, mở một màn hình chung hiển thị bảng báo cáo tình báo.\n\n\"Một phi đội HK đáng tin cậy - cũng là lính đánh thuê - sắp vào ca tác chiến và sẽ xử lý phần còn lại. Bạn có thể chọn bất kỳ mục tiêu nào bạn thấy phù hợp.\""
+    },
+    "mcbOfferTextBar": {
+      "en": "You approach and $Rank $personLastName gives you a perfunctory nod. \"Captain,\" $heOrShe says, all business.\n\n\"I have several assignments on the docket,\" $heOrShe looks down, scrolling $hisOrHer datapad. A coffee, black, certainly no sugar, is cooling on the table beside $hisOrHer hand. \"What sort of job can you handle?\"",
+      "vi": "Bạn tiến lại, và $Rank $personLastName gật đầu qua loa. \"Thuyền trưởng,\" đối phương cất giọng lạnh lùng, thuần công việc.\n\n\"Tôi có vài nhiệm vụ trong danh sách.\" Đối phương cúi xuống, lướt trên datapad. Một ly cà phê đen - chắc chắn không đường - đang nguội dần bên cạnh tay. \"Bạn kham nổi loại việc nào?\""
+    },
+    "MCBShowBounty": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "MCBShowBountyShowShips": {
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "Ask about one of the other targets"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối",
+        "Hỏi về một mục tiêu khác"
+      ]
+    },
+    "MCBShowBountyBar": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "MCBShowBountyShowShipsBar": {
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "Ask about one of the other targets"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối",
+        "Hỏi về một mục tiêu khác"
+      ]
+    },
+    "mcbGoBackSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "\"Maybe another time.\" (decline)"
+      ],
+      "opts_vi": [
+        "\"Tôi muốn một mục tiêu dễ thở hơn.\"",
+        "\"Mục tiêu nào cũng được.\"",
+        "\"Tôi kham nổi một mục tiêu khó nhằn hơn.\"",
+        "\"Để dịp khác vậy.\" (từ chối)"
+      ]
+    },
+    "mcbGoBackBarSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "\"Maybe another time.\" (decline)"
+      ],
+      "opts_vi": [
+        "\"Tôi muốn một mục tiêu dễ thở hơn.\"",
+        "\"Mục tiêu nào cũng được.\"",
+        "\"Tôi kham nổi một mục tiêu khó nhằn hơn.\"",
+        "\"Để dịp khác vậy.\" (từ chối)"
+      ]
+    },
+    "CBPirate": {
+      "en": "$HeOrShe taps on one of the entries to enlarge the report. A face scowls at you from an arrest record holo.\n\n\"This one's a pirate hiding out in the $bcb_systemName, that's $bcb_dist light-years away. Had a falling out with an associate who talked. That gave us enough to confirm the intel.\"\n\n\"The reward is $bcb_reward credits and you'd have $bcb_days days to carry out the job. How about it?\"",
+      "vi": "Đối phương chạm vào một mục để phóng to báo cáo. Một gương mặt cau có nhìn thẳng vào bạn từ ảnh holo trong hồ sơ bắt giữ.\n\n\"Tên này là hải tặc đang ẩn náu tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng. Hắn vừa xích mích với một đồng bọn, kẻ đã khai ra mọi chuyện. Nhờ vậy chúng tôi có đủ cơ sở xác nhận tin tình báo.\"\n\n\"Tiền thưởng là $bcb_reward Credits và bạn có $bcb_days ngày để hoàn thành việc này. Thế nào?\""
+    },
+    "CBPirateAristo": {
+      "en": "$HeOrShe taps on one of the entries to enlarge the report. A face scowls at you from an arrest record holo.\n\n\"This charming individual believes they're some kind of pirate.\" $PersonName gets a carnivorous look in $hisOrHer eyes, \"$bcb_TargetHeOrShe stole from me. This is unacceptable.\" $HeOrShe leans back, casually, \"The lost credits are irrelevant, of course. What's important is the message such brigandage sends. We simply can't have pirates stealing wealth from those who rightfully possess it.\"\n\n\"The target is hiding in the $bcb_systemName which is $bcb_dist light-years distant. I shall reward you with $bcb_reward credits once you have put down the menace, and I shall give you $bcb_days days to do so. Are we agreed?\"",
+      "vi": "Đối phương chạm vào một mục để phóng to báo cáo. Một gương mặt cau có nhìn thẳng vào bạn từ ảnh holo trong hồ sơ bắt giữ.\n\n\"Cá nhân duyên dáng này tự cho mình là hải tặc.\" Ánh mắt $PersonName thoáng vẻ hung dữ như thú săn mồi. \"Kẻ đó đã trộm đồ của tôi. Không thể chấp nhận được.\" Đối phương thản nhiên ngả lưng ra sau. \"Số Credits bị mất chẳng đáng kể, tất nhiên. Điều quan trọng là thông điệp mà hành vi cướp bóc ấy gửi đi. Không thể để hải tặc cướp tài sản của những người sở hữu hợp pháp.\"\n\n\"Mục tiêu đang ẩn náu tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng. Tôi sẽ thưởng bạn $bcb_reward Credits sau khi bạn trừ khử mối họa này, và cho bạn $bcb_days ngày để hoàn thành. Thỏa thuận chứ?\""
+    },
+    "CBPather1": {
+      "en": "\"Ah, this one is a piece of work,\" $heOrShe brings up a case file. \"Luddic Path operative. Connected to a few bombings, piracy, the usual. $bcb_TargetHeOrShe is hiding out in the $bcb_systemName, that's a $bcb_dist light-year hop.\"\n\n\"A few of the local syndics pitched in, so the job's reward is $bcb_reward credits. You'd have $bcb_days days to take $bcb_targetHimOrHer out. Interested?\"",
+      "vi": "\"À, tên này thì đúng là một của nợ,\" đối phương mở một hồ sơ vụ án. \"Điệp viên Luddic Path. Dính líu tới vài vụ đánh bom, cướp tàu, toàn chuyện quen thuộc. Hắn đang ẩn náu tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng.\"\n\n\"Vài nghiệp chủ địa phương có góp tiền lại, nên tiền thưởng cho vụ này là $bcb_reward Credits. Bạn có $bcb_days ngày để hạ gục mục tiêu. Có hứng thú không?\""
+    },
+    "CBPather1Aristo": {
+      "en": "\"Ah, this one, yes,\" $heOrShe pulls up an intel file. \"An adherent of the so-called 'Luddic Path'. Believes we'd all be better off smashing our computers and living in caves or some nonsense. You wouldn't believe the damage they cause when they can bring themselves to use real technology to meet their goals. This one is hiding out in the $bcb_systemName, $bcb_dist light-years away, and has caused great personal offense.\"\n\n\"I shall provide a reward of $bcb_reward credits for taking care of this fanatic. You'd have $bcb_days days to complete the mission.\"",
+      "vi": "\"À, tên này, phải rồi,\" đối phương mở một tệp tình báo. \"Một tín đồ của cái gọi là 'Luddic Path'. Tin rằng tất cả chúng ta nên đập nát máy tính mà chui vào hang ở hay đại loại thứ vô nghĩa nào đó. Bạn sẽ không tin nổi thiệt hại chúng gây ra khi chịu dùng đến công nghệ thật để đạt mục đích đâu. Tên này đang lẩn trốn tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng, và đã gây ra một sự xúc phạm cá nhân nghiêm trọng.\"\n\n\"Tôi sẽ trao khoản thưởng $bcb_reward Credits cho việc xử lý tên cuồng tín này. Bạn có $bcb_days ngày để hoàn thành nhiệm vụ.\""
+    },
+    "CBPather2LuddicChurch": {
+      "en": "\"This one is a sensitive matter,\" $heOrShe goes quiet for a moment. \n\n\"One of our... former knights has broken their vows to join a sect of the so-called Luddic Path. A heretic recently confessed, confirming our intel on the betrayer. They're hiding out in the $bcb_systemName, $bcb_dist light-years from here.\"\n\n\"The Church has granted an indulgence for this execution in consideration of the heinous crimes and heretical acts committed in the name of the prophet. A recompense of $bcb_reward credits is offered as well. It would be expected that the job be complete within $bcb_days days. Do you accept?\"",
+      "vi": "\"Đây là một vấn đề nhạy cảm,\" đối phương lặng đi trong giây lát.\n\n\"Một trong những... cựu hiệp sĩ của chúng tôi đã phá vỡ lời thề để gia nhập giáo phái Luddic Path. Một kẻ dị giáo gần đây đã thú tội, xác nhận tin tình báo về kẻ phản bội. Chúng đang ẩn náu tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng.\"\n\n\"Xét những tội ác tày trời và hành vi dị giáo nhân danh nhà tiên tri, Giáo hội đã ban phép miễn tội cho cuộc hành quyết này. Chúng tôi cũng trao khoản bồi hoàn $bcb_reward Credits. Nhiệm vụ cần hoàn tất trong vòng $bcb_days ngày. Bạn có chấp nhận không?\""
+    },
+    "CBDeserter": {
+      "en": "\"I'd take this one on myself if I had a warfleet to command,\" $heOrShe makes an expression like $heOrShe bit into something sour, \"$bcb_targetName is a betrayer, a deserter from $thePersonFaction. An example has to be made. We know $bcb_targetHeOrShe is hiding out in the $bcb_systemName, which is $bcb_dist light-years from here.\"\n\n\"There's a reward of $bcb_reward credits and it'd need to be done within $bcb_days days. Are you up for it?\"",
+      "vi": "\"Nếu có một hạm đội trong tay, tôi đã tự mình xử lý tên này rồi,\" đối phương nhăn mặt như vừa cắn phải thứ gì chua chát. \"$bcb_targetName là kẻ phản bội, đào ngũ khỏi $thePersonFaction. Phải đem hắn ra làm gương. Chúng tôi biết mục tiêu đang ẩn náu tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng.\"\n\n\"Tiền thưởng là $bcb_reward Credits và phải hoàn tất trong vòng $bcb_days ngày. Bạn nhận việc chứ?\""
+    },
+    "CBDeserterSoldier": {
+      "en": "\"This one I admit I would relish to take on myself if I was back in my fleet command days. A deserter, a mutineer,\" $heOrShe sneers, \"Call it what you like, a turncoat from $thePersonFaction is hiding out in the $bcb_systemName, just $bcb_dist light-years away.\"\n\n\"There's a reward of $bcb_reward credits and it'd need to be done within $bcb_days days. Are you up for putting down a traitor?\"",
+      "vi": "\"Tôi thừa nhận mình rất thèm được tự tay xử lý vụ này nếu còn ở thời chỉ huy hạm đội. Một tên đào ngũ, một kẻ tạo phản,\" đối phương cười khẩy. \"Muốn gọi sao thì gọi, một kẻ trở mặt từ $thePersonFaction đang ẩn náu tại $bcb_systemName, chỉ cách đây $bcb_dist năm ánh sáng.\"\n\n\"Tiền thưởng là $bcb_reward Credits và phải hoàn tất trong $bcb_days ngày. Bạn có muốn hạ một tên phản bội không?\""
+    }
+  }
+}

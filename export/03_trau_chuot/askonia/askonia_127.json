@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_127",
+    "count": 35
+  },
+  "items": {
+    "SDRMorozHuntGreetingA": {
+      "en": "\"It is a glorious thing to bring the hunt to the den of the beast.\" \n\nHe inhales deeply. \"I smell blood in the vacuum, captain. Blood and fear, ha-ha!\"",
+      "vi": "\"Thật là điều vinh quang khi mang cuộc săn tới tận hang ổ của con thú.\"\n\nÔng ta hít một hơi thật sâu. \"Ta ngửi thấy mùi máu giữa chân không, thuyền trưởng. Mùi máu và nỗi sợ hãi, ha-ha!\""
+    },
+    "SDRMorozHuntGreetingB": {
+      "en": "\"I am preparing for the hunt, captain. Every compartment of my fleet will be filled with fuel, supplies, and killers. Many killers, all that I know.\"\n\n\"And I know many,\" he almost growls, clearly enjoying himself.",
+      "vi": "\"Ta đang chuẩn bị cho cuộc săn, thuyền trưởng. Mọi khoang trong hạm đội của ta sẽ chật cứng nhiên liệu, vật tư và sát thủ. Rất nhiều sát thủ, tất cả những kẻ ta biết.\"\n\n\"Mà ta thì biết rất nhiều kẻ đấy,\" ông ta gần như gầm gừ, rõ ràng vô cùng khoái chí."
+    },
+    "SDRMorozHuntGreetingC": {
+      "en": "\"Comms open, comrade!\" His greeting is almost a shout. \"I fast approach the den of my enemy with vengeance in my heart. Come with me - there will be glorious battle!\"",
+      "vi": "\"Mở liên lạc rồi, đồng chí!\" Lời chào của ông ta gần như là tiếng hét. \"Ta đang lao nhanh tới hang ổ kẻ thù với mối hận phục thù trong tim. Đi cùng ta đi - sẽ có một trận chiến vinh quang!\""
+    },
+    "SDRMorozHuntGreetingAr": {
+      "en": "\"It is a glorious thing to bring the hunt to the den of the beast.\" \n\nHe inhales deeply, eyes wild. \"I smell blood in the vacuum, captain. Blood and fear, ha-ha!\"",
+      "vi": "\"Thật là điều vinh quang khi mang cuộc săn tới tận hang ổ của con thú.\"\n\nÔng ta hít một hơi thật sâu, mắt dại đi vì phấn khích. \"Ta ngửi thấy mùi máu giữa chân không, thuyền trưởng. Mùi máu và nỗi sợ hãi, ha-ha!\""
+    },
+    "SDRMorozHuntGreetingBr": {
+      "en": "\"I am preparing for a hunt, captain. Every compartment of my fleet will be filled with munitions... and killers. Many killers. All that I know.\"\n\n\"And I know many,\" he almost growls, clearly enjoying himself.",
+      "vi": "\"Ta đang chuẩn bị cho một cuộc săn, thuyền trưởng. Mọi khoang trong hạm đội của ta sẽ chật cứng đạn dược... và sát thủ. Rất nhiều sát thủ. Tất cả những kẻ ta biết.\"\n\n\"Mà ta thì biết rất nhiều kẻ đấy,\" ông ta gần như gầm gừ, rõ ràng vô cùng khoái chí."
+    },
+    "SDRMorozHuntGreetingCr": {
+      "en": "\"Comms open!\" His greeting is almost a shout.\n\n\"I fast approach the den of my enemy with vengeance in my heart. Come with me - witness the clarity of glorious battle!\"",
+      "vi": "\"Mở liên lạc rồi!\" Lời chào của ông ta gần như là tiếng hét.\n\n\"Ta đang lao nhanh tới hang ổ kẻ thù với mối hận phục thù trong tim. Đi cùng ta đi - hãy chứng kiến sự rõ ràng của trận chiến vinh quang!\""
+    },
+    "LGKillFleetHail": {
+      "en": "The comms snap into focus.\n\n\"Hailing the terrorist coward, assassin, and child-murderer known as '$playerName'!\"\n\n$HisOrHer expression is perfect hatred.",
+      "vi": "Đường truyền bắt nét ngay lập tức.\n\n\"Gọi tên khủng bố hèn nhát, kẻ ám sát và đồ tể giết trẻ em mang tên '$playerName'!\"\n\nGương mặt người đó chứa đựng sự căm hận tột cùng."
+    },
+    "LGKillFleetHailAbort": {
+      "en": "The comms snap into focus.\n\n\"Hailing the ter... the...\" $heOrShe looks down, reading something. \"$playerName,\" $heOrShe says, quite deflated.\n\n\"I have received... updated orders.\" An awkward pause.\n\n\"We'll be keeping an eye on you. Captain.\"",
+      "vi": "Đường truyền bắt nét ngay lập tức.\n\n\"Gọi tên khủ... tên...\" người đó cúi xuống đọc thứ gì đó. \"$playerName,\" người đó nói, giọng xìu hẳn xuống.\n\n\"Tôi vừa nhận được... mệnh lệnh cập nhật.\" Một khoảng lặng gượng gạo.\n\n\"Chúng tôi sẽ để mắt tới ngươi đấy. Thuyền trưởng.\"",
+      "opts_en": [
+        "\"Glory to the Sindrian Diktat.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Vinh quang cho Sindrian Diktat.\"",
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SDRLGKillFleetHailAbortOut": {
+      "en": "The $post mumbles something and cuts the comms.",
+      "vi": "Vị $post lầm bầm thứ gì đó rồi ngắt liên lạc."
+    },
+    "LGKillFleetHailOptsLate": {
+      "opts_en": [
+        "\"The war is over, Achilles is Supreme Executor! What are you doing?\""
+      ],
+      "opts_vi": [
+        "\"Chiến tranh kết thúc rồi, Achilles là Đấng Chấp chính Tối cao! Các người đang làm cái gì vậy?\""
+      ]
+    },
+    "LGKillFleetHailOptsLateAch": {
+      "opts_en": [
+        "\"The war is over and Achilles reigns. Did he give you your orders?\""
+      ],
+      "opts_vi": [
+        "\"Chiến tranh kết thúc rồi và Achilles đang trị vì. Có phải anh ta ra lệnh cho các người không?\""
+      ]
+    },
+    "LGKillFleetHailOptsLateHec": {
+      "opts_en": [
+        "\"Sindria is gone, destroyed. You don't have to do this anymore.\""
+      ],
+      "opts_vi": [
+        "\"Sindria không còn nữa, bị hủy diệt rồi. Các người không cần làm chuyện này nữa.\""
+      ]
+    },
+    "LGKillFleetHailOptsLateCollapse": {
+      "opts_en": [
+        "\"The Sindrian Diktat is gone. You don't have to do this anymore.\""
+      ],
+      "opts_vi": [
+        "\"Sindrian Diktat không còn nữa. Các người không cần làm chuyện này nữa.\""
+      ]
+    },
+    "LGKillFleetHailOptsA": {
+      "opts_en": [
+        "\"Those are Macario's lies. I am loyal to the Supreme Executor!\""
+      ],
+      "opts_vi": [
+        "\"Đó là lời dối trá của Macario. Tôi trung thành với Đấng Chấp chính Tối cao!\""
+      ]
+    },
+    "LGKillFleetHailOptsB": {
+      "opts_en": [
+        "\"Those are Macario's lies. I am loyal to the blood of Andrada!\""
+      ],
+      "opts_vi": [
+        "\"Đó là lời dối trá của Macario. Tôi trung thành với dòng máu Andrada!\""
+      ]
+    },
+    "LGKillFleetHailOptsC": {
+      "opts_en": [
+        "\"Those are lies and crude propaganda from Dolos Macario.\""
+      ],
+      "opts_vi": [
+        "\"Đó là những lời dối trá và tuyên truyền thô thiển từ Dolos Macario.\""
+      ]
+    },
+    "LGKillFleetHailOptsD": {
+      "opts_en": [
+        "Don't bother"
+      ],
+      "opts_vi": [
+        "Khỏi mất công giải thích"
+      ]
+    },
+    "SDSELGKillFleetHailSelAchilles": {
+      "en": "\"I swore loyalty 'til death- and beyond, that my actions may live forever in glorious history.\"\n\n\"Degenerate spacers like yourself will never understand greatness! I have risen above traitors and weakness, through eternal war I shall demonstrate my eternal devotion to the Great Movement!\"\n\nYou see now the mania and gleam of combat stim abuse; $heOrShe proceeds to rant about your forthcoming destruction, providing no sign that he will listen to reason.",
+      "vi": "\"Ta đã thề trung thành đến chết - và cả sau cái chết, để hành động của ta sống mãi trong lịch sử vinh quang.\"\n\n\"Lũ du hành gia suy đồi như ngươi sẽ không bao giờ hiểu được sự vĩ đại! Ta đã vượt lên trên lũ phản bội và sự yếu hèn, thông qua chiến tranh vĩnh cửu ta sẽ chứng minh lòng tận hiến bất diệt cho Phong trào Vĩ đại!\"\n\nGiờ bạn thấy rõ vẻ cuồng loạn và ánh mắt lờ đờ của kẻ lạm dụng thuốc kích thích chiến đấu; người đó tiếp tục luyên thuyên về sự hủy diệt sắp tới của bạn, chẳng có dấu hiệu nào cho thấy sẽ chịu nghe lý lẽ.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SDSELGKillFleetHailSelSindria": {
+      "en": "$HeOrShe laughs a laugh found somewhere beside madness.\n\n\"Of course you don't understand! You could never understand, for you are a degenerate spacer - lost, lost from blood and greatness. I serve unto death, and beyond death. Sindria is become a glorious beacon of death to an unworthy Sector, an unworthy galaxy; an unworthy species - plagued by weakness, brought down by treachery! My actions, a shadow, an echo of Andrada's genius, will join the others of the Glorious Movement and burn through history like-\"\n\nYou see now the mania and gleam of combat stim abuse; $heOrShe proceeds to rant about your forthcoming destruction, giving little sign of listening to reason.",
+      "vi": "Người đó bật ra một tràng cười rợn người sát ranh giới điên loạn.\n\n\"Tất nhiên là ngươi không hiểu! Ngươi không bao giờ có thể hiểu, vì ngươi là một tên du hành gia suy đồi - lạc lối, đoạn tuyệt với huyết thống và sự vĩ đại. Ta phụng sự đến chết, và vượt qua cả cái chết. Sindria đã trở thành ngọn hải đăng tử thần vinh quang cho một Sector không xứng đáng, một thiên hà không xứng đáng; một giống loài không xứng đáng - bị gặm nhấm bởi yếu hèn, bị kéo sụp bởi phản bội! Hành động của ta, một chiếc bóng, một tiếng vọng từ thiên tài của Andrada, sẽ hòa cùng những người khác của Phong trào Vinh quang và rực cháy xuyên lịch sử như-\"\n\nGiờ bạn thấy rõ vẻ cuồng loạn và ánh mắt lờ đờ của kẻ lạm dụng thuốc kích thích chiến đấu; người đó tiếp tục luyên thuyên về sự hủy diệt sắp tới của bạn, hầu như chẳng có dấu hiệu nào chịu nghe lý lẽ.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SDSELGKillFleetHailSelA": {
+      "en": "$HeOrShe ignores your words.",
+      "vi": "Người đó phớt lờ lời bạn nói."
+    },
+    "SDSELGKillFleetHailSelB": {
+      "en": "$HeOrShe ignores your words.",
+      "vi": "Người đó phớt lờ lời bạn nói."
+    },
+    "SDSELGKillFleetHailSelC": {
+      "en": "$HeOrShe ignores your words.",
+      "vi": "Người đó phớt lờ lời bạn nói."
+    },
+    "LGKillFleetHail2": {
+      "en": "\"On behalf of the Lion's Guard, I bring you the justice of Supreme Executor Philip Andrada!\"\n\n\"Surrender now and your crew may be spared immediate execution. For you, however,\" the Diktat $post sneers, \"there will be no such mercy. You will be shackled, limb by limb, first paraded before the loyal assembly of-\"\n\n$HeOrShe proceeds to rant about your forthcoming destruction.",
+      "vi": "\"Thay mặt Cận vệ Sư tử, ta mang đến cho ngươi công lý của Chấp chính Tối cao Philip Andrada!\"\n\n\"Đầu hàng ngay thì thủy thủ đoàn của ngươi may ra khỏi chết tức khắc. Riêng ngươi,\" vị $post của Diktat cười khẩy, \"đừng hòng có chút khoan dung nào. Ngươi sẽ bị xiềng xích từng chi một, trước tiên đem diễu hành trước đại hội trung thành của-\"\n\nNgười đó tiếp tục luyên thuyên về sự hủy diệt sắp ập xuống đầu bạn.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "LGKillFleet2Hail": {
+      "en": "The comms snap into focus.\n\n\"Hailing the spacer arch-traitor, $playerName.\"\n\n$HisOrHer expression is twisted with righteous hate.\n\n\"Justice has come for you - traitor, murderer, assassin. I relish broadcasting your execution to all who love the transcendent philosophy of Philip Andrada!\"",
+      "vi": "Đường truyền bắt nét ngay lập tức.\n\n\"Gọi tên đại phản bội du hành gia, $playerName.\"\n\nGương mặt người đó méo mó vì lòng căm thù tự cho là chính nghĩa.\n\n\"Công lý đã tìm đến ngươi - kẻ phản bội, sát nhân, kẻ ám sát. Ta sẽ khoái trá phát sóng cảnh hành quyết ngươi cho tất cả những ai yêu mến triết lý siêu việt của Philip Andrada!\""
+    },
+    "LGKillFleet2HailAbort": {
+      "en": "The comms snap into focus.\n\n\"Hailing the ter... the...\" $heOrShe looks down, reading something. \"$playerName,\" $heOrShe says, quite deflated.\n\n\"I have received... updated orders.\" An awkward pause.\n\n\"We'll be keeping an eye on you. Captain.\"",
+      "vi": "Đường truyền bắt nét ngay lập tức.\n\n\"Gọi tên khủ... tên...\" người đó cúi xuống đọc thứ gì đó. \"$playerName,\" người đó nói, giọng xìu hẳn xuống.\n\n\"Tôi vừa nhận được... mệnh lệnh cập nhật.\" Một khoảng lặng gượng gạo.\n\n\"Chúng tôi sẽ để mắt tới ngươi đấy. Thuyền trưởng.\"",
+      "opts_en": [
+        "\"Glory to the Sindrian Diktat.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Vinh quang cho Sindrian Diktat.\"",
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "LGKillFleet2HailOptsA": {
+      "opts_en": [
+        "\"Stop now! I am loyal to the Supreme Executor and the Sindrian Diktat!\""
+      ],
+      "opts_vi": [
+        "\"Dừng lại ngay! Tôi trung thành với Đấng Chấp chính Tối cao và Sindrian Diktat!\""
+      ]
+    },
+    "LGKillFleet2HailOptsB": {
+      "opts_en": [
+        "\"Do you serve Macario or do you serve the Diktat? I am loyal to the blood of Andrada!\""
+      ],
+      "opts_vi": [
+        "\"Các người phục vụ Macario hay phục vụ Diktat? Tôi trung thành với dòng máu Andrada!\""
+      ]
+    },
+    "LGKillFleet2HailOptsC": {
+      "opts_en": [
+        "\"Give me but a moment - I have proof of Macario's lies.\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Cho tôi một phút thôi - tôi có bằng chứng về lời dối trá của Macario.\" (giải thích)"
+      ]
+    },
+    "LGKillFleet2HailOptsD": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "LGKillFleet2Hail2": {
+      "en": "\"I shall not hear the lies from spacer scum. You know nothing of the will of the Lion of Sindria and shall have no part in his glorious future. You will be cleansed from existence by purifying annihilation of anti-matter weaponry. I shall have no mercy, none! And-\"\n\n$HeOrShe continues describing your forthcoming destruction at tedious length.",
+      "vi": "\"Ta không thèm nghe lời dối trá từ lũ du hành gia cặn bã. Ngươi chẳng hiểu gì về ý chí của Sư tử thành Sindria và đừng hòng có chỗ trong tương lai vinh quang của người. Ngươi sẽ bị xóa sạch khỏi cõi đời dưới ngọn lửa hủy diệt thanh tẩy của vũ khí phản vật chất. Ta không nương tay, tuyệt đối không! Và-\"\n\nNgười đó tiếp tục thao thao về ngày tận số sắp tới của bạn, dài dòng đến phát ngán.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "DiktatSuppliedMercHailSDc": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n\"Or, well.\" $HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"That was what they were saying right up until they weren't and, hmm, the 'reformed' Sindrian Diktat cancelled the contract on me. Did get to call in the termination clause out of it, though knowing these Sindies it's going to take a cycle to get paid out. Even if they are 'reformed'.\"\n\n\"Still,\" $heOrShe grins, \"Got some good kit out of it.\"",
+      "vi": "Đường truyền xèo xèo lạo xạo rồi ổn định lại.\n\n\"Chà chà chà, cuối cùng cũng gặp được Thuyền trưởng $PlayerName, kẻ sát hại mấy đứa con của Andrada.\"\n\n\"À, ừm.\" Người đó nhìn bạn từ đầu đến chân, hay ít nhất làm bộ rất giống đang làm vậy. \"Người ta đồn thế cho tới tận lúc họ không đồn nữa và, hừm, Sindrian Diktat 'cải cách' đã hủy hợp đồng với tôi. Cũng kích hoạt được điều khoản chấm dứt hợp đồng đấy, nhưng biết tính đám Sindria này thì chắc mất cả chu kỳ mới lấy được tiền. Kể cả khi họ đã 'cải cách'.\"\n\n\"Dù sao thì,\" người đó nhếch mép cười, \"cũng vớ được kha khá đồ xịn từ vụ này.\"",
+      "opts_en": [
+        "Cut the comm link",
+        "\"Congrats, I suppose. Why are you telling me this?\""
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc",
+        "\"Chúc mừng, tôi đoán vậy. Sao lại kể tôi nghe chuyện này?\""
+      ]
+    },
+    "DiktatSuppliedMercHailSDd": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n\"Or, well.\" $HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"That was what they were saying right up until Sindria blew up. It's going to be a struggle to get the termination clause paid out in the bureaucratic aftermath of yet another planet blowing up.\" $HeOrShe sighs, looking down for a moment.\n\n\"Still,\" $heOrShe recovers with a grin, \"Got some good kit out of it. I don't think anyone who authorized the armaments transfers is even alive, or not in prison somewhere ha-ha.\"",
+      "vi": "Đường truyền xèo xèo lạo xạo rồi ổn định lại.\n\n\"Chà chà chà, cuối cùng cũng gặp được Thuyền trưởng $PlayerName, kẻ sát hại mấy đứa con của Andrada.\"\n\n\"À, ừm.\" Người đó nhìn bạn từ đầu đến chân, hay ít nhất làm bộ rất giống đang làm vậy. \"Người ta đồn thế cho tới tận lúc Sindria nổ tung. Sẽ trầy trật lắm mới đòi được tiền điều khoản chấm dứt hợp đồng giữa mớ hỗn độn quan liêu sau khi lại thêm một hành tinh nữa nổ banh xác.\" Người đó thở dài, nhìn xuống một thoáng.\n\n\"Dù sao thì,\" người đó lấy lại tinh thần với nụ cười toe toét, \"cũng vớ được kha khá đồ xịn từ vụ này. Tôi chẳng nghĩ ai trong số mấy kẻ ký duyệt chuyển giao vũ khí còn sống, hay chưa vào tù ở đâu đó đâu ha-ha.\"",
+      "opts_en": [
+        "Cut the comm link",
+        "\"Congrats, I suppose. Why are you telling me this?\""
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc",
+        "\"Chúc mừng, tôi đoán vậy. Sao lại kể tôi nghe chuyện này?\""
+      ]
+    },
+    "DiktatSuppliedMercHailSD2": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n\"Or, well.\" $HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"That was what they were saying right up until they weren't and they cancelled the contract on me. Did get to call in the termination clause out of it, though knowing the Sindies it's going to take a cycle to get paid out.\"\n\n\"Still,\" $heOrShe grins, \"Got some good kit out of it.\"",
+      "vi": "Đường truyền xèo xèo lạo xạo rồi ổn định lại.\n\n\"Chà chà chà, cuối cùng cũng gặp được Thuyền trưởng $PlayerName, kẻ sát hại mấy đứa con của Andrada.\"\n\n\"À, ừm.\" Người đó nhìn bạn từ đầu đến chân, hay ít nhất làm bộ rất giống đang làm vậy. \"Người ta đồn thế cho tới tận lúc họ không đồn nữa và họ hủy hợp đồng với tôi. Cũng kích hoạt được điều khoản chấm dứt hợp đồng đấy, nhưng biết tính đám Sindria này thì chắc mất cả chu kỳ mới lấy được tiền.\"\n\n\"Dù sao thì,\" người đó nhếch mép cười, \"cũng vớ được kha khá đồ xịn từ vụ này.\"",
+      "opts_en": [
+        "\"I would thank you not to repeat that slander. I am loyal to the Supreme Executor!\"",
+        "\"Congrats, I suppose. Why are you telling me this?\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Tôi cảm phiền đừng lặp lại lời vu khống đó. Tôi trung thành với Đấng Chấp chính Tối cao!\"",
+        "\"Chúc mừng, tôi đoán vậy. Sao lại kể tôi nghe chuyện này?\"",
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "DiktatSuppliedMercHailSD2a": {
+      "en": "\"Ah.\" $HisOrHer expression is pointedly neutralized. \"That's... good for you.\"\n\n\"Burn bright?\"",
+      "vi": "\"À.\" Biểu cảm người đó cố tình chuyển về vô cảm. \"Vậy thì... tốt cho ngài.\"\n\n\"Cháy sáng lên nhé?\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "DiktatSuppliedMercHailSD2b": {
+      "en": "$HeOrShe shrugs.\n\n\"Was already on an intercept course. Figured it'd be good maneuvers practice for that lot,\" $heOrShe indicates with a thumb over $hisOrHer shoulder.\n\nThe link doesn't quite catch what sounds a lot like jeers in return.\n\n\"Yeah, yeah,\" the spacer says back over $hisOrHer shoulder. \"Anyway. You burn bright, ya hear?\"",
+      "vi": "Người đó nhún vai.\n\n\"Dù sao cũng đang trên đường đánh chặn rồi. Nghĩ tiện thể cho đám kia tập diễn tập đội hình luôn,\" người đó hất ngón cái qua vai ra hiệu.\n\nĐường truyền không bắt rõ hoàn toàn nhưng có vẻ có tiếng la ó đáp lại phía sau.\n\n\"Ừ, ừ,\" tay du hành gia ngoái lại nói qua vai. \"Dù sao thì. Cháy sáng lên nhé, nghe chưa?\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    }
+  }
+}

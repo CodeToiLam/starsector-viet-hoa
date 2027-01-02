@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_118",
+    "count": 28
+  },
+  "items": {
+    "gaFCScavengerWait": {
+      "en": "\"Very well, captain. We have to do some minor repairs anyway. I'll be sure to forward your concern to my assessor who, I assure you, is doing their utmost to find your, ah, missing property.\"\n\nThe scavenger switches the feed to a generic holding signal.\n\nYou order your navigator to maintain position relative to the scavenger fleet, and to keep an eye out for any funny business.",
+      "vi": "\"Được thôi, thuyền trưởng. Đằng nào bên tôi cũng cần sửa vài chỗ hỏng vặt. Tôi sẽ chuyển mối lo ngại của ngài đến tay kiểm định, đảm bảo hắn đang cố hết sức để tìm, à, món tài sản thất lạc đó của ngài.\"\n\nTên trục vớt chuyển kênh sang tín hiệu chờ mặc định.\n\nBạn ra lệnh hoa tiêu giữ nguyên vị trí so với hạm đội trục vớt, và canh chừng bất kỳ trò ma mãnh nào.",
+      "opts_en": [
+        "Wait"
+      ],
+      "opts_vi": [
+        "Chờ đợi"
+      ]
+    },
+    "gaFCScavengerWait2": {
+      "en": "It doesn't take long.\n\nYour comms officer interrupts your reverie. \"Captain! Something in the scavenger flagship cargo hold just emitted a short range comms pulse. Seen this before, profile fits a Pather op. Maybe pirates.\"\n\nA breath later, the comms hold signal switches to the distraught face of the scavenger captain.",
+      "vi": "Không mất lâu.\n\nSĩ quan liên lạc cắt ngang dòng suy nghĩ của bạn. \"Thuyền trưởng! Một thứ gì đó trong khoang hàng kỳ hạm của đội trục vớt vừa phát ra xung tín hiệu tầm ngắn. Từng thấy kiểu này rồi, dấu vết khớp với hoạt động của Pather. Hoặc hải tặc.\"\n\nMột nhịp thở sau, tín hiệu chờ nhảy sang khuôn mặt hoảng loạn của thuyền trưởng đội trục vớt.",
+      "opts_en": [
+        "Wait"
+      ],
+      "opts_vi": [
+        "Chờ đợi"
+      ]
+    },
+    "gaFCScavengerWait3": {
+      "en": "\"You didn't tell us it was trapped!\" $heOrShe shouts in panic, \"You should have said something, you should have- no, we need to get out of here. I'm ejecting the damn thing. Tell them I don't have it!\"\n\nThe comms snap off.\n\nYour tactical officer reports that the scavenger fleet is powering up engines.",
+      "vi": "\"Các người không báo trước nó có cài bẫy!\" hắn hét lên hoảng loạn. \"Phải nói một tiếng chứ, đáng lẽ phải - không, chúng tôi phải chuồn khỏi đây ngay. Tôi phóng cái thứ chết tiệt đó ra đây. Báo với chúng là tôi không giữ nó!\"\n\nLiên lạc tắt phụt.\n\nSĩ quan tác chiến báo cáo hạm đội trục vớt đang nạp năng lượng động cơ.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCScavengerBribe1": {
+      "en": "\"Oh, well now.\" The scavenger smiles, \"Time is money, isn't it? And at faster than light speeds, my account books start doing funny things, ha-ha. I'm sure we could get some more of the crew checking cargo pods if there was some incentive... let's say $gaFC_bribeCost credits.\"",
+      "vi": "\"Ồ, vậy hả.\" Tên trục vớt cười. \"Thời gian là tiền bạc mà, phải không? Mà ở tốc độ nhanh hơn ánh sáng, sổ sách của tôi cứ hay nhảy múa lung tung, ha-ha. Tôi chắc là mình có thể huy động thêm người lục soát mấy khoang hàng nếu có chút động lực... ví dụ như $gaFC_bribeCost credits chẳng hạn.\"",
+      "opts_en": [
+        "\"I'll transfer those credits to speed things along.\" (bribe)",
+        "\"Actually, I have all the time in the world.\" (wait)",
+        "\"Don't test me. I will use force to recover Galatia Academy property if necessary.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ chuyển số credits đó để đẩy nhanh tiến độ.\" (hối lộ)",
+        "\"Thực ra, tôi có đủ thời gian trên đời này.\" (chờ đợi)",
+        "\"Đừng thử thách tôi. Tôi sẽ dùng vũ lực thu hồi tài sản Galatia Academy nếu cần.\""
+      ]
+    },
+    "gaFCScavengerBribe2": {
+      "en": "You authorize the credits transfer and can pin-point the moment it arrives because a wide smile breaks over the scavenger captain's face.\n\n\"Glad we could do business, captain. I've ordered my quartermaster to eject the cargo pod in question, so it's all yours,\" the scavenger says magnanimously. \n\n\"Burn bright captain, I'm sure we'll meet again!\" $HeOrShe closes the comms before you can comment on the uncannily speedy 'discovery' of the Galatia Academy probe.",
+      "vi": "Bạn duyệt lệnh chuyển credits và có thể nhận ra đúng tích tắc tiền về tài khoản, vì một nụ cười toét miệng bỗng nở bung trên mặt thuyền trưởng trục vớt.\n\n\"Rất vui được làm ăn với ngài, thuyền trưởng. Tôi đã lệnh cho sĩ quan hậu cần phóng khoang hàng đó ra, nó là của ngài cả đấy,\" hắn hào phóng tuyên bố.\n\n\"Burn bright nhé thuyền trưởng, chắc chắn ta sẽ còn gặp lại!\" Hắn ngắt liên lạc trước khi bạn kịp bình luận về tốc độ 'phát hiện' nhanh đến kỳ lạ đối với tàu thăm dò của Galatia Academy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCScavengerThreaten1": {
+      "en": "\"I- ah, I see.\" The scavenger taps at a console and appears to think for about a second. \n\n\"Oh, would you look at that, we did find something with Galatia Academy markings. Must have slipped my mind.\"\n\n$HeOrShe looks at you accusingly, \"Would've returned it once it was identified properly. You could have asked nicely. We gotta look out for each other out here, remember? Otherwise we're no better than pirates or the boot-licking Heggies.\"",
+      "vi": "\"Tôi - à, hiểu rồi.\" Tên trục vớt gõ phím trên bảng điều khiển và ra vẻ suy nghĩ trong khoảng một giây.\n\n\"Ồ, nhìn xem này, chúng tôi đúng là có nhặt được một thứ mang dấu hiệu Galatia Academy. Chắc tôi quên khuấy mất.\"\n\nHắn nhìn bạn đầy trách móc. \"Nhận diện đúng là tôi trả ngay rồi. Ngài có thể hỏi tử tế mà. Ra ngoài này phải biết giúp nhau chứ, nhớ không? Không thì ta chẳng khác gì lũ hải tặc hay đám Heggies liếm gót.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCScavengerThreaten2": {
+      "en": "\"I've ordered my quartermaster to eject the cargo pod, so it's all yours,\" the scavenger says testily. \"Burn bright captain... into an asteroid, for all I care.\"\n\nThe comms are abruptly disconnected.",
+      "vi": "\"Tôi đã lệnh cho hậu cần phóng khoang hàng đó ra rồi, của ngài cả đấy,\" tên trục vớt gắt gỏng. \"Burn bright nhé thuyền trưởng... có lao thẳng vào tiểu hành tinh tôi cũng mặc kệ.\"\n\nTín hiệu liên lạc bị ngắt đột ngột.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCStolenProbePodStart": {
+      "en": "A salvage team quickly secures the target in your hold for your technology team to investigate.",
+      "vi": "Đội trục vớt nhanh chóng thu hồi mục tiêu về khoang hàng để nhóm kỹ thuật kiểm tra."
+    },
+    "gaFCStolenProbePodStartOption1": {
+      "en": "Tech works quickly, and reports that they've established a connection with the probe instrument chassis.",
+      "vi": "Nhóm kỹ thuật thao tác nhanh gọn và báo cáo đã kết nối được với khung thiết bị của tàu thăm dò.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCStolenProbePodStartOption2": {
+      "en": "\"Hyperwave analysis is not a merely linear process,\" your tech officer explains. \"We will need one more data set to complete the... hmm, well it isn't triangulation, but you can think of it like that if it helps. Um.\"\n\nThey clear their throat. \"Captain. $PlayerSirOrMadam.\" \n\nYou dismiss them to return to their work. Two probes down, one to go.",
+      "vi": "\"Phân tích hyperwave không đơn thuần là quá trình tuyến tính,\" sĩ quan kỹ thuật giải thích. \"Chúng ta cần thêm một tập dữ liệu nữa để hoàn tất phép... hmm, nó không hẳn là định vị tam giác, nhưng cứ hiểu theo kiểu đó cho dễ hình dung. Um.\"\n\nNgười đó hắng giọng. \"Thuyền trưởng. $PlayerSirOrMadam.\"\n\nBạn cho họ quay lại công việc. Xong hai tàu thăm dò, còn một.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCStolenProbePodStartOption3": {
+      "en": "The schematics of the third probe float before you in the briefing room.\n\n\"Our tinkerer has been at work,\" your tech officer explains, highlighting the ghostly specs of a highly modified miniature hyperdrive core, \"Here we see much the same setup as previous examples, but they've made a few improvements,\" tangles of inscrutably annotated component icons are highlighted, \"Here, and here. A bizarre collection of parts from a variety of sources. Some are even officially restricted miltech.\"",
+      "vi": "Bản vẽ của tàu thăm dò thứ ba lơ lửng trước mặt bạn trong phòng họp giao ban.\n\n\"Tay thợ độ máy của chúng ta lại ra tay,\" sĩ quan kỹ thuật giải thích, đánh dấu thông số mờ ảo của một lõi hyperdrive thu nhỏ được cải biến sâu. \"Ở đây ta thấy cấu hình gần giống mấy cái trước, nhưng họ đã nâng cấp thêm một chút,\" những chùm biểu tượng linh kiện chi chít chú thích khó hiểu sáng lên, \"Ở đây, và ở đây nữa. Một bộ sưu tập phụ tùng kỳ quái từ đủ thứ nguồn. Một số món còn là công nghệ quân sự hạn chế chính thức.\"",
+      "opts_en": [
+        "\"Conclusions?\""
+      ],
+      "opts_vi": [
+        "\"Kết luận là gì?\""
+      ]
+    },
+    "gaFCPatherAmbushGreeting": {
+      "en": "The comms crackle to life, and the Pather captain stands defiant before you.\n\n\"The desecrators return! You are a slave to Moloch, an addict to the knowledge denied you. You return here to tend your evil workings. And you dare,\" the Pather shouts in a frenzy now, \"You dare to knock at the door of the Creator! Who are you, Galatian?\"\n\n$HeOrShe does not wait for a reply, \"In the light of the dying fires of your starships- only there will we seek peace.\"",
+      "vi": "Kênh liên lạc rè lên, và tên thuyền trưởng Pather hiện ra đầy thách thức.\n\n\"Lũ báng bổ đã quay lại! Ngươi là nô lệ của Moloch, kẻ nghiện thứ tri thức cấm kỵ. Ngươi trở lại đây để vun bón cho công trình tà ác của mình. Và ngươi dám,\" tên Pather gào lên điên cuồng, \"Ngươi dám gõ cửa Đấng Tạo Hóa sao? Ngươi là ai, kẻ đến từ Galatia kia?\"\n\nHắn chẳng thèm chờ câu trả lời. \"Trong ánh lửa tàn lụi của chiến hạm ngươi - chỉ ở đó chúng ta mới tìm thấy bình yên.\"",
+      "opts_en": [
+        "\"Let's talk about this.\"",
+        "\"You're right, I do serve Moloch...\" (bluff)",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Hãy nói chuyện về việc này đã.\"",
+        "\"Ngươi nói đúng, ta đúng là phụng sự Moloch...\" (dọa suông)",
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCPatherAmbushTalk": {
+      "en": "\"The time for talk ended with Ludd's life! Show now your hollow faith, Molochian! \n\nThe comms shut off in a flurry of electronic warfare alerts.",
+      "vi": "\"Thời gian để nói chuyện đã chấm dứt cùng sinh mạng của Ludd! Hãy phơi bày đức tin rỗng tuếch của ngươi đi, kẻ của Moloch!\"\n\nKênh liên lạc tắt phụt giữa một loạt cảnh báo tác chiến điện tử.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCPatherAmbushBluff1": {
+      "en": "\"And you see before you the completion of his greatest work!\" You shout and posture like an operatic villain, \"A weapon more beautiful in its blasphemy than any before seen!\" \n\nYou grow quiet and menacing, leaning in to the comms pickup and nearly growling, \"We call it the 'Soul Eater', and it does just what you think- splits the purity of our material body from the soul given to you by your Creator. It transforms your Creator's so-called gift of human life - human servitude! - into a life of faithless meat-machines.\" ",
+      "vi": "\"Và trước mặt ngươi chính là thành quả vĩ đại nhất của ngài!\" Bạn quát lớn và tạo dáng như một tên phản diện trên sân khấu kịch. \"Một vũ khí đẹp đẽ trong sự báng bổ hơn bất kỳ thứ gì từng xuất hiện!\"\n\nBạn hạ giọng trầm xuống đầy đe dọa, ghé sát micro và gần như gầm gừ. \"Ta gọi nó là 'Kẻ Nuốt Linh Hồn', và nó làm đúng như cái tên - tách rời phần xác thịt thanh khiết khỏi linh hồn mà Đấng Tạo Hóa ban cho ngươi. Nó biến cái gọi là quà tặng sự sống - sự nô lệ của con người! - thành kiếp máy thịt vô thần.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCPatherAmbushBluff2": {
+      "en": "You allow a slow smile to cross your face, \"You see, with no soul, there is no good, no evil, no faith, no sin. We have found true freedom.\"\n\n\"And soon you will join us. Then, you will see too with eyes unclouded by 'faith'.\"\n\n\"Prepare the weapon!\", you stand and shout to your tactical officer, who simply gapes at you. \"Set power to maximum,\" you wink, hoping they pick up on it \"- so we can tear the souls from all human beings within three light-minutes of our position!\"",
+      "vi": "Một nụ cười chậm rãi lướt qua môi bạn. \"Ngươi thấy đấy, không có linh hồn thì không có thiện, không có ác, không đức tin, không tội lỗi. Chúng ta đã tìm ra sự tự do đích thực.\"\n\n\"Và chẳng bao lâu nữa ngươi cũng sẽ gia nhập cùng ta. Khi ấy, ngươi cũng sẽ nhìn đời bằng đôi mắt không bị 'đức tin' làm mờ.\"\n\n\"Chuẩn bị vũ khí!\" bạn đứng phắt dậy quát lên với sĩ quan tác chiến, người đang há hốc mồm nhìn bạn. \"Đặt công suất tối đa,\" bạn nháy mắt, mong người đó hiểu ý, \"- để ta xé toạc linh hồn khỏi toàn bộ loài người trong bán kính ba phút ánh sáng quanh vị trí này!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCPatherAmbushBluff3": {
+      "en": "You continue to rant as your bridge officers finally arrive at the idea of charging shields and drive fields in a resonance that looks impressive to standard sensors but will amount to nothing.\n\nThe Pather captain gives panicked orders to retreat then makes a sign of prayer as sweat quivers on $hisOrHer brow. Finally someone on the Pather bridge thinks to turn the comms off, ending the sad display.",
+      "vi": "Bạn tiếp tục gào diễn thuyết trong khi các sĩ quan cầu tàu cuối cùng cũng nảy ra ý tưởng nạp Shield và trường động cơ ở tần số cộng hưởng sao cho nhìn cực kỳ hầm hố trên cảm biến thông thường, dù thực tế chẳng gây ra hại gì.\n\nTên thuyền trưởng Pather hoảng loạn ra lệnh rút lui rồi làm dấu cầu nguyện trong khi mồ hôi chảy dài trên trán. Cuối cùng ai đó trên cầu tàu Pather cũng nhớ ra phải tắt liên lạc, chấm dứt cảnh tượng thê thảm kia.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCPatherAmbushBluffEnd": {
+      "en": "\"Um. Captain, $playerSirOrMadam,\" your tactical officer reports, \"They've reversed course.\"\n\nYou nod, and smooth out your uniform.",
+      "vi": "\"Um. Thuyền trưởng, $playerSirOrMadam,\" sĩ quan tác chiến báo cáo, \"Chúng đã quay đầu rút lui rồi.\"\n\nBạn gật đầu, rồi vuốt phẳng quân phục.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCIsirahMercGreeting": {
+      "en": "The comms open.\n\n\"Captain $playerName,\" the mercenary captain speaks flatly, hands steepled before $himOrHer. \"You have information which my employer would like you to share with them. Exclusively.\"\n\nThen $heOrShe waits, perfectly content to let the silence grow.",
+      "vi": "Kênh liên lạc mở ra.\n\n\"Thuyền trưởng $playerName,\" viên thuyền trưởng lính đánh thuê nói giọng phẳng lặng, hai tay đan hình tháp trước ngực. \"Ngài đang giữ một số thông tin mà chủ thuê của tôi muốn ngài chia sẻ. Độc quyền.\"\n\nSau đó người đó im lặng chờ đợi, hoàn toàn thoải mái để khoảng lặng kéo dài."
+    },
+    "gaFCIsirahMercHubOption1": {
+      "opts_en": [
+        "\"What information is that?\""
+      ],
+      "opts_vi": [
+        "\"Đó là thông tin gì?\""
+      ]
+    },
+    "gaFCIsirahMercHubOption2": {
+      "opts_en": [
+        "\"Let's talk about making a deal.\""
+      ],
+      "opts_vi": [
+        "\"Hãy bàn về một thỏa thuận đi.\""
+      ]
+    },
+    "gaFCIsirahMercHubOption3": {
+      "opts_en": [
+        "\"Who exactly is this employer?\""
+      ],
+      "opts_vi": [
+        "\"Chính xác thì chủ thuê của anh là ai?\""
+      ]
+    },
+    "gaFCIsirahMercHubOption4": {
+      "opts_en": [
+        "\"I don't respond well to threats.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không thích bị đe dọa đâu.\""
+      ]
+    },
+    "gaFCIsirahMercHubOption5": {
+      "opts_en": [
+        "\"You'll get nothing from me.\""
+      ],
+      "opts_vi": [
+        "\"Anh sẽ chẳng moi được gì từ tôi đâu.\""
+      ]
+    },
+    "gaFCIsirahMercWhatInfo": {
+      "en": "$HeOrShe raises $hisOrHer eyebrows. \"I think you know perfectly well. You came here to find something,\" a small smile, \"Or someone.\"\n\n\"You appear to be traveling with purposeful intent after investigative activity at your last stop. My employer believes that you found what you were looking for and would like you to share that information under exclusive terms.\"",
+      "vi": "Người đó nhướn mày. \"Tôi nghĩ ngài biết rất rõ. Ngài đến đây để tìm một thứ,\" một nụ cười nhẹ, \"Hoặc một ai đó.\"\n\n\"Ngài có vẻ đang di chuyển rất chủ đích sau khi điều tra ở điểm dừng trước. Chủ thuê của tôi tin rằng ngài đã tìm thấy thứ mình cần và muốn ngài chia sẻ thông tin đó theo điều khoản độc quyền.\""
+    },
+    "gaFCIsirahMercLetsDeal": {
+      "en": "\"Yes, let's. My employer has authorized me to pay you $gaFC_sellOutPrice credits for the transfer of the information you possess which is relevant to the current location of Scylla Coureuse.\"",
+      "vi": "\"Phải, bàn đi. Chủ thuê của tôi đã ủy quyền trả cho ngài $gaFC_sellOutPrice credits để chuyển giao toàn bộ thông tin ngài có liên quan đến vị trí hiện tại của Scylla Coureuse.\"",
+      "opts_en": [
+        "Decline the deal",
+        "Accept the deal",
+        "\"No, I mean how much will it cost for you to forget that I exist?\""
+      ],
+      "opts_vi": [
+        "Từ chối thỏa thuận",
+        "Chấp nhận thỏa thuận",
+        "\"Không, ý tôi là phải trả bao nhiêu để anh quên luôn sự tồn tại của tôi?\""
+      ]
+    },
+    "gaFCIsirahMercAcceptDeal": {
+      "en": "You accede to the terms and oversee transfer of the records of your investigation into the current location of Scylla Coureuse - the Isirah System. The mercenary is terse but comprehensive in $hisOrHer oversight of the proceeding, which is soon concluded.\n\n\"I shall authorize the credits transfer immediately. My employer will find this acceptable. Our business is complete, captain.\"\n\nThe comms signal is terminated by the mercenary.",
+      "vi": "Bạn chấp nhận điều khoản và giám sát việc chuyển giao hồ sơ điều tra về vị trí hiện tại của Scylla Coureuse - hệ Isirah. Tên lính đánh thuê kiệm lời nhưng giám sát cực kỳ chặt chẽ, và thủ tục sớm hoàn tất.\n\n\"Tôi sẽ duyệt lệnh chuyển credits ngay lập tức. Chủ thuê của tôi sẽ hài lòng với chuyện này. Giao dịch xong rồi, thuyền trưởng.\"\n\nTín hiệu liên lạc bị phía lính đánh thuê ngắt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCIsirahMercOtherDeal": {
+      "en": "The merc stares at you, then says \"I see. That's quite impossible.\"",
+      "vi": "Tên lính đánh thuê nhìn chằm chằm vào bạn, rồi đáp, \"Hiểu rồi. Chuyện đó hoàn toàn bất khả thi.\"",
+      "opts_en": [
+        "\"Not even for 50,000 credits?\"",
+        "\"Let's talk about something else...\"",
+        "\"Let's talk about you bribing me, then.\""
+      ],
+      "opts_vi": [
+        "\"Kể cả với 50,000 credits?\"",
+        "\"Nói chuyện khác đi...\"",
+        "\"Vậy thì bàn chuyện anh hối lộ tôi đi.\""
+      ]
+    },
+    "gaFCIsirahMercOtherDeal1": {
+      "en": "\"No,\" $heOrShe says.",
+      "vi": "\"Không,\" người đó đáp.",
+      "opts_en": [
+        "\"How about 100,000 credits?\"",
+        "\"Let's talk about something else...\"",
+        "\"Let's talk about you bribing me, then.\""
+      ],
+      "opts_vi": [
+        "\"100,000 credits thì sao?\"",
+        "\"Nói chuyện khác đi...\"",
+        "\"Vậy thì bàn chuyện anh hối lộ tôi đi.\""
+      ]
+    }
+  }
+}

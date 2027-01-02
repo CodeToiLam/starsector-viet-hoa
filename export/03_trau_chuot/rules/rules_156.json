@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_156",
+    "count": 37
+  },
+  "items": {
+    "gaATGmeetCottonEnd3": {
+      "en": "Once outside the teahouse, you duck into a dark corner where the local vice squad is unlikely to spot you engaging in flagrant use of technology. You confirm via comms that the clone Loke has indeed been handed over to your waiting shuttle crew.\n\nYou return to your shuttle, and get the full but short story from your nervous guards: a squad of Pathers appeared, shoved a strange man into their hands, then left.",
+      "vi": "Vừa bước ra khỏi quán trà, bạn lách vào một góc tối nơi lực lượng kiểm tra đạo đức địa phương khó lòng phát hiện bạn đang ngang nhiên sử dụng công nghệ. Bạn xác nhận qua liên lạc rằng bản sao Loke quả thực đã được bàn giao cho tổ lái tàu con thoi đang chờ sẵn.\n\nBạn quay về tàu con thoi và nghe một câu chuyện ngắn gọn nhưng đầy đủ từ đám vệ sĩ vẫn còn hơi run: một nhóm Pather xuất hiện, đẩy một gã kỳ lạ vào tay họ, rồi biến mất.",
+      "opts_en": [
+        "Enter the shuttle"
+      ],
+      "opts_vi": [
+        "Bước lên tàu con thoi"
+      ]
+    },
+    "gaATGmeetCottonEnd4": {
+      "en": "Inside, a couple confused-looking marines are watching clone Loke eat a simple meal of space rations wrapped in foil. \n\nAs you approach, Loke looks at you curiously, dropping the foil packet. With a bland smile he says \"Ludd blesses you. Together we will walk on the Path.\"\n\nYou tell the marines to let him finish his lunch before escorting him to the brig for safekeeping.",
+      "vi": "Bên trong, một vài lính Thủy quân mặt ngơ ngác đang nhìn bản sao Loke ăn một bữa lương khô vũ trụ giản dị bọc trong giấy bạc.\n\nKhi bạn bước lại gần, Loke tò mò ngước nhìn, buông gói giấy bạc xuống. Với một nụ cười ngô nghê, hắn nói \"Ludd ban phước cho anh. Chúng ta sẽ cùng nhau bước trên Path.\"\n\nBạn bảo đám lính để hắn ăn nốt bữa trưa trước khi áp giải vào phòng giam cho an toàn.",
+      "opts_en": [
+        "Return to orbit",
+        "\"Loke, do you want to go back to Kanta?\"",
+        "\"Loke, do you want to stay here?\"",
+        "\"Loke, do you want to be free?\""
+      ],
+      "opts_vi": [
+        "Quay trở lại quỹ đạo",
+        "\"Loke, anh có muốn quay về với Kanta không?\"",
+        "\"Loke, anh có muốn ở lại đây không?\"",
+        "\"Loke, anh có muốn được tự do không?\""
+      ]
+    },
+    "gaATGmeetCottonEndAskLokeA": {
+      "en": "Loke smiles, some green thing from the ration still stuck in his teeth.\n\n\"Yes. I will go to Jorien,\" he says excitedly. \"I will tell her about the Path! She will like it.\"",
+      "vi": "Loke mỉm cười, vẫn còn một mảnh rau xanh từ khẩu phần ăn dính trên răng.\n\n\"Có chứ. Tôi sẽ về với Jorien,\" hắn hào hứng nói. \"Tôi sẽ kể cho cô ấy nghe về Path! Cô ấy sẽ thích cho xem.\""
+    },
+    "gaATGmeetCottonEndAskLokeB": {
+      "en": "Loke looks around, pausing a moment to take in the dusty blast-shields of the landing bay through a window. \"No,\" he says. \"It's cold.\"",
+      "vi": "Loke nhìn quanh, dừng lại một lát để ngắm tấm chắn phản lực bám bụi của bãi đáp qua ô cửa sổ. \"Không,\" hắn nói. \"Lạnh lắm.\""
+    },
+    "gaATGmeetCottonEndAskLokeC": {
+      "en": "\"I...\" Loke's brow wrinkles around the grotesque scar on his forehead. \"I... want....\" \n\nHe bites his own lip, and cries out in pain. Anger rises on his face and he stomps the foil wrapper he dropped, as if to punish the thing.\n\nThe moment passes, and slowly his breathing returns to normal. His eyes wander over the ground, then back to you. \"We will go to space now?\" he asks.",
+      "vi": "\"Tôi...\" Chân mày Loke nhíu lại quanh vết sẹo gớm ghiếc trên trán. \"Tôi... muốn...\"\n\nHắn tự cắn vào môi mình rồi kêu lên đau đớn. Cơn giận dữ bỗng bùng lên trên mặt, hắn dậm mạnh xuống vỏ giấy bạc vừa làm rơi như thể muốn trừng phạt nó.\n\nKhoảnh khắc đó qua đi, hơi thở hắn chậm rãi trở lại bình thường. Ánh mắt hắn đảo qua sàn đất rồi nhìn lại bạn. \"Chúng ta sắp bay vào vũ trụ chưa?\" hắn hỏi."
+    },
+    "gaATGreturnLokeStart": {
+      "en": "Your nav officer calls your attention to the bridge display of the local volume; what passes for traffic control around Kanta's Den appears to be non-operational. A comms request blinks suddenly.\n\nWarlord Kanta appears, a masked face atop a throne draped with the trophies of raids and conquest. ",
+      "vi": "Sĩ quan hoa tiêu gọi bạn chú ý đến màn hình khu vực lân cận trên đài chỉ huy; thứ được gọi là hệ thống kiểm soát lưu thông quanh Kanta's Den dường như đã ngừng hoạt động. Một tín hiệu liên lạc đột ngột nhấp nháy.\n\nChúa hải tặc Kanta hiện ra, gương mặt đeo mặt nạ ngồi trên chiếc ngai phủ đầy chiến lợi phẩm từ những cuộc cướp phá và chinh phạt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGreturnLokeStart2": {
+      "en": "Beside her, of course, is 'doctor' Cydonia, who begins to speak. \"Ah, so captain, do-\" \n\n\"Do you return our dear Loke?\" Kanta booms over him.",
+      "vi": "Bên cạnh bà ta, dĩ nhiên, là 'bác sĩ' Cydonia. Hắn mở lời, \"À, vậy thuyền trưởng, ngươi-\"\n\n\"Ngươi có đem Loke yêu quý của ta về không?\" Kanta gầm vang, át hẳn tiếng hắn.",
+      "opts_en": [
+        "\"Yes. A shuttle will take him stationside.\"",
+        "\"I have Loke for you. But first, I want Zal.\""
+      ],
+      "opts_vi": [
+        "\"Có. Một tàu con thoi sẽ đưa hắn vào trạm.\"",
+        "\"Tôi mang Loke đến cho bà. Nhưng trước tiên, tôi muốn Zal.\""
+      ]
+    },
+    "gaATGreturnLokeFirst": {
+      "en": "Kanta breaks into a titanium smile. \n\n\"Good, good,\" says Cydonia, rushing to get a word in. \"The warlord is much pleased with your work.\"",
+      "vi": "Kanta nở một nụ cười titan lạnh lẽo.\n\n\"Tốt, tốt lắm,\" Cydonia vội vã chen lời. \"Chúa tể rất hài lòng với công việc của ngươi.\"",
+      "opts_en": [
+        "\"Now send me Zal.\""
+      ],
+      "opts_vi": [
+        "\"Giờ hãy giao Zal cho tôi.\""
+      ]
+    },
+    "gaATGreturnLokeSendZal1": {
+      "en": "Kanta laughs inhumanly.\n\n\"Ah,\" says the doctor, licking his lips. \"I'm afraid it isn't quite so simple as that. You've not pleased the great warlord Kanta sufficiently for her to simply give you her prize tinker.\"",
+      "vi": "Kanta bật cười ghê rợn, chẳng còn chút hơi người.\n\n\"À,\" gã bác sĩ liếm môi nói. \"E là không đơn giản thế đâu. Ngươi chưa làm chúa tể Kanta vĩ đại vừa ý đủ để bà ta dễ dàng giao tay thợ máy cưng của mình đâu.\"",
+      "opts_en": [
+        "\"What is it you want, then?\"",
+        "\"That wasn't part of the deal, Kanta.\"",
+        "\"You call yourself warlord? You're a small-time cheat and liar.\""
+      ],
+      "opts_vi": [
+        "\"Vậy thì các ngươi còn muốn gì nữa?\"",
+        "\"Đó không nằm trong thỏa thuận, Kanta.\"",
+        "\"Bà tự xưng là chúa tể sao? Bà chỉ là một kẻ lừa lọc rẻ tiền.\""
+      ]
+    },
+    "gaATGreturnLokeBetrayal3": {
+      "en": "Tactical whispers in your ear, \"Captain, detected stealth mines arming. Sparse envelopment of $shipOrFleet. Damage outlook - checking - moderate. They want to show they can hit us.\"\n\nKanta's voice rolls from the comms, \"Kanta wields, and it is Kanta who orders. If... we give you a gift, it will be only at our pleasure. You must learn.\"\n\n\"Yes, yes,\" Cydonia agrees, \"You must learn. Kanta has for you another task: complete it without complaint then perhaps you may win back her favor... after, after such an outrageous-\"",
+      "vi": "Sĩ quan tác chiến thì thầm bên tai bạn, \"Thuyền trưởng, phát hiện mìn tàng hình đang kích hoạt. Vòng vây thưa quanh $shipOrFleet. Dự báo thiệt hại - đang kiểm tra - mức trung bình. Chúng muốn chứng tỏ rằng có thể bắn trúng ta.\"\n\nGiọng Kanta vang rền qua kênh liên lạc, \"Kanta nắm quyền, và chính Kanta ra lệnh. Nếu... ta ban cho ngươi một món quà, thì đó chỉ là vì ta thích thế. Ngươi phải học lấy điều đó.\"\n\n\"Phải, phải,\" Cydonia phụ họa, \"Ngươi phải học lấy. Kanta còn giao cho ngươi một nhiệm vụ nữa - hoàn thành nó không một lời than phiền, rồi có lẽ ngươi sẽ lấy lại được sự ưu ái của bà ta... sau, sau một sự xúc phạm quá đáng-\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGreturnLokeZalShows": {
+      "en": "Zal joins the line, interrupting Cydonia.\n\n\"-I've decided to take Captain $playerName up on that deal,\" Zal says. Her voice sounds close, as if she is speaking from inside a vacsuit. \"Captain, I'm outside your flagship now if you would please open the bay doors.\"\n\nShock washes over Cydonia, \"Impossible!\" he says, and turns to some minion, \"Check Zal's quarters! Now!\"",
+      "vi": "Zal chen ngang đường dây, cắt lời Cydonia.\n\n\"-Tôi đã quyết định nhận lời thỏa thuận của Thuyền trưởng $playerName,\" Zal nói. Giọng cô nghe rất gần, như thể đang nói từ bên trong một bộ đồ chân không. \"Thuyền trưởng, tôi đang ở ngay bên ngoài soái hạm của anh đấy, phiền anh mở cửa khoang giúp tôi.\"\n\nCydonia sững sờ chết lặng, \"Không thể nào!\" hắn thét lên, rồi quay sang một tên tay sai, \"Kiểm tra phòng của Zal! Ngay lập tức!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGreturnLokeZalShows2": {
+      "en": "Kanta's voice roars painfully across the comms, \"Call my fleets! Destroy th-\" \n\nHer cybernetic visage crackles in a wash of static.",
+      "vi": "Giọng Kanta gầm lên đau tai qua kênh liên lạc, \"Gọi các hạm đội của ta! Tiêu diệt ch-\"\n\nKhuôn mặt cơ khí hóa của bà ta nát vụn trong một trận nhiễu sóng rè rè.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGreturnLokeZal2": {
+      "en": "Zal's image flickers, then holds steady. \n\n\"I took the liberty of injecting one of Gargoyle's tricks into their network.\" She smirks. \"Would you mind letting me on board? It won't take them long to get a signal out. This volume is going to be swarming with pirates very soon, to say nothing of the stealth mine network.\"",
+      "vi": "Hình ảnh của Zal chập chờn một thoáng, rồi ổn định trở lại.\n\n\"Tôi đã mạn phép cài một trong những mánh khóe của Gargoyle vào mạng của chúng.\" Cô nhếch mép cười. \"Phiền cho tôi lên tàu được chứ? Chúng sẽ không mất nhiều thời gian để phát tín hiệu ra ngoài đâu. Vùng không gian này sắp lúc nhúc hải tặc rồi, chưa kể mạng lưới mìn tàng hình nữa.\"",
+      "opts_en": [
+        "\"Open the pod bay doors, ops.\""
+      ],
+      "opts_vi": [
+        "\"Bộ phận vận hành, mở cửa khoang tàu.\""
+      ]
+    },
+    "gaATGreturnLokeZal3": {
+      "en": "After a tense minute, security reports that they've brought Zal aboard - along with a large equipment case. At your orders, your security chief provides her with a ship's comm unit.\n\n\"I owe you one,\" Zal says, \"And I think I can repay you shortly. But first you're going to want to get out of the stealth mine network.\"\n\n\"I think you have something Kanta values more than taking revenge on you. Or me.\"",
+      "vi": "Sau một phút căng thẳng, bộ phận an ninh báo cáo họ đã đưa Zal lên tàu - kèm theo một thùng thiết bị lớn. Theo lệnh bạn, trưởng ban an ninh giao cho cô một máy liên lạc nội bộ.\n\n\"Tôi nợ anh một ân tình,\" Zal nói, \"Và tôi nghĩ mình có thể trả ngay thôi. Nhưng trước hết, anh sẽ muốn thoát khỏi mạng lưới mìn tàng hình này.\"\n\n\"Tôi nghĩ anh đang giữ thứ mà Kanta coi trọng hơn cả việc trả thù anh. Hay trả thù tôi.\"",
+      "opts_en": [
+        "\"Security- toss the Loke clone out an airlock. With a helmet.\"",
+        "\"Security- toss the Loke clone out an airlock.\""
+      ],
+      "opts_vi": [
+        "\"An ninh - ném bản sao của Loke ra khoang áp suất. Cho hắn cái mũ bảo hiểm.\"",
+        "\"An ninh - ném bản sao của Loke ra khoang áp suất.\""
+      ]
+    },
+    "gaATGreturnLokeAirlock1a": {
+      "en": "Security confirms your order.",
+      "vi": "Bộ phận an ninh xác nhận mệnh lệnh của bạn."
+    },
+    "gaATGreturnLokeAirlock1b": {
+      "en": "Security confirms your order.",
+      "vi": "Bộ phận an ninh xác nhận mệnh lệnh của bạn."
+    },
+    "gaATGreturnLokeGateRunStart1": {
+      "en": "\"Captain,\" your tactical officer reports, \"The stealth mines have disarmed. We're clear to disengage.\"",
+      "vi": "\"Thuyền trưởng,\" sĩ quan tác chiến báo cáo, \"Các quả mìn tàng hình đã vô hiệu hóa. Chúng ta đã an toàn để rút lui.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGreturnLokeGateRun": {
+      "en": "Zal speaks up, \"Kanta will call her fleets. They usually loiter in nearby hyperspace. They'll come through the jump-points, then straight for us.\"\n\n\"We've got a way to get out of the Magec system without a fight,\" and you hear a smile in her voice. \"In the equipment case I brought on board: a fully operational Janus Device.\"",
+      "vi": "Zal lên tiếng, \"Kanta sẽ triệu tập các hạm đội của bà ta. Chúng thường rình rập ở vùng Hyperspace gần đây. Chúng sẽ vượt qua các điểm nhảy, rồi lao thẳng về phía chúng ta.\"\n\n\"Chúng ta có cách rời khỏi hệ Magec mà không cần giao chiến,\" và bạn nghe thấy một nụ cười trong giọng cô. \"Trong thùng thiết bị tôi mang lên tàu có một chiếc Janus Device hoạt động hoàn chỉnh.\"",
+      "opts_en": [
+        "\"Nav, set course for the Magec Gate.\"",
+        "\"This isn't going to be another Galatia incident, is it.\""
+      ],
+      "opts_vi": [
+        "\"Hoa tiêu, đặt lộ trình đến Magec Gate.\"",
+        "\"Chuyện này sẽ không thành một sự cố Galatia nữa đấy chứ.\""
+      ]
+    },
+    "gaATGreturnLokeGateRunA": {
+      "en": "\"Course locked in. Captain,\" navigation responds, a little nervous.",
+      "vi": "\"Đã khóa lộ trình, Thuyền trưởng,\" hoa tiêu đáp, giọng hơi hồi hộp.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaATGreturnLokeGateRunB": {
+      "en": "\"It won't be,\" says Zal. \"I promise. And besides, if it was? Imagine the hammer that would fall on Kanta.\"",
+      "vi": "\"Sẽ không đâu,\" Zal nói. \"Tôi hứa đấy. Hơn nữa, giả mà có xảy ra thật thì sao? Cứ thử tưởng tượng cái búa nào sẽ giáng xuống đầu Kanta đi.\"",
+      "opts_en": [
+        "\"Nav, set course for the Magec Gate.\"",
+        "\"Nav, just take us away from here.\""
+      ],
+      "opts_vi": [
+        "\"Hoa tiêu, đặt lộ trình đến Magec Gate.\"",
+        "\"Hoa tiêu, cứ đưa chúng ta rời khỏi đây trước đã.\""
+      ]
+    },
+    "gaATGreturnLokeEnd": {
+      "en": "\"$ShipOrFleet ready to burn,\" says navigation.",
+      "vi": "\"$ShipOrFleet sẵn sàng Burn,\" hoa tiêu báo cáo.",
+      "opts_en": [
+        "\"Make it so.\""
+      ],
+      "opts_vi": [
+        "\"Thi hành.\""
+      ]
+    },
+    "gaATGMagecGate": {
+      "en": "Before you hangs the Gate, the vast and potent derelict of a former age.",
+      "vi": "Trước mặt bạn là Gate lơ lửng giữa không gian, di tích khổng lồ và đầy uy lực của một thời đại đã qua."
+    },
+    "gaATGMagecGateHaveScanned": {
+      "en": "You have scanned this Gate and discovered the rhythm of the secret heart of the thing, hidden in a slip of space.",
+      "vi": "Bạn đã quét Gate này và khám phá ra nhịp đập bí mật ở trung tâm của nó, ẩn giấu trong một khe nứt của không gian."
+    },
+    "gaATGMagecGateOptScan": {
+      "en": "Your command interface lights up. 'EXECUTE SCAN' blinks expectantly. The Gate awaits, as cold as a tomb.",
+      "vi": "Giao diện chỉ huy của bạn sáng lên. 'THỰC HIỆN QUÉT' nhấp nháy chờ đợi. Gate nằm đó, lạnh lẽo như một ngôi mộ.",
+      "opts_en": [
+        "Scan the Gate"
+      ],
+      "opts_vi": [
+        "Quét Gate"
+      ]
+    },
+    "gaATGMagecGateOptZalScan1": {
+      "en": "\"You'll need to scan the Gate,\" Zal says softly on your comm-feed. \"And then...\"",
+      "vi": "\"Anh sẽ cần quét Gate trước,\" Zal nói khẽ qua kênh liên lạc. \"Và sau đó...\""
+    },
+    "gaATGMagecGateOptZalScan2": {
+      "opts_en": [
+        "\"And then?\""
+      ],
+      "opts_vi": [
+        "\"Và sau đó?\""
+      ]
+    },
+    "gaATGMagecGateOptJanus1": {
+      "en": "\"With your permission, captain,\" Zal says over internal comms, \"I'll jury-rig the Janus Device into your flagship's hyperdrive.\"",
+      "vi": "\"Nếu anh cho phép, thuyền trưởng,\" Zal nói qua kênh nội bộ, \"tôi sẽ đấu nối tạm chiếc Janus Device vào động cơ Hyperspace của soái hạm anh.\""
+    },
+    "gaATGMagecGateOptJanus2": {
+      "opts_en": [
+        "\"Hook up the Janus Device.\""
+      ],
+      "opts_vi": [
+        "\"Đấu nối Janus Device.\""
+      ]
+    },
+    "gaATGMagecGateOptUse1": {
+      "en": "\"The Janus Device is ready,\" your navigation officer reports. \"We can traverse the Gate, $playerSirOrMadam. At your order.\"",
+      "vi": "\"Janus Device đã sẵn sàng,\" sĩ quan hoa tiêu báo cáo. \"Chúng ta có thể đi qua Gate, $playerSirOrMadam. Chờ lệnh của ngài.\"",
+      "opts_en": [
+        "\"Nav, activate the Janus Device and take us in.\""
+      ],
+      "opts_vi": [
+        "\"Hoa tiêu, kích hoạt Janus Device và đưa chúng ta vào.\""
+      ]
+    },
+    "gaATGMagecGateOptUse2": {
+      "opts_en": [
+        "\"Zal, how do I know it isn't going to explode on me again?\""
+      ],
+      "opts_vi": [
+        "\"Zal, làm sao tôi biết thứ này sẽ không phát nổ thêm một lần nữa?\""
+      ]
+    },
+    "gaATGMagecGateOptLeave": {
+      "opts_en": [
+        "\"We're not done in the Magec system.\""
+      ],
+      "opts_vi": [
+        "\"Chúng ta vẫn chưa xong việc ở hệ Magec.\""
+      ]
+    },
+    "gaATGMagecGateJanus": {
+      "en": "\"On it,\" she says.\n\nIt takes mere minutes before your chief engineer reports that integration of the Janus Device into your hyperdrive system is complete.",
+      "vi": "\"Để tôi lo,\" cô nói.\n\nChỉ mất vài phút trước khi kỹ sư trưởng báo cáo việc tích hợp Janus Device vào hệ thống động cơ Hyperspace đã hoàn tất."
+    },
+    "gaATGMagecGateAndThen": {
+      "en": "\"Then,\" Zal says, \"I give you my working Janus Device. I can hook it up to your flagship's hyperdrive. Then we can travel through the Gates to the Galatia system.\"",
+      "vi": "\"Sau đó,\" Zal nói, \"tôi giao cho anh chiếc Janus Device hoạt động được của tôi. Tôi có thể đấu nối nó vào động cơ Hyperspace của soái hạm. Rồi chúng ta sẽ đi xuyên qua các Gate để về hệ Galatia.\"",
+      "opts_en": [
+        "\"Let's get on with it.\"",
+        "\"You know Provost Baird will never let you go, right?\"",
+        "\"Scylla will be glad to see you.\""
+      ],
+      "opts_vi": [
+        "\"Bắt đầu thôi.\"",
+        "\"Cô biết Viện trưởng Baird sẽ không bao giờ để cô yên, đúng không?\"",
+        "\"Scylla sẽ mừng khi gặp lại cô đấy.\""
+      ]
+    },
+    "gaATGMagecGateBaird": {
+      "en": "\"We'll see,\" Zal says.",
+      "vi": "\"Rồi xem sao,\" Zal nói."
+    },
+    "gaATGMagecGateScylla": {
+      "en": "\"Yeah,\" Zal says, \"It's- let's just focus on getting through this alive.\"",
+      "vi": "\"Ừ,\" Zal nói, \"Chỉ là - hãy tập trung vượt qua chuyện này còn sống đã.\""
+    },
+    "gaATGMagecGateExplode": {
+      "en": "\"Captain,\" Zal says, \"I'll try to be brief. First: Scylla was sending me the Galatia Academy's schematics and experimental data all along. Including the results of the failed prototype test.\"\n\n\"Second: The Academy didn't have access to my, I'll admit, considerable and unique skills. And Kanta- those pirates can buy, cheat, and steal some fine gear on short notice.\"\n\n\"Third, and I'm not going to apologize, but Scylla and I held back the working device. It was my idea for leverage over Baird.\"",
+      "vi": "\"Thuyền trưởng,\" Zal nói, \"tôi sẽ cố nói ngắn gọn. Thứ nhất - Scylla vẫn luôn gửi cho tôi bản vẽ và dữ liệu thí nghiệm của Galatia Academy. Kể cả kết quả của lần thử nghiệm nguyên mẫu thất bại đó.\"\n\n\"Thứ hai - Học viện không có được kỹ năng - tôi xin thừa nhận - khá lợi hại và độc nhất của tôi. Và Kanta - đám hải tặc đó có thể mua, lừa và ăn cắp những thiết bị cực xịn chỉ trong thời gian ngắn.\"\n\n\"Thứ ba, và tôi sẽ không xin lỗi đâu, Scylla và tôi đã giấu lại thiết bị hoạt động được. Đó là ý tưởng của tôi, để có con bài mặc cả với Baird.\"",
+      "opts_en": [
+        "\"And this time it'll work?\"",
+        "\"Great plan. You almost blew me up before.\"",
+        "\"We have a lot to talk about.\""
+      ],
+      "opts_vi": [
+        "\"Và lần này nó sẽ hoạt động chứ?\"",
+        "\"Kế hoạch tuyệt lắm. Cô suýt làm tôi nổ tung lần trước đấy.\"",
+        "\"Chúng ta có nhiều chuyện để nói với nhau đấy.\""
+      ]
+    },
+    "gaATGMagecGateExplode2a": {
+      "en": "\"If this doesn't work, captain, then I've been wrong about everything and... Scylla has been wrong about everything. I trust her.\" \n\nShe hesitates, then says \"With my life.\"",
+      "vi": "\"Nếu lần này không thành công, thuyền trưởng, thì tôi đã sai về mọi thứ và... Scylla cũng đã sai về mọi thứ. Tôi tin cô ấy.\"\n\nCô ngập ngừng một thoáng, rồi nói, \"Bằng cả mạng sống của mình.\""
+    }
+  }
+}

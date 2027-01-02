@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_205",
+    "count": 26
+  },
+  "items": {
+    "taboBlurb": {
+      "en": "\"STRATCOM needs an irregular force to perform a tactical bombardment of $tabo_marketName; I thought you might make a good candidate to run this op.\"",
+      "vi": "\"STRATCOM cần một lực lượng không chính quy thực hiện đợt oanh tạc chiến thuật vào $tabo_marketName; tôi nghĩ bạn là ứng viên phù hợp để cầm đầu phi vụ này.\""
+    },
+    "taboOfferOption": {
+      "opts_en": [
+        "Ask about the tactical bombardment mission"
+      ],
+      "opts_vi": [
+        "Hỏi về nhiệm vụ oanh tạc chiến thuật"
+      ]
+    },
+    "taboBlurbBar": {
+      "en": "A high-ranking officer in crisp uniform meets your eyes from a private booth. Their adjutant approaches you, \"My superior would consult with you on a matter of some discretion. $PlayerSirOrMadam. At your leisure.\"",
+      "vi": "Một sĩ quan cấp cao trong bộ quân phục phẳng phiu nhìn thẳng vào bạn từ một buồng riêng. Vị tùy tùng tiến lại gần: \"Cấp trên của tôi muốn trao đổi kín với ngài một việc. $PlayerSirOrMadam. Khi nào ngài tiện.\""
+    },
+    "taboOfferOptionBar": {
+      "opts_en": [
+        "Join the crisply uniformed officer who wishes to 'consult' with you"
+      ],
+      "opts_vi": [
+        "Đến gặp vị sĩ quan quân phục phẳng phiu muốn 'trao đổi kín' với bạn"
+      ]
+    },
+    "taboOfferTextBar": {
+      "en": "\"Captain $playerName,\" $heOrShe says with a cool nod as you approach. \"Your reputation precedes you.\"\n\n$HeOrShe sips something transparent from a small crystal glass then taps $hisOrHer datapad; a privacy field blurs and muffles the surroundings.\n\n\"I require a well-led but irregular force willing to perform a tactical bombardment of $tabo_marketName, $tabo_dist light-years away. If this operation were performed to mission parameters, $tabo_reward credits could be routed to your account.\"\n\nGlass in one hand, the $faction $rank taps $hisOrHer datapad again and slides it toward you. The display shows garrison numbers, defense parameters, and detailed intelligence. You politely survey the report and estimate that you'd need around $tabo_fuel fuel to carry out the proposed bombardment. The $rank is watching you, and as you look up raises an eyebrow. \"Are you in?\"",
+      "vi": "\"Thuyền trưởng $playerName,\" đối phương khẽ gật đầu lạnh lùng khi bạn tiến lại. \"Danh tiếng của bạn đã đi trước một bước rồi.\"\n\nNgười đó nhấp một ngụm chất lỏng trong suốt từ chiếc ly pha lê nhỏ rồi chạm vào datapad; trường chắn riêng tư làm mờ hình ảnh và át tiếng động xung quanh.\n\n\"Tôi cần một lực lượng không chính quy được chỉ huy tốt, sẵn sàng oanh tạc chiến thuật $tabo_marketName, cách $tabo_dist năm ánh sáng. Nếu hoàn thành đúng các thông số nhiệm vụ, $tabo_reward Credits sẽ được chuyển vào tài khoản của bạn.\"\n\nMột tay cầm ly, vị $rank của $faction chạm vào datapad lần nữa rồi đẩy về phía bạn. Màn hình hiển thị quân số đồn trú, thông số phòng thủ và tình báo chi tiết. Bạn lướt qua báo cáo và ước tính cần khoảng $tabo_fuel nhiên liệu để tiến hành cuộc oanh tạc. Vị $rank vẫn chăm chú quan sát bạn, rồi nhướn mày khi bạn ngẩng lên. \"Bạn tham gia chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Nhận nhiệm vụ",
+        "Từ chối"
+      ]
+    },
+    "taboOfferTextContact": {
+      "en": "\"I've been ordered to contract an irregular fleet to perform a tactical bombardment of $tabo_marketName, $tabo_dist light-years away. I've seen your work captain, and I believe you could perform this mission admirably,\" $heOrShe says, \"And we've allocated $tabo_reward credits to cover your expenses.\" \n\n$HeOrShe taps $hisOrHer datapad and a shared intel briefing appears in your display. You briefly review maps and intel together and come to estimate that you would need around $tabo_fuel fuel to carry out the bombardment according to mission parameters.\n\n$rank $personLastName swipes away the last of the tactical breakdowns and looks to you, \"So, what do you say?\"",
+      "vi": "\"Tôi được lệnh thuê một hạm đội không chính quy để oanh tạc chiến thuật $tabo_marketName, cách $tabo_dist năm ánh sáng. Tôi đã thấy cách bạn làm việc, thuyền trưởng, và tin bạn sẽ hoàn thành xuất sắc phi vụ này,\" người đó nói. \"Chúng tôi đã dành $tabo_reward Credits làm kinh phí cho bạn.\"\n\nĐối phương chạm vào datapad, bản giao ban tình báo được chia sẻ hiện lên trên màn hình của bạn. Cả hai nhanh chóng xem bản đồ và số liệu trinh sát; bạn ước tính cần khoảng $tabo_fuel nhiên liệu để oanh tạc đúng thông số nhiệm vụ.\n\n$rank $personLastName gạt phần phân tích chiến thuật cuối cùng sang một bên rồi nhìn bạn. \"Sao nào, ý bạn thế nào?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Nhận nhiệm vụ",
+        "Từ chối"
+      ]
+    },
+    "taboBombardmentFinished": {
+      "en": "$name fills your bridge tactical display, a spatter of hollowed icons representing dead targets. The last one blinks out, and with that your mission parameters are fulfilled.\n\nWith a simple wave of your hand the tactical display collapses and winks out. The holomatrix snows and reforms a navigational overview, your $shipOrFleet holding station in the very center.",
+      "vi": "Hình ảnh $name phủ kín màn hình chiến thuật trên cầu tàu, điểm xuyết những biểu tượng rỗng tượng trưng cho các mục tiêu đã bị tiêu diệt. Biểu tượng cuối cùng chớp tắt, đánh dấu nhiệm vụ hoàn tất.\n\nBạn phất tay, màn hình chiến thuật thu gọn rồi tắt. Holomatrix nhiễu trắng rồi hiện lại toàn cảnh điều hướng, với $shipOrFleet của bạn giữ vị trí ngay chính giữa.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "TABOPatrolHail1": {
+      "en": "\"Your bombardment of $entity.tabo_marketName will not go unanswered,\" the $rank says boldly. \"Now prepare yourself for battle!\"",
+      "vi": "\"Bạn oanh tạc $entity.tabo_marketName thì sẽ phải trả giá,\" vị $rank nói đanh thép. \"Giờ thì chuẩn bị giao chiến đi!\"",
+      "opts_en": [
+        "\"Understandable, if inconvenient.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Cũng dễ hiểu thôi, dù hơi phiền.\"",
+        "Im lặng"
+      ]
+    },
+    "TABOPatrolHailLuddic": {
+      "en": "\"You will be judged in the next life for unleashing such destruction on $entity.tabo_marketName,\" the $rank says, hands clasped together in furious piety. \"Now may Providence guide my hand as I bring you justice in this life!\"",
+      "vi": "\"Ngươi sẽ phải chịu phán xét ở kiếp sau vì đã gieo rắc tàn phá lên $entity.tabo_marketName,\" vị $rank nói, hai tay chắp chặt trong cơn giận dữ đầy ngoan đạo. \"Còn bây giờ, cầu mong Ý Trời dẫn lối để ta thực thi công lý ngay trong kiếp này!\"",
+      "opts_en": [
+        "\"Understandable, if inconvenient.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Cũng dễ hiểu thôi, dù hơi phiền.\"",
+        "Im lặng"
+      ]
+    },
+    "TABOPatrolHailLuddicPath": {
+      "en": "\"Foul servant of Moloch!\" the Pather shouts, \"Providence smiles upon me for my Path brings me to you, and I wield Ludd's righteous hammer to smash and scatter your fleet!\"",
+      "vi": "\"Tên tay sai dơ bẩn của Moloch!\" tên Pather gào lên. \"Ý Trời mỉm cười với ta vì Con Đường đã đưa ta đến trước mặt ngươi, và ta sẽ vung búa công chính của Ludd để đập tan hạm đội ngươi!\"",
+      "opts_en": [
+        "\"Have you actually read any of Ludd's sermons?\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Ngươi đã thực sự đọc qua bài thuyết giảng nào của Ludd chưa đấy?\"",
+        "Im lặng"
+      ]
+    },
+    "TABOPatrolHailTriTachyon": {
+      "en": "The Tri-Tachyon $rank looks like $heOrShe has smelled something foul. \"This... this wanton destruction of Company property is a direct attack on our bottom line. I assure you, you pirate, you brigand, you will be repaid twice over in kind!\"",
+      "vi": "Vị $rank của Tri-Tachyon trông như vừa ngửi thấy mùi gì khó chịu. \"Hành động... phá hoại tài sản Công ty vô cớ này trực tiếp đánh vào lợi nhuận của chúng tôi. Đồ hải tặc, đồ cướp cạn, tôi cam đoan bạn sẽ phải trả giá gấp đôi!\"",
+      "opts_en": [
+        "\"That'd make it the best deal I ever got from Tri-Tachyon.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Thế thì đó sẽ là món hời nhất tôi từng có với Tri-Tachyon đấy.\"",
+        "Im lặng"
+      ]
+    },
+    "TABOPatrolHailPirates": {
+      "en": "\"You crossed the boss,\" the pirate snarls. \"You blew up stuff that belongs to the boss. Did you think you could get away with it? No one crosses the boss and lives.\"",
+      "vi": "\"Mày dám qua mặt đại ca,\" tên hải tặc gầm gừ. \"Mày thổi bay đồ của đại ca. Mày nghĩ mày trốn thoát được à? Không đứa nào qua mặt đại ca mà còn sống sót đâu.\"",
+      "opts_en": [
+        "\"I must admit, I still think I'll get away with it.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Phải thừa nhận là tôi vẫn nghĩ mình sẽ trốn thoát được đấy.\"",
+        "Im lặng"
+      ]
+    },
+    "secoBlurb": {
+      "en": "\"I've acquired the latest $seco_faction facility defense security codes. They could provide a significant edge in a ground operation.\"",
+      "vi": "\"Tôi vừa kiếm được bộ mã bảo mật phòng thủ mới nhất của các cơ sở $seco_faction. Chúng có thể tạo ra lợi thế lớn trong một chiến dịch đổ bộ mặt đất.\""
+    },
+    "secoOfferOption": {
+      "opts_en": [
+        "Ask about the $seco_faction security codes"
+      ],
+      "opts_vi": [
+        "Hỏi về bộ mã bảo mật của $seco_faction"
+      ]
+    },
+    "secoBlurbBar": {
+      "en": "At the bar, a shifty $seco_manOrWoman fiddling with a cybermod jack gives you a grim but significant look before turning away.",
+      "vi": "Ở quầy bar, một $seco_manOrWoman có vẻ gian xảo đang loay hoay với chiếc giắc cybermod; người này liếc bạn một cái nhìn u ám nhưng đầy ẩn ý rồi quay mặt đi."
+    },
+    "secoOfferOptionBar": {
+      "opts_en": [
+        "Strike up a conversation with the shifty $seco_manOrWoman fiddling with a cybermod jack"
+      ],
+      "opts_vi": [
+        "Bắt chuyện với $seco_manOrWoman đáng nghi đang loay hoay với giắc cybermod"
+      ]
+    },
+    "secoOfferTextBar": {
+      "en": "You pretend to read the menu as the $seco_manOrWoman puts the jack down and explains that $seco_heOrShe saw your $shipOrFleet come in. \"You look like someone who might find a use for the latest $seco_faction facility security codes,\" $seco_heOrShe says with a wink.\n\n\"They'd change all the codes once you pulled this trick, of course but breaching the security system at the right moment... \" $HeOrShe trails off, leaving you to complete the thought: it would give you a significant one-time advantage in a ground operation. \"And you'd have to use them soon,\" $heOrShe says with a shrug, \"These codes get rotated, oh, maybe once a month. Depending.\"\n\nThe $seco_manOrWoman explains that the price is $seco_price credits, significantly more than the drink you were eying.",
+      "vi": "Bạn giả vờ đọc thực đơn trong lúc $seco_manOrWoman đặt chiếc giắc xuống và khẽ nói rằng $seco_heOrShe đã thấy $shipOrFleet của bạn tiến vào. \"Trông bạn như kiểu người sẽ biết cách tận dụng bộ mã bảo mật cơ sở mới nhất của $seco_faction đấy,\" $seco_heOrShe nói kèm một cái nháy mắt.\n\n\"Tất nhiên, họ sẽ đổi toàn bộ mã sau khi bạn làm vụ này, nhưng nếu đột nhập hệ thống an ninh đúng lúc thì...\" Người đó bỏ lửng câu nói, để bạn tự hiểu: bạn sẽ có lợi thế lớn trong một chiến dịch đổ bộ mặt đất, nhưng chỉ dùng được một lần. \"Mà bạn cũng phải dùng sớm đấy,\" người đó nhún vai. \"Mấy mã này được thay định kỳ, khoảng mỗi tháng một lần. Cũng tùy.\"\n\n$seco_manOrWoman ra giá $seco_price Credits - đắt hơn hẳn ly rượu bạn đang định gọi.",
+      "opts_en": [
+        "Buy the security codes",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Mua bộ mã bảo mật",
+        "Từ chối"
+      ]
+    },
+    "secoOfferTextContact": {
+      "en": "$HeOrShe nods $hisOrHer head conspiratorially, \"You see, a 'friend' acquired some $seco_faction security codes that'll give you the upper hand in any one ground operation - obviously they'll change the codes once they're used. I could let them go for $seco_price credits. Have to cover my 'friend's risks and of course include a reasonable resellers fee.\" The codes will be good for $seco_days days.",
+      "vi": "Đối phương gật đầu ra vẻ bí mật. \"Bạn biết đấy, một 'người bạn' của tôi vừa kiếm được ít mã bảo mật của $seco_faction. Chúng sẽ giúp bạn chiếm thế thượng phong trong bất kỳ chiến dịch đổ bộ mặt đất nào - dĩ nhiên sau khi dùng xong là chúng đổi mã ngay. Tôi có thể nhượng lại với giá $seco_price Credits. Phải bù chi phí rủi ro cho 'người bạn' đó, và tất nhiên là thêm chút phí môi giới hợp lý.\" Bộ mã này sẽ có hiệu lực trong $seco_days ngày.",
+      "opts_en": [
+        "Buy the security codes",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Mua bộ mã bảo mật",
+        "Từ chối"
+      ]
+    },
+    "SECOPatrolHail": {
+      "en": "\"We don't know how you got our codes,\" the $theFactionLong $personRank says, seething, \"But I find such subterfuge a personal affront to my honor as a warrior. My orders are simply to hunt you down and destroy you, but know that I consider this a duel between an officer and an unscrupulous coward.\"\n\n\"Prepare your $shipOrFleet for combat, captain,\" $heOrShe spits. \"Let us see how you do in a fair fight.\"",
+      "vi": "\"Chúng ta không biết bạn lấy đâu ra mã bảo mật của chúng ta,\" $personRank của $theFactionLong nghiến răng nói. \"Nhưng tôi coi thủ đoạn đó là sự xúc phạm trực tiếp đến danh dự chiến binh của mình. Lệnh của tôi chỉ là săn đuổi và tiêu diệt bạn; hãy biết rằng tôi xem đây là trận quyết đấu giữa một sĩ quan và một kẻ hèn nhát bất chấp thủ đoạn.\"\n\n\"Chuẩn bị $shipOrFleet vào chiến đấu đi, thuyền trưởng,\" đối phương gằn giọng. \"Để xem bạn thể hiện thế nào trong một trận đánh công bằng.\"",
+      "opts_en": [
+        "Mutter something about operational infosec",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "Lầm bầm gì đó về bảo mật thông tin tác chiến",
+        "Im lặng"
+      ]
+    },
+    "hijackBlurb": {
+      "en": "\"I built a foolproof plan to steal a military ship from a hangar in local orbit. The buyer fell through, so I could sell you the info you'd need to pull the job off yourself.\"",
+      "vi": "\"Tôi đã lập một kế hoạch kín kẽ để cướp một con tàu quân sự ngay từ nhà chứa trên quỹ đạo khu vực này. Bên mua đột ngột rút lui, nên tôi có thể bán lại toàn bộ thông tin để bạn tự thực hiện phi vụ.\""
+    },
+    "hijackOfferOption": {
+      "opts_en": [
+        "Ask about the plan to steal a military ship"
+      ],
+      "opts_vi": [
+        "Hỏi về kế hoạch cướp tàu quân sự"
+      ]
+    },
+    "hijackBlurbBar": {
+      "en": "A tough-looking $hijack_manOrWoman in a powered armor undersuit downs acrid liquor, intimidating anyone who comes too close with a feral stare.",
+      "vi": "Một $hijack_manOrWoman trông cực kỳ lì lợm, mặc bộ lót giáp trợ lực, đang nốc cạn loại rượu cay xè và dọa dẫm bất kỳ ai dám lại gần bằng ánh mắt hung dữ."
+    },
+    "hijackOfferOptionBar": {
+      "opts_en": [
+        "Chat with the tough-looking $hijack_manOrWoman wearing the powered armor undersuit"
+      ],
+      "opts_vi": [
+        "Bắt chuyện với $hijack_manOrWoman lì lợm mặc bộ lót giáp trợ lực"
+      ]
+    },
+    "hijackOfferTextBar": {
+      "en": "You approach, maintaining your cool despite the withering stare. The $hijack_manOrWoman laughs at your composure and welcomes you to sit with a gust of eye-watering liquor fumes. \"I like you,\" $heOrShe exclaims to the entire bar, which ignores the shout, \"You're not a scared little dirtworm!\"\n\nYour new best friend is full of boasts and brags, and you're surprised to discover that $heOrShe is sharper than $heOrShe looks as $heOrShe slips pointed questions about your background and capabilities into $hisOrHer braggadocio.\n\nAdopting a lower voice, but keeping $hisOrHer eyes scanning the room, $heOrShe says, \"I'll level, captain. You can handle your flux, I respect that. I'm wondering if you want to get in on a job with me.\" $HeOrShe smiles, showing off a full set of titanium teeth. \"Wanna know more?\"",
+      "vi": "Bạn tiến lại gần, vẫn giữ vẻ bình tĩnh trước ánh mắt sắc như dao. $hijack_manOrWoman bật cười trước sự điềm tĩnh của bạn rồi ngoắc tay mời ngồi cùng, thở ra một luồng hơi rượu cay xè mắt. \"Tao thích mày rồi đấy,\" người đó hét vang cả quán bar dù chẳng ai thèm để ý, \"Mày không phải loại sâu đất nhát gan!\"\n\nNgười bạn mới này khoác lác không ngừng, nhưng bạn bất ngờ nhận ra đối phương sắc sảo hơn vẻ bề ngoài nhiều khi khéo léo cài cắm những câu hỏi xoáy sâu vào lý lịch và năng lực của bạn ngay trong lúc nói khoác.\n\nHạ giọng thấp xuống nhưng mắt vẫn quét quanh phòng, người đó nói: \"Nói thẳng nhé, thuyền trưởng. Mày biết cách kiểm soát Flux của mình, tao nể điều đó. Tao muốn hỏi xem mày có hứng làm một vụ với tao không.\" Một nụ cười hé ra, lộ cả hàm răng titan. \"Muốn nghe thêm không?\"",
+      "opts_en": [
+        "\"Do tell.\"",
+        "Decline"
+      ],
+      "opts_vi": [
+        "\"Nói nghe xem.\"",
+        "Từ chối"
+      ]
+    },
+    "hijackOfferTextBar2": {
+      "en": "\"There's a $hijack_hull $hijack_designation collecting space dust in a lightly guarded orbital hangar. I made a plan to jack the ship. My original sponsor got cold feet. Dirtworm, like I said. It'd be a waste not to do the job after all that work, yeah? I just don't got any use for a starship.\"\n\n\"I've got schematics of the hangar, the security codes, the guards' schedule, everything. I'll even come along on the operation so you know it's on the up-and-up.\"\n\n\"My price is $hijack_price credits, non-negotiable. And you'll need to provide at least $hijack_marines marines for this to work cleanly. I don't expect active resistance, but all the guards gotta be covered to ensure no one tries to be a hero. You in?\"",
+      "vi": "\"Có một chiếc $hijack_hull $hijack_designation đang phủ bụi trong nhà chứa quỹ đạo được canh gác sơ sài. Tao đã lên kế hoạch cướp nó. Nhà tài trợ ban đầu chùn bước. Đúng là đồ sâu đất như tao đã nói. Bỏ phí công sức chuẩn bị thì uổng quá, phải không? Chỉ là tao chẳng cần tàu vũ trụ.\"\n\n\"Tao có sơ đồ nhà chứa, mã bảo mật, lịch gác, đủ cả. Tao sẽ đi cùng phi vụ để mày biết mọi chuyện đều minh bạch.\"\n\n\"Giá của tao là $hijack_price Credits, không mặc cả. Mày phải có ít nhất $hijack_marines thủy quân thì kế hoạch mới trót lọt. Tao không nghĩ sẽ có kháng cự đáng kể, nhưng phải khống chế hết lính gác để không đứa nào nổi máu anh hùng. Chơi không?\"",
+      "opts_en": [
+        "Ask for detailed info on the target vessel",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Yêu cầu thông tin chi tiết về con tàu mục tiêu",
+        "Từ chối"
+      ]
+    },
+    "hijackOfferTextContact": {
+      "en": "\"This $hijack_hull $hijack_designation is just collecting space-dust in a lightly guarded orbital hangar. Probably some kind of requisitions mixup. I've got a schematic of the hangar, the security codes, the guards' schedule, and I'll even come along on the operation so you know it's on the up-and-up.\"\n\n\"My price is $hijack_price credits, non-negotiable. And you'll need to provide at least $hijack_marines marines for the plan to work. I don't expect much active resistance, but all of the guards will need to be covered to ensure that no one gets any ideas. What do you think?\"",
+      "vi": "\"Có một chiếc $hijack_hull $hijack_designation đang phủ bụi trong nhà chứa quỹ đạo được canh gác sơ sài. Chắc có nhầm lẫn trong khâu cấp phát. Tôi có sơ đồ nhà chứa, mã bảo mật, lịch gác; tôi cũng sẽ trực tiếp tham gia phi vụ để bạn yên tâm mọi chuyện đều minh bạch.\"\n\n\"Giá của tôi là $hijack_price Credits, không mặc cả. Bạn cần huy động ít nhất $hijack_marines thủy quân để kế hoạch trót lọt. Tôi không nghĩ sẽ gặp nhiều kháng cự, nhưng phải khống chế hết lính gác để không ai giở trò. Bạn thấy sao?\"",
+      "opts_en": [
+        "Ask for detailed info on the military vessel",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Yêu cầu thông tin chi tiết về con tàu quân sự",
+        "Từ chối"
+      ]
+    }
+  }
+}

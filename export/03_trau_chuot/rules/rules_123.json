@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_123",
+    "count": 26
+  },
+  "items": {
+    "gaFCArchonAskGalatia": {
+      "en": "\"Um. Yes, actually. Recent events in the Galatia system, right? Dangerous what the Academy got up to, and while they deserve reprimand, the Hegemony reacted with typical overreach.\" A note of indignation enters $hisOrHer speech.\n\n\"The Persean League filed a complaint in the Interfactional Dispute Council, did you hear? We don't expect much to come of it, but someone has to say something, right?\"\n\nThe archon examines you for a moment then says \"Why do you ask?\"",
+      "vi": "\"Um. Phải, đúng vậy. Những biến cố gần đây trong hệ sao Galatia, phải không? Thứ mà Academy đã đụng vào thật nguy hiểm, dù họ đáng bị khiển trách, nhưng Hegemony lại phản ứng thái quá như thường lệ.\" Một chút phẫn nộ len vào giọng vị Archon.\n\n\"Persean League đã nộp đơn khiếu nại lên Hội đồng Tranh chấp Liên phe phái, thuyền trưởng có nghe không? Chúng tôi không mong kết quả gì nhiều, nhưng ai đó phải lên tiếng, đúng chứ?\"\n\nVị Archon đánh giá bạn một lát rồi hỏi: \"Sao thuyền trưởng lại hỏi thế?\"",
+      "opts_en": [
+        "\"I'm looking for Scylla Coureuse. She was involved.\"",
+        "\"Do you think something like that could happen here?\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Scylla Coureuse. Cô ta có liên quan.\"",
+        "\"Ông có nghĩ chuyện tương tự có thể xảy ra ở đây không?\""
+      ]
+    },
+    "gaFCArchonAskGalatia2": {
+      "en": "\"Of course not,\" $heOrShe says curtly, \"I'm kept informed of all major industrial and research projects in this system. And the pirates, \" the last word spoken with a tone of some annoyance, \"They aren't capable of anything truly catastrophic. Unless another warlord shows up, but that's why we pay our share to the Persean League Armamentarium.\"\n\nThe archon sits up straighter, \"So I assure you captain, you have nothing to worry about while doing business on Laicaille Habitat.\"",
+      "vi": "\"Tất nhiên là không,\" vị Archon đáp cụt lủn. \"Tôi luôn được báo cáo về mọi dự án công nghiệp và nghiên cứu lớn trong hệ sao này. Còn lũ hải tặc,\" từ cuối cùng được thốt ra đầy bực bội, \"chúng không đủ trình để gây ra thảm họa thực sự nào đâu. Trừ khi lại có một tên lãnh chúa mới lộ diện, nhưng đó là lý do chúng tôi đóng góp ngân sách cho Persean League Armamentarium.\"\n\nVị Archon ngồi thẳng lưng lên: \"Nên tôi đảm bảo với thuyền trưởng, ông không có gì phải lo lắng khi làm ăn trên Laicaille Habitat cả.\""
+    },
+    "gaFCArchonAskGalOption1": {
+      "opts_en": [
+        "\"I have proof that Scylla Coureuse is on this station.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có bằng chứng cho thấy Scylla Coureuse đang ở trên trạm này.\""
+      ]
+    },
+    "gaFCArchonAskGalOption2": {
+      "opts_en": [
+        "\"Good to know. I'll rest easy.\""
+      ],
+      "opts_vi": [
+        "\"Biết vậy là tốt rồi. Tôi sẽ yên tâm.\""
+      ]
+    },
+    "gaFCArchonSearchRestEasy": {
+      "en": "\"Glad to be of service,\" $heOrShe says sharply.",
+      "vi": "\"Hân hạnh được phục vụ,\" vị Archon nói sắc gọn."
+    },
+    "gaFCArchonAskGalOption3": {
+      "opts_en": [
+        "\"What if Coureuse is on this station - right now?\""
+      ],
+      "opts_vi": [
+        "\"Thế nếu Coureuse đang ở ngay trên trạm này - ngay lúc này thì sao?\""
+      ]
+    },
+    "gaFCArchonConfrontFail": {
+      "en": "$HeOrShe is looking nervous. \"I don't know what you're talking about, captain. Without some kind of evidence of...  Um. Look, I have another appointment. Good day, captain.\"\n\nThe archon hits a button and dumps you back to a holding pattern bearing the spinning crest of Laicaille Habitat's executive council.\n\nThe archon is hiding something, but you won't get it out of $himOrHer without some kind of compelling evidence.",
+      "vi": "Vị Archon trông có vẻ căng thẳng. \"Tôi không biết thuyền trưởng đang nói cái gì. Nếu không có bằng chứng gì về... Um. Nghe này, tôi còn có cuộc hẹn khác. Chào thuyền trưởng.\"\n\nVị Archon ấn nút và đẩy bạn về màn hình chờ với biểu tượng đang xoay của hội đồng điều hành Laicaille Habitat.\n\nVị Archon rõ ràng đang che giấu điều gì đó, nhưng bạn sẽ không thể khai thác được gì nếu không có bằng chứng thuyết phục.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCArchonConfrontStart": {
+      "en": "The archon freezes up, stammering \"I'm uh, of course I- \"",
+      "vi": "Vị Archon cứng đờ người, lắp bắp: \"Tôi uh, tất nhiên là tôi- \""
+    },
+    "gaFCArchonConfrontOption0": {
+      "en": "Now is the time to drive it home. What inconvenient truth will you reveal to the archon?",
+      "vi": "Đây chính là lúc tung đòn quyết định. Bạn sẽ phơi bày sự thật khó nuốt nào trước mặt vị Archon?"
+    },
+    "gaFCArchonConfrontOption0b": {
+      "en": "With only one piece of evidence to support your claim, it would be premature to make your revelation. You need to make sure that the archon cannot deny your accusation by finding another piece of evidence.",
+      "vi": "Chỉ với một mảnh bằng chứng duy nhất, việc vạch trần ngay lúc này sẽ là quá vội vàng. Bạn cần tìm thêm một bằng chứng nữa để vị Archon không thể nào chối cãi cáo buộc của bạn.",
+      "opts_en": [
+        "\"I'll be back when I can prove it.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ quay lại khi có đủ bằng chứng.\""
+      ]
+    },
+    "gaFCArchonConfrontOption1": {
+      "opts_en": [
+        "Tell the Archon about the Pather cell operating here"
+      ],
+      "opts_vi": [
+        "Nói cho Archon biết về nhóm Pather đang hoạt động ở đây"
+      ]
+    },
+    "gaFCArchonConfrontOption2": {
+      "opts_en": [
+        "Tell the Archon about the secret hypercomms relay on Groombridge station"
+      ],
+      "opts_vi": [
+        "Nói cho Archon biết về trạm tiếp sóng hypercomms bí mật trên trạm Groombridge"
+      ]
+    },
+    "gaFCArchonConfrontOption3": {
+      "opts_en": [
+        "Tell the Archon that you know about the League's intel operation here"
+      ],
+      "opts_vi": [
+        "Nói cho Archon biết bạn đã nắm thông tin về chiến dịch tình báo của League ở đây"
+      ]
+    },
+    "gaFCArchonConfrontOption4": {
+      "opts_en": [
+        "Tell the Archon about the comm intercepts to here from a radical on Fikenhild"
+      ],
+      "opts_vi": [
+        "Nói cho Archon biết về bản chặn liên lạc gửi đến đây từ một kẻ cực đoan trên Fikenhild"
+      ]
+    },
+    "gaFCArchonConfrontOptionWrap": {
+      "opts_en": [
+        "\"Let me see Coureuse. You don't owe the Persean League anything.\""
+      ],
+      "opts_vi": [
+        "\"Để tôi gặp Coureuse. Ông chẳng nợ Persean League thứ gì cả.\""
+      ]
+    },
+    "gaFCArchonTellPathers": {
+      "en": "You explain to Archon $personLastName that you intercepted comm logs that reveal that a cell of Pather terrorists has infiltrated Laicaille Habitat under false identities to track down Scylla Coureuse. They know about the League intelligence safehouse and they have requested reinforcements to finish the job.\n\nAs the archon reads your uploaded log analysis, $heOrShe pales and stares wide-eyed at your revelation. \"We're just a small polity. Siyavong told me no one would ever know. And now there are Pathers crawling in the Ludd-cursed walls?\"",
+      "vi": "Bạn giải thích với Archon $personLastName rằng bạn đã chặn được các bản ghi liên lạc cho thấy một nhóm khủng bố Pather đã xâm nhập Laicaille Habitat dưới thân phận giả để truy lùng Scylla Coureuse. Chúng biết về căn nhà an toàn của tình báo League và đã yêu cầu chi viện để kết thúc công việc.\n\nKhi đọc bản phân tích dữ liệu bạn vừa gửi, sắc mặt Archon tái nhợt, mắt mở tròn trước sự thật đó. \"Chúng tôi chỉ là một thế lực nhỏ. Siyavong đã nói với tôi rằng sẽ không ai bao giờ biết. Vậy mà giờ lại có lũ Pather bò lổm ngổm trong những bức tường bị Ludd nguyền rủa này sao?\""
+    },
+    "gaFCArchonTellRelay": {
+      "en": "As you upload salvage logs, you explain to Archon $personLastName what they show - that you discovered a secret hypercommunication relay in the derelict Groombridge Habitat that's been sending periodic transmissions to a repeater close to Laicaille Habitat. And it, in turn, has been receiving transmissions from an array of probes around a distant star. And this array was compromised by a scavenger on the far end, and...\n\nThe archon goes pale, \"-so pirates, or even Pathers, could be...\"\n\nYou nod.\n\nThe archon shakes $hisOrHer head, \"H-how could this happen. They said there'd be no wild experiments!\"",
+      "vi": "Vừa tải lên nhật ký trục vớt, bạn vừa giải thích với Archon $personLastName những gì chúng cho thấy - bạn đã phát hiện một trạm tiếp sóng hypercommunication bí mật trên trạm bỏ hoang Groombridge Habitat, liên tục gửi tín hiệu định kỳ đến một bộ lặp gần Laicaille Habitat. Bộ lặp đó lại nhận tín hiệu từ một mạng lưới thăm dò quanh một ngôi sao xa xôi. Và mạng lưới này đã bị một thợ trục vớt ở đầu bên kia xâm nhập, rồi...\n\nVị Archon tái mặt: \"-vậy là hải tặc, thậm chí cả Pather, có thể đang...\"\n\nBạn gật đầu.\n\nVị Archon lắc đầu ngao ngán: \"L-làm sao chuyện này xảy ra được. Chúng hứa sẽ không có thí nghiệm liều lĩnh nào mà!\""
+    },
+    "gaFCArchonTellRelay2": {
+      "en": "As you upload sensor readings and the scans recorded by rad-hardened drones, you explain to Archon $personLastName what they show - that you discovered a secret hypercommunication relay in the derelict Groombridge Habitat and it's been sending periodic transmissions to a repeater close to Laicaille Habitat. Someone has been talking without using official channels...\n\nThe archon goes pale, \"I was told that, that it'd all be above-board. If they're keeping secrets from me, there's no telling what they could be doing...\"\n\nYou nod.\n\nThe archon shakes $hisOrHer head, \"H-how could this happen. They said there'd be no wild experiments!\"",
+      "vi": "Vừa tải lên chỉ số cảm biến và dữ liệu quét từ các drone chống bức xạ, bạn vừa giải thích với Archon $personLastName những gì chúng cho thấy - bạn đã phát hiện một trạm tiếp sóng hypercommunication bí mật trên trạm bỏ hoang Groombridge Habitat, liên tục gửi tín hiệu định kỳ đến một bộ lặp gần Laicaille Habitat. Có kẻ nào đó đã liên lạc ngoài luồng mà không đi qua kênh chính thức...\n\nVị Archon tái mặt: \"Tôi được bảo là, là mọi thứ sẽ minh bạch. Nếu chúng giữ bí mật với tôi, chẳng ai biết được chúng đang làm trò gì nữa...\"\n\nBạn gật đầu.\n\nVị Archon lắc đầu ngao ngán: \"L-làm sao chuyện này xảy ra được. Chúng hứa sẽ không có thí nghiệm liều lĩnh nào mà!\""
+    },
+    "gaFCArchonTellIntel": {
+      "en": "You explain to Archon $personLastName that you have full documentation of the org chart, budget, and watch schedule of a League Fleet intel operation on Laicaille. There's even a line-item for a safehouse, and it all aligns suspiciously close to the cessation of a Fleet Intel search for Scylla Coureuse.\n\nYou forward the documents you received to drive the point home that you got everything on this sloppy operation by throwing a few credits around in-system. You hint at what a Pather cell could do with this information; the Persean League doesn't seem to be taking Laicaille Habitat's security very seriously.\n\nThe archon clenches $hisOrHer jaw and says under $hisOrHer breath \"They assured me there'd be no problems, they promised...\"",
+      "vi": "Bạn trình bày với Archon $personLastName rằng mình đang nắm trọn hồ sơ sơ đồ tổ chức, ngân sách và lịch trực của một chiến dịch tình báo hạm đội League trên Laicaille. Thậm chí còn có cả khoản chi cho nhà an toàn, và mọi thứ trùng khớp đầy đáng ngờ với lúc Fleet Intel dừng cuộc truy lùng Scylla Coureuse.\n\nBạn chuyển tiếp số tài liệu đó để nhấn mạnh rằng mình mua sạch thông tin về chiến dịch cẩu thả này chỉ bằng vài đồng Credits vung ra trong hệ sao. Bạn bóng gió về hậu quả nếu một ổ Pather nắm được dữ liệu ấy; Persean League xem chừng chẳng mấy coi trọng an ninh của Laicaille Habitat.\n\nVị Archon nghiến chặt quai hàm, rít qua kẽ răng: \"Chúng đảm bảo với tôi là sẽ êm xuôi, chúng đã hứa...\""
+    },
+    "gaFCArchonTellCavin": {
+      "en": "You explain that you have a communication intercept sent by Cavin Pharoh - a dangerous radical agitator on Fikenhild - to Scylla Coureuse. On Laicaille.\n\nIf Fleet Intel knows about this, then what's their game? The archon looks grim at this prospect. And if Fleet Intel doesn't know about this, then that's even worse, isn't it?\n\nAs you forward the fake intercept, the archon finally finds $hisOrHer words. \"They told me everyone would be quiet, no trouble, no games...\"",
+      "vi": "Bạn giải thích rằng bạn có một bản chặn liên lạc do Cavin Pharoh - một kẻ kích động cực đoan nguy hiểm trên Fikenhild - gửi cho Scylla Coureuse. Ngay trên Laicaille.\n\nNếu Fleet Intel biết chuyện này, thì chúng đang chơi trò gì? Vị Archon sa sầm mặt mày trước viễn cảnh đó. Còn nếu Fleet Intel không hề biết, thì mọi chuyện còn tệ hơn nữa, phải không?\n\nKhi bạn chuyển tiếp bản chặn giả, vị Archon mới thốt nên lời. \"Chúng bảo tôi rằng mọi người sẽ im ắng, không rắc rối, không giăng bẫy trò gì cả...\""
+    },
+    "gaFCArchonLetMeSeeHer": {
+      "en": "\"I'm under strict orders to... I mean, to keep intelligence matters of the Persean League... policy secrets...\" \n\nArchon $personLastName sounds defeated. ",
+      "vi": "\"Tôi phải tuân theo mệnh lệnh nghiêm ngặt... ý tôi là, để giữ kín các vấn đề tình báo của Persean League... bí mật chính sách...\"\n\nGiọng của Archon $personLastName nghe đầy bại trận.",
+      "opts_en": [
+        "\"Orders from Kazeron? I can see who really runs Laicaille.\"",
+        "\"She is a free citizen of the League. Does that mean nothing?\"",
+        "\"Fair enough. Sorry for prying.\""
+      ],
+      "opts_vi": [
+        "\"Lệnh từ Kazeron sao? Tôi thấy rõ ai mới thực sự điều hành Laicaille rồi.\"",
+        "\"Cô ta là công dân tự do của League. Điều đó chẳng có ý nghĩa gì sao?\"",
+        "\"Cũng hợp lý. Xin lỗi vì đã xoi mói.\""
+      ]
+    },
+    "gaFCArchonLetMeSeeHerGoad": {
+      "en": "\"It's not like that at all,\" the archon sputters. \"Laicaille is free and proud! Small, yes, but strategically important. And not tied up in the nepotistic gens politics of Kazeron.\" $HisOrHer face starts turning red, \"They don't understand! Out here we have to work for a living. We face risks those fools can't imagine. What kind of deal is this 'league' if they won't wipe out that pack of pirates holed up in Kapteyn that've been hounding us for... for cycles! And the fleet taxes!\" \n\nArchon $personLastName closes $hisOrHer eyes and takes several deep breaths, then meets your gaze with a new determination.\n\n\"You know what. You're right.\"",
+      "vi": "\"Không hề có chuyện đó,\" vị Archon nói lắp bắp. \"Laicaille tự do và kiêu hãnh! Nhỏ bé, đúng, nhưng có vị trí chiến lược. Và không bị trói buộc trong thứ chính trị gia đình trị của các gens bên Kazeron.\" Mặt vị Archon bắt đầu đỏ bừng lên. \"Chúng không hiểu đâu! Ở ngoài này chúng tôi phải lao động để sinh sống. Chúng tôi đối mặt với những rủi ro mà lũ ngu đó không thể tưởng tượng nổi. Cái 'liên minh' kiểu gì mà không chịu quét sạch bầy hải tặc chui rúc ở Kapteyn, cứ quấy phá chúng tôi suốt... suốt nhiều chu kỳ! Rồi còn thuế hạm đội nữa!\"\n\nArchon $personLastName nhắm mắt hít thở sâu vài nhịp, rồi nhìn thẳng vào bạn với một quyết tâm mới.\n\n\"Thuyền trưởng biết gì không. Ông nói đúng.\"",
+      "opts_en": [
+        "\"I am?\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói đúng sao?\""
+      ]
+    },
+    "gaFCArchonLetMeSeeHerGoad2": {
+      "en": "The archon's voice steadies with a cold rage that's been building for many cycles, it seems. \"It's time to show them who Laicaille belongs to- and it's not a bunch of Kazeron gens-babies tracking dirt onto our fine station.\"",
+      "vi": "Giọng vị Archon trở nên vững vàng, mang theo cơn thịnh nộ lạnh lẽo dường như đã tích tụ qua nhiều chu kỳ. \"Đã đến lúc cho chúng thấy Laicaille thuộc về ai - và đó không phải một lũ cậu ấm gens Kazeron leo lên trạm vũ trụ tinh tươm của chúng tôi mà vấy bẩn.\""
+    },
+    "gaFCArchonLetMeSeeHerAppeal": {
+      "en": "\"Look, we value our freedom here as much as- no, we value it more than those tin-pot plutocrats from Kazeron,\" the archon sputters. \"Laicaille is free and proud! And by the stars, that means something here, even if you don't see it, and-\" $HisOrHer face starts turning red, \"they say 'don't ask questions', they say 'League defense' and 'need to know' and 'we've got a handle on it'. Do they? With this whole mess set to explode?\"\n\nArchon $personLastName closes $hisOrHer eyes and takes several deep breaths, then meets your gaze and says, \"You're right. I've been letting those Kazeronian spies push me around. Push Laicaille around. Lord it over us with their 'security clearance' dross. I've... let down what it means to be Laicaillian.\"",
+      "vi": "\"Nghe này, chúng tôi trân trọng sự tự do ở đây ngang - không, hơn hẳn lũ tài phiệt rẻ tiền từ Kazeron,\" vị Archon nói lắp bắp. \"Laicaille tự do và kiêu hãnh! Và thề trên những vì sao, điều đó có ý nghĩa thực sự ở đây, ngay cả khi thuyền trưởng không thấy, và-\" Mặt vị Archon bắt đầu đỏ bừng lên, \"chúng bảo 'đừng hỏi nhiều', chúng nói 'phòng thủ League', 'chỉ người cần biết', và 'chúng tôi đã nắm tình hình'. Nắm cái gì chứ? Khi cả mớ hỗn độn này sắp nổ tung đến nơi?\"\n\nArchon $personLastName nhắm mắt hít thở sâu vài nhịp, rồi nhìn thẳng vào bạn và nói: \"Thuyền trưởng nói đúng. Tôi đã để lũ gián điệp Kazeron đó dắt mũi mình. Dắt mũi Laicaille. Lên mặt dạy đời chúng tôi bằng thứ rác rưởi 'quyền truy cập an ninh' của chúng. Tôi đã... phụ lòng bản sắc của người Laicaille.\"",
+      "opts_en": [
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "Không nói gì"
+      ]
+    },
+    "gaFCArchonLetMeSeeHerAppeal2": {
+      "en": "The archon's voice steadies with a cold rage that's been building for many cycles, \"But we're better than that. We need to show them who Laicaille really belongs to - not a bunch of Kazeron gens babies tracking dirt onto our fine station.\"",
+      "vi": "Giọng vị Archon trở nên vững vàng, mang theo cơn thịnh nộ lạnh lẽo đã tích tụ qua nhiều chu kỳ: \"Nhưng chúng tôi xứng đáng hơn thế nhiều. Chúng tôi cần cho chúng thấy Laicaille thực sự thuộc về ai - chứ không phải một lũ cậu ấm gens Kazeron leo lên trạm vũ trụ tinh tươm của chúng tôi mà vấy bẩn.\""
+    },
+    "gaFCArchonLetMeSeeHerAvoid": {
+      "en": "\"Wait,\" says the archon, still upset, \"You're just going to drop the matter? No, I don't believe it. What's your angle, $playerName? Who are you working for? Westernesse media, one of those stupid holovid programs? Or is this another Kazeron psy-op, playing with those back-water rubes from Laicaille?\" $HeOrShe takes a couple deep breaths and steadies $himOrHerself.\n\n\"Alright Captain $playerName, if that's really who you are. It's not 'fair enough' that I'm willing to cover for some game those upstart Kazeron spies want to play. There's nothing fair about it, nothing fair about how we've been pushed around and manipulated. Laicaille Habitat is free and proud! We don't stand for secret police and secret prisoners and all the old rot from the Domain-era.\"",
+      "vi": "\"Khoan đã,\" vị Archon nói, vẫn còn bực tức. \"Thuyền trưởng định bỏ qua chuyện này sao? Không, tôi không tin. Ông có ý đồ gì, $playerName? Ông làm việc cho ai? Truyền thông Westernesse, một trong mấy cái chương trình holovid rẻ tiền đó à? Hay đây lại là một trò chiến tranh tâm lý nữa của Kazeron, đùa giỡn với đám nhà quê vùng sâu Laicaille?\" Vị Archon hít thở sâu vài nhịp để lấy lại bình tĩnh.\n\n\"Được thôi, Thuyền trưởng $playerName, nếu đó thực sự là tên ông. Chẳng có gì 'hợp lý' khi tôi phải bao che cho trò chơi của lũ gián điệp học đòi từ Kazeron cả. Chẳng có gì công bằng trong cách chúng tôi bị chèn ép và thao túng. Laicaille Habitat tự do và kiêu hãnh! Chúng tôi không dung thứ cho mật thám, tù bí mật và tất cả những thứ mục nát từ thời Domain.\"",
+      "opts_en": [
+        "\"You don't?\""
+      ],
+      "opts_vi": [
+        "\"Ông không dung thứ sao?\""
+      ]
+    }
+  }
+}

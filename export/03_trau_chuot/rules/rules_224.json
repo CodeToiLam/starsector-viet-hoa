@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_224",
+    "count": 50
+  },
+  "items": {
+    "ArroyoAskAboutZGR4b": {
+      "en": "\"My advice is don't get involved. And you're not going to listen, are you.\"\n\nHe looks away, thinking. His hands held together in front of his mouth, not quite the form of Luddic prayer.\n\n\"Seen a few fleet operators fall right off the map. She's looking for something. Big risk. I'd bet if I knew what it was I'd say it wasn't worth it.\"",
+      "vi": "\"Lời khuyên của tôi là đừng dính líu vào. Mà bạn cũng chẳng chịu nghe đâu, phải không.\"\n\nÔng ấy quay mặt đi, trầm ngâm. Hai bàn tay chắp lại trước miệng, trông gần giống nhưng không hẳn là kiểu cầu nguyện của giáo dân Luddic.\n\n\"Tôi từng chứng kiến vài tay chỉ huy hạm đội bốc hơi khỏi bản đồ rồi. Bà ta đang tìm thứ gì đó. Rủi ro cực lớn. Tôi dám cá nếu biết đó là thứ gì thì tôi sẽ nói thẳng là chẳng đáng chút nào.\"",
+      "opts_en": [
+        "\"I'm going to find out.\"",
+        "\"I'll stay away.\" (lie)",
+        "\"...Thanks for the warning.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ tìm ra sự thật.\"",
+        "\"Tôi sẽ tránh xa.\" (nói dối)",
+        "\"...Cảm ơn vì lời cảnh báo.\""
+      ]
+    },
+    "ArroyoAskAboutZGR5a": {
+      "en": "His eyes meet yours through the link.\n\n\"We won't. I'm going to be rich, get richer, and enjoy my splendid home. You can go do something very stupid if you have to. Just hope it doesn't get us all killed.\"",
+      "vi": "Mắt ông ấy chạm mắt bạn qua đường truyền.\n\n\"Không có 'chúng ta' nào hết. Tôi sẽ giàu có, ngày càng giàu hơn, và tận hưởng căn nhà lộng lẫy của mình. Bạn cứ việc lao đầu vào chuyện ngu xuẩn nếu thấy cần. Tôi chỉ mong nó đừng kéo cả lũ xuống mồ theo thôi.\""
+    },
+    "ArroyoAskAboutZGR5c": {
+      "en": "His eyes meet yours through the link.\n\n\"That sounds like the third worst idea I've ever heard.\"",
+      "vi": "Mắt ông ấy chạm mắt bạn qua đường truyền.\n\n\"Đó nghe như ý tưởng tệ thứ ba mà tôi từng nghe trong đời.\"",
+      "opts_en": [
+        "\"What are the first two?\"",
+        "Let it go"
+      ],
+      "opts_vi": [
+        "\"Hai ý tưởng đầu là gì?\"",
+        "Bỏ qua chuyện đó"
+      ]
+    },
+    "ArroyoAskAboutZGR6b": {
+      "en": "He falls back in his chair with an unhappy sound.\n\n\"Not now.\"",
+      "vi": "Ông ấy ngả phịch lưng ra ghế với một tiếng hậm hực.\n\n\"Không phải lúc này.\""
+    },
+    "ArroyoAskAboutZGR6c": {
+      "en": "He leans back in his chair.\n\n\"Sure.\"",
+      "vi": "Ông ấy ngả lưng ra ghế.\n\n\"Được thôi.\""
+    },
+    "ArroyoAskAboutZGR6d": {
+      "en": "He leans back in his chair.\n\n\"Sure.\"",
+      "vi": "Ông ấy ngả lưng ra ghế.\n\n\"Được thôi.\""
+    },
+    "InesisGreetingDefault": {
+      "en": "The comms snap into focus.\n\n\"Let's deal,\" Inesis says without hesitation. You get the unnerving impression that he was expecting you.",
+      "vi": "Kênh liên lạc chợt sắc nét.\n\n\"Giao dịch thôi,\" Inesis nói không chút chần chừ. Bạn có cảm giác bất an rằng ông ta vốn đã chờ đợi bạn rồi."
+    },
+    "InesisGreetingDefaultAgain": {
+      "en": "The comms snap open.\n\n\"Back so soon,\" Inesis says with a hint of a smile.",
+      "vi": "Kênh liên lạc bật mở.\n\n\"Quay lại sớm vậy sao,\" Inesis nói với một thoáng cười."
+    },
+    "InesisZGRstartOpt": {
+      "opts_en": [
+        "\"Zunya Glamor-Rotanev told me to speak with you...\""
+      ],
+      "opts_vi": [
+        "\"Zunya Glamor-Rotanev bảo tôi đến nói chuyện với ông...\""
+      ]
+    },
+    "SD7SInesisFromTTcontactOpt": {
+      "opts_en": [
+        "\"A... contact told me to speak with you.\""
+      ],
+      "opts_vi": [
+        "\"Một... đầu mối liên lạc bảo tôi tìm gặp ông.\""
+      ]
+    },
+    "InesisZGRdiscussOpt": {
+      "opts_en": [
+        "\"I'd like to discuss items of interest to Director Glamor-Rotanev.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn bàn về những món hàng Giám đốc Glamor-Rotanev đang quan tâm.\""
+      ]
+    },
+    "InesisAskWhatDoOpt": {
+      "opts_en": [
+        "\"What exactly is it you do? For Tri-Tachyon, I mean.\""
+      ],
+      "opts_vi": [
+        "\"Chính xác thì ông làm công việc gì? Ý tôi là ở Tri-Tachyon ấy.\""
+      ]
+    },
+    "SD7SInesisFromTTcontactSel": {
+      "en": "His eyes flicker.\n\n\"Yes, I see. I believe it was mentioned that you might have a very particular inquiry?\"",
+      "vi": "Mắt ông ta khẽ chớp.\n\n\"Phải, tôi hiểu rồi. Hình như có người nhắc rằng bạn có thể sẽ mang đến một yêu cầu rất đặc biệt?\""
+    },
+    "InesisOfferContactStart": {
+      "en": "\"Captain $PlayerName.\" \n\nInesis watches you with a customer-pleasing half smile. Waiting for you to respond, apparently.",
+      "vi": "\"Thuyền trưởng $PlayerName.\"\n\nInesis nhìn bạn với nửa nụ cười chiều lòng khách hàng. Xem chừng đang chờ bạn lên tiếng.",
+      "opts_en": [
+        "\"Yes?\"",
+        "\"Um. Yes?\"",
+        "\"No.\""
+      ],
+      "opts_vi": [
+        "\"Có chuyện gì?\"",
+        "\"Ừm. Vâng?\"",
+        "\"Không.\""
+      ]
+    },
+    "InesisOfferContactStartA": {
+      "en": "\"I've been thinking,\" he says.",
+      "vi": "\"Tôi vừa suy nghĩ một chút,\" ông ta nói."
+    },
+    "InesisOfferContactStartB": {
+      "en": "\"I've been thinking,\" he says.",
+      "vi": "\"Tôi vừa suy nghĩ một chút,\" ông ta nói."
+    },
+    "InesisOfferContactStartC": {
+      "en": "The smile strains the exact same percent as the prime rate of the Investment Bank of Eochu Bres (IBEB). If you had to guess.\n\n\"I've been thinking,\" he says. \"And you should consider my thought before you say 'no'.\"",
+      "vi": "Nếu phải đoán, nụ cười ấy căng cứng đúng bằng tỷ lệ phần trăm lãi suất cơ bản của Ngân hàng Đầu tư Eochu Bres (IBEB).\n\n\"Tôi vừa suy nghĩ một chút,\" ông ta nói. \"Và ngài nên cân nhắc suy nghĩ của tôi trước khi nói 'không'.\""
+    },
+    "InesisOfferContactStart2": {
+      "en": "\"We could work together, you and I. I could provide you with opportunities appropriate to your core competencies. I would pay well.\"\n\nHis smile creaks upward a step.\n\n\"I believe you will find that I will be able to open certain doors for you, in the future. If certain investments... mature.\"\n\nHe blinks, once. \"Consider it. That is all.\"",
+      "vi": "\"Chúng ta có thể hợp tác cùng nhau, ngài và tôi. Tôi có thể mang đến cho ngài những cơ hội phù hợp với năng lực cốt lõi của ngài. Tôi sẽ trả công hậu hĩnh.\"\n\nKhóe miệng ông ta nhếch thêm một nấc cứng ngắc.\n\n\"Tôi tin rằng ngài sẽ thấy tôi có thể mở ra một số cánh cửa nhất định cho ngài trong tương lai. Nếu một vài khoản đầu tư... chín muồi.\"\n\nÔng ta chớp mắt đúng một lần. \"Hãy cân nhắc đi. Vậy thôi.\""
+    },
+    "InesisZGRhubStart": {
+      "en": "\"I'm always eager to discuss high-return initiatives,\" he says with a smile.",
+      "vi": "\"Tôi luôn sẵn lòng trao đổi về các sáng kiến mang lại lợi suất cao,\" ông ta mỉm cười nói."
+    },
+    "InesisZGRhubTurnIn": {
+      "opts_en": [
+        "Select specimens to turn in"
+      ],
+      "opts_vi": [
+        "Chọn mẫu vật để giao nộp"
+      ]
+    },
+    "InesisZGRhubBack": {
+      "opts_en": [
+        "\"Maybe later.\""
+      ],
+      "opts_vi": [
+        "\"Để sau vậy.\""
+      ]
+    },
+    "InesisZGRhubAutoExit": {
+      "en": "\"But if you have nothing for me... perhaps another time?\"",
+      "vi": "\"Nhưng nếu ngài chẳng có gì cho tôi... có lẽ để dịp khác vậy?\""
+    },
+    "InesisZGRstartOptSel": {
+      "en": "\"Indeed she has,\" he says with a smile.\n\n\"I am authorized to engage in limited discussion of certain key initiatives and I may offer payment in exchange for samples and artifacts of interest to Director Glamor-Rotanev.\"\n\n\"Do you have any samples or artifacts you wish to transfer to my care?\"",
+      "vi": "\"Quả đúng là bà ấy đã bảo vậy,\" ông ta mỉm cười đáp.\n\n\"Tôi được ủy quyền trao đổi ở mức hạn chế về một số sáng kiến trọng điểm và có thể chi trả để đổi lấy các mẫu vật cùng cổ vật mà Giám đốc Glamor-Rotanev quan tâm.\"\n\n\"Ngài có mẫu vật hay cổ vật nào muốn chuyển giao cho tôi phụ trách không?\""
+    },
+    "InesisAskWhatDoSel": {
+      "en": "\"What is it I do? First, let me state that I welcome your engagement with the skillset I bring to our collaboration,\" he says. \"Such understanding is key to profitable utilization of human resources.\"\n\n\"I solve problems by developing solutions.\" A quick smile; he knows this means nothing.\n\n\"I anticipate operational inefficiencies and facilitate their aversion before negative contingencies harm the financial aims of the Tri-Tachyon corporation. My position requires the mindful application of creativity, initiative, and partnership-building.\"",
+      "vi": "\"Tôi làm gì ư? Trước hết, tôi rất hoan nghênh ngài quan tâm tới bộ kỹ năng tôi đóng góp cho sự hợp tác của đôi ta,\" ông ta nói. \"Thấu hiểu điều đó là chìa khóa để khai thác nhân lực sao cho sinh lời.\"\n\n\"Tôi giải quyết vấn đề bằng cách xây dựng giải pháp.\" Một nụ cười thoáng qua; ông ta thừa biết câu này hoàn toàn rỗng tuếch.\n\n\"Tôi dự liệu những bất cập vận hành và chủ động triệt tiêu chúng trước khi các biến cố bất lợi ảnh hưởng đến mục tiêu tài chính của tập đoàn Tri-Tachyon. Vị trí này đòi hỏi vận dụng khôn ngoan sự sáng tạo, tính chủ động và nghệ thuật xây dựng đối tác.\"",
+      "opts_en": [
+        "\"I still have no idea what you do.\"",
+        "\"Are you... some kind of spy?\""
+      ],
+      "opts_vi": [
+        "\"Tôi vẫn chẳng hiểu ông làm cái quái gì.\"",
+        "\"Ông là... một kiểu gián điệp à?\""
+      ]
+    },
+    "InesisAskWhatDo2a": {
+      "en": "\"Nonetheless, I consistently demonstrate a value-add to Director Glamor-Rotanev's section. So long as she is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through his salesman's persona.",
+      "vi": "\"Dẫu vậy, tôi vẫn đều đặn chứng minh được giá trị gia tăng cho bộ phận của Giám đốc Glamor-Rotanev. Miễn là bà ấy hài lòng, tôi hài lòng tiếp tục công việc của mình.\"\n\n\"Và tôi làm việc đó giỏi chết đi được,\" ông ta nói, chút nhân tính hiếm hoi ló ra sau lớp mặt nạ nhân viên chào hàng."
+    },
+    "InesisAskWhatDo2b": {
+      "en": "He rubs his chin, making a show of thinking this over.\n\n\"I'll tell you this.\" He raises a confident finger. \"I consistently demonstrate value-add to Director Glamor-Rotanev's section. So long as she is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through.",
+      "vi": "Ông ta xoa cằm, ra vẻ đang cân nhắc điều này.\n\n\"Tôi sẽ nói thẳng với ngài thế này.\" Ông ta giơ một ngón tay đầy tự tin. \"Tôi đều đặn chứng minh được giá trị gia tăng cho bộ phận của Giám đốc Glamor-Rotanev. Miễn là bà ấy hài lòng, tôi hài lòng tiếp tục công việc của mình.\"\n\n\"Và tôi làm việc đó giỏi chết đi được,\" ông ta nói, chút nhân tính hiếm hoi ló ra sau lớp mặt nạ."
+    },
+    "InesisAskWhatDo2aNoZGR": {
+      "en": "\"Nonetheless, I consistently demonstrate a value-add to the Special Acquisitions section. So long as my direct superior is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through his salesman's persona.",
+      "vi": "\"Dẫu vậy, tôi vẫn đều đặn chứng minh được giá trị gia tăng cho bộ phận Thu mua Đặc biệt. Miễn là cấp trên trực tiếp của tôi hài lòng, tôi hài lòng tiếp tục công việc của mình.\"\n\n\"Và tôi làm việc đó giỏi chết đi được,\" ông ta nói, chút nhân tính hiếm hoi ló ra sau lớp mặt nạ nhân viên chào hàng."
+    },
+    "InesisAskWhatDo2bNoZGR": {
+      "en": "He rubs his chin, making a show of thinking this over.\n\n\"I'll tell you this.\" He raises a confident finger. \"I consistently demonstrate value-add to the Special Acquisitions section. So long as my direct superior is satisfied, I am satisfied to continue my work.\"\n\n\"And I'm damned good at it,\" he says, a bit of humanity slipping through.",
+      "vi": "Ông ta xoa cằm, ra vẻ đang cân nhắc điều này.\n\n\"Tôi sẽ nói thẳng với ngài thế này.\" Ông ta giơ một ngón tay đầy tự tin. \"Tôi đều đặn chứng minh được giá trị gia tăng cho bộ phận Thu mua Đặc biệt. Miễn là cấp trên trực tiếp của tôi hài lòng, tôi hài lòng tiếp tục công việc của mình.\"\n\n\"Và tôi làm việc đó giỏi chết đi được,\" ông ta nói, chút nhân tính hiếm hoi ló ra sau lớp mặt nạ."
+    },
+    "InesisTechTurnInResponseFirst": {
+      "en": "\"Excellent, excellent,\" his eyes flick rapidly.\n\n\"Director Glamor-Rotanev will be pleased, I'm sure of it.\"",
+      "vi": "\"Xuất sắc, xuất sắc,\" ánh mắt ông ta đảo nhanh liên hồi.\n\n\"Giám đốc Glamor-Rotanev chắc chắn sẽ hài lòng lắm, tôi cam đoan đấy.\""
+    },
+    "InesisTechTurnInResponseDefault": {
+      "en": "\"Excellent! I'm sure we can spin up several new initiatives based on this material,\" he says.\nOR\n\"Another excellent find, captain,\" he says with a smile. \"I can't wait to tell R&D.\"\nOR\n\"Wonderful! I'm sure the analysis projections will be even more exciting than the last set.\"\nOR\n\"Excellent! R&D is eager for more samples. More than eager- desperate!\"\n\nHe produces a laugh.\nOR\n\"Fantastic! You wouldn't believe how the project-leaders in R&D fight over sample access scheduling.\" He shakes his head, smiling.\n\n\"Well, this should calm them down a bit. For a little while, anyway.\"\nOR\n\"You'll be pleased to know that we've come up with new containment procedures for delivering the samples to R&D after the little accident last time.\"\n\nSeeing your expression, he adds, \"Don't worry, despite the breach in the hab-volume, all the samples were recovered. Eventually.\"\n\nHis confident smile re-asserts itself.\nOR\n\"With more samples like this,\" he says, \"we can expect that the next quarterly status report is going to show some very exciting projections.\"\n\nHe looks up and away for a moment, smiling to himself.",
+      "vi": "\"Xuất sắc! Tôi chắc rằng chúng ta có thể khởi động vài sáng kiến mới dựa trên tư liệu này,\" ông ta nói.\nOR\n\"Thêm một phát hiện xuất sắc nữa, thưa thuyền trưởng,\" ông ta mỉm cười. \"Tôi nóng lòng muốn báo cho bên R&D quá.\"\nOR\n\"Tuyệt vời! Tôi chắc các dự báo phân tích lần này còn hấp dẫn hơn đợt trước nữa.\"\nOR\n\"Xuất sắc! Bên R&D đang khao khát thêm mẫu vật. Không chỉ khao khát - họ phát điên vì cần nó rồi!\"\n\nÔng ta bật ra một tràng cười.\nOR\n\"Tuyệt hảo! Ngài chẳng thể tin nổi đám trưởng dự án bên R&D tranh giành lịch tiếp cận mẫu vật quyết liệt cỡ nào đâu.\" Ông ta lắc đầu mỉm cười.\n\n\"Chà, thứ này chắc sẽ làm họ dịu lại đôi chút. Ít ra là trong một thời gian ngắn.\"\nOR\n\"Ngài hẳn sẽ vui khi biết rằng chúng tôi đã xây dựng xong quy trình cách ly mới khi chuyển giao mẫu vật cho bên R&D sau sự cố nhỏ hồi lần trước.\"\n\nThấy vẻ mặt của bạn, ông ta nói thêm: \"Đừng lo, bất chấp việc khoang sinh hoạt bị rò rỉ, toàn bộ mẫu vật đều đã được thu hồi. Dù cũng mất một lúc.\"\n\nNụ cười tự tin lại trở về trên môi ông ta.\nOR\n\"Có thêm những mẫu vật thế này,\" ông ta nói, \"chúng ta có thể trông chờ báo cáo tình hình quý tới sẽ hiện ra những dự báo cực kỳ phấn khởi.\"\n\nÔng ta ngước nhìn sang hướng khác một thoáng, tự mỉm cười một mình."
+    },
+    "InesisTechTurnInResponseThreat": {
+      "en": "\"A marvelous find, captain,\" he says. \"This is exactly what the Director has been searching for! She'll be so pleased, I'm sure of it.\"\n\nHis eyes beam with unnatural warmth.",
+      "vi": "\"Một phát hiện tuyệt diệu, thưa thuyền trưởng,\" ông ta nói. \"Đây chính xác là thứ mà Giám đốc đang tìm kiếm! Bà ấy sẽ vô cùng hài lòng, tôi cam đoan đấy.\"\n\nĐôi mắt ông ta ánh lên sự ấm áp kỳ lạ đến mất tự nhiên."
+    },
+    "InesisTechTurnInResponseMonster": {
+      "en": "\"Oh, these samples are quite unique, aren't they,\" he says, quite pleased. \"The containment requirements are unusual! I can't wait to see what R&D makes of it all.\"\n\nHis habitual smile is untroubled.",
+      "vi": "\"Ồ, những mẫu vật này thật sự độc nhất vô nhị nhỉ,\" ông ta nói, tỏ vẻ khá mãn nguyện. \"Yêu cầu cách ly của chúng thật khác thường! Tôi nóng lòng muốn xem bên R&D rút ra được gì từ tất cả những thứ này.\"\n\nNụ cười thường trực trên môi ông ta vẫn chẳng hề gợn chút lo âu."
+    },
+    "DEVzgrDevOption": {
+      "opts_en": [
+        "DEV zgr testing options"
+      ],
+      "opts_vi": [
+        "DEV tùy chọn thử nghiệm zgr"
+      ]
+    },
+    "DEVzgrDevOpts": {
+      "opts_en": [
+        "DEV give some special junk and set encountered weirdness",
+        "unset saidPitchElek",
+        "unset gaDHO_didEarlyElekConfront",
+        "unset did early Elek confront",
+        "toggle found Oneslaught",
+        "toggle elek mentioned patron",
+        "toggle elek revealed ZGR",
+        "back"
+      ],
+      "opts_vi": [
+        "DEV cấp ít đồ đặc biệt và bật gặp dị thường",
+        "bỏ đặt saidPitchElek",
+        "bỏ đặt gaDHO_didEarlyElekConfront",
+        "bỏ đặt đối chất Elek sớm",
+        "bật/tắt đã tìm thấy Oneslaught",
+        "bật/tắt elek đã nhắc người bảo trợ",
+        "bật/tắt elek đã lộ ZGR",
+        "quay lại"
+      ]
+    },
+    "DEVzgrUnsetPitchElek": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DEVzgrUnsetDidTalk": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DEVzgrUnsetEarlyConfront": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DEVzgrToggleFoundOneslaughtOff": {
+      "en": "Done. UNSET",
+      "vi": "Xong. UNSET"
+    },
+    "DEVzgrToggleFoundOneslaughtOn": {
+      "en": "Done. set TRUE",
+      "vi": "Xong. set TRUE"
+    },
+    "DEVzgrToggleElekMentionedOn": {
+      "en": "Done. set TRUE",
+      "vi": "Xong. set TRUE"
+    },
+    "DEVzgrToggleElekMentionedOff": {
+      "en": "Done. UNSET",
+      "vi": "Xong. UNSET"
+    },
+    "DEVzgrToggleElekRevealedOn": {
+      "en": "Done. set TRUE",
+      "vi": "Xong. set TRUE"
+    },
+    "DEVzgrToggleElekRevealedOff": {
+      "en": "Done. UNSET",
+      "vi": "Xong. UNSET"
+    },
+    "ZGRgreetingDefault": {
+      "en": "Your comms are routed through a secretary, either a holosim or product of uncanny cosmetic and behavior tuning, then, after a brief wait, the link blinks to Director Glamor-Rotanev.\n\n\"Captain $playerLastName,\" she says with diminishing breeziness.",
+      "vi": "Đường truyền của bạn được chuyển tiếp qua một thư ký - hoặc là một holosim, hoặc là sản phẩm của công nghệ tinh chỉnh nhan sắc và hành vi đến rợn người - rồi sau một thoáng chờ đợi, tín hiệu nhấp nháy chuyển sang Giám đốc Glamor-Rotanev.\n\n\"Thuyền trưởng $playerLastName,\" bà ta cất lời với vẻ thoải mái nhạt dần."
+    },
+    "SD7SzgrBringFiles": {
+      "opts_en": [
+        "\"I acquired potentially critical encrypted intel about the Sindrian Diktat. It may be valuable...\""
+      ],
+      "opts_vi": [
+        "\"Tôi thu được nguồn tình báo mã hóa cực kỳ quan trọng về Sindrian Diktat. Có thể nó rất có giá trị...\""
+      ]
+    },
+    "SD7SzgrBringFiles2": {
+      "en": "\"Take it to Faro Inesis. Achaman. Magec system.\"\n\nShe doesn't bother to infuse her voice with even a pretense of interest.\n\n\"Next item.\"",
+      "vi": "\"Mang tới cho Faro Inesis. Achaman. Hệ Magec.\"\n\nBà ta thậm chí chẳng thèm giả vờ tỏ ra hứng thú trong giọng nói.\n\n\"Mục tiếp theo.\""
+    },
+    "SD7SzgrBringFiles2b": {
+      "en": "\"Take it to my strategic analyst, name is Faro Inesis. Achaman Franchise Station, Magec system.\"\n\nShe doesn't bother to infuse her voice with even a pretense of interest.\n\n\"Next item.\"",
+      "vi": "\"Mang tới cho nhà phân tích chiến lược của tôi, tên là Faro Inesis. Trạm Nhượng quyền Achaman, hệ Magec.\"\n\nBà ta thậm chí chẳng thèm giả vờ tỏ ra hứng thú trong giọng nói.\n\n\"Mục tiếp theo.\""
+    },
+    "ZGRpostGADHOconfrontOpt": {
+      "opts_en": [
+        "\"I understand you've been funding Cornelius Elek. Giving him ideas.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu là bà đang tài trợ cho Cornelius Elek. Và gieo ý tưởng vào đầu ông ta.\""
+      ]
+    },
+    "ZGRtalkPostGADHOreturnOpt": {
+      "opts_en": [
+        "\"Academician Elek. You funded his research. And directed it.\""
+      ],
+      "opts_vi": [
+        "\"Học giả Elek. Bà đã tài trợ cho nghiên cứu của ông ta. Và định hướng nó.\""
+      ]
+    },
+    "ZGRtalkPostGADHOimplyOpt": {
+      "opts_en": [
+        "\"An Academician Elek said something funny- that he was being funded by Tri-Tachyon.\""
+      ],
+      "opts_vi": [
+        "\"Một Học giả tên Elek có nói câu này nghe buồn cười lắm - rằng ông ta đang được Tri-Tachyon tài trợ.\""
+      ]
+    }
+  }
+}

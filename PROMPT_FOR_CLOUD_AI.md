@@ -2,7 +2,7 @@
 
 Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI trên Cloud (Google AI Studio Build, Gemini, Claude, GPT...) để xử lý các file JSON trong repo `starsector-viet-hoa` cho **Starsector 0.98.5a-RC10**.
 
-> **Lưu ý trạng thái local**: Bản mod `VietHoa` trên máy local đã hoàn tất thêm dấu **v2.5.0** cho Gói 1, 2 và 3A (4.117 rule `rules.csv`). Thư mục `export/01_them_dau/` được trích từ bản gốc **v2.4.0 không dấu** để bạn có thể rà soát/đánh bóng lại qua Cloud AI nếu muốn. **Trọng tâm dịch mới nằm ở `export/02_dich_moi/`.**
+> **Lưu ý trạng thái local (mới nhất)**: Bản mod `VietHoa` trên máy local đã hoàn tất **v3.4.0** (02/01/2026) — bản dịch tiếng Việt có dấu UTF-8 NFC 100% toàn bộ game (rules, askonia, UI, Java hooks, descriptions, CSV, Codex, missions, skins, factions...). **`export/03_trau_chuot/` chứa chính bản dịch hiện tại (cặp `en` + `vi`) để trau chuốt văn phong**; đây là trọng tâm hiện tại và có kèm `STYLE_BIBLE_TRAU_CHUOT.md`. `export/01_them_dau/` (v2.4.0 không dấu) và `export/02_dich_moi/` (đợt dịch mới trước đây) chỉ còn là lưu trữ lịch sử.
 
 ---
 
@@ -16,9 +16,17 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
   - `4_descriptions_lore/` — Các mục `CUSTOM`, `GALLERY` và 42 ô `SHIP_SYSTEM::text4/text5` (giữ nguyên cặp dấu `{{...}}` highlight!) chưa dịch trong `descriptions.csv`.
   - `5_extra_csv/` — `aptitude_data.csv` (4 nhóm kỹ năng) và `reports.csv` (mẫu báo cáo intel cũ).
   - `6_secondary/` — Toàn bộ văn bản phụ còn lại: `personalities.csv` (tính cách sĩ quan), `skills_scope` (11 cụm `scopeStr` còn thiếu), `weapons_extra` (tooltip vũ khí trong `weapon_data.csv`), `skins` (18 tiền tố biến thể `.skin`), `missions` (16 nhiệm vụ mô phỏng), `planets`, `channels`, `wings`, `ship_designations`, `entities` (`custom_entities.json`).
+- `export/03_trau_chuot/` — Chế độ `polish_current`: **bản dịch hiện tại v3.4.0** (592 file / 23.295 mục), mỗi mục có `en` gốc và `vi` hiện tại (rule có thể có `opts_en`/`opts_vi`, `highlights`; pattern có `en`/`vi`/`note`). Nhiệm vụ: **trau chuốt văn phong tiếng Việt** theo `STYLE_BIBLE_TRAU_CHUOT.md`, giữ nguyên ý nghĩa, thuật ngữ, kỹ thuật (token, printf, `OR`, highlight, độ dài UI). Mục nào đã đạt chuẩn thì giữ nguyên `vi` hiện tại (vẫn ghi đủ key). Các nhóm:
+  - `ui_vi/` (1.096 mục), `java_text_vi/` (3.911 mục) — UI, kỹ năng, năng lực, hội thoại Java.
+  - `json_data/` (358 mục) — strings, tooltips, tips, tag_data, contact_tag_data, battle_objectives.
+  - `codex/` (58 mục), `csv_data/` (1.795 mục), `descriptions/` (1.230 mục).
+  - `rules/` (9.424 mục) — toàn bộ `rules.csv`; `askonia/` (4.871 mục) — toàn bộ `askoniaCrisis2.csv`.
+  - `missions/` (32), `skins/` (65), `labels/` (169), `factions/` (286).
 - `import/` — Nơi **GHI KẾT QUẢ**. Đường dẫn và tên file phải **trùng khớp 100%** với file trong `export/`. Ví dụ:
   - Đọc `export/02_dich_moi/3b_colony_crises/crisis_3b_001.json`
   - Ghi `import/02_dich_moi/3b_colony_crises/crisis_3b_001.json`
+  - Đọc `export/03_trau_chuot/rules/rules_001.json`
+  - Ghi `import/03_trau_chuot/rules/rules_001.json`
 
 *(Ghi chú Codex: `text_codex_entries.csv` chỉ chứa danh sách tên file, `game_mechanics.txt` bị comment không sử dụng trong vanilla, và `spacers_manual_campaign.txt` rỗng 0 byte trong bản 0.98.5a-RC10.)*
 
@@ -37,7 +45,7 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
 }
 ```
 
-### B. Với file `rules` (`01_them_dau/rules`, `3b_colony_crises`, `3c_luddic_endgame_misc`, `3d_diktat_askonia`):
+### B. Với file `rules` (`01_them_dau/rules`, `3b_colony_crises`, `3c_luddic_endgame_misc`, `3d_diktat_askonia`, `03_trau_chuot/rules`, `03_trau_chuot/askonia`):
 - Nếu mục **KHÔNG** có `opts` (chỉ có `en`): ghi thẳng `"<rule_id>": "<chuỗi tiếng Việt>"`.
 - Nếu mục **CÓ** `opts`: ghi `"<rule_id>": { "t": "<chuỗi tiếng Việt hoặc rỗng>", "o": ["<nhãn nút 0>", "<nhãn nút 1>"] }` (nếu mục chỉ có `opts` mà không có `en`, có thể chỉ ghi `{ "o": ["..."] }`).
 
@@ -55,6 +63,11 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
 ```
 
 *(Mã `order:optionId:` đã được tách riêng ra khỏi file export — script local sẽ tự ghép lại nguyên vẹn khi nhập ngược.)*
+
+### C. Riêng `03_trau_chuot` (trau chuốt bản dịch hiện tại)
+- Vẫn dùng đúng định dạng tối giản A/B: mục thường ghi `"<id>": "<chuỗi tiếng Việt đã trau chuốt>"`; rule có lựa chọn ghi `{"t": "...", "o": ["..."]}` (nếu mục chỉ có `opts_vi` và không có văn bản thì ghi `{"o": [...]}`).
+- Mục nào không cần sửa thì **trả lại đúng chuỗi `vi` hiện tại** (vẫn phải ghi đủ key, không được bỏ trống).
+- Đọc kèm `STYLE_BIBLE_TRAU_CHUOT.md` để thống nhất xưng hô, thuật ngữ và chuẩn văn phong "11/10 Absolute Cinema".
 
 ---
 
@@ -88,6 +101,11 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
    - Nếu gặp rule debug kiểu `DEV*` hoặc nhãn bắt đầu bằng `>>(dev)`, có thể dịch cực ngắn (ví dụ `"Xong."`) hoặc giữ nguyên tiếng Anh để tiết kiệm công sức, nhưng **vẫn phải giữ đủ key** trong file `import/`.
 10. **CẤM rút gọn / bỏ sót dòng**:
     - Mỗi file `import/.../*.json` phải có **ĐỦ 100% số key** của file `export/.../*.json` tương ứng. Tuyệt đối không dùng `...`, `// các mục còn lại giữ nguyên`, hay bỏ qua bất kỳ ID nào!
+11. **Trau chuốt (`03_trau_chuot`) — chỉ nâng văn phong, không phá chuẩn kỹ thuật**:
+    - Đối chiếu `en` gốc để không đổi nghĩa, không thêm/bớt chi tiết, không đổi tên riêng/địa danh.
+    - Giữ nguyên mọi ràng buộc ở mục 3 (token, printf, `OR`, highlight, cấm `:` trong `o`, độ dài nhãn UI).
+    - Tuân thủ tuyệt đối `STYLE_BIBLE_TRAU_CHUOT.md` (xưng hô theo nhân vật, diệt lối dịch Tây, thuật ngữ chuẩn hóa, không kiểm duyệt lời thoại).
+    - Không tự ý thêm `{{...}}` hoặc `highlights` mới; giữ đúng số cặp `{{...}}` của bản gốc/descriptions.
 
 ---
 
@@ -127,7 +145,7 @@ Tài liệu này là **System Prompt / Cẩm nang bắt buộc** khi dùng AI tr
 
 ---
 
-## 5. Hai Mẫu Câu Lệnh Ngắn (Copy-Dán Chạy Từng 1–2 File Mỗi Lượt)
+## 5. Ba Mẫu Câu Lệnh Ngắn (Copy-Dán Chạy Từng 1–2 File Mỗi Lượt)
 
 ### Mẫu 1 — Dịch mới (`export/02_dich_moi/...`)
 ```text
@@ -146,3 +164,14 @@ Ghi kết quả JSON tối giản (UTF-8 NFC không BOM, ngoặc thẳng ASCII '
 - import/01_them_dau/rules/rules_001.json
 Xong kiểm tra lại số key khớp 100% và báo kết quả ngắn gọn.
 ```
+
+### Mẫu 3 — Trau chuốt bản dịch hiện tại (`export/03_trau_chuot/...`) — dành cho Claude
+```text
+Đọc PROMPT_FOR_CLOUD_AI.md và STYLE_BIBLE_TRAU_CHUOT.md. Trau chuốt văn phong tiếng Việt (giữ nguyên ý nghĩa, thuật ngữ, tên riêng, xưng hô theo Hiến pháp văn học, không kiểm duyệt lời thoại) cho file bản dịch hiện tại:
+- export/03_trau_chuot/rules/rules_001.json
+Quy tắc bắt buộc: chỉ sửa phần tiếng Việt dựa trên đối chiếu en gốc; giữ đủ 100% key; giữ nguyên $token, printf %s/%d/%%, đúng số dòng OR, nguyên văn highlights, đúng số phần tử opts; cấm dấu ':' trong nhãn lựa chọn "o"; mục nào đã tốt thì giữ nguyên chuỗi vi hiện tại. Ghi kết quả JSON tối giản (UTF-8 NFC không BOM, ngoặc thẳng ASCII ' ", KHÔNG lặp lại en/opts_en/highlights, mục thường là "id": "chuỗi", rule có lựa chọn là {"t":"...","o":[...]}) vào đúng đường dẫn:
+- import/03_trau_chuot/rules/rules_001.json
+Xong kiểm tra lại số key khớp 100%, soát token/printf/OR/highlights và báo cáo ngắn gọn các điểm đã trau chuốt.
+```
+
+*(Gợi ý thứ tự xử lý cho Claude: ưu tiên `rules/` và `askonia/` (hội thoại/cốt truyện), rồi `descriptions/`, `java_text_vi/`, `ui_vi/`, cuối cùng là `csv_data/`, `missions/`, `skins/`, `factions/`, `labels/`, `json_data/`, `codex/`.)*

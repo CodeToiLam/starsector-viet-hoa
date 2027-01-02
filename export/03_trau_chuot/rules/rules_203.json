@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_203",
+    "count": 22
+  },
+  "items": {
+    "rsomRaidOptions": {
+      "opts_en": [
+        "Make preparations for a raid",
+        "Talk your way in, and out, of the secret outpost",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Chuẩn bị cho một cuộc đột kích",
+        "Dùng miệng lưỡi để lách vào, rồi thoát ra khỏi tiền đồn bí mật",
+        "Rời đi"
+      ]
+    },
+    "rsomPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, making a ground operation impossible.",
+      "vi": "Một hạm đội địch gần đó đang bám theo mọi di chuyển của bạn, khiến chiến dịch đổ bộ trở nên bất khả thi."
+    },
+    "rsomFinishedRaid": {
+      "en": "A flight of shuttles is deployed, armed lightly enough to show respect to the smugglers but without being outwardly conspicuous. What appears to be a motley logistics crew with token guards approach the armored doors of the hidden base, hauling their basic cargo-moving tools: robotic lifts and agrav-fitted pallets, the usual.\n\nUpon entrance, at the signal, weapons-fire erupts from the entire party. False air tanks conceal light arms and single-shot anti-armor tubes; utility panniers are stuffed with grenades and miniature assault drones. All are loosed in a few seconds of blinding violence which catch the smugglers completely off-guard.\n\nAfter the initial shock comes the grind, and your marines pay for lack of heavy armor as they face recessed auto-turrets and not more than a few heavily armed criminals hiding in the worm-tunnels which loop through and around the rotten stone.",
+      "vi": "Một tốp tàu con thoi được triển khai, trang bị nhẹ nhàng đủ để tỏ ra tôn trọng đám buôn lậu nhưng không gây chú ý. Nhìn bên ngoài, đó giống như một đội hậu cần lộn xộn cùng vài tên bảo vệ cho có, tiến về phía cánh cửa bọc thép của căn cứ ngầm cùng các thiết bị bốc xếp cơ bản: xe nâng robot và pallet phản trọng lực như thường lệ.\n\nNgay khi lọt vào trong, đúng lúc hiệu lệnh vang lên, cả đội đồng loạt khai hỏa. Những bình khí giả che giấu vũ khí nhẹ và ống phóng chống giáp bắn một lần; túi đồ nghề nhồi đầy lựu đạn và drone tấn công cỡ nhỏ. Tất cả bùng nổ trong vài giây bạo lực lóa mắt khiến đám buôn lậu trở tay không kịp.\n\nSau cú sốc ban đầu là màn giằng co đẫm máu, và thủy quân của bạn phải trả giá vì thiếu giáp nặng khi đối mặt với tháp pháo tự động âm tường cùng một nhóm tội phạm trang bị tận răng cố thủ trong các đường hầm ngoằn ngoèo xuyên quanh khối đá mục."
+    },
+    "rsomDidRaidOutro": {
+      "en": "It was the bloody job your contact $rsom_contactName had in mind. Such a shocking display of incompetence is sure to cause a shake-up in whichever criminal enterprise this lot is - was, rather - involved with.\n\nAnd now you've got a hold full of hot $rsom_product to unload.",
+      "vi": "Đúng là phi vụ đẫm máu mà đầu mối $rsom_contactName của bạn mong muốn. Một màn thể hiện sự bất tài gây sốc đến thế chắc chắn sẽ khiến bất kỳ tổ chức tội phạm nào đứng sau đám này - hay đúng hơn là từng đứng sau - phải chao đảo dữ dội.\n\nVà giờ khoang hàng của bạn đang chất đầy lô $rsom_product nóng bỏng tay cần xả hàng."
+    },
+    "rsomAvoidCombat": {
+      "en": "To ensure everything goes smoothly, you take personal command of the lead transport shuttle.\n\nThere's a mere flicker of targeting lasers and a sweep or two of radar. Nothing to worry about, you calmly assure your pilot, who looks to be breaking out in sweat.\n\nYour landing is met by little more than a large, armored cargo-hatch opening from under an overhang; an invitation.",
+      "vi": "Để đảm bảo mọi thứ trơn tru, bạn đích thân chỉ huy chiếc tàu con thoi vận tải dẫn đầu.\n\nChỉ có một thoáng tia laser ngắm bắn lóe lên cùng vài lượt quét radar. Không có gì phải lo, bạn bình tĩnh trấn an phi công đang bắt đầu toát mồ hôi hột.\n\nKhi đáp xuống, đón chào bạn chỉ là một cửa hầm hàng bọc thép cỡ lớn mở ra từ bên dưới một mái đá; một lời mời.",
+      "opts_en": [
+        "Boldly enter"
+      ],
+      "opts_vi": [
+        "Mạnh dạn tiến vào"
+      ]
+    },
+    "rsomAvoidCombat2": {
+      "en": "Your party is armed and armored, but respectfully - these are underworld criminals who wish to be considered dangerous - but not indecently. Over-icing the cake, as it were, would appear suspicious; there's a delicate balance to navigate when it comes to these things, you explain to your nervous crew. You take care not to mention the recessed autoturrets that have been tracking your shuttle.\n\nConfidence is the word.",
+      "vi": "Toàn đội của bạn có vũ trang và áo giáp, nhưng ở mức vừa phải - đây là dân giang hồ muốn được coi là nguy hiểm, chứ không phải kẻ láo toét. Phô trương quá mức sẽ gây nghi ngờ; phải giữ được sự cân bằng mong manh trong mấy chuyện này, bạn giải thích cho nhóm thủy thủ đang căng thẳng. Bạn cố tình không nhắc đến dàn tháp pháo tự động âm tường vẫn đang bám theo tàu con thoi.\n\nTự tin là chìa khóa.",
+      "opts_en": [
+        "Show them how it's done"
+      ],
+      "opts_vi": [
+        "Cho họ xem phải làm thế nào"
+      ]
+    },
+    "rsomAvoidCombat3": {
+      "en": "The local boss left in charge of this depressing cave has the pale, antsy look of an underling who has been cooped up for too long with little to do but gamble and use.\n\nHe wipes a greasy lock of hair from his forehead and looks at you suspiciously. His stinking underlings finger their short, brutish guns.\n\n\"You're not Skinny Diego,\" he says.\n\n\"I was told Diego was doing the pickup. Where's Diego?\"",
+      "vi": "Gã trùm địa phương được giao coi cái hang tồi tàn này mang bộ dạng nhợt nhạt, bồn chồn của một tên đàn em bị nhốt quá lâu chẳng biết làm gì ngoài cờ bạc và chơi thuốc.\n\nHắn vuốt một lọn tóc bết dầu khỏi trán rồi nhìn bạn đầy nghi hoặc. Đám thủ hạ hôi hám bên cạnh hắn mân mê những khẩu súng ngắn, thô kệch.\n\n\"Mày không phải Diego Gầy,\" hắn nói.\n\n\"Tao được bảo là Diego sẽ đến nhận hàng. Diego đâu rồi?\"",
+      "opts_en": [
+        "\"Diego couldn't make it, friend. He told me to give you his regards.\" (lie)",
+        "\"I'm afraid Diego had a little accident. Boss is getting me to fill in.\" (lie)",
+        "\"Diego and the boss had a disagreement, so now I'm your Diego.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Diego không tới được, ông bạn à. Hắn bảo tôi gửi lời hỏi thăm anh.\" (nói dối)",
+        "\"Tôi e là Diego vừa gặp một tai nạn nhỏ. Ông trùm bảo tôi đến làm thay.\" (nói dối)",
+        "\"Diego với ông trùm vừa bất đồng, nên giờ tôi là Diego của anh đây.\" (nói dối)"
+      ]
+    },
+    "rsomAvoidCombat4a": {
+      "en": "\"Diego said that?\" His beady little eyes scrunch up, his hands tense. \"Diego hates my guts. He'd never say that.\"",
+      "vi": "\"Diego nói thế à?\" Cặp mắt ti hí của hắn nheo lại, hai tay siết chặt. \"Diego ghét tao cay đắng. Đời nào hắn lại nói câu đó.\"",
+      "opts_en": [
+        "\"Between you and me, I think he meant it ironically, like.\""
+      ],
+      "opts_vi": [
+        "\"Nói nhỏ giữa tôi với anh, tôi nghĩ hắn có ý mỉa mai đấy.\""
+      ]
+    },
+    "rsomAvoidCombat5a": {
+      "en": "\"Yeah?\" He licks his lips, taking a moment to revel in a growing anger.\n\n\"Diego can eat rads and burn in vacuum, for all I care. Think's he's too fancy to come out here and do a bit of grunt work? Just like Diego.\"\n\nHe jabs a finger at you, \"You can tell him I said that, too. I don't even care.\"",
+      "vi": "\"Vậy à?\" Hắn liếm môi, chậm rãi tận hưởng cơn giận đang dâng lên.\n\n\"Diego có đi ăn bức xạ rồi chết cháy ngoài chân không tao cũng chẳng quan tâm. Tưởng mình sang chảnh lắm nên không thèm ló mặt ra đây làm việc tay chân à? Đúng bản chất thằng Diego.\"\n\nHắn chỉ thẳng ngón tay vào mặt bạn, \"Mày cứ về nói lại đúng câu tao vừa nói cũng được. Tao chẳng thèm sợ.\"",
+      "opts_en": [
+        "\"Gladly! It's about time someone told Diego how it is.\""
+      ],
+      "opts_vi": [
+        "\"Sẵn lòng thôi! Cũng đến lúc có người phải nói thẳng vào mặt Diego rồi.\""
+      ]
+    },
+    "rsomAvoidCombat6a": {
+      "en": "\"It is, isn't it,\" the man says slowly.\n\nHe looks at you with a new sense of self-confidence.\n\n\"You're not afraid to get your hands dirty, are you cap,\" he says with a gleam in his eye. Or maybe it's a pre-hangover glaze, judging from his shaky posture. \"I had a good feeling about you as soon as I saw you weren't Diego.\"",
+      "vi": "\"Đúng thế chứ gì,\" gã đàn ông nói chậm rãi.\n\nHắn nhìn bạn với vẻ tự tin mới mẻ.\n\n\"Mày không ngại làm bẩn tay đâu nhỉ, thuyền trưởng,\" hắn nói, mắt lóe lên - hay có khi là vẻ lờ đờ trước cơn say nguội, xét theo dáng đứng run rẩy của hắn. \"Ngay khi thấy mày không phải Diego là tao đã có cảm tình rồi.\"",
+      "opts_en": [
+        "\"Me, uh, too. Now then! There's work to do...\""
+      ],
+      "opts_vi": [
+        "\"Tôi, à, cũng vậy. Giờ thì! Có việc phải làm rồi...\""
+      ]
+    },
+    "rsomAvoidCombat4b": {
+      "en": "\"An accident? How? Where?\" The man's hands tense. \"Diego never has accidents. He's careful.\"\n\nA thought congeals, slowly but surely.\n\n\"Well. I suppose he's not that careful. But he's lucky, always lucky. What happened?\"",
+      "vi": "\"Tai nạn à? Như thế nào? Ở đâu?\" Hai tay gã đàn ông siết lại. \"Diego không bao giờ gặp tai nạn. Hắn cẩn thận lắm.\"\n\nÝ nghĩ dần thành hình.\n\n\"Thôi được. Chắc hắn cũng chẳng cẩn thận đến thế. Nhưng hắn may lắm, lúc nào cũng gặp may. Chuyện gì đã xảy ra?\"",
+      "opts_en": [
+        "\"Ever seen a cheap agrav plate overload? Should fail-safe. Unless...\""
+      ],
+      "opts_vi": [
+        "\"Anh từng thấy tấm phản trọng lực rẻ tiền bị quá tải chưa? Đáng lẽ phải tự ngắt an toàn. Trừ khi...\""
+      ]
+    },
+    "rsomAvoidCombat5b": {
+      "en": "\"Unless...\" the man looks at you, strung along on your words. He takes a few moments to pick up on your implication.\n\nTo help him understand, you give a concerned look and dart your eyes around. Then, in low words, you explain that perhaps it should be discussed later. 'Accidents' like that don't just happen without someone wanting them to happen, and who knows if there aren't more snakes in the organization? Someone must be making a move - but we can't let them know that we know, much less let them know we know they know we know.\n\nThe boss nods along, now looking at even his own crew suspiciously.",
+      "vi": "\"Trừ khi...\" gã đàn ông nhìn bạn, bị cuốn theo từng lời nói. Hắn mất vài giây mới hiểu ra ẩn ý.\n\nĐể giúp hắn hiểu, bạn tỏ vẻ lo lắng rồi liếc mắt ngó quanh. Sau đó, bạn hạ giọng giải thích rằng có lẽ nên để chuyện này bàn sau. Những vụ 'tai nạn' kiểu đó không tự dưng xảy ra nếu chẳng có kẻ nào muốn chúng xảy ra, và ai biết trong tổ chức còn bao nhiêu con rắn nữa? Có kẻ đang ra tay - nhưng phải giữ kín chuyện này, không để chúng biết bạn đã phát hiện, càng không để chúng biết bạn biết chúng đã biết bạn biết.\n\nGã trùm gật gù theo, giờ nhìn cả đám thủ hạ của mình với vẻ nghi ngờ.",
+      "opts_en": [
+        "\"Let's get the cargo loading. I'll fill you in.\""
+      ],
+      "opts_vi": [
+        "\"Cho anh em bốc hàng trước đã. Tôi sẽ kể đầu đuôi cho anh nghe.\""
+      ]
+    },
+    "rsomAvoidCombat6b": {
+      "en": "He takes you to a grubby office, a utility nook really, overlooking the main bay as your crews get to work loading the $rsom_product.\n\nA bottle of something strong and cheap appears, and you do your part in pretending to drink it as you fill his head with paranoid half-truths built on details he reveals. ",
+      "vi": "Hắn dẫn bạn vào một văn phòng nhếch nhác, đúng hơn là một góc kỹ thuật nhìn xuống khoang chính, nơi thủy thủ đoàn của bạn đang bốc lô $rsom_product.\n\nMột chai rượu mạnh rẻ tiền được mang tới. Bạn giả vờ uống, đồng thời nhồi vào đầu hắn hàng loạt nửa sự thật đầy hoang tưởng, xâu chuỗi từ chính những chi tiết hắn buột miệng tiết lộ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "rsomAvoidCombat4c": {
+      "en": "\"A disagreement?\" The man looks more than shocked; appalled. \"But Diego's his own brother, his blood. He'd never cut Diego out of a job. Never! Never ever.\"\n\nHe looks unsteady, physically unwell, as if what was solid hullplate turned out to be little more than ration-wrappings.\n\n\"What could be so terrible? Diego, Diego...\" He shakes his head, almost in tears.",
+      "vi": "\"Bất đồng à?\" Gã đàn ông không chỉ sốc, mà còn kinh hãi. \"Nhưng Diego là em ruột của ông ấy, máu mủ ruột thịt đấy. Ông ấy đời nào lại gạt Diego khỏi một phi vụ. Không bao giờ! Không bao giờ có chuyện đó.\"\n\nTrông hắn lảo đảo, khó ở ra mặt, như thể lớp giáp thân tàu chắc nịch bỗng hóa ra chỉ là giấy gói lương khô.\n\n\"Có chuyện gì mà tệ hại đến thế? Diego ơi là Diego...\" Hắn lắc đầu, suýt nữa thì khóc.",
+      "opts_en": [
+        "\"It's bad. Couldn't tell it... not without a drink.\""
+      ],
+      "opts_vi": [
+        "\"Tệ lắm. Không kể nổi đâu... ít nhất là khi chưa có ly rượu.\""
+      ]
+    },
+    "rsomAvoidCombat5c": {
+      "en": "\"Of course, of course,\" the boss says, putting a hand on your shoulder. Now that you can smell the metabolic byproducts - and spillage - of hard, bad liquor, you would suppose that he has a hangover to drink away.\n\n\"I've right forgot my welcome, haven't I. Come, come! I've got a bottle open. It's good stuff. Put your crew to work loading and we can talk about what happened. Stars above, Diego...\" he shakes his head, wanting to disbelieve, but unable.",
+      "vi": "\"Phải rồi, phải rồi,\" gã trùm nói, đặt tay lên vai bạn. Giờ đã ngửi thấy mùi rượu nặng rẻ tiền và rượu đổ, bạn đoán hắn đang muốn uống tiếp để giải cơn đau đầu sau trận say.\n\n\"Tao thật là tiếp đón sơ suất quá. Vào đây, vào đây! Tao có sẵn một chai đang mở. Hàng ngon đấy. Cứ cho người của mày ra bốc hàng đi rồi anh em mình nói chuyện đã xảy ra. Trời đất ơi, Diego...\" hắn lắc đầu, muốn phủ nhận nhưng không thể.",
+      "opts_en": [
+        "Order your crew to work. And gird your liver."
+      ],
+      "opts_vi": [
+        "Ra lệnh cho thủy thủ đoàn làm việc. Và chuẩn bị sẵn gan mà uống."
+      ]
+    },
+    "rsomAvoidCombatOutDrink": {
+      "en": "Some time later, a polite, slightly embarrassed junior logistics technician from your crew gently knocks and informs you that the cargo is fully loaded.\n\nYou act as if you've had much more than you actually imbibed and make your excuses and promises as you pretend-stumble back to your transport shuttle.\n\nOnce the doors close, you stand up straight, dropping the act. The junior logistics technician does her best not to look too relieved.",
+      "vi": "Một lúc sau, một kỹ thuật viên hậu cần trẻ trong đội bạn khẽ gõ cửa, vẻ mặt lễ phép và hơi ngượng ngùng, báo rằng hàng đã chất đầy.\n\nBạn giả bộ đã uống nhiều hơn thực tế, viện cớ và hứa hẹn linh tinh trong lúc loạng choạng bước về tàu con thoi vận tải.\n\nNgay khi cửa đóng sập lại, bạn đứng thẳng người, bỏ lớp diễn. Cô kỹ thuật viên hậu cần trẻ cố hết sức để không tỏ ra quá nhẹ nhõm.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "rsomAvoidCombatOutSober": {
+      "en": "You manage to decline repeated offers to share a bottle of 'the good stuff' while the boss iterates Diego's many failings. You nod and agree in vague but enthusiastic terms, performing your emotional support role with aplomb. \n\nSome time later, a polite, slightly embarrassed junior logistics technician knocks on the open doorway - there's no door - of the utility nook that passes for the boss's office to inform you that the cargo is fully loaded.\n\nHe insists on personally escorting you, a little unsteadily, to your shuttle's airlock and shakes your hand before you step inside. \"It's people like you that make this job worth it, cap. Solid, trustworthy. Willing to step up.\"\n\nThe door seals with a thunk you feel through your boots; finally, relief.",
+      "vi": "Bạn khéo léo từ chối hết lần này đến lần khác lời mời cạn chai 'hàng ngon' trong lúc gã trùm cứ lải nhải kể tội Diego. Bạn gật gù hùa theo bằng những câu chung chung mà đầy nhiệt huyết, diễn tròn vai chuyên gia tâm lý đến mức xuất thần.\n\nMột lúc sau, một kỹ thuật viên hậu cần trẻ lễ phép, hơi ngượng ngùng gõ vào khung cửa mở - thực ra chẳng có cánh cửa nào - của cái hốc kỹ thuật tạm gọi là văn phòng gã trùm, báo hàng đã bốc xong.\n\nHắn nằng nặc đòi đích thân tiễn bạn, bước chân lảo đảo, tới tận cửa khóa khí của tàu con thoi rồi bắt tay trước khi bạn bước vào. \"Chính những người như mày mới khiến cái nghề này đáng công, thuyền trưởng à. Vững vàng, đáng tin. Dám gánh vác.\"\n\nCánh cửa đóng sập với tiếng \"cụp\" dội lên tận đế giày; cuối cùng cũng thoát nạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "rsomAvoidCombatOutro": {
+      "en": "It's not quite the bloody job your contact $rsom_contactName had in mind, but such a shocking display of incompetence is sure to cause a shake-up in whichever criminal enterprise this lot is - or, soon, was - involved with.\n\nAnd now you've got a hold full of hot $rsom_product to unload.",
+      "vi": "Đây không hẳn là phi vụ đẫm máu mà đầu mối $rsom_contactName của bạn mong muốn, nhưng một màn thể hiện sự bất tài gây sốc đến thế chắc chắn sẽ khiến bất kỳ tổ chức tội phạm nào đứng sau đám này - hay sắp tới là từng đứng sau - phải chao đảo dữ dội.\n\nVà giờ khoang hàng của bạn đang chất đầy lô $rsom_product nóng bỏng tay cần xả hàng."
+    },
+    "smugBlurb": {
+      "en": "\"I need some $smug_commodityName moved to $smug_marketName. Discreetly.\"\nOR\n\"I need to move some $smug_commodityName to $smug_marketName- without the involvement of the authorities.\"",
+      "vi": "\"Ta cần chuyển một ít $smug_commodityName tới $smug_marketName. Kín đáo thôi.\"\nOR\n\"Ta cần vận chuyển một ít $smug_commodityName tới $smug_marketName - không có sự nhúng tay của chính quyền.\""
+    },
+    "smugOfferOption": {
+      "opts_en": [
+        "Ask about the discreet smuggling operation"
+      ],
+      "opts_vi": [
+        "Hỏi về phi vụ buôn lậu kín đáo"
+      ]
+    },
+    "smugBlurbBar": {
+      "en": "At the bar a shady $smug_manOrWoman bothers disinterested starship captains with an off-brand datapad.",
+      "vi": "Tại quầy bar, một tay $smug_manOrWoman mờ ám đang quấy rầy những thuyền trưởng thờ ơ bằng một chiếc datapad hàng trôi nổi."
+    },
+    "smugOfferOptionBar": {
+      "opts_en": [
+        "Find out what the shady $smug_manOrWoman with the off-brand datapad is bothering people about"
+      ],
+      "opts_vi": [
+        "Tìm hiểu tay $smug_manOrWoman mờ ám với chiếc datapad trôi nổi đang làm phiền mọi người chuyện gì"
+      ]
+    }
+  }
+}

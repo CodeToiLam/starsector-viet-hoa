@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_097",
+    "count": 31
+  },
+  "items": {
+    "mercs_leavingOptions": {
+      "opts_en": [
+        "Convince $himOrHer to extend the contract",
+        "Wish $himOrHer well in $hisOrHer future endeavors",
+        "Tell $himOrHer off for $hisOrHer disloyalty"
+      ],
+      "opts_vi": [
+        "Thuyết phục vị sĩ quan gia hạn hợp đồng",
+        "Chúc họ thuận buồm xuôi gió trên chặng đường mới",
+        "Mắng họ một trận vì tội phản bội"
+      ]
+    },
+    "mercs_convincedOpt": {
+      "en": "With a charismatic display of appeal to $hisOrHer ambition and ego, along with the implication - not promise - that good fortune is just around the corner, you're able to convince $himOrHer to sign an extension to the contract.",
+      "vi": "Bằng tài ăn nói cuốn hút đánh thẳng vào tham vọng và cái tôi của họ - kèm lời ẩn ý rằng vận may sắp đến - bạn đã thuyết phục được người này ký gia hạn hợp đồng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "mercs_letGoOpt": {
+      "en": "You accept $hisOrHer decision professionally and, after exchanging a few pleasantries, cut the comm link.",
+      "vi": "Bạn đón nhận quyết định đó dứt khoát, chuyên nghiệp, xã giao vài câu rồi tắt máy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "mercs_letGoOptJerk": {
+      "en": "The mercenary seems none too pleased by the dressing-down, as evidenced by $himOrHer cutting the connection while you were in the middle of a particularly scathing analysis of $hisOrHer ancestry.",
+      "vi": "Tên đánh thuê chẳng vui vẻ gì khi bị mắng, thể hiện qua việc họ ngắt liên lạc ngay giữa lúc bạn đang gay gắt công kích tổ tiên của họ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "delivery_checkCompletion": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "delivery_completedButNoDocking": {
+      "en": "You're unable to complete your delivery contract at this time.",
+      "vi": "Hiện tại bạn không thể hoàn thành hợp đồng giao hàng."
+    },
+    "dmi_bountyHunterText": {
+      "en": "\"$entity.dmi_name sends $entity.dmi_hisOrHer regards,\" the $entity.dmi_hunter snarls. \"If you don't remember $entity.dmi_himOrHer, perhaps you remember a shipment of $entity.dmi_commodity that you were entrusted with.\"\n\nThe comm link goes dead in a crackle of static.",
+      "vi": "\"$entity.dmi_name gửi lời hỏi thăm của $entity.dmi_hisOrHer,\" tên $entity.dmi_hunter gầm gừ. \"Nếu không nhớ $entity.dmi_himOrHer, biết đâu mày còn nhớ lô hàng $entity.dmi_commodity được giao cho.\"\n\nKênh liên lạc tắt ngúm trong tiếng rè.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "psi_pilotGreeting": {
+      "en": "$personName looks you over. You look back, and even via the comms it looks like $personFirstName has had higher-quality repair work done than their spacer crew comrade. $HeOrShe almost looks natural. \"So,\" $heOrShe says, \"You know the story.\" $HeOrShe sighs, and says aside \"If only that old crust of a spacer would keep their mouth shut... \"\n\n\"Still, it's no sweat off my back where you go finding trouble. And you wouldn't be the first who's come sniffing after me, I'll warn you of that for free. How much is the location of this planet worth to you?\"",
+      "vi": "$personName nhìn bạn từ đầu đến chân. Qua màn hình liên lạc, có thể thấy $personFirstName được sửa chữa tốt hơn hẳn người đồng đội spacer, gần như trông tự nhiên. \"Vậy là,\" người ấy nói, \"bạn biết chuyện rồi.\" Người ấy thở dài, rồi lẩm bẩm: \"Giá mà lão già spacer kia chịu ngậm miệng...\"\n\n\"Dù sao, tôi chẳng bận tâm bạn tìm rắc rối ở đâu. Nhưng nói trước, bạn không phải người đầu tiên lần theo dấu tôi. Tọa độ hành tinh này đáng giá với bạn bao nhiêu?\"",
+      "opts_en": [
+        "Barter with $personName then consider the price",
+        "\"Forget it.\" Cut the comm link"
+      ],
+      "opts_vi": [
+        "Mặc cả giá với $personName",
+        "\"Thôi bỏ đi.\" Ngắt liên lạc"
+      ]
+    },
+    "psi_pilotGreetingTalkedTo": {
+      "en": "\"So. You're back. Ready to talk credits?\"",
+      "vi": "\"Lại quay lại rồi à. Sẵn sàng bàn chuyện Credits chưa?\"",
+      "opts_en": [
+        "Barter with $personName, then consider the price",
+        "\"Forget it.\" Cut the comm link"
+      ],
+      "opts_vi": [
+        "Mặc cả giá với $personName",
+        "\"Thôi bỏ đi.\" Ngắt liên lạc"
+      ]
+    },
+    "psi_pilotBarter": {
+      "en": "You haggle with $himOrHer over price, making the point that there is - allegedly - some hostile force at this red planet, and further, $heOrShe has already sold the information to someone else. \"Yes, yes,\" $heOrShe says, \"But I know you space-captains. You just love a mystery. You'll never let it lie. Like we should have.\" \n\nEventually you work out a figure of $psi_credits for the pilot's information.",
+      "vi": "Bạn mặc cả giá cả, nhấn mạnh rằng hành tinh đỏ đó (nghe đồn) có lực lượng thù địch, và hơn nữa đối phương đã bán tin này cho kẻ khác rồi. \"Ừ, ừ,\" viên phi công cười, \"nhưng tôi lạ gì mà không hiểu đám thuyền trưởng các anh? Mê bí ẩn lắm, không bao giờ chịu để yên như lẽ ra bọn tôi nên làm.\"\n\nCuối cùng hai bên chốt giá $psi_credits cho thông tin của viên phi công.",
+      "opts_en": [
+        "Pay $psi_credits for the location of the mysterious red planet",
+        "Decline the offer"
+      ],
+      "opts_vi": [
+        "Trả $psi_credits để lấy tọa độ hành tinh đỏ bí ẩn",
+        "Từ chối"
+      ]
+    },
+    "psi_payPilot": {
+      "en": "You initiate the credits transfer and receive the coordinates in response. \"Nice knowing you.\"\n\n$personName doesn't give you time to respond before ending the transmission. ",
+      "vi": "Bạn chuyển Credits và nhận lại tọa độ. \"Rất vui được biết bạn.\"\n\n$personName không đợi bạn kịp đáp đã kết thúc cuộc gọi."
+    },
+    "psi_redPlanetOpenDialog": {
+      "en": "Your $shipOrFleet approaches $entityName.\n\nThe sensors are having difficulty evaluating the tenuous megastructure enveloping its entire surface. Your sensors officer takes the initiative and applies some exotic parameters to the interferometer feed; inputs go green and a few seconds later the sub-AI tentatively identifies a stable planetary-scale energy field with highly unusual properties.",
+      "vi": "$shipOrFleet của bạn tiến đến $entityName.\n\nCảm biến gặp khó khăn khi phân tích siêu cấu trúc mỏng manh bao phủ toàn bộ bề mặt hành tinh. Sĩ quan cảm biến chủ động điều chỉnh một số thông số lạ cho dữ liệu giao thoa kế; các chỉ báo chuyển xanh và vài giây sau, AI phụ bước đầu xác định được một trường năng lượng ổn định ở quy mô hành tinh với những đặc tính hết sức khác thường."
+    },
+    "psi_defenderDesc": {
+      "en": "As your $shipOrFleet moves in closer, sensors detect multiple contacts rising up from the murky red depths.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, cảm biến phát hiện nhiều mục tiêu đang bay lên từ đáy sâu đỏ đục."
+    },
+    "psi_continuePostDefenders": {
+      "en": "Your $shipOrFleet finishes its approach to $entityName without further incident.",
+      "vi": "$shipOrFleet của bạn áp sát $entityName mà không gặp thêm sự cố.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "psi_beatDefenders": {
+      "en": "Further scans reveal that the energy field is not entirely uniform - perhaps owing to a running-down power source - and your bridge crew is able to pick up a distress beacon transmitting from the surface.\n\nThe transmission is set on repeat and garbled in ways that are indicative of aging equipment. You make out enough to gather that part of a research team was stranded here - at a secret Tri-Tachyon research facility - after the fully automated defenses over-weighed certain executive security contingency orders in the wake of one of the AI Wars and decided it was now imperative to shoot down any craft attempting to leave the planet.",
+      "vi": "Quét sâu hơn cho thấy trường năng lượng không đồng nhất - có lẽ do nguồn điện đang cạn dần - và cầu tàu bắt được tín hiệu cầu cứu phát từ bề mặt.\n\nTín hiệu phát lặp lại, méo mó như thiết bị đã cũ. Bạn nghe được đủ để biết một phần đội nghiên cứu bị mắc kẹt tại đây - trong cơ sở nghiên cứu bí mật của Tri-Tachyon - sau khi hệ thống phòng thủ hoàn toàn tự động quá coi trọng một số chỉ thị dự phòng an ninh của ban lãnh đạo. Sau một trong các cuộc Chiến tranh AI, hệ thống kết luận rằng cần bắn hạ mọi tàu tìm cách rời hành tinh.",
+      "opts_en": [
+        "Send a salvage team down to the facility",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Cử đội trục vớt xuống cơ sở",
+        "Rời đi"
+      ]
+    },
+    "psi_exploreFacility": {
+      "en": "A tiny shuttle with a jury-rigged shield generator darts through a spot failure in the shield. A landing at the primary control center is achieved without incident and the crew is able to deactivate the shield entirely upon breaching the facility. Follow-up shuttles with heavier equipment launch quickly thereafter, and soon the salvage operation is in full swing.",
+      "vi": "Một chiếc tàu con nhỏ gắn khiên độ chế lao lọt qua khe hở của trường năng lượng, hạ cánh an toàn ngay trung tâm điều khiển và tắt hẳn tấm khiên sau khi đột nhập. Các tàu con mang thiết bị nặng lập tức phóng xuống, và chiến dịch trục vớt nhanh chóng bắt đầu.",
+      "opts_en": [
+        "Pick through the salvage"
+      ],
+      "opts_vi": [
+        "Chọn lọc chiến lợi phẩm"
+      ]
+    },
+    "salRuins_scattered": {
+      "en": "Scattered, broken domes dot the planet's surface, perchance holding lost caches of valuable materials.",
+      "vi": "Những mái vòm vỡ nát rải rác trên bề mặt hành tinh, biết đâu vẫn giấu những kho đồ quý giá bị lãng quên.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuins_widespread": {
+      "en": "Widespread ruins, blips from radiation sources, and the distinctive burred radar-ping of foamed cerametal structures can be found across $marketName, evidence of a small but concerted colonization effort dating to the late expansion period of the Domain.",
+      "vi": "Những khu phế tích trải rộng, tín hiệu phóng xạ và tiếng vọng radar đặc trưng của cấu trúc cerametal hiện lên khắp $marketName - dấu tích một nỗ lực định cư nhỏ nhưng bài bản cuối thời Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuins_extensive": {
+      "en": "Ruined cities can be found across the surface of $marketName, spilling from their broken hearts pitted roadways and crumbling magrail lines to the skeletons of factories, aquaponics domes, and comm-towers.",
+      "vi": "Những thành phố đổ nát trải khắp bề mặt $marketName. Từ phần lõi vỡ nát, những con đường đầy hố bom và đường ray magrail sập đổ lan ra, cùng bộ khung nhà máy, mái vòm thủy canh và tháp liên lạc.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuins_vast": {
+      "en": "$marketName is covered in vast ruins; cities, factories, mines, farms, homes. The dead are in dread abundance, entwined with salvageable materials, goods, tools, and weapons. This world is a tomb for the hubris of the Domain's project of galactic colonization and hegemony. ",
+      "vi": "$marketName phủ đầy tàn tích mênh mông: thành phố, nhà máy, hầm mỏ, nông trại và nhà cửa. Thi thể nằm la liệt giữa vật liệu, hàng hóa, công cụ và vũ khí còn có thể trục vớt. Thế giới này là nấm mồ chôn vùi tham vọng bá quyền và công cuộc thuộc địa hóa thiên hà của Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuins_alreadyExplored": {
+      "en": "The ruins on the surface of $marketName have been stripped of anything easily accessible, and further exploitation requires a permanent presence.",
+      "vi": "Các tàn tích trên $marketName đã bị vét sạch mọi thứ dễ lấy; muốn khai thác sâu hơn cần phải xây dựng hiện diện lâu dài."
+    },
+    "salRuinsGG_scattered": {
+      "en": "Scattered, sinking buoyant platforms dot the clouds of $marketName, perchance holding lost caches of valuable materials.",
+      "vi": "Những đài nổi chìm dần rải rác giữa tầng mây của $marketName, biết đâu vẫn giấu những kho đồ quý giá.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuinsGG_widespread": {
+      "en": "Low-orbit platforms blip with radiation sources and the distinctive burred radar-ping of foamed cerametal can be found widespread through the clouds of $marketName, evidence of a small but concerted colonization effort dating to the late expansion period of the Domain.",
+      "vi": "Khắp tầng mây $marketName là những đài quỹ đạo thấp, nơi cảm biến ghi nhận nguồn phóng xạ cùng tiếng ping radar rè đặc trưng của cerametal tạo bọt. Đây là dấu tích của một nỗ lực định cư nhỏ nhưng có tổ chức vào cuối thời kỳ bành trướng của Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuinsGG_extensive": {
+      "en": "Ruined buoyant cities and factories can be seen in the clouds of $marketName, slowly sinking into the crushing depths, trailing kilometers of tether. Low-orbit factories, ring-habs, and comm-relays slowly succumb to atmospheric drag and occasionally but dramatically burn a line across the swirling face of the planet.",
+      "vi": "Những thành phố và nhà máy nổi đổ nát hiện ra giữa tầng mây $marketName, từ từ chìm xuống vực sâu nghiền nát, kéo theo những sợi cáp neo dài hàng kilômét. Các nhà máy quỹ đạo thấp, khu nhà ở dạng vòng và trạm tiếp sóng dần bị lực cản khí quyển kéo xuống; đôi khi chúng bùng cháy ngoạn mục, vạch một đường sáng ngang bề mặt hành tinh cuộn xoáy.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuinsGG_vast": {
+      "en": "The clouds of $marketName are filled with the vast ruins of buoyant sky-cities, dead jewels of farms, habitats, and transport hubs trailing on near-invisible tethers. Low-orbit factories, hab-rings, and power transmitters sparkle in the twilight, a steady slew of debris catching in the atmosphere and burning lines on the face of the planet. The dead are in dread abundance, entwined with salvageable materials, goods, tools, and weapons. This world is a stormy tomb for the hubris of the Domain's project of galactic colonization and hegemony.",
+      "vi": "Tầng mây $marketName ngập tràn tàn tích rộng lớn của những thành phố nổi trên trời: nông trại, khu cư trú và đầu mối giao thông giờ như những viên ngọc đã chết, lủng lẳng trên các sợi cáp gần như vô hình. Nhà máy quỹ đạo thấp, vòng sinh hoạt và trạm truyền tải điện lấp lánh trong ánh chạng vạng; dòng mảnh vỡ liên tục mắc vào khí quyển, rạch những vệt lửa trên bề mặt hành tinh. Thi thể nằm la liệt giữa vật liệu, hàng hóa, công cụ và vũ khí còn có thể trục vớt. Thế giới này là nấm mồ bão tố chôn vùi tham vọng bá quyền và công cuộc thuộc địa hóa thiên hà của Domain.",
+      "opts_en": [
+        "Explore the ruins"
+      ],
+      "opts_vi": [
+        "Thám hiểm tàn tích"
+      ]
+    },
+    "salRuinsGG_alreadyExplored": {
+      "en": "The ruins in low orbit of $marketName have been stripped of anything easily accessible. Further exploitation of abandoned buoyant structures requires a permanent presence.",
+      "vi": "Các tàn tích ở quỹ đạo thấp quanh $marketName đã bị vét sạch mọi thứ dễ tiếp cận. Khai thác tiếp cần có hiện diện lâu dài."
+    },
+    "salRuins_hostileNearby": {
+      "en": "A nearby hostile fleet is tracking your movements, making exploration of the planet impossible.",
+      "vi": "Một hạm đội địch gần đó đang bám sát bạn, không thể thám hiểm hành tinh lúc này."
+    },
+    "salRuins_noHostileNearby": {
+      "en": "While long-term exploitation of the resources in these ruins requires a colony, a salvage team can conduct a search for anything of immediate value.",
+      "vi": "Dù khai thác lâu dài tàn tích đòi hỏi lập thuộc địa, một đội trục vớt vẫn có thể vào tìm những thứ giá trị ngay lúc này."
+    },
+    "zig_cacheOpenDialog": {
+      "en": "Your $shipOrFleet approaches a lonely clutch of shielded cargo containers drifting through space. They bear no ID-badge, no insignia, no reactive transponders.\n\nA steady stream of high-energy neutrinos from one particular container spinning outward from the main cluster washes over your sensors in time with its rotation; some sleeping chamber of exotic matter must have given out over the cycles - decades? - since it was left here.",
+      "vi": "$shipOrFleet của bạn tiến lại gần một cụm container hàng có lớp chắn bọc trôi dạt cô độc giữa không gian. Chúng không mang thẻ định danh, không có phù hiệu, cũng chẳng có Transponder phản hồi.\n\nMột luồng neutrino năng lượng cao ổn định từ một chiếc container bị văng ra xa khỏi cụm chính quét qua cảm biến của bạn theo từng nhịp xoay của nó; hẳn một buồng chứa vật chất ngoại lai nào đó đã hỏng hóc sau nhiều chu kỳ - hay hàng thập kỷ? - kể từ khi nó bị bỏ lại nơi này."
+    },
+    "zig_beaconOpenDialog": {
+      "en": "An autonomous warning beacon has been left emitting a distorted wail between official channels.\n\nYour comms officer reports an easily-defeated software intrusion attempt by what remains of the beacon's security systems.",
+      "vi": "Một phao cảnh báo tự động bị bỏ lại đang phát ra âm thanh rên rỉ méo mó xen giữa các kênh liên lạc chính thức.\n\nSĩ quan thông tin báo cáo hệ thống an ninh còn sót lại của phao vừa tung ra một nỗ lực xâm nhập phần mềm, nhưng đã bị vô hiệu hóa dễ dàng.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "zig_encounterDescScanned": {
+      "en": "The capital-class construct appears to be a phase ship due to presenting features common to the type, though its design is otherwise exotic. \n\nThere also appear to be small, bright EM sources, \"-Only partially overlapping the visual spectrum,\" your sensors officer reports. They periodically appear and dissipate in a volume encompassing the mysterious ship. Your bridge crew murmurs speculation between their stations: a new form of shielding? Microsat thruster bursts? Your sensors officer shakes their head. \n\nYour attention strays as the impression of something not unlike distant music insinuates itself into your consciousness; as if a chorus was singing at some great distance, their voices brought to you by a chance gust of wind. When you attempt to focus on the music the impression slips away. You become suddenly aware that your bridge crew is staring expectantly, waiting for your next command.",
+      "vi": "Cấu trúc cỡ Capital này có vẻ là một tàu Phase vì mang những đặc điểm quen thuộc của dòng tàu đó, dù thiết kế tổng thể lại vô cùng kỳ dị.\n\nXung quanh nó còn xuất hiện các nguồn phát xạ EM nhỏ và sáng rực. \"-Chỉ trùng một phần với quang phổ khả kiến,\" sĩ quan cảm biến báo cáo. Chúng chợt hiện rồi chợt tan trong một vùng không gian bao quanh con tàu bí ẩn. Thủy thủ đoàn trên đài chỉ huy xì xào bàn tán qua lại giữa các vị trí - một dạng Shield mới? Những nhịp đốt động cơ vi vệ tinh? Sĩ quan cảm biến chỉ lắc đầu.\n\nSự chú ý của bạn dần trôi đi khi một cảm giác tương tự tiếng nhạc từ xa xăm len lỏi vào tâm trí; như thể một dàn hợp xướng đang hát ở một nơi nào đó rất xa, giọng hát được một cơn gió tình cờ mang lại. Khi bạn cố tập trung lắng nghe, cảm giác ấy lập tức tan biến. Bạn chợt nhận ra cả đài chỉ huy đang nhìn bạn đầy mong chờ, đợi mệnh lệnh tiếp theo."
+    }
+  }
+}

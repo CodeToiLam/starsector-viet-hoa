@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "polish_current",
+    "part": "hull_mods_001",
+    "count": 98
+  },
+  "items": {
+    "hull_mods.csv::advancedshieldemitter::name": {
+      "en": "Accelerated Shields",
+      "vi": "Khiên Tăng Tốc"
+    },
+    "hull_mods.csv::advancedshieldemitter::desc": {
+      "en": "Increases the turn rate of the ship's shields by %s and the rate at which the shields are raised by %s.",
+      "vi": "Tăng %s tốc độ xoay khiên và %s tốc độ bật khiên."
+    },
+    "hull_mods.csv::advancedshieldemitter::short": {
+      "en": "Increases shield turn rate and extension speed.",
+      "vi": "Tăng tốc độ xoay và bật khiên."
+    },
+    "hull_mods.csv::advancedshieldemitter::sModDesc": {
+      "en": "Increases the shield's turn rate and raise rate by an additional %s.",
+      "vi": "Tăng thêm %s tốc độ xoay và tốc độ bật khiên."
+    },
+    "hull_mods.csv::adaptive_coils::name": {
+      "en": "Adaptive Phase Coils",
+      "vi": "Cuộn Phase Thích Ứng"
+    },
+    "hull_mods.csv::adaptive_coils::desc": {
+      "en": "Phase coils are less able to maintain a connection with normal space as the ship's hard flux levels rise, resulting in a greatly reduced top speed as the coils struggle to gain traction.\n\nThis modification allows the coils to handle higher levels of hard flux, increasing the threshold at which speed bottoms out by %s. For standard-design coils with no other modifications, this takes the threshold from %s to %s.",
+      "vi": "Cuộn Phase càng khó duy trì liên kết với không gian thường khi mức hard Flux của tàu tăng cao, khiến tốc độ tối đa tụt mạnh do cuộn Phase chật vật bám giữ.\n\nCải tiến này giúp cuộn Phase chịu được mức hard Flux cao hơn, nâng ngưỡng hard Flux khiến tốc độ chạm đáy thêm %s. Với cuộn Phase thiết kế tiêu chuẩn chưa qua cải tiến nào khác, ngưỡng này tăng từ %s lên %s."
+    },
+    "hull_mods.csv::adaptive_coils::short": {
+      "en": "Reduces impact of hard flux level on top speed while phased.",
+      "vi": "Giảm tác hại của hard Flux lên tốc độ khi đang Phase."
+    },
+    "hull_mods.csv::advancedoptics::name": {
+      "en": "Advanced Optics",
+      "vi": "Quang Học Cao Cấp"
+    },
+    "hull_mods.csv::advancedoptics::desc": {
+      "en": "Extends the range of beam weapons by %s, but reduces their turn rate by %s. Cumulative with Integrated Targeting Unit.",
+      "vi": "Tăng %s tầm bắn vũ khí beam, nhưng giảm %s tốc độ xoay. Cộng dồn với Integrated Targeting Unit."
+    },
+    "hull_mods.csv::advancedoptics::short": {
+      "en": "Increases beam weapon range.",
+      "vi": "Tăng tầm bắn vũ khí beam."
+    },
+    "hull_mods.csv::turretgyros::name": {
+      "en": "Advanced Turret Gyros",
+      "vi": "Con Quay Tháp Pháo Cao Cấp"
+    },
+    "hull_mods.csv::turretgyros::desc": {
+      "en": "Increases the turn rate of all turrets by %s.",
+      "vi": "Tăng %s tốc độ xoay của mọi tháp pháo (turret)."
+    },
+    "hull_mods.csv::turretgyros::short": {
+      "en": "Increases turret turn rate.",
+      "vi": "Tăng tốc độ xoay tháp pháo."
+    },
+    "hull_mods.csv::turretgyros::sModDesc": {
+      "en": "Increases damage to missiles and fighters by %s. Increases damage to smaller ships by %s per size class of difference.",
+      "vi": "Tăng %s sát thương lên tên lửa và tiêm kích. Tăng %s sát thương lên tàu nhỏ hơn theo mỗi bậc kích thước chênh lệch."
+    },
+    "hull_mods.csv::armoredweapons::name": {
+      "en": "Armored Weapon Mounts",
+      "vi": "Bệ Vũ Khí Bọc Giáp"
+    },
+    "hull_mods.csv::armoredweapons::desc": {
+      "en": "Increases the durability of all weapons by %s and reduces recoil by %s, but decreases weapon turn rate by %s. Also increases the ship's armor by %s.",
+      "vi": "Tăng %s độ bền vũ khí và giảm %s độ giật, nhưng giảm %s tốc độ xoay vũ khí. Tăng thêm %s giáp cho tàu."
+    },
+    "hull_mods.csv::armoredweapons::short": {
+      "en": "Makes weapons harder to disable, reduces recoil.",
+      "vi": "Vũ khí khó bị hỏng, giảm độ giật."
+    },
+    "hull_mods.csv::armoredweapons::sModDesc": {
+      "en": "Increases the rate of fire of all non-missile weapons by %s.",
+      "vi": "Tăng %s tốc độ bắn cho mọi vũ khí không phải tên lửa."
+    },
+    "hull_mods.csv::assault_package::name": {
+      "en": "Assault Package",
+      "vi": "Gói Xung Kích"
+    },
+    "hull_mods.csv::assault_package::desc": {
+      "en": "Increases the ship's hull integrity by %s, armor by %s, and flux capacity by %s.\n\nWill try to engage enemies and otherwise act as a combat ship in battle.",
+      "vi": "Tăng %s độ bền thân tàu, %s giáp và %s sức chứa Flux.\n\nTàu sẽ chủ động lao vào giao chiến như tàu chiến."
+    },
+    "hull_mods.csv::assault_package::short": {
+      "en": "Increases hull integrity, armor, and flux capacity.",
+      "vi": "Tăng thân tàu, giáp và sức chứa Flux."
+    },
+    "hull_mods.csv::autorepair::name": {
+      "en": "Automated Repair Unit",
+      "vi": "Bộ Tự Sửa Chữa"
+    },
+    "hull_mods.csv::autorepair::desc": {
+      "en": "Reduces the time required to repair disabled weapons and engines (in combat) by %s.",
+      "vi": "Giảm %s thời gian sửa vũ khí và động cơ bị hỏng trong trận."
+    },
+    "hull_mods.csv::autorepair::short": {
+      "en": "Increases weapon repair rate in combat.",
+      "vi": "Sửa vũ khí nhanh hơn trong trận."
+    },
+    "hull_mods.csv::autorepair::sModDesc": {
+      "en": "Reduces repair time to %s, and reduces overload duration by %s.",
+      "vi": "Giảm thời gian sửa xuống còn %s và giảm %s thời lượng quá tải (Overload)."
+    },
+    "hull_mods.csv::auxiliarythrusters::name": {
+      "en": "Auxiliary Thrusters",
+      "vi": "Động Cơ Phụ"
+    },
+    "hull_mods.csv::auxiliarythrusters::desc": {
+      "en": "Increases the ship's maneuverability by %s.",
+      "vi": "Tăng %s độ cơ động của tàu."
+    },
+    "hull_mods.csv::auxiliarythrusters::short": {
+      "en": "Increases maneuverability.",
+      "vi": "Tăng độ cơ động."
+    },
+    "hull_mods.csv::auxiliarythrusters::sModDesc": {
+      "en": "Increases the 0-flux speed boost by %s, and %s the 0-flux turn rate bonus.",
+      "vi": "Tăng %s mức tăng tốc khi 0 Flux và %s bonus tốc độ xoay khi 0 Flux."
+    },
+    "hull_mods.csv::ballistic_rangefinder::name": {
+      "en": "Ballistic Rangefinder",
+      "vi": "Máy Đo Tầm Đạn Đạo"
+    },
+    "hull_mods.csv::ballistic_rangefinder::short": {
+      "en": "Increases base range of small and medium weapons in ballistic slots.",
+      "vi": "Tăng tầm bắn cơ bản của vũ khí nhỏ và vừa trong các khe đạn đạo."
+    },
+    "hull_mods.csv::blast_doors::name": {
+      "en": "Blast Doors",
+      "vi": "Cửa Chống Nổ"
+    },
+    "hull_mods.csv::blast_doors::desc": {
+      "en": "Installs additional hermetic and heavily reinforced doors at critical junctures throughout the ship. Increases hull integrity by %s.\n\nShip takes %s fewer crew casualties from hull damage sustained in combat.",
+      "vi": "Lắp thêm cửa kín chịu lực ở các vị trí trọng yếu. Tăng %s thân tàu.\n\nGiảm %s thương vong thủy thủ khi thân tàu trúng đạn trong trận."
+    },
+    "hull_mods.csv::blast_doors::short": {
+      "en": "Increases hull integrity, reduces crew casualties.",
+      "vi": "Tăng thân tàu, giảm thương vong thủy thủ."
+    },
+    "hull_mods.csv::blast_doors::sModDesc": {
+      "en": "Increases the crew casualty reduction to %s.",
+      "vi": "Nâng mức giảm thương vong thủy thủ lên %s."
+    },
+    "hull_mods.csv::converted_hangar::name": {
+      "en": "Converted Hangar",
+      "vi": "Khoang Chứa Hoán Cải"
+    },
+    "hull_mods.csv::converted_hangar::short": {
+      "en": "Improvised fighter bay for non-carriers.",
+      "vi": "Khoang tiêm kích độ chế cho tàu thường."
+    },
+    "hull_mods.csv::converted_hangar::sModDesc": {
+      "en": "Increases the rate at which the fighter replacement rate recovers by %s for cruisers, and by %s for capital ships. No added effect for destroyers.",
+      "vi": "Tăng tốc độ hồi tỷ lệ thay thế tiêm kích thêm %s cho Cruiser và %s cho Capital. Không có tác dụng thêm với Destroyer."
+    },
+    "hull_mods.csv::converted_fighterbay::name": {
+      "en": "Converted Fighter Bay",
+      "vi": "Khoang Fighter Hoán Cải"
+    },
+    "hull_mods.csv::converted_fighterbay::desc": {
+      "en": "Converts the ship's fighter bays housing built-in wings into improvised cargo holds, giving it an additional %s cargo capacity and reducing its crew requirements by %s per fighter bay. The crew reduction is limited to a maximum of %s.",
+      "vi": "Chuyển các khoang tiêm kích có sẵn thành khoang hàng tạm, tăng sức chứa hàng thêm %s và giảm số thủy thủ cần thiết đi %s cho mỗi khoang tiêm kích. Mức giảm tối đa là %s."
+    },
+    "hull_mods.csv::converted_fighterbay::short": {
+      "en": "Converts built-in fighter bays into improvised cargo holds.",
+      "vi": "Biến khoang tiêm kích có sẵn thành khoang hàng."
+    },
+    "hull_mods.csv::converted_fighterbay::sModDesc": {
+      "en": "Monthly maintenance cost reduced by %s per fighter bay.",
+      "vi": "Giảm %s chi phí vật tư bảo trì hàng tháng mỗi khoang tiêm kích."
+    },
+    "hull_mods.csv::dedicated_targeting_core::name": {
+      "en": "Dedicated Targeting Core",
+      "vi": "Lõi Ngắm Chuyên Dụng"
+    },
+    "hull_mods.csv::dedicated_targeting_core::desc": {
+      "en": "Increases the range of ballistic and energy weapons by %s/%s for cruisers/capital ships.\n\nCannot be installed on a frigate or a destroyer, and cannot work in conjunction with Integrated Targeting Unit.\n\nMost combat ships install either an Integrated Targeting Unit or a Dedicated Targeting Core, with the exception of more specialized variants.",
+      "vi": "Tăng %s/%s tầm bắn của vũ khí đạn đạo và năng lượng trên Cruiser/Capital.\n\nKhông thể lắp lên Frigate hoặc Destroyer, cũng không thể dùng cùng Khối Ngắm Tích Hợp.\n\nHầu hết tàu chiến lắp Khối Ngắm Tích Hợp hoặc Lõi Ngắm Chuyên Dụng, ngoại trừ các biến thể chuyên biệt hơn."
+    },
+    "hull_mods.csv::dedicated_targeting_core::short": {
+      "en": "Increases weapon range, more so for larger ships.",
+      "vi": "Tăng tầm bắn vũ khí, mạnh hơn trên tàu lớn."
+    },
+    "hull_mods.csv::dedicated_targeting_core::sModDesc": {
+      "en": "Increases the range bonus to %s for cruisers and %s for capital ships.",
+      "vi": "Nâng bonus tầm bắn lên %s cho Cruiser và %s cho Capital."
+    },
+    "hull_mods.csv::defensive_targeting_array::name": {
+      "en": "Defensive Targeting Array",
+      "vi": "Mạng Ngắm Phòng Thủ"
+    },
+    "hull_mods.csv::defensive_targeting_array::desc": {
+      "en": "Standard fighter communication links are re-purposed to provide short-range targeting data.\n\nIncreases fighter damage to missiles and other fighters by %s, but makes the fighters unable to leave the vicinity of their ship.",
+      "vi": "Chuyển đường truyền tiêm kích sang hỗ trợ ngắm tầm gần.\n\nTăng %s sát thương tiêm kích lên tên lửa và tiêm kích khác, nhưng khóa chúng bay quanh tàu mẹ."
+    },
+    "hull_mods.csv::defensive_targeting_array::short": {
+      "en": "Increases fighter PD damage, reduces fighter roam range to zero.",
+      "vi": "Tăng sát thương phòng thủ (PD) tiêm kích, khóa bay gần tàu mẹ."
+    },
+    "hull_mods.csv::defensive_targeting_array::sModDesc": {
+      "en": "Extends range of ballistic and energy weapons of the ship's fighters by %s units.",
+      "vi": "Tăng thêm %s đơn vị tầm bắn cho vũ khí đạn đạo và năng lượng của tiêm kích."
+    },
+    "hull_mods.csv::eccm::name": {
+      "en": "ECCM Package",
+      "vi": "Gói ECCM"
+    },
+    "hull_mods.csv::eccm::desc": {
+      "en": "Reduces the chance for missiles launched by the ship to be affected by electronic counter-measures and flares by %s.\n\nA CPU core adjunct in each missile increases missile top speed by %s and missile maneuverability by %s, as well as significantly improving the guidance algorithm.\n\nAlso reduces the weapon range reduction due to enemy ECM by %s.",
+      "vi": "Giảm %s tỷ lệ tên lửa của tàu bị pháo sáng và nhiễu điện từ lừa.\n\nLõi CPU phụ tăng %s tốc độ tối đa, %s độ cơ động và cải thiện mạnh dẫn đường tên lửa.\n\nGiảm thêm %s mức giảm tầm bắn do ECM địch."
+    },
+    "hull_mods.csv::eccm::short": {
+      "en": "Improves missile speed and guidance, reduces effect of enemy Electronic Warfare.",
+      "vi": "Tên lửa nhanh và chuẩn hơn, kháng ECM địch."
+    },
+    "hull_mods.csv::eccm::sModDesc": {
+      "en": "Fully negates the weapon range reduction, and makes the ship's missiles always ignore flares.",
+      "vi": "Xóa sạch mức giảm tầm bắn và giúp tên lửa của tàu luôn bỏ qua pháo sáng."
+    },
+    "hull_mods.csv::ecm::name": {
+      "en": "ECM Package",
+      "vi": "Gói ECM"
+    },
+    "hull_mods.csv::ecm::desc": {
+      "en": "When deployed in combat, grants %s/%s/%s/%s ECM rating, depending on this ship's hull size.",
+      "vi": "Khi ra trận, cộng %s/%s/%s/%s điểm ECM tùy cỡ thân tàu."
+    },
+    "hull_mods.csv::ecm::short": {
+      "en": "Increases ship's ECM rating.",
+      "vi": "Tăng điểm ECM của tàu."
+    },
+    "hull_mods.csv::escort_package::name": {
+      "en": "Escort Package",
+      "vi": "Gói Hộ Tống"
+    },
+    "hull_mods.csv::escort_package::desc": {
+      "en": "When this ship is within approximately %s su of a larger friendly vessel, increases this ship's maneuverability by %s, and top speed by %s. Also increases ballistic and energy weapon range by %s.\n\nThese bonuses are %s for destroyers when the nearby friendly is a capital ship.",
+      "vi": "Khi ở trong phạm vi %s su cạnh tàu đồng minh lớn hơn: tăng %s độ cơ động, %s tốc độ tối đa và %s tầm bắn vũ khí đạn đạo và năng lượng.\n\nVới Destroyer đi cạnh Capital, các mức tăng này là %s."
+    },
+    "hull_mods.csv::escort_package::short": {
+      "en": "Increases maneuverability, top speed, and weapon range when near larger friendly ship.",
+      "vi": "Tăng cơ động, tốc độ và tầm bắn khi đi cạnh tàu lớn hơn."
+    },
+    "hull_mods.csv::escort_package::sModDesc": {
+      "en": "Reduces damage taken by shields and armor by %s for destroyers, and by %s for cruisers.",
+      "vi": "Giảm %s sát thương lên khiên và giáp cho Destroyer, và %s cho Cruiser."
+    },
+    "hull_mods.csv::expanded_deck_crew::name": {
+      "en": "Expanded Deck Crew",
+      "vi": "Tăng Thủy Thủ Sàn Bay"
+    },
+    "hull_mods.csv::expanded_deck_crew::desc": {
+      "en": "Reduces the rate at which the fighter replacement rate decreases due to fighter losses by %s, and increases the rate at which it recovers by %s.\n\nIncreases the crew required by %s per fighter bay.",
+      "vi": "Giảm %s tốc độ tụt tỷ lệ thay thế tiêm kích khi mất tiêm kích, tăng %s tốc độ hồi phục.\n\nTăng thêm %s thủy thủ yêu cầu mỗi khoang tiêm kích."
+    },
+    "hull_mods.csv::expanded_deck_crew::short": {
+      "en": "Improves fighter replacement rate, increases crew requirements.",
+      "vi": "Hồi tiêm kích nhanh hơn, tốn thêm thủy thủ."
+    },
+    "hull_mods.csv::magazines::name": {
+      "en": "Expanded Magazines",
+      "vi": "Mở Rộng Băng Đạn"
+    },
+    "hull_mods.csv::magazines::desc": {
+      "en": "Increases the ammo capacity or the number of charges for ballistic and energy weapons by %s.",
+      "vi": "Tăng %s sức chứa đạn hoặc số lượt sử dụng của vũ khí đạn đạo và năng lượng."
+    },
+    "hull_mods.csv::magazines::short": {
+      "en": "Increases ammo/charges for ballistic and energy weapons.",
+      "vi": "Tăng đạn/lượt sử dụng cho vũ khí đạn đạo và năng lượng."
+    },
+    "hull_mods.csv::magazines::sModDesc": {
+      "en": "Increases the ammo/charge regeneration rate for ballistic and energy weapons by %s.",
+      "vi": "Tăng %s tốc độ hồi đạn/lượt sử dụng cho vũ khí đạn đạo và năng lượng."
+    },
+    "hull_mods.csv::missleracks::name": {
+      "en": "Expanded Missile Racks",
+      "vi": "Mở Rộng Giá Tên Lửa"
+    },
+    "hull_mods.csv::missleracks::desc": {
+      "en": "Increases the ammo capacity of missile weapons by %s.",
+      "vi": "Tăng %s số đạn của tên lửa."
+    },
+    "hull_mods.csv::missleracks::short": {
+      "en": "Increases missile weapon ammo.",
+      "vi": "Tăng đạn tên lửa."
+    },
+    "hull_mods.csv::missleracks::sModDesc": {
+      "en": "Reduces the rate of fire of missile weapons by %s.",
+      "vi": "Giảm %s tốc độ bắn của tên lửa."
+    },
+    "hull_mods.csv::extendedshieldemitter::name": {
+      "en": "Extended Shields",
+      "vi": "Khiên Mở Rộng"
+    },
+    "hull_mods.csv::extendedshieldemitter::desc": {
+      "en": "Increases the shield's coverage by %s degrees.",
+      "vi": "Mở rộng góc che của khiên thêm %s độ."
+    },
+    "hull_mods.csv::extendedshieldemitter::short": {
+      "en": "Increases maximum shield arc.",
+      "vi": "Mở rộng góc khiên tối đa."
+    },
+    "hull_mods.csv::extendedshieldemitter::sModDesc": {
+      "en": "Increases the shield's coverage by an additional %s degrees.",
+      "vi": "Mở rộng thêm %s độ cho góc che của khiên."
+    },
+    "hull_mods.csv::fluxcoil::name": {
+      "en": "Flux Coil Adjunct",
+      "vi": "Cuộn Flux Phụ"
+    },
+    "hull_mods.csv::fluxcoil::desc": {
+      "en": "Increases the ship's flux capacity by %s/%s/%s/%s, depending on hull size. Not as efficient as flux capacitors - most useful when added to a design that already carries the maximum possible number of capacitors.",
+      "vi": "Tăng %s/%s/%s/%s sức chứa Flux tùy cỡ thân tàu. Kém hiệu quả hơn capacitor - chỉ nên lắp khi đã lắp tối đa capacitor."
+    },
+    "hull_mods.csv::fluxcoil::short": {
+      "en": "Increases flux capacity.",
+      "vi": "Tăng sức chứa Flux."
+    },
+    "hull_mods.csv::fluxcoil::sModDesc": {
+      "en": "Increases flux capacity by a further %s/%s/%s/%s, making the coil as efficient as adding capacitors.",
+      "vi": "Tăng thêm %s/%s/%s/%s sức chứa Flux, hiệu quả ngang với gắn capacitor."
+    },
+    "hull_mods.csv::fluxdistributor::name": {
+      "en": "Flux Distributor",
+      "vi": "Bộ Phân Phối Flux"
+    },
+    "hull_mods.csv::fluxdistributor::desc": {
+      "en": "Increases the ship's flux dissipation by %s/%s/%s/%s, depending on hull size. Not as efficient as flux vents - most useful when added to a design that already carries the maximum possible number of vents.",
+      "vi": "Tăng %s/%s/%s/%s tốc độ xả Flux tùy cỡ thân tàu. Kém hiệu quả hơn flux vent - chỉ nên lắp khi đã lắp tối đa flux vent."
+    },
+    "hull_mods.csv::fluxdistributor::short": {
+      "en": "Increases flux dissipation.",
+      "vi": "Tăng tốc độ xả Flux."
+    },
+    "hull_mods.csv::fluxdistributor::sModDesc": {
+      "en": "Increases flux dissipation by a further %s/%s/%s/%s, making the distributor as efficient as adding vents.",
+      "vi": "Tăng thêm %s/%s/%s/%s tốc độ xả Flux, hiệu quả ngang với gắn thêm flux vent."
+    },
+    "hull_mods.csv::shield_shunt::name": {
+      "en": "Shield Shunt",
+      "vi": "Triệt Tiêu Khiên"
+    },
+    "hull_mods.csv::shield_shunt::desc": {
+      "en": "Removes the ship's shields. The external emitter nodes are replaced with reinforced plating, increasing the ship's armor by %s.",
+      "vi": "Tháo bỏ toàn bộ khiên của tàu. Các cụm phát bên ngoài được thay bằng tấm giáp gia cố, giúp tăng %s giáp cho tàu."
+    },
+    "hull_mods.csv::shield_shunt::short": {
+      "en": "Removes shields, increases armor.",
+      "vi": "Bỏ khiên, tăng giáp."
+    },
+    "hull_mods.csv::shield_shunt::sModDesc": {
+      "en": "Increases the ship's armor by an additional %s.",
+      "vi": "Tăng thêm %s giáp cho tàu."
+    },
+    "hull_mods.csv::frontshield::name": {
+      "en": "Makeshift Shield Generator",
+      "vi": "Máy Phát Khiên Tạm"
+    },
+    "hull_mods.csv::frontshield::desc": {
+      "en": "Installs a makeshift, inefficient shield generator on the ship. The shield emitter is locked in a forward-facing position and has a %s degree arc.",
+      "vi": "Lắp một máy phát khiên tạm bợ, hiệu suất kém lên tàu. Bộ phát khiên bị khóa cứng hướng về phía trước và có góc che phủ %s độ."
+    },
+    "hull_mods.csv::frontshield::short": {
+      "en": "Installs basic shields on shieldless ship.",
+      "vi": "Lắp khiên cơ bản cho tàu không có khiên."
+    },
+    "hull_mods.csv::missile_autoloader::name": {
+      "en": "Missile Autoloader",
+      "vi": "Tự Nạp Tên Lửa"
+    },
+    "hull_mods.csv::missile_autoloader::short": {
+      "en": "Reloads missile weapons in small missile mounts",
+      "vi": "Tự nạp lại tên lửa ở khe tên lửa nhỏ."
+    },
+    "hull_mods.csv::missile_autoloader::sModDesc": {
+      "en": "Increases the post-reload cooldown to %s seconds.",
+      "vi": "Tăng thời gian chờ sau khi nạp lại lên %s giây."
+    },
+    "hull_mods.csv::hardenedshieldemitter::name": {
+      "en": "Hardened Shields",
+      "vi": "Khiên Cường Hóa"
+    },
+    "hull_mods.csv::hardenedshieldemitter::desc": {
+      "en": "Reduces the amount of damage taken by shields by %s. Also reduces the chance that shields will be pierced by EMP arcs from weapons like the Ion Beam.",
+      "vi": "Giảm %s sát thương lên khiên. Giảm luôn tỷ lệ khiên bị tia EMP (như Ion Beam) xuyên thủng."
+    },
+    "hull_mods.csv::hardenedshieldemitter::short": {
+      "en": "Reduces damage taken by shields.",
+      "vi": "Giảm sát thương nhận vào khiên."
+    },
+    "hull_mods.csv::hardened_subsystems::name": {
+      "en": "Hardened Subsystems",
+      "vi": "Hệ Thống Phụ Cường Hóa"
+    }
+  }
+}

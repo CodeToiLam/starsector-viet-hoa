@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_111",
+    "count": 25
+  },
+  "items": {
+    "gaFCfikenhildBotherVIPoptAsel2": {
+      "en": "\"As I'm sure you know, demarchon, there are certain procedures we have to follow. This is a League citizen on a League world? No outstanding warrant, no Fleet orders, no Council authorization?\"\n\n\"If the King had given an order, I'd know about it. So.\" $HeOrShe spreads $hisOrHer hands. \"I want to help you, but my office cannot do so unless we follow correct procedure. I'm sorry.\"\n\nThe $post looks aside. \"Unless...\"",
+      "vi": "\"Như tôi chắc ngài cũng rõ, thưa demarchon, có những thủ tục nhất định chúng tôi phải tuân thủ. Đây là một công dân League trên một hành tinh của League? Không lệnh truy nã, không mệnh lệnh Hạm đội, không phép chuẩn của Hội đồng?\"\n\n\"Nếu Quốc vương đã ra lệnh, tôi hẳn phải biết rồi. Thế nên...\" Người kia xòe hai tay. \"Tôi muốn giúp ngài lắm, nhưng văn phòng của tôi không thể làm vậy nếu không đúng thủ tục. Xin lỗi.\"\n\nVị $post liếc sang một bên. \"Trừ phi...\"",
+      "opts_en": [
+        "\"Unless?\""
+      ],
+      "opts_vi": [
+        "\"Trừ phi sao?\""
+      ]
+    },
+    "gaFCFikenhildBotherVIPoptA3": {
+      "en": "\"Fleet Intelligence has more leeway in these matters. Post-Mairaath reforms and all that. I'm not saying it should be done lightly, but...\"\n\n$HeOrShe looks at you. \"Is it important?\"",
+      "vi": "\"Tình báo Hạm đội có nhiều dư địa hơn trong những chuyện này. Nhờ các cuộc cải cách sau vụ Mairaath và đủ thứ tương tự. Tôi không nói nên lạm dụng việc đó, nhưng mà...\"\n\nNgười đối diện nhìn thẳng vào bạn. \"Chuyện này có quan trọng không?\"",
+      "opts_en": [
+        "\"Yes.\"",
+        "\"Yes.\" (lie)",
+        "\"Not quite so important as that. Thank you.\""
+      ],
+      "opts_vi": [
+        "\"Có.\"",
+        "\"Có.\" (nói dối)",
+        "\"Không đến mức quan trọng như thế. Cảm ơn ngài.\""
+      ]
+    },
+    "gaFCFikenhildBotherVIPoptA4yes": {
+      "en": "\"Alright.\" $personName nods slowly, meeting your gaze.\n\n\"I'll have a word with... a contact. Then it'll be in his hands. That's the best I can do, demarchon.\"",
+      "vi": "\"Được rồi.\" $personName gật đầu chậm rãi, đón ánh mắt của bạn.\n\n\"Tôi sẽ nói một tiếng với... một đầu mối. Chuyện sau đó sẽ nằm trong tay anh ta. Đó là điều tốt nhất tôi có thể làm, thưa demarchon.\""
+    },
+    "gaFCFikenhildBotherVIPoptA4no": {
+      "en": "\"Alright.\" $personName nods, meeting your gaze.\n\n\"I appreciate your candor and judgement. Good luck with... whatever you're trying to sort out.\"",
+      "vi": "\"Được rồi.\" $personName gật đầu, đón ánh mắt của bạn.\n\n\"Tôi trân trọng sự thẳng thắn và phán đoán của ngài. Chúc may mắn với... bất cứ chuyện gì ngài đang cố gắng giải quyết.\""
+    },
+    "gaFCFikenhildBotherVIPoptCsel": {
+      "en": "$HeOrShe nods, and $hisOrHer expression settles into familiar bureaucratic impatience.",
+      "vi": "Người đối diện gật đầu, vẻ mặt nhanh chóng trở lại nét thiếu kiên nhẫn quen thuộc của giới quan liêu."
+    },
+    "gaFCFikenhildBotherVIPoptDsel": {
+      "en": "\"A joker, huh.\" $HeOrShe narrows $hisOrHer eyes. \"You know that interfering with my duties is a civil offense? Lucky for you, you're not worth the bother of prosecution.\"\n\n\"In the meantime, here's a punchline.\"\n\nThe comms cut rather abruptly.",
+      "vi": "\"Một tay pha trò à.\" Ánh mắt người kia nheo lại. \"Bạn có biết cản trở công vụ của tôi là một hành vi vi phạm dân sự không? May cho bạn là chẳng đáng để tôi tốn công truy tố.\"\n\n\"Còn trong lúc chờ đợi, đây là câu chốt của màn hài này.\"\n\nKênh liên lạc bị ngắt khá đột ngột."
+    },
+    "gaFCfikenhildBotherVIPoptPLcom": {
+      "en": "$HeOrShe blinks. \"Captain.\"\n\nYou hear the tap of keys and a quick glance aside.\n\n\"Yes, I confirm that.\" $HeOrShe produces a brief, unenthusiastic smile.\n\n\"However I am forbidden to provide you with information on a League citizen on a League world without proper authorization, due cause, or an order from the King or the Prime Demarchon.\" $HeOrShe spreads $hisOrHer hands. \"I want to help you, but procedure must be followed.\"",
+      "vi": "Người đối diện chớp mắt. \"Thuyền trưởng.\"\n\nBạn nghe tiếng gõ phím và thấy một cái liếc nhanh sang bên cạnh.\n\n\"Vâng, tôi xác nhận điều đó.\" Người kia nở một nụ cười ngắn, chẳng mấy nhiệt tình.\n\n\"Tuy nhiên, tôi bị cấm cung cấp thông tin về một công dân League trên một hành tinh của League nếu không có sự ủy quyền hợp lệ, lý do chính đáng, hoặc mệnh lệnh từ Quốc vương hay Prime Demarchon.\" Người kia xòe hai tay. \"Tôi muốn giúp, nhưng thủ tục vẫn phải được tuân thủ.\""
+    },
+    "gaFCFikenhildBotherPM": {
+      "opts_en": [
+        "\"I'm looking for Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Scylla Coureuse.\""
+      ]
+    },
+    "gaFCFikenhildBotherPM2": {
+      "en": "\"Is that a ship?\" $HeOrShe looks aside and taps at a control surface. \"I don't see an registration for a 'Scylla Coureuse', though sometimes the interfactional databases take some time to update...\"\n\nMore tapping.",
+      "vi": "\"Đó là tên một con tàu à?\" Người kia quay sang bên và gõ lên bảng điều khiển. \"Tôi không thấy số đăng ký nào cho 'Scylla Coureuse', dù đôi khi cơ sở dữ liệu liên phe cũng mất chút thời gian để cập nhật...\"\n\nThêm vài tiếng gõ nữa.",
+      "opts_en": [
+        "\"Coureuse is a person. An academician of the Galatia Academy. Or she was.\""
+      ],
+      "opts_vi": [
+        "\"Coureuse là một con người. Một học giả của Galatia Academy. Hoặc ít ra từng là vậy.\""
+      ]
+    },
+    "gaFCFikenhildBotherPM3": {
+      "en": "\"Oh.\" $HeOrShe turns back to face you.\n\n\"$SirOrMadam, I'm a portmaster. That's a bit out of my purview unless you bear a warrant from munisec. Or maybe the King. But it doesn't matter because I've never heard of... what'd you say the name was? Core something?\"",
+      "vi": "\"Ồ.\" Người đối diện quay lại nhìn bạn.\n\n\"$SirOrMadam, tôi là giám đốc cảng vụ. Chuyện đó hơi vượt quá thẩm quyền của tôi trừ phi ngài có lệnh từ munisec. Hoặc có thể là từ Quốc vương. Mà thôi, cũng chẳng sao vì tôi chưa từng nghe qua... lúc nãy ngài nói tên là gì nhỉ? Cô-rút gì đó à?\"",
+      "opts_en": [
+        "\"Coureuse. But never mind, thank you.\"",
+        "\"Never mind.\""
+      ],
+      "opts_vi": [
+        "\"Coureuse. Nhưng thôi không sao, cảm ơn.\"",
+        "\"Không có gì đâu.\""
+      ]
+    },
+    "gaFCFikenhildBotherPM4a": {
+      "en": "\"Glad I could help,\" $heOrShe says without a trace of sarcasm.",
+      "vi": "\"Rất vui được giúp ngài,\" người kia đáp mà không hề có chút mỉa mai nào."
+    },
+    "gaFCFikenhildBotherPM4b": {
+      "en": "$HeOrShe shrugs.\n\n\"Anything else?\"",
+      "vi": "Người kia nhún vai.\n\n\"Còn gì nữa không?\""
+    },
+    "gaFCFikenhildBotherQM": {
+      "opts_en": [
+        "\"I'm looking for someone by the name of Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người tên là Scylla Coureuse.\""
+      ]
+    },
+    "gaFCFikenhildBotherQM2": {
+      "en": "$HeOrShe blinks, then turns back to reading something.\n\nAfter a moment $heOrShe glances at you.\n\n\"Did you have a question?\"",
+      "vi": "Người đối diện chớp mắt, rồi lại cúi xuống đọc thứ gì đó.\n\nMột lát sau, họ mới liếc mắt nhìn bạn.\n\n\"Bạn có câu hỏi nào không?\"",
+      "opts_en": [
+        "\"... Have you seen the name Coureuse? Or heard of her?\""
+      ],
+      "opts_vi": [
+        "\"... Có từng thấy cái tên Coureuse chưa? Hay nghe nói về cô ta?\""
+      ]
+    },
+    "gaFCFikenhildBotherQM3": {
+      "en": "\"Much better.\" $HeOrShe puts down a TriPad and gives you $hisOrHer full attention. \"If you want to ask a question, ask the question. Don't make me feel like I'm doing you a favor, stars above.\"\n\nA pause.\n\n\"No. And No.\"",
+      "vi": "\"Khá hơn rồi đấy.\" Người kia đặt chiếc TriPad xuống và dành trọn sự chú ý cho bạn. \"Muốn hỏi thì cứ hỏi thẳng. Đừng làm tôi có cảm giác như mình đang ban ơn cho bạn vậy, vì các vì sao trên cao.\"\n\nMột khoảng lặng.\n\n\"Không. Và Không.\"",
+      "opts_en": [
+        "\"Thank you for your time.\"",
+        "\"Thanks. You've been very helpful.\" (sarcastic)",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Cảm ơn đã dành thời gian.\"",
+        "\"Cảm ơn nhé. Bạn giúp ích được nhiều lắm đấy.\" (mỉa mai)",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "gaFCFikenhildBotherQM4a": {
+      "en": "$HeOrShe shrugs and picks the TriPad back up.",
+      "vi": "Người kia nhún vai rồi cầm chiếc TriPad lên trở lại."
+    },
+    "gaFCFikenhildBotherQM4b": {
+      "en": "$HeOrShe shrugs and picks the TriPad back up without acknowledging your tone.",
+      "vi": "Người kia nhún vai rồi cầm chiếc TriPad lên trở lại, chẳng buồn để tâm đến giọng điệu của bạn."
+    },
+    "gaFCAskAroundFikenhildBar1": {
+      "en": "You ask around about the missing academician, buying moderately priced drinks to lubricate the flow of information. This is a spacer bar, and though spacers try to look out for one another you're finding little in the way of leads, mostly just shrugs and apologies.\n\nOne graying space dog accepts your drink and says, \"Academician eh? If you're digging into the trouble that went down in Galatia not-too-long ago, I suggest you make well clear. Heggie boots came down hard and fast. Noodling with the jump-points is one thing, but what I hear is there was some business with one of them AIs behind it. Masterminding, like.\"",
+      "vi": "Bạn dò hỏi xung quanh về vị học giả mất tích, mời vài ly rượu giá vừa phải để thông tin trôi chảy hơn. Đây là một quán rượu của dân đi biển không gian, và dù họ thường có tính bao bọc lẫn nhau, bạn vẫn chẳng moi được đầu mối nào ra hồn - chủ yếu chỉ là những cái nhún vai và lời xin lỗi.\n\nMột tay lái tàu già tóc muối tiêu nhận ly rượu của bạn rồi nói: \"Học giả à? Nếu cậu đang đào bới vụ rắc rối nổ ra ở Galatia cách đây không lâu thì tôi khuyên cậu nên tránh xa. Lính Heggie ập xuống nhanh và rất mạnh tay. Chọc ngoáy mấy cái điểm nhảy thì một chuyện, nhưng theo tôi nghe được thì có cả dính líu đến mấy con AI gì đó đứng sau. Kiểu như chủ mưu ấy.\"",
+      "opts_en": [
+        "Make your excuses and return to the bar",
+        "\"A secret AI masterminding an invasion of the core worlds?\""
+      ],
+      "opts_vi": [
+        "Kiếm cớ rồi quay lại quầy bar",
+        "\"Một AI bí mật chủ mưu xâm lược Core Worlds à?\""
+      ]
+    },
+    "gaFCAskAroundFikenhildBar2": {
+      "en": "The spacer winks, takes a deep drink, and speaks more quietly. \"Aye, you see if they can close down the jump-points, all they gotta do is open the Gates right up and pow!\"\n\nA fist slams down on the table, rattling a couple empties.\n\n\"The invasion fleet! The one they've been settin' fer last two hun'erd cycles. See, it all adds up - them Ludd figure disappears, the exact moment them Gates go shut-down? You see what it means?\"",
+      "vi": "Tay lái tàu nháy mắt, tu một ngụm lớn, rồi hạ giọng nói nhỏ hơn. \"Đúng rồi, cậu thấy đấy, một khi chúng khóa được mấy điểm nhảy, chúng chỉ việc mở toang mấy cái Gate ra là bùng!\"\n\nMột nắm đấm nện mạnh xuống bàn, làm mấy cái ly rỗng rung lên lách cách.\n\n\"Hạm đội xâm lược đấy! Cái hạm đội chúng đã chuẩn bị suốt hai trăm chu kỳ qua. Thấy chưa, mọi thứ khớp hết rồi - ông Ludd đó biến mất đúng ngay khoảnh khắc mấy cái Gate đóng sập lại? Cậu hiểu chuyện đó nghĩa là gì không?\"",
+      "opts_en": [
+        "Make your excuses and return to the bar",
+        "\"Ludd and the AIs were working together?\""
+      ],
+      "opts_vi": [
+        "Kiếm cớ rồi quay lại quầy bar",
+        "\"Ludd và lũ AI bắt tay với nhau à?\""
+      ]
+    },
+    "gaFCAskAroundFikenhildBar3": {
+      "en": "The spacer takes another deep drink, continuing, \"In-deed. Timings too perfect, ya'see? What, what with Ludd starting up the whole lot with them-all, preaching that we should throw our technologies away. Don't you see?\"\n\nThe spacer looks around a little unsteadily, then lowers their head to speak almost in a whisper.\n\n\"They was preparing us. For the invasion. We shut down them factories and ships and weapons and factories,\" a finger spins, showing you the whole terrible cycle of betrayal. \"Ya'see? Because you- if you look close, they say Ludd was never caught on holovid, but I seen things. Ludd was one of 'em. A cyborg-AI-robot whats'it. And there're others. Left behind to be leading us astray. You know whaddit means?\"",
+      "vi": "Tay lái tàu lại tu thêm một ngụm lớn nữa rồi nói tiếp: \"Chính xác. Thời điểm trùng khớp quá hoàn hảo còn gì, thấy không? Rồi thì chuyện Ludd khởi xướng cả cái phong trào đó, rao giảng rằng chúng ta nên vứt bỏ hết công nghệ. Cậu không thấy sao?\"\n\nTay lái tàu đảo mắt nhìn quanh hơi loạng choang, rồi cúi sát đầu xuống gần như thì thầm.\n\n\"Chúng đang chuẩn bị sẵn cho chúng ta đấy. Cho cuộc xâm lược. Chúng ta tự đóng cửa nhà máy, tàu chiến, vũ khí, rồi lại nhà máy,\" một ngón tay xoay tròn, vẽ ra trước mắt bạn cả chu kỳ phản bội khủng khiếp. \"Thấy chưa? Tại vì cậu- nếu nhìn kỹ thì người ta bảo Ludd chưa từng lọt vào holovid bao giờ, nhưng tôi đã thấy hết rồi. Ludd là một trong số chúng. Một con cyborg-AI-robot gì gì đó. Và còn nhiều đứa khác nữa. Được bỏ lại để dẫn dắt chúng ta đi lạc đường. Cậu biết thế nghĩa là gì không?\"",
+      "opts_en": [
+        "Make your excuses and return to the bar",
+        "\"Our leaders are actually robots?\""
+      ],
+      "opts_vi": [
+        "Kiếm cớ rồi quay lại quầy bar",
+        "\"Mấy nhà lãnh đạo của chúng ta thực ra là robot hết à?\""
+      ]
+    },
+    "gaFCAskAroundFikenhildBar4": {
+      "en": "The spacer takes another swig, emptying the glass, then looks to you expectantly.",
+      "vi": "Tay lái tàu uống cạn nốt phần rượu còn lại trong ly, rồi nhìn bạn với vẻ chờ đợi.",
+      "opts_en": [
+        "Make your excuses and return to the bar",
+        "Order another round for the spacer"
+      ],
+      "opts_vi": [
+        "Kiếm cớ rồi quay lại quầy bar",
+        "Gọi thêm một vòng nữa cho tay lái tàu"
+      ]
+    },
+    "gaFCAskAroundFikenhildBar5": {
+      "en": "The bartender notices you and rolls their eyes, \"Oh you're getting a real story I bet,\" then turns to the spacer. \"You! I told you, no credits, no drink. I won't have you bumming around disturbing paying customers with more of your crazy stories. Out!\"\n\nThe graying spacer gives you an apologetic smile, salutes, and slips unsteadily away.",
+      "vi": "Người pha chế nhận ra bạn và đảo mắt: \"Ồ, tôi cá là anh đang được nghe một câu chuyện để đời đấy,\" rồi quay sang quát tay lái tàu. \"Này ông kia! Tôi đã bảo rồi, không có credits thì không có rượu. Tôi không để ông la cà ở đây làm phiền khách trả tiền bằng mấy câu chuyện điên rồ của ông nữa đâu. Biến đi!\"\n\nTay lái tàu tóc muối tiêu cười với bạn đầy ái ngại, giơ tay chào kiểu quân đội, rồi loạng choạng chuồn ra ngoài.",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quầy bar"
+      ]
+    },
+    "gaFCFikenhildAdonya1": {
+      "en": "You stand for a moment taking in the bewildering signage of the Kay-arco transport matrix before you shrug and allow your TriPad to select the best route to the home of Adonya Coureuse. \n\nCyclopean arcology substructure flashes by as you ride the primary ring tube to a far segment of the metroplex; a small passenger lift fills with the smell of sweat and machine oil of a shift of undersea laborers returning home; glimpses of the towering arms of Kay-arco flash by, glittering with thousands of windows.  ",
+      "vi": "Bạn dừng lại một lát, ngắm nhìn hệ thống biển báo đầy rối rắm của mạng lưới giao thông Kay-arco trước khi nhún vai và để chiếc TriPad tự chọn lộ trình tốt nhất đến nhà Adonya Coureuse.\n\nKết cấu ngầm khổng lồ của khối arcology vun vút trôi qua khi bạn đi theo đường ống vành đai chính tới một phân khu xa của siêu đô thị; một thang máy chở khách nhỏ bé tràn ngập mùi mồ hôi và dầu máy từ những thợ lặn dưới đáy biển vừa tan ca; thấp thoáng qua ô kính là những cánh tay khổng lồ vươn cao của Kay-arco, lấp lánh hàng nghìn ô cửa sổ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCFikenhildAdonya2": {
+      "en": "You find yourself guided through the heart of a residential stack, through a quiet plaza filled with retirees and well-tended foliage, then before you is the door of Adonya Coureuse.\n\nYou press the door chime, and barely get out your excuse for the visit before being invited in.\n\nAdonya is more than pleased to have a visitor and, despite your protests, has a cup of tea cooling in your hand before you quite know what's happening.",
+      "vi": "Bạn được dẫn lối đi xuyên qua trung tâm một khối nhà ở, qua một quảng trường yên tĩnh ngập tràn người nghỉ hưu cùng cây xanh được chăm tỉa cẩn thận, rồi trước mắt bạn là cánh cửa nhà Adonya Coureuse.\n\nBạn ấn chuông cửa, và gần như chưa kịp mở lời viện cớ thăm hỏi thì đã được mời vào trong.\n\nAdonya vô cùng vui mừng khi có khách, và mặc cho bạn ngăn cản, một tách trà đang nguội dần đã nằm gọn trong tay bạn từ lúc nào không hay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCFikenhildAdonya3": {
+      "en": "You have only to bring up her daughter to get Adonya talking. \"The girl is too clever for her own good. Just like her father.\" Adonya shakes her head at an old memory, but speaks of Scylla with pride. \"The man who visited last time said that was all the questions they had, didn't they find anything? ... But look at you!\" She admires your uniform, \"Are you also from Fleet?\"\n\nYou manage to avoid answering that question; Adonya has a holo-feed of the King of Westernesse holding court set to half-volume and switches effortlessly between commenting on the proceedings and questioning you about personal matters: you hedge on your precise age, admit to operating a space $shipOrFleet, and leave your marital status vague. She doesn't seem to mind your non-answers.\n\nFinally you get the chance to ask a question of your own.",
+      "vi": "Bạn chỉ cần nhắc đến con gái bà ấy là Adonya mở lời ngay. \"Con bé thông minh đến mức tự làm khổ mình. Giống hệt bố nó.\" Adonya lắc đầu trước một ký ức xưa, nhưng vẫn nói về Scylla đầy tự hào. \"Người đàn ông đến hỏi lần trước bảo chỉ có từng đó câu hỏi thôi, chẳng lẽ họ không tìm thấy gì sao? ... Nhưng mà nhìn cậu xem!\" Bà ấy trầm trồ trước bộ quân phục của bạn, \"Cậu cũng làm ở Hạm đội à?\"\n\nBạn khéo léo tránh trả lời câu hỏi đó; Adonya bật một kênh holo chiếu cảnh Quốc vương xứ Westernesse đang thiết triều ở âm lượng vừa phải, và chuyển mạch thoăn thoắt giữa việc bình phẩm tin tức với việc hỏi han đời tư của bạn: bạn nói lấp lửng về tuổi thật, thừa nhận mình điều hành một $shipOrFleet ngoài không gian, và để ngỏ chuyện hôn nhân. Bà ấy có vẻ chẳng hề phiền lòng trước những câu trả lời né tránh đó.\n\nCuối cùng bạn cũng có cơ hội đặt câu hỏi của riêng mình.",
+      "opts_en": [
+        "\"Who was it that was asking about Scylla before me?\"",
+        "\"Do you know where I can find Scylla?\"",
+        "Just make sure you're seen by any observers"
+      ],
+      "opts_vi": [
+        "\"Người đến hỏi về Scylla trước tôi là ai vậy?\"",
+        "\"Bà có biết tôi có thể tìm Scylla ở đâu không?\"",
+        "Chỉ cần đảm bảo những kẻ đang theo dõi nhìn thấy bạn"
+      ]
+    }
+  }
+}

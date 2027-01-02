@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_304",
+    "count": 70
+  },
+  "items": {
+    "resupplyOpenComms": {
+      "en": "\"Good to see you, $playerSirOrMadam,\" $PersonLastName says with a grin.\n\n\"We've got holds filled with everything your $shipOrFleet could possibly need. Just give the order and we'll begin cargo transfer.\"",
+      "vi": "\"Rất vui được gặp ngài, $playerSirOrMadam,\" $PersonLastName nói với nụ cười tươi.\n\n\"Khoang hàng chúng tôi chất đầy mọi thứ $shipOrFleet của ngài có thể cần. Chỉ cần ra lệnh là chúng tôi bắt đầu chuyển hàng ngay.\"",
+      "opts_en": [
+        "\"You may begin the transfer, $rank.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Bắt đầu chuyển hàng đi, $rank.\"",
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "resupplyOpenCommsAlreadyGave": {
+      "en": "\"Bright stars, $playerSirOrMadam,\" $Rank $PersonLastName says.\n\n\"We've given you all we've got, captain. You'll see us burning back to base before you know it.\"",
+      "vi": "\"Sao trời sáng rõ, $playerSirOrMadam,\" $Rank $PersonLastName nói.\n\n\"Chúng tôi đã giao hết những gì có trong tay rồi, thuyền trưởng. Chẳng mấy chốc chúng tôi sẽ Burn về căn cứ.\"",
+      "opts_en": [
+        "\"Want to make a few credits on the side? (sell)",
+        "\"Burn bright, $rank.\""
+      ],
+      "opts_vi": [
+        "\"Muốn kiếm thêm ít credits không? (bán)\"",
+        "\"Chúc $rank Burn thuận lợi.\""
+      ]
+    },
+    "csf_giveResourcesSel": {
+      "en": "\"Aye captain, it'll be my pleasure,\" $heOrShe says.\n\nBefore long your primary bridge display is overwhelmed by a swarm of cargo drones and teams of their zero-g trained handlers. Your operations chief oversees this process of controlled chaos with cool efficiency and reports the transfer completed before even a single shift has elapsed. ",
+      "vi": "\"Rõ thuyền trưởng, rất hân hạnh,\" người đó nói.\n\nChẳng mấy chốc màn hình chính đài chỉ huy tràn ngập bầy drone vận tải cùng các đội điều phối viên huấn luyện trong môi trường không trọng lực. Sĩ quan tác chiến của bạn điều hành cảnh hỗn loạn có kiểm soát ấy thật bình tĩnh và hiệu quả, rồi báo hoàn tất chuyển hàng trước cả khi hết một ca trực.",
+      "opts_en": [
+        "\"Want to make a few credits on the side? (sell)",
+        "\"Thank you. Burn bright, $rank.\""
+      ],
+      "opts_vi": [
+        "\"Muốn kiếm thêm ít Credits không? (bán)\"",
+        "\"Cảm ơn. Chúc $rank Burn thuận lợi.\""
+      ]
+    },
+    "csf_sellStuffOptResupplyFleet": {
+      "opts_en": [
+        "\"Want to make some credits on the side? I need to offload extra cargo.\""
+      ],
+      "opts_vi": [
+        "\"Muốn kiếm thêm credits không? Tôi cần bán bớt hàng dư.\""
+      ]
+    },
+    "csf_sellStuffOptOther": {
+      "opts_en": [
+        "\"Heading back to the core soon? I could sell you some cargo.\""
+      ],
+      "opts_vi": [
+        "\"Sắp quay về Core Worlds à? Tôi có thể bán ít hàng cho anh.\""
+      ]
+    },
+    "sellStuffToFleetSelSupport": {
+      "en": "\"I'd be more than pleased to, $playerSirOrMadam,\" says $personLastName.\n\n\"Considering you financed this operation, my overhead is low. I can offer more reasonable rates for extra cargo than your usual scavenger.\"",
+      "vi": "\"Tôi rất sẵn lòng, $playerSirOrMadam,\" $personLastName nói.\n\n\"Vì ngài tài trợ cho chiến dịch này nên chi phí vận hành của tôi thấp. Tôi có thể đưa ra mức giá hợp lý cho hàng hóa dư thừa hơn hẳn đám trục vớt thông thường.\"",
+      "opts_en": [
+        "Select goods to transfer",
+        "\"Perhaps another time.\""
+      ],
+      "opts_vi": [
+        "Chọn hàng hóa để chuyển",
+        "\"Để dịp khác vậy.\""
+      ]
+    },
+    "sellStuffToFleetSelScav": {
+      "en": "\"Why, sure, sure. Always happy to help out a fellow spacer.\"\n\n$PersonLastName makes a very understanding expression, then adds \"You'll appreciate, I'm sure, that with the price of fuel and risk of piracy, I'm forced to offer somewhat lower than market rates...\"",
+      "vi": "\"Ồ, được chứ, được chứ. Lúc nào cũng vui được giúp đỡ một anh em vũ trụ.\"\n\n$PersonLastName ra vẻ vô cùng thông cảm, rồi nói thêm: \"Chắc anh cũng hiểu, với giá nhiên liệu và nguy cơ hải tặc thế này, tôi buộc phải trả giá thấp hơn thị trường một chút...\"",
+      "opts_en": [
+        "Select goods to transfer",
+        "\"Perhaps another time.\""
+      ],
+      "opts_vi": [
+        "Chọn hàng hóa để chuyển",
+        "\"Để dịp khác vậy.\""
+      ]
+    },
+    "sellStuffToFleetSelScavHostile": {
+      "en": "$HeOrShe sucks air between $hisOrHer teeth.\n\n\"Normally I would,\" $heOrShe says. \"But I hate your guts. So, no.\"",
+      "vi": "Người đó rít nhẹ qua kẽ răng.\n\n\"Bình thường thì tôi đồng ý ngay,\" đối phương nói. \"Nhưng tôi ghét cay ghét đắng ngươi. Nên, không.\"",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "SellToFleetFinishedSupport": {
+      "en": "\"Pleasure doin' business, $playerSirOrMadam.\"\nOR\n\"Good dealings, $playerSirOrMadam.\"",
+      "vi": "\"Rất vui được làm ăn với $playerSirOrMadam.\"\nOR\n\"Giao dịch thành công, $playerSirOrMadam.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SellToFleetFinishedScav": {
+      "en": "\"Pleasure doin' business, captain.\"\nOR\n\"Good dealings, captain.\"",
+      "vi": "\"Rất vui được làm ăn với thuyền trưởng.\"\nOR\n\"Giao dịch thành công, thuyền trưởng.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "taskForceOpenComms": {
+      "en": "\"Comms open, $playerSirOrMadam,\" says $Rank $PersonLastName says with a salute. \n\n\"My fleet is at your command.\"",
+      "vi": "\"Kênh liên lạc đã mở, $playerSirOrMadam,\" $Rank $PersonLastName chào điều lệnh.\n\n\"Hạm đội của tôi sẵn sàng nhận lệnh.\""
+    },
+    "taskForceOpenCommsReturn": {
+      "en": "\"Comms open, $playerSirOrMadam,\" says $Rank $PersonLastName with a salute. \n\n\"We've reached our operational limit, fleet is returning to base.\"",
+      "vi": "\"Kênh liên lạc đã mở, $playerSirOrMadam,\" $Rank $PersonLastName chào điều lệnh.\n\n\"Chúng tôi đã chạm giới hạn hoạt động, hạm đội đang quay về căn cứ.\"",
+      "opts_en": [
+        "\"Burn bright, $rank.\""
+      ],
+      "opts_vi": [
+        "\"Chúc $rank Burn thuận lợi.\""
+      ]
+    },
+    "taskForceOptionsFollow": {
+      "opts_en": [
+        "\"I want you to follow my $shipOrFleet.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn anh đi theo $shipOrFleet của tôi.\""
+      ]
+    },
+    "taskForceOptionsStay": {
+      "opts_en": [
+        "\"Hold position at this location.\""
+      ],
+      "opts_vi": [
+        "\"Giữ nguyên vị trí tại đây.\""
+      ]
+    },
+    "taskForceOptionsExtend": {
+      "opts_en": [
+        "Make arrangements for the fleet's operating time to be extended by 60 days"
+      ],
+      "opts_vi": [
+        "Sắp xếp kéo dài thời gian hoạt động của hạm đội thêm 60 ngày"
+      ]
+    },
+    "taskForceOptionsCutComms": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "csf_followMeSel": {
+      "en": "\"Affirmative, we'll match course.\"",
+      "vi": "\"Rõ, chúng tôi sẽ bám sát hành trình.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "csf_staySel": {
+      "en": "\"Understood, we'll maintain position.\"",
+      "vi": "\"Rõ, chúng tôi sẽ giữ nguyên vị trí.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "csf_extendSel": {
+      "en": "\"Aye, captain,\" $heOrShe says. \"We'll have to ration some supplies and it'll be a tight burn back to base, but we should be able to maintain similar combat readiness for another 60 days.\"",
+      "vi": "\"Rõ, thuyền trưởng,\" người đó nói. \"Chúng tôi sẽ phải dè sẻn một ít vật tư, nên chuyến Burn về căn cứ sẽ khá chật vật, nhưng vẫn có thể duy trì mức sẵn sàng chiến đấu tương đương thêm 60 ngày nữa.\""
+    },
+    "DEVplayerColonyMenuOpt": {
+      "opts_en": [
+        ">> (dev) player colony dev/test options"
+      ],
+      "opts_vi": [
+        ">> (dev) player colony dev/test options"
+      ]
+    },
+    "SD7SleoToOwnColonyDEV": {
+      "opts_en": [
+        "Give player Leonidas and set not resolved (to test)"
+      ],
+      "opts_vi": [
+        "Give player Leonidas and set not resolved (to test)"
+      ]
+    },
+    "DEVplayerColonyMenuBack": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi": [
+        "Quay lại"
+      ]
+    },
+    "SD7SleoToOwnColonyDEVsel": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVqarasOpt": {
+      "opts_en": [
+        ">> (dev) Qaras / K-O Jove / player weapon test options"
+      ],
+      "opts_vi": [
+        ">> (dev) Qaras / K-O Jove / player weapon test options"
+      ]
+    },
+    "DEVqarasOptSel": {
+      "opts_en": [
+        "Show K-O Jove",
+        "Set player chose to talk to Jove re Macario post Askonia Crisis 2",
+        "Set AskoniaStandoffCompleted to true so you can hunt down Macario",
+        "CHOOSE YOUR WEAPON",
+        "Set Reynard Hannan 'gift' of Macario to true",
+        "unset Jove away",
+        "Back"
+      ],
+      "opts_vi": [
+        "Show K-O Jove",
+        "Set player chose to talk to Jove re Macario post Askonia Crisis 2",
+        "Set AskoniaStandoffCompleted to true so you can hunt down Macario",
+        "CHOOSE YOUR WEAPON",
+        "Set Reynard Hannan 'gift' of Macario to true",
+        "unset Jove away",
+        "Quay lại"
+      ]
+    },
+    "DEVqarasUnsetJoveAway": {
+      "en": "done",
+      "vi": "done"
+    },
+    "DEVqarasReynardGift": {
+      "en": "Done. If you jump immediately to talking to K-O Jove, it's as if Reynard sent you here after a post-SDR conversation.",
+      "vi": "Done. If you jump immediately to talking to K-O Jove, it's as if Reynard sent you here after a post-SDR conversation."
+    },
+    "DEVqarasShowKOJove": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVqarasSetJoveMacarioSel": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVqarasSetAskoniaStandoffDone": {
+      "en": "Done.\n\nIf you haven't actually finished the Askonia Crisis 2, this WILL mess with things. This is ONLY to be used to test SDSW / Spiders Web",
+      "vi": "Done.\n\nIf you haven't actually finished the Askonia Crisis 2, this WILL mess with things. This is ONLY to be used to test SDSW / Spiders Web"
+    },
+    "DEVqarasChooseWeapon": {
+      "en": "What'll it be, pardner?\n\n(any previous selection will be automatically unset)",
+      "vi": "What'll it be, pardner?\n\n(any previous selection will be automatically unset)",
+      "opts_en": [
+        "Grenades",
+        "Pistol",
+        "Knife",
+        "Poison Spray",
+        "Monofiliment Wire",
+        "None",
+        "Sword"
+      ],
+      "opts_vi": [
+        "Grenades",
+        "Pistol",
+        "Knife",
+        "Poison Spray",
+        "Monofiliment Wire",
+        "None",
+        "Sword"
+      ]
+    },
+    "DEVqarasChooseGrenade": {
+      "en": "selected GRENADES",
+      "vi": "selected GRENADES"
+    },
+    "DEVqarasChoosePistol": {
+      "en": "selected PISTOL",
+      "vi": "selected PISTOL"
+    },
+    "DEVqarasChooseKnife": {
+      "en": "selected KNIFE",
+      "vi": "selected KNIFE"
+    },
+    "DEVqarasChooseSpray": {
+      "en": "selected SPRAY",
+      "vi": "selected SPRAY"
+    },
+    "DEVqarasChooseWire": {
+      "en": "selected WIRE",
+      "vi": "selected WIRE"
+    },
+    "DEVqarasChooseNone": {
+      "en": "selected NONE",
+      "vi": "selected NONE"
+    },
+    "DEVqarasChooseSword": {
+      "en": "selected SWORD",
+      "vi": "selected SWORD"
+    },
+    "DEVretirementTestsOption": {
+      "opts_en": [
+        ">> (dev) retirement test options"
+      ],
+      "opts_vi": [
+        ">> (dev) retirement test options"
+      ]
+    },
+    "DEVretirementTestParent": {
+      "opts_en": [
+        "test retirement dialog as if via Ext Mode",
+        "test retirement dialog as if via Historian",
+        "set good rep with all factions and all misc flags",
+        "set Luddic Faithful max (mutually exclusive)",
+        "set Luddic Pather max (mutually exclusive) ",
+        "set Gens Hannan favor (mutually exclusive)",
+        "set Gens Kato favor (mutually exclusive)",
+        "set Gens Yaribay favor (mutually exclusive)",
+        "Leave"
+      ],
+      "opts_vi": [
+        "test retirement dialog as if via Ext Mode",
+        "test retirement dialog as if via Historian",
+        "set good rep with all factions and all misc flags",
+        "set Luddic Faithful max (mutually exclusive)",
+        "set Luddic Pather max (mutually exclusive) ",
+        "set Gens Hannan favor (mutually exclusive)",
+        "set Gens Kato favor (mutually exclusive)",
+        "set Gens Yaribay favor (mutually exclusive)",
+        "Rời đi"
+      ]
+    },
+    "DEVretirementFlagsA": {
+      "en": "Set everything for you.\n\nRemember:\n- faction commissions are still up to you.\n- Persean League membership is also up to you\n- having 1 or more colonies is also on you",
+      "vi": "Set everything for you.\n\nRemember:\n- faction commissions are still up to you.\n- Persean League membership is also up to you\n- having 1 or more colonies is also on you"
+    },
+    "DEVretirementFlagsHannan": {
+      "en": "Done. Gens Hannan 4 ever.\nMake sure you're commission w/ PL btw",
+      "vi": "Done. Gens Hannan 4 ever.\nMake sure you're commission w/ PL btw"
+    },
+    "DEVretirementFlagsKato": {
+      "en": "Done. Gens Kato 4 ever.\nMake sure you're commission w/ PL btw",
+      "vi": "Done. Gens Kato 4 ever.\nMake sure you're commission w/ PL btw"
+    },
+    "DEVretirementFlagsYaribay": {
+      "en": "Done. Gens Yaribay 4 ever.\nMake sure you're commission w/ PL btw",
+      "vi": "Done. Gens Yaribay 4 ever.\nMake sure you're commission w/ PL btw"
+    },
+    "DEVretirementTest": {
+      "en": "It's time to face it, you are not what you once were.\n\nThe cycles wear on you. Combat maneuvers jar your creaking bones and your skin is tanned by the radiation of distant stars whose light grows dimmer in your eyes.\n\nBut the things you have seen! The works of dead empires, the fresh faces of green crew on their first op; tactical lasers glittering in the debris of forgotten battles.\n\nYou've lived a life beyond the imagination of the planet-bound. But it is a life hard-lived.",
+      "vi": "Đã đến lúc phải đối mặt với sự thật, bạn không còn như xưa nữa.\n\nNhững chu kỳ đè nặng lên bạn. Các pha cơ động chiến đấu làm xương cốt kêu răng rắc và làn da bạn sạm đi vì bức xạ từ những vì sao xa xôi mà ánh sáng ngày một mờ dần trong mắt bạn.\n\nNhưng những gì bạn đã chứng kiến! Công trình của những đế chế đã diệt vong, gương mặt non nớt của thủy thủ mới trong nhiệm vụ đầu tiên; những tia laser chiến thuật lấp lánh giữa mảnh vỡ của các trận chiến bị lãng quên.\n\nBạn đã sống một cuộc đời vượt xa trí tưởng tượng của những kẻ bị trói buộc trên mặt đất. Nhưng đó là một cuộc đời đầy khắc nghiệt.",
+      "opts_en": [
+        "Choose somewhere to retire gracefully",
+        "No! It does not have to end"
+      ],
+      "opts_vi": [
+        "Chọn một nơi để nghỉ hưu thanh thản",
+        "Không! Mọi thứ không nhất thiết phải kết thúc"
+      ]
+    },
+    "DEVretirementTestH": {
+      "en": "Your story could end here, starfarer. You can retire, enjoy yourself, and finally rest.\n\nThe question is, where and how?",
+      "vi": "Câu chuyện của bạn có thể khép lại tại đây, người du hành giữa các vì sao. Bạn có thể nghỉ hưu, tận hưởng cuộc sống và cuối cùng được nghỉ ngơi.\n\nCâu hỏi là, ở đâu và như thế nào?"
+    },
+    "BeginRetirement": {
+      "en": "It's time to face it, you are not what you once were.\n\nThe cycles wear on you. Combat maneuvers jar your creaking bones and your skin is tanned by the radiation of distant stars whose light grows dimmer in your eyes.\n\nBut the things you have seen! Death to wonder; the works of dead empires and fresh faces green crew on their first op; tactical lasers glittering in the debris of forgotten battles.\n\nYou've lived a life beyond the imagination of the planet-bound. But it is a life hard-lived.",
+      "vi": "Đã đến lúc phải đối mặt với sự thật, bạn không còn như xưa nữa.\n\nNhững chu kỳ đè nặng lên bạn. Các pha cơ động chiến đấu làm xương cốt kêu răng rắc và làn da bạn sạm đi vì bức xạ từ những vì sao xa xôi mà ánh sáng ngày một mờ dần trong mắt bạn.\n\nNhưng những gì bạn đã chứng kiến! Từ chết chóc đến kỳ quan; công trình của những đế chế đã diệt vong và gương mặt non nớt của thủy thủ mới trong nhiệm vụ đầu tiên; những tia laser chiến thuật lấp lánh giữa mảnh vỡ của các trận chiến bị lãng quên.\n\nBạn đã sống một cuộc đời vượt xa trí tưởng tượng của những kẻ bị trói buộc trên mặt đất. Nhưng đó là một cuộc đời đầy khắc nghiệt.",
+      "opts_en": [
+        "Choose somewhere to retire gracefully",
+        "No! It does not have to end"
+      ],
+      "opts_vi": [
+        "Chọn một nơi để nghỉ hưu thanh thản",
+        "Không! Mọi thứ không nhất thiết phải kết thúc"
+      ]
+    },
+    "retire_gracefullySel": {
+      "en": "Your story can end here, starfarer. It's time to enjoy your retirement.\n\nThe question is, where and how?",
+      "vi": "Câu chuyện của bạn có thể khép lại tại đây, người du hành giữa các vì sao. Đã đến lúc tận hưởng quãng đời nghỉ hưu rồi.\n\nCâu hỏi là, ở đâu và như thế nào?"
+    },
+    "retire_optionOwn": {
+      "opts_en": [
+        "Settle down as leader of your colony"
+      ],
+      "opts_vi": [
+        "An cư với tư cách lãnh đạo thuộc địa của bạn"
+      ]
+    },
+    "retire_optionOwnPlural": {
+      "opts_en": [
+        "Settle down as leader of your colonies"
+      ],
+      "opts_vi": [
+        "An cư với tư cách lãnh đạo các thuộc địa của bạn"
+      ]
+    },
+    "retire_optionLuddicA": {
+      "opts_en": [
+        "A nice farm on Gilead, perhaps"
+      ],
+      "opts_vi": [
+        "Có lẽ một trang trại êm đềm trên Gilead"
+      ]
+    },
+    "retire_optionLuddicB": {
+      "opts_en": [
+        "A sprawling ranch on Tartessus"
+      ],
+      "opts_vi": [
+        "Một điền trang rộng lớn trên Tartessus"
+      ]
+    },
+    "retire_optionQaras": {
+      "opts_en": [
+        "A shielded penthouse on Qaras"
+      ],
+      "opts_vi": [
+        "Một căn penthouse bọc giáp trên Qaras"
+      ]
+    },
+    "retire_optionChalcedon": {
+      "opts_en": [
+        "A hermitage on Chalcedon, far from corrupting influences"
+      ],
+      "opts_vi": [
+        "Một am ẩn tu trên Chalcedon, xa lánh mọi ảnh hưởng tha hóa"
+      ]
+    },
+    "retire_optionTT": {
+      "opts_en": [
+        "You recall Arroyo's mountain-top chateau... why not buy your own?"
+      ],
+      "opts_vi": [
+        "Bạn nhớ tới lâu đài trên đỉnh núi của Arroyo... sao không tự mua một cái nhỉ?"
+      ]
+    },
+    "retire_optionGalatia": {
+      "opts_en": [
+        "The Galatia Academy could use a new professor- Contemporary Space Combat Studies?"
+      ],
+      "opts_vi": [
+        "Học viện Galatia có thể cần một giáo sư mới - Nghiên cứu Chiến tranh Không gian Đương đại chăng?"
+      ]
+    },
+    "retire_optionHegemonyCom": {
+      "opts_en": [
+        "Perhaps the Hegemony naval academy of Coatl could use a new instructor?"
+      ],
+      "opts_vi": [
+        "Có lẽ học viện hải quân Hegemony tại Coatl cần một giảng viên mới?"
+      ]
+    },
+    "retire_optionLeagueFikenhild": {
+      "opts_en": [
+        "Fikenhild was nice. Perhaps a luxury suite atop an arcology..."
+      ],
+      "opts_vi": [
+        "Fikenhild khá dễ chịu đấy. Có lẽ một căn hộ xa hoa trên đỉnh một đại kiến trúc..."
+      ]
+    },
+    "retire_optionLeagueKazeronHannan": {
+      "opts_en": [
+        "Kazeron is a center of culture, industry, and politics..."
+      ],
+      "opts_vi": [
+        "Kazeron là trung tâm văn hóa, công nghiệp và chính trị..."
+      ]
+    },
+    "retire_optionLeagueKazeronKato": {
+      "opts_en": [
+        "Kazeron is a center of culture, industry, and politics..."
+      ],
+      "opts_vi": [
+        "Kazeron là trung tâm văn hóa, công nghiệp và chính trị..."
+      ]
+    },
+    "retire_optionLeagueKazeronYaribay": {
+      "opts_en": [
+        "Kazeron is a center of culture, industry, and politics..."
+      ],
+      "opts_vi": [
+        "Kazeron là trung tâm văn hóa, công nghiệp và chính trị..."
+      ]
+    },
+    "retire_optionLeagueOwn": {
+      "opts_en": [
+        "Settle down as Demarchon of your colony"
+      ],
+      "opts_vi": [
+        "An cư với tư cách Demarchon của thuộc địa bạn"
+      ]
+    },
+    "retire_optionLeagueOwnPlural": {
+      "opts_en": [
+        "Settle down as Demarchon of your colonies"
+      ],
+      "opts_vi": [
+        "An cư với tư cách Demarchon của các thuộc địa bạn"
+      ]
+    },
+    "retire_optionIndieAsharu": {
+      "opts_en": [
+        "The endless dunes of Asharu call..."
+      ],
+      "opts_vi": [
+        "Những đụn cát bất tận của Asharu đang vẫy gọi..."
+      ]
+    },
+    "retire_optionIndieNovaMaxios": {
+      "opts_en": [
+        "Nova Maxios, proud and free"
+      ],
+      "opts_vi": [
+        "Nova Maxios, kiêu hãnh và tự do"
+      ]
+    },
+    "retire_optionNeutral": {
+      "opts_en": [
+        "Somewhere comfortable, neutral, and above all anonymous"
+      ],
+      "opts_vi": [
+        "Một nơi nào đó thoải mái, trung lập, và trên hết là ẩn danh"
+      ]
+    },
+    "retire_optionNoCydonia": {
+      "opts_en": [
+        "On second thought, maybe I'll comms Cydonia"
+      ],
+      "opts_vi": [
+        "Nghĩ lại thì, có lẽ tôi sẽ liên lạc với Cydonia"
+      ]
+    },
+    "retire_optionNo": {
+      "opts_en": [
+        "No! It does not have to end"
+      ],
+      "opts_vi": [
+        "Không! Mọi thứ không nhất thiết phải kết thúc"
+      ]
+    },
+    "retire_optionNoHistorian": {
+      "opts_en": [
+        "No, never mind"
+      ],
+      "opts_vi": [
+        "Không, thôi bỏ đi"
+      ]
+    },
+    "RetireGileadSel": {
+      "en": "Gilead.\n\nA garden world, a human world, the farthest thing from the death and cold of space. Surrounded by the blessing of life and living.",
+      "vi": "Gilead.\n\nMột thế giới xanh tươi, một thế giới của con người - nơi đối lập hoàn toàn với cái chết và giá lạnh ngoài không gian. Chung quanh là ân phúc của sự sống.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_021",
+    "count": 49
+  },
+  "items": {
+    "ise_offerBribeSel": {
+      "en": "\"I'm so glad to meet someone who understands the issues.\n\nHaving proper funding - say, an extra $ise_bribeAmountDGS credits - would ensure that this investigation could reach a speedy and satisfactory conclusion.\"",
+      "vi": "\"Mừng là gặp được người hiểu chuyện.\n\nCó nguồn kinh phí xứng đáng - chẳng hạn thêm $ise_bribeAmountDGS Credits - thì cuộc điều tra mới có thể sớm khép lại thỏa đáng.\"",
+      "opts_en": [
+        "Offer a \"donation\" of $ise_bribeAmountDGS credits",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Ủng hộ\" $ise_bribeAmountDGS Credits",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "ise_offerBribeSelNotEnough": {
+      "en": "\"Your interest in the matter is duly noted, but it doesn't sound like you're really ready to help me resolve this misunderstanding. Something more like, oh, $ise_bribeAmountDGS credits? That could facilitate a proper investigation.\"\n\n\"Now I have fascinating reports about you to read over, so come back when you're serious.\"",
+      "vi": "\"Tôi ghi nhận sự quan tâm của anh, nhưng nghe chưa giống anh thực sự muốn giúp giải quyết hiểu lầm này. Một khoản cỡ $ise_bribeAmountDGS Credits chẳng hạn mới đủ để mở cuộc điều tra đàng hoàng.\"\n\n\"Giờ tôi còn cả xấp báo cáo thú vị về anh phải đọc, khi nào nghiêm túc thì quay lại nhé.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ],
+      "highlights": [
+        "ESCAPE"
+      ]
+    },
+    "ise_offerBribeAmountSel": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_greetingTOn": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you suspiciously.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation, and have no time for idle chatter. Certainly not with someone that's known to be a person of interest.\"\n\nThe slight emphasis on \"known\" gives you the feeling that you might get further if you came into port without broadcasting your identity by turning off your transponder.",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn đầy nghi kỵ.\n\n\"Chắc anh cũng biết tôi đang điều tra một vụ cực kỳ nhạy cảm, không rảnh buôn chuyện - nhất là với một người đang 'có tên trong sổ'.\"\n\nCách nhấn mạnh nhẹ vào cụm 'có tên trong sổ' khiến bạn hiểu mình nên quay lại khi đã tắt Transponder.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_greetingTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you for a moment or two before speaking.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn một thoáng rồi mới nói.\n\n\"Chắc anh cũng biết tôi đang tiến hành một cuộc điều tra cực kỳ nhạy cảm.\"",
+      "opts_en": [
+        "\"I just want to make sure you have the resources for a thorough investigation...\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ muốn đảm bảo ngài có đủ nguồn lực để điều tra kỹ càng...\"",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_greetingPaid": {
+      "en": "After a short wait, your connection request is rejected.",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối bị từ chối."
+    },
+    "igr_greetingReject": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you for a moment or two before speaking.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn một thoáng rồi mới nói.\n\n\"Chắc anh cũng biết tôi đang tiến hành một cuộc điều tra cực kỳ nhạy cảm.\"",
+      "opts_en": [
+        "\"I just want to make sure you have the resources for a thorough investigation...\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ muốn đảm bảo ngài có đủ nguồn lực để điều tra kỹ càng...\"",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_offerBribeSel": {
+      "en": "\"I'm so glad to meet someone who understands the difficulties involved.\n\nHaving proper funding - say, an extra $igr_bribeAmountDGS credits - would ensure that this investigation could reach a speedy and satisfactory conclusion.\"",
+      "vi": "\"Mừng là gặp được người hiểu những khó khăn này.\n\nCó nguồn kinh phí xứng đáng - chẳng hạn thêm $igr_bribeAmountDGS Credits - thì cuộc điều tra mới có thể sớm khép lại thỏa đáng.\"",
+      "opts_en": [
+        "Offer a \"donation\" of $igr_bribeAmountDGS credits",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Ủng hộ\" $igr_bribeAmountDGS Credits",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_offerBribeRejectedSel": {
+      "en": "\"Your concern is noted, citizen, but $thePersonFaction is providing me with all the resources I need.\"",
+      "vi": "\"Ghi nhận thiện chí của công dân, nhưng $thePersonFaction đã cấp đủ mọi nguồn lực tôi cần rồi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_offerBribeSelNotEnough": {
+      "en": "\"Your interest in the matter is duly noted, but it doesn't sound like you're really ready to help me resolve this misunderstanding. Something more like, oh, $ise_bribeAmountDGS credits? That could facilitate a proper investigation.\" \n\n\"Now I have some fascinating reports about you to review, so come back when you're serious.\"",
+      "vi": "\"Tôi ghi nhận sự quan tâm của anh, nhưng nghe chưa giống anh thực sự muốn giúp giải quyết hiểu lầm này. Một khoản cỡ $ise_bribeAmountDGS Credits chẳng hạn mới đủ để mở cuộc điều tra đàng hoàng.\"\n\n\"Giờ tôi còn cả xấp báo cáo thú vị về anh phải đọc, khi nào nghiêm túc thì quay lại nhé.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_offerBribeAccepedEndWarning": {
+      "en": "$personName hesitates and switches to a more secure channel before speaking.\n\n\"I'm telling you this because I don't want you to think that I haven't been looking out for you. There's considerable pressure from the top for this investigation to reach certain conclusions.\n\nShould there be another $personFaction investigation into your ties with any other factions, I don't think you'll be able to influence the outcome.\"",
+      "vi": "$personName do dự rồi chuyển sang kênh bảo mật hơn trước khi nói.\n\n\"Tôi nói vậy để anh biết là tôi vẫn đang cố giúp anh. Cấp trên đang gây sức ép đáng kể để cuộc điều tra này đi đến một số kết luận nhất định.\n\nNếu $personFaction còn điều tra mối quan hệ của anh với các phe khác, e rằng anh sẽ không thể tác động đến kết quả nữa.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "igr_offerBribeAccepedEndNormal": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "remnantStationFleetOpenDefault": {
+      "en": "The grim expanse of the remnant battlestation fills your viewscreen. A bridge officer re-scales the tactical target display so that its entire mass can be seen at once. \n\nA relic from the First AI War, the station nonetheless appears to be fully armed and operational.\n\nThe combat analysis system churns for a few seconds and then beeps angrily instead of producing the usual range of tactical recommendations.",
+      "vi": "Trạm chiến đấu Remnant đồ sộ, u ám phủ kín màn hình. Một sĩ quan trên cầu tàu thu nhỏ hình mục tiêu chiến thuật để hiển thị toàn bộ kích thước của trạm.\n\nLà di tích từ Cuộc chiến AI Lần thứ nhất, trạm vẫn được trang bị đầy đủ và sẵn sàng tác chiến.\n\nHệ thống phân tích chiến đấu chạy vài giây rồi phát ra tiếng bíp đầy bực tức, thay vì đưa ra loạt khuyến nghị chiến thuật như thường lệ."
+    },
+    "remnantStationFleetOpenDamaged": {
+      "en": "The grim expanse of the Remnant battlestation fills your viewscreen. A bridge officer re-scales the tactical target display so that its entire mass can be seen at once. \n\nA relic from the First AI War, the station's long arc gapes with empty sockets where weapons platforms and citadels were once present. Despite the obvious damage, the station is armed and operational.\n\nThe combat analysis system churns for a few seconds and then beeps angrily instead of producing the usual range of tactical recommendations.",
+      "vi": "Trạm chiến đấu Remnant đồ sộ, u ám phủ kín màn hình. Một sĩ quan trên cầu tàu thu nhỏ hình mục tiêu chiến thuật để hiển thị toàn bộ kích thước của trạm.\n\nLà di tích từ Cuộc chiến AI Lần thứ nhất, thân trạm kéo dài với những hốc trống hoác nơi từng có các pháo đài và bệ vũ khí. Dù hư hại rõ rệt, trạm vẫn được trang bị vũ khí và sẵn sàng tác chiến.\n\nHệ thống phân tích chiến đấu chạy vài giây rồi phát ra tiếng bíp đầy bực tức, thay vì đưa ra loạt khuyến nghị chiến thuật như thường lệ."
+    },
+    "sal_tutorial_storyPointUse1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ],
+      "highlights": [
+        "appropriate option"
+      ]
+    },
+    "sal_default": {
+      "en": "Your $shipOrFleet approaches $aOrAn $nameInText.",
+      "vi": "$shipOrFleet của bạn tiếp cận $nameInText."
+    },
+    "sal_derelictDefault": {
+      "en": "Your $shipOrFleet approaches $aOrAn $nameInText left from the initial Domain exploration of the Sector.",
+      "vi": "$shipOrFleet của bạn tiếp cận $nameInText còn sót lại từ đợt thám hiểm Sector đầu tiên của Domain."
+    },
+    "sal_scavengeDebris": {
+      "en": "Your $shipOrFleet assumes a stable orbit relative to the debris field.",
+      "vi": "$shipOrFleet của bạn vào quỹ đạo ổn định quanh bãi mảnh vỡ."
+    },
+    "sal_hostileNearby": {
+      "en": "A nearby hostile fleet is tracking your movements, making exploration impossible.",
+      "vi": "Một hạm đội địch gần đó đang bám sát mọi chuyển động của bạn, không thể thám hiểm lúc này.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "sal_probeDetails": {
+      "en": "Pitted by small impacts, the probe's hull displays iridescence typical of fearsome radiation scarring. Though this probe's manufacture could well date to a thousand cycles ago, some systems are still nominally active.",
+      "vi": "Chi chít vết va chạm nhỏ, vỏ tàu thăm dò óng ánh sắc cầu vồng - dấu vết đặc trưng của những trận mưa bức xạ khủng khiếp. Dù được chế tạo cách đây có thể tới hàng nghìn chu kỳ, một vài hệ thống bên trong vẫn đang hoạt động."
+    },
+    "sal_surveyShipDetails": {
+      "en": "The ancient Domain-era automated survey ship has been ravaged by centuries of exposure to charged particles and high velocity impacts of interstellar dust. Some systems still appear to be nominally active.",
+      "vi": "Con tàu khảo sát tự động thời Domain này đã bị bào mòn qua hàng thế kỷ bởi hạt mang điện và bụi liên sao tốc độ cao. Vài hệ thống vẫn có vẻ hoạt động."
+    },
+    "sal_mothershipDetails": {
+      "en": "The vast bulk of the automated exploration mothership is burned and battered by centuries of service to the Domain, a drifting forgotten hulk, though sensors indicate that some systems are still nominally active.",
+      "vi": "Thân tàu mẹ thám hiểm tự động đồ sộ đã cháy xém, bầm dập sau hàng thế kỷ phục vụ Domain. Xác tàu trôi dạt, bị lãng quên, nhưng cảm biến cho thấy một số hệ thống vẫn hoạt động."
+    },
+    "sal_limboMiningStation": {
+      "en": "The form matches the general pattern of Domain-era mining station designs, but with absolutely no provisions made for human occupation. No hab ring, no life support module, no shuttle receiving bays.\n\nInstead, inactive drone rigs cluster around the ring-trusses. Ore receiving bays lay dark; an agglomeration of zero-G fabricators sprouts from the central spire over the tiers of darkened hangars and warehouses.\n\nDespite the darkened exterior, sensors reports a mix of minor energy readings and the gentle ticking of particles which suggest a stock of concentrated transplutonics.",
+      "vi": "Hình dạng giống thiết kế trạm khai khoáng thời Domain, nhưng tuyệt nhiên không có hạ tầng dành cho con người. Không vòng sinh hoạt, không mô-đun duy trì sự sống, không khoang tiếp nhận tàu con.\n\nThay vào đó, các giàn drone bất động tụ quanh những giàn khung vòng. Khoang tiếp nhận quặng tối om; một cụm máy chế tạo zero-G mọc lên từ tháp trung tâm, vươn trên những tầng hangar và nhà kho tối đen.\n\nDù vẻ ngoài tối tăm, cảm biến vẫn ghi nhận vài nguồn năng lượng yếu cùng tiếng hạt lách tách đều đặn, cho thấy nơi đây có trữ lượng transplutonics cô đặc."
+    },
+    "sal_derelictDefConstructionInfo": {
+      "en": "Sensor returns indicate unusually short-lived charged particles near the derelict. Density distribution in the internal structure has also changed from patterns extrapolated from your previous encounters with Domain-era exploration vessels, as if internal masses have been removed or intentionally redistributed.",
+      "vi": "Cảm biến phát hiện các hạt mang điện tồn tại cực ngắn bất thường quanh xác tàu. Phân bố mật độ bên trong cũng khác hẳn những tàu thám hiểm Domain bạn từng gặp, như thể các khối cấu trúc bên trong đã bị gỡ bỏ hoặc sắp xếp lại có chủ đích."
+    },
+    "sal_defaultLeave1": {
+      "opts_en": [
+        "$salvageLeaveText"
+      ],
+      "opts_vi": [
+        "$salvageLeaveText"
+      ]
+    },
+    "sal_explore": {
+      "opts_en": [
+        "Explore"
+      ],
+      "opts_vi": [
+        "Thám hiểm"
+      ]
+    },
+    "sal_assess": {
+      "opts_en": [
+        "Assess"
+      ],
+      "opts_vi": [
+        "Đánh giá"
+      ]
+    },
+    "sal_printDefaultDefenders": {
+      "en": "As your $shipOrFleet moves in closer, new energy signatures are detected near the $shortName.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, cảm biến phát hiện tín hiệu năng lượng mới gần $shortName."
+    },
+    "sal_printDebrisDefenders": {
+      "en": "As your $shipOrFleet moves in closer, new energy signatures are detected near a larger piece of debris.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, cảm biến phát hiện tín hiệu năng lượng mới cạnh một mảnh vỡ lớn."
+    },
+    "sal_triggerProbeDefenders": {
+      "en": "As your $shipOrFleet moves in closer, several energy signatures are detected coming online inside the probe's hold.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, vài tín hiệu năng lượng bỗng bật sáng bên trong khoang tàu thăm dò."
+    },
+    "sal_triggerSurveyShipDefenders": {
+      "en": "As your $shipOrFleet moves in closer, multiple energy signatures are detected coming online from various points on and within the flayed hull of the survey ship.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, hàng loạt tín hiệu năng lượng bật dậy từ nhiều vị trí trên và trong lớp vỏ rách nát của tàu khảo sát."
+    },
+    "sal_triggerMothershipDefendersBoth": {
+      "en": "As your $shipOrFleet moves in closer, numerous strong energy signatures are detected coming online inside the darkened work-bays of the mothership's vast hulk. Your sensors also detect several weapon emplacements powering up on the mothership itself.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, vô số tín hiệu năng lượng mạnh bừng lên trong những khoang làm việc tối tăm của tàu mẹ. Cảm biến cũng bắt được nhiều ổ pháo trên thân tàu mẹ đang khởi động."
+    },
+    "sal_triggerMothershipDefendersOnlyDrones": {
+      "en": "As your $shipOrFleet moves in closer, numerous strong energy signatures are detected coming online inside the darkened work-bays of the mothership's vast hulk.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, vô số tín hiệu năng lượng mạnh bừng lên trong những khoang làm việc tối tăm của tàu mẹ."
+    },
+    "sal_triggerMothershipDefendersOnlyItself": {
+      "en": "As your $shipOrFleet moves in closer, your sensors detect several weapon emplacements powering up in darkened crevasses on the mothership's vast hulk.",
+      "vi": "Khi $shipOrFleet của bạn tiến lại gần hơn, cảm biến phát hiện nhiều ổ pháo trong các khe tối trên thân tàu mẹ đang khởi động."
+    },
+    "sal_continuePostDefenders": {
+      "en": "Your $shipOrFleet finishes its approach to the $nameInText without further incident.",
+      "vi": "$shipOrFleet của bạn hoàn tất tiếp cận $nameInText mà không gặp thêm sự cố nào.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sal_continuePostDefendersDerelict": {
+      "en": "As your $shipOrFleet finishes mopping up the automated defenses, a weak hyperwave ping is detected coming from the $shortName. It's unclear if this is random noise from a dying subsystem or some kind of encrypted signal.\n\nYour $shipOrFleet finishes its approach to the $nameInText without further incident.",
+      "vi": "Khi $shipOrFleet của bạn vừa dọn xong hệ thống phòng thủ tự động, một xung siêu sóng yếu ớt phát ra từ $shortName. Không rõ đây chỉ là nhiễu từ bộ phận sắp chết hay một tín hiệu mã hóa nào đó.\n\n$shipOrFleet của bạn tiếp cận $nameInText mà không gặp thêm trở ngại.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sal_specialFinished": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sal_showRatingAndCostUnable": {
+      "opts_en": [
+        "$salvageLeaveText"
+      ],
+      "opts_vi": [
+        "$salvageLeaveText"
+      ]
+    },
+    "sal_optionLeave": {
+      "opts_en": [
+        "$salvageLeaveText"
+      ],
+      "opts_vi": [
+        "$salvageLeaveText"
+      ]
+    },
+    "sal_optionSalvageEnabled": {
+      "opts_en": [
+        "Begin salvage operations"
+      ],
+      "opts_vi": [
+        "Bắt đầu trục vớt"
+      ]
+    },
+    "sal_forceRecoveryOpt": {
+      "opts_en": [
+        "Consider whether special measures might be taken to recover this ship"
+      ],
+      "opts_vi": [
+        "Cân nhắc biện pháp đặc biệt để khôi phục con tàu này"
+      ]
+    },
+    "sal_forceRecoveryOptNo": {
+      "opts_en": [
+        "Consider whether special measures might be taken to recover this ship"
+      ],
+      "opts_vi": [
+        "Cân nhắc biện pháp đặc biệt để khôi phục con tàu này"
+      ]
+    },
+    "sal_forceRecoveryOptNoSel": {
+      "en": "You request a salvage plan, giving due consideration to the likely difficulty of your request.\n\nBefore long, you hear back from your chief engineer - mumbling something about not being a miracle worker to someone offscreen before noticing you've accepted the link request.\n\n\"$PlayerSirOrMadam.\" They have the self-awareness to look appropriately embarassed but the professionalism not to let it interrupt a report. \"With apologies, no can do. It'd take days just to catalogue all the different critical-level defects. This hull is destined for the scrappers, $playerSirOrMadam.\"",
+      "vi": "Bạn yêu cầu lập phương án trục vớt, dù hiểu rõ yêu cầu này khó đến mức nào.\n\nChẳng bao lâu sau, kỹ sư trưởng gọi lại, bối rối - vừa lầm bầm với ai đó ngoài màn hình rằng mình đâu phải người làm phép màu thì chợt nhận ra bạn đã chấp nhận cuộc gọi.\n\n\"$PlayerSirOrMadam.\" Người ấy có vẻ ngượng ngùng nhưng vẫn giữ tác phong chuyên nghiệp, không để điều đó làm gián đoạn báo cáo. \"Xin lỗi, việc này không thể làm được. Chỉ kiểm kê hết các khiếm khuyết nghiêm trọng cũng mất vài ngày. Thân tàu này chỉ còn nước đưa đến bãi phế liệu thôi, $playerSirOrMadam.\""
+    },
+    "sal_demolishOptionSelected": {
+      "en": "Salvage crews set targeting beacons at key points in the structure.",
+      "vi": "Đội trục vớt đặt đèn dẫn đường mục tiêu tại các điểm trọng yếu trên cấu trúc.",
+      "opts_en": [
+        "Give the order to fire",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Ra lệnh khai hỏa",
+        "Rời đi"
+      ]
+    },
+    "pods_open": {
+      "opts_en": [
+        "Examine pod contents"
+      ],
+      "opts_vi": [
+        "Kiểm tra bên trong khoang hàng"
+      ]
+    },
+    "pods_leave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "pods_stabilize": {
+      "opts_en": [
+        "Put the pods into a stable orbit"
+      ],
+      "opts_vi": [
+        "Đưa khoang hàng vào quỹ đạo ổn định"
+      ]
+    },
+    "pods_break": {
+      "opts_en": [
+        "Blast the locks open"
+      ],
+      "opts_vi": [
+        "Phá khóa để mở"
+      ]
+    },
+    "pods_unlock": {
+      "opts_en": [
+        "Transmit the keycode and examine the contents"
+      ],
+      "opts_vi": [
+        "Truyền mã mở khóa và kiểm tra bên trong"
+      ]
+    }
+  }
+}

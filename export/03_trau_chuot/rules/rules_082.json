@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_082",
+    "count": 34
+  },
+  "items": {
+    "BFFIpsDestroyedBornMed5": {
+      "en": "\"She would fit,\" he says, thinking. \"Her ambitions... were great, and unfulfilled.\"\n\n\"These logs show correspondence. She turned down a payment of credits from the Path.\" He takes several slow breaths. \"Would spite be payment enough for her?\"\n\n\"Didn't act alone.\" His eyes close, his breaths coming roughly now. \"But she was their access. Must be arrested. Taken to the Inquisitors.\"\n\nThe distinct sound of your chief medical officer clearing their throat sounds from the doorway.",
+      "vi": "\"Bà ta hoàn toàn khớp,\" anh ta nói, trầm ngâm. \"Tham vọng của bà ta... rất lớn, và chưa từng được đáp ứng.\"\n\n\"Những bản nhật ký này cho thấy có thư từ trao đổi. Bà ta từ chối khoản tiền từ Path.\" Anh ta hít vài hơi chậm rãi. \"Phải chăng lòng oán hận đã là thù lao đủ đầy với bà ta?\"\n\n\"Không hành động đơn độc.\" Mắt anh ta nhắm lại, hơi thở giờ trở nên nặng nhọc. \"Nhưng bà ta là cửa ngõ của chúng. Phải bắt giữ bà ta. Giao cho các Pháp quan Thẩm vấn.\"\n\nTiếng hắng giọng rất rõ của bác sĩ trưởng vang lên từ khung cửa.",
+      "opts_en": [
+        "\"Get some rest. We're going to Tartessus.\""
+      ],
+      "opts_vi": [
+        "\"Nghỉ ngơi đi. Chúng ta đang tới Tartessus.\""
+      ]
+    },
+    "BFFIarrestOptionDev": {
+      "opts_en": [
+        "> DEV - BFFI skip to confrontation with Keepfaith"
+      ],
+      "opts_vi": [
+        "> DEV - BFFI skip to confrontation with Keepfaith"
+      ]
+    },
+    "BFFIarrestOptionDev2": {
+      "opts_en": [
+        "> DEV - BFFI set Bornanew was shot by Sedge"
+      ],
+      "opts_vi": [
+        "> DEV - BFFI set Bornanew was shot by Sedge"
+      ]
+    },
+    "BFFIarrest2dev": {
+      "en": "Set $global.bornanewWasShotBySedge to true.",
+      "vi": "Set $global.bornanewWasShotBySedge to true."
+    },
+    "BFFIarrestOption": {
+      "opts_en": [
+        "Shuttle down to the cathedral with $global.jethroName"
+      ],
+      "opts_vi": [
+        "Đi tàu con thoi xuống thánh đường cùng $global.jethroName"
+      ]
+    },
+    "BFFIarrestCurate1": {
+      "en": "Bornanew's credentials - in truth, those of Archcurate Jaspis - fell the meddling traffic control bureaucrats who stand in your way, one after another.\n\nA Knight-novice, of equal rank but rather lesser age than $global.jethroName, puts on a grimace as he is forced to reassign the shuttle-slot of some curate from the landing pad nearest to the Cathedral of Holy Exodus.    \n\nNearest is a relative term. On Tartessus, the Church of Galactic Redemption takes the view that spaceborn traffic is a shameful act to be hidden away from the eyes of land-dwellers. As your shuttle lands, Bornanew observes that the cathedral is somewhat over the horizon.",
+      "vi": "Giấy ủy nhiệm của Bornanew - thực chất là của Đại Quản nhiệm Jaspis - lần lượt hạ gục hết quan chức kiểm soát không lưu lắm chuyện này đến người khác ngáng đường bạn.\n\nMột tập sinh Hiệp sĩ, đồng cấp nhưng trẻ tuổi hơn $global.jethroName khá nhiều, nhăn mặt khi buộc phải điều chuyển lại khung giờ đáp tàu con thoi của một quản nhiệm nào đó khỏi bãi đáp gần Thánh đường Holy Exodus nhất.\n\nGần nhất cũng chỉ là cách nói tương đối. Trên Tartessus, Giáo hội Cứu chuộc Thiên hà quan niệm giao thông vũ trụ là hành vi đáng hổ thẹn cần giấu khuất khỏi tầm mắt cư dân mặt đất. Khi tàu con thoi của bạn hạ cánh, Bornanew nhận xét rằng thánh đường vẫn còn nằm tít phía bên kia đường chân trời.",
+      "opts_en": [
+        "Board what passes for transport on Tartessus"
+      ],
+      "opts_vi": [
+        "Lên thứ tạm gọi là phương tiện giao thông trên Tartessus"
+      ]
+    },
+    "BFFIidolTalkIntro1": {
+      "en": "* * *\n\nYou step off the rickety bus, a boxy thing of agriplastic and mold-pressed wood scrap hiding a battery and motor, with a crowd of day-laborers and pilgrims.\n\nThis is not one of the major shrines of the Pilgrim's Path, of course, but the Cathedral of Holy Exodus is held in high esteem in the local system and beyond.",
+      "vi": "* * *\n\nBạn bước xuống chiếc xe buýt ọp ẹp, một khối hộp ghép từ nhựa nông nghiệp và gỗ vụn ép khuôn che giấu khối pin cùng động cơ, hòa vào đám đông nhân công làm thuê theo ngày và người hành hương.\n\nTất nhiên đây không phải một trong những thánh địa trọng yếu của Con đường Hành hương, nhưng Thánh đường Holy Exodus vẫn được tôn kính rộng rãi trong hệ sao địa phương và cả ngoài đó.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "BFFIidolTalkIntro1Shot": {
+      "en": "* * *\n\nYou step off the rickety bus, a boxy thing of agriplastic and mold-pressed wood scrap hiding a battery and motor, with a crowd of sweating day-laborers and pilgrims. Bornanew, still shaky on his feet as he recovers from his injuries, takes your arm as he steps down to the road.\n\nThis is not one of the major shrines of the Pilgrim's Path, of course, but the Cathedral of Holy Exodus is held in high esteem in the local system and beyond.",
+      "vi": "* * *\n\nBạn bước xuống chiếc xe buýt ọp ẹp, một khối hộp ghép từ nhựa nông nghiệp và gỗ vụn ép khuôn che giấu khối pin cùng động cơ, hòa vào đám đông nhân công làm thuê đẫm mồ hôi và người hành hương. Bornanew, bước chân vẫn còn loạng choạng do đang hồi phục vết thương, vịn lấy cánh tay bạn khi bước xuống đường.\n\nTất nhiên đây không phải một trong những thánh địa trọng yếu của Con đường Hành hương, nhưng Thánh đường Holy Exodus vẫn được tôn kính rộng rãi trong hệ sao địa phương và cả ngoài đó.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "BFFIidolTalkIntro2": {
+      "en": "\"And it is the seat of not more than a few 'divergent' notions of doctrine,\" Bornanew tells you in a low voice.\n\n\"At least according to the 'Ineffablist' school backed by the Reverend Archcurate Jaspis, among others. Here, though a minority of the Church ecumene, there is a local majority of so-called 'Mundanians'. Do not misunderstand me; they are not schismatics.\" He lets a moment of silence pass.\n\n\"Nonetheless.\"",
+      "vi": "\"Và đây là nơi dung dưỡng không ít những quan điểm giáo lý 'lệch chuẩn',\" Bornanew nói nhỏ với bạn.\n\n\"Ít nhất là theo trường phái 'Bất Khả Ngôn' do Đức Đại Quản nhiệm Jaspis cùng nhiều người khác ủng hộ. Ở đây, dù chỉ là thiểu số trong toàn cõi Giáo hội, lại có đa số địa phương thuộc cái gọi là phái 'Trần Thế'. Đừng hiểu nhầm ý tôi; họ không phải kẻ ly giáo.\" Anh ta để một khoảng lặng trôi qua.\n\n\"Dẫu vậy.\""
+    },
+    "BFFIidolTalkHubIntroBB": {
+      "en": "\"And it is the seat of not more than a few heretical notions of doctrine, I'm afraid,\" Bornanew tells you in a low voice.\n\n\"At least according to the 'Ineffablist' school backed by the Reverend Archcurate Jaspis, among others. Here, though a minority of the Church ecumene, there is a local majority of so-called 'Mundanians'. Do not misunderstand me, they are not schismatics. Yet.\" He lets a moment of silence pass.\n\n\"Nonetheless.\"",
+      "vi": "\"Và đây là nơi dung dưỡng không ít những quan điểm giáo lý dị giáo, tôi e là thế,\" Bornanew nói nhỏ với bạn.\n\n\"Ít nhất là theo trường phái 'Bất Khả Ngôn' do Đức Đại Quản nhiệm Jaspis cùng nhiều người khác ủng hộ. Ở đây, dù chỉ là thiểu số trong toàn cõi Giáo hội, lại có đa số địa phương thuộc cái gọi là phái 'Trần Thế'. Đừng hiểu nhầm ý tôi, họ không phải kẻ ly giáo. Chưa phải.\" Anh ta để một khoảng lặng trôi qua.\n\n\"Dẫu vậy.\""
+    },
+    "BFFIidolTalkHubOptB": {
+      "opts_en": [
+        "\"Are you telling me there is going to be trouble?\""
+      ],
+      "opts_vi": [
+        "\"Anh đang báo trước là sắp có rắc rối phải không?\""
+      ]
+    },
+    "BFFIidolTalkHubOptC": {
+      "opts_en": [
+        "\"So what's wrong with the 'Mundanians'?\""
+      ],
+      "opts_vi": [
+        "\"Vậy phái 'Trần Thế' có vấn đề gì?\""
+      ]
+    },
+    "BFFIidolTalkHubOptD": {
+      "opts_en": [
+        "\"What distinguishes the Ineffablist doctrine?\""
+      ],
+      "opts_vi": [
+        "\"Điều gì làm nên điểm khác biệt của học thuyết Bất Khả Ngôn?\""
+      ]
+    },
+    "BFFIidolTalkHubOptE": {
+      "opts_en": [
+        "\"'Idolators', huh. And what do they call you?\""
+      ],
+      "opts_vi": [
+        "\"'Kẻ Thờ Ngẫu Tượng' à. Thế còn họ gọi phe anh là gì?\""
+      ]
+    },
+    "BFFIidolTalkHubOptF": {
+      "opts_en": [
+        "\"You fight over this? It sounds interminable.\""
+      ],
+      "opts_vi": [
+        "\"Các anh cãi nhau vì chuyện này á? Nghe cứ như bất tận vậy.\""
+      ]
+    },
+    "BFFIidolTalkMundanianMore": {
+      "en": "\"The Mundanians,\" he continues, \"hold that Ludd's individual humanity provides a... spiritual focus. A manner of relation, a holy sympathy. Physical objects said to be associated with Ludd may play a role, hence the practice of veneration through - not of - relics. At least that is how they would describe it.\"\n\n\"The ban on venerating the worldly individual of Ludd is clear, but what of proximal objects? The Word is not so definitive.\"",
+      "vi": "\"Phái Trần Thế,\" anh ta tiếp tục, \"tin rằng nhân tính cá nhân của Ludd đem đến một... tiêu điểm tâm linh. Một phương thức gắn kết, một sự cảm thông thiêng liêng. Những vật thể hữu hình được cho là gắn liền với Ludd có thể đóng vai trò nhất định, từ đó sinh ra tập tục tôn kính thông qua - chứ không phải tôn thờ chính - các thánh tích. Ít nhất đó là cách họ mô tả.\"\n\n\"Lệnh cấm tôn thờ cá nhân phàm trần của Ludd rất rõ ràng, nhưng còn những vật thể cận kề thì sao? Lời Ngài không quy định dứt khoát đến thế.\""
+    },
+    "BFFIidolTalkMundanianMoreBB": {
+      "en": "\"Mundanians,\" he continues, \"hold that Ludd's individual humanity provides a... spiritual focus. A manner of relation, a holy sympathy. Physical objects said to be associated with Ludd may play a role, hence the practice of veneration through - not of - relics. At least that is how they would describe such heresy. It is the apologia of Idolators.\"\n\n\"The ban on venerating the worldly individual of Ludd is clear, but the Word is less direct on the matter of proximal objects.\"",
+      "vi": "\"Phái Trần Thế,\" anh ta tiếp tục, \"tin rằng nhân tính cá nhân của Ludd đem đến một... tiêu điểm tâm linh. Một phương thức gắn kết, một sự cảm thông thiêng liêng. Những vật thể hữu hình được cho là gắn liền với Ludd có thể đóng vai trò nhất định, từ đó sinh ra tập tục tôn kính thông qua - chứ không phải tôn thờ chính - các thánh tích. Ít nhất đó là cách họ biện minh cho thứ dị giáo ấy. Đó là lời ngụy biện của lũ Thờ Ngẫu Tượng.\"\n\n\"Lệnh cấm tôn thờ cá nhân phàm trần của Ludd rất rõ ràng, nhưng Lời Ngài lại ít trực diện hơn về vấn đề những vật thể cận kề.\""
+    },
+    "BFFIidolTalkIneffablistMore": {
+      "en": "\"We consider the conscious unknowing of Ludd's secular individuality a sign of devotion and a functional virtue.\"\n\nHe gives you a look. \"Meaning we view the veneration of relics as idolatry. Some amongst us call the Mundanians 'Idolators' for their views. There are other... conflicts of practice, as well.\"",
+      "vi": "\"Chúng tôi coi việc chủ động không tìm hiểu cá nhân thế tục của Ludd là biểu hiện của lòng thành kính và một đức hạnh thiết thực.\"\n\nAnh ta nhìn bạn. \"Nghĩa là chúng tôi xem việc tôn kính thánh tích là hành vi thờ ngẫu tượng. Một số người trong phe chúng tôi gọi phái Trần Thế là 'Kẻ Thờ Ngẫu Tượng' vì quan điểm của họ. Ngoài ra còn nhiều... xung đột thực hành khác nữa.\""
+    },
+    "BFFIidolTalkIneffablistMoreBB": {
+      "en": "\"We consider the conscious unknowing of Ludd's secular individuality a sign of devotion and a functional virtue. This is as the Word tells it.\"\n\nHe gives you a look. \"Meaning we view the veneration of relics as idolatry. Some amongst us call the Mundanians 'Idolators' for their views, and not without justification.\"",
+      "vi": "\"Chúng tôi coi việc chủ động không tìm hiểu cá nhân thế tục của Ludd là biểu hiện của lòng thành kính và một đức hạnh thiết thực. Lời Ngài đã dạy đúng như vậy.\"\n\nAnh ta nhìn bạn. \"Nghĩa là chúng tôi xem việc tôn kính thánh tích là hành vi thờ ngẫu tượng. Một số người trong phe chúng tôi gọi phái Trần Thế là 'Kẻ Thờ Ngẫu Tượng' vì quan điểm của họ, và chẳng phải không có lý do.\""
+    },
+    "BFFIidolTalkIdolators": {
+      "en": "\"Ah.\" Bornanew looks a little embarrassed.\n\n\"They call us 'Ignorants'. For we choose to wallow in our own ignorance. From a certain point of view.\"",
+      "vi": "\"À.\" Bornanew trông hơi ngượng ngùng.\n\n\"Họ gọi chúng tôi là 'Kẻ Ngu Muội'. Bởi vì chúng tôi chọn đắm mình trong sự không biết của chính mình. Xét theo một góc nhìn nào đó.\""
+    },
+    "BFFIidolTalkNameCallingOut": {
+      "en": "\"And, ah,\" Bornanew's brow furrows. \"Mind your use of such nomenclature. It would be inconvenient to cause offense at some inopportune moment.\"\n\n\"Besides, name-calling is unseemly for a Knight who ought hold himself to higher standards. I am sworn to face conflict directly by the truth of the path illuminated by faith.\"",
+      "vi": "\"Và, à,\" Bornanew cau mày. \"Hãy cẩn trọng khi dùng những danh xưng kiểu đó. Sẽ rất bất tiện nếu vô tình gây xúc phạm vào thời điểm không thích hợp.\"\n\n\"Hơn nữa, gán biệt danh miệt thị là điều không xứng với một Hiệp sĩ vốn phải giữ mình ở chuẩn mực cao hơn. Tôi đã thề đối diện trực tiếp với xung đột bằng chân lý trên con đường được đức tin soi rọi.\""
+    },
+    "BFFIidolTalkNameCallingOut2": {
+      "en": "\"Best not to cast such words about thoughtlessly.\"",
+      "vi": "\"Tốt nhất đừng tùy tiện buông ra những lời như thế.\""
+    },
+    "BFFIidolTalkInjuredMomentA": {
+      "en": "Bornanew halts for a moment, his breathing heavy.\n\n\"I beg you spare a moment, captain,\" he says self-consciously. \"It... has taken much of me.\"",
+      "vi": "Bornanew dừng bước một lát, hơi thở nặng nhọc.\n\n\"Xin cho tôi nghỉ một thoáng, thuyền trưởng,\" anh ta nói đầy ngượng ngập. \"Chuyện đó... đã bào mòn sức lực tôi quá nhiều.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "BFFIidolTalkInjuredMomentB": {
+      "en": "Bornanew halts for a moment, his breathing heavy.\n\n\"I beg you spare a moment, captain,\" he says self-consciously. \"It... has taken much of me.\"",
+      "vi": "Bornanew dừng bước một lát, hơi thở nặng nhọc.\n\n\"Xin cho tôi nghỉ một thoáng, thuyền trưởng,\" anh ta nói đầy ngượng ngập. \"Chuyện đó... đã bào mòn sức lực tôi quá nhiều.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "BFFIidolTalkBoringInj": {
+      "en": "\"You were saying... boring, yes. I suppose it is,\" he says diplomatically.\n\n\"I shan't belabor the point. I tell you this now because there may be opposition to my investigation, and to my arrest of Cedra Keepfaith.\"",
+      "vi": "\"Bạn vừa nói là... nhàm chán, phải. Tôi nghĩ đúng thế thật,\" anh ta đáp khéo léo.\n\n\"Tôi sẽ không dông dài nữa. Tôi kể cho bạn lúc này vì có thể sẽ có sự phản đối cuộc điều tra của tôi, cũng như việc tôi bắt giữ Cedra Keepfaith.\""
+    },
+    "BFFIidolTalkBoring": {
+      "en": "\"I suppose it is,\" he says diplomatically.\n\n\"I shan't belabor the point. I tell you this now because there may be opposition to my investigation, and to my arrest of Cedra Keepfaith.\"",
+      "vi": "\"Tôi nghĩ đúng thế thật,\" anh ta đáp khéo léo.\n\n\"Tôi sẽ không dông dài nữa. Tôi kể cho bạn lúc này vì có thể sẽ có sự phản đối cuộc điều tra của tôi, cũng như việc tôi bắt giữ Cedra Keepfaith.\""
+    },
+    "BFFIidolTalkTroubleInj": {
+      "en": "He takes one more deep breath, then replies calmly, eyes on the path ahead.\n\n\"There was... passive opposition to my investigation. I intend to arrest Subcurate Cedra Keepfaith. Opposition may become... less passive.\"",
+      "vi": "Anh ta hít thêm một hơi thật sâu, rồi điềm tĩnh đáp, mắt hướng về con đường phía trước.\n\n\"Đã từng có... sự phản đối thụ động đối với cuộc điều tra của tôi. Tôi định bắt giữ Phó Quản nhiệm Cedra Keepfaith. Sự phản đối có thể sẽ trở nên... kém thụ động hơn.\""
+    },
+    "BFFIidolTalkTrouble": {
+      "en": "He replies calmly, eyes on the path ahead.\n\n\"There was... passive opposition to my investigation. I intend to arrest Subcurate Cedra Keepfaith. Opposition may become... less passive.\"",
+      "vi": "Anh ta điềm tĩnh đáp, mắt hướng về con đường phía trước.\n\n\"Đã từng có... sự phản đối thụ động đối với cuộc điều tra của tôi. Tôi định bắt giữ Phó Quản nhiệm Cedra Keepfaith. Sự phản đối có thể sẽ trở nên... kém thụ động hơn.\""
+    },
+    "BFFIidolTalkOpposition": {
+      "opts_en": [
+        "\"So you're just going to walk in, unarmed, and make an arrest?\"",
+        "\"You mention this now? We should have prepared.\"",
+        "\"Opposition? Shall I call in a squad of marines?\"",
+        "\"Not to worry. I'm prepared.\" (pat your weapon)"
+      ],
+      "opts_vi": [
+        "\"Vậy anh cứ định tay không đi thẳng vào bắt người sao?\"",
+        "\"Giờ anh mới nói? Đáng lẽ chúng ta phải chuẩn bị trước.\"",
+        "\"Phản đối à? Tôi có nên gọi một tiểu đội thủy quân vào không?\"",
+        "\"Đừng lo. Tôi đã chuẩn bị sẵn rồi.\" (vỗ nhẹ vào vũ khí của bạn)"
+      ]
+    },
+    "BFFIidolTalkOppositionInjured": {
+      "opts_en": [
+        "\"With your injury... you're sure you want to do this?\"",
+        "\"So you're just going to walk in, unarmed, to arrest a curate?\"",
+        "\"Opposition? Shall I call in a squad of marines?\"",
+        "\"Not to worry. I'm prepared.\" (pat your weapon)"
+      ],
+      "opts_vi": [
+        "\"Với vết thương của anh... anh chắc mình vẫn muốn làm chuyện này chứ?\"",
+        "\"Vậy anh cứ định tay không đi thẳng vào bắt một quản nhiệm sao?\"",
+        "\"Phản đối à? Tôi có nên gọi một tiểu đội thủy quân vào không?\"",
+        "\"Đừng lo. Tôi đã chuẩn bị sẵn rồi.\" (vỗ nhẹ vào vũ khí của bạn)"
+      ]
+    },
+    "BFFIarrestOppoA": {
+      "en": "\"I suppose I am,\" he says, turning to smile and give a bow, hands together, to a group of elderly pilgrims resting under a tree.\n\n\"This must be done as Ludd would, with open hands and heart.\"",
+      "vi": "\"Tôi cho là vậy,\" anh ta nói, quay sang mỉm cười và chắp tay cúi chào một nhóm người hành hương lớn tuổi đang nghỉ dưới tán cây.\n\n\"Chuyện này phải được thực hiện theo cách của Ludd, với đôi bàn tay rộng mở và tấm lòng rộng mở.\""
+    },
+    "BFFIarrestOppoAbb": {
+      "en": "\"I am,\" he says, turning give a bow, hands together, to a group of elderly pilgrims resting under a tree. \"This must be done as Ludd would, with open hands.\"\n\n\"Besides,\" he adds with a wry smile, \"you've seen fit to remain armed.\"",
+      "vi": "\"Đúng vậy,\" anh ta nói, quay sang chắp tay cúi chào một nhóm người hành hương lớn tuổi đang nghỉ dưới tán cây. \"Chuyện này phải được thực hiện theo cách của Ludd, với đôi bàn tay rộng mở.\"\n\n\"Hơn nữa,\" anh ta nói thêm với nụ cười gượng hóm hỉnh, \"bạn đã quyết định mang theo vũ khí rồi đấy thôi.\""
+    },
+    "BFFIarrestOppoB": {
+      "en": "\"I am prepared,\" he says, turning to smile and give a bow, hands together, to a group of elderly pilgrims resting under a tree.\n\n\"This must be done as Ludd would, with open hands and heart.\"",
+      "vi": "\"Tôi đã chuẩn bị rồi,\" anh ta nói, quay sang mỉm cười và chắp tay cúi chào một nhóm người hành hương lớn tuổi đang nghỉ dưới tán cây.\n\n\"Chuyện này phải được thực hiện theo cách của Ludd, với đôi bàn tay rộng mở và tấm lòng rộng mở.\""
+    },
+    "BFFIarrestOppoBbb": {
+      "en": "\"I am prepared,\" he says, turning to give a bow, hands together, to a group of elderly pilgrims resting under a tree. \"This must be done as Ludd would, with open hands.\"\n\n\"Besides,\" he adds with a wry smile, \"you've seen fit to remain armed.\"",
+      "vi": "\"Tôi đã chuẩn bị rồi,\" anh ta nói, quay sang chắp tay cúi chào một nhóm người hành hương lớn tuổi đang nghỉ dưới tán cây. \"Chuyện này phải được thực hiện theo cách của Ludd, với đôi bàn tay rộng mở.\"\n\n\"Hơn nữa,\" anh ta nói thêm với nụ cười gượng hóm hỉnh, \"bạn đã quyết định mang theo vũ khí rồi đấy thôi.\""
+    }
+  }
+}

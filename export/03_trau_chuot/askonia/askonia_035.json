@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_035",
+    "count": 34
+  },
+  "items": {
+    "SD7SgaEndTalkHercViaBaird": {
+      "en": "* * *\n\nChief of Security Lott already had your bodyguards scolded and escorted back to the shuttle bay. Now that security is heightened - extra patrols, scanners recalibrated, observation drones - they'd be too conspicuous anyway, so you're on your own.\n\nJudging by the mirror-faced guards posted around the entrance to the Galatia Academy's infirmary complex, Provost Baird doesn't want to take any more chances.\n\nYou finally spot Assistant Academician Hercules Cyrino through a window off an internal courtyard. If you did want to talk to him...",
+      "vi": "* * *\n\nTrưởng An ninh Lott đã cho người khiển trách và áp giải đội vệ sĩ của bạn về khoang tàu con thoi. Giờ an ninh đã được tăng cường - tuần tra thêm, máy quét hiệu chỉnh lại, drone quan sát - nên họ có đi cùng cũng quá lộ liễu, vậy nên bạn chỉ có một mình.\n\nNhìn đám lính gác mặt nạ gương canh trước lối vào khu bệnh xá của Học viện Galatia, Viện trưởng Baird chẳng muốn mạo hiểm thêm lần nào nữa.\n\nCuối cùng bạn phát hiện Trợ lý Học giả Hercules Cyrino qua một ô cửa sổ nhìn ra sân trong. Nếu bạn thực sự muốn nói chuyện với anh ta...",
+      "opts_en": [
+        "No, he's Baird's problem now",
+        "Sneak in to speak with Hercules"
+      ],
+      "opts_vi": [
+        "Không, giờ anh ta là chuyện của Baird",
+        "Lén vào trong để nói chuyện với Hercules"
+      ]
+    },
+    "SD7SgaEndTalkHerc2": {
+      "en": "Hercules looks up as you enter.\n\n\"Captain $playerName! What- how are- are you alright? I mean, thank you. For-\" He stops himself and takes a deep breath.\n\n\"You saved my life.\"\n\nHis broken arm is held stiff by a polymer wrap. An attached monitoring unit about the same size as a microgrenade blinks a cheerful green light as it administers meds.",
+      "vi": "Hercules ngước lên khi bạn bước vào.\n\n\"Thuyền trưởng $playerName! Chuyện gì- làm sao- ngài có ổn không? Ý tôi là, cảm ơn ngài. Vì-\" Anh ta tự ngăn mình lại và hít một hơi sâu.\n\n\"Ngài đã cứu mạng tôi.\"\n\nCánh tay gãy của anh ta được cố định cứng trong lớp bọc polymer. Một thiết bị theo dõi gắn kèm có kích thước ngang một quả lựu đạn siêu nhỏ nhấp nháy đèn xanh vui mắt khi truyền thuốc."
+    },
+    "SD7SgaEndTalkHercDont": {
+      "en": "* * *\n\nChief of Security Lott has already had your bodyguards scolded and escorted back to the shuttle bay, so you're on your own.\n\nHe told you not to talk to Hercules. And judging by the guards posted around the entrance to the Galatia Academy's infirmary complex, he intends to keep it from happening.\n\nYou finally spot Assistant Academician Hercules Cyrino through a window off an internal courtyard. If you did want to talk to him...",
+      "vi": "* * *\n\nTrưởng An ninh Lott đã cho người khiển trách và áp giải đội vệ sĩ của bạn về khoang tàu con thoi, nên bạn chỉ có một mình.\n\nÔng ta đã bảo bạn đừng nói chuyện với Hercules. Và nhìn đám lính gác đứng trước lối vào khu bệnh xá của Học viện Galatia, ông ta quyết không để chuyện đó xảy ra.\n\nCuối cùng bạn phát hiện Trợ lý Học giả Hercules Cyrino qua một ô cửa sổ nhìn ra sân trong. Nếu bạn thực sự muốn nói chuyện với anh ta...",
+      "opts_en": [
+        "No, he's Baird's problem now",
+        "Sneak in to speak with Hercules"
+      ],
+      "opts_vi": [
+        "Không, giờ anh ta là chuyện của Baird",
+        "Lén vào trong để nói chuyện với Hercules"
+      ]
+    },
+    "SD7SgaEndTalkHercDontLeave": {
+      "en": "Through the window you see him stand, holding one arm stiffly to his chest. His other takes a steaming cup from Assistant Academician Benoit.\n\n* * *\n\nThat's it, then. Hercules Andrada is in Baird's hands now.",
+      "vi": "Qua ô cửa sổ bạn thấy anh ta đứng dậy, một tay giữ cứng trước ngực. Tay kia đón lấy một chiếc cốc bốc khói từ Trợ lý Học giả Benoit.\n\n* * *\n\nThế là xong. Hercules Andrada giờ nằm trong tay Baird rồi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "SD7SgaEndTalkHercDontSneak": {
+      "en": "* * * \n\nHercules looks up in shock as you drop from the maintenance conduit and dust your uniform off, dignity mostly intact.\n\n\"Captain $playerLastName? What are- how?\"\n\nHis broken arm is held stiff by a polymer wrap. An attached monitoring unit the exact size of a microgrenade blinks a cheerful green light as it administers meds.\n\n\"You saved my life,\" he finally manages.",
+      "vi": "* * *\n\nHercules ngước lên đầy kinh ngạc khi bạn nhảy xuống từ ống kỹ thuật bảo trì và phủi bụi quân phục, thể diện vẫn còn nguyên vẹn phần lớn.\n\n\"Thuyền trưởng $playerLastName? Chuyện gì- bằng cách nào?\"\n\nCánh tay gãy của anh ta được cố định cứng trong lớp bọc polymer. Một thiết bị theo dõi gắn kèm có kích thước y hệt một quả lựu đạn siêu nhỏ nhấp nháy đèn xanh vui mắt khi truyền thuốc.\n\n\"Ngài đã cứu mạng tôi,\" cuối cùng anh ta thốt ra.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SgaEndTalkHercHubHeir": {
+      "opts_en": [
+        "\"You are Andrada's heir. Have you considered what that means?\""
+      ],
+      "opts_vi": [
+        "\"Anh là người kế vị của Andrada. Anh đã ngẫm xem chuyện đó có ý nghĩa gì chưa?\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubHideB": {
+      "opts_en": [
+        "\"They're going to use you. You need to escape.\""
+      ],
+      "opts_vi": [
+        "\"Họ sẽ lợi dụng anh. Anh cần phải trốn thoát.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubHide": {
+      "opts_en": [
+        "\"Baird is going to use you. You need to escape.\""
+      ],
+      "opts_vi": [
+        "\"Baird sẽ lợi dụng anh. Anh cần phải trốn thoát.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubBaird": {
+      "opts_en": [
+        "\"Look, Provost Baird is going to protect you.\""
+      ],
+      "opts_vi": [
+        "\"Nghe này, Viện trưởng Baird sẽ bảo vệ anh.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdB": {
+      "opts_en": [
+        "\"Look, the academy is going to protect you.\""
+      ],
+      "opts_vi": [
+        "\"Nghe này, học viện sẽ bảo vệ anh.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdSel": {
+      "en": "He nods.\n\n\"The provost said that as an academician, even an assistant academician, I deserve protection from threat.\" \n\nCyrino looks to you earnestly. \"No matter what they are. It's to do with academic freedom, a core value that's... well, after the jump-points incident and Kallichore, she says we need to re-assert the independent status of the Galatia Academy.\" ",
+      "vi": "Anh ta gật đầu.\n\n\"Viện trưởng nói rằng với tư cách là một học giả, dù chỉ là trợ lý học giả, tôi xứng đáng được bảo vệ khỏi mọi mối đe dọa.\"\n\nCyrino nhìn bạn đầy chân thành. \"Bất kể chúng là gì. Chuyện này liên quan tới tự do học thuật, một giá trị cốt lõi mà... ừm, sau sự cố các điểm nhảy và Kallichore, bà ấy nói chúng ta cần tái khẳng định vị thế độc lập của Học viện Galatia.\"",
+      "opts_en": [
+        "\"The provost will protect you as best she can. It's in her self-interest.\"",
+        "\"I don't know if she really believes that, but it's still true.\"",
+        "\"She's right. You can trust her.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Viện trưởng sẽ bảo vệ anh hết sức có thể. Điều đó phục vụ lợi ích của bà ta.\"",
+        "\"Tôi không biết bà ta có thực sự tin thế không, nhưng điều đó vẫn đúng.\"",
+        "\"Bà ấy nói đúng đấy. Anh có thể tin bà ấy.\" (nói dối)"
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdST": {
+      "en": "He nods.\n\n\"The provost said that as an academician, even an assistant academician, I deserve protection from threat.\" \n\nCyrino looks to you earnestly. \"No matter what they are. It's to do with academic freedom, a core value that's... well, after the jump-points incident and Kallichore, she says we need to re-assert the independent status of the Galatia Academy.\" ",
+      "vi": "Anh ta gật đầu.\n\n\"Viện trưởng nói rằng với tư cách là một học giả, dù chỉ là trợ lý học giả, tôi xứng đáng được bảo vệ khỏi mọi mối đe dọa.\"\n\nCyrino nhìn bạn đầy chân thành. \"Bất kể chúng là gì. Chuyện này liên quan tới tự do học thuật, một giá trị cốt lõi mà... ừm, sau sự cố các điểm nhảy và Kallichore, bà ấy nói chúng ta cần tái khẳng định vị thế độc lập của Học viện Galatia.\"",
+      "opts_en": [
+        "\"The provost will protect you as best she can. It's in her self-interest.\"",
+        "\"I don't know if she really believes that, but it's still true.\"",
+        "\"She's right. You can trust her.\""
+      ],
+      "opts_vi": [
+        "\"Viện trưởng sẽ bảo vệ anh hết sức có thể. Điều đó phục vụ lợi ích của bà ta.\"",
+        "\"Tôi không biết bà ta có thực sự tin thế không, nhưng điều đó vẫn đúng.\"",
+        "\"Bà ấy nói đúng đấy. Anh có thể tin bà ấy.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdSelB": {
+      "en": "He nods.\n\n\"The provost said that as an academician, even an assistant academician, I deserve protection from threat.\" \n\nCyrino looks to you earnestly. \"No matter what they are. It's to do with academic freedom, a core value that's... well, after the jump-points incident and Kallichore, she says we need to re-assert the independent status of the Galatia Academy.\"",
+      "vi": "Anh ta gật đầu.\n\n\"Viện trưởng nói rằng với tư cách là một học giả, dù chỉ là trợ lý học giả, tôi xứng đáng được bảo vệ khỏi mọi mối đe dọa.\"\n\nCyrino nhìn bạn đầy chân thành. \"Bất kể chúng là gì. Chuyện này liên quan tới tự do học thuật, một giá trị cốt lõi mà... ừm, sau sự cố các điểm nhảy và Kallichore, bà ấy nói chúng ta cần tái khẳng định vị thế độc lập của Học viện Galatia.\"",
+      "opts_en": [
+        "\"It sounds like she knows what she's doing.\"",
+        "\"I wouldn't be so quick to trust anyone.\""
+      ],
+      "opts_vi": [
+        "\"Nghe có vẻ bà ấy biết mình đang làm gì.\"",
+        "\"Tôi sẽ không vội tin tưởng bất kỳ ai đâu.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdAsel": {
+      "en": "\"It's good to hear that from you, captain.\" He looks down. \"People say the provost is... well, she has a reputation. Let's just say I wouldn't want to get on her bad side.\"\n\nHe's looking at you. His eyes open and trusting in a way you'd never have expected to see on the face of Philip Andrada.",
+      "vi": "\"Nghe ngài nói vậy tôi cũng yên tâm, thuyền trưởng.\" Anh ta cúi nhìn xuống. \"Người ta đồn viện trưởng là... ừm, bà ấy có tiếng tăm lắm. Nói ngắn gọn thì tôi chẳng muốn gây phật lòng bà ấy đâu.\"\n\nAnh ta nhìn bạn. Đôi mắt rộng mở và tin cậy theo cách mà bạn chẳng bao giờ ngờ sẽ thấy trên gương mặt của Philip Andrada.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdAsB": {
+      "en": "\"It's good to hear that from you, captain.\" He looks down. \"People say the provost is... well, she has a reputation. Let's just say I wouldn't want to get on her bad side.\"\n\nHe's looking at you. His eyes open and trusting in a way you'd never have expected to see on the face of Philip Andrada.",
+      "vi": "\"Nghe ngài nói vậy tôi cũng yên tâm, thuyền trưởng.\" Anh ta cúi nhìn xuống. \"Người ta đồn viện trưởng là... ừm, bà ấy có tiếng tăm lắm. Nói ngắn gọn thì tôi chẳng muốn gây phật lòng bà ấy đâu.\"\n\nAnh ta nhìn bạn. Đôi mắt rộng mở và tin cậy theo cách mà bạn chẳng bao giờ ngờ sẽ thấy trên gương mặt của Philip Andrada.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdBsel": {
+      "en": "\"I'll be careful, captain.\" He says. \"I know what people say about the provost. But I don't have a lot of options right now.\"\n\nHe's looking at you. He's worried, vulnerable even. You'd never have expected to see this on the face of Philip Andrada.",
+      "vi": "\"Tôi sẽ cẩn thận, thuyền trưởng,\" anh ta nói. \"Tôi biết người ta nói gì về viện trưởng. Nhưng hiện tại tôi không có nhiều lựa chọn.\"\n\nAnh ta nhìn bạn. Lo lắng, thậm chí dễ tổn thương. Bạn chẳng bao giờ ngờ sẽ thấy vẻ mặt này ở Philip Andrada.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SgaEndTalkHercHubBairdCsel": {
+      "en": "\"I'll be careful, captain.\" He says. \"I know what people say about the provost. But I don't have a lot of options right now.\"\n\nHe's looking at you. He's worried, vulnerable even. You'd never have expected to see this on the face of Philip Andrada.",
+      "vi": "\"Tôi sẽ cẩn thận, thuyền trưởng,\" anh ta nói. \"Tôi biết người ta nói gì về viện trưởng. Nhưng hiện tại tôi không có nhiều lựa chọn.\"\n\nAnh ta nhìn bạn. Lo lắng, thậm chí dễ tổn thương. Bạn chẳng bao giờ ngờ sẽ thấy vẻ mặt này ở Philip Andrada.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SgaEndTalkHercHubHideSel": {
+      "en": "\"Provost Baird? She said that as a member of the Academy I deserve protection from threat, and the institution looks out for its own...\"\n\nHe lets his words trail off, then looks down.\n\n\"I'm not naive. I know her reputation. I just don't have a lot of options, captain.\"",
+      "vi": "\"Viện trưởng Baird sao? Bà ấy nói là thành viên của Học viện thì tôi xứng đáng được bảo vệ khỏi mối đe dọa, và tổ chức luôn che chở cho người của mình...\"\n\nAnh ta bỏ lửng câu nói, rồi cúi nhìn xuống.\n\n\"Tôi không ngây thơ. Tôi biết tiếng tăm của bà ấy. Chỉ là tôi không có nhiều lựa chọn, thuyền trưởng ạ.\""
+    },
+    "SD7SgaEndTalkHercHideOptA": {
+      "opts_en": [
+        "\"You're going to look out for yourself. I'll provide credits...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Anh sẽ phải tự lo cho mình. Tôi sẽ chu cấp Credits...\" (giải thích)"
+      ],
+      "highlights": [
+        "10000"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptAno": {
+      "opts_en": [
+        "\"You're going to look out for yourself. I'll provide credits...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Anh sẽ phải tự lo cho mình. Tôi sẽ chu cấp Credits...\" (giải thích)"
+      ],
+      "highlights": [
+        "10000"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptB": {
+      "opts_en": [
+        "\"I own a planet. It'll be safe there.\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi sở hữu một hành tinh. Ở đó sẽ an toàn.\" (giải thích)"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptBmore": {
+      "opts_en": [
+        "\"I own a planet. Several, actually. You'll be safe on one.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sở hữu một hành tinh. Thực ra là vài hành tinh. Anh sẽ an toàn ở một trong số đó.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptBno": {
+      "opts_en": [
+        "\"I own a planet. You'll be safe there.\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi sở hữu một hành tinh. Anh sẽ an toàn ở đó.\" (giải thích)"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptC": {
+      "opts_en": [
+        "\"I'm going to give you a comms ID. Their name is Gargoyle...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ cho anh một mã liên lạc. Họ tên là Gargoyle...\" (giải thích)"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptD": {
+      "opts_en": [
+        "\"I have a Hegemony commission. They'll help...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi có giấy ủy nhiệm của Hegemony. Họ sẽ giúp...\" (giải thích)"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptDrao": {
+      "opts_en": [
+        "\"I'm going to give you a comms ID. Orcus Rao will help...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ cho anh một mã liên lạc. Orcus Rao sẽ giúp...\" (giải thích)"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptE": {
+      "opts_en": [
+        "\"I have a Persean League commission. They'll help...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi có giấy ủy nhiệm của Persean League. Họ sẽ giúp...\" (giải thích)"
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptF": {
+      "opts_en": [
+        "\"You're just going to have to figure something out.\""
+      ],
+      "opts_vi": [
+        "\"Anh sẽ phải tự nghĩ cách xoay xở thôi.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptAsel": {
+      "en": "After the credits transfer pings complete, Hercules stares at his datapad in disbelief.\n\n\"I... I can't begin to thank you enough, captain. But I don't even know where to begin. I'm a historian, not a spy.\"",
+      "vi": "Sau khi tiếng báo chuyển Credits hoàn tất, Hercules trố mắt nhìn chiếc máy tính bảng đầy khó tin.\n\n\"Tôi... tôi không biết cảm ơn ngài thế nào cho đủ, thuyền trưởng. Nhưng tôi thậm chí chẳng biết phải bắt đầu từ đâu. Tôi là một sử gia, không phải điệp viên.\"",
+      "opts_en": [
+        "\"Talk to a spacer running transports. You'd be amazed what credits can buy.\""
+      ],
+      "opts_vi": [
+        "\"Hãy nói chuyện với một tay du hành lái tàu vận tải. Anh sẽ bất ngờ trước thứ Credits mua được đấy.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptAselSD": {
+      "en": "After the credits transfer pings complete, Hercules stares at his datapad in disbelief.\n\n\"I... I can't begin to thank you enough, captain. But I don't even know where to begin. I'm a historian, not a spy.\"",
+      "vi": "Sau khi tiếng báo chuyển Credits hoàn tất, Hercules trố mắt nhìn chiếc máy tính bảng đầy khó tin.\n\n\"Tôi... tôi không biết cảm ơn ngài thế nào cho đủ, thuyền trưởng. Nhưng tôi thậm chí chẳng biết phải bắt đầu từ đâu. Tôi là một sử gia, không phải điệp viên.\"",
+      "opts_en": [
+        "\"Talk to a spacer running transports. You're Andrada, you've got this.\""
+      ],
+      "opts_vi": [
+        "\"Hãy nói chuyện với một tay du hành lái tàu vận tải. Anh là Andrada, anh làm được mà.\""
+      ]
+    },
+    "SD7SgaEndTalkHercHideOptBsel": {
+      "en": "You give Hercules the comms ID of one of your external security coordinators - a polite job title for 'spymaster'.\n\n\"Thank you, captain,\" he says, not without trepidation. \"Maybe somewhere far from the Core Worlds really is safest.\"",
+      "vi": "Bạn trao cho Hercules mã liên lạc của một trong các điều phối viên an ninh đối ngoại của mình - mỹ từ lịch sự để gọi 'trùm mật vụ'.\n\n\"Cảm ơn ngài, thuyền trưởng,\" anh ta nói, khó giấu nổi vẻ thấp thỏm. \"Có lẽ một nơi thật xa Core Worlds mới thực sự an toàn nhất.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SgaHercOfferOutGargoyle": {
+      "en": "\"Gargoyle? I've heard the name before. Isn't that the hacker that-\" he pauses at your affirmative nod, and hesitantly accepts the tap from your TriPad to his. \n\n\"And you trust them?\"",
+      "vi": "\"Gargoyle? Tôi từng nghe tên đó rồi. Không phải tay tin tặc đã-\" anh ta khựng lại trước cái gật đầu xác nhận của bạn, rồi ngập ngừng chạm chiếc TriPad của mình vào máy của bạn.\n\n\"Và ngài tin họ sao?\"",
+      "opts_en": [
+        "\"To help you? Yes. Because it'd drive Baird crazy.\""
+      ],
+      "opts_vi": [
+        "\"Giúp anh ư? Có chứ. Vì chuyện đó sẽ khiến Baird phát điên lên mất.\""
+      ]
+    },
+    "SD7SgaHercOfferOutGargoyleSD": {
+      "en": "\"Gargoyle? I've heard the name before. Isn't that the hacker that-\" he pauses at your affirmative nod, and hesitantly accepts the tap from your TriPad to his. \n\n\"And you trust them?\"",
+      "vi": "\"Gargoyle? Tôi từng nghe tên đó rồi. Không phải tay tin tặc đã-\" anh ta khựng lại trước cái gật đầu xác nhận của bạn, rồi ngập ngừng chạm chiếc TriPad của mình vào máy của bạn.\n\n\"Và ngài tin họ sao?\"",
+      "opts_en": [
+        "\"Yes. Just don't mention the blood of Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Có. Chỉ cần đừng nhắc tới dòng máu của Andrada.\""
+      ]
+    },
+    "SD7SgaHercOfferOutHegemony": {
+      "en": "\"The Hegemony?\" Hercules looks unsure.\n\n\"They know that I'm not... I don't want to be anything like Philip Andrada or have anything to do with the Sindrian Diktat. They can't execute ME for treason.\"\n\nHe's arguing with himself, now.\n\nYou realize the Hegemony's reputation, particularly around the Galatia Academy, has had a somewhat oppressive tone in recent cycles.",
+      "vi": "\"Hegemony sao?\" Hercules trông đầy bất an.\n\n\"Họ biết tôi không phải... tôi không muốn giống Philip Andrada chút nào hay dính líu gì tới Sindrian Diktat. Họ đâu thể tử hình TÔI vì tội phản quốc.\"\n\nAnh ta đang tự tranh luận với chính mình.\n\nBạn nhận ra danh tiếng của Hegemony, nhất là quanh Học viện Galatia, đã mang sắc thái khá áp bức trong những chu kỳ gần đây.",
+      "opts_en": [
+        "\"Look. Whatever else, you can count on them to follow the rules.\""
+      ],
+      "opts_vi": [
+        "\"Nghe này. Dù có chuyện gì đi nữa, anh vẫn có thể tin là họ sẽ tuân thủ quy tắc.\""
+      ]
+    }
+  }
+}

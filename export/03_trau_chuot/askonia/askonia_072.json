@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_072",
+    "count": 43
+  },
+  "items": {
+    "SDSEhorusSelectSide": {
+      "en": "\"You speak with conviction and clarity. I shall seriously consider your counsel, $titlePL.\"",
+      "vi": "\"Bạn nói với sự quả quyết và sáng suốt. Tôi sẽ nghiêm túc cân nhắc lời khuyên của bạn, $titlePL.\""
+    },
+    "SDSEhorusSelectSideDuring": {
+      "en": "\"You speak with conviction and clarity. I believe... I do believe I shall do as you suggest, $titlePL.\"\n\nHe still looks uneasy, but a sense of confidence in having made a hard decision settles in his expression.",
+      "vi": "\"Bạn nói với sự quả quyết và sáng suốt. Tôi tin... tôi thực sự tin mình sẽ làm theo gợi ý của bạn, $titlePL.\"\n\nTrông ông ta vẫn còn bất an, nhưng một cảm giác tự tin khi vừa đưa ra quyết định khó khăn đã lắng đọng trên nét mặt."
+    },
+    "SDSEhorusSelectSideCommentA": {
+      "en": "He pauses. \"I appreciated your... discretion. With the Menes situation. Now too.\"",
+      "vi": "Ông ta dừng lại. \"Tôi rất trân trọng sự... kín đáo của bạn. Trong chuyện Menes. Và cả lúc này nữa.\""
+    },
+    "SDSEhorusSelectSideCommentB": {
+      "en": "He pauses. \"Your assistance in opening contact with High Hegemon Daud was much appreciated. Now, too.\"",
+      "vi": "Ông ta dừng lại. \"Sự giúp đỡ của bạn trong việc mở kênh liên lạc với High Hegemon Daud rất đáng trân trọng. Và cả lúc này nữa.\""
+    },
+    "SDSEhorusSelectSideCommentC": {
+      "en": "He pauses. \"Your assistance in opening contact with the High Hegemon was much appreciated,\" he says. \"To say nothing of your... discretion with the Menes situation. Just so, now.\"",
+      "vi": "Ông ta dừng lại. \"Sự giúp đỡ của bạn trong việc mở kênh liên lạc với High Hegemon rất đáng trân trọng,\" ông ta nói. \"Chưa kể sự... kín đáo của bạn trong chuyện Menes. Lúc này cũng vậy.\""
+    },
+    "SDSEhorusSelectSideFort": {
+      "en": "\"Well then,\" he sits up. \"I shall have to arrange a meeting with Fortuna Kato. It's time we spoke vis-a-vis.\"",
+      "vi": "\"Vậy thì,\" ông ta ngồi thẳng dậy. \"Tôi sẽ phải thu xếp một cuộc gặp với Fortuna Kato. Đã đến lúc chúng tôi nói chuyện trực diện.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideFortSDR": {
+      "en": "\"Well then,\" he sits up. \"I shall meet Fortuna Kato as soon as possible. It's time we spoke vis-a-vis.\"",
+      "vi": "\"Vậy thì,\" ông ta ngồi thẳng dậy. \"Tôi sẽ gặp Fortuna Kato sớm nhất có thể. Đã đến lúc chúng tôi nói chuyện trực diện.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideRey": {
+      "en": "\"Well then,\" he sits up. \"I shall make inquiries with the office of the Prime Demarchon to ascertain Reynard's policies concerning Gens Kato. Common orbit may yet be found.\"",
+      "vi": "\"Vậy thì,\" ông ta ngồi thẳng dậy. \"Tôi sẽ gửi thăm dò tới văn phòng Prime Demarchon để xác định chính sách của Reynard đối với Gia tộc Kato. Vẫn có thể tìm được quỹ đạo chung.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideReySDR": {
+      "en": "\"Well then,\" he sits up. \"I shall reach out to the office of the Prime Demarchon and offer my support against Fortuna's reckless plans.\"",
+      "vi": "\"Vậy thì,\" ông ta ngồi thẳng dậy. \"Tôi sẽ liên hệ văn phòng Prime Demarchon và đề nghị hỗ trợ chống lại kế hoạch liều lĩnh của Fortuna.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideFallback": {
+      "en": "\"Well then,\" he sits up. \"I have inquiries and envoys to send, if you do not mind.\"",
+      "vi": "\"Vậy thì,\" ông ta ngồi thẳng dậy. \"Tôi có nhiều việc cần thăm dò và phái viên cần cử đi, nếu bạn không phiền.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideHeg": {
+      "en": "\"I must speak with my envoys, reach out to certain contacts. There is much to arrange. We must speak again when the conflict breaks into the open.\"",
+      "vi": "\"Tôi phải nói chuyện với các phái viên, liên hệ vài đầu mối. Có quá nhiều thứ cần thu xếp. Chúng ta phải nói chuyện lại khi xung đột bùng nổ công khai.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideHegAsk": {
+      "en": "\"We must...\"\n\nHe pauses.\n\n\"Do I have your support in what I aim to accomplish? I would be remiss not to ask you explicitly. You are not my employee, nor am I your patron.\"",
+      "vi": "\"Chúng ta phải...\"\n\nÔng ta ngừng lại.\n\n\"Tôi có nhận được sự ủng hộ của bạn trong điều tôi hướng tới không? Sẽ thật thiếu sót nếu tôi không hỏi thẳng bạn. Bạn không phải nhân viên của tôi, và tôi cũng không phải người bảo trợ của bạn.\"",
+      "opts_en": [
+        "\"Of course. I consider us partners in this endeavor.\"",
+        "\"No, you chose your path. I must choose my own.\""
+      ],
+      "opts_vi": [
+        "\"Tất nhiên rồi. Tôi coi chúng ta là đối tác trong nỗ lực này.\"",
+        "\"Không, ngài đã chọn con đường của ngài. Tôi phải chọn con đường của tôi.\""
+      ]
+    },
+    "SDSEhorusSelectSideHegAsk2": {
+      "en": "\"I am glad to hear that.\" His smile is genuine.",
+      "vi": "\"Tôi rất mừng khi nghe vậy.\" Nụ cười của ông ta hoàn toàn chân thành."
+    },
+    "SDSEhorusSelectSideHeg2": {
+      "en": "\"In truth, I've had my eyes on the Askonia situation for some time. The history of Opis, of... Andrada. It is at the center of the conflict between League and Hegemony.\"\n\nHe waves a hand, brushing the past away.\n\n\"There is a man, a contact, on Nortia. He is an organizer for the Askonia Charterist Alliance. The Hegemony favors his organization.\"\n\n\"So shall I. Give him supplies, fuel, credits - whatever he needs. My people will arrange a meeting.\"",
+      "vi": "\"Thật lòng mà nói, tôi đã để mắt tới tình hình Askonia từ lâu. Lịch sử của Opis, của... Andrada. Nó nằm ngay tâm điểm xung đột giữa Persean League và Hegemony.\"\n\nÔng ta phẩy tay, gạt quá khứ sang một bên.\n\n\"Có một người, một đầu mối, ở Nortia. Ông ta là người tổ chức cho Liên minh Charterist Askonia. Hegemony ưu ái tổ chức của ông ta.\"\n\n\"Tôi cũng sẽ làm vậy. Hãy cấp cho ông ta vật tư, nhiên liệu, Credits - bất cứ thứ gì ông ta cần. Người của tôi sẽ thu xếp cuộc gặp.\""
+    },
+    "SDSEhorusSelectSideHeg2optsA": {
+      "opts_en": [
+        "\"Nortia. The ACA. Got it.\""
+      ],
+      "opts_vi": [
+        "\"Nortia. ACA. Hiểu rồi.\""
+      ]
+    },
+    "SDSEhorusSelectSideHeg2optsB": {
+      "opts_en": [
+        "\"Arnaud Iscare? I've spoken with him already, yes.\""
+      ],
+      "opts_vi": [
+        "\"Arnaud Iscare? Tôi đã nói chuyện với ông ta rồi, vâng.\""
+      ]
+    },
+    "SDSEhorusSelectSideHeg2optsC": {
+      "opts_en": [
+        "\"Arnaud Iscare? I've already given him everything the ACA required.\""
+      ],
+      "opts_vi": [
+        "\"Arnaud Iscare? Tôi đã đưa cho ông ta mọi thứ ACA yêu cầu rồi.\""
+      ]
+    },
+    "SDSEhorusSelectSideHeg3": {
+      "en": "Horus sounds more confident somehow, a new sense of purpose driving him as he lays out plans.\n\n\"I'll have my Gens provide you with a warehouse on Kazeron containing everything you need. And credits.\"",
+      "vi": "Bằng cách nào đó Horus nghe tự tin hơn hẳn, một mục đích mới thúc đẩy ông ta khi vạch ra kế hoạch.\n\n\"Tôi sẽ để Gia tộc cung cấp cho bạn một nhà kho ở Kazeron chứa mọi thứ bạn cần. Và cả Credits nữa.\""
+    },
+    "SDSEhorusSelectSideHeg3met": {
+      "en": "\"Oh, that is most fortuitous! A most driven man, is he not?\"\n\nHe smiles, a new sense of purpose driving him. \"I'll have my Gens provide you with a warehouse on Kazeron containing everything you need.\"",
+      "vi": "\"Ồ, thật quá may mắn! Một con người cực kỳ quyết tâm, phải không?\"\n\nÔng ta mỉm cười, một mục đích mới thúc đẩy ông ta. \"Tôi sẽ để Gia tộc cung cấp cho bạn một nhà kho ở Kazeron chứa mọi thứ bạn cần.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideHeg3done": {
+      "en": "Horus furrows his brow as he taps at a datapad. Then looks up.\n\n\"That was you? Stars above... of course.\" He smiles, a new sense of purpose driving him. \"Nonetheless, I'll have my Gens provide you with a warehouse on Kazeron with fuel and supplies. I expect that you may have other contacts, or means, that might assist... our cause.\"",
+      "vi": "Horus nhíu mày khi gõ trên datapad. Rồi ông ta ngước lên.\n\n\"Là bạn sao? Trời đất ơi... tất nhiên rồi.\" Ông ta mỉm cười, một mục đích mới thúc đẩy ông ta. \"Dẫu vậy, tôi vẫn sẽ để Gia tộc cung cấp cho bạn một nhà kho ở Kazeron có nhiên liệu và vật tư. Tôi tin bạn có thể có các mối liên hệ hay phương tiện khác giúp ích cho... sự nghiệp của chúng ta.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideHeg4": {
+      "en": "\"I ask, also, that you assist the rebels however you might, even those who may be somewhat at cross-purpose with the ACA. Our cause is to correct where the Hegemony went so wrong - the Sindrian Diktat itself must be destroyed, no matter which clone of the arch-mutineer would lead it.\"\n\n\"Andrada made many enemies - most of all the Hegemony - and they will thank us for helping them.\"",
+      "vi": "\"Tôi cũng đề nghị bạn hỗ trợ quân nổi dậy bằng bất cứ cách nào có thể, kể cả những nhóm có phần trái mục tiêu với ACA. Sự nghiệp của chúng ta là sửa chữa sai lầm lớn của Hegemony - bản thân Sindrian Diktat phải bị tiêu diệt, bất kể bản sao nào của tên trùm phản loạn định lãnh đạo nó.\"\n\n\"Andrada đã gây thù chuốc oán với nhiều người - nhiều nhất là Hegemony - và họ sẽ cảm ơn chúng ta vì đã giúp họ.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEhorusSelectSideOut": {
+      "en": "\"Don't forget, $titlePL - speak with Finlay Siyavong. But remember above all that he cannot give you orders, only advice. You need not do as he says.\"\n\nHorus picks up his TriPad again, and hums approvingly as he flicks through notifications. He looks up.\n\n\"I believe that is all?\"",
+      "vi": "\"Đừng quên, $titlePL - hãy nói chuyện với Finlay Siyavong. Nhưng trên hết hãy nhớ rằng ông ta không thể ra lệnh cho bạn, chỉ có thể góp ý thôi. Bạn không cần phải làm theo lời ông ta.\"\n\nHorus nhặt TriPad lên lần nữa, ngân nga hài lòng khi lướt qua các thông báo. Ông ta ngước lên.\n\n\"Tôi tin chừng đó là hết rồi nhỉ?\""
+    },
+    "SDSEhorusSelectSideOutC": {
+      "en": "\"Don't forget, $titlePL - speak with Finlay Siyavong. But remember above all that he cannot give you orders, only advice. You need not do as he says.\"\n\nHorus picks up his TriPad again, and hums approvingly as he flicks through notifications. He looks up.\n\n\"I believe that is all?\"",
+      "vi": "\"Đừng quên, $titlePL - hãy nói chuyện với Finlay Siyavong. Nhưng trên hết hãy nhớ rằng ông ta không thể ra lệnh cho bạn, chỉ có thể góp ý thôi. Bạn không cần phải làm theo lời ông ta.\"\n\nHorus nhặt TriPad lên lần nữa, ngân nga hài lòng khi lướt qua các thông báo. Ông ta ngước lên.\n\n\"Tôi tin chừng đó là hết rồi nhỉ?\""
+    },
+    "SDSEhorusSelectSideOutB": {
+      "en": "Horus picks up his TriPad again, and hums approvingly as he flicks through notifications. He looks up.\n\n\"I believe that is all?\"",
+      "vi": "Horus nhặt TriPad lên lần nữa, ngân nga hài lòng khi lướt qua các thông báo. Ông ta ngước lên.\n\n\"Tôi tin chừng đó là hết rồi nhỉ?\""
+    },
+    "SD7ShYaribayAchillesAsk": {
+      "opts_en": [
+        "\"We must speak about Fortuna Kato... and her plan for Achilles Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Chúng ta phải nói chuyện về Fortuna Kato... và kế hoạch của bà ta với Achilles Andrada.\""
+      ]
+    },
+    "SD7ShYaribayAchillesAskB": {
+      "opts_en": [
+        "\"I met with Fortuna Kato. She told me to give you her regards.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã gặp Fortuna Kato. Bà ấy bảo tôi chuyển lời hỏi thăm tới ngài.\""
+      ]
+    },
+    "SD7ShYaribayAchillesAsk1": {
+      "en": "\"Achilles Andrada?\" Horus raises a well-groomed eyebrow. \"The implications are many. Please, proceed.\"",
+      "vi": "\"Achilles Andrada sao?\" Horus nhướng một bên mày được tỉa tót cẩn thận. \"Hệ lụy thật không nhỏ. Xin cứ nói tiếp.\"",
+      "opts_en": [
+        "\"Let me tell you what Fortuna is planning...\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Để tôi kể cho ngài nghe Fortuna đang tính toán gì...\" (giải thích)"
+      ]
+    },
+    "SD7ShYaribayAchillesAsk1b": {
+      "en": "\"Her regards?\"\n\nHorus closes his eyes and seems to slide back in his chair.\n\n\"Her regards... oh, it's worse than I thought then.\"",
+      "vi": "\"Lời hỏi thăm của bà ta?\"\n\nHorus nhắm mắt lại và dường như trượt người tựa sâu vào ghế.\n\n\"Lời hỏi thăm của bà ta... ôi, vậy còn tệ hơn tôi tưởng.\"",
+      "opts_en": [
+        "\"Well...\" (tell him what Fortuna is planning)"
+      ],
+      "opts_vi": [
+        "\"Chà...\" (kể cho ông ta nghe Fortuna đang lên kế hoạch gì)"
+      ]
+    },
+    "SD7ShYaribayAchillesNM": {
+      "en": "Horus lets your words sit for a moment.\n\n\"In some circles it is considered discourteous to raise a subject and then deny its conversation.\"\n\nHe looks away, as if he's doing you a favor by letting go of a faux pas.",
+      "vi": "Horus để lời bạn lắng xuống một thoáng.\n\n\"Trong một số giới, việc khơi ra một chủ đề rồi từ chối bàn luận bị coi là bất lịch sự.\"\n\nÔng ta nhìn đi chỗ khác, như thể đang ban ơn cho bạn khi bỏ qua một lỗi giao tiếp."
+    },
+    "SD7ShYaribayAchillesNMcontact": {
+      "en": "Horus lets your words sit for a moment.\n\n\"You disappoint me. We have built a great deal of trust together. But,\" he shrugs as if it is very much below him, \"so be it, if that is how you feel.\"",
+      "vi": "Horus để lời bạn lắng xuống một thoáng.\n\n\"Bạn làm tôi thất vọng đấy. Chúng ta đã xây dựng rất nhiều niềm tin với nhau. Nhưng,\" ông ta nhún vai như thể chuyện đó chẳng đáng bận tâm, \"cứ vậy đi, nếu đó là cảm nhận của bạn.\"",
+      "opts_en": [
+        "Say nothing",
+        "\"I apologize. Let me tell you what Fortuna is planning...\" (explain)"
+      ],
+      "opts_vi": [
+        "Không nói gì",
+        "\"Tôi xin lỗi. Để tôi kể cho ngài nghe Fortuna đang tính toán gì...\" (giải thích)"
+      ]
+    },
+    "SD7ShYaribayAchillesAsk2": {
+      "en": "You lay out Fortuna Kato's plan to back Achilles as the heir to the (presumably) dead or near-death Philip Andrada, win the ensuing civil war, then invite a reformed Sindrian Diktat into the Persean League in order to shift power away from Gens Hannan.\n\nHorus is largely silent as you speak, only asking an occasional clarifying question or confirming a point of fact.\n\nFor all his aristocratic demeanor, he is no fool.",
+      "vi": "Bạn trình bày kế hoạch của Fortuna Kato nhằm hậu thuẫn Achilles làm người thừa kế cho Philip Andrada (được cho là) đã chết hoặc hấp hối, giành chiến thắng trong cuộc nội chiến sắp tới, rồi mời một Sindrian Diktat cải tổ gia nhập Persean League để dịch chuyển quyền lực khỏi Gia tộc Hannan.\n\nHorus hầu như giữ im lặng trong lúc bạn nói, thỉnh thoảng chỉ đặt vài câu hỏi làm rõ hoặc xác nhận chi tiết.\n\nDù mang phong thái quý tộc, ông ta hoàn toàn không phải kẻ ngốc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ShYaribayAchillesAsk3": {
+      "en": "And Horus frowns. More.\n\n\"Fortuna presents a difficult position,\" he says.\n\n\"This explains much of her recent activity - hiring mercenaries, weapons purchases, stockpiling fuel in Yesod, of all places. All through fronts, naturally, but the Gens always have informants upon one another.\"\n\nHe rubs his chin.\n\n\"Reynard is sure to react. He wouldn't simply let her achieve such a maneuver unopposed. No doubt Fortuna expects his reaction.\" He looks to you again, \"You may be acting out her counter-plan.\"",
+      "vi": "Và Horus cau mày. Sâu hơn nữa.\n\n\"Fortuna đang đặt ra một tình thế khó xử,\" ông ta nói.\n\n\"Điều này lý giải phần lớn hoạt động gần đây của bà ta - thuê lính đánh thuê, mua vũ khí, tích trữ nhiên liệu ngay tại Yesod. Toàn bộ đều qua các vỏ bọc, dĩ nhiên, nhưng các Gia tộc luôn có tai mắt ở chỗ nhau.\"\n\nÔng ta xoa cằm.\n\n\"Reynard chắc chắn sẽ phản ứng. Ông ta sẽ không để yên cho bà ta thực hiện nước đi đó mà không cản trở. Hẳn Fortuna cũng lường trước phản ứng của ông ta rồi.\" Ông ta quay lại nhìn bạn, \"Có thể bạn đang thực hiện chính kế hoạch phản đòn của bà ta.\"",
+      "opts_en": [
+        "\"Me?\""
+      ],
+      "opts_vi": [
+        "\"Tôi sao?\""
+      ]
+    },
+    "SD7ShYaribayAchillesAsk4": {
+      "en": "\"She meant for you to speak to me,\" Horus says. \"Did she not? It conveys a certain message in a certain way.\"",
+      "vi": "\"Bà ta cố ý để ngài tìm gặp tôi,\" Horus nói. \"Chẳng phải sao? Điều đó gửi đi một thông điệp riêng, bằng một lối riêng.\"",
+      "opts_en": [
+        "\"And what message is that?\""
+      ],
+      "opts_vi": [
+        "\"Và thông điệp đó là gì?\""
+      ]
+    },
+    "SD7ShYaribayAchillesAsk5": {
+      "en": "\"Firstly it implies a diminishment. She could have simply contacted me herself as a sign of respect. But it may also serve as an affordance which concedes to me a greater range of response. Were I to deny her in a direct negotiation, it might close the door of possibility upon certain concessions due to a perceived loss of face. So in another sense, she is requesting terms. A counter-proposal.\"\n\nHe is staring into space, considering the possibilities contained in a signalling-game perhaps too suble for an outsider to the Gens system to quite appreciate.\n\nOr he's overthinking it.",
+      "vi": "\"Thứ nhất điều đó hàm ý sự hạ thấp. Bà ta hoàn toàn có thể tự liên hệ với tôi như một cử chỉ tôn trọng. Nhưng nó cũng có thể đóng vai trò một khoảng lùi cho phép tôi có biên độ phản hồi rộng hơn. Nếu tôi từ chối bà ta trong đàm phán trực tiếp, điều đó có thể đóng sập cánh cửa cho những nhượng bộ nhất định vì sợ mất thể diện. Nên theo nghĩa khác, bà ta đang đề nghị thương lượng điều kiện. Một phản đề xuất.\"\n\nÔng ta nhìn đăm đăm vào khoảng không, cân nhắc các khả năng trong một trò chơi phát tín hiệu mà có lẽ quá tinh vi đối với người ngoài hệ thống Gia tộc.\n\nHoặc ông ta chỉ đang suy diễn quá đà."
+    },
+    "SD7SyaribayWhatDoOptsA": {
+      "opts_en": [
+        "\"Is there some way I can help you?\""
+      ],
+      "opts_vi": [
+        "\"Có cách nào tôi giúp được ngài không?\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsB": {
+      "opts_en": [
+        "\"Is it possible you are overthinking this?\""
+      ],
+      "opts_vi": [
+        "\"Có khả năng ngài đang suy nghĩ quá phức tạp không?\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsC": {
+      "opts_en": [
+        "\"The intricacy of Gens politics may be somewhat beyond a simple spacer like myself.\""
+      ],
+      "opts_vi": [
+        "\"Sự phức tạp của chính trị Gia tộc có lẽ hơi vượt quá tầm một du hành gia đơn giản như tôi.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsD": {
+      "opts_en": [
+        "\"I found Fortuna persuasive. I intend to support her and Achilles.\""
+      ],
+      "opts_vi": [
+        "\"Tôi thấy Fortuna rất thuyết phục. Tôi dự định ủng hộ bà ấy và Achilles.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsD2": {
+      "opts_en": [
+        "\"I don't trust Fortuna, but I do intend to support Achilles.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không tin Fortuna, nhưng tôi dự định ủng hộ Achilles.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsE": {
+      "opts_en": [
+        "\"I think I should just report this all to Reynard Hannan.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghĩ tôi nên báo cáo toàn bộ chuyện này cho Reynard Hannan.\""
+      ]
+    },
+    "SD7SyaribayWhatDoOptsH": {
+      "opts_en": [
+        "\"I'll leave you to your thoughts, then.\" (don't involve yourself further)"
+      ],
+      "opts_vi": [
+        "\"Vậy tôi để ngài yên tĩnh suy nghĩ.\" (không dính líu thêm)"
+      ]
+    },
+    "SD7SyaribayWhatDoSelA": {
+      "en": "He looks up, almost grateful. \"Perhaps, $titlePL. Perhaps.\"",
+      "vi": "Ông ta ngước lên, gần như biết ơn. \"Có lẽ vậy, $titlePL. Có lẽ vậy.\""
+    },
+    "SD7SyaribayWhatDoSelB": {
+      "en": "This earns you a fleeting smile.\n\n\"Without a doubt,\" he admits. \"But one such as myself was born into Gens politics, and it I must drink and breathe if my Gens is to survive.\"",
+      "vi": "Câu đó đổi lấy một nụ cười thoáng qua từ ông ta.\n\n\"Chắc chắn rồi,\" ông ta thừa nhận. \"Nhưng một người như tôi sinh ra trong chính trị Gia tộc, và tôi phải ăn ngủ hít thở cùng nó nếu muốn Gia tộc mình tồn tại.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

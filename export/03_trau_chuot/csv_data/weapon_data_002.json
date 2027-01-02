@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "source": "data/weapons/weapon_data.csv",
+    "mode": "polish_current",
+    "part": "weapon_data_002",
+    "count": 100
+  },
+  "items": {
+    "weapon_data.csv::gorgonpod::customPrimary": {
+      "en": "Each missile fires a high-powered laser when it gets near the target, dealing approximately %s energy damage in a short burst. This damage is affected by missile damage modifiers and not energy weapon ones.",
+      "vi": "Mỗi quả tên lửa bắn một tia laser công suất lớn khi áp sát mục tiêu, gây xấp xỉ %s sát thương năng lượng trong một loạt ngắn. Sát thương này chịu ảnh hưởng bởi các chỉ số tăng sát thương tên lửa chứ không phải vũ khí năng lượng."
+    },
+    "weapon_data.csv::gorgonpod::speedStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::gorgonpod::trackingStr": {
+      "en": "Good",
+      "vi": "Tốt"
+    },
+    "weapon_data.csv::gazerpod::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::gazerpod::customPrimary": {
+      "en": "Each missile fires a graviton beam at the target, dealing approximately %s kinetic damage over the course of %s seconds. This damage is affected by missile damage modifiers and not energy weapon ones.",
+      "vi": "Mỗi quả tên lửa bắn một tia graviton vào mục tiêu, gây xấp xỉ %s sát thương động năng trong vòng %s giây. Sát thương này chịu ảnh hưởng bởi các chỉ số tăng sát thương tên lửa chứ không phải vũ khí năng lượng."
+    },
+    "weapon_data.csv::gazerpod::speedStr": {
+      "en": "Slow",
+      "vi": "Chậm"
+    },
+    "weapon_data.csv::gazerpod::trackingStr": {
+      "en": "Good",
+      "vi": "Tốt"
+    },
+    "weapon_data.csv::breachpod::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::breachpod::customPrimary": {
+      "en": "Each missile deals an additional %s damage to armor. This damage is not reduced by armor.",
+      "vi": "Mỗi quả tên lửa gây thêm %s sát thương lên giáp. Sát thương này không bị giáp giảm trừ."
+    },
+    "weapon_data.csv::breachpod::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::breachpod::trackingStr": {
+      "en": "Good",
+      "vi": "Tốt"
+    },
+    "weapon_data.csv::sabotpod::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::sabotpod::customPrimary": {
+      "en": "Submunition hits on hull or armor have a %s chance to arc to weapons and engines, dealing %s EMP damage.",
+      "vi": "Đạn con trúng thân tàu hoặc giáp có tỷ lệ %s phóng hồ quang sang vũ khí và động cơ, gây %s sát thương EMP."
+    },
+    "weapon_data.csv::sabotpod::speedStr": {
+      "en": "Slow",
+      "vi": "Chậm"
+    },
+    "weapon_data.csv::sabotpod::trackingStr": {
+      "en": "Poor",
+      "vi": "Kém"
+    },
+    "weapon_data.csv::salamanderpod::primaryRoleStr": {
+      "en": "Anti Engine",
+      "vi": "Phá Động cơ"
+    },
+    "weapon_data.csv::salamanderpod::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::salamanderpod::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::annihilatorpod::primaryRoleStr": {
+      "en": "Pressure",
+      "vi": "Áp chế"
+    },
+    "weapon_data.csv::annihilatorpod::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::annihilatorpod::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::pilum::primaryRoleStr": {
+      "en": "Long Range Support",
+      "vi": "Hỗ trợ Tầm xa"
+    },
+    "weapon_data.csv::pilum::customPrimary": {
+      "en": "Second-stage hits on shields have a chance to arc through to weapons and engines, dealing %s EMP damage. The chance to pierce the shields is based on the target's hard flux level.",
+      "vi": "Đòn giai đoạn hai trúng khiên có tỷ lệ phóng hồ quang xuyên qua vào vũ khí và động cơ, gây %s sát thương EMP. Tỷ lệ xuyên khiên dựa trên mức hard Flux của mục tiêu."
+    },
+    "weapon_data.csv::pilum::speedStr": {
+      "en": "Very Slow",
+      "vi": "Rất chậm"
+    },
+    "weapon_data.csv::pilum::trackingStr": {
+      "en": "Very Poor",
+      "vi": "Rất kém"
+    },
+    "weapon_data.csv::phasecl::primaryRoleStr": {
+      "en": "Pressure / Anti Fighter",
+      "vi": "Áp chế / Chống Fighter"
+    },
+    "weapon_data.csv::phasecl::customPrimary": {
+      "en": "Not affected by missile speed, acceleration, and flight time modifiers.",
+      "vi": "Không chịu ảnh hưởng bởi các chỉ số thay đổi tốc độ, gia tốc và thời gian bay của tên lửa."
+    },
+    "weapon_data.csv::phasecl::speedStr": {
+      "en": "Very Slow",
+      "vi": "Rất chậm"
+    },
+    "weapon_data.csv::phasecl::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::phasecl_bomber::primaryRoleStr": {
+      "en": "Strike (Fighter)",
+      "vi": "Đột kích (Fighter)"
+    },
+    "weapon_data.csv::phasecl_bomber::speedStr": {
+      "en": "Very Slow",
+      "vi": "Rất chậm"
+    },
+    "weapon_data.csv::phasecl_bomber::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::jackhammer::primaryRoleStr": {
+      "en": "Torpedo",
+      "vi": "Ngư lôi"
+    },
+    "weapon_data.csv::jackhammer::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::jackhammer::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::typhoon::primaryRoleStr": {
+      "en": "Torpedo",
+      "vi": "Ngư lôi"
+    },
+    "weapon_data.csv::typhoon::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::typhoon::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::cyclone::primaryRoleStr": {
+      "en": "Torpedo",
+      "vi": "Ngư lôi"
+    },
+    "weapon_data.csv::cyclone::customPrimary": {
+      "en": "A booster system accelerates the torpedo to its top speed before it leaves the launch tube.",
+      "vi": "Hệ thống tăng tốc đẩy quả ngư lôi đạt tốc độ tối đa ngay trước khi rời ống phóng."
+    },
+    "weapon_data.csv::cyclone::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::cyclone::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::pilum_large::primaryRoleStr": {
+      "en": "Long Range Support",
+      "vi": "Hỗ trợ Tầm xa"
+    },
+    "weapon_data.csv::pilum_large::customPrimary": {
+      "en": "Second-stage hits on shields have a chance to arc through to weapons and engines, dealing %s EMP damage. The chance to pierce the shields is based on the target's hard flux level.",
+      "vi": "Đòn giai đoạn hai trúng khiên có tỷ lệ phóng hồ quang xuyên qua vào vũ khí và động cơ, gây %s sát thương EMP. Tỷ lệ xuyên khiên dựa trên mức hard Flux của mục tiêu."
+    },
+    "weapon_data.csv::pilum_large::speedStr": {
+      "en": "Very Slow",
+      "vi": "Rất chậm"
+    },
+    "weapon_data.csv::pilum_large::trackingStr": {
+      "en": "Very Poor",
+      "vi": "Rất kém"
+    },
+    "weapon_data.csv::hurricane::primaryRoleStr": {
+      "en": "Finisher",
+      "vi": "Kết liễu"
+    },
+    "weapon_data.csv::hurricane::speedStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::hurricane::trackingStr": {
+      "en": "Good",
+      "vi": "Tốt"
+    },
+    "weapon_data.csv::dragonpod::primaryRoleStr": {
+      "en": "Torpedo",
+      "vi": "Ngư lôi"
+    },
+    "weapon_data.csv::dragonpod::customPrimary": {
+      "en": "The missile fires a high-powered laser when it gets near the target, dealing approximately %s energy damage in a short burst. This damage is affected by missile damage modifiers and not energy weapon ones.",
+      "vi": "Tên lửa bắn một tia laser công suất lớn khi áp sát mục tiêu, gây xấp xỉ %s sát thương năng lượng trong một loạt ngắn. Sát thương này chịu ảnh hưởng bởi các chỉ số tăng sát thương tên lửa chứ không phải vũ khí năng lượng."
+    },
+    "weapon_data.csv::dragonpod::speedStr": {
+      "en": "Slow",
+      "vi": "Chậm"
+    },
+    "weapon_data.csv::dragonpod::trackingStr": {
+      "en": "Good",
+      "vi": "Tốt"
+    },
+    "weapon_data.csv::hydra::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::hydra::customPrimary": {
+      "en": "The missile splits into %s submunitions which try to flank the target. Each one then fires a high-powered laser dealing approximately %s energy damage in a short burst. This damage is affected by missile damage modifiers and not energy weapon ones.",
+      "vi": "Tên lửa tách thành %s đạn con tìm cách đánh tạt sườn mục tiêu. Sau đó mỗi quả bắn một tia laser công suất lớn gây xấp xỉ %s sát thương năng lượng trong một loạt ngắn. Sát thương này chịu ảnh hưởng bởi các chỉ số tăng sát thương tên lửa chứ không phải vũ khí năng lượng."
+    },
+    "weapon_data.csv::hydra::speedStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::hydra::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::squall::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::squall::customPrimary": {
+      "en": "Unguided after a brief initial aiming stage. When impacting shields, a resonator unit activates to increase the base damage by %s.",
+      "vi": "Không dẫn đường sau giai đoạn ngắm ban đầu ngắn ngủi. Khi va chạm vào khiên, bộ cộng hưởng sẽ kích hoạt giúp tăng sát thương gốc thêm %s."
+    },
+    "weapon_data.csv::squall::speedStr": {
+      "en": "Very Fast",
+      "vi": "Rất nhanh"
+    },
+    "weapon_data.csv::squall::trackingStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::locust::primaryRoleStr": {
+      "en": "Anti Small Craft",
+      "vi": "Chống Tàu nhỏ"
+    },
+    "weapon_data.csv::locust::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::locust::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::hammerrack::primaryRoleStr": {
+      "en": "Torpedo",
+      "vi": "Ngư lôi"
+    },
+    "weapon_data.csv::hammerrack::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::hammerrack::trackingStr": {
+      "en": "None",
+      "vi": "Không có"
+    },
+    "weapon_data.csv::mininglaser::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::pdlaser::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::taclaser::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::taclaser::customPrimary": {
+      "en": "Paints the target and provides targeting data, increasing all hull and armor damage taken by %s / %s / %s / %s based on the number of tactical lasers hitting the target's hull or armor, with the maximum reached at 4 or more beams.",
+      "vi": "Đánh dấu mục tiêu và cung cấp dữ liệu ngắm bắn, tăng toàn bộ sát thương lên thân tàu và giáp thêm %s / %s / %s / %s tùy theo số tia laser chiến thuật đang chiếu trúng thân tàu hoặc giáp mục tiêu, đạt tối đa khi có từ 4 tia trở lên."
+    },
+    "weapon_data.csv::ioncannon::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::ioncannon::customPrimary": {
+      "en": "Hits on hull or armor have a %s chance to arc to weapons and engines, dealing extra damage equal to the original hit.",
+      "vi": "Đòn trúng thân tàu hoặc giáp có tỷ lệ %s phóng hồ quang sang vũ khí và động cơ, gây thêm sát thương bằng đúng đòn trúng ban đầu."
+    },
+    "weapon_data.csv::ioncannon_fighter::primaryRoleStr": {
+      "en": "Suppression (Fighter)",
+      "vi": "Chế áp (Fighter)"
+    },
+    "weapon_data.csv::ioncannon_fighter::customPrimary": {
+      "en": "Hits on hull or armor have a %s chance to arc to weapons and engines, dealing extra damage equal to the original hit.",
+      "vi": "Đòn trúng thân tàu hoặc giáp có tỷ lệ %s phóng hồ quang sang vũ khí và động cơ, gây thêm sát thương bằng đúng đòn trúng ban đầu."
+    },
+    "weapon_data.csv::irpulse::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::irpulse_fighter::primaryRoleStr": {
+      "en": "General (Fighter)",
+      "vi": "Đa dụng (Fighter)"
+    },
+    "weapon_data.csv::lrpdlaser::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::pdburst::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::pdburst_fighter::primaryRoleStr": {
+      "en": "Point Defense (Fighter)",
+      "vi": "Phòng thủ điểm (Fighter)"
+    },
+    "weapon_data.csv::amblaster::primaryRoleStr": {
+      "en": "Strike",
+      "vi": "Đột kích"
+    },
+    "weapon_data.csv::phasebeam::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::gravitonbeam::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::gravitonbeam::customPrimary": {
+      "en": "Disrupts the target's shields, increasing all shield damage taken by %s for one full-power graviton beam, %s for two, and %s for three or more hitting the shields at the same time.",
+      "vi": "Làm nhiễu loạn khiên của mục tiêu, tăng toàn bộ sát thương khiên phải chịu thêm %s với một tia graviton toàn công suất, %s với hai tia, và %s với từ ba tia trở lên bắn trúng khiên cùng lúc."
+    },
+    "weapon_data.csv::gravitonbeam::customAncillary": {
+      "en": "Gravitic effects slow and push target off-course. The effect is minor and is most noticeable vs fighters and missiles.",
+      "vi": "Hiệu ứng trọng trường làm chậm và đẩy lệch hướng mục tiêu. Hiệu ứng khá nhẹ và dễ thấy nhất khi chống lại Fighter và tên lửa."
+    },
+    "weapon_data.csv::irautolance::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::pulselaser::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::miningblaster::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::miningblaster::customPrimary": {
+      "en": "Each bolt deals an additional %s damage to armor. This damage is not reduced by armor.",
+      "vi": "Mỗi phát bắn gây thêm %s sát thương lên giáp. Sát thương này không bị giáp giảm trừ."
+    },
+    "weapon_data.csv::heavyblaster::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::kineticblaster::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::heavyburst::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::ionpulser::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::ionpulser::customPrimary": {
+      "en": "Hits on hull or armor have a %s chance to arc to weapons and engines, dealing extra damage equal to the original hit.",
+      "vi": "Đòn trúng thân tàu hoặc giáp có tỷ lệ %s phóng hồ quang sang vũ khí và động cơ, gây thêm sát thương bằng đúng đòn trúng ban đầu."
+    },
+    "weapon_data.csv::ionbeam::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::ionbeam::customPrimary": {
+      "en": "Hits on hull or armor periodically arc to weapons and engines, dealing extra EMP and energy damage. Hits on shields have a chance to generate a shield-penetrating arc based on the target's hard flux level.",
+      "vi": "Đòn trúng thân tàu hoặc giáp định kỳ phóng hồ quang sang vũ khí và động cơ, gây thêm sát thương EMP và năng lượng. Đòn trúng khiên có tỷ lệ tạo hồ quang xuyên khiên dựa trên mức hard Flux của mục tiêu."
+    },
+    "weapon_data.csv::plasma::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::plasma::customPrimary": {
+      "en": "The targeting system is incapable of tracking fighters when on local/automatic control.",
+      "vi": "Hệ thống ngắm bắn không thể khóa mục tiêu Fighter khi ở chế độ điều khiển cục bộ/tự động."
+    },
+    "weapon_data.csv::hil::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::autopulse::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    }
+  }
+}

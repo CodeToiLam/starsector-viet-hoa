@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:exact",
+    "mode": "polish_current",
+    "part": "java_exact_001",
+    "count": 98
+  },
+  "items": {
+    "je0001": {
+      "en": "Disables the following abilities while active:",
+      "vi": "Khi đang kích hoạt, vô hiệu hóa các năng lực sau:"
+    },
+    "je0002": {
+      "en": "Interrupts the following abilities when activated:",
+      "vi": "Khi kích hoạt, ngắt các năng lực sau:"
+    },
+    "je0003": {
+      "en": "Expand tooltip to view conflicting abilities",
+      "vi": "Mở rộng tooltip để xem các năng lực xung đột"
+    },
+    "je0004": {
+      "en": "Not enough fuel.",
+      "vi": "Không đủ nhiên liệu."
+    },
+    "je0005": {
+      "en": "Out of fuel.",
+      "vi": "Hết nhiên liệu."
+    },
+    "je0006": {
+      "en": "Can not be used right now.",
+      "vi": "Không thể sử dụng lúc này."
+    },
+    "je0007": {
+      "en": "Can not be used in hyperspace.",
+      "vi": "Không thể sử dụng trong Hyperspace."
+    },
+    "je0008": {
+      "en": "Can only be used in hyperspace.",
+      "vi": "Chỉ có thể sử dụng trong Hyperspace."
+    },
+    "je0009": {
+      "en": "Ships with insufficient combat readiness may suffer damage when the ability is activated.",
+      "vi": "Các tàu không đủ độ sẵn sàng chiến đấu (CR) có thể bị hư hại khi kích hoạt năng lực."
+    },
+    "je0010": {
+      "en": "Some ships don't have enough combat readiness and may suffer damage if the ability is activated:",
+      "vi": "Một số tàu không đủ CR và có thể bị hư hại nếu kích hoạt năng lực:"
+    },
+    "je0011": {
+      "en": "... and several other ships",
+      "vi": "... và vài tàu khác"
+    },
+    "je0012": {
+      "en": "*2000 units = 1 map grid cell",
+      "vi": "*2000 đơn vị = 1 ô lưới bản đồ"
+    },
+    "je0013": {
+      "en": "*A fleet is considered slow-moving at a burn level of half that of its slowest ship.",
+      "vi": "*Hạm đội được tính là di chuyển chậm khi mức Burn bằng một nửa của tàu chậm nhất."
+    },
+    "je0014": {
+      "en": "**A fleet is considered slow-moving at a burn level of half that of its slowest ship.",
+      "vi": "**Hạm đội được tính là di chuyển chậm khi mức Burn bằng một nửa của tàu chậm nhất."
+    },
+    "je0015": {
+      "en": "May be used by a stranded fleet to punch a distress signal through to hyperspace, asking nearby fleets to bring aid in the form of fuel and supplies. Help may take many days to arrive, if it arrives at all, and taking advantage of it will result in a progressively higher reduction in standing with the responders.",
+      "vi": "Hạm đội bị mắc kẹt có thể dùng để phát tín hiệu cầu cứu xuyên sang Hyperspace, kêu gọi các hạm đội gần đó tiếp tế nhiên liệu và vật tư. Viện trợ có thể mất nhiều ngày để tới, hoặc không bao giờ tới, và việc lạm dụng sẽ làm giảm dần uy tín với bên cứu trợ."
+    },
+    "je0016": {
+      "en": "By long-standing convention, the fleet in distress is expected to meet any responders at the innermost jump-point inside a star system.",
+      "vi": "Theo thông lệ lâu đời, hạm đội gặp nạn được kỳ vọng sẽ đón lực lượng cứu trợ tại điểm nhảy trong cùng (innermost jump-point) bên trong hệ sao."
+    },
+    "je0017": {
+      "en": "The signal is non-directional and carries no data, and is therefore not useful for calling for help in a tactical situation.",
+      "vi": "Tín hiệu này vô hướng và không mang dữ liệu, nên không hữu ích để gọi viện trợ trong tình huống chiến thuật."
+    },
+    "je0018": {
+      "en": "Can not be used in star systems deep within abyssal hyperspace.",
+      "vi": "Không thể sử dụng trong các hệ sao nằm sâu trong Hyperspace vực thẳm."
+    },
+    "je0019": {
+      "en": "Emergency Burn",
+      "vi": "Tăng tốc khẩn cấp (Emergency Burn)"
+    },
+    "je0020": {
+      "en": "Increases the maximum burn level by %s. Reduces sensor range by %s and increases the range at which the fleet can be detected by %s.",
+      "vi": "Tăng mức Burn tối đa thêm %s. Giảm tầm cảm biến %s và tăng tầm bị phát hiện của hạm đội thêm %s."
+    },
+    "je0021": {
+      "en": "Consumes %s light year's worth of fuel and reduces the combat readiness of all ships by %s of a combat deployment. Prevents combat readiness recovery while active.",
+      "vi": "Tiêu hao nhiên liệu cho %s năm ánh sáng và giảm CR của toàn bộ tàu bằng %s một lần triển khai chiến đấu. Ngăn phục hồi CR khi đang kích hoạt."
+    },
+    "je0022": {
+      "en": "Consumes %s light years' worth of fuel and reduces the combat readiness of all ships by %s of a combat deployment. Prevents combat readiness recovery while active.",
+      "vi": "Tiêu hao nhiên liệu cho %s năm ánh sáng và giảm CR của toàn bộ tàu bằng %s một lần triển khai chiến đấu. Ngăn phục hồi CR khi đang kích hoạt."
+    },
+    "je0023": {
+      "en": "Consumes %s fuel and reduces the combat readiness of all ships, costing up to %s supplies to recover. Also prevents combat readiness recovery while active.",
+      "vi": "Tiêu hao %s nhiên liệu và giảm CR của toàn bộ tàu, tốn tối đa %s vật tư để phục hồi. Đồng thời ngăn phục hồi CR khi đang kích hoạt."
+    },
+    "je0024": {
+      "en": "Consumes %s fuel and prevents combat readiness recovery while active.",
+      "vi": "Tiêu hao %s nhiên liệu và ngăn phục hồi CR khi đang kích hoạt."
+    },
+    "je0025": {
+      "en": "Some ships don't have enough combat readiness to safely initiate an emergency burn and may suffer damage if the ability is activated:",
+      "vi": "Một số tàu không đủ CR để kích hoạt Emergency Burn an toàn và có thể bị hư hại nếu sử dụng năng lực:"
+    },
+    "je0026": {
+      "en": "Transverse Jump",
+      "vi": "Nhảy không gian (Transverse Jump)"
+    },
+    "je0027": {
+      "en": "Jump into hyperspace without the use of a jump-point, or jump into a star system across the hyperspace boundary near a nascent gravity well, emerging near the entity corresponding to the gravity well.",
+      "vi": "Nhảy thẳng vào Hyperspace mà không cần điểm nhảy, hoặc nhảy xuyên ranh giới Hyperspace vào một hệ sao gần giếng trọng lực mới sinh, xuất hiện gần thiên thể tương ứng với giếng trọng lực đó."
+    },
+    "je0028": {
+      "en": "Jumping into hyperspace consumes %s light year's worth of fuel and reduces the combat readiness of all ships by %s of a combat deployment. Jumping into a star system is free.",
+      "vi": "Nhảy vào Hyperspace tiêu hao nhiên liệu cho %s năm ánh sáng và giảm CR của toàn bộ tàu bằng %s một lần triển khai chiến đấu. Nhảy vào hệ sao thì miễn phí."
+    },
+    "je0029": {
+      "en": "Jumping into hyperspace consumes %s light years' worth of fuel and reduces the combat readiness of all ships by %s of a combat deployment. Jumping into a star system is free.",
+      "vi": "Nhảy vào Hyperspace tiêu hao nhiên liệu cho %s năm ánh sáng và giảm CR của toàn bộ tàu bằng %s một lần triển khai chiến đấu. Nhảy vào hệ sao thì miễn phí."
+    },
+    "je0030": {
+      "en": "Jumping into hyperspace consumes %s fuel and %s of all ships, costing up to %s supplies to recover. Jumping into a star system is free.",
+      "vi": "Nhảy vào Hyperspace tiêu hao %s nhiên liệu và %s của toàn bộ tàu, tốn tối đa %s vật tư để phục hồi. Nhảy vào hệ sao thì miễn phí."
+    },
+    "je0031": {
+      "en": "Jumping into hyperspace consumes %s fuel and slightly reduces the combat readiness of all ships, costing up to %s supplies to recover. Jumping into a star system is free.",
+      "vi": "Nhảy vào Hyperspace tiêu hao %s nhiên liệu và giảm nhẹ CR của toàn bộ tàu, tốn tối đa %s vật tư để phục hồi. Nhảy vào hệ sao thì miễn phí."
+    },
+    "je0032": {
+      "en": "Jumping into hyperspace consumes %s fuel. Jumping into a star system is free.",
+      "vi": "Nhảy vào Hyperspace tiêu hao %s nhiên liệu. Nhảy vào hệ sao thì miễn phí."
+    },
+    "je0033": {
+      "en": "Some ships don't have enough combat readiness to safely initiate a transverse jump and may suffer damage if the ability is activated:",
+      "vi": "Một số tàu không đủ CR để nhảy không gian an toàn và có thể bị hư hại nếu kích hoạt năng lực:"
+    },
+    "je0034": {
+      "en": "Must be near a nascent gravity well.",
+      "vi": "Phải ở gần một giếng trọng lực mới sinh."
+    },
+    "je0035": {
+      "en": "Entering slipsurge",
+      "vi": "Đang vào sóng trượt cực đại"
+    },
+    "je0036": {
+      "en": "Overload and modulate the fleet's drive field to induce an extremely powerful, short-duration slipstream flowing away from the nearest gravity well, its strength and availability based on the stellar object's mass, density, and some other poorly-understood factors. Largely ineffective inside abyssal hyperspace.",
+      "vi": "Quá tải và điều biến trường động lực của hạm đội để phát sinh sóng trượt cực mạnh, tồn tại ngắn hạn chảy xa khỏi giếng trọng lực gần nhất. Cường độ và khả năng kích hoạt phụ thuộc vào khối lượng, mật độ của thiên thể cùng vài yếu tố khác chưa hiểu rõ. Hầu như vô tác dụng bên trong Hyperspace vực thẳm."
+    },
+    "je0037": {
+      "en": "Overload and modulate the fleet's drive field to induce an extremely powerful, short-duration slipstream flowing away from the nearest gravity well, its strength based on the stellar object's mass, density, and some other poorly-understood factors. Largely ineffective inside abyssal hyperspace.",
+      "vi": "Quá tải và điều biến trường động lực của hạm đội để phát sinh sóng trượt cực mạnh, tồn tại ngắn hạn chảy xa khỏi giếng trọng lực gần nhất. Cường độ phụ thuộc vào khối lượng, mật độ của thiên thể cùng vài yếu tố khác chưa hiểu rõ. Hầu như vô tác dụng bên trong Hyperspace vực thẳm."
+    },
+    "je0038": {
+      "en": "Stellar object type",
+      "vi": "Loại thiên thể"
+    },
+    "je0039": {
+      "en": "Surge strength",
+      "vi": "Cường độ sóng"
+    },
+    "je0040": {
+      "en": "Black holes, neutron stars",
+      "vi": "Hố đen, sao neutron"
+    },
+    "je0041": {
+      "en": "Supergiant stars",
+      "vi": "Sao siêu khổng lồ"
+    },
+    "je0042": {
+      "en": "Giant stars",
+      "vi": "Sao khổng lồ"
+    },
+    "je0043": {
+      "en": "Smaller stars / stellar objects",
+      "vi": "Sao nhỏ / thiên thể nhỏ"
+    },
+    "je0044": {
+      "en": "Sol-like stars",
+      "vi": "Sao giống Mặt Trời"
+    },
+    "je0045": {
+      "en": "Dwarf stars",
+      "vi": "Sao lùn"
+    },
+    "je0046": {
+      "en": "Gas giants",
+      "vi": "Hành tinh khí khổng lồ"
+    },
+    "je0047": {
+      "en": "Extreme",
+      "vi": "Cực mạnh"
+    },
+    "je0048": {
+      "en": "Very high",
+      "vi": "Rất cao"
+    },
+    "je0049": {
+      "en": "High",
+      "vi": "Cao"
+    },
+    "je0050": {
+      "en": "Average",
+      "vi": "Trung bình"
+    },
+    "je0051": {
+      "en": "Low",
+      "vi": "Thấp"
+    },
+    "je0052": {
+      "en": "Very low",
+      "vi": "Rất thấp"
+    },
+    "je0053": {
+      "en": "A stronger surge can allow the fleet to rapidly travel up to %s light-years. Attempting to %s during the transit will decelerate the fleet quickly. Fleet sensor range is reduced by %s during the transit.",
+      "vi": "Sóng càng mạnh có thể đưa hạm đội di chuyển nhanh tới %s năm ánh sáng. Nếu cố %s trong lúc lướt, hạm đội sẽ giảm tốc nhanh chóng. Tầm cảm biến của hạm đội giảm %s trong suốt quá trình lướt."
+    },
+    "je0054": {
+      "en": "Must be near a powerful gravity well.",
+      "vi": "Phải ở gần một giếng trọng lực mạnh."
+    },
+    "je0055": {
+      "en": "Must be near a gravity well.",
+      "vi": "Phải ở gần một giếng trọng lực."
+    },
+    "je0056": {
+      "en": "Going dark",
+      "vi": "Đang ẩn mình (Go Dark)"
+    },
+    "je0057": {
+      "en": "Turns off all non-essential systems, reducing the range at which the fleet can be detected by %s and forcing the fleet to %s*.",
+      "vi": "Tắt toàn bộ hệ thống không thiết yếu, giảm tầm bị phát hiện của hạm đội %s và buộc hạm đội phải %s*."
+    },
+    "je0058": {
+      "en": "Neutrino detector activated",
+      "vi": "Đã kích hoạt máy dò neutrino"
+    },
+    "je0059": {
+      "en": "Reconfigures the fleet's drive field to act as a neutrino detector, allowing detection of human-made artifacts - and occasionally fleets - at extreme ranges.",
+      "vi": "Cấu hình lại trường động lực của hạm đội thành máy dò neutrino, cho phép phát hiện các tạo tác nhân tạo - và đôi khi là cả hạm đội - ở tầm cực xa."
+    },
+    "je0060": {
+      "en": "Normal space",
+      "vi": "Không gian thường"
+    },
+    "je0061": {
+      "en": "High-emission sources such as stars, planets, jump-points, or space stations produce constant streams. Average sources produce periodic bursts. Low-emission sources produce occasional bursts.",
+      "vi": "Nguồn phát xạ mạnh như ngôi sao, hành tinh, điểm nhảy hoặc trạm vũ trụ tạo ra dòng tín hiệu liên tục. Nguồn trung bình phát xung định kỳ. Nguồn yếu thi thoảng mới phát xung."
+    },
+    "je0062": {
+      "en": "Notoriously unreliable and almost guaranteed to produce numerous false readings.",
+      "vi": "Nổi tiếng thiếu ổn định và gần như chắc chắn sẽ báo nhiều tín hiệu ảo."
+    },
+    "je0063": {
+      "en": "Increases the range at which the fleet can be detected by %s.",
+      "vi": "Tăng tầm bị phát hiện của hạm đội thêm %s."
+    },
+    "je0064": {
+      "en": "Reliably detects the presence of slipstreams out to a range of %s light-years. Except for abyssal areas, the background noise levels are such that it is unable to detect any other neutrino sources. When the fleet is traversing a slipstream, the detector is overwhelmed and shuts down.",
+      "vi": "Phát hiện chính xác các sóng trượt trong tầm %s năm ánh sáng. Trừ khu vực vực thẳm, nhiễu nền cao đến mức không thể phát hiện bất kỳ nguồn neutrino nào khác. Khi hạm đội đang đi trong sóng trượt, máy dò sẽ bị quá tải và tự ngắt."
+    },
+    "je0065": {
+      "en": "Cannot activate while inside slipstream.",
+      "vi": "Không thể kích hoạt khi đang ở trong sóng trượt."
+    },
+    "je0066": {
+      "en": "Interdiction Pulse",
+      "vi": "Xung chặn đường (Interdiction Pulse)"
+    },
+    "je0067": {
+      "en": "Interdict avoided!",
+      "vi": "Né được xung chặn đường!"
+    },
+    "je0068": {
+      "en": "Slows* the fleet and uses its active sensor network to charge and release a powerful energy pulse that can disrupt the drive fields of nearby fleets.",
+      "vi": "Làm chậm* hạm đội và dùng mạng cảm biến chủ động để nạp rồi phóng một xung năng lượng mạnh, làm nhiễu loạn trường động lực của các hạm đội lân cận."
+    },
+    "je0069": {
+      "en": "The disruption interrupts any movement-related abilities (such as %s or %s) and prevents their use for some time afterwards. Also interrupts charging interdiction pulses.",
+      "vi": "Sự nhiễu loạn này ngắt mọi năng lực di chuyển (như %s hoặc %s) và ngăn sử dụng chúng trong một khoảng thời gian sau đó. Đồng thời ngắt cả các xung chặn đường đang nạp."
+    },
+    "je0070": {
+      "en": "The disruption lasts for %s seconds, modified by %s second for every %s points of difference in the fleets' sensor strengths.",
+      "vi": "Thời gian nhiễu loạn kéo dài %s giây, thay đổi %s giây với mỗi %s điểm chênh lệch sức mạnh cảm biến giữa hai hạm đội."
+    },
+    "je0071": {
+      "en": "Base range of %s* units, increased by half your fleet's sensor strength, for a total of %s units. While the pulse is charging, the range at which the fleet can be detected will gradually increase by up to %s.",
+      "vi": "Tầm tác dụng cơ bản là %s* đơn vị, cộng thêm một nửa sức mạnh cảm biến của hạm đội, đạt tổng cộng %s đơn vị. Khi xung đang nạp, tầm bị phát hiện sẽ tăng dần tối đa thêm %s."
+    },
+    "je0072": {
+      "en": "A successful interdict is considered a hostile act, though not on the same level as open warfare.",
+      "vi": "Chặn đường thành công được xem là hành vi thù địch, dù chưa đến mức chiến tranh công khai."
+    },
+    "je0073": {
+      "en": "Coordinate the fleet's active sensor network to scan all the planets in the system and identify the most promising candidate for a full survey operation.",
+      "vi": "Đồng bộ mạng cảm biến chủ động của hạm đội để quét toàn bộ hành tinh trong hệ sao và xác định ứng viên tiềm năng nhất cho một đợt khảo sát toàn diện."
+    },
+    "je0074": {
+      "en": "Increases the range at which the fleet can be detected by %s* units and brings the fleet to a near-stop as drives are powered down to reduce interference.",
+      "vi": "Tăng tầm bị phát hiện của hạm đội thêm %s* đơn vị và đưa hạm đội gần như dừng hẳn do động cơ bị hạ công suất để giảm nhiễu."
+    },
+    "je0075": {
+      "en": "Remote survey already performed in this star system.",
+      "vi": "Đã thực hiện khảo sát từ xa trong hệ sao này."
+    },
+    "je0076": {
+      "en": "No suitable planets in the star system.",
+      "vi": "Không có hành tinh phù hợp nào trong hệ sao này."
+    },
+    "je0077": {
+      "en": "Drive field polarity reversed",
+      "vi": "Đã đảo cực trường động lực"
+    },
+    "je0078": {
+      "en": "Reverse Polarity (off)",
+      "vi": "Đảo cực dòng chảy (tắt)"
+    },
+    "je0079": {
+      "en": "Reverse Polarity (on)",
+      "vi": "Đảo cực dòng chảy (bật)"
+    },
+    "je0080": {
+      "en": "Reverse the polarity of the drive field, causing the fleet to travel against the current of slipstreams.",
+      "vi": "Đảo cực trường động lực, khiến hạm đội di chuyển ngược chiều với dòng sóng trượt."
+    },
+    "je0081": {
+      "en": "Going against the current is less efficient and results in the slipstream current's effect being reduced by %s.",
+      "vi": "Đi ngược dòng kém hiệu quả hơn và khiến tác dụng đẩy của sóng trượt bị giảm %s."
+    },
+    "je0082": {
+      "en": "When used outside a slipstream, incurs no cost, penalty, or risk of ship damage.",
+      "vi": "Khi sử dụng bên ngoài sóng trượt sẽ không tốn chi phí, không bị phạt và không có nguy cơ hư hại tàu."
+    },
+    "je0083": {
+      "en": "Use inside slipstreams",
+      "vi": "Sử dụng bên trong sóng trượt"
+    },
+    "je0084": {
+      "en": "Pick through a debris field looking for anything of value.",
+      "vi": "Rà soát bãi mảnh vỡ để tìm kiếm những thứ còn giá trị."
+    },
+    "je0085": {
+      "en": "Your fleet is not currently inside a debris field.",
+      "vi": "Hạm đội của bạn hiện không nằm trong bãi mảnh vỡ nào."
+    },
+    "je0086": {
+      "en": "Your fleet is inside a debris field, but it contains nothing of value.",
+      "vi": "Hạm đội của bạn đang ở trong bãi mảnh vỡ, nhưng chẳng còn gì giá trị cả."
+    },
+    "je0087": {
+      "en": "Your fleet is inside a debris field and can begin scavenging.",
+      "vi": "Hạm đội của bạn đang ở trong bãi mảnh vỡ và có thể bắt đầu trục vớt."
+    },
+    "je0088": {
+      "en": "Turn off engines to reduce interference and link all sensors in the fleet into a single network.",
+      "vi": "Tắt động cơ để giảm nhiễu và liên kết toàn bộ cảm biến trong hạm đội thành một mạng lưới duy nhất."
+    },
+    "je0089": {
+      "en": "Increases sensor range by %s* units and increases the range at which the fleet can be detected by %s* units. The fleet is only able to %s** while the ability is active.",
+      "vi": "Tăng tầm cảm biến thêm %s* đơn vị và tăng tầm bị phát hiện của hạm đội thêm %s* đơn vị. Hạm đội chỉ có thể %s** khi năng lực đang kích hoạt."
+    },
+    "je0090": {
+      "en": "Sustained Burn (off)",
+      "vi": "Tăng tốc hành trình (tắt)"
+    },
+    "je0091": {
+      "en": "Sustained Burn (on)",
+      "vi": "Tăng tốc hành trình (bật)"
+    },
+    "je0092": {
+      "en": "Switch the drives of all ships in the fleet to a mode suited for long-distance travel. The fleet has to stop briefly to make the switch-over.",
+      "vi": "Chuyển động cơ của toàn bộ tàu trong hạm đội sang chế độ hành trình đường dài. Hạm đội phải dừng lại trong chốc lát để chuyển đổi."
+    },
+    "je0093": {
+      "en": "Increases the maximum burn level by %s, at the expense of lower acceleration, especially in the direction of the fleet's movement. Also increases the range at which the fleet can be detected by %s.",
+      "vi": "Tăng mức Burn tối đa thêm %s, đổi lại gia tốc thấp hơn, đặc biệt là theo hướng di chuyển của hạm đội. Đồng thời tăng tầm bị phát hiện của hạm đội thêm %s."
+    },
+    "je0094": {
+      "en": "The burn level increase does not apply to flat burn bonuses, such as those from Nav Buoys or tugs.",
+      "vi": "Mức tăng Burn này không áp dụng cho các chỉ số cộng cố định, như từ phao dẫn đường (Nav Buoy) hay tàu kéo."
+    },
+    "je0095": {
+      "en": "Transponder on",
+      "vi": "Đã bật Transponder"
+    },
+    "je0096": {
+      "en": "Your identity is revealed and linked to your recent hostile actions!",
+      "vi": "Danh tính của bạn đã bị lộ và bị liên kết với các hành động thù địch gần đây!"
+    },
+    "je0097": {
+      "en": "Transponders transmit identifying information to all fleets within range.",
+      "vi": "Thiết bị phát tín hiệu (Transponder) truyền thông tin nhận dạng tới tất cả hạm đội trong tầm quét."
+    },
+    "je0098": {
+      "en": "When the transponder is on, your fleet can be detected at longer range and full information on its composition is available at maximum range.",
+      "vi": "Khi bật Transponder, hạm đội của bạn bị phát hiện ở tầm xa hơn và đối phương sẽ thấy đầy đủ thông tin thành phần hạm đội ngay ở tầm tối đa."
+    }
+  }
+}

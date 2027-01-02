@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_019",
+    "count": 52
+  },
+  "items": {
+    "convDefaultGreetingSoldierTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Comms open.\" $HeOrShe looks down, frowning. \"Not receiving a valid ident-tag. You should check your comms unit for malfunction.\"\nOR\nThe comms resolve to show $Post $personLastName sitting stiffly. \n\n\"Channel clear, go ahead... hold.\" With a frown, $heOrShe consults a datapad. \"Not receiving a confirm ping for your ident-tag. You'll want to get your comms suite checked, as you're currently against regs.\" ",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Kênh mở.\" Đối phương cúi xuống, chau mày. \"Không thấy mã định danh hợp lệ. Anh nên kiểm tra lại bộ liên lạc đi.\"\nOR\nHình ảnh rõ dần, $Post $personLastName ngồi thẳng tưng.\n\n\"Kênh thông thoáng, nói... khoan đã.\" Đối phương chau mày xem datapad. \"Không nhận được tín hiệu xác nhận định danh. Anh đang vi phạm quy định đấy, kiểm tra máy liên lạc đi.\""
+    },
+    "convDefaultGreetingFaithful": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Blessings be upon you. How may I assist?\"\nOR\nThe comms resolve to show $personName, who brings $hisOrHer hands together in greeting.\n\n\"Providence provides. What may I offer you this day?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Cầu phúc lành đến với anh. Tôi giúp gì được?\"\nOR\nHình ảnh hiện ra $personName, chắp hai tay chào.\n\n\"Quan Phòng che chở. Hôm nay tôi có thể giúp gì?\""
+    },
+    "convDefaultGreetingPather": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Bless this day, for it brings us one closer to Armageddon.\"\nOR\nThe comms resolve to show $personName, who brings $hisOrHer hands together in greeting.\n\n\"Blessed be our Path, and righteous our hatred of sin,\" $heOrShe says, then looks up.\nOR\nThe connection cycles, glitches, and finally resolves through whatever aging equipment the $post is using.\n\n$HeOrShe looks up, \"With hammer and fiery sword, I greet you.\"\nOR\nAfter a short wait, your connection request is accepted despite a series of protocol mismatch warnings.\n\n\"Praise these end-times, with hammer in hand!\" the $post says in greeting.",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Cầu cho ngày hôm nay được ban phước, vì nó đưa chúng ta gần hơn tới ngày tận thế.\"\nOR\nHình ảnh hiện ra $personName chắp tay chào.\n\n\"Phước thay Con Đường chúng ta, và chính trực thay lòng căm ghét tội lỗi,\" vị này nói rồi ngước nhìn.\nOR\nKết nối chập chờn, nhiễu sóng rồi mới hiện hình qua thiết bị cũ kỹ của $post.\n\nVị này ngước nhìn: \"Với cây búa và thanh kiếm rực lửa, xin chào người.\"\nOR\nSau một lúc chờ, kết nối mở bất chấp hàng loạt cảnh báo sai giao thức.\n\n\"Ngợi khen thời mạt kiếp này, búa vung trong tay!\" $post chào."
+    },
+    "convDefaultGreetingSpacer": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Aye, what's your business?\"\nOR\nThe comms visuals resolve after several attempts, though with occasional flickers. $PersonName seems to be using an old or rad-damaged comms unit.\n\n\"Bright stars and long burns. How can I be helping?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Ừ, có chuyện gì vậy?\"\nOR\nHình ảnh chập chờn vài lần mới hiện rõ. Có vẻ $PersonName đang dùng bộ đàm cũ nát hoặc dính bức xạ.\n\n\"Sao sáng và hành trình dài nhé. Tôi giúp gì được?\""
+    },
+    "convDefaultGreetingSpacerTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Aye, what's your business?\" $HeOrShe gives you a funny look. \"Transponder off, huh. Malfunction, sure. Do I want to know what's going on?\" \nOR\nThe comms visuals resolve after several attempts, though with occasional flickers. $PersonName seems to be using an old or rad-damaged comms unit.\n\n\"Bright stars and long burns. How can I be helping, ah...\" $HeOrShe raises an eyebrow. \"Not getting a valid ident-tag from your comms. Not going to accuse you of running dark, nope. But a bit of advice - you'll want to mind your regs if you don't want a surprise inspection.\" ",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Ừ, có chuyện gì?\" Đối phương nhìn bạn đầy ẩn ý. \"Tắt Transponder à. Hỏng máy, đúng rồi. Liệu tôi có nên biết chuyện gì không đây?\"\nOR\nHình ảnh chập chờn mới hiện rõ. Có vẻ $PersonName dùng máy cũ.\n\n\"Sao sáng và hành trình dài. Tôi giúp gì được, à...\" Đối phương nhướng mày. \"Không thấy mã định danh từ bộ đàm anh. Không buộc tội anh chạy ngầm đâu nhé. Nhưng khuyên thật - coi chừng quy định nếu không muốn bị kiểm tra đột xuất.\""
+    },
+    "convDefaultGreetingAristo": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Salutations dear captain. What brings you to me?\"\nOR\nAfter a short wait, your connection request is accepted.\n\n\"Ah, captain $playerName.\" $HeOrShe looks at you expectantly. \"Was this about something I am paying you to do?\"\nOR\nThe comms resolve to $personName's face - distracted by something off-display. \"Oh you've interrupted- well, fine, fine. The damage is done.\"\n\n\"You!\" This, said to someone off-display, \"You can finish up later, I must take this.\"\n\n$PersonName turns to you finally, \"-Well go on, what could be so important?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Kính chào thuyền trưởng quý mến. Điều gì đưa anh tới tìm tôi?\"\nOR\nSau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"À, Thuyền trưởng $playerName.\" Đối phương nhìn chờ đợi. \"Chuyện này liên quan đến việc tôi đang trả tiền cho anh à?\"\nOR\nHình ảnh hiện ra $personName đang lơ đãng nhìn ra ngoài màn hình. \"Ồ anh cắt ngang - thôi, được rồi. Lỡ rồi.\"\n\n\"Cậu kia!\" Quay sang ai đó bên ngoài, \"Để đó lát làm tiếp, tôi phải nghe cuộc gọi này.\"\n\nCuối cùng $PersonName quay lại bạn: \"-Vậy nói đi, chuyện gì mà quan trọng đến thế?\""
+    },
+    "convDefaultGreetingOfficial": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"This is $Post $personName. How may I be of service?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Đây là $Post $personName. Tôi có thể phục vụ gì?\""
+    },
+    "convDefaultGreetingOfficialToff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"This is $Post $personName.\"\n\nA troubled expression crosses $hisOrHer face. \"Captain, I'm afraid there's a minor malfunction in your comms suite - I'm not seeing a valid ident-tag with your full manifest. You'll want to get that fixed, I'm sure.\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Đây là $Post $personName.\"\n\nMột vẻ băn khoăn lướt qua gương mặt đối phương. \"Thuyền trưởng, e rằng bộ liên lạc của anh đang trục trặc nhỏ - tôi không thấy mã định danh kèm bản kê khai. Anh chắc sẽ muốn sửa sớm đấy.\""
+    },
+    "convDefaultGreetingBusiness": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Welcome, welcome! What business do you have with me today?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Chào mừng, chào mừng! Hôm nay chúng ta làm ăn gì nào?\""
+    },
+    "convDefaultGreetingBusinessToff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Welcome, welcome! What's the first order of business?\"\n\nA pause. \"Oh, looks like your comms' ident-tag got corrupted. Might want to check your equipment.\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Chào mừng, chào mừng! Có phi vụ gì đầu tiên nào?\"\n\nMột khoảng lặng. \"Ồ, hình như mã định danh bộ đàm anh bị lỗi rồi. Nhớ kiểm tra thiết bị nhé.\""
+    },
+    "convDefaultGreetingScientist": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Greetings! I'm very busy, so just tell me what you want.\"\nOR\nAfter a short wait, your connection request is accepted.\n\n\"Hello, hello,\" $heOrShe says, barely looking up from amidst a jumble of diagrams and datasets floating in $hisOrHer virtual workspace. \"What do you need?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Chào! Tôi đang rất bận, nên nói thẳng anh muốn gì đi.\"\nOR\nSau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Chào, chào,\" đối phương nói, gần như chẳng ngẩng lên khỏi mớ sơ đồ và dữ liệu trôi nổi xung quanh. \"Anh cần gì?\""
+    },
+    "convDefaultGreetingVillain": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Why, what a delicious little $shipOrFleet you have there captain. What brings you to my humble orbit?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Ồ, $shipOrFleet của anh trông ngon lành quá, thuyền trưởng. Gió nào đưa anh đến quỹ đạo khiêm tốn của tôi vậy?\""
+    },
+    "convDefaultGreetingVillainToff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Why, what a delicious little $shipOrFleet you have there captain. What brings you to my humble orbit?\"\n\nA smile flickers on $hisOrHer lips. \"And without an active transponder. Naughty, naughty.\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Ồ, $shipOrFleet của anh trông ngon lành quá, thuyền trưởng. Gió nào đưa anh đến quỹ đạo khiêm tốn của tôi vậy?\"\n\nMột nụ cười thoáng qua môi đối phương. \"Lại còn tắt Transponder nữa chứ. Hư quá nha.\""
+    },
+    "convDefaultGreeting2": {
+      "en": "\"Anything else I can do for you?\"\nOR\n\"Oh, it's you. Did you forget something?\"\nOR\n$HeOrShe looks up, \"Oh, hello again.\"",
+      "vi": "\"Tôi còn giúp được gì nữa không?\"\nOR\n\"Ồ, lại là anh. Quên gì à?\"\nOR\nĐối phương ngẩng lên: \"Ồ, chào lần nữa.\""
+    },
+    "convDefaultGreeting2Toff": {
+      "en": "\"Oh, it's you,\" $heOrShe says. \"Ident-tag still not working, huh.\"\nOR\n\"Ah, did you forget something?\" $heOrShe asks. \"I'm still not getting your auto-ID. I'll have to reboot my comms system once we're done here.\"\nOR\n$HeOrShe looks up, \"Oh, hello again. Still getting an error on your comms info-tag, by the way. Might want to get that looked at.\"",
+      "vi": "\"Ồ, lại là anh,\" đối phương nói. \"Mã định danh vẫn hỏng à.\"\nOR\n\"À, quên gì à?\" đối phương hỏi. \"Tôi vẫn chưa thấy auto-ID của anh. Xong việc chắc phải khởi động lại hệ thống.\"\nOR\nĐối phương ngẩng lên: \"Ồ, chào lần nữa. À mà vẫn lỗi mã định danh bộ đàm đấy nhé, nhớ kiểm tra đi.\""
+    },
+    "convDefaultGreeting2aristo": {
+      "en": "\"Yes? I expect there's something more you need.\"",
+      "vi": "\"Vâng? Tôi đoán anh vẫn còn cần thêm điều gì đó.\""
+    },
+    "convDefaultGreeting2official": {
+      "en": "\"$PlayerSirOrMadam, yes.\" $HeOrShe gives you a glance. \"You really should get your comms looked at, it's technically a minor violation to have an inoperative ident-tag.\"",
+      "vi": "\"$PlayerSirOrMadam, vâng.\" Đối phương liếc nhìn bạn. \"Anh thật sự nên sửa bộ liên lạc đi, để hỏng mã định danh về kỹ thuật là vi phạm nhẹ đấy.\""
+    },
+    "convDefaultGreeting2business": {
+      "en": "\"Yes, what is it?\" $HeOrShe says. \"I should be charging by the minute.\"",
+      "vi": "\"Có chuyện gì thế?\" đối phương nói. \"Lẽ ra tôi phải tính tiền theo phút đấy.\""
+    },
+    "convDefaultGreeting2villain": {
+      "en": "\"Oh, you've returned?\" $HeOrShe puts on a look of false concern. \"And so soon; I dare not ask.\"",
+      "vi": "\"Ồ, quay lại rồi à?\" Đối phương làm vẻ lo lắng giả tạo. \"Sớm thế; không dám hỏi lý do đâu.\""
+    },
+    "convDefaultGreeting2soldier": {
+      "en": "\"Acknowledged. This is $personLastName,\" $heOrShe barks. \"Go ahead.\"",
+      "vi": "\"Xác nhận. Đây là $personLastName,\" đối phương nạt. \"Nói đi.\""
+    },
+    "convDefaultGreeting2faithful": {
+      "en": "\"Good day, again,\" $heOrShe says. \"Pray tell your purpose.\"",
+      "vi": "\"Chào anh lần nữa,\" vị này nói. \"Xin cho biết mục đích.\""
+    },
+    "convDefaultGreeting2pather": {
+      "en": "\"Your path returns,\" $heOrShe says. \"Pray tell your purpose.\"",
+      "vi": "\"Con đường của anh lại dẫn về đây,\" vị này nói. \"Xin cho biết mục đích.\""
+    },
+    "convDefaultGreeting2spacer": {
+      "en": "\"Hail again, $personLastName. What's your need?\"",
+      "vi": "\"Lại chào, $personLastName. Cần gì nào?\""
+    },
+    "convDefaultGreeting2scientist": {
+      "en": "\"You again?\" $HeOrShe gives you a quick glance. \"Yes, yes, I'm here. What is it now?\"",
+      "vi": "\"Lại anh à?\" Đối phương liếc nhanh. \"Ừ, ừ, tôi nghe đây. Giờ lại chuyện gì?\""
+    },
+    "convDefaultGreetingActive": {
+      "en": "\"Hello? Uh, you know, never mind. Wrong comms ID.\"",
+      "vi": "\"Alo? À, thôi bỏ đi. Nhầm mã liên lạc rồi.\""
+    },
+    "addMHubOption": {
+      "opts_en": [
+        "$mh_openOptionText"
+      ],
+      "opts_vi": [
+        "$mh_openOptionText"
+      ]
+    },
+    "addMhubCloseOption": {
+      "opts_en": [
+        "\"I'll need to think about it.\""
+      ],
+      "opts_vi": [
+        "\"Để tôi suy nghĩ thêm.\""
+      ]
+    },
+    "convOptionLeave": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "convOptionLeavePolite": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "convEnd": {
+      "en": "You cut the comm link.",
+      "vi": "Bạn ngắt kết nối liên lạc."
+    },
+    "convEndPolite": {
+      "en": "You cut the comm link after exchanging a few pleasantries.",
+      "vi": "Bạn ngắt kết nối sau vài câu xã giao lịch sự."
+    },
+    "convEndRude": {
+      "en": "The comms are cut rather abruptly.\nOR\nThe link is immediately terminated.\nOR\nThe image snaps to static, the link rudely broken before both parties' comms could acknowledge the command.",
+      "vi": "Kênh liên lạc bị cắt đột ngột.\nOR\nĐường truyền lập tức bị ngắt.\nOR\nMàn hình vụt tắt thành nhiễu sóng, bên kia cúp máy thô lỗ không thèm đợi xác nhận."
+    },
+    "playerOptionsVSContactingNPC": {
+      "en": "As you get near $entityName, you get an incoming comm request.",
+      "vi": "Khi bạn lại gần $entityName, có một yêu cầu kết nối đến.",
+      "opts_en": [
+        "Accept the comm request",
+        "Ignore it"
+      ],
+      "opts_vi": [
+        "Chấp nhận kết nối",
+        "Bỏ qua"
+      ]
+    },
+    "npcCommsDecline": {
+      "en": "You decline the comms request and continue on your way.",
+      "vi": "Bạn từ chối yêu cầu kết nối và tiếp tục hành trình."
+    },
+    "convTMStart": {
+      "en": "\"Do you want to complete the mission successfully?\"",
+      "vi": "\"Anh có muốn hoàn thành nhiệm vụ thành công không?\"",
+      "opts_en": [
+        "Yes",
+        "No"
+      ],
+      "opts_vi": [
+        "Có",
+        "Không"
+      ]
+    },
+    "convTMStartNPCInitiated": {
+      "en": "You accept the comm request.\n\n\"Do you want to complete the mission successfully?\"",
+      "vi": "Bạn chấp nhận kết nối.\n\n\"Anh có muốn hoàn thành nhiệm vụ thành công không?\"",
+      "opts_en": [
+        "Yes",
+        "No"
+      ],
+      "opts_vi": [
+        "Có",
+        "Không"
+      ]
+    },
+    "generic_refuseToDealKnownInhospitable": {
+      "en": "After a short wait, your connection request is accepted. $personName looks at you for a while before speaking.\n\n\"And why would someone on the wrong side of $marketName's authorities want to get in touch with me?\"\n\nYou consider that perhaps coming back with your transponder off and without attracting any undue attention might be a better approach.",
+      "vi": "Sau một lúc chờ, kết nối được mở. $personName nhìn bạn một hồi rồi mới nói.\n\n\"Mà tại sao một kẻ đang bị chính quyền $marketName ghẻ lạnh lại muốn liên hệ với tôi chứ?\"\n\nBạn nghĩ có lẽ quay lại khi đã tắt Transponder và ít gây chú ý sẽ khôn ngoan hơn.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "mpm_greetingNeedTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"What? A shipment of $mpm_commodityName? I'm afraid I wouldn't know anyone interested in that sort of thing.\"\n\nOn the balance of things, perhaps waltzing into port without you turning your transponder off in order to get in touch with an underworld figure, wasn't the best idea you've ever had.",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n\"Cái gì? Lô hàng $mpm_commodityName à? Tôi sợ mình không quen ai hứng thú với thứ đó đâu.\"\n\nNghĩ lại thì cứ ngang nhiên vào cảng không tắt Transponder để tìm người của giới ngầm quả là không phải ý hay.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "mpm_greetingEnough": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Greetings! I've been waiting for this $mpm_commodityName shipment.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n\"Chào mừng! Tôi đang chờ lô hàng $mpm_commodityName này đây.\""
+    },
+    "mpm_greetingNotEnough": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Greetings! I've been waiting for this $mpm_commodityName shipment. ... and I see that you don't have it yet. Well, you still have some time.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n\"Chào mừng! Tôi đang chờ lô hàng $mpm_commodityName này... mà thấy anh chưa mang theo à. Thôi, vẫn còn thời gian mà.\""
+    },
+    "mpm_greetingEnoughIllegal": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"So, I hear you've got the stuff.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n\"Nghe nói anh có hàng rồi hả.\""
+    },
+    "mpm_greetingNotEnoughIllegal": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"You haven't got the stuff, so why are we even talking?\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n\"Chưa có hàng thì nói chuyện với nhau làm gì?\""
+    },
+    "mpm_greetingActiveEnough": {
+      "en": "\"Greetings! I've been waiting for this $mpm_commodityName shipment.\"",
+      "vi": "\"Chào mừng! Tôi đang chờ lô hàng $mpm_commodityName này đây.\""
+    },
+    "mpm_greetingActiveNotEnough": {
+      "en": "\"Greetings! I've been waiting for this $mpm_commodityName shipment. ... and I see that you don't have it yet. Well, you still have some time.\"",
+      "vi": "\"Chào mừng! Tôi đang chờ lô hàng $mpm_commodityName này... mà thấy anh chưa mang theo à. Thôi, vẫn còn thời gian mà.\""
+    },
+    "mpm_hasEnoughOption": {
+      "opts_en": [
+        "Deliver the $mpm_commodityName"
+      ],
+      "opts_vi": [
+        "Giao lô hàng $mpm_commodityName"
+      ]
+    },
+    "mpm_pirateOpenComms": {
+      "en": "The pirate $personRank looks up from $hisOrHer console.\n\n\"Well, now. Just hand over the $mpm_commodityName shipment we both know you've got in your cargo holds, and I'll let you be on your way.\"",
+      "vi": "$personRank hải tặc ngẩng lên khỏi màn hình điều khiển.\n\n\"Chào nào. Cứ giao lô hàng $mpm_commodityName mà cả hai ta đều biết anh đang giấu trong kho ra đây, rồi tôi để anh đi yên ổn.\""
+    },
+    "mpm_handOverPirateOption": {
+      "opts_en": [
+        "Hand over the $mpm_commodityName"
+      ],
+      "opts_vi": [
+        "Giao nộp lô $mpm_commodityName"
+      ]
+    },
+    "mpm_notEnoughPirateOption": {
+      "opts_en": [
+        "Explain that you don't have the $mpm_commodityName"
+      ],
+      "opts_vi": [
+        "Giải thích là bạn không có $mpm_commodityName"
+      ]
+    },
+    "mpm_refusePirateOption": {
+      "opts_en": [
+        "Refuse"
+      ],
+      "opts_vi": [
+        "Từ chối"
+      ]
+    },
+    "mpm_notEnoughPirateOptionSel": {
+      "en": "The comm link is cut before you have a chance to offer much of an explanation.",
+      "vi": "Kênh liên lạc bị cắt trước khi bạn kịp giải thích thêm."
+    },
+    "mpm_refuseOptionSel": {
+      "en": "The comm link is cut before you have a chance to say much of anything else.",
+      "vi": "Kênh liên lạc bị cắt trước khi bạn kịp nói thêm lời nào."
+    },
+    "ome_greeting": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks you over appraisingly.\n\n\"Heard you might be looking to take on some help.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName quan sát bạn, vẻ dò xét.\n\n\"Nghe nói anh đang muốn tuyển thêm người phụ.\""
+    }
+  }
+}

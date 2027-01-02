@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "source": "ui_vi.json:patterns",
+    "mode": "polish_current",
+    "part": "ui_pat_001",
+    "count": 29
+  },
+  "items": {
+    "up001": {
+      "en": "^Ordnance points:\\s*(.+)$",
+      "vi": "Điểm OP: $1",
+      "note": "regex_replacement"
+    },
+    "up002": {
+      "en": "^Battle size:\\s*(.+)$",
+      "vi": "Quy mô trận đấu: $1",
+      "note": "regex_replacement"
+    },
+    "up003": {
+      "en": "^Level\\s+(\\d+)$",
+      "vi": "Cấp $1",
+      "note": "regex_replacement"
+    },
+    "up004": {
+      "en": "^Day\\s+(\\d+)$",
+      "vi": "Ngày $1",
+      "note": "regex_replacement"
+    },
+    "up005": {
+      "en": "^Cycle\\s+(\\d+),\\s*(.+)$",
+      "vi": "Chu kỳ $1, $2",
+      "note": "regex_replacement"
+    },
+    "up006": {
+      "en": "^Hazard rating:\\s*(.+)$",
+      "vi": "Mức nguy hiểm: $1",
+      "note": "regex_replacement"
+    },
+    "up007": {
+      "en": "^Stability:\\s*(.+)$",
+      "vi": "Độ ổn định: $1",
+      "note": "regex_replacement"
+    },
+    "up008": {
+      "en": "^Accessibility:\\s*(.+)$",
+      "vi": "Độ tiếp cận: $1",
+      "note": "regex_replacement"
+    },
+    "up009": {
+      "en": "^Combat time:\\s*(.+)$",
+      "vi": "Thời gian đánh: $1",
+      "note": "regex_replacement"
+    },
+    "up010": {
+      "en": "^Maximum burn level:\\s*(.+)$",
+      "vi": "Burn tối đa: $1",
+      "note": "regex_replacement"
+    },
+    "up011": {
+      "en": "^Fleet size:\\s*(.+)$",
+      "vi": "Cỡ hạm đội: $1",
+      "note": "regex_replacement"
+    },
+    "up012": {
+      "en": "^Fleet points:\\s*(.+)$",
+      "vi": "Điểm hạm đội: $1",
+      "note": "regex_replacement"
+    },
+    "up013": {
+      "en": "^Monthly salary:\\s*(.+)$",
+      "vi": "Lương tháng: $1",
+      "note": "regex_replacement"
+    },
+    "up014": {
+      "en": "^Base value:\\s*(.+)$",
+      "vi": "Giá gốc: $1",
+      "note": "regex_replacement"
+    },
+    "up015": {
+      "en": "^Score:\\s*(\\d+%)$",
+      "vi": "Điểm: $1",
+      "note": "regex_replacement"
+    },
+    "up016": {
+      "en": "^Best score:\\s*(\\d+%)$",
+      "vi": "Điểm cao nhất: $1",
+      "note": "regex_replacement"
+    },
+    "up017": {
+      "en": "^Current level:\\s*(.+)$",
+      "vi": "Cấp hiện tại: $1",
+      "note": "regex_replacement"
+    },
+    "up018": {
+      "en": "^Mission:\\s*(.+)$",
+      "vi": "Nhiệm vụ: $1",
+      "note": "regex_replacement"
+    },
+    "up019": {
+      "en": "^Comm Directory -\\s*(.+)$",
+      "vi": "Danh bạ - $1",
+      "note": "regex_replacement"
+    },
+    "up020": {
+      "en": "^Missions -\\s*(.+)$",
+      "vi": "Nhiệm vụ - $1",
+      "note": "regex_replacement"
+    },
+    "up021": {
+      "en": "^(\\d+)\\s*/\\s*(\\d+)\\s*DP$",
+      "vi": "$1 / $2 DP",
+      "note": "regex_replacement"
+    },
+    "up022": {
+      "en": "^(?i)resume course\\s*\\[(.+)\\]$",
+      "vi": "Tiếp tục [$1]",
+      "note": "regex_replacement"
+    },
+    "up023": {
+      "en": "^(?i)cancel\\s*\\[(.+)\\]$",
+      "vi": "Hủy [$1]",
+      "note": "regex_replacement"
+    },
+    "up024": {
+      "en": "^([+-]?\\d+(?:\\.\\d+)?)\\s*/\\s*day$",
+      "vi": "$1 / ngày",
+      "note": "regex_replacement"
+    },
+    "up025": {
+      "en": "^(.+?)\\s+Star System$",
+      "vi": "Hệ sao $1",
+      "note": "regex_replacement"
+    },
+    "up026": {
+      "en": "^(\\d+)\\s+skill points? available$",
+      "vi": "Còn $1 điểm kỹ năng",
+      "note": "regex_replacement"
+    },
+    "up027": {
+      "en": "^(\\d+)\\s+story points?$",
+      "vi": "$1 Story Point",
+      "note": "regex_replacement"
+    },
+    "up028": {
+      "en": "^(\\d+)\\s+ordnance points? left$",
+      "vi": "Còn $1 điểm OP",
+      "note": "regex_replacement"
+    },
+    "up029": {
+      "en": "^Additional Options\\s*\\((\\d+)\\)$",
+      "vi": "Tùy chọn thêm ($1)",
+      "note": "regex_replacement"
+    }
+  }
+}

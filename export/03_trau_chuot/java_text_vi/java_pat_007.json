@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:patterns",
+    "mode": "polish_current",
+    "part": "java_pat_007",
+    "count": 37
+  },
+  "items": {
+    "jp085": {
+      "en": "^\\\"While we were gawkin', the prox alarm goes and it's battle stations\\\",\\s*(?:he|she) continues\\. Hostile ships came fast upon the salvage fleet, flitting with agility\\s*belying advanced tech\\. They had equally advanced weapons, too, and with those they\\s*attacked with no mercy\\. \\\"It weren't pirates, nor military,\\\" here the spacer loses\\s*(?:his|her) cheer at a good story\\. \\\"Ludd's hells, I swear to you it weren't anything human\\.\\\"$",
+      "vi": "\"Trong lúc cả đám còn đang ngớ người ra nhìn thì báo động tiếp cận reo vang, vào vị trí chiến đấu,\" họ kể tiếp. Những con tàu thù địch áp sát hạm đội trục vớt trong chớp mắt, luồn lách linh hoạt toát lên công nghệ vượt trội. Chúng cũng sở hữu vũ khí hiện đại không kém, và nã đạn không chút thương tiếc. \"Không phải hải tặc, cũng chẳng phải quân đội,\" đến đây người thợ không gian tắt hẳn vẻ hào hứng kể chuyện. \"Địa ngục nhà Ludd, tôi thề với anh rằng chúng chẳng phải thứ gì của con người.\"",
+      "note": "regex_replacement"
+    },
+    "jp086": {
+      "en": "^\\*The total \"automated ship points\" are equal to the deployment points cost of all automated ships in the fleet, with a multiplier for installed AI cores - (\\d+(?:\\.\\d+)?)([x\\u00d7]) for an Alpha Core, (\\d+(?:\\.\\d+)?)([x\\u00d7]) for a Beta Core, and (\\d+(?:\\.\\d+)?)([x\\u00d7]) for a Gamma Core\\. Due to safety interlocks, ships with AI cores do not contribute to the deployment point distribution\\.$",
+      "vi": "*Tổng \"điểm tàu tự động\" bằng chi phí DP của mọi tàu tự động trong hạm đội, nhân thêm hệ số theo AI Core lắp đặt - $1x cho Alpha Core, $3x cho Beta Core, và $5x cho Gamma Core. Do khóa an toàn, tàu gắn AI Core không được tính vào phân bổ DP.",
+      "note": "regex_replacement"
+    },
+    "jp087": {
+      "en": "^(?:He|She) turns out to be the master of a farming commune and (?:he|she) has come \\\"to town\\\" to find distributors for their product\\. (?:He|She)'s got %s units of food that has to be moved as soon as possible and if you buy it all today, you'll get an under-market price of %s per unit\\. And, (?:he|she) says with a wink, \\\"As pious folk, we need not bother with the Church.s tariff\\.\\\",$",
+      "vi": "Hóa ra người đó đứng đầu một công xã nông nghiệp, \"lên phố\" để tìm đầu ra cho sản phẩm. Trong kho đang có %s đơn vị lương thực cần đẩy đi càng sớm càng tốt; nếu bạn ôm hết ngay hôm nay, bạn sẽ được giá mềm dưới mức thị trường, chỉ %s mỗi đơn vị. Rồi người đó nháy mắt: \"Người ngoan đạo như chúng ta cần gì bận tâm đến thuế của Giáo hội chứ.\"",
+      "note": "regex_replacement"
+    },
+    "jp088": {
+      "en": "^The base chance to be recoverable is (\\d+(?:\\.\\d+)?%) for disabled enemy ships, and (\\d+(?:\\.\\d+)?%) for your ships\\. The base chance for weapons from disabled enemy ships to be recovered is (\\d+(?:\\.\\d+)?%), and (\\d+(?:\\.\\d+)?%) for weapons from your ships\\. Ships that have broken apart have half the chance to be recoverable and always suffer lasting structural damage\\.$",
+      "vi": "Tỉ lệ trục vớt cơ bản là $1 với tàu địch bị vô hiệu hóa, và $2 với tàu của bạn. Tỉ lệ thu hồi vũ khí cơ bản là $3 từ tàu địch, và $4 từ tàu của bạn. Tàu vỡ tan chỉ còn một nửa khả năng trục vớt và luôn chịu hư hại kết cấu lâu dài.",
+      "note": "regex_replacement"
+    },
+    "jp089": {
+      "en": "^There they found a planet all shining and red\\. \\\"It weren't anything natural\\. It was all\\.\\.\\. shapes, angles, glowing like plasma\\. That's truth,\\\"\\s*(?:he|she) says quietly, \\\"I've seen Gates, sure, and orbital works big as you like\\. Ain't\\s*never seen anything Domain-made glow like that across a whole planet's face\\.\\s*Not anything that weren't a weapon, I mean\\.\\\"$",
+      "vi": "Tại đó, họ tìm thấy một hành tinh rực sáng một màu đỏ. \"Nó chẳng hề tự nhiên. Toàn là... những hình khối, góc cạnh, phát sáng như plasma. Nói thật đấy,\" họ hạ giọng kể tiếp, \"Tôi đã thấy Gate rồi, cả những công trình quỹ đạo khổng lồ nữa. Nhưng chưa bao giờ thấy thứ gì của Domain phát sáng phủ kín cả mặt một hành tinh như thế. Ý tôi là, trừ phi nó là vũ khí.\"",
+      "note": "regex_replacement"
+    },
+    "jp090": {
+      "en": "^The old spacer tells you that (.+?) did not live the experience in such\\s*stride as (?:himself|herself), and has taken to drinking themselves senseless\\s*in semi-retirement\\s*(?:on|at)\\s+([^.]+)\\.\\s*\\\"Some folks, I don't think they react well\\s*to the emergency cryo-pods\\. Like a bit o' their brain is still froze up and not coming back\\.\\\"$",
+      "vi": "Người thợ không gian già bảo bạn rằng $1 không gượng dậy nổi sau biến cố đó như mình, và đã lao vào rượu chè quên ngày tháng khi lui về ở ẩn tại $2. \"Có vài người, tôi nghĩ cơ địa họ không hợp với khoang ngủ đông khẩn cấp. Cứ như một phần não của họ vẫn bị đông cứng và chẳng bao giờ tan ra nữa.\"",
+      "note": "regex_replacement"
+    },
+    "jp091": {
+      "en": "^\\\"I understand why you would assume that; this is a mercenary age\\. But no, nothing quite so transactional\\. History is an uncertain trade, and such an approach would lead to expectations, disappointment, and recrimination\\. All of which I'm eager to avoid, especially the last\\.\\\" An additional wrinkle forms on\\s*(?:his|her) face at this\\.$",
+      "vi": "\"Tôi hiểu vì sao bạn lại nghĩ vậy; đây là thời đại của lính đánh thuê mà. Nhưng không, chẳng có gì sòng phẳng mua bán như thế đâu. Lịch sử là một nghề bấp bênh, và kiểu làm ăn đó sẽ sinh ra kỳ vọng, thất vọng, rồi trách móc lẫn nhau. Tôi đều muốn tránh tất cả những thứ đó, nhất là điều cuối cùng.\" Nói đến đây, trên mặt họ lại hằn thêm một nếp nhăn.",
+      "note": "regex_replacement"
+    },
+    "jp092": {
+      "en": "^\\\"I know who you are\\\", (?:he|she) says\\. \\\"I need your help\\. If they find out what I've done\\.\\.\\. well, let's just say my future with the Path is likely to be a short one\\. So, how about this: you arrange a new identity for me, and I tell you where the base supplying the Pather cells at this colony is located\\.\\\"$",
+      "vi": "\"Tôi biết ngài là ai,\" người đó thì thầm. \"Tôi cần ngài giúp. Nếu bọn họ phát hiện ra chuyện tôi đã làm... cứ coi như tôi sẽ chẳng trụ được lâu trong Luddic Path. Thế này đi: ngài lo cho tôi một danh tính mới, đổi lại tôi sẽ chỉ cho ngài biết căn cứ đang tiếp tế cho các tiểu tổ Pather tại thuộc địa này nằm ở đâu.\"",
+      "note": "regex_replacement"
+    },
+    "jp093": {
+      "en": "^You exchange comms with the quartermaster and the very next day (?:he|she) smoothes things along with the port authorities and arranges for the quickest cargo transfer you've ever seen, trading your %s (.+?) for %s (.+?)\\. Afterward, the quartermaster sends you a personal thank-you note\\.$",
+      "vi": "Bạn liên lạc với viên quân nhu, và ngay hôm sau người đó đã giải quyết ổn thỏa mọi việc với cảng vụ, rồi thu xếp chuyến chuyển hàng nhanh nhất bạn từng thấy: đổi %s $1 của bạn lấy %s $2. Sau đó, viên quân nhu gửi riêng cho bạn thư cảm ơn.",
+      "note": "regex_replacement"
+    },
+    "jp094": {
+      "en": "^You emphasize your interest in the subject by having the spacer's drink refreshed\\.\\s*(?:He|She) shakes (?:his|her) head, \\\"Captain,\\s*I wouldn't wish my fate on you or anyone\\. Besides, I have no idea\\.\\\" A pause, then,\\s*\\\"(.+?) would - that's the pilot,\\\"\\s*(?:he|she) finally admits\\.$",
+      "vi": "Bạn thể hiện sự quan tâm bằng cách gọi thêm cho họ một ly nữa. Họ lắc đầu, \"Thuyền trưởng à, tôi không mong anh hay bất kỳ ai phải chịu cảnh ngộ như tôi. Hơn nữa, tôi cũng chẳng biết gì.\" Ngừng một lát, rồi họ đành thú nhận, \"$1 thì biết đấy - tay phi công ấy.\"",
+      "note": "regex_replacement"
+    },
+    "jp095": {
+      "en": "^The spacer explains that just (?:he|she) and the pilot got away in an\\s*escape pod which was only \\\"mostly\\\" malfunctioning\\. \\\"The miracle wasn't that I\\s*fixed it, it's that they could thaw enough of me out at the end of it for me to keep\\s*livin', if you call this livin'\\.\\\"$",
+      "vi": "Người thợ không gian giải thích rằng chỉ có họ và tay phi công thoát được trong một khoang thoát hiểm chỉ hỏng \"gần hết\". \"Điều kỳ diệu không phải là tôi sửa được nó, mà là sau tất cả, người ta vẫn rã đông được đủ phần cơ thể của tôi để sống tiếp, nếu anh gọi đây là sống.\"",
+      "note": "regex_replacement"
+    },
+    "jp096": {
+      "en": "(?s)^\\\"Welcome, welcome, please sit! I'm sure you're wondering why I called you over\\.\\\"\\s*(?:He|She) leans in, as if conspiring, \\\"I think we can help each other, you and I\\. See, I have the information,\\\"\\s*(?:he|she) taps the book,\\s*\\\"And you have the means\\.\\\"$",
+      "vi": "\"Chào mừng, chào mừng, mời ngồi! Tôi chắc bạn đang thắc mắc vì sao tôi lại gọi bạn sang đây.\"\n\nHọ rướn người về phía trước như đang thì thụt âm mưu, \"Tôi nghĩ chúng ta có thể giúp đỡ lẫn nhau. Thế này nhé, tôi có thông tin,\" họ gõ nhẹ vào cuốn sách, \"Còn bạn có phương tiện.\"",
+      "note": "regex_replacement"
+    },
+    "jp097": {
+      "en": "^\\*Enemy weapon range is reduced by the total ECM rating of your deployed ships, up to a maximum of (\\d+(?:\\.\\d+)?%)\\. This penalty is reduced by the ratio of the enemy ECM rating to yours\\. Does not apply to fighters, affects all weapons including missiles\\.$",
+      "vi": "*Tầm bắn vũ khí địch bị giảm theo tổng chỉ số ECM của các tàu bạn đã triển khai, tối đa $1. Mức phạt này giảm tương ứng với tỷ lệ chỉ số ECM của địch so với hạm đội bạn. Không áp dụng cho Fighter, ảnh hưởng mọi vũ khí kể cả tên lửa.",
+      "note": "regex_replacement"
+    },
+    "jp098": {
+      "en": "^You consider a trip to (.+?) to see if you can get the exact location of\\s*this mysterious planet with its unknown technology\\. You also realize that the old spacer\\s*has fallen asleep in (?:his|her) seat, cybernetic eyes blanked out in standby mode\\.$",
+      "vi": "Bạn cân nhắc một chuyến đi tới $1 xem có thể moi được vị trí chính xác của hành tinh bí ẩn mang công nghệ lạ đó không. Bạn cũng nhận ra người thợ không gian già đã thiếp đi trên ghế, đôi mắt cấy ghép đã tắt ngấm ở chế độ chờ.",
+      "note": "regex_replacement"
+    },
+    "jp099": {
+      "en": "^As the negotiations conclude, the Tri-Tachyon (?:man|woman) leans back, rolling the stem of\\s*(?:his|her) glass between (?:his|her) fingertips\\.\\s*\\\"You didn't accept my initial offer\\\",\\s*(?:he|she) says\\. \\\"I find that reassuring\\.\\\"$",
+      "vi": "Khi cuộc đàm phán khép lại, người của Tri-Tachyon ngả lưng ra ghế, xoay nhẹ cuống ly giữa các đầu ngón tay. \"Bạn đã không gật đầu ngay với lời đề nghị đầu tiên của tôi,\" họ nói. \"Tôi thấy vậy yên tâm.\"",
+      "note": "regex_replacement"
+    },
+    "jp100": {
+      "en": "^An impeccable Tri-Tachyon factioneer of completely indeterminate age has you invited to\\s*(?:his|her) booth\\.\\s*(?:He|She) appraises you coolly as\\s*(?:he|she) fills a glass from a bottle that looks to cost more than many starships\\.$",
+      "vi": "Một thành viên Tri-Tachyon chỉnh tề đến mức khó tin và không thể đoán nổi tuổi tác mời bạn vào khoang riêng. Họ đánh giá bạn với ánh mắt lạnh lùng trong lúc rót rượu từ một cái chai trông có giá còn đắt hơn cả nhiều con tàu vũ trụ.",
+      "note": "regex_replacement"
+    },
+    "jp101": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% damage to ships larger than frigates if frigate, \\+(\\d+(?:\\.\\d+)?)% damage to capital ships and cruisers if destroyer\\n\\+(\\d+(?:\\.\\d+)?)% peak operating time if frigate, \\+(\\d+(?:\\.\\d+)?)% if destroyer$",
+      "vi": "$1+$2% sát thương lên tàu lớn hơn Frigate nếu là Frigate, +$3% lên Capital/Cruiser nếu là Destroyer\n+$4% thời gian đỉnh cao nếu là Frigate, +$5% nếu là Destroyer",
+      "note": "regex_replacement"
+    },
+    "jp102": {
+      "en": "^At a base level, able to manage up to (\\d+) administrators? and to personally govern (\\d+) colon(?:y|ies)\\. The maximum number of colonies governed personally can be exceeded at the cost of a stability penalty\\.$",
+      "vi": "Ở mức cơ bản, quản lý tối đa $1 quản trị viên và trực tiếp cai quản $2 thuộc địa. Vượt giới hạn thuộc địa trực tiếp cai quản sẽ bị trừ độ ổn định.",
+      "note": "regex_replacement"
+    },
+    "jp103": {
+      "en": "^The salvage chief reports that (.+) during the battle can be restored to basic functionalty\\. Recovering ships instead of breaking them for salvage will greatly reduce the salvage gained from these ships\\.$",
+      "vi": "Trưởng đội trục vớt báo cáo rằng $1 trong trận đánh có thể khôi phục hoạt động cơ bản. Giữ lại tàu thay vì rã xác sẽ giảm mạnh lượng phế liệu thu được từ các tàu này.",
+      "note": "regex_replacement"
+    },
+    "jp104": {
+      "en": "^You also gain (.+?) points as you gain experience; these can be used to\\s*take exceptional actions - to \\\"make your own story\\\", in a way\\. The tutorial will introduce\\s*using these a bit later\\.$",
+      "vi": "Bạn cũng nhận được điểm $1 khi tích lũy kinh nghiệm; chúng có thể dùng cho những hành động phi thường - theo kiểu \"tự viết nên câu chuyện của riêng bạn\". Phần hướng dẫn sẽ giới thiệu cách dùng chúng ngay sau đây.",
+      "note": "regex_replacement"
+    },
+    "jp105": {
+      "en": "^Unfortunately, a closer analysis of the data brings to light several glaring inconsistencies\\. Looks like (?:he|she) was a bit unhinged, after all -\\s*there's nothing here worth investigating\\.$",
+      "vi": "Đáng tiếc là khi phân tích kỹ hơn, dữ liệu lộ ra hàng loạt điểm mâu thuẫn rõ ràng. Xem ra vị này đầu óc có vấn đề thật - ở đây chẳng có gì đáng để điều tra cả.",
+      "note": "regex_replacement"
+    },
+    "jp106": {
+      "en": "^An old (?:man|woman) sits alone at a table,\\s*leafing through what looks like a genuine hardcopy paper book\\. As you walk by,\\s*(?:he|she) looks up and offers the seat across from (?:him|her)\\.$",
+      "vi": "Một người lớn tuổi ngồi một mình bên bàn, lật giở thứ trông như một cuốn sách giấy thật sự. Khi bạn đi ngang qua, họ ngước lên và mời bạn ngồi ở chiếc ghế đối diện.",
+      "note": "regex_replacement"
+    },
+    "jp107": {
+      "en": "^\\*The total nav rating for the deployed ships of the fleet increases the top speed of all ships in the fleet, up to a maximum of (\\d+(?:\\.\\d+)?%)\\. Does not apply to fighters\\.$",
+      "vi": "*Tổng chỉ số điều hướng của các tàu đã triển khai sẽ tăng tốc độ tối đa cho toàn hạm đội, tối đa $1. Không áp dụng cho Fighter.",
+      "note": "regex_replacement"
+    },
+    "jp108": {
+      "en": "^(- )?Ships lost in combat have a (\\d+(?:\\.\\d+)?%) \\(if (\\d+(?:\\.\\d+)?) deployment points or higher\\) to (\\d+(?:\\.\\d+)?%) \\((\\d+(?:\\.\\d+)?) DP or lower\\) chance to avoid d-mods$",
+      "vi": "$1Tàu mất trong trận có tỉ lệ $2 (từ $3 DP trở lên) đến $4 ($5 DP trở xuống) tránh được D-mod",
+      "note": "regex_replacement"
+    },
+    "jp109": {
+      "en": "^You make arrangements with the farm master for pickup of the cargo from a quiet warehouse on the outskirts of (.+?) and transmit the details to your quartermaster to handle\\.$",
+      "vi": "Bạn hẹn với người đứng đầu công xã nhận lô hàng tại một nhà kho vắng vẻ ở ngoại ô $1, rồi gửi chi tiết cho viên quân nhu lo liệu.",
+      "note": "regex_replacement"
+    },
+    "jp110": {
+      "en": "^\\\"Ain't nothing, I'm just reading my mail,\\\"\\s*(?:he|she) growls back\\. Then laughs, and taps (?:his|her) temple\\.\\s*\\\"Swear I'll never get proper used to these things\\.\\\"$",
+      "vi": "\"Có gì đâu, tôi đang đọc thư thôi,\" họ gầm gừ đáp lại. Rồi bật cười, gõ tay vào thái dương. \"Thề là tôi chẳng bao giờ quen hẳn được mấy thứ này.\"",
+      "note": "regex_replacement"
+    },
+    "jp111": {
+      "en": "^\\\"You drive a hard bargain! Very well, it's a deal\\.\\\" (?:He|She) does not appear too displeased\\. You consider that the initial offer was probably on the low side\\.$",
+      "vi": "\"Ngài mặc cả gắt thật đấy! Thôi được, chốt thỏa thuận này.\" Người đó xem ra chẳng mấy khó chịu. Bạn thầm nghĩ lời đề nghị ban đầu hẳn đã khá thấp.",
+      "note": "regex_replacement"
+    },
+    "jp112": {
+      "en": "^A tough looking (?:man|woman) whose worn but well-tailored work suit bears the sigil of a crafts guild sits at a corner table bearing the remnants of a spare meal\\.$",
+      "vi": "Một người trông cứng cỏi, mặc bộ đồ lao động cũ nhưng được may đo vừa vặn, mang huy hiệu phường hội thủ công, đang ngồi bên chiếc bàn góc với chút thức ăn còn thừa trước mặt.",
+      "note": "regex_replacement"
+    },
+    "jp113": {
+      "en": "^You've kept your promise to the scientist and placed the AI core in a secure container, to be shipped to (?:him|her) as soon as you're back\\s*in civilized space\\.$",
+      "vi": "Bạn đã giữ lời hứa với nhà khoa học và đặt chiếc AI Core vào thùng bảo mật, chờ gửi trả ngay khi quay về vùng không gian văn minh.",
+      "note": "regex_replacement"
+    },
+    "jp114": {
+      "en": "^Let's lay in a course for (.+?)\\. You don't need to do this to travel,\\s*but it helps keep track of where you're going and how long it'll take to get there\\.$",
+      "vi": "Hãy đặt lộ trình đến $1. Bạn không nhất thiết phải làm vậy để bay, nhưng nó giúp theo dõi điểm đến và thời gian dự kiến.",
+      "note": "regex_replacement"
+    },
+    "jp115": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% to ECM rating\\* of fleet when piloting a frigate, \\+(\\d+(?:\\.\\d+)?)% when piloting a destroyer, \\+(\\d+(?:\\.\\d+)?)% for larger hulls$",
+      "vi": "$1+$2% chỉ số ECM* hạm đội khi lái Frigate, +$3% khi lái Destroyer, +$4% với tàu lớn hơn",
+      "note": "regex_replacement"
+    },
+    "jp116": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) to 0-flux speed boost and a high maneuverability bonus if no enemy presence nearby, \\+(\\d+(?:\\.\\d+)?) to 0-flux boost otherwise$",
+      "vi": "$1+$2 tốc độ 0-Flux và tăng mạnh độ cơ động nếu không có địch ở gần, +$3 nếu có địch",
+      "note": "regex_replacement"
+    },
+    "jp117": {
+      "en": "^\\\"See you again soon, somewhere!\\\"\\s*(?:he|she) says\\. \\\"In my line of work, even I don't\\s*know for sure where I'll end up in a couple of months\\.\\\"$",
+      "vi": "\"Sớm gặp lại ở một nơi nào đó nhé!\" họ nói. \"Với cái nghề này của tôi, đến chính tôi cũng chẳng biết chắc vài tháng nữa mình sẽ dạt đến đâu.\"",
+      "note": "regex_replacement"
+    },
+    "jp118": {
+      "en": "^Skills that affect your piloted ship - all Combat skills, and a few skills in other aptitudes - can be made \\\"elite\\\" at the cost of a (.+?) point\\.$",
+      "vi": "Các kỹ năng tác động lên tàu bạn trực tiếp lái - toàn bộ kỹ năng Combat và một số kỹ năng ở nhánh khác - có thể nâng cấp lên \"tinh anh\" (elite) với giá một điểm $1.",
+      "note": "regex_replacement"
+    },
+    "jp119": {
+      "en": "^A weathered-looking (?:man|woman) whose worn but well-tailored work suit bears the sigil of a farming commune sits at a table drinking small-beer\\.$",
+      "vi": "Một người dạn dày sương gió trong bộ đồ lao động cũ nhưng may khéo mang huy hiệu công xã nông nghiệp đang ngồi bên bàn uống bia loãng.",
+      "note": "regex_replacement"
+    },
+    "jp120": {
+      "en": "^The (.+) not currently hostile, and you have been positively identified\\. Are you sure you want to engage in hostilities with one of their fleets\\?$",
+      "vi": "$1 hiện không thù địch với bạn, và danh tính của bạn đã bị xác định. Bạn có chắc muốn giao chiến với hạm đội của họ không?",
+      "note": "regex_replacement"
+    },
+    "jp121": {
+      "en": "^A Tri-Tachyon executive sits in a private booth, scrolling through\\s*(?:his|her) TriPad\\. An untouched drink sits on the immaculate table\\.$",
+      "vi": "Một vị giám đốc Tri-Tachyon ngồi trong khoang riêng, lướt tay trên chiếc TriPad. Một ly đồ uống còn nguyên vẹn đặt trên mặt bàn sạch bóng.",
+      "note": "regex_replacement"
+    }
+  }
+}

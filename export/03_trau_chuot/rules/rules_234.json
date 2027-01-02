@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_234",
+    "count": 73
+  },
+  "items": {
+    "sdBarRaid2": {
+      "en": "One group of spacers appears to believe they have something to hide. As the officer approaches, they break into action. One manages to half-draw a concealed weapon but is hit with the crack of an electrostun/restraint-foam round. The convulsing body crashes through a table, sending pieces of broken glass up in glittering parabolae.\n\nThe rest of the party are restrained and beaten, the drumming of clubs on flesh eventually overtaking the cries of pain and outrage. Outsiders look on in horror; the staff and locals have a glazed, unfocused expression; it is safest to see nothing.",
+      "vi": "Một nhóm dân đi không gian dường như nghĩ mình có gì đó cần che giấu. Khi viên sĩ quan tiến lại gần, họ lập tức hành động. Một tên kịp rút nửa khẩu súng giấu trong người nhưng lập tức trúng phát đạn gây choáng điện kèm bọt trói. Cơ thể co giật của hắn đổ ập qua chiếc bàn, hất văng những mảnh thủy tinh vỡ thành những đường vòng cung lấp lánh.\n\nPhần còn lại của nhóm bị khống chế và đánh đập, tiếng dùi cui nện thình thịch lên da thịt dần át cả tiếng kêu đau đớn và phẫn nộ. Khách phương xa nhìn trong kinh hoàng; nhân viên quán và dân địa phương mang vẻ mặt đờ đẫn, vô hồn; an toàn nhất là chẳng nhìn thấy gì cả.",
+      "opts_en": [
+        "Watch",
+        "Don't look"
+      ],
+      "opts_vi": [
+        "Quan sát",
+        "Đừng nhìn"
+      ]
+    },
+    "sdBarRaid3": {
+      "en": "The Diktat Internal Security officer walks slowly on a tangent to you, examining each of your bodyguards from their feet to their weapons before shifting his gaze to you. You stare for a moment into dark eyes.",
+      "vi": "Viên sĩ quan An ninh Nội bộ Diktat chậm rãi bước sượt qua chỗ bạn, soi xét từng vệ sĩ của bạn từ gót chân đến vũ khí rồi mới chuyển ánh mắt sang bạn. Bạn nhìn thẳng vào đôi mắt đen thẫm ấy một thoáng.",
+      "opts_en": [
+        "Say nothing",
+        "\"This is barbaric.\"",
+        "\"Thank you for your service, sir.\"",
+        "\"Thank you for your service, sir.\" (sarcastic)"
+      ],
+      "opts_vi": [
+        "Không nói gì",
+        "\"Thật man rợ.\"",
+        "\"Cảm ơn vì sự phục vụ của ngài.\"",
+        "\"Cảm ơn vì sự phục vụ của ngài.\" (mỉa mai)"
+      ]
+    },
+    "sdBarRaid2nothing": {
+      "en": "His eyes narrow and flick down to his scanner.",
+      "vi": "Đôi mắt hắn nheo lại rồi liếc xuống máy quét.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdBarRaid2thanks": {
+      "en": "He says nothing, just stares at you for a moment as if a chair tried to start a conversation. ",
+      "vi": "Hắn không nói gì, chỉ nhìn chằm chằm vào bạn một lúc như thể có cái ghế nào đó vừa cố bắt chuyện với hắn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdBarRaid2thanksNice": {
+      "en": "He responds with the automatic phrase, \"The Movement is its own reward.\"\n\nIf his tone does not contain warmth, at least it holds the comfort that his internal IFF has slotted you into a non-hostile category. ",
+      "vi": "Hắn đáp lại bằng câu khẩu hiệu máy móc, \"Phong trào tự nó đã là phần thưởng.\"\n\nNếu giọng hắn không chứa chút ấm áp nào, thì ít nhất nó cũng mang lại chút an tâm rằng hệ thống nhận diện địch-ta trong đầu hắn đã xếp bạn vào nhóm không thù địch.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdBarRaid2barbaric": {
+      "en": "He says nothing, just stares at you for a moment. His off-hand twitches significantly and your world explodes with light and pain.",
+      "vi": "Hắn không nói gì, chỉ nhìn chằm chằm vào bạn một lúc. Bàn tay không thuận của hắn khẽ giật một cái đầy chủ ý và thế giới quanh bạn nổ tung trong ánh sáng cùng cơn đau.",
+      "opts_en": [
+        "Close your eyes and cover your vitals"
+      ],
+      "opts_vi": [
+        "Nhắm mắt và che chắn chỗ hiểm"
+      ]
+    },
+    "sdBarRaid2sarcastic": {
+      "en": "He says nothing, just stares at you for a moment. His off-hand twitches significantly and your world explodes with light and pain.",
+      "vi": "Hắn không nói gì, chỉ nhìn chằm chằm vào bạn một lúc. Bàn tay không thuận của hắn khẽ giật một cái đầy chủ ý và thế giới quanh bạn nổ tung trong ánh sáng cùng cơn đau.",
+      "opts_en": [
+        "Close your eyes and cover your vitals"
+      ],
+      "opts_vi": [
+        "Nhắm mắt và che chắn chỗ hiểm"
+      ]
+    },
+    "sdBarRaidBeating": {
+      "en": "You find yourself slumped against a rattling air vent in a minor offshoot of the commercial concourse. One of your guards, bleeding and appallingly bruised, applies a dermal patch to your neck and your consciousness acknowledges the ocean of pain receding like a tide, leaving a loose hollowness in your chest and numbing cold in your limbs.\n\nINTSEC simply wanted to send a message, it appears. Nothing more, nothing less.",
+      "vi": "Bạn thấy mình ngồi gục bên một cửa thông gió kêu lạch cạch trong ngách phụ của khu hành lang thương mại. Một vệ sĩ của bạn, mình đầy máu và bầm dập thảm hại, dán một miếng cao y tế lên cổ bạn và ý thức bạn cảm nhận biển đau đớn rút dần như thủy triều, để lại cảm giác trống rỗng lỏng lẻo trong lồng ngực cùng cái lạnh tê dại nơi tay chân.\n\nXem ra INTSEC chỉ muốn gửi một thông điệp. Không hơn, không kém.",
+      "opts_en": [
+        "Just get back to your ship",
+        "Swear that you will have revenge",
+        "Admit that you had it coming"
+      ],
+      "opts_vi": [
+        "Chỉ cần quay về tàu của bạn",
+        "Thề rằng bạn sẽ trả thù",
+        "Thừa nhận bạn tự chuốc lấy chuyện này"
+      ]
+    },
+    "sdBarRaidBeatingTreatment": {
+      "en": "It would almost be more reassuring to feel the pain. Without it, you feel empty. And tired.\n\nWith the help of your guards, you slowly make your way back to your ship.",
+      "vi": "Có khi còn thấy yên tâm hơn nếu vẫn cảm nhận được cơn đau. Không có nó, bạn chỉ thấy trống rỗng. Và mệt mỏi.\n\nVới sự dìu đỡ của các vệ sĩ, bạn chậm rãi quay trở về tàu.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "sdBarRaidBeatingRevenge": {
+      "en": "You focus on the INTSEC officer's face, using your physical pain to sear it into your memory. \n\nOne day, you swear, he will receive justice.",
+      "vi": "Bạn tập trung ghi nhớ gương mặt viên sĩ quan INTSEC, dùng chính nỗi đau thể xác để khắc sâu nó vào ký ức.\n\nBạn thề rằng một ngày nào đó hắn sẽ phải trả giá.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "sdBarRaidBeatingHadItComing": {
+      "en": "You reflect that this is simply how power works. When challenged, it must prove itself or the illusion evaporates.",
+      "vi": "Bạn ngẫm rằng quyền lực đơn giản là vận hành như vậy. Khi bị thách thức, nó buộc phải tự chứng minh, bằng không ảo ảnh sẽ tan biến.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "sdBarRaidEnd": {
+      "en": "The INTSEC officer gives a small nod to the guards, then moves on with arbitrary authority to the next spacer captain, who is given a similar treatment.\n\nApparently this means you're free to go. There will be no more business to be done at this bar for the rest of the shift. Even the corridors outside are strangely quiet, the populace recognizing the tell of a crackdown.",
+      "vi": "Viên sĩ quan INTSEC gật đầu nhẹ với đám lính, rồi với uy quyền độc đoán tiếp tục bước sang thuyền trưởng tàu không gian kế tiếp, người cũng nhận đãi ngộ tương tự.\n\nXem ra vậy là bạn được phép rời đi. Trong phần còn lại của ca này sẽ chẳng còn làm ăn gì được ở quán rượu này nữa. Ngay cả các hành lang bên ngoài cũng im ắng đến kỳ lạ, cư dân nơi đây quá quen với dấu hiệu của một cuộc trấn áp.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "devVolturnOpenOption": {
+      "opts_en": [
+        ">> (dev) Volturn test options"
+      ],
+      "opts_vi": [
+        ">> (dev) tùy chọn thử nghiệm Volturn"
+      ]
+    },
+    "devVolturnOptA": {
+      "opts_en": [
+        "unhide Moyra Standfast in comm directory and set as met"
+      ],
+      "opts_vi": [
+        "bỏ ẩn Moyra Standfast trong danh bạ liên lạc và đặt là đã gặp"
+      ]
+    },
+    "devVolturnOptB": {
+      "opts_en": [
+        "start conversation with Moyra Standfast"
+      ],
+      "opts_vi": [
+        "bắt đầu hội thoại với Moyra Standfast"
+      ]
+    },
+    "devVolturnOptC": {
+      "opts_en": [
+        "Set Volturn shrine as visited"
+      ],
+      "opts_vi": [
+        "Đặt đền thờ Volturn là đã ghé thăm"
+      ]
+    },
+    "devVolturnOptD": {
+      "opts_en": [
+        "force dialog for visiting Volturn Shrine"
+      ],
+      "opts_vi": [
+        "ép mở hội thoại ghé thăm đền thờ Volturn"
+      ]
+    },
+    "devVolturnOptShrineA": {
+      "opts_en": [
+        "toggle market.didShrineIntro"
+      ],
+      "opts_vi": [
+        "bật/tắt market.didShrineIntro"
+      ]
+    },
+    "devVolturnOptShrineB": {
+      "opts_en": [
+        "toggle market.didShrineIntroPostSDR"
+      ],
+      "opts_vi": [
+        "bật/tắt market.didShrineIntroPostSDR"
+      ]
+    },
+    "devVolturnOptShrineAcheck": {
+      "en": "market.didShrineIntro is TRUE",
+      "vi": "market.didShrineIntro là TRUE"
+    },
+    "devVolturnOptShrineBcheck": {
+      "en": "market.didShrineIntroPostSDR is TRUE",
+      "vi": "market.didShrineIntroPostSDR là TRUE"
+    },
+    "devVolturnOptShrineAcheck2": {
+      "en": "market.didShrineIntro is FALSE",
+      "vi": "market.didShrineIntro là FALSE"
+    },
+    "devVolturnOptShrineBcheck2": {
+      "en": "market.didShrineIntroPostSDR is FALSE",
+      "vi": "market.didShrineIntroPostSDR là FALSE"
+    },
+    "devVolturnOptBack": {
+      "opts_en": [
+        "back"
+      ],
+      "opts_vi": [
+        "quay lại"
+      ]
+    },
+    "devVolturnUnhideStandfast": {
+      "en": "Done. Also set metStandfast to true.",
+      "vi": "Xong. Đồng thời đặt metStandfast thành true."
+    },
+    "devVolturnStartStandfastConv": {
+      "en": "Starting conversation with Standfast...",
+      "vi": "Đang bắt đầu hội thoại với Standfast..."
+    },
+    "DEVvolturnSetShrineVisited": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DEVvolturnForceVisitShrine": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DevVolturnOptShrineAselOn": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DevVolturnOptShrineBselOn": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DevVolturnOptShrineAselOff": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "DevVolturnOptShrineBselOff": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "sdOpenDevOptions": {
+      "opts_en": [
+        ">> (dev) SDTU The Usurpers test options"
+      ],
+      "opts_vi": [
+        ">> (dev) SDTU The Usurpers test options"
+      ]
+    },
+    "sdDevOptionHubA": {
+      "opts_en": [
+        "start The Usurpers mission"
+      ],
+      "opts_vi": [
+        "start The Usurpers mission"
+      ]
+    },
+    "sdDevOptionHubB": {
+      "opts_en": [
+        "set The Usurpers mission as completed"
+      ],
+      "opts_vi": [
+        "set The Usurpers mission as completed"
+      ]
+    },
+    "sdDevOptionHubC": {
+      "opts_en": [
+        "set player sdtu_toldCadenPlayerBacksHim"
+      ],
+      "opts_vi": [
+        "set player sdtu_toldCadenPlayerBacksHim"
+      ]
+    },
+    "sdDevOptionHubC2": {
+      "opts_en": [
+        "set sdtu_toldCadenPlayerBacksHimLie"
+      ],
+      "opts_vi": [
+        "set sdtu_toldCadenPlayerBacksHimLie"
+      ]
+    },
+    "sdDevOptionHubC3": {
+      "opts_en": [
+        "set player sdtu_setCadenOffAboutMacario"
+      ],
+      "opts_vi": [
+        "set player sdtu_setCadenOffAboutMacario"
+      ]
+    },
+    "sdDevOptionHubD": {
+      "opts_en": [
+        "set player enraged Caden"
+      ],
+      "opts_vi": [
+        "set player enraged Caden"
+      ]
+    },
+    "sdDevOptionHubE": {
+      "opts_en": [
+        "start Ram's bar raid (for SDTU)"
+      ],
+      "opts_vi": [
+        "start Ram's bar raid (for SDTU)"
+      ]
+    },
+    "sdDevOptionHubMacExec": {
+      "opts_en": [
+        "set Macario gave PC an Executor as reward"
+      ],
+      "opts_vi": [
+        "set Macario gave PC an Executor as reward"
+      ]
+    },
+    "devSDTUhyderOptions": {
+      "opts_en": [
+        "Hyder test options"
+      ],
+      "opts_vi": [
+        "tùy chọn thử nghiệm Hyder"
+      ]
+    },
+    "devSDTUchooseWeapon": {
+      "opts_en": [
+        "CHOOSE YOUR WEAPON"
+      ],
+      "opts_vi": [
+        "CHỌN VŨ KHÍ CỦA BẠN"
+      ]
+    },
+    "sdDevOptionHubOut": {
+      "opts_en": [
+        "return to previous dialog"
+      ],
+      "opts_vi": [
+        "return to previous dialog"
+      ]
+    },
+    "devSDTUmacarioGaveExecutor": {
+      "en": "Done. You're not actually getting an Executor though, ha-ha.",
+      "vi": "Xong. Dù thực ra bạn chẳng nhận được chiếc Executor nào đâu, ha-ha."
+    },
+    "devSDTUhyderOptsA": {
+      "opts_en": [
+        "set met Hyder",
+        "Set player got Hyder's trust",
+        "set sdtu_toldCadenMacarioBacksHyder",
+        "set sdtu_toldCadenHyderBacksHyder",
+        "set sdtu_toldMacarioHyderBacksHyder",
+        "set sdtu_toldMacarioHyderWantsToDefect",
+        "set Hyder believes about ANDRADA files",
+        "back to SDTU dev options",
+        "set contacted Hyder about ANDRADA files"
+      ],
+      "opts_vi": [
+        "đặt đã gặp Hyder",
+        "Đặt người chơi đạt được sự tin tưởng của Hyder",
+        "đặt sdtu_toldCadenMacarioBacksHyder",
+        "đặt sdtu_toldCadenHyderBacksHyder",
+        "đặt sdtu_toldMacarioHyderBacksHyder",
+        "đặt sdtu_toldMacarioHyderWantsToDefect",
+        "đặt Hyder tin vào hồ sơ ANDRADA",
+        "quay lại tùy chọn dev SDTU",
+        "đặt đã liên hệ Hyder về hồ sơ ANDRADA"
+      ]
+    },
+    "devSDSEhyderContactedFiles": {
+      "en": "set player.sdse_contactedAboutAndradaFiles to true",
+      "vi": "đặt player.sdse_contactedAboutAndradaFiles thành true"
+    },
+    "devSDSEhyderBelievesAboutFiles": {
+      "en": "set $believesAboutSD7S to true on Hyder",
+      "vi": "đặt $believesAboutSD7S thành true trên Hyder"
+    },
+    "devSDTUtoldCadenMacarioBacksHyder": {
+      "en": "Done. This will make Caden jealous and sandbag Hector's cause.",
+      "vi": "Xong. Điều này sẽ khiến Caden ghen tị và cản trở kế hoạch của Hector."
+    },
+    "devSDTUtoldCadenHyderBacksHyder": {
+      "en": "Done. This MAY turn Macario against Hyder, provided you didn't give him contradictory lies",
+      "vi": "Xong. Điều này CÓ THỂ khiến Macario quay lưng với Hyder, miễn là bạn không nói dối mâu thuẫn với hắn"
+    },
+    "devSDTUtoldMacarioHyderBacksHyder": {
+      "en": "Done. This MAY turn Macario against Hyder, provided you didn't give him contradictory lies",
+      "vi": "Xong. Điều này CÓ THỂ khiến Macario quay lưng với Hyder, miễn là bạn không nói dối mâu thuẫn với hắn"
+    },
+    "devSDTUtoldMacarioHyderWantsToDefect": {
+      "en": "Done. This MAY turn Macario against Hyder, provided you didn't give him contradictory lies",
+      "vi": "Xong. Điều này CÓ THỂ khiến Macario quay lưng với Hyder, miễn là bạn không nói dối mâu thuẫn với hắn"
+    },
+    "devSDTUsetHyderTrust": {
+      "en": "Done. Hyder now trusts the player. (both flag set and internal trust int)",
+      "vi": "Xong. Giờ Hyder đã tin tưởng người chơi. (cả cờ boolean lẫn biến int trust nội bộ)"
+    },
+    "devSDTUsetMetHyderEver": {
+      "en": "Done.",
+      "vi": "Xong."
+    },
+    "sdDevOptionHubOptionC": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "sdDevOptionHubOptionC2": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "sdDevOptionHubOptionC3": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "sdtuStartDev2": {
+      "en": "Your comms officer calls for your attention, \"Captain, we have incoming from... um, an official channel. No ID provided.\" They forward the link to your personal interface.",
+      "vi": "Sĩ quan liên lạc gọi thu hút sự chú ý của bạn, \"Thuyền trưởng, có tín hiệu gọi đến từ... ừm, một kênh chính thức. Không kèm mã nhận diện.\" Họ chuyển tiếp đường truyền sang giao diện cá nhân của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuStart2": {
+      "en": "Your comms officer calls for your attention, \"Captain, we have incoming from... um, an official channel. No ID provided.\" They forward the link to your personal interface.",
+      "vi": "Sĩ quan liên lạc gọi thu hút sự chú ý của bạn, \"Thuyền trưởng, có tín hiệu gọi đến từ... ừm, một kênh chính thức. Không kèm mã nhận diện.\" Họ chuyển tiếp đường truyền sang giao diện cá nhân của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuStartInfo0": {
+      "en": "A Sindrian Diktat officer appears. You first recognize the uniform of the internal security ministry; the secret police. Then you recognize his face.",
+      "vi": "Một sĩ quan Sindrian Diktat xuất hiện. Trước tiên bạn nhận ra bộ quân phục của bộ an ninh nội bộ; cảnh sát mật. Rồi bạn nhận ra gương mặt hắn."
+    },
+    "sdtuStartInfo1a": {
+      "en": "You were at a spacer bar, not too long ago. This officer led a raid, and his security troops beat some jumpy spacers near to death, and arrested others.\n\nWhat game is he playing by contacting you like this? Does he even remember you?\n\nHe must.",
+      "vi": "Cách đây chưa lâu bạn đã ở một quán rượu dành cho dân đi không gian. Chính viên sĩ quan này đã dẫn đầu cuộc đột kích, lính an ninh của hắn đánh vài tay đi không gian hoảng loạn đến gần chết, và bắt giữ những kẻ khác.\n\nHắn đang giở trò gì khi liên lạc với bạn thế này? Hắn thậm chí có nhớ bạn không?\n\nChắc chắn là có."
+    },
+    "sdtuStartInfo1b": {
+      "en": "You were at a spacer bar, not too long ago. This officer led a raid, and his security troops beat some jumpy spacers near to death, and arrested others. You told him what you thought of his actions, and for that he had you beaten.",
+      "vi": "Cách đây chưa lâu bạn đã ở một quán rượu dành cho dân đi không gian. Chính viên sĩ quan này đã dẫn đầu cuộc đột kích, lính an ninh của hắn đánh vài tay đi không gian hoảng loạn đến gần chết, và bắt giữ những kẻ khác. Bạn đã nói thẳng suy nghĩ của mình về hành động của hắn, và vì thế hắn đã cho người đánh bạn."
+    },
+    "sdtuStartInfo2a": {
+      "en": "And you swore that revenge would be yours. Now might be your chance, if you play this right. But what's his game here, why is he approaching you?",
+      "vi": "Và bạn đã thề sẽ trả thù. Giờ có thể là cơ hội của bạn, nếu bạn đi nước cờ khéo. Nhưng hắn đang tính toán trò gì đây, sao hắn lại tiếp cận bạn?"
+    },
+    "sdtuStartInfo2b": {
+      "en": "And you understood that he was simply exercising the power he had, as he must from his position. Now he's back. What game is he playing? Does he even remember you?\n\nHe must.",
+      "vi": "Và bạn hiểu rằng hắn chỉ đang thực thi quyền lực mà vị trí của hắn bắt buộc phải làm. Giờ hắn đã quay lại. Hắn đang giở trò gì? Hắn thậm chí có nhớ bạn không?\n\nChắc chắn là có."
+    },
+    "sdtuStartInfo2c": {
+      "en": "You returned to your ship where some fine med-tech did its work. Now he's back. What game is he playing? Does he even remember you?\n\nHe must.",
+      "vi": "Bạn đã quay về tàu nơi thiết bị y tế hiện đại làm tốt nhiệm vụ của nó. Giờ hắn đã quay lại. Hắn đang giở trò gì? Hắn thậm chí có nhớ bạn không?\n\nChắc chắn là có."
+    },
+    "sdtuStartInfo3": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuRamProposal1": {
+      "en": "\"Greetings Captain $playerName,\" says $Rank Ram with detached authority. \"I've been following your career for some time. You are, mm, quite ideally placed.\"\n\n\"I need you to help me save the Sindrian Diktat.\" He produces a painful-looking smile at this, and looks like he expects you to return it.",
+      "vi": "\"Chào Thuyền trưởng $playerName,\" $Rank Ram nói với uy quyền lạnh nhạt. \"Tôi đã theo dõi sự nghiệp của bạn một thời gian rồi. Bạn đang ở vị thế, ừm, hết sức lý tưởng.\"\n\n\"Tôi cần bạn giúp tôi cứu Sindrian Diktat.\" Hắn nặn ra một nụ cười trông đến đau khổ khi nói câu này, và có vẻ mong đợi bạn cười đáp lại."
+    },
+    "sdtuRamProposalResponse1": {
+      "opts_en": [
+        "\"As bearer of a Sindrian Diktat commission, it is my duty to help.\""
+      ],
+      "opts_vi": [
+        "\"Với tư cách người mang giấy ủy nhiệm của Sindrian Diktat, nghĩa vụ của tôi là giúp đỡ.\""
+      ]
+    },
+    "sdtuRamProposalResponse2": {
+      "opts_en": [
+        "\"What could you possibly want from me?\""
+      ],
+      "opts_vi": [
+        "\"Ông có thể muốn gì từ tôi chứ?\""
+      ]
+    },
+    "sdtuRamProposalResponse3": {
+      "opts_en": [
+        "\"Do you remember me? I remember you.\""
+      ],
+      "opts_vi": [
+        "\"Ông còn nhớ tôi không? Tôi thì nhớ ông đấy.\""
+      ]
+    },
+    "sdtuRamProposalResponse4": {
+      "opts_en": [
+        "\"You had your thugs beat me. Now you want my help?\""
+      ],
+      "opts_vi": [
+        "\"Ông cho bọn côn đồ đánh tôi. Giờ lại muốn tôi giúp à?\""
+      ]
+    },
+    "sdtuRamProposalResponse5": {
+      "opts_en": [
+        "\"I hate the Sindrian Diktat. I don't want to save it.\""
+      ],
+      "opts_vi": [
+        "\"Tôi ghét Sindrian Diktat. Tôi không muốn cứu nó.\""
+      ]
+    },
+    "sdtuRamProposalResponse6": {
+      "opts_en": [
+        "\"I'm in. Where do we start?\""
+      ],
+      "opts_vi": [
+        "\"Tôi tham gia. Chúng ta bắt đầu từ đâu?\""
+      ]
+    }
+  }
+}

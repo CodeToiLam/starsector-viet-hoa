@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_042",
+    "count": 29
+  },
+  "items": {
+    "lkeChalcedonThreatGo2b": {
+      "en": "\"You want a recruiter? I don't understand. Any recruiter? Tell me true what you want that you may take your hellfire far away from my home.\"",
+      "vi": "\"Ngài muốn tìm một kẻ chiêu mộ? Tôi không hiểu. Bất kỳ kẻ chiêu mộ nào sao? Hãy nói thật cho tôi biết ngài muốn gì để ngài mang thứ lửa địa ngục của mình tránh xa quê hương tôi.\"",
+      "opts_en": [
+        "\"I want Jethro Bornanew.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn Jethro Bornanew.\""
+      ]
+    },
+    "LKEchalcedonThreatGo3": {
+      "en": "The Pather stays on the comms, trying to appease your ruthlessness. $HeOrShe makes calls to various contacts in the loose collection of fragmentary sects, religious militias, and warlords that makes up the planetary administration. \n\nIt's all quite tedious, but within an hour or so $personName gets a hit - someone has indeed heard the name Jethro Bornanew and knows that he spoke to a recruiter by the unlikely name of Wrestling Sedge.",
+      "vi": "Tên Pather giữ nguyên đường truyền, cố xoa dịu sự tàn nhẫn của bạn. Người đó liên hệ với đủ loại đầu mối trong tập hợp lỏng lẻo gồm các giáo phái rời rạc, dân quân tôn giáo và các lãnh chúa cấu thành nên bộ máy quản trị hành tinh.\n\nMọi thứ diễn ra khá lê thê, nhưng trong khoảng một giờ đồng hồ, $personName đã tìm được manh mối - quả thực có người từng nghe tên Jethro Bornanew và biết anh ta đã nói chuyện với một tay chiêu mộ mang cái tên kỳ quặc là Wrestling Sedge.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ],
+      "highlights": [
+        "Wrestling Sedge"
+      ]
+    },
+    "LKEchalcedonThreatGo4": {
+      "en": "$PersonName looks stricken as they explain the hitch in this discovery.\n\n\"Sedge. He won't talk to you. He... doesn't use comms.\"",
+      "vi": "$PersonName lộ rõ vẻ hoảng loạn khi giải thích trục trặc trong phát hiện này.\n\n\"Sedge. Hắn sẽ không nói chuyện với ngài đâu. Hắn... không dùng máy liên lạc.\"",
+      "opts_en": [
+        "\"Make him use comms. An exception. For me.\"",
+        "\"Gee, that's too bad...\" (reach for controls)",
+        "\"A meeting, then.\""
+      ],
+      "opts_vi": [
+        "\"Bắt hắn dùng máy liên lạc đi. Ngoại lệ. Vì tôi.\"",
+        "\"Chà, tiếc quá nhỉ...\" (với tay tới bảng điều khiển)",
+        "\"Vậy thì gặp mặt trực tiếp.\""
+      ]
+    },
+    "LKEchalcedonThreatSedgeA": {
+      "en": "\"I... look, I can't,\" $heOrShe says, sweating. \"Sedge's flock is armed and, and he's... taken with the pneuma. He doesn't fear death. He kills those who anger him. But wait, wait.\"",
+      "vi": "\"Tôi... nghe này, tôi không làm được,\" đối phương nói, mồ hôi nhễ nhại. \"Đám tín đồ của Sedge có vũ trang và, và hắn... bị Thánh Khí Pneuma nhập rồi. Hắn không sợ chết đâu. Hắn giết bất cứ ai làm hắn phật ý. Nhưng khoan, khoan đã.\""
+    },
+    "LKEchalcedonThreatSedgeB": {
+      "en": "\"Wait, wait!\" $heOrShe shouts, sweating.",
+      "vi": "\"Khoan đã, khoan đã!\" đối phương gào lên, mồ hôi nhễ nhại."
+    },
+    "LKEchalcedonThreatSedgeC": {
+      "en": "\"Yes,\" $heOrShe breaks into a desperate grin, \"A meeting. Exactly.\"",
+      "vi": "\"Phải,\" đối phương nở nụ cười tuyệt vọng, \"Gặp mặt trực tiếp. Chính xác đấy.\""
+    },
+    "LKEchalcedonThreatSedge2": {
+      "en": "\"Sedge agreed to meet you. I don't know why, but he suggested it. At a spacer bar, even. Neutral ground, yes? He said he wanted to speak with you. I don't understand it, but he's... he's taken with the pneuma. He does not fear death.\"\n\n\"It's all I can do. Please. I'll transmit the location to you now.\"",
+      "vi": "\"Sedge đã đồng ý gặp ngài. Tôi không hiểu tại sao, nhưng chính hắn đề nghị thế. Thậm chí còn ở một quán bar dân vũ trụ nữa. Địa bàn trung lập, đúng không? Hắn bảo muốn nói chuyện với ngài. Tôi chẳng hiểu nổi, nhưng hắn... hắn bị Thánh Khí Pneuma nhập rồi. Hắn không sợ chết đâu.\"\n\n\"Đó là tất cả những gì tôi làm được. Làm ơn. Tôi sẽ gửi tọa độ cho ngài ngay đây.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền"
+      ]
+    },
+    "lkeChalcedonVIPstartPather": {
+      "en": "\"Blessed is our way,\" $heOrShe says, \"on this Path together, $playerBrotherOrSister.\"\n\nThe $personPost smiles, \"Yes, we have heard of you. Good things; godly things.\"",
+      "vi": "\"Phước lành cho lối đi của chúng ta,\" đối phương nói, \"trên Con đường chung này, $playerBrotherOrSister.\"\n\nVị $personPost mỉm cười, \"Phải, chúng tôi có nghe danh ngài. Những chuyện tốt lành; những việc thuận ý Chúa.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lkeChalcedonVIPstartChurch": {
+      "en": "\"Blessed peace upon you,\" $heOrShe begins with a tone of skepticism. \"I cannot but wonder what brings one who walks with the Church among us who are so far from Gilead.\" $HeOrShe makes a quick reassuring smile, \"I seek no fight, mind; you are spoken well of... by some.\"",
+      "vi": "\"Bình an phước lành tới ngài,\" đối phương mở lời với giọng điệu đầy hoài nghi. \"Tôi không khỏi thắc mắc điều gì đưa một người đồng hành cùng Giáo hội tới tận chỗ chúng tôi, cách xa Gilead đến vậy.\" Người đó nở nụ cười trấn an nhanh chóng, \"Đừng hiểu lầm, tôi không muốn gây chiến đâu; ngài vẫn được khen ngợi... bởi một vài người.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lkeChalcedonVIPreason1": {
+      "en": "\"You joined the faithful in resisting, albeit symbolically, the Hegemony oppressors who desecrate the holy world of Jangala. It is a small thing, and surely inadequate, but,\" $heOrShe smiles, \"Your first step on the Path won't stomp our enemies out all at once.\"",
+      "vi": "\"Ngài đã cùng các Tín hữu phản kháng, dù chỉ mang tính biểu tượng, trước lũ áp bức Hegemony đang xúc phạm thánh địa Jangala. Đó chỉ là chuyện nhỏ và chắc chắn chưa đủ, nhưng,\" đối phương mỉm cười, \"Bước chân đầu tiên trên Con đường sao có thể nghiền nát hết kẻ thù ngay lập tức được.\""
+    },
+    "lkeChalcedonVIPreason3": {
+      "en": "\"I am told that Brother Cotton would like you to be told of his kind regards.\" $HeOrShe lifts an eyebrow, \"I shan't ask why, though it does make one curious.\"",
+      "vi": "\"Tôi được nhắn lại rằng Sư huynh Cotton muốn gửi lời hỏi thăm thân tình tới ngài.\" Đối phương nhướn mày, \"Tôi sẽ không hỏi vì sao đâu, dù điều đó thực sự khiến người ta tò mò đấy.\""
+    },
+    "lkeChalcedonVIPreason2": {
+      "en": "\"And a young Knight Initiate - former Initiate, I should say - spoke well of your simple words on Hesperus which set him on a new Path.\"",
+      "vi": "\"Và một Môn sinh Hiệp sĩ trẻ tuổi - đúng hơn phải nói là cựu Môn sinh - đã khen ngợi những lời mộc mạc của ngài trên Hesperus, chính chúng đã đưa cậu ta bước lên một Con đường mới.\""
+    },
+    "lkeChalcedonVIPreasonDefault": {
+      "en": "\"It is said that you walk with us. Perhaps not quite on the same Path, but close enough that we might pray together with truth in our hearts.\"",
+      "vi": "\"Người ta nói rằng ngài bước đi cùng chúng tôi. Có lẽ chưa hẳn trên cùng một Con đường, nhưng đủ gần để chúng ta có thể cùng cầu nguyện bằng trái tim chân thành.\""
+    },
+    "lkeChalcedonVIPFriendlyResp1": {
+      "opts_en": [
+        "\"I'm looking for someone who may have joined the Path.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người có thể đã gia nhập Luddic Path.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp2": {
+      "opts_en": [
+        "\"I'm looking for someone who recruits for the Path.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm người chuyên chiêu mộ cho Luddic Path.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp2b": {
+      "opts_en": [
+        "\"Look, he had to talk to someone, right? A recruiter?\""
+      ],
+      "opts_vi": [
+        "\"Nghe này, anh ta kiểu gì chẳng phải nói chuyện với ai đó đúng không? Một người chiêu mộ ấy?\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp2c": {
+      "opts_en": [
+        "\"He came here to join the Luddic Path. His name is Jethro Bornanew.\""
+      ],
+      "opts_vi": [
+        "\"Anh ta tới đây để gia nhập Luddic Path. Tên anh ta là Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyResp3": {
+      "opts_en": [
+        "\"I'm searching for Jethro Bornanew.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm kiếm Jethro Bornanew.\""
+      ]
+    },
+    "lkeChalcedonVIPFriendlyRespEnd": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền"
+      ]
+    },
+    "lkeChalcedonLookingRecruiterB": {
+      "en": "\"Are you looking to join the Luddic Path? It may be easier than you think.\" \n\n$HeOrShe gives an annoyed look, \"So I hear, I mean. This isn't the place to have such a discussion. There's a spacer bar on the surface, I'll give you the address. Go there. Someone there will be able to... help you.\"\n\n$HeOrShe smiles, \"I pray that your Path will be filled with righteous glory, captain.\"",
+      "vi": "\"Ngài đang muốn gia nhập Luddic Path sao? Chuyện đó có khi dễ hơn ngài tưởng đấy.\"\n\nĐối phương lộ vẻ hơi bực bội, \"Ý tôi là nghe người ta bảo thế. Đây không phải nơi thích hợp để bàn chuyện đó. Dưới bề mặt có một quán bar dân vũ trụ, tôi sẽ đưa ngài địa chỉ. Tới đó đi. Ở đó sẽ có người có thể... giúp ngài.\"\n\nNgười đó mỉm cười, \"Tôi cầu chúc Con đường của ngài ngập tràn vinh quang chính nghĩa, thưa thuyền trưởng.\"",
+      "opts_en": [
+        "\"Yours as well.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chúc ngài cũng vậy.\"",
+        "Ngắt đường truyền"
+      ]
+    },
+    "lkeChalcedonLookingRecruiterC": {
+      "en": "$HeOrShe gives a half-hearted chuckle. \"How am I to answer that? If I give you a name, am I signing a death-warrant? Will the Knights of Ludd come through their door to seize another 'heretic' for the noose?\"",
+      "vi": "Đối phương bật ra một tiếng cười gượng. \"Tôi trả lời câu đó thế nào được đây? Nếu tôi cho ngài một cái tên, liệu có phải tôi đang ký lệnh tử hình cho họ không? Liệu đám Hiệp sĩ Ludd có phá cửa nhà họ để lôi thêm một 'kẻ dị giáo' lên giá treo cổ không?\"",
+      "opts_en": [
+        "\"I simply want to talk.\"",
+        "\"I promise, I mean no ill-will. You have friends in the Church.\"",
+        "\"I promise, I mean no ill-will. You have friends in the Church.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ đơn thuần muốn nói chuyện thôi.\"",
+        "\"Tôi hứa, tôi không có ác ý. Các vị vẫn có bạn bè trong Giáo hội đấy.\"",
+        "\"Tôi hứa, tôi không có ác ý. Các vị vẫn có bạn bè trong Giáo hội đấy.\" (nói dối)"
+      ]
+    },
+    "lkeChalcedonLookingRecruiterC2a": {
+      "en": "\"Then talk!\" $heOrShe says, annoyed. \"But not to me. I have work to do, and you've distracted me enough.\"\n\n$HeOrShe turns away, and gives you a perfunctory \"Blessed day.\"\n\nThe link cuts from the other end.",
+      "vi": "\"Thế thì cứ đi mà nói chuyện!\" đối phương cáu kỉnh đáp. \"Nhưng không phải với tôi. Tôi còn nhiều việc phải làm, và ngài đã làm tôi phân tâm quá đủ rồi.\"\n\nNgười đó quay đi và buông một câu lấy lệ \"Chúc ngày phước lành.\"\n\nĐường truyền bị ngắt từ đầu bên kia."
+    },
+    "lkeChalcedonLookingRecruiterC2b": {
+      "en": "\"Yes,\" $heOrShe nods along to your words. \"It is true that many in the Church long for a truer expression of Ludd's teachings unhindered by that corrupt bureaucracy. You wouldn't believe-\"\n\n$PersonName catches $himOrHerself and gives a little cough. \"Regardless, this is not the place for such talk. There's a spacer bar on the surface, I'll give you the address. Go there. Someone there will be able to... help you.\"\n\n\"I pray that your Path will be filled with righteous glory, captain.\"",
+      "vi": "\"Phải,\" đối phương gật gù theo lời bạn. \"Đúng là rất nhiều người trong Giáo hội khao khát thực hành lời dạy của Ludd chân chính hơn, không bị bộ máy quan liêu mục nát kia trói buộc. Ngài sẽ không tin nổi-\"\n\n$PersonName chợt nhận ra mình lỡ lời liền húng hắng ho. \"Dù sao đi nữa, đây không phải nơi để nói những chuyện này. Dưới bề mặt có một quán bar dân vũ trụ, tôi sẽ đưa ngài địa chỉ. Tới đó đi. Ở đó sẽ có người có thể... giúp ngài.\"\n\n\"Tôi cầu chúc Con đường của ngài ngập tràn vinh quang chính nghĩa, thưa thuyền trưởng.\"",
+      "opts_en": [
+        "\"Yours as well.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chúc ngài cũng vậy.\"",
+        "Ngắt đường truyền"
+      ]
+    },
+    "lkeChalcedonVIPstartNeutral": {
+      "en": "\"Blessed is the day,\" $personName says, looking at you skeptically. \"What brings you to our humble world?\"\nOR\n\"Peace of Ludd upon you,\" $personName says, somewhat hastily. \"Why has Providence set our humble world on your Path?\"\nOR\n\"Blessings of Ludd,\" $personName says, examining you. \"Pray tell what brings you and your $shipOrFleet to Chalcedon?\"\nOR\n\"May Providence favor this day and peace see its end,\" $personName says, looking you over. \"What path brings you to our stormy home, captain?\"\nOR\n\"We thank Providence for this day and its peace,\" says $personName, holding $hisOrHer hands together piously. \"How may I be of help, captain?\"",
+      "vi": "\"Chúc một ngày phước lành,\" $personName nói, ánh mắt dò xét đầy hoài nghi. \"Điều gì đưa ngài tới thế giới khiêm tốn của chúng tôi?\"\nOR\n\"Bình an của Ludd ở cùng ngài,\" $personName nói hơi vội vã. \"Cớ sao Đấng Quan Phòng lại đặt thế giới khiêm tốn của chúng tôi lên Con đường của ngài?\"\nOR\n\"Phước lành của Ludd,\" $personName vừa nói vừa quan sát bạn. \"Xin hỏi điều gì đã đưa ngài cùng $shipOrFleet của mình tới Chalcedon?\"\nOR\n\"Cầu Đấng Quan Phòng ban ơn cho ngày hôm nay và bình an theo đến cuối ngày,\" $personName nói, đánh giá bạn một lượt. \"Con đường nào đã dẫn ngài tới quê hương bão tố của chúng tôi, thưa thuyền trưởng?\"\nOR\n\"Chúng tôi cảm tạ Đấng Quan Phòng vì ngày hôm nay và sự bình an của nó,\" $personName nói, hai tay chắp lại đầy ngoan đạo. \"Tôi có thể giúp gì cho ngài, thưa thuyền trưởng?\""
+    },
+    "lkeChalcedonLookingSomeoneA": {
+      "en": "\"Ah.\" $HeOrShe keeps looking at you.\n\n\"If I am understanding your intention, that might not be so easy. The Path is joined with the heart, the immortal spirit, not some number or identification file.\"\nOR\n\"Someone?\" $HeOrShe smiles in not wholly sincere apology.\n\n\"There are many people who come to Chalcedon, some who stay, some who go. Some who find that for which they search, and many who do not.\"",
+      "vi": "\"À.\" Đối phương vẫn nhìn chằm chằm vào bạn.\n\n\"Nếu tôi hiểu đúng ý ngài, thì chuyện đó chẳng dễ dàng đâu. Người ta gia nhập Con đường bằng trái tim, bằng linh hồn bất tử, chứ không phải bằng vài con số hay hồ sơ định danh.\"\nOR\n\"Một người nào đó ư?\" Đối phương nở nụ cười cáo lỗi chẳng mấy chân thành.\n\n\"Có rất nhiều người đến Chalcedon, kẻ ở lại, người ra đi. Có kẻ tìm thấy thứ mình tìm kiếm, và rất nhiều người thì không.\""
+    },
+    "lkeChalcedonLookingRecruiterD": {
+      "en": "\"You may not like this, but I speak truly: the best recruiter for the Path is the Hegemony's brutality toward the Faithful, the Tri-Tachyon mercenary-assassins who cut down our children, the ravages of the Domain you can see all around us.\"\nOR\n\"The brutal suppression of our Faith recruits for the Path, captain. Those who ravage Creation and build false idols to assault God's domain - it is they recruit for the Path.\"",
+      "vi": "\"Ngài có thể không thích điều này, nhưng tôi nói thật lòng: kẻ chiêu mộ giỏi nhất cho Con đường chính là sự tàn bạo của Hegemony đối với các Tín hữu, là lũ sát thủ lính đánh thuê của Tri-Tachyon tàn sát con em chúng tôi, là những vết sẹo tàn phá của Domain mà ngài thấy khắp xung quanh đây.\"\nOR\n\"Chính sự đàn áp tàn bạo nhằm vào Đức tin của chúng tôi mới là kẻ chiêu mộ cho Con đường, thưa thuyền trưởng. Những kẻ tàn phá công trình Sáng Thế và dựng lên các tà thần để công kích lãnh địa Thượng Đế - chính bọn chúng chiêu mộ cho Con đường.\"",
+      "opts_en": [
+        "\"You know what I mean. I'm looking for a person. A recruiter.\"",
+        "\"I understand, but I'm looking for someone to talk to.\"",
+        "\"Are you being intentionally dense? Just give me a straight answer.\""
+      ],
+      "opts_vi": [
+        "\"Ngài hiểu ý tôi mà. Tôi đang tìm một con người cụ thể. Một kẻ chiêu mộ.\"",
+        "\"Tôi hiểu, nhưng tôi đang tìm một người để trò chuyện.\"",
+        "\"Ngài đang cố tình giả ngây đấy à? Cứ trả lời thẳng đi.\""
+      ]
+    },
+    "lkeChalcedonLookingRecruiterD2": {
+      "en": "The very ghost of a frown appears on $hisOrHer face.\n\n\"I'm afraid I don't know what you're talking about, captain. And if I did...\" $heOrShe shrugs, almost, but not quite apologetic.\nOR\n\"Surely I wouldn't know anything about that,\" $heOrShe says quickly.\n\nA new furrow appears in $hisOrHer brow, and $heOrShe adds, more quietly, \"Such an association could be... dangerous.\"",
+      "vi": "Một thoáng chau mày mơ hồ hiện lên trên gương mặt đối phương.\n\n\"Tôi e rằng mình không hiểu ngài đang nói gì, thưa thuyền trưởng. Và kể cả có biết...\" người đó nhún vai, vẻ gần như - nhưng chưa hẳn - là áy náy.\nOR\n\"Chắc chắn tôi không biết gì về chuyện đó đâu,\" đối phương đáp nhanh.\n\nMột nếp nhăn mới xuất hiện trên trán, rồi người đó nói nhỏ hơn, \"Mối liên hệ kiểu đó có thể... nguy hiểm lắm.\"",
+      "opts_en": [
+        "\"It is not my intention to cause you trouble, I'm simply looking for a man.\"",
+        "\"Perhaps a donation would help jog your memory?\""
+      ],
+      "opts_vi": [
+        "\"Tôi không định gây rắc rối cho ngài đâu, tôi chỉ đang tìm một người thôi.\"",
+        "\"Biết đâu một khoản quyên góp sẽ giúp ngài nhớ ra?\""
+      ]
+    },
+    "lkeChalcedonLookingRecD2c": {
+      "en": "$PersonName folds $hisOrHer hands, a tense smile appearing on $hisOrHer face.\n\n\"What do you think of us, really. Ignorant fanatics, fearful of machines, fleeing before your might? Your arrogance astounds me.\"\n\nThe $personPost taps something on a control console.\nOR\n\"You may not see it, but I am trying to help you.\"\n\nSomething tenses in $hisOrHer expression. \"If your eyes were not shut to Ludd's light, you might understand. But the false flame of pride, of power, leads you astray.\"\n\nThe $personPost taps something on a control console.",
+      "vi": "$PersonName khoanh tay, một nụ cười căng thẳng hiện lên trên môi.\n\n\"Thực lòng ngài nghĩ gì về chúng tôi? Những kẻ cuồng tín ngu muội, khiếp sợ máy móc, bỏ chạy trước sức mạnh của ngài sao? Sự ngạo mạn của ngài làm tôi kinh ngạc đấy.\"\n\nVị $personPost gõ gì đó lên bảng điều khiển.\nOR\n\"Ngài có thể không nhận ra, nhưng tôi đang cố giúp ngài đấy.\"\n\nNét mặt đối phương bỗng căng cứng. \"Nếu mắt ngài không khép kín trước ánh sáng của Ludd, có lẽ ngài đã hiểu. Nhưng ngọn lửa giả dối của lòng kiêu ngạo và quyền lực đã dẫn ngài đi lạc lối.\"\n\nVị $personPost gõ gì đó lên bảng điều khiển.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lkeChalcedonLookingRecMad1": {
+      "en": "\"Captain,\" the voice of your comms officer quietly speaks in your ear, \"They've sent some kind of coded signal. Nearby Pather fleets will be alerted to our position.\"\n\nYou acknowledge the report and turn your attention back to the Pather on the comms link - and find that the connection has been terminated.",
+      "vi": "\"Thưa thuyền trưởng,\" giọng sĩ quan liên lạc thì thầm vào tai bạn, \"Bọn họ vừa phát đi một loại tín hiệu mã hóa nào đó. Các hạm đội Pather gần đây sẽ nhận được cảnh báo về vị trí của chúng ta.\"\n\nBạn ghi nhận báo cáo rồi quay sự chú ý trở lại tên Pather trên đường truyền - và thấy kết nối đã bị ngắt.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    }
+  }
+}

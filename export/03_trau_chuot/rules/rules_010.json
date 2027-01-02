@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_010",
+    "count": 59
+  },
+  "items": {
+    "surveyOpenDeciv": {
+      "en": "Your $shipOrFleet approaches $entityName.\n\n$marketName is in chaos, with what's left of the population scrambling to survive by any means possible. Your sensors pick up some intermittent small-arms fire. The collapse of all authority is complete and irreversible, though a new colony can still be established atop the wreckage of the old.",
+      "vi": "$shipOrFleet của bạn tiếp cận $entityName.\n\n$marketName chìm trong hỗn loạn, những người còn sót lại vật lộn sinh tồn bằng mọi giá. Cảm biến bắt được vài tiếng súng ngắn lác đác. Mọi chính quyền đã sụp đổ hoàn toàn và không thể cứu vãn, dù vẫn có thể dựng lên một thuộc địa mới trên đống tro tàn cũ."
+    },
+    "surveyPrintFullData": {
+      "en": "You have full survey data for this planet.",
+      "vi": "Bạn đã có đầy đủ dữ liệu khảo sát của hành tinh này."
+    },
+    "surveyAddOptionPerform": {
+      "opts_en": [
+        "Perform a survey"
+      ],
+      "opts_vi": [
+        "Tiến hành khảo sát"
+      ]
+    },
+    "surveyPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, making running a survey operation impossible.",
+      "vi": "Có hạm đội địch đang bám sát gần đây, không thể tiến hành khảo sát lúc này."
+    },
+    "surveySystemIsCutOffCanNotColonize": {
+      "en": "This system is cut off from hyperspace and the jump-points are unstable. The crew, and even officers, are muted; on-edge. You judge it unlikely that any amount of hazard pay could overcome the near-superstitious fear spacers have of being stranded in a system like this.\n\nEstablishing a colony here is not an option.",
+      "vi": "Hệ sao này bị cắt đứt khỏi Hyperspace và các điểm nhảy đều bất ổn. Cả thủy thủ đoàn lẫn sĩ quan đều trầm lặng, căng thẳng. Bạn hiểu dù có trả phụ cấp nguy hiểm cao đến đâu cũng khó xóa nổi nỗi sợ mê tín của dân vũ trụ về việc mắc kẹt ở một nơi như thế này.\n\nLập thuộc địa tại đây là điều không thể."
+    },
+    "surveyNoColonization": {
+      "en": "A colony can never be established here due to extreme conditions.",
+      "vi": "Không thể lập thuộc địa tại đây do điều kiện quá khắc nghiệt."
+    },
+    "surveyAddOptionPerformedAlready": {
+      "opts_en": [
+        "Establish a colony"
+      ],
+      "opts_vi": [
+        "Lập thuộc địa"
+      ]
+    },
+    "surveyPrintHostilesTextEstColony": {
+      "en": "A nearby hostile fleet is tracking your movements, making establishing a colony impossible.",
+      "vi": "Có hạm đội địch đang bám sát gần đây, không thể lập thuộc địa lúc này."
+    },
+    "surveyOptionPerformSurvey": {
+      "en": "Your $shipOrFleet enters low orbit around $entityName.",
+      "vi": "$shipOrFleet của bạn tiến vào quỹ đạo thấp quanh $entityName."
+    },
+    "surveyAddOptionLeave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "abandonedStationDisallowUseExt": {
+      "en": "Your $shipOrFleet approaches the abandoned station.\n\nIt's been long stripped of anything useful. You briefly consider using the vast structure for storage, but there is little doubt that a handful of stealth microsats have already noted your visit.\n\nAnything left here would be picked clean by scavengers by the time you'd returned.\n\n",
+      "vi": "$shipOrFleet của bạn tiếp cận trạm không gian bỏ hoang.\n\nNơi này đã bị vét sạch từ lâu. Bạn thoáng nghĩ đến việc dùng cấu trúc khổng lồ này làm kho chứa, nhưng chắc chắn vài vệ tinh siêu nhỏ tàng hình đã kịp ghi lại dấu vết chuyến ghé thăm này.\n\nThứ gì để lại đây cũng sẽ bị dân hôi của dọn sạch trước khi bạn kịp quay lại.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "marketOpen": {
+      "en": "Your $shipOrFleet approaches $entityName.",
+      "vi": "$shipOrFleet của bạn tiếp cận $entityName."
+    },
+    "marketOpenAfterEstablishOutpost": {
+      "en": "Your $shipOrFleet finishes offloading crew, supplies, and machinery $onOrAt $marketName, and the crew soon busy themselves erecting temporary shelter and basic infrastructure.",
+      "vi": "$shipOrFleet của bạn dỡ xong thủy thủ, vật tư và máy móc xuống $onOrAt $marketName; mọi người lập tức bắt tay dựng khu trú tạm và hạ tầng cơ bản."
+    },
+    "marketReturnFromBar": {
+      "en": "You leave the bar and take a shuttle back to your $shipOrFleet.",
+      "vi": "Bạn rời quán bar và bắt tàu con quay về $shipOrFleet của mình."
+    },
+    "marketPostOpenDefault": {
+      "en": "Your $shipOrFleet transmits identification codes via the transponder and you are soon granted docking clearance.",
+      "vi": "$shipOrFleet của bạn truyền mã nhận diện qua Transponder và nhanh chóng được cấp phép cập bến."
+    },
+    "marketPostOpenGilead": {
+      "en": "Your $shipOrFleet transmits identification codes via the transponder and you are soon granted a slot in a parking orbit.",
+      "vi": "$shipOrFleet của bạn truyền mã nhận diện qua Transponder và nhanh chóng được xếp vào quỹ đạo đậu tạm."
+    },
+    "marketPostOpenNoTrade": {
+      "en": "$TheFactionLong $factionIsOrAre $relAdjective towards you, and the port authority refuses your request for docking clearance after you identify yourself.\n\nYou might be able to establish contact with underground parties if you come in with the transponder turned off.",
+      "vi": "$TheFactionLong $factionIsOrAre $relAdjective với bạn, nên cảng vũ trụ từ chối cấp phép cập bến ngay khi bạn xác nhận danh tính.\n\nCó thể bạn sẽ móc nối được với giới ngầm nếu quay lại khi đã tắt Transponder."
+    },
+    "marketPostOpenNoTradeHostile": {
+      "en": "Your recent actions around $marketName have generated a lot of local interest, and simply coming in with the transponder off is no longer sufficient to go unnoticed. Judging from the current level of comm chatter and news reports, you estimate it'll take $playerHostileTimeoutStr until the commotion dies down.",
+      "vi": "Những hành động gần đây quanh $marketName khiến bạn bị soi quá kỹ - giờ chỉ tắt Transponder thôi cũng không qua mắt được. Dựa theo mật độ tin tức và liên lạc, bạn ước tính phải mất $playerHostileTimeoutStr nữa mới lắng xuống."
+    },
+    "marketPostOpenNoTradeHostileTOn": {
+      "en": "Your recent actions around $marketName have generated a lot of local interest, and engaging in open business is impossible. Judging from the current level of comm chatter and news reports, you estimate it'll take $playerHostileTimeoutStr until the commotion dies down.",
+      "vi": "Những hành động gần đây quanh $marketName khiến bạn bị chú ý quá nhiều, không thể làm ăn công khai. Dựa theo tin tức và liên lạc, bạn ước tính phải mất $playerHostileTimeoutStr nữa mới lắng xuống."
+    },
+    "marketPostOpenNoTradeOffOpen": {
+      "en": "$TheFactionLong $factionIsOrAre $relAdjective towards you, and the port authority refuses your request for docking clearance after you identify yourself.\n\nThe refusal is rather perfunctory and you get the impression that turning off your transponder to prevent identification might yield better results.",
+      "vi": "$TheFactionLong $factionIsOrAre $relAdjective với bạn, nên cảng vũ trụ từ chối cấp phép cập bến sau khi bạn định danh.\n\nNhững lời từ chối nghe khá qua loa - bạn cảm giác tắt Transponder để che danh tính biết đâu lại dễ thở hơn."
+    },
+    "marketPostOpenToOffPatrols": {
+      "en": "Your $shipOrFleet goes into orbit around $marketName, ignoring requests from the $faction port authority to identify yourself.\n\nAt least one $faction patrol is tracking your movements, and no underground parties are willing to run the risk of doing business.",
+      "vi": "$shipOrFleet của bạn vào quỹ đạo quanh $marketName, phớt lờ yêu cầu định danh từ cảng vũ trụ $faction.\n\nCó ít nhất một đội tuần tra $faction đang theo dõi bạn, và chẳng thế lực ngầm nào dám mạo hiểm giao dịch lúc này."
+    },
+    "marketPostOpenSought": {
+      "en": "Your $shipOrFleet goes into orbit around $marketName.\n\nAt least one $faction patrol is tracking your movements, and the port authority refuses your request for docking clearance until the matter is resolved.",
+      "vi": "$shipOrFleet của bạn vào quỹ đạo quanh $marketName.\n\nCó ít nhất một đội tuần tra $faction đang theo dõi bạn, và cảng vũ trụ từ chối cấp phép cập bến cho đến khi mọi chuyện được giải quyết."
+    },
+    "marketPostOpenToOffIsFine": {
+      "en": "Your $shipOrFleet goes into orbit around $marketName. The local port authority seems to take no issue with your explanation for why your transponder, regrettably, can't be turned on.",
+      "vi": "$shipOrFleet của bạn vào quỹ đạo quanh $marketName. Cảng vũ trụ địa phương chẳng mấy bận tâm đến lời giải thích vì sao, đáng tiếc thay, Transponder của bạn không bật lên được."
+    },
+    "marketPostOpenPlayerOwnerd": {
+      "en": "Your $shipOrFleet goes into orbit around $marketName.",
+      "vi": "$shipOrFleet của bạn vào quỹ đạo quanh $marketName."
+    },
+    "marketPostOpenToOffSneak": {
+      "en": "Your $shipOrFleet goes into orbit around $marketName, ignoring requests from $theFaction port authority to identify yourself.\n\nNo $faction patrols seem to be aware of you just yet, and you have a window of opportunity for doing business with parties untroubled by your lack of docking clearance.",
+      "vi": "$shipOrFleet của bạn vào quỹ đạo quanh $marketName, phớt lờ yêu cầu định danh từ cảng vũ trụ $theFaction.\n\nChưa đội tuần tra $faction nào phát hiện ra bạn, mở ra khoảng thời gian thuận lợi để làm ăn với những kẻ không bận tâm chuyện giấy phép cập bến."
+    },
+    "marketAddOptionCommDir": {
+      "opts_en": [
+        "Open the comm directory"
+      ],
+      "opts_vi": [
+        "Mở danh bạ liên lạc"
+      ]
+    },
+    "marketOptTradeMulti": {
+      "opts_en": [
+        "Trade goods or hire crew [I], buy or sell ships [F], or refit [R]"
+      ],
+      "opts_vi": [
+        "Giao dịch/tuyển thủy thủ [I], mua/bán tàu [F], hoặc tái trang bị [R]"
+      ]
+    },
+    "orbitalStorageInteractionCargo1": {
+      "opts_en": [
+        "Inspect the cargo storage areas"
+      ],
+      "opts_vi": [
+        "Kiểm tra khu kho hàng"
+      ]
+    },
+    "orbitalStorageInteractionFleet1": {
+      "opts_en": [
+        "Inspect the starship docks"
+      ],
+      "opts_vi": [
+        "Kiểm tra bến đậu tàu"
+      ]
+    },
+    "orbitalStorageInteractionCargo2": {
+      "opts_en": [
+        "Transfer cargo"
+      ],
+      "opts_vi": [
+        "Chuyển hàng hóa"
+      ]
+    },
+    "orbitalStorageInteractionFleet2": {
+      "opts_en": [
+        "Transfer ships"
+      ],
+      "opts_vi": [
+        "Chuyển tàu"
+      ]
+    },
+    "orbitalStorageInteractionRefit": {
+      "opts_en": [
+        "Use the local facilities to refit your $shipOrFleet"
+      ],
+      "opts_vi": [
+        "Dùng cơ sở tại chỗ để trang bị lại $shipOrFleet"
+      ]
+    },
+    "marketOptTradeMulti3": {
+      "opts_en": [
+        "Manage the colony"
+      ],
+      "opts_vi": [
+        "Quản lý thuộc địa"
+      ]
+    },
+    "marketOptTradeMulti4": {
+      "opts_en": [
+        "View colony info"
+      ],
+      "opts_vi": [
+        "Xem thông tin thuộc địa"
+      ]
+    },
+    "marketOptBar": {
+      "opts_en": [
+        "Take a shuttle down to visit a dockside bar"
+      ],
+      "opts_vi": [
+        "Bắt tàu con xuống ghé quán bar bến cảng"
+      ]
+    },
+    "marketOptHostile": {
+      "opts_en": [
+        "Consider your military options"
+      ],
+      "opts_vi": [
+        "Cân nhắc phương án quân sự"
+      ]
+    },
+    "marketAddOptionRepair1": {
+      "opts_en": [
+        "Repair your ships at the dockyard"
+      ],
+      "opts_vi": [
+        "Sửa chữa tàu tại xưởng"
+      ]
+    },
+    "marketAddOptionRepair2": {
+      "opts_en": [
+        "Repair your ships at the dockyard"
+      ],
+      "opts_vi": [
+        "Sửa chữa tàu tại xưởng"
+      ]
+    },
+    "marketAddOptionRepair3": {
+      "opts_en": [
+        "Repair your ships at the dockyard"
+      ],
+      "opts_vi": [
+        "Sửa chữa tàu tại xưởng"
+      ]
+    },
+    "marketAddOptionLeave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "marketOptionTradeCargo": {
+      "en": "You establish a linkup with the port authority's cargo management system and browse the inventory.",
+      "vi": "Bạn kết nối với hệ thống quản lý hàng hóa của cảng để xem kho hàng."
+    },
+    "marketOptionTradeShips": {
+      "en": "You establish a linkup with the dockyard and see what's available.",
+      "vi": "Bạn kết nối với xưởng tàu để xem các tàu đang có."
+    },
+    "marketOptionRefit": {
+      "en": "You establish a linkup with the dockyard and transmit your $shipOrFleet status.",
+      "vi": "Bạn kết nối vào xưởng tàu và truyền tình trạng $shipOrFleet của mình."
+    },
+    "marketOptionRepairAll": {
+      "en": "Your $shipOrFleet undergoes full repairs and is restored to maximum combat readiness, at the cost of $global.repairSupplyCost supplies.",
+      "vi": "$shipOrFleet của bạn được sửa chữa toàn diện và khôi phục CR tối đa, tiêu hao $global.repairSupplyCost vật tư."
+    },
+    "marketOptionCommDir": {
+      "en": "You connect to the local comm directory and browse the public and otherwise known listings.",
+      "vi": "Bạn truy cập danh bạ liên lạc địa phương và xem các địa chỉ công khai cùng những liên hệ đã biết."
+    },
+    "TTmarketPostWeirdHullmods5": {
+      "en": "Your comms officer calls for your attention.\n\n\"$PlayerSirOrMadam. There's an incoming comms request, marked urgent, from the portmaster. They want to speak with you personally.\"",
+      "vi": "Sĩ quan liên lạc gọi bạn.\n\n\"$PlayerSirOrMadam. Có một yêu cầu liên lạc khẩn cấp từ quản lý cảng. Họ muốn nói chuyện đích thân với ngài.\"",
+      "opts_en": [
+        "\"Put them through.\""
+      ],
+      "opts_vi": [
+        "\"Nối máy vào.\""
+      ]
+    },
+    "TTmarketPostWeirdHMbegin": {
+      "en": "Your comms officer forwards the link to your personal interface and with a flicker the $post appears before you.\n\n\"Captain.\" $HisOrHer eyes dart to another display, \"... $playerLastName. I would like to personally welcome you to $marketName.\"\n\nTheir too-quick smile comes across as nervous.",
+      "vi": "Sĩ quan liên lạc chuyển kênh sang giao diện cá nhân của bạn và sau một nhịp nhấp nháy, $post hiện ra trước mắt.\n\n\"Thuyền trưởng.\" Ánh mắt của họ liếc nhanh sang một màn hình khác, \"... $playerLastName. Tôi xin đích thân chào đón ngài đến với $marketName.\"\n\nNụ cười gượng gạo quá nhanh của họ để lộ vẻ căng thẳng.",
+      "opts_en": [
+        "\"Thank you. May I dock?\"",
+        "\"What's this about?\"",
+        "\"Is this about a bribe? Just tell me how much.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn. Tôi cập cảng được chứ?\"",
+        "\"Có chuyện gì thế?\"",
+        "\"Chuyện tiền lót tay à? Cứ nói thẳng bao nhiêu đi.\""
+      ]
+    },
+    "TTmarketWeirdMods1a": {
+      "en": "\"Ha-ha. Of course, of course. But before- just one little thing. Not a problem, just a...\"\n\n$HeOrShe pauses, then begins again.",
+      "vi": "\"Ha-ha. Tất nhiên, tất nhiên rồi. Nhưng trước đó - chỉ một chuyện nhỏ thôi. Không phải vấn đề gì đâu, chỉ là một...\"\n\nHọ ngừng lại một nhịp rồi bắt đầu nói tiếp."
+    },
+    "TTmarketWeirdMods1b": {
+      "en": "\"Ha-ha. Well... it's not a problem. Well. Not really a- it's just...\"\n\n$HeOrShe licks $hisOrHer lips, then begins again.",
+      "vi": "\"Ha-ha. Chà... không phải vấn đề gì đâu. Thì cũng không hẳn là một - chỉ là...\"\n\nHọ liếm môi rồi bắt đầu nói tiếp."
+    },
+    "TTmarketWeirdMods1c": {
+      "en": "\"Ha-ha. Of course not, nothing of the sort. You're very funny.\"\n\n$HeOrShe pauses, then begins again.",
+      "vi": "\"Ha-ha. Tất nhiên là không, làm gì có chuyện đó. Ngài vui tính thật đấy.\"\n\nHọ ngừng lại một nhịp rồi bắt đầu nói tiếp."
+    },
+    "TTmarketWeirdMods2": {
+      "en": "\"You see, we couldn't help but notice certain... unique features of your $shipOrFleet. It's unusual... very unusual.\"\n\n\"Look,\" $heOrShe blinks rapidly, \"You tripped something in the Welcome Analysis Algorithm and I've got a directive I've never seen before.\"",
+      "vi": "\"Ngài thấy đấy, chúng tôi không thể không chú ý đến một vài... đặc điểm độc đáo trên $shipOrFleet của ngài. Thật bất thường... cực kỳ bất thường.\"\n\n\"Nghe này,\" họ chớp mắt liên hồi, \"Ngài đã kích hoạt một cơ chế nào đó trong Thuật toán Phân tích Chào đón và tôi nhận được một chỉ thị chưa từng thấy bao giờ.\"",
+      "opts_en": [
+        "\"Oh?\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi": [
+        "\"Ồ?\"",
+        "\"Liệu có rắc rối gì sắp xảy ra không?\""
+      ]
+    },
+    "TTmarketWeirdMods2OMKI": {
+      "en": "\"We couldn't help but notice a certain... unique hull in your $shipOrFleet. It's unusual... very unusual.\"\n\n$HeOrShe leans in, \"Is it really what I think it is? Stars beyond, I...\"\n\nAn impatient chime prompts $himOrHer. \n\n\"Ah,\" $heOrShe clears $hisOrHer throat. \"You tripped something in the Welcome Analysis Algorithm and I've got a directive I've never seen before.\"",
+      "vi": "\"Chúng tôi không thể không chú ý đến một... khung thân tàu hết sức độc đáo trong $shipOrFleet của ngài. Thật bất thường... cực kỳ bất thường.\"\n\nHọ nhoài người sát lại màn hình, \"Có đúng là thứ tôi đang nghĩ không vậy? Trời cao ơi, tôi...\"\n\nMột tiếng chuông báo sốt ruột thúc giục họ.\n\n\"À,\" họ hắng giọng. \"Ngài đã kích hoạt một cơ chế nào đó trong Thuật toán Phân tích Chào đón và tôi nhận được một chỉ thị chưa từng thấy bao giờ.\"",
+      "opts_en": [
+        "\"The Onslaught Mk.I would do that, wouldn't it.\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi": [
+        "\"Một chiếc Onslaught Mk.I thì tất nhiên gây chú ý rồi.\"",
+        "\"Liệu có rắc rối gì sắp xảy ra không?\""
+      ]
+    },
+    "TTmarketWeirdMods3a": {
+      "en": "\"Yes.\"",
+      "vi": "\"Vâng.\""
+    },
+    "TTmarketWeirdMods3b": {
+      "en": "\"N- no, I don't think so,\" $heOrShe says unreassuringly.",
+      "vi": "\"K- không, tôi không nghĩ vậy đâu,\" họ nói mà chẳng lấy gì làm trấn an."
+    },
+    "TTmarketWeirdMods3c": {
+      "en": "\"I- yes,\" $heOrShe says, wide-eyed. \"I suppose it would,\" ",
+      "vi": "\"T- vâng,\" họ nói, mắt tròn xoe. \"Tôi cũng đoán là thế,\""
+    },
+    "TTmarketWeirdMods4": {
+      "en": "$HeOrShe looks down at the TriPad in $hisOrHer hands.\n\n\"Tri-Tachyon's Director of Special Acquisitions, Zunya Glamor-Rotanev, would like to invite you to a meeting. On Eochu Bres.\"\n\n$HisOrHer eyes raise back up to the comm-link, to stare into your own. \"At your earliest convenience.\"\n\n$HeOrShe looks to see that you understand what this means.",
+      "vi": "Họ cúi xuống nhìn chiếc TriPad trên tay.\n\n\"Giám đốc Thu thập Đặc biệt của Tri-Tachyon, Zunya Glamor-Rotanev, muốn mời ngài đến dự một buổi gặp mặt. Tại Eochu Bres.\"\n\nÁnh mắt họ lại ngước lên màn hình liên lạc, nhìn xuyên thẳng vào mắt bạn. \"Trong thời gian sớm nhất có thể.\"\n\nHọ dò xét xem bạn có hiểu ý nghĩa của lời mời này không."
+    },
+    "TTmarketWeirdMods4eochuBres": {
+      "en": "$HeOrShe looks down at the TriPad in $hisOrHer hands.\n\n\"Tri-Tachyon's Director of Special Acquisitions, Zunya Glamor-Rotanev, would like to invite you to a meeting. On Eochu Bres. Her office.\"\n\n$HisOrHer eyes raise back up to the comm-link, to stare into your own. \"At your earliest convenience.\"\n\n$HeOrShe looks to see that you understand what this means.",
+      "vi": "Họ cúi xuống nhìn chiếc TriPad trên tay.\n\n\"Giám đốc Thu thập Đặc biệt của Tri-Tachyon, Zunya Glamor-Rotanev, muốn mời ngài đến dự một buổi gặp mặt. Tại Eochu Bres. Văn phòng của bà ấy.\"\n\nÁnh mắt họ lại ngước lên màn hình liên lạc, nhìn xuyên thẳng vào mắt bạn. \"Trong thời gian sớm nhất có thể.\"\n\nHọ dò xét xem bạn có hiểu ý nghĩa của lời mời này không."
+    },
+    "TTmarketWeirdMods5": {
+      "opts_en": [
+        "\"I'd be delighted to meet the Director.\"",
+        "\"Sounds pretty important.\"",
+        "\"What's this, uh, Zunya person do?\""
+      ],
+      "opts_vi": [
+        "\"Tôi rất hân hạnh được gặp bà Giám đốc.\"",
+        "\"Nghe có vẻ khá quan trọng đấy.\"",
+        "\"Cái vị Zunya này làm nghề gì thế?\""
+      ]
+    },
+    "TTmarketWeirdMods6a": {
+      "en": "The $post stares at you for a moment.\n\n\"You-\" $HeOrShe looks taken aback. \"You're aware of... never mind. Forget I said anything. Transmitting the address now.\"\n\n$HeOrShe taps $hisOrHer TriPad.",
+      "vi": "Vị $post nhìn bạn chằm chằm một lát.\n\n\"Ngài-\" Họ trông hơi sửng sốt. \"Ngài biết rõ về... mà thôi bỏ đi. Quên những gì tôi vừa nói nhé. Đang chuyển địa chỉ ngay đây.\"\n\nHọ chạm tay lên chiếc TriPad của mình.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

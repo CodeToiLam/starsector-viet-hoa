@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_074",
+    "count": 42
+  },
+  "items": {
+    "SDSEtalkToFortunaPledgeOpts": {
+      "en": "Fortuna looks perfectly stern and attentive as she awaits your answer.",
+      "vi": "Fortuna giữ vẻ nghiêm nghị và chăm chú tuyệt đối khi chờ câu trả lời của bạn.",
+      "opts_en": [
+        "\"I will pledge my support to Achilles.\"",
+        "\"No.\"",
+        "\"Must I do this openly? Might my... reputation damage his?\"",
+        "\"Can I say 'no' to this?\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ tuyên bố ủng hộ Achilles.\"",
+        "\"Không.\"",
+        "\"Tôi bắt buộc phải làm công khai sao? Liệu... tai tiếng của tôi có làm hại anh ấy không?\"",
+        "\"Tôi có quyền nói 'không' với chuyện này không?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeNo": {
+      "en": "\"There is no partnership between us,\" she says icily. \"Consider it all undone. Do accept my apologies for wasting so much of your valuable time.\"\n\nAnd as simple as that, the comms are cut.\n\nAnd you're left alone.",
+      "vi": "\"Giữa chúng ta không còn quan hệ đối tác nào nữa,\" bà nói lạnh băng. \"Coi như tất cả đã hủy bỏ. Xin thứ lỗi vì đã làm lãng phí quá nhiều thời gian quý báu của bạn.\"\n\nVà đơn giản vậy thôi, đường truyền bị ngắt.\n\nVà bạn chỉ còn lại một mình.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "SDSEtalkToFortunaPledgeYes": {
+      "en": "She nods a slow acknowledgement.\n\nAnd in a brief moment, you think you see relief in her expression, though it is quickly replaced by her mask of self-assurance.\n\n\"There's one last matter.\"",
+      "vi": "Bà chậm rãi gật đầu ghi nhận.\n\nVà trong một khoảnh khắc ngắn ngủi, bạn nghĩ mình thấy thoáng nhẹ nhõm trên gương mặt bà, dù nó nhanh chóng bị thay thế bởi lớp mặt nạ tự tin quen thuộc.\n\n\"Còn một chuyện cuối cùng.\"",
+      "opts_en": [
+        "\"Yes?\""
+      ],
+      "opts_vi": [
+        "\"Gì cơ?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeYesRelay": {
+      "en": "She nods a slow acknowledgement.\n\nAnd in a brief moment, you think you see relief in her expression, though it is quickly replaced by her mask of self-assurance.\n\n\"There's one last matter.\"",
+      "vi": "Bà chậm rãi gật đầu ghi nhận.\n\nVà trong một khoảnh khắc ngắn ngủi, bạn nghĩ mình thấy thoáng nhẹ nhõm trên gương mặt bà, dù nó nhanh chóng bị thay thế bởi lớp mặt nạ tự tin quen thuộc.\n\n\"Còn một chuyện cuối cùng.\"",
+      "opts_en": [
+        "\"Yes?\""
+      ],
+      "opts_vi": [
+        "\"Gì cơ?\""
+      ]
+    },
+    "SDSEtalkToFortunaPledgeOpen": {
+      "en": "\"It will not,\" she says. \"Macario's slander will be reversed. We'll see to that.\"\n\n\"What Achilles needs now is the threat of force. This is not a matter of moral superiority - it is a matter of violent force. If I could convince Warlord Kanta to back Achilles, I would accept her pledge.\"\n\n\"We need you now, $playerName.\"",
+      "vi": "\"Không đâu,\" bà nói. \"Lời vu khống của Macario sẽ bị đảo ngược. Chúng tôi sẽ lo chuyện đó.\"\n\n\"Thứ Achilles cần lúc này là sức răn đe của vũ lực. Đây không phải vấn đề ưu thế đạo đức - mà là vấn đề sức mạnh bạo lực. Nếu tôi có thể thuyết phục Lãnh chúa Kanta hậu thuẫn Achilles, tôi cũng sẽ nhận lời tuyên thệ của bà ta.\"\n\n\"Lúc này chúng tôi cần bạn, $playerName.\""
+    },
+    "SDSEtalkToFortunaPledgeCanSay": {
+      "en": "\"You can,\" she says. \"You are not a subject, an employee, or a slave. As with Achilles himself, I ask for willing partnership in a shared endeavor.\"\n\n\"If you decline, of course,\" her voice grows darker, \"my goodwill will end. This is a shared endeavor which entails great risk, and great reward will only go to those who choose to share that risk.\"",
+      "vi": "\"Bạn có quyền,\" bà nói. \"Bạn không phải thần dân, nhân viên hay nô lệ. Cũng như với chính Achilles, tôi đề nghị một quan hệ đối tác tự nguyện trong một nỗ lực chung.\"\n\n\"Tất nhiên, nếu bạn từ chối,\" giọng bà trầm tối lại, \"thiện chí của tôi sẽ chấm dứt. Đây là một nỗ lực chung chứa đựng rủi ro lớn, và phần thưởng lớn sẽ chỉ dành cho những ai chọn cùng chia sẻ rủi ro đó.\""
+    },
+    "SDSEtalkToFortunaReward1": {
+      "en": "\"As you provide your services and loyalty, I shall provide you with credits - and I have arranged for my Gens to transfer your care a local warehouse containing supplies and fuel.\"\n\n\"I assume you can put it all to good use toward our shared cause.\" ",
+      "vi": "\"Khi bạn cống hiến công sức và lòng trung thành, tôi sẽ trả Credits cho bạn - đồng thời đã thu xếp để Gia tộc chuyển giao cho bạn một nhà kho địa phương chứa vật tư và nhiên liệu.\"\n\n\"Tôi tin bạn sẽ tận dụng tất cả cho sự nghiệp chung của chúng ta.\"",
+      "opts_en": [
+        "\"I think I can do that, yes.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghĩ mình làm được, vâng.\""
+      ]
+    },
+    "SDSEtalkToFortunaReward1merc": {
+      "en": "\"You are here for credits. It is the agreement we made, after all. So credits I shall provide for your services and loyalty.\"\n\n\"My Gens shall also see that a local warehouse containing supplies and fuel is transferred into your care. I assume you can put it all to good use.\" ",
+      "vi": "\"Bạn ở đây vì Credits. Suy cho cùng đó là thỏa thuận chúng ta đã lập. Vậy nên tôi sẽ trả Credits cho công sức và lòng trung thành của bạn.\"\n\n\"Gia tộc tôi cũng sẽ thu xếp chuyển giao một nhà kho địa phương chứa vật tư và nhiên liệu cho bạn sử dụng. Tôi tin bạn sẽ tận dụng tốt.\"",
+      "opts_en": [
+        "\"I think I can do that, yes.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghĩ mình làm được, vâng.\""
+      ]
+    },
+    "SDSEtalkToFortunaOut": {
+      "en": "\"I will see you soon. On Yesod.\"\n\nFortuna holds her look on you through the comms for a moment,\n\n\"Until then, $titlePL,\" she says, then reaches for the cut-off.",
+      "vi": "\"Tôi sẽ sớm gặp lại bạn. Ở Yesod.\"\n\nFortuna giữ ánh nhìn chăm chú vào bạn qua kênh liên lạc một thoáng,\n\n\"Cho đến lúc đó, $titlePL,\" bà nói rồi với tay tới nút ngắt máy.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "SDSEtalkToRaoCommission": {
+      "en": "The comm-link connects to the office of Admiral Orcus Rao.\n\n\"Ah,\" the old war hero looks you over. \"If it isn't $PlayerName, scourge of the Persean Sector, terrorist leader and serial murderer of Andrada-clones.\"\n\nHe seems rather amused at the situation.",
+      "vi": "Đường dây liên lạc kết nối tới văn phòng của Đô đốc Orcus Rao.\n\n\"À,\" vị anh hùng chiến tranh lão luyện nhìn bạn một lượt. \"Chẳng phải $PlayerName đây sao, tai họa của Persean Sector, thủ lĩnh khủng bố kiêm kẻ sát nhân hàng loạt chuyên giết bản sao Andrada.\"\n\nTrông ông ta khá khoái chí trước tình cảnh này."
+    },
+    "SDSEtalkToRaoContact": {
+      "en": "The comm-link connects to the office of Admiral Orcus Rao.\n\n\"Ah,\" the old war hero looks you over. \"If it isn't $PlayerName, scourge of the Persean Sector, terrorist leader and serial murderer of Andrada clones.\"\n\nHe seems rather amused at the situation.",
+      "vi": "Đường dây liên lạc kết nối tới văn phòng của Đô đốc Orcus Rao.\n\n\"À,\" vị anh hùng chiến tranh lão luyện nhìn bạn một lượt. \"Chẳng phải $PlayerName đây sao, tai họa của Persean Sector, thủ lĩnh khủng bố kiêm kẻ sát nhân hàng loạt chuyên giết bản sao Andrada.\"\n\nTrông ông ta khá khoái chí trước tình cảnh này."
+    },
+    "SDRtalkToRaoLate": {
+      "en": "The comm-link connects immediately. Admiral Orcus Rao sits before you.\n\nHe doesn't waste words on greetings. \n\n\"Askonia is going hot,\" he says.",
+      "vi": "Đường dây liên lạc kết nối ngay lập tức. Đô đốc Orcus Rao ngồi trước mặt bạn.\n\nÔng ta không phí lời chào hỏi.\n\n\"Askonia đang nóng lên rồi,\" ông ta nói."
+    },
+    "SDSEtalkToRaoOtherCheckFail": {
+      "en": "\"And you've gone elsewhere to solve your problems, I hear.\" His tone grows a cold irony. \"$TitleHeg.\"",
+      "vi": "\"Và tôi nghe nói bạn đã chạy tới chỗ khác để giải quyết rắc rối của mình.\" Giọng ông ta nhuốm vẻ mỉa mai lạnh lẽo. \"$TitleHeg.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEtalkToRaoOtherCheckFail2": {
+      "en": "\"There are many mercs in space, of course,\" he says. \"Even a few commissioned with the Hegemony. One or two might actually believe in what I'm trying to do here.\"\n\nHe holds his look through the link for a moment then hits the comms cut-off.",
+      "vi": "\"Tất nhiên ngoài không gian thiếu gì lính đánh thuê,\" ông ta nói. \"Thậm chí có vài kẻ giữ giấy ủy nhiệm của Hegemony. Biết đâu một hai người trong số đó thực sự tin vào điều tôi đang cố làm ở đây.\"\n\nÔng ta giữ ánh nhìn qua đường truyền một thoáng rồi bấm nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "SDSEtalkToRaoStartOptsA": {
+      "opts_en": [
+        "\"I'm here about Macario. Specifically, how to take him out.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến đây vì Macario. Cụ thể là cách hạ gục hắn.\""
+      ]
+    },
+    "SDSEtalkToRaoStartOptsB": {
+      "opts_en": [
+        "\"Not bad for a bit of space trash, is it.\""
+      ],
+      "opts_vi": [
+        "\"Không tệ đối với một mẩu rác không gian nhỉ.\""
+      ]
+    },
+    "SDSEtalkToRaoStartOptsC": {
+      "opts_en": [
+        "\"Laugh it up, Rao. It isn't your head in the crosshairs.\""
+      ],
+      "opts_vi": [
+        "\"Cứ cười đi, Rao. Có phải đầu ngài đang nằm trong tầm ngắm đâu.\""
+      ]
+    },
+    "SDSEtalkToRao1a": {
+      "en": "He nods.\n\n\"He's making his move. Big moves involve big risks. Replacing Philip Andrada with a clone... that's a very big move.\"",
+      "vi": "Ông ta gật đầu.\n\n\"Hắn đang ra tay rồi. Nước đi lớn đi kèm rủi ro lớn. Thay thế Philip Andrada bằng một bản sao nhân bản... đó là một nước đi cực lớn.\""
+    },
+    "SDSEtalkToRao1b": {
+      "en": "\"Not at all,\" he says with a grin.\n\nIt drops as he speaks his next words.\n\n\"Macario's making his move. Big moves involve big risks, and replacing Philip Andrada is... a very big move.\"",
+      "vi": "\"Không tệ chút nào,\" ông ta nhoẻn miệng cười.\n\nNụ cười tắt ngay khi ông ta nói câu kế tiếp.\n\n\"Macario đang ra tay rồi. Nước đi lớn đi kèm rủi ro lớn, và thay thế Philip Andrada là... một nước đi cực lớn.\""
+    },
+    "SDSEtalkToRao1c": {
+      "en": "\"It's been there before, captain,\" he says.\n\nHe drops the smile.\n\n\"Macario is making his move. Big moves involve big risks, and replacing Philip Andrada is a very big move.\"",
+      "vi": "\"Đầu tôi cũng từng nằm trong đó rồi, thuyền trưởng,\" ông ta nói.\n\nÔng ta thu lại nụ cười.\n\n\"Macario đang ra tay rồi. Nước đi lớn đi kèm rủi ro lớn, và thay thế Philip Andrada là một nước đi cực lớn.\""
+    },
+    "SDSEtalkToRaoOptsHyder": {
+      "opts_en": [
+        "\"I talked to Hyder. Said you might make her an offer.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã nói chuyện với Hyder. Bảo bà ấy rằng ngài có thể đưa ra một thỏa thuận.\""
+      ]
+    },
+    "SDSEtalkToRaoOptsHyderAlt": {
+      "opts_en": [
+        "\"I talked to Hyder. Said you might make her an offer.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã nói chuyện với Hyder. Bảo bà ấy rằng ngài có thể đưa ra một thỏa thuận.\""
+      ]
+    },
+    "SDSEtalkToRaoOptsHyderSel": {
+      "en": "You can tell from his expression that Rao did not expect this.",
+      "vi": "Qua vẻ mặt ông ta, bạn có thể thấy Rao hoàn toàn không ngờ tới chuyện này."
+    },
+    "SDSEtalkToRaoOptsA": {
+      "opts_en": [
+        "\"So what's your plan and how does it involve the destruction of Dolos Macario?\""
+      ],
+      "opts_vi": [
+        "\"Vậy kế hoạch của ngài là gì và nó liên quan thế nào tới việc tiêu diệt Dolos Macario?\""
+      ]
+    },
+    "SDSEtalkToRaoOptsB": {
+      "opts_en": [
+        "\"So what's your plan and how can I help save the Persean Sector from Dolos Macario?\""
+      ],
+      "opts_vi": [
+        "\"Vậy kế hoạch của ngài là gì và tôi có thể giúp cứu Persean Sector khỏi Dolos Macario ra sao?\""
+      ]
+    },
+    "SDSEtalkToRaoOptsC": {
+      "opts_en": [
+        "\"So what's your plan?\""
+      ],
+      "opts_vi": [
+        "\"Vậy kế hoạch của ngài là gì?\""
+      ]
+    },
+    "SDSEtalkToRaoOptsAsel": {
+      "en": "This earns you a grim smile.",
+      "vi": "Câu đó đổi lấy một nụ cười gằn từ ông ta."
+    },
+    "SDSEtalkToRaoOptsBsel": {
+      "en": "This earns you an approving look.",
+      "vi": "Câu đó đổi lấy một ánh nhìn tán thành."
+    },
+    "SDSEtalkToRaoOptsCsel": {
+      "en": "He nods, acknowledging your directness.",
+      "vi": "Ông ta gật đầu, ghi nhận sự thẳng thắn của bạn."
+    },
+    "SDSEtalkToRaoThePlan": {
+      "en": "\"It's simple enough,\" he begins.\n\n\"The Strategic Assembly doesn't want to send in the navy. It'd look bad. No risk of mutiny - things are different now - but because that's how we got this problem in the first place. Appearances.\"\n\nHe snorts dismissively.\n\n\"So instead we're arming and supplying rebels, with priority given to the Charterists out of Nortia. They're ostensibly for full independence but the diplomats say the ACA leadership is 'open-minded'. Whatever that means.\"",
+      "vi": "\"Khá đơn giản thôi,\" ông ta mở lời.\n\n\"Hội đồng Chiến lược không muốn điều hải quân vào. Sẽ trông rất tệ. Không phải vì nguy cơ binh biến - thời thế giờ khác rồi - mà vì đó chính là cách chúng ta rước lấy rắc rối này ngay từ đầu. Chuyện giữ thể diện ấy mà.\"\n\nÔng ta khịt mũi đầy khinh thường.\n\n\"Nên thay vào đó chúng ta sẽ trang bị vũ khí và tiếp tế cho quân nổi dậy, ưu tiên cho phe Charterist ở Nortia. Trên danh nghĩa họ đòi độc lập hoàn toàn nhưng đám ngoại giao bảo ban lãnh đạo ACA 'rất cởi mở'. Chả hiểu nghĩa là cái quái gì.\"",
+      "opts_en": [
+        "\"What do you need me for, then?\""
+      ],
+      "opts_vi": [
+        "\"Vậy ngài cần tôi để làm gì?\""
+      ]
+    },
+    "SDSEtalkToRaoThePlan2a": {
+      "en": "\"Someone's got to make sure the supplies get through.\" He smirks. \"Looks better if there's a little distance between us, too. You may have a commission, but it's a layer of deniability.\"",
+      "vi": "\"Phải có kẻ đảm bảo hàng tiếp tế lọt qua được.\" Ông ta nhếch mép. \"Giữ chút khoảng cách giữa đôi bên nhìn cũng sạch mắt hơn. Ngài có giấy ủy nhiệm thật đấy, nhưng kiểu này vẫn giữ được lớp vỏ phủ nhận hợp lý.\""
+    },
+    "SDSEtalkToRaoThePlan2b": {
+      "en": "\"Second... strategic says there's definitely going to be a fight between the Andrada clones, Hector and Achilles. War between their backers, more like.\"\n\nHis hand balls into a fist, perhaps unconsciously.\n\n\"We'll talk more about them when it starts to heat up.\"",
+      "vi": "\"Thứ hai... bên chiến lược nói chắc chắn sẽ nổ ra đánh nhau giữa hai bản sao của Andrada, Hector và Achilles. Đúng hơn là chiến tranh giữa các thế lực chống lưng cho chúng.\"\n\nBàn tay ông ta nắm chặt thành nắm đấm, có lẽ trong vô thức.\n\n\"Chúng ta sẽ bàn kỹ hơn về chúng khi mọi thứ bắt đầu nóng lên.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEtalkToRaoThePlan3": {
+      "en": "\"You're not navy, captain. And we're not in the midst of battle. Your commission gives you a great deal of leeway when it comes to how you interact with the chain of command, and I want to acknowledge that to you.\"\n\nHe pauses.\n\n\"Now that I've said that, are you in?\"",
+      "vi": "\"Bạn không thuộc hải quân chính quy, thuyền trưởng. Và chúng ta chưa ở giữa trận chiến. Giấy ủy nhiệm của bạn cho bạn nhiều khoảng tự do trong cách tương tác với hệ thống chỉ huy, và tôi muốn thừa nhận điều đó với bạn.\"\n\nÔng ta ngừng lại.\n\n\"Nói vậy rồi, bạn tham gia chứ?\""
+    },
+    "SDSEtalkToRaoAskEndGame": {
+      "opts_en": [
+        "\"What's the Hegemony's goal here? What's your endgame?\""
+      ],
+      "opts_vi": [
+        "\"Mục tiêu của Hegemony ở đây là gì? Cái kết ngài nhắm tới là gì?\""
+      ]
+    },
+    "SDSEtalkToRaoAskSupplies": {
+      "opts_en": [
+        "\"Will you provide me with supplies to run to the rebels?\""
+      ],
+      "opts_vi": [
+        "\"Ngài sẽ cấp vật tư cho tôi chuyển tới quân nổi dậy chứ?\""
+      ]
+    },
+    "SDSEtalkToRaoAcceptOpt": {
+      "opts_en": [
+        "\"Count me in, admiral.\""
+      ],
+      "opts_vi": [
+        "\"Tính tôi vào đi, đô đốc.\""
+      ]
+    },
+    "SDSEtalkToRaoDenyOpt": {
+      "opts_en": [
+        "\"You're on your own for this one. I have other plans.\""
+      ],
+      "opts_vi": [
+        "\"Vụ này ngài tự lo đi. Tôi có kế hoạch khác.\""
+      ]
+    },
+    "SDSEtalkToRaoAskSuppliesSel": {
+      "en": "\"Yes,\" he says. \"If you agree to the plan.\"",
+      "vi": "\"Có,\" ông ta nói. \"Nếu bạn đồng ý với kế hoạch.\""
+    },
+    "SDSEtalkToRaoAskWhoElseSel": {
+      "en": "\"As many as you can.\" He leans back. \"Andrada's made enemies. But remember the ACA is first priority.\"",
+      "vi": "\"Càng nhiều càng tốt.\" Ông ta ngả người ra sau. \"Andrada đã gây thù chuốc oán khắp nơi. Nhưng nhớ ACA là ưu tiên hàng đầu.\""
+    },
+    "SDSEtalkToRaoAskWhoElse2a": {
+      "en": "\"Our intel says you've met Moyra Standfast already.\" He makes a quick smile acknowledging his spying. \"On Volturn. She's a fighter. Supply her a little, but not too much - we don't want the Church taking over. And she's no Pather, but that's a risk too if the Volturnian Self Defense Covenant got out of hand.\"",
+      "vi": "\"Tình báo của chúng tôi nói bạn đã gặp Moyra Standfast rồi.\" Ông ta thoáng cười thừa nhận việc theo dõi bạn. \"Ở Volturn. Bà ta là người dám đánh. Tiếp tế cho bà ta một ít, nhưng đừng quá nhiều - chúng tôi không muốn Giáo hội tiếp quản. Và bà ta không phải Pather, nhưng đó cũng là rủi ro nếu Giao ước Tự vệ Volturn vượt khỏi tầm kiểm soát.\""
+    },
+    "SDSEtalkToRaoAskWhoElse2b": {
+      "en": "\"The Volturnian Self Defense Covenant on Volturn is a Luddic-aligned insurrection. Moyra Standfast, the local curate sacraria, might deny it, but she's in charge.\"\n\n\"Hard to get to the shrine though. The Mutiny has had it locked down for cycles while they purge Luddics. We've got a comms ID, but not sure how you'll get her to trust you.\"\n\nHe shrugs. \"Religion isn't my field. Figure it out.\"\n\n\"If, and I mean if you make contact, don't give her too much. We don't want the Church taking over. She's no Pather, but I don't want to see the VSDC get out of hand.\"",
+      "vi": "\"Giao ước Tự vệ Volturn trên Volturn là một phong trào nổi dậy theo hướng Luddic. Moyra Standfast, vị giám mục đền thờ địa phương, có thể phủ nhận, nhưng bà ta chính là người cầm đầu.\"\n\n\"Khó mà tiếp cận đền thờ đấy. Bọn Phản loạn đã phong tỏa nơi đó suốt nhiều chu kỳ để thanh trừng người Luddic. Chúng tôi có mã liên lạc, nhưng không chắc bạn sẽ khiến bà ta tin mình bằng cách nào.\"\n\nÔng ta nhún vai. \"Tôn giáo không phải chuyên môn của tôi. Tự tìm cách đi.\"\n\n\"Nếu, tôi nhấn mạnh là nếu bạn liên lạc được, đừng cho bà ta quá nhiều. Chúng tôi không muốn Giáo hội tiếp quản. Bà ta không phải Pather, nhưng tôi không muốn thấy VSDC vượt khỏi tầm kiểm soát.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDSEtalkToRaoAskWhoElse3a": {
+      "en": "\"On Umbra there's a stray kid from Gens Kato, Imoinu Kato. She's more disciplined than the other pirates pretending to be revolutionaries. You could give her a taste of what's required to tear down the Diktat, but no further.\"\n\nHe sweeps a hand in a spacer's cut-off hand-signal.\n\n\"She's an ANTI, through and through, fundamentally opposed to the Hegemony. And when, not if, she loses control, it's going to be the pirates in charge of anything left over.\"",
+      "vi": "\"Ở Umbra có một đứa con nổi loạn của Gia tộc Kato, Imoinu Kato. Cô ta kỷ luật hơn đám cướp không gian khác giả vờ làm cách mạng. Bạn có thể cho cô ta nếm chút thứ cần thiết để kéo sập Diktat, nhưng không hơn.\"\n\nÔng ta vung tay làm ký hiệu cắt ngang kiểu du hành gia.\n\n\"Cô ta là phe CHỐNG triệt để, về bản chất thù địch với Hegemony. Và khi - chứ không phải nếu - cô ta mất kiểm soát, đám cướp không gian sẽ nắm quyền kiểm soát mọi thứ còn sót lại.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

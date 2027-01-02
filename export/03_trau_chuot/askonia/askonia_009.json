@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_009",
+    "count": 52
+  },
+  "items": {
+    "SD7SsiyavongDoneDecrypt4": {
+      "en": "He looks away.\n\n\"And much which concerns... the gens. I have a meeting to attend, if you'll pardon my abruptness.\"\n\n\"$PlayerSirOrMadam,\" he says, then reaches for the comms cut-off.",
+      "vi": "Ông ta nhìn sang hướng khác.\n\n\"Và nhiều điều liên quan đến... các gia tộc Gens. Tôi có một cuộc họp phải dự, mong ngài thứ lỗi cho sự đột ngột này.\"\n\n\"Thưa $PlayerSirOrMadam,\" ông ta nói, rồi với tay ngắt kênh liên lạc.",
+      "opts_en": [
+        "Close the comms and open the ANDRADA files"
+      ],
+      "opts_vi": [
+        "Đóng kênh liên lạc và mở các tệp ANDRADA"
+      ]
+    },
+    "SD7SsiyavongDoneDecrypt4a": {
+      "en": "He looks away and clears his throat.\n\n\"And much which will concern Gens Yaribay, I suspect,\" he says pointedly. \"I have... a meeting to attend, if you'll pardon my abruptness.\"\n\n\"$PlayerSirOrMadam,\" he says, then reaches for the comms cut-off.",
+      "vi": "Ông ta nhìn sang hướng khác và hắng giọng.\n\n\"Và nhiều điều chắc chắn sẽ khiến Gens Yaribay bận tâm, tôi đoán vậy,\" ông ta nói đầy ẩn ý. \"Tôi có... một cuộc họp phải dự, mong ngài thứ lỗi cho sự đột ngột này.\"\n\n\"Thưa $PlayerSirOrMadam,\" ông ta nói, rồi với tay ngắt kênh liên lạc.",
+      "opts_en": [
+        "Close the comms and open the ANDRADA files"
+      ],
+      "opts_vi": [
+        "Đóng kênh liên lạc và mở các tệp ANDRADA"
+      ]
+    },
+    "SD7SsiyavongDoneDecrypt4b": {
+      "en": "He looks away.\n\n\"And much which concerns Gens Hannan - or shall I say, the Prime Demarchon. I have... a meeting to attend, if you'll pardon my abruptness.\"\n\n\"$PlayerSirOrMadam,\" he says, then reaches for the comms cut-off.",
+      "vi": "Ông ta nhìn sang hướng khác.\n\n\"Và nhiều điều liên quan đến Gens Hannan - hay nói đúng hơn là Prime Demarchon. Tôi có... một cuộc họp phải dự, mong ngài thứ lỗi cho sự đột ngột này.\"\n\n\"Thưa $PlayerSirOrMadam,\" ông ta nói, rồi với tay ngắt kênh liên lạc.",
+      "opts_en": [
+        "Close the comms and open the ANDRADA files"
+      ],
+      "opts_vi": [
+        "Đóng kênh liên lạc và mở các tệp ANDRADA"
+      ]
+    },
+    "SD7SsiyavongDoneDecryptEnd": {
+      "en": "You close the comms then place the files in a secure workspace accessible via your TriPad.",
+      "vi": "Bạn đóng kênh liên lạc rồi đưa các tệp vào một không gian làm việc bảo mật có thể truy cập qua TriPad."
+    },
+    "SD7SsiyavongFindThemOpt": {
+      "opts_en": [
+        "\"I'd like to discuss the ANDRADA files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn bàn về các tệp ANDRADA.\""
+      ]
+    },
+    "SD7SsiyavongSonsAfter": {
+      "opts_en": [
+        "\"I'd like to discuss the ANDRADA files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn bàn về các tệp ANDRADA.\""
+      ]
+    },
+    "SD7SsiyavongFindThemNoCom": {
+      "en": "\"I'm afraid I couldn't even begin to discuss matters of factional security with someone who is not a member of the Persean League, nor even bears a commission in its good name.\"\n\nHe gives you a meaningful look, then folds his hands together.",
+      "vi": "\"Tôi e rằng mình thậm chí không thể bắt đầu bàn về các vấn đề an ninh phe phái với người không phải thành viên Persean League, và thậm chí cũng chẳng mang giấy ủy nhiệm nhân danh Liên minh.\"\n\nÔng ta ném cho bạn một ánh nhìn đầy ẩn ý rồi chắp hai tay lại."
+    },
+    "SD7SsiyavongFindThemOptSel": {
+      "en": "His knowing half-smile appears.\n\n\"What concerns you, $titlePL?\"",
+      "vi": "Nụ cười nửa miệng đầy thấu hiểu của ông ta lại hiện ra.\n\n\"Điều gì khiến ngài bận tâm, $titlePL?\""
+    },
+    "SD7SsiyavongFindThemOptSelB": {
+      "en": "His knowing half-smile appears.\n\n\"What concerns you, $titlePL?\"",
+      "vi": "Nụ cười nửa miệng đầy thấu hiểu của ông ta lại hiện ra.\n\n\"Điều gì khiến ngài bận tâm, $titlePL?\""
+    },
+    "SD7SsiyavongFindThemSupplyCheck": {
+      "en": "\"Before we continue,\" he says, \"there's a small matter...\"",
+      "vi": "\"Trước khi ta tiếp tục,\" ông ta nói, \"có một chuyện nhỏ...\"",
+      "opts_en": [
+        "\"Yes?\""
+      ],
+      "opts_vi": [
+        "\"Chuyện gì?\""
+      ]
+    },
+    "SD7SsiyavongGiveSupplies": {
+      "en": "\"My organization... would like to ensure that you are able to investigate these files.\" He pauses, picking up a datapad. \"As a free agent, naturally, under no particular orders from Fleet Intelligence.\"\n\n\"To those ends, I must inform you that we have discovered a storage bay - under your name - which contains supplies and fuel.\"\n\nHe sets the datapad down and puts his hands together, the very image of professionalism.",
+      "vi": "\"Tổ chức của tôi... muốn đảm bảo ngài đủ khả năng điều tra các tệp tin này.\" Ông ta ngừng lại, nhấc một bảng dữ liệu lên. \"Tất nhiên là với tư cách cá nhân tự do, không dưới bất kỳ mệnh lệnh cụ thể nào từ Tình báo Hạm đội.\"\n\n\"Vì mục đích đó, tôi phải thông báo rằng chúng tôi vừa phát hiện một khoang chứa - đứng tên ngài - bên trong có vật tư và nhiên liệu.\"\n\nÔng ta đặt bảng dữ liệu xuống rồi chắp hai tay lại, chuẩn mực tuyệt đối của sự chuyên nghiệp."
+    },
+    "SD7SsiyavongFindHubOptsReturn": {
+      "en": "He raises an eyebrow fractionally.",
+      "vi": "Ông ta hơi nhướn một bên mày."
+    },
+    "SD7SsiyavongFindHubAskWar": {
+      "opts_en": [
+        "\"You say there'll be war? With who?\""
+      ],
+      "opts_vi": [
+        "\"Ông nói sẽ có chiến tranh? Với ai?\""
+      ]
+    },
+    "SD7SsiyavongFindHubAskHorus": {
+      "opts_en": [
+        "\"You implied that you met with Horus Yaribay after you decrypted the files...\""
+      ],
+      "opts_vi": [
+        "\"Ông từng ám chỉ rằng ông đã gặp Horus Yaribay sau khi giải mã các tệp...\""
+      ]
+    },
+    "SD7SsiyavongFindHubAskReynard": {
+      "opts_en": [
+        "\"You implied that you met with Reynard Hannan after you decrypted the files...\""
+      ],
+      "opts_vi": [
+        "\"Ông từng ám chỉ rằng ông đã gặp Reynard Hannan sau khi giải mã các tệp...\""
+      ]
+    },
+    "SD7SsiyavongFindHubA": {
+      "opts_en": [
+        "\"I reviewed the files. What should I do?\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã xem qua các tệp. Tôi nên làm gì?\""
+      ]
+    },
+    "SD7SsiyavongFindHubAchillesPre": {
+      "opts_en": [
+        "\"Achilles Andrada. Or 'Kalian'. It says he's a Persean League officer.\""
+      ],
+      "opts_vi": [
+        "\"Achilles Andrada. Hay 'Kalian'. Hồ sơ ghi anh ta là sĩ quan Persean League.\""
+      ]
+    },
+    "SD7SsiyavongFindHubKillingsAoptA": {
+      "opts_en": [
+        "\"I believe someone, some faction, is assassinating the Andrada clones.\""
+      ],
+      "opts_vi": [
+        "\"Tôi tin có ai đó, một phe phái nào đó, đang ám sát các bản sao Andrada.\""
+      ]
+    },
+    "SD7SsiyavongFindHubKillingsAoptB": {
+      "opts_en": [
+        "\"I believe someone, some faction, is assassinating the Andrada clones.\""
+      ],
+      "opts_vi": [
+        "\"Tôi tin có ai đó, một phe phái nào đó, đang ám sát các bản sao Andrada.\""
+      ]
+    },
+    "SD7SsiyavongFindHubKillingsAoptC": {
+      "opts_en": [
+        "\"I believe someone, some faction, is assassinating the Andrada clones.\""
+      ],
+      "opts_vi": [
+        "\"Tôi tin có ai đó, một phe phái nào đó, đang ám sát các bản sao Andrada.\""
+      ]
+    },
+    "SD7SsiyavongFindHubKillingsB": {
+      "opts_en": [
+        "\"I wish to discuss the matter of Andrada clones being targeted.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn bàn về việc các bản sao Andrada đang bị nhắm mục tiêu.\""
+      ]
+    },
+    "SD7SsiyavongFindHubAchilles": {
+      "opts_en": [
+        "\"We need to talk about Achilles and Gens Kato.\""
+      ],
+      "opts_vi": [
+        "\"Chúng ta cần nói về Achilles và Gens Kato.\""
+      ]
+    },
+    "SD7SsiyavongFindHubHector": {
+      "opts_en": [
+        "\"I found Hector. He seems to be under Macario's influence.\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Tôi đã tìm thấy Hector. Có vẻ hắn nằm dưới ảnh hưởng của Macario.\" (giải thích)"
+      ]
+    },
+    "SD7SsiyavongFindHubHercules": {
+      "opts_en": [
+        "\"I found Hercules Andrada at the Galatia Academy.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã tìm thấy Hercules Andrada tại Học viện Galatia.\""
+      ]
+    },
+    "SD7SsiyavongFindHubBack": {
+      "opts_en": [
+        "\"Let's talk about something else.\""
+      ],
+      "opts_vi": [
+        "\"Hãy nói sang chuyện khác.\""
+      ]
+    },
+    "SD7SsiyavongFindHercBaird": {
+      "en": "\"We know about this,\" he says. \"Perhaps more than you.\"\n\n\"You understand there was an attack? Several assassins. Armed.\"",
+      "vi": "\"Chúng tôi biết chuyện này,\" ông ta nói. \"Có lẽ còn rõ hơn cả ngài.\"\n\n\"Ngài biết đã xảy ra một vụ tấn công chứ? Nhiều sát thủ. Có vũ trang.\"",
+      "opts_en": [
+        "\"Um. Is he alright?\""
+      ],
+      "opts_vi": [
+        "\"Ừm. Cậu ta có ổn không?\""
+      ]
+    },
+    "SD7SsiyavongFindHercBaird2": {
+      "en": "He says nothing for a couple seconds. Then looks away.\n\n\"No. He is not.\" His eyes meet yours. \"The details are considered classified. But you may assume that he is not relevant to the crisis growing in Askonia.\"",
+      "vi": "Ông ta im lặng vài giây. Rồi nhìn đi chỗ khác.\n\n\"Không. Cậu ta không ổn.\" Mắt ông ta quay lại nhìn bạn. \"Chi tiết thuộc diện tối mật. Nhưng ngài cứ coi như cậu ta không còn liên quan đến cuộc khủng hoảng đang lớn dần ở Askonia nữa.\""
+    },
+    "SD7SsiyavongFindHercA": {
+      "en": "\"We know about this,\" he says.\n\n\"It could have gone rather worse, don't you think? Poor timing, nonetheless.\"",
+      "vi": "\"Chúng tôi biết chuyện này,\" ông ta nói.\n\n\"Mọi chuyện đã có thể tệ hơn nhiều, ngài không thấy thế sao? Dù vậy, thời điểm thật không đúng lúc chút nào.\""
+    },
+    "SD7SsiyavongFindHercOptA": {
+      "opts_en": [
+        "\"I told him to trust Provost Baird.\""
+      ],
+      "opts_vi": [
+        "\"Tôi bảo cậu ta hãy tin tưởng Viện trưởng Baird.\""
+      ]
+    },
+    "SD7SsiyavongFindHercOptAnoMeet": {
+      "opts_en": [
+        "\"I let Provost Baird take care of him.\""
+      ],
+      "opts_vi": [
+        "\"Tôi để Viện trưởng Baird lo liệu cho cậu ta.\""
+      ]
+    },
+    "SD7SsiyavongFindHercOptB": {
+      "opts_en": [
+        "\"I told Hercules the Persean League would protect him. Did he contact you?\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với Hercules rằng Persean League sẽ bảo vệ cậu ta. Cậu ta có liên hệ ông không?\""
+      ]
+    },
+    "SD7SsiyavongFindHercOptC": {
+      "opts_en": [
+        "\"I told him to talk to the hacker, Gargoyle, to help him escape.\""
+      ],
+      "opts_vi": [
+        "\"Tôi bảo cậu ta tìm tay tin tặc Gargoyle để giúp trốn đi.\""
+      ]
+    },
+    "SD7SsiyavongFindHercOptD": {
+      "opts_en": [
+        "\"I offered him asylum on my own colony.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đề nghị cho cậu ta tị nạn trên thuộc địa của mình.\""
+      ]
+    },
+    "SD7SsiyavongFindHercOptE": {
+      "opts_en": [
+        "\"I gave him credits to help him escape.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đưa cậu ta Credits để giúp trốn thoát.\""
+      ]
+    },
+    "SD7SsiyavongFindHercOptWhatever": {
+      "opts_en": [
+        "\"Well. Hope he's doing okay...\""
+      ],
+      "opts_vi": [
+        "\"Chà. Hy vọng cậu ta vẫn ổn...\""
+      ]
+    },
+    "SD7SsiyavongAskWar": {
+      "en": "\"Hector and...\" He pauses, and makes a small gesture with one hand.\n\n\"And whoever will stand against him. Askonia will suffer, again. One hopes it will not spread.\"",
+      "vi": "\"Hector và...\" Ông ta ngừng lại, làm một cử chỉ nhỏ bằng một tay.\n\n\"Và bất cứ ai đứng lên đối đầu hắn. Askonia sẽ lại chịu khổ đau. Chỉ mong nó sẽ không lan rộng.\"",
+      "opts_en": [
+        "\"Are you doing something to stop it?\"",
+        "\"Can it be stopped?\"",
+        "\"If there's a war, I intend to win it.\""
+      ],
+      "opts_vi": [
+        "\"Ông có đang làm gì để ngăn chặn nó không?\"",
+        "\"Có thể ngăn chặn được không?\"",
+        "\"Nếu chiến tranh nổ ra, tôi định sẽ giành chiến thắng.\""
+      ]
+    },
+    "SD7SsiyavongAskWarA": {
+      "en": "His half-smile dims.\n\n\"At this point I believe that stopping it is beyond the range of scenarios we shall see play out. But trust that all my efforts shall be to the security and safety of the Persean League - and, indeed, the entire Sector.\"\n\n\"Whether you believe that,\" his expression is ironic, \"depends on many things, of course. But I must content myself with saying so.\"",
+      "vi": "Nụ cười nửa miệng của ông ta tắt dần.\n\n\"Đến nước này tôi tin việc ngăn chặn nó đã vượt ngoài phạm vi các kịch bản sắp diễn ra. Nhưng hãy tin rằng mọi nỗ lực của tôi sẽ hướng tới an ninh và an toàn của Persean League - và thực ra là của cả Sector.\"\n\n\"Ngài có tin điều đó hay không,\" vẻ mặt ông ta thoáng chút mỉa mai, \"tất nhiên tùy vào nhiều thứ. Nhưng tôi cũng chỉ biết tự bằng lòng khi nói ra điều đó thôi.\""
+    },
+    "SD7SsiyavongAskWarC": {
+      "en": "Siyavong raises an eyebrow, his amused half-smile firmly in place.\n\n\"A spirited assertion, but that may not be up to you. War is a sort of negotiation, $titlePL, and direct force is but one aspect.\"\n\nHe gives you an indulgent look. \"But you don't need me to tell you that. You are successful and... potent.\"",
+      "vi": "Siyavong nhướn mày, nụ cười nửa miệng thích thú lại hiện rõ như in.\n\n\"Một tuyên bố đầy khí phách, nhưng chuyện đó có lẽ không do ngài quyết định. Chiến tranh là một dạng đàm phán, $titlePL, và vũ lực trực diện chỉ là một khía cạnh thôi.\"\n\nÔng ta nhìn bạn đầy khoan dung. \"Nhưng ngài chẳng cần tôi phải dạy điều đó. Ngài là người thành công và... đầy tiềm lực.\""
+    },
+    "SD7SsiyavongAskHorusMeeting": {
+      "en": "\"I implied no such thing, $titlePL.\"\n\nThe angle of his head adjusts ever so slightly.\n\n\"I would not wish to bias an objective accounting of the facts of the matter with any implication that I was coordinating with one of the Gens to reveal intelligence in a manner which might favor one or another special interest. I serve the Persean League.\"",
+      "vi": "\"Tôi không hề ám chỉ điều gì như thế, $titlePL.\"\n\nGóc nghiêng đầu ông ta khẽ dịch chuyển chỉ một chút.\n\n\"Tôi không muốn làm thiên lệch một báo cáo khách quan về sự thật bằng bất kỳ ngụ ý nào cho rằng tôi đang thông đồng với một gia tộc Gens để tiết lộ tình báo theo cách có lợi cho nhóm lợi ích riêng nào. Tôi phục vụ Persean League.\"",
+      "opts_en": [
+        "\"I see. Glad to hear it.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu rồi. Mừng khi nghe vậy.\""
+      ]
+    },
+    "SD7SsiyavongAskReynardMeeting": {
+      "en": "\"I implied no such thing, $titlePL.\"\n\nThe angle of his head adjusts ever so slightly.\n\n\"I would not wish to bias an objective accounting of the facts of the matter with any implication that I was coordinating with one of the Gens to reveal intelligence in a manner which might favor one or another special interest. I serve the Persean League - and the Prime Demarchon is the foremost executive servant of the League, and it is to him I report concerning certain... critical matters.\"\n\n\"It is my duty,\" he concludes, somewhat crisply.",
+      "vi": "\"Tôi không hề ám chỉ điều gì như thế, $titlePL.\"\n\nĐầu ông ta khẽ nghiêng sang một góc rất nhỏ.\n\n\"Tôi chẳng muốn làm méo mó một bản báo cáo khách quan về sự thật bằng bất kỳ ngụ ý nào rằng tôi đang bắt tay với một gia tộc Gens để tung tin tình báo có lợi cho nhóm lợi ích riêng. Tôi phụng sự Persean League - Prime Demarchon là công bộc hành pháp cao nhất của Liên minh, và tôi báo cáo trực tiếp lên ông ấy về một số... vấn đề trọng yếu.\"\n\n\"Đó là bổn phận của tôi,\" ông ta chốt lại, giọng hơi sắc lạnh.",
+      "opts_en": [
+        "\"I see. Glad to hear it.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu rồi. Mừng khi nghe vậy.\""
+      ]
+    },
+    "SD7SsiyavongWhatDo": {
+      "en": "\"Officially,\" he says, \"I shall make no recommendation regarding your involvement into the alleged contents of these files in accordance with present Persean League policy of non-intervention in matters regarding... certain trade partners, as guided by our executive leadership.\"\n\nHe puts his hands together, clearing his throat, and pauses for a moment. Then looks up at you.",
+      "vi": "\"Về mặt chính thức,\" ông ta nói, \"tôi sẽ không đưa ra khuyến nghị nào liên quan đến việc ngài can dự vào nội dung được cho là nằm trong các tệp này, tuân theo chính sách hiện hành của Persean League về việc không can thiệp vào công việc liên quan đến... một số đối tác thương mại, theo định hướng của ban lãnh đạo hành pháp chúng tôi.\"\n\nÔng ta chắp hai tay lại, hắng giọng, ngừng một lát. Rồi ngước nhìn bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SsiyavongWhatDo2": {
+      "en": "\"You have made a career of taking independent initiative. With provocative results. I will follow your actions with great interest and assist in defending the stability and security of the Persean League now and in the future.\"\n\nThe holo flickers for a moment, but you'd swear he winked.",
+      "vi": "\"Ngài đã gây dựng cả sự nghiệp bằng việc tự mình chủ động hành động. Với những kết quả đầy khiêu khích. Tôi sẽ theo dõi hành động của ngài với sự quan tâm sâu sắc và hỗ trợ bảo vệ sự ổn định cùng an ninh của Persean League hiện tại lẫn tương lai.\"\n\nHình chiếu holo chớp nháy trong một khoảnh khắc, nhưng bạn có thể thề là ông ta vừa nháy mắt.",
+      "opts_en": [
+        "\"I think I understand.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghĩ tôi hiểu rồi.\""
+      ]
+    },
+    "SD7SsiyavongAchillesNotMet": {
+      "en": "\"That is alleged.\"\n\nSiyavong's expression tightens.",
+      "vi": "\"Đó chỉ là thông tin chưa kiểm chứng.\"\n\nSắc mặt Siyavong căng lại.",
+      "opts_en": [
+        "\"It says you - your organization - knows about him. And intervened.\""
+      ],
+      "opts_vi": [
+        "\"Hồ sơ ghi ông - tổ chức của ông - biết về anh ta. Và đã can thiệp.\""
+      ]
+    },
+    "SD7SsiyavongAchillesNotMet2": {
+      "en": "\"How interesting,\" he says as if he isn't interested at all.\n\n\"I will only comment that, in general terms, it is my duty to protect citizens of the Persean League.\" A pause. \"Whatever their alleged genetic source.\"",
+      "vi": "\"Thú vị thật,\" ông ta đáp với giọng như chẳng hề hứng thú chút nào.\n\n\"Tôi chỉ xin bình luận một câu chung chung rằng, bổn phận của tôi là bảo vệ công dân Persean League.\" Một khoảng lặng. \"Bất kể nguồn gốc di truyền bị đồn đoán của họ là gì.\"",
+      "opts_en": [
+        "\"I'm going to find him and speak with him.\"",
+        "\"So he's safe?\"",
+        "\"I'll ask no more about him. For now.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ đi tìm anh ta và nói chuyện.\"",
+        "\"Vậy anh ta vẫn an toàn?\"",
+        "\"Tôi sẽ không hỏi thêm về anh ta nữa. Tạm thời là vậy.\""
+      ]
+    },
+    "SD7SsiyavongAchillesNotMet2a": {
+      "en": "\"I will not stand in the way of the free association of citizens of the Persean League,\" he says.",
+      "vi": "\"Tôi sẽ không cản trở quyền tự do giao thiệp của các công dân Persean League,\" ông ta nói."
+    },
+    "SD7SsiyavongAchillesNotMet2b": {
+      "en": "Saying nothing, he nods very slowly.",
+      "vi": "Không nói lời nào, ông ta gật đầu thật chậm."
+    },
+    "SD7SsiyavongAchillesNotMet2c": {
+      "en": "\"Good.\"",
+      "vi": "\"Tốt.\""
+    },
+    "SD7SsiyavongFindHercHope": {
+      "en": "\"Yes,\" Siyavong says with no particular emphasis.\n\nHe watches you closely.",
+      "vi": "\"Phải,\" Siyavong đáp, giọng chẳng nhấn nhá gì đặc biệt.\n\nÔng ta dõi theo bạn rất sát."
+    },
+    "SD7SsiyHercGargoyle": {
+      "en": "Siyavong raises an eyebrow.\n\n\"Interesting.\"",
+      "vi": "Siyavong nhướn một bên mày.\n\n\"Thú vị đấy.\"",
+      "opts_en": [
+        "\"Interesting? Why?\""
+      ],
+      "opts_vi": [
+        "\"Thú vị? Sao lại thế?\""
+      ]
+    },
+    "SD7SsiyHercGargoyle2": {
+      "en": "\"It explains why we can't find Hercules.\"\n\nHe raises a finger halfway.\n\n\"It would be unprofessional to elaborate on the methods used by Fleet Intelligence, so you need not inquire. We must simply leave it at that.\"",
+      "vi": "\"Điều đó giải thích vì sao chúng tôi không tìm thấy Hercules.\"\n\nÔng ta hơi giơ một ngón tay lên.\n\n\"Sẽ thiếu chuyên nghiệp nếu bàn sâu về các phương thức hoạt động của Tình báo Hạm đội, nên ngài không cần hỏi thêm. Chúng ta cứ dừng ở đó thôi.\""
+    },
+    "SD7SsiyHercColony": {
+      "en": "Siyavong raises an eyebrow.\n\n\"Interesting.\"",
+      "vi": "Siyavong nhướn một bên mày.\n\n\"Thú vị đấy.\"",
+      "opts_en": [
+        "\"Interesting why?\""
+      ],
+      "opts_vi": [
+        "\"Thú vị ở chỗ nào?\""
+      ]
+    },
+    "SD7SsiyHercColony2": {
+      "en": "\"It explains why he booked transport to where he did.\"\n\nHe raises a finger halfway.\n\n\"It would be unprofessional to elaborate on the methods used by Fleet Intelligence, so you need not inquire. We must simply leave it at that.\"",
+      "vi": "\"Điều đó giải thích vì sao cậu ta đặt chuyến tàu đi tới đúng nơi cậu ta đã đến.\"\n\nÔng ta hơi giơ một ngón tay lên.\n\n\"Sẽ thiếu chuyên nghiệp nếu bàn sâu về các phương thức hoạt động của Tình báo Hạm đội, nên ngài không cần hỏi thêm. Chúng ta cứ dừng ở đó thôi.\""
+    }
+  }
+}

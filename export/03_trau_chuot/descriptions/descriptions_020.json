@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "source": "data/strings/descriptions.csv",
+    "mode": "polish_current",
+    "part": "descriptions_020",
+    "count": 63
+  },
+  "items": {
+    "SHIP_SYSTEM::drone_sensor::text3": {
+      "en": "Deploys a pair of drones that improve the ship's weapon and sensor range. Each drone is also armed with an ion cannon.",
+      "vi": "Thả cặp drone tăng tầm bắn và radar. Mỗi drone có 1 Ion Cannon."
+    },
+    "SHIP_SYSTEM::ammofeed::text1": {
+      "en": "Activates an advanced - but jamming-prone - mechanism for quickly delivering ammo to the ship's ballistic weapon emplacements. The mechanism must be re-calibrated and cooled before it can be used again.",
+      "vi": "Kích hoạt cơ chế tiên tiến nhưng dễ bị kẹt, đưa đạn nhanh tới các cụm vũ khí đạn đạo của tàu. Cơ chế cần được hiệu chỉnh lại và làm mát trước lần sử dụng tiếp theo."
+    },
+    "SHIP_SYSTEM::ammofeed::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::ammofeed::text3": {
+      "en": "Provides a flux cost reduction and a brief boost to the rate of fire of all ballistic weapons.",
+      "vi": "Giảm tiêu hao Flux và tạm thời tăng tốc độ bắn của toàn bộ vũ khí đạn đạo."
+    },
+    "SHIP_SYSTEM::ammofeed::text5": {
+      "en": "Increases ballistic weapon rate of fire by {{100%}}, and reduces the flux generation of ballistic weapons by {{50%}}.",
+      "vi": "Tăng {{100%}} tốc độ bắn của vũ khí đạn đạo, đồng thời giảm {{50%}} lượng Flux phát sinh từ chúng."
+    },
+    "SHIP_SYSTEM::emp::text1": {
+      "en": "Activates an EMP generator. Nearby missiles, fighters, weapon emplacements and engines of enemy ships are all targeted and can be disabled in short order.\n\nUnfortunately, on-board weapon systems must be shut down to provide power for this device. The EMP pulses are also not very effective against enemy shields.",
+      "vi": "Kích hoạt máy phát EMP. Mọi tên lửa, tiêm kích, bệ vũ khí và động cơ của tàu địch ở gần đều bị nhắm tới và có thể tê liệt chỉ trong chốc lát.\n\nĐáng tiếc, toàn bộ hệ thống vũ khí trên tàu buộc phải ngắt nguồn để cấp điện cho thiết bị này. Các xung EMP cũng không mấy hiệu quả trước khiên của địch."
+    },
+    "SHIP_SYSTEM::emp::text2": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "SHIP_SYSTEM::emp::text3": {
+      "en": "Generates lightning arcs that quickly knock out enemy missiles, weapons, and engines within range. Mostly negated by shields.",
+      "vi": "Phát tia sét khóa tên lửa, vũ khí và động cơ địch trong tầm. Kém hiệu quả trước khiên."
+    },
+    "SHIP_SYSTEM::emp::text5": {
+      "en": "Deals {{100 Energy}} and {{500 EMP}} damage per arc. The arcs can hit targets within approximately {{500}} su of the ship.\n\nIn addition, most missiles will have their guidance systems knocked out even if they are not destroyed outright.",
+      "vi": "Gây {{100 sát thương năng lượng}} và {{500 sát thương EMP}} mỗi tia hồ quang. Các tia hồ quang có thể đánh trúng mục tiêu trong phạm vi khoảng {{500}} su quanh tàu.\n\nNgoài ra, phần lớn tên lửa sẽ bị đánh hỏng hệ thống dẫn đường ngay cả khi chưa bị phá hủy hoàn toàn."
+    },
+    "SHIP_SYSTEM::phasecloak::text1": {
+      "en": "Temporarily moves the ship into an alternate dimension known as p-space. The ship can still be detected by its phase coil emissions, but can not be hit by any weapons. Flux can not be dissipated in p-space, resulting in a constant buildup that forces the ship to come back to normal space eventually. Subjective time passes more quickly for the ship and its crew while in p-space.\n\nThe phase cloak generator is large and has significant power requirements, and so generally replaces shields as a ship's primary means of defense.",
+      "vi": "Tạm thời đưa chiến hạm sang một chiều không gian song song gọi là p-space. Con tàu vẫn bị phát hiện qua tín hiệu bức xạ từ cuộn dây Phase, nhưng không thể trúng bất kỳ đòn vũ khí nào. Do không thể xả Flux trong p-space, lượng Flux tích tụ liên tục và cuối cùng buộc tàu phải quay về không gian thực. Thời gian chủ quan của tàu cùng thủy thủ đoàn trôi nhanh hơn khi ở trong p-space.\n\nMáy phát áo choàng Phase có kích thước đồ sộ và ngốn rất nhiều năng lượng, vì vậy thường thay thế hoàn toàn khiên làm lớp phòng thủ chính của tàu."
+    },
+    "SHIP_SYSTEM::phasecloak::text2": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "SHIP_SYSTEM::phasecloak::text3": {
+      "en": "Moves the ship into an alternate dimension where time passes more quickly. Ship can not be hit by any weapons; builds up hard flux while active.",
+      "vi": "Đưa chiến hạm sang một chiều không gian khác nơi thời gian trôi nhanh hơn. Tàu không thể trúng bất kỳ đòn vũ khí nào; tích tụ hard Flux liên tục khi đang kích hoạt."
+    },
+    "SHIP_SYSTEM::drone_terminator::text1": {
+      "en": "Deploys a single advanced drone that features a phase cloak, a modified phase skimmer, and an arsenal of weapons that would be impressive even on a heavy fighter.\n\nEven more impressive is the mini-fac that's capable of producing replacement drones in combat, ensuring that the host ship is not without escort for long.\n\nThe drone also possesses an aggressive delta-level AI personality that allows it to roam much farther from the mothership than most other drone systems - that are either entirely on remote-control, or feature a sub-gamma personality at best.\n\nThis design is also unique in that it was created through the cooperation of two rival corporations. Fabrique Orbitale provided the chassis and system designs, while Tri-Tachyon experts were responsible for the controlling AI.",
+      "vi": "Triển khai một chiếc drone tối tân trang bị áo choàng Phase, bộ lướt Phase (phase skimmer) cải tiến, cùng kho vũ khí ấn tượng kể cả khi đặt trên một tiêm kích hạng nặng.\n\nẤn tượng hơn nữa là nhà máy thu nhỏ (mini-fac) ngay trên tàu có khả năng tự chế tạo drone thay thế giữa trận đánh, đảm bảo tàu mẹ không phải chịu cảnh thiếu hộ tống quá lâu.\n\nChiếc drone còn sở hữu nhân cách AI cấp delta hiếu chiến, cho phép nó hoạt động xa tàu mẹ hơn hẳn đa số hệ thống drone khác - vốn chỉ chạy bằng điều khiển từ xa hoàn toàn hoặc khá lắm là gắn nhân cách dưới cấp gamma.\n\nThiết kế này còn đặc biệt ở chỗ ra đời từ màn hợp tác giữa hai tập đoàn đối thủ. Fabrique Orbitale đảm nhận bộ khung thân và thiết kế hệ thống, trong khi các chuyên gia của Tri-Tachyon phụ trách phát triển AI điều khiển."
+    },
+    "SHIP_SYSTEM::drone_terminator::text2": {
+      "en": "Drone (attack)",
+      "vi": "Drone (tấn công)"
+    },
+    "SHIP_SYSTEM::drone_terminator::text3": {
+      "en": "Deploys a single highly advanced drone. The drone will be slowly rebuilt if it's destroyed.",
+      "vi": "Thả 1 drone siêu cấp. Tự chế tạo lại chậm nếu bị bắn hạ."
+    },
+    "SHIP_SYSTEM::reservewing::text1": {
+      "en": "Deploys reserve fighters that can fight for a short time before returning to the carrier, temporarily doubling the number of fighters in the wing.",
+      "vi": "Triển khai các tiêm kích dự bị có thể tham chiến trong thời gian ngắn trước khi quay lại tàu sân bay (Carrier), tạm thời nhân đôi quân số tiêm kích trong phi đội."
+    },
+    "SHIP_SYSTEM::reservewing::text2": {
+      "en": "Carrier",
+      "vi": "Tàu sân bay"
+    },
+    "SHIP_SYSTEM::reservewing::text3": {
+      "en": "Deploys reserve fighters that can fight for a short time before returning to the carrier, temporarily doubling the number of fighters in the wing.",
+      "vi": "Triển khai các tiêm kích dự bị có thể tham chiến trong thời gian ngắn trước khi quay lại tàu sân bay (Carrier), tạm thời nhân đôi quân số tiêm kích trong phi đội."
+    },
+    "SHIP_SYSTEM::targetingfeed::text1": {
+      "en": "Sends real-time targeting data to fighter wings from this carrier, temporarily increasing their damage.",
+      "vi": "Truyền dữ liệu ngắm bắn trực tiếp cho tiêm kích của tàu này, tạm tăng sát thương."
+    },
+    "SHIP_SYSTEM::targetingfeed::text2": {
+      "en": "Carrier",
+      "vi": "Tàu sân bay"
+    },
+    "SHIP_SYSTEM::targetingfeed::text3": {
+      "en": "Sends real-time targeting data to fighter wings from this carrier, temporarily increasing their damage.",
+      "vi": "Truyền dữ liệu ngắm bắn cho tiêm kích của tàu, tạm tăng sát thương."
+    },
+    "SHIP_SYSTEM::targetingfeed::text5": {
+      "en": "Fighter damage is increased by {{50%}}.",
+      "vi": "Sát thương của Fighter tăng thêm {{50%}}."
+    },
+    "SHIP_SYSTEM::recalldevice::text1": {
+      "en": "Teleports all fighters back to the carrier, allowing them to be quickly refitted and relaunched.",
+      "vi": "Dịch chuyển toàn bộ tiêm kích về tàu sân bay để nạp lại và xuất kích nhanh."
+    },
+    "SHIP_SYSTEM::recalldevice::text2": {
+      "en": "Carrier",
+      "vi": "Tàu sân bay"
+    },
+    "SHIP_SYSTEM::recalldevice::text3": {
+      "en": "Teleports all fighters back to the carrier, allowing them to be quickly refitted and relaunched.",
+      "vi": "Dịch chuyển mọi tiêm kích về tàu để nạp và phóng lại nhanh."
+    },
+    "SHIP_SYSTEM::energy_lash::text1": {
+      "en": "Fires a voltaic arc at the targeted ship, powering and activating certain ship systems.\n\nWhen targeting an enemy ship, deals EMP damage. Can hit, and briefly overloads phased targets.",
+      "vi": "Bắn tia điện kích hoạt hệ thống đặc biệt trên tàu đồng minh.\n\nBắn trúng địch sẽ gây EMP; bắn trúng và gây quá tải (Overload) ngắn cả mục tiêu đang phase."
+    },
+    "SHIP_SYSTEM::energy_lash::text2": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "SHIP_SYSTEM::energy_lash::text3": {
+      "en": "Activates certain ship systems on targeted friendly ships. When targeting an enemy, deals EMP damage. Can hit, and briefly overloads phased targets.",
+      "vi": "Kích hoạt hệ thống đồng minh. Bắn địch gây EMP, trúng và quá tải (Overload) ngắn mục tiêu đang phase."
+    },
+    "SHIP_SYSTEM::energy_lash::text5": {
+      "en": "Deals {{1500 EMP}} damage per arc to enemy ships. The system can hit targets within approximately {{1500}} su of the ship.\n\nOnly affects friendly ships if they have a {{lash-activated}} ship system.",
+      "vi": "Gây {{1500 sát thương EMP}} mỗi tia hồ quang lên tàu địch. Hệ thống có thể đánh trúng mục tiêu trong phạm vi khoảng {{1500}} su quanh tàu.\n\nChỉ tác động lên tàu đồng minh nếu tàu đó có hệ thống {{kích hoạt bằng Energy Lash}}."
+    },
+    "SHIP_SYSTEM::displacer_threat::text1": {
+      "en": "Teleports the ship a short distance in the direction it's traveling.",
+      "vi": "Dịch chuyển ngắn theo hướng đang bay."
+    },
+    "SHIP_SYSTEM::displacer_threat::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::displacer_threat::text3": {
+      "en": "Teleports the ship a short distance in the direction it's traveling. The system is only charged when the ship is hit by an Energy Lash.",
+      "vi": "Dịch chuyển tức thời chiến hạm một đoạn ngắn theo hướng nó đang bay. Hệ thống chỉ tích lượt sử dụng khi tàu trúng đòn Energy Lash."
+    },
+    "SHIP_SYSTEM::displacer_threat::text5": {
+      "en": "The ship is teleported {{300}} units. The system is {{lash-activated}} and only gains charges when the ship is hit by an Energy Lash.",
+      "vi": "Tàu được dịch chuyển tức thời {{300}} đơn vị. Hệ thống này thuộc loại {{kích hoạt bằng Energy Lash}} và chỉ tích thêm lượt dùng khi tàu trúng tia Energy Lash."
+    },
+    "SHIP_SYSTEM::incursion_mode::text1": {
+      "en": "Increases the ship's top speed, flux dissipation, and charge regeneration rate, as well as overall aggressiveness.",
+      "vi": "Tăng tốc độ tối đa, tốc độ xả Flux, tốc độ hồi lượt và độ máu chiến của tàu."
+    },
+    "SHIP_SYSTEM::incursion_mode::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::incursion_mode::text3": {
+      "en": "Increases the ship's top speed, flux dissipation, and charge regeneration rate, as well as overall aggressiveness. The system is only activated when the ship is hit by an Energy Lash.",
+      "vi": "Tăng tốc độ tối đa, tốc độ xả Flux, tốc độ hồi lượt dùng cũng như mức độ hung hăng tổng thể của chiến hạm. Hệ thống chỉ kích hoạt khi tàu trúng đòn Energy Lash."
+    },
+    "SHIP_SYSTEM::incursion_mode::text5": {
+      "en": "Top speed is increased by {{100}} su, flux dissipation is increased by a factor of {{3}}, and ballistic and energy weapons regenerate charges very rapidly. The system is {{lash-activated}} and only comes online when the ship is hit by an Energy Lash.",
+      "vi": "Tốc độ tối đa tăng thêm {{100}} su, tốc độ xả Flux tăng gấp {{3}} lần, còn vũ khí đạn đạo và năng lượng hồi lượt bắn cực nhanh. Hệ thống này thuộc loại {{kích hoạt bằng Energy Lash}} và chỉ bật lên khi tàu trúng tia Energy Lash."
+    },
+    "SHIP_SYSTEM::extraction_protocol::text1": {
+      "en": "Increases the ship's top speed and forces it to back off while firing all available weapons. The ship will vent at the end of the maneuver, and all of its ammo and charge using weapons, including missiles, will be reloaded.",
+      "vi": "Tăng tốc độ tối đa và buộc chiến hạm lùi lại trong lúc xả toàn bộ hỏa lực khả dụng. Kết thúc động tác này, con tàu sẽ tự xả Flux (Vent) và nạp lại tất cả vũ khí dùng đạn hay lượt bắn, bao gồm cả tên lửa."
+    },
+    "SHIP_SYSTEM::extraction_protocol::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::extraction_protocol::text3": {
+      "en": "Increases the ship's top speed and forces it to back off while firing all available weapons. The ship will vent at the end of the maneuver, and all of its ammo and charge using weapons, including missiles, will be reloaded. The system is only activated when the ship is hit by an Energy Lash.",
+      "vi": "Tăng tốc độ tối đa và buộc chiến hạm lùi lại trong lúc xả toàn bộ hỏa lực khả dụng. Kết thúc động tác này, con tàu sẽ tự xả Flux (Vent) và nạp lại tất cả vũ khí dùng đạn hay lượt bắn, bao gồm cả tên lửa. Hệ thống chỉ kích hoạt khi tàu trúng đòn Energy Lash."
+    },
+    "SHIP_SYSTEM::extraction_protocol::text5": {
+      "en": "Top speed is increased by {{100}} su. The system is {{lash-activated}} and only comes online when the ship is hit by an Energy Lash.",
+      "vi": "Tốc độ tối đa tăng thêm {{100}} su. Hệ thống này thuộc loại {{kích hoạt bằng Energy Lash}} và chỉ bật lên khi tàu trúng tia Energy Lash."
+    },
+    "SHIP_SYSTEM::fragment_volley::text1": {
+      "en": "Extends the range of non-PD fragment weapons and rapidly fires them.",
+      "vi": "Tăng tầm bắn cho vũ khí fragment không phải phòng thủ (PD) và bắn xả liên tiếp cực nhanh."
+    },
+    "SHIP_SYSTEM::fragment_volley::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::fragment_volley::text3": {
+      "en": "Extends the range of non-PD fragment weapons and rapidly fires them. The system is only activated when the ship is hit by an Energy Lash, and has a long cooldown.",
+      "vi": "Tăng tầm bắn và xả nhanh vũ khí fragment (trừ phòng thủ (PD)). Chỉ bật khi trúng Energy Lash, hồi chiêu lâu."
+    },
+    "SHIP_SYSTEM::fragment_volley::text5": {
+      "en": "Fragment missile range is increased by a factor of {{2}}. The system is {{lash-activated}} and only comes online when the ship is hit by an Energy Lash.",
+      "vi": "Tầm bắn của tên lửa mảnh (fragment) tăng gấp {{2}} lần. Hệ thống này thuộc loại {{kích hoạt bằng Energy Lash}} và chỉ bật lên khi tàu trúng tia Energy Lash."
+    },
+    "SHIP_SYSTEM::construction_swarm::text1": {
+      "en": "Launches a construction swarm that will build a new Threat unit.",
+      "vi": "Thả bầy thợ lắp ráp thêm 1 đơn vị Threat mới."
+    },
+    "SHIP_SYSTEM::construction_swarm::text2": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "SHIP_SYSTEM::construction_swarm::text3": {
+      "en": "Launches a construction swarm that will build a new Threat unit. Reduces the ship's combat readiness.",
+      "vi": "Thả bầy thợ lắp ráp đơn vị Threat mới. Giảm độ sẵn sàng chiến đấu (CR) của tàu."
+    },
+    "SHIP_SYSTEM::construction_swarm::text5": {
+      "en": "Reduces the ship's combat readiness based on the size and type of unit the swarm will build. The newly constructed units use up deployment points as normal.",
+      "vi": "Giảm độ sẵn sàng chiến đấu (CR) của tàu tùy theo kích cỡ và chủng loại đơn vị mà bầy thợ chế tạo. Các đơn vị mới dựng lên vẫn tiêu tốn điểm triển khai (DP) như bình thường."
+    },
+    "SHIP_SYSTEM::convulsive_lunge::text1": {
+      "en": "The projection lunges through n-space, away from danger or towards prey.",
+      "vi": "Lao vọt qua n-space để né nguy hiểm hoặc áp sát con mồi."
+    },
+    "SHIP_SYSTEM::convulsive_lunge::text2": {
+      "en": "Movement",
+      "vi": "Di chuyển"
+    },
+    "SHIP_SYSTEM::convulsive_lunge::text3": {
+      "en": "The projection lunges through n-space, away from danger or towards prey.",
+      "vi": "Lao vọt qua n-space để né nguy hiểm hoặc áp sát con mồi."
+    },
+    "SHIP_SYSTEM::darkened_gaze::text1": {
+      "en": "\"The eye looks upon ruin.\"",
+      "vi": "\"Con mắt nhìn thẳng vào sự hủy diệt.\""
+    },
+    "SHIP_SYSTEM::darkened_gaze::text2": {
+      "en": "Offensive",
+      "vi": "Tấn công"
+    },
+    "SHIP_SYSTEM::darkened_gaze::text3": {
+      "en": "\"The eye looks upon ruin.\"",
+      "vi": "\"Con mắt nhìn thẳng vào sự hủy diệt.\""
+    },
+    "SHIP_SYSTEM::tenebrous_expulsion::text1": {
+      "en": "The projection expels a large volume of shrouded substrate, confusing targeting systems and blocking lines of fire, then pulls back quickly behind the screen.",
+      "vi": "Thể chiếu xuất phun ra một khối lượng lớn vật chất nền u ám (shrouded substrate), gây nhiễu các hệ thống ngắm bắn và che khuất đường đạn, sau đó giật lùi nhanh ra phía sau màn chắn."
+    },
+    "SHIP_SYSTEM::tenebrous_expulsion::text2": {
+      "en": "Defensive",
+      "vi": "Phòng thủ"
+    },
+    "SHIP_SYSTEM::tenebrous_expulsion::text3": {
+      "en": "The projection expels a large volume of shrouded substrate, confusing targeting systems and blocking lines of fire, then pulls back quickly behind the screen.",
+      "vi": "Thể chiếu xuất phun ra một khối lượng lớn vật chất nền u ám (shrouded substrate), gây nhiễu các hệ thống ngắm bắn và che khuất đường đạn, sau đó giật lùi nhanh ra phía sau màn chắn."
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text1": {
+      "en": "The vortex moves through n-space, following the curvature of local space-time and gradually destabilizing. When destabilized, it will explode, dealing massive damage in an area round it.",
+      "vi": "Vòng xoáy di chuyển xuyên qua n-space, men theo độ cong của không-thời gian cục bộ và dần mất ổn định. Khi hoàn toàn bất ổn, nó sẽ phát nổ và gây sát thương khủng khiếp trên diện rộng quanh mình."
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text2": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text3": {
+      "en": "The vortex moves through n-space, following the curvature of local space-time, gradually destabilizing, and eventually exploding to deal 2000 Energy damage in a large area.",
+      "vi": "Vòng xoáy di chuyển xuyên qua n-space, men theo độ cong của không-thời gian cục bộ, dần mất ổn định rồi cuối cùng phát nổ gây 2000 sát thương năng lượng trên diện rộng."
+    },
+    "SHIP_SYSTEM::shrouded_vortex::text4": {
+      "en": "2000 Energy",
+      "vi": "2000 sát thương năng lượng"
+    },
+    "CUSTOM::stable_location::text1": {
+      "en": "This otherwise unremarkable point in the surrounding vast emptiness is a local minimum in the star system's hyperwave field. The relative lack of interference makes it uniquely suited for the placement of hyperwave-tech-using structures.",
+      "vi": "Điểm không gian trống trải này thực chất là một vùng cực tiểu trong trường siêu sóng của hệ sao. Nhờ ít bị nhiễu, nó đặc biệt thích hợp để đặt các công trình ứng dụng công nghệ siêu sóng."
+    }
+  }
+}

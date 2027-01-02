@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_248",
+    "count": 39
+  },
+  "items": {
+    "sdtuCadenTalkEnd": {
+      "en": "\"Glory to the Sindrian Diktat! Victory to the Lion of Sindria!\" Caden says fervently.",
+      "vi": "\"Vinh quang cho Sindrian Diktat! Chiến thắng cho Sư tử thành Sindria!\" Caden hô lên đầy cuồng nhiệt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdtuMacarioPostCadenGreeting": {
+      "en": "After a short wait, Macario appears before you. He looks hungry. \n\n\"What an interesting time you must have had on Umbra, but never mind that- tell me, captain, what was your impression of Horacio Caden?\"\n\nHe adopts a superficially eager and receptive look. Then raises a finger, \"Ah, before I forget,\" and taps a datapad.",
+      "vi": "Chờ một lát, Macario xuất hiện trước mặt bạn. Trông gã thèm khát tin tức thấy rõ.\n\n\"Hẳn ngài đã có khoảng thời gian thú vị trên Umbra, nhưng mặc kệ chuyện đó đi - nói tôi nghe, thuyền trưởng, ấn tượng của ngài về Horacio Caden thế nào?\"\n\nGã nặn ra vẻ mặt háo hức và cởi mở giả tạo. Rồi giơ một ngón tay lên, \"À, suýt thì quên,\" và gõ vài cái lên bảng dữ liệu.",
+      "opts_en": [
+        "\"He trusts you. You have nothing to worry about.\"",
+        "\"He trusts you. You have nothing to worry about.\" (lie)",
+        "\"He doesn't trust you...\"",
+        "\"He doesn't trust you...\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Gã tin tưởng ông. Ông chẳng có gì phải lo cả.\"",
+        "\"Gã tin tưởng ông. Ông chẳng có gì phải lo cả.\" (nói dối)",
+        "\"Gã không tin tưởng ông đâu...\"",
+        "\"Gã không tin tưởng ông đâu...\" (nói dối)"
+      ]
+    },
+    "sdtuPostCadenTrust": {
+      "en": "\"Splendid. Excellent.\" Macario's tone doesn't match his words, as if he's disappointed.",
+      "vi": "\"Tuyệt vời. Xuất sắc.\" Giọng điệu của Macario chẳng ăn nhập gì với lời nói, như thể gã thấy thất vọng."
+    },
+    "sdtuPostCadenTrustOptsA": {
+      "opts_en": [
+        "\"Caden told me you were raised by Luddics.\""
+      ],
+      "opts_vi": [
+        "\"Caden bảo tôi rằng ông được người Luddic nuôi lớn.\""
+      ]
+    },
+    "sdtuPostCadenTrustOptsB": {
+      "opts_en": [
+        "\"I told Caden that Hyder wants to become Supreme Executor.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với Caden rằng Hyder muốn trở thành Đấng Chấp chính Tối cao.\""
+      ]
+    },
+    "sdtuPostCadenTrustOptsC": {
+      "opts_en": [
+        "\"I told Caden that I would support him becoming Supreme Executor.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với Caden rằng tôi sẽ ủng hộ gã trở thành Đấng Chấp chính Tối cao.\""
+      ]
+    },
+    "sdtuPostCadenTrustOptsD": {
+      "opts_en": [
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "Không nói gì"
+      ]
+    },
+    "sdtuPostCadenToldHyderSE": {
+      "en": "\"Hyder?\" Macario barks out a single laugh and rocks back in his seat.\n\n\"And he believed it? Ah, but of course he did, of course he did.\"",
+      "vi": "\"Hyder ư?\" Macario bật lên một tiếng cười cộc lốc rồi ngả phịch ra lưng ghế.\n\n\"Và gã tin thật sao? À, mà dĩ nhiên là gã tin rồi, dĩ nhiên là thế rồi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenToldSupportSE": {
+      "en": "\"You?\" Macario barks out a single laugh. \"A spontaneous display of false loyalty! I'm sure he enjoyed it. Well done, captain.\"",
+      "vi": "\"Ngài ư?\" Macario bật lên một tiếng cười cộc lốc. \"Một màn biểu lộ lòng trung thành giả tạo đầy ngẫu hứng! Tôi chắc gã khoái chí lắm. Làm tốt lắm, thuyền trưởng.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenNoTrust": {
+      "en": "\"No?\" Macario goes very still. \"And why not?\"\n\nThis isn't what he wanted to hear.",
+      "vi": "\"Không ư?\" Macario bất chợt im phăng phắc. \"Và tại sao lại không?\"\n\nĐây không phải điều gã muốn nghe."
+    },
+    "sdtuPostCadenNoTrustOptsF": {
+      "opts_en": [
+        "\"Because, despite my commission, you are using me to purge traitors.\""
+      ],
+      "opts_vi": [
+        "\"Vì dù tôi có giấy ủy nhiệm, ông vẫn đang lợi dụng tôi để thanh trừng kẻ phản bội.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustOptsA": {
+      "opts_en": [
+        "\"Caden told me you were raised by Luddics.\""
+      ],
+      "opts_vi": [
+        "\"Caden bảo tôi rằng ông được người Luddic nuôi lớn.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustOptsB": {
+      "opts_en": [
+        "\"Hyder has been in contact with Caden.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Hyder đã liên lạc với Caden.\" (nói dối)"
+      ]
+    },
+    "sdtuPostCadenNoTrustOptsC": {
+      "opts_en": [
+        "\"I told Caden that Hyder supports you taking the office of Supreme Executor.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với Caden rằng Hyder ủng hộ ông lên nắm ghế Đấng Chấp chính Tối cao.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustOptsD": {
+      "opts_en": [
+        "\"Caden seemed to have the idea that you've overstepped your authority.\""
+      ],
+      "opts_vi": [
+        "\"Caden có vẻ nghĩ rằng ông đã lạm quyền quá trớn.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustOptsE": {
+      "opts_en": [
+        "\"He got it into his head that you intend to treat him as a puppet.\""
+      ],
+      "opts_vi": [
+        "\"Gã đinh ninh rằng ông định biến gã thành con rối.\""
+      ]
+    },
+    "sdtu_postCadenHydCadLieA": {
+      "en": "\"She has, has she,\" he says, displeased. But not at you.\n\n\"If she does intend to back Caden, as you've suggested previously, then this new alliance might be a problem.\" Macario leans back, hands rubbing together, thinking aloud.\n\n\"A new story needs to appear. Caden loves stories - particularly about himself. Something to drive them apart...\"",
+      "vi": "\"Bà ta làm vậy thật ư,\" gã nói, vẻ bất mãn. Nhưng không phải hướng vào bạn.\n\n\"Nếu bà ta thực sự định hậu thuẫn Caden như ngài từng gợi ý trước đây, thì liên minh mới này có thể sẽ là một rắc rối lớn đấy.\" Macario ngả người ra sau, hai tay xoa vào nhau, lẩm bẩm suy tính.\n\n\"Cần phải có một câu chuyện mới xuất hiện. Caden mê mấy câu chuyện lắm - nhất là chuyện về chính gã. Một thứ gì đó để chia rẽ hai kẻ đó...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtu_postCadenHydCadLieB": {
+      "en": "\"She has, has she,\" he says, displeased. Possibly at you.\n\n\"You have previously suggested that Hyder intended to back my own ascension. This... development, it feels strange to me. Hyder is anything but mercurial.\" \n\nHis cold eyes are locked on yours, somehow, through the comms.",
+      "vi": "\"Bà ta làm vậy thật ư,\" gã nói, vẻ bất mãn. Có thể là hướng vào bạn.\n\n\"Trước đây ngài từng gợi ý rằng Hyder định ủng hộ tôi lên nắm quyền. Diễn biến này... tôi thấy thật kỳ lạ. Hyder tuyệt đối không phải hạng người sớm nắng chiều mưa.\"\n\nĐôi mắt lạnh băng của gã bằng cách nào đó khóa chặt lấy bạn qua màn hình liên lạc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtu_postCadenHydCadLieC": {
+      "en": "\"She has, has she,\" he says, displeased. Possibly at you.\n\n\"If, as you've previously suggested, Hyder intends to make a grab for power, then bringing Caden in would be an obvious move to secure the backing of the Lion's Guard.\"\n\n\"However,\" his cold eyes lock on you, somehow, through the comms. \"Caden would never back Hyder over himself. And Hyder is incapable of the deception required to turn Caden, even if she desired to arrange some monumental act of treachery.\"\n\n\"Something. Does not fit.\"",
+      "vi": "\"Bà ta làm vậy thật ư,\" gã nói, vẻ bất mãn. Có thể là hướng vào bạn.\n\n\"Nếu như ngài từng gợi ý trước đó, Hyder định tự mình thâu tóm quyền lực, thì việc kéo Caden vào phe sẽ là nước đi hiển nhiên để nắm lấy sự hậu thuẫn của Đội Cận vệ Sư tử.\"\n\n\"Tuy nhiên,\" đôi mắt lạnh băng của gã bằng cách nào đó khóa chặt lấy bạn qua màn hình liên lạc. \"Caden sẽ chẳng bao giờ ủng hộ Hyder thay vì chính gã. Và Hyder thì hoàn toàn bất lực trước thứ mưu mô lừa lọc cần thiết để xoay chuyển Caden, ngay cả khi bà ta muốn dàn dựng một vụ phản bội động trời.\"\n\n\"Có điều gì đó. Không khớp.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtu_postCadenHydCadLieD": {
+      "en": "\"She has, has she,\" he says, displeased. Possibly at you.\n\n\"If, as you've previously suggested, Hyder intends to defect to the Hegemony, then turning Caden against me would be an obvious move to maximize chaos.\"\n\n\"However,\" his cold eyes lock on you, somehow, through the comms. \"If Hyder betrayed the Diktat, then Caden would be driven to me. The play doesn't add up; even Hyder, obstinate as she is, can see that. Even Hegemony intelligence - or Rao, if he indeed is overseeing counter-Diktat operations - could see that.\"\n\n\"Something. Does not fit.\"",
+      "vi": "\"Bà ta làm vậy thật ư,\" gã nói, vẻ bất mãn. Có thể là hướng vào bạn.\n\n\"Nếu như ngài từng gợi ý trước đó, Hyder định đào tẩu sang Hegemony, thì việc kích động Caden chống lại tôi sẽ là nước đi hiển nhiên để đẩy hỗn loạn lên cực điểm.\"\n\n\"Tuy nhiên,\" đôi mắt lạnh băng của gã bằng cách nào đó khóa chặt lấy bạn qua màn hình liên lạc. \"Nếu Hyder phản bội Diktat, Caden sẽ lập tức chạy về phía tôi. Nước cờ này không hề hợp lý; ngay cả Hyder, dù cứng đầu đến mấy, cũng thấy rõ điều đó. Ngay cả tình báo Hegemony - hay Rao, nếu quả thật ông ta đang chỉ đạo các chiến dịch chống Diktat - cũng đủ sức thấy rõ điều đó.\"\n\n\"Có điều gì đó. Không khớp.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtu_postCadenHydCadLieE": {
+      "en": "\"She has, has she,\" he says, displeased.\n\n\"If this is indeed a new alliance - a surprising development from that obstinate woman - then this could be a problem.\" Macario leans back, hands rubbing together, thinking aloud.\n\n\"Where did this come from? Hegemony meddling? Rao is capable of it. But who has he got on our inside?\"",
+      "vi": "\"Bà ta làm vậy thật ư,\" gã nói, vẻ bất mãn.\n\n\"Nếu đây thực sự là một liên minh mới - một bước ngoặt bất ngờ từ mụ đàn bà cứng đầu đó - thì chuyện này có thể gây rắc rối lớn đấy.\" Macario ngả người ra sau, hai tay xoa vào nhau, lẩm bẩm suy tính.\n\n\"Chuyện này từ đâu mà ra? Hegemony nhúng tay vào chăng? Rao đủ sức làm vậy. Nhưng ông ta cài ai làm nội gián trong hàng ngũ chúng ta?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenToldCadHydForMac": {
+      "en": "Macario looks pained, as if struck by a sudden migraine.\n\n\"Why... in the good name of Ludd's holy excrement, blessed be, would you say something as stupid as that?\"\n\nHe brings his hands over his eyes, as if to wipe away the foolishness. You can't quite pin the sound he is making.",
+      "vi": "Macario nhăn nhó đầy đau đớn, như thể vừa lên cơn đau nửa đầu dữ dội.\n\n\"Tại sao... nhân danh bãi phân thiêng liêng đáng kính của Ludd, ngài lại thốt ra một điều ngu xuẩn đến mức đó hả?\"\n\nGã đưa tay che mắt, như muốn gạt phăng sự ngớ ngẩn này đi. Bạn không sao đoán nổi thứ âm thanh nghèn nghẹt gã đang phát ra là gì.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenOverstepped": {
+      "en": "\"He has, has he?\" Macario rolls his eyes, \"I can only speculate about where that pompous oaf discovered such a notion. It can't have come from his own head, that is assured.\"\n\nHe holds very still for a moment. His cold eyes swing to focus on you, somehow, through the comms.\n\n\"Captain. You wouldn't.... no, of course not. But...\"",
+      "vi": "\"Gã nghĩ thế thật ư?\" Macario đảo mắt, \"Tôi chỉ có thể đoán xem tên ngốc kênh kiệu ấy đào đâu ra ý nghĩ đó. Chắc chắn không thể tự chui ra từ cái đầu của gã được.\"\n\nGã bất động trong giây lát. Đôi mắt lạnh băng của gã từ từ lia sang khóa chặt lấy bạn qua màn hình liên lạc.\n\n\"Thuyền trưởng. Ngài chắc không đến nỗi... không, dĩ nhiên là không rồi. Nhưng...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenPuppet": {
+      "en": "\"Has he indeed,\" he says, not asking a question. \"Given that I know with absolute certainty that the withered contents of Caden's correctly-shaped skull are incapable of original thought, a question is raised: from where - from whom - did he receive this troubling notion.\" Macario's tongue flickers at the side of his mouth, \"Dear captain.\"\n\nHe pauses, meaningfully.\n\nThen, eyes narrowing, draws a breath to speak.",
+      "vi": "\"Thế cơ đấy,\" gã nói, không mang ngữ điệu câu hỏi. \"Vì tôi biết chắc chắn tuyệt đối rằng cái bộ não teo tóp trong hộp sọ đúng chuẩn kia của Caden không có khả năng tự nảy ra ý tưởng mới, một câu hỏi được đặt ra: gã lấy cái ý niệm rắc rối này từ đâu - từ ai?\" Đầu lưỡi Macario liếm nhẹ khóe miệng, \"Thuyền trưởng thân mến.\"\n\nGã ngừng lại đầy ẩn ý.\n\nRồi, nheo mắt lại, gã hít một hơi chuẩn bị lên tiếng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenTrustLie": {
+      "en": "\"Splendid. Excellent.\" Macario's tone doesn't match his words, as if he's disappointed.\n\nHe needs something plausible.",
+      "vi": "\"Tuyệt vời. Xuất sắc.\" Giọng điệu của Macario chẳng ăn nhập gì với lời nói, như thể gã thấy thất vọng.\n\nGã cần một cái cớ nghe có lý."
+    },
+    "sdtuPostCadenTrustLieOptsA": {
+      "opts_en": [
+        "\"Caden told me you were raised by Luddics.\""
+      ],
+      "opts_vi": [
+        "\"Caden bảo tôi rằng ông được người Luddic nuôi lớn.\""
+      ]
+    },
+    "sdtuPostCadenTrustLieOptsB": {
+      "opts_en": [
+        "\"I told him you are committed to taking down his rivals, particularly Hyder.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với gã rằng ông quyết tâm hạ bệ các đối thủ của gã, đặc biệt là Hyder.\""
+      ]
+    },
+    "sdtuPostCadenTrustLieOptsC": {
+      "opts_en": [
+        "\"I told him that you secretly admire his ideological commitment.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với gã rằng ông âm thầm ngưỡng mộ lòng kiên định tư tưởng của gã.\""
+      ]
+    },
+    "sdtuPostCadenTrustLieOptsD": {
+      "opts_en": [
+        "\"I told him you embody the Andradan virtues and possess unquestionable loyalty.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nói với gã rằng ông là hiện thân của các đức tính Andrada và có lòng trung thành không thể nghi ngờ.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustLie": {
+      "en": "\"No?\" Macario goes very still. \"And why not?\"\n\nHe needs something plausible.",
+      "vi": "\"Không ư?\" Macario bất chợt im phăng phắc. \"Và tại sao lại không?\"\n\nGã cần một cái cớ nghe có lý."
+    },
+    "sdtuPostCadenNoTrustLieOptsA": {
+      "opts_en": [
+        "\"Caden told me you were raised by Luddics.\""
+      ],
+      "opts_vi": [
+        "\"Caden bảo tôi rằng ông được người Luddic nuôi lớn.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustLieOptsB": {
+      "opts_en": [
+        "\"Hyder has his backing for Supreme Executor. So he said.\""
+      ],
+      "opts_vi": [
+        "\"Hyder ủng hộ gã làm Đấng Chấp chính Tối cao. Gã nói vậy đấy.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustLieOptsC": {
+      "opts_en": [
+        "\"He thinks you are unreliable in terms of loyalty to the, uh, ideology of Philip Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Gã cho rằng ông không đáng tin về lòng trung thành với, ừm, hệ tư tưởng của Philip Andrada.\""
+      ]
+    },
+    "sdtuPostCadenNoTrustLieOptsD": {
+      "opts_en": [
+        "\"He's latched onto the idea that you want to become Supreme Executor.\""
+      ],
+      "opts_vi": [
+        "\"Gã cứ bám riết lấy ý nghĩ rằng ông muốn tự mình làm Đấng Chấp chính Tối cao.\""
+      ]
+    },
+    "sdtuPostCadenLieBoring": {
+      "en": "\"Well yes, that's obviously true and he should well know it without an unusually helpful spacer pointing it out for him.\"\n\nMacario sighs, irritated. \"I am surrounded, surrounded by idiots,\" he mutters.\n\n\"Captain,\" he sits up, speaking clearly now. \"I suppose if it works, it works. I would be bored silly if it weren't for the inventiveness of Luddic zealots and the Hegemony's meddling. Are you familiar with Orcus Rao? Oh, he's a character. A worthy opponent, I think. Indulge me a moment, I think you'll find the comparison with yourself amusing...\" ",
+      "vi": "\"Ừ thì đúng, chuyện đó rõ rành rành rồi và lẽ ra gã phải tự biết mà không cần một tay dân không gian nhiệt tình bất thường chỉ ra giùm.\"\n\nMacario thở dài, bực bội. \"Quanh tôi toàn là, toàn là một lũ ngu,\" gã lầm bầm.\n\n\"Thuyền trưởng,\" gã ngồi thẳng dậy, giọng nói giờ rõ ràng hơn. \"Tôi nghĩ hễ có tác dụng thì cứ thế mà làm. Tôi hẳn đã chán đến chết nếu không nhờ sự sáng tạo của đám cuồng tín Luddic và thói chọc ngoáy của Hegemony. Ngài có quen biết Orcus Rao không? Ồ, ông ta đúng là một nhân vật thú vị. Một đối thủ xứng tầm, tôi cho là vậy. Nghe tôi kể một chút nhé, tôi tin ngài sẽ thấy phép so sánh với chính mình khá buồn cười đấy...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenLieSecretAdmire": {
+      "en": "Macario raises his hands to his brow as if he's suddenly developed a headache.\n\n\"That... is absurd.\" His hands come down, \"And he believed it?\"\n\n\"Perhaps I am simply too intelligent to place myself fully without the thought processes of such a thick-headed, pompous oaf. Captain,\" he looks up, the color back in his face, \"You astound me.\"",
+      "vi": "Macario đưa tay ôm trán như thể đột nhiên lên cơn đau đầu.\n\n\"Thật... hết sức hoang đường.\" Gã hạ tay xuống, \"Thế mà gã cũng tin sao?\"\n\n\"Có lẽ tôi đơn giản là quá thông minh để có thể đặt mình vào lối tư duy của một tên ngốc kênh kiệu, đầu óc đặc sệt như thế. Thuyền trưởng,\" gã ngước lên, sắc mặt đã hồng hào trở lại, \"Ngài khiến tôi kinh ngạc đấy.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenSDcom": {
+      "en": "Macario rolls his eyes, and with a sigh, \"Yes, I suppose I should have expected that.\"\n\nHis annoyed look fixes upon you.\n\n\"Surely you've made any kind of novel observation? Surely your commission hasn't made you as thick-headed as Caden? Pray tell me something I don't already know, captain.\"",
+      "vi": "Macario đảo mắt, rồi thở dài một tiếng, \"Phải, lẽ ra tôi nên lường trước điều đó.\"\n\nÁnh nhìn bực bội của gã dán chặt vào bạn.\n\n\"Chẳng lẽ ngài không rút ra được nhận xét nào mới mẻ sao? Chẳng lẽ tấm giấy ủy nhiệm đã khiến ngài trở nên đặc sệt đầu óc giống Caden rồi ư? Làm ơn nói cho tôi nghe thứ gì tôi chưa biết đi, thuyền trưởng.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuPostCadenLuddic": {
+      "en": "Something tightens on Macario's face, but he plays casual. You've got him off-balance.\n\n\"Did he say that?\" He chuckles, then assembles a smile. \"The man must trust you.\" \n\n\"You see captain? Just follow my lead and you will get results. People are not so complex. You just need to know where to... pull.\"",
+      "vi": "Nét mặt Macario khẽ căng cứng, nhưng gã vẫn cố tỏ ra thản nhiên. Bạn đã đánh trúng điểm khiến gã mất thăng bằng.\n\n\"Gã nói thế thật sao?\" Gã cười khẽ, rồi nặn ra một nụ cười. \"Gã đó hẳn tin tưởng ngài lắm.\"\n\n\"Thấy chưa, thuyền trưởng? Cứ làm theo sự dẫn dắt của tôi là sẽ có kết quả ngay. Con người chẳng phức tạp đến thế đâu. Chỉ cần biết nên... giật dây ở chỗ nào thôi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuMacarioPostCadenGreetingEnraged": {
+      "en": "After a brief wait, Macario appears before you.\n\n\"Oh captain, captain, captain. That didn't go very well, did it.\" He shakes his head. \"You didn't follow my advice, did you.\"\n\nHe holds very still now. \"You tried to get clever, didn't you. Do you see what happens when you try to be clever? All you had to do was follow instructions.\"\n\nThe muscles under his skin tighten, and he draws in breath to speak...",
+      "vi": "Sau một lát chờ đợi, Macario xuất hiện trước mặt bạn.\n\n\"Ôi thuyền trưởng, thuyền trưởng, thuyền trưởng. Chuyện chẳng diễn ra suôn sẻ lắm nhỉ.\" Gã lắc đầu. \"Ngài đã không làm theo lời khuyên của tôi, phải không.\"\n\nGã ngồi im phăng phắc. \"Ngài định giở trò khôn lỏi, phải không. Ngài thấy hậu quả khi cố tỏ ra khôn lỏi chưa? Tất cả những gì ngài cần làm chỉ là tuân theo chỉ dẫn thôi.\"\n\nCác thớ cơ dưới lớp da gã căng cứng lại, và gã hít một hơi chuẩn bị lên tiếng...",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

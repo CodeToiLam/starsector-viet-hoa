@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_188",
+    "count": 31
+  },
+  "items": {
+    "cpcBlurb1": {
+      "en": "\"I have a few nanoforge slots opening up due to a canceled order. You could arrange for a custom production job; ships, weapons, you name it.\"",
+      "vi": "\"Tôi đang có vài suất nanoforge trống vì một đơn hàng bị hủy. Bạn có thể đặt gia công theo yêu cầu; tàu chiến, vũ khí, gì cũng được.\""
+    },
+    "cpcOfferOption1": {
+      "opts_en": [
+        "Ask about the surplus nanoforge production opportunity."
+      ],
+      "opts_vi": [
+        "Hỏi về cơ hội đặt sản xuất nanoforge dư thừa"
+      ]
+    },
+    "cpcBlurb2": {
+      "en": "\"Due to a shift in strategic outlook, the navy has been left with some canceled nanoforge production slots- and a hole to fill in the budget. We could arrange a custom order of military-grade products, provided you cover the fees.\"",
+      "vi": "\"Do thay đổi về định hướng chiến lược, hải quân đang bị dư lại vài suất sản xuất nanoforge bị hủy - và một lỗ hổng ngân sách cần lấp. Chúng tôi có thể nhận gia công trang bị chuẩn quân sự theo đơn, miễn là bạn chịu chi phí.\""
+    },
+    "cpcOfferOption2": {
+      "opts_en": [
+        "Ask about the surplus military-grade nanoforge production opportunity"
+      ],
+      "opts_vi": [
+        "Hỏi về cơ hội đặt sản xuất nanoforge chuẩn quân sự dư thừa"
+      ]
+    },
+    "cpcBlurb4": {
+      "en": "\"Some, ah, friends of mine have procured access to a supply of military-grade ships and weapons. I could cut you in on a deal.\"",
+      "vi": "\"Vài, à, người bạn của tôi vừa kiếm được đường tiếp cận một lô tàu và vũ khí chuẩn quân sự. Tôi có thể để bạn tham gia một phần.\""
+    },
+    "cpcOfferOption4": {
+      "opts_en": [
+        "Ask about the military-grade arms procurement opportunity"
+      ],
+      "opts_vi": [
+        "Hỏi về cơ hội mua sắm vũ khí chuẩn quân sự"
+      ]
+    },
+    "cpcBlurbBar1": {
+      "en": "A well-dressed $cpc_manOrWoman seems to be arguing with a TriPad about a canceled nanoforge order and the need to fill some production slots as soon as possible.",
+      "vi": "Một $cpc_manOrWoman ăn mặc lịch sự dường như đang cãi vã với một chiếc TriPad về một đơn hàng nanoforge bị hủy và nhu cầu lấp đầy các suất sản xuất càng sớm càng tốt."
+    },
+    "cpcOfferOptionBar1": {
+      "opts_en": [
+        "Talk to the well-dressed $cpc_manOrWoman who needs to sell production slots"
+      ],
+      "opts_vi": [
+        "Bắt chuyện với $cpc_manOrWoman ăn mặc lịch sự đang cần bán suất sản xuất"
+      ]
+    },
+    "cpcBlurbBar2": {
+      "en": "At a private table, a $cpc_manOrWoman in uniform complains to another patron about how the ordnance department left them with unfilled nanoforge production slots- and a hole in the budget.",
+      "vi": "Ở một bàn riêng, một $cpc_manOrWoman mặc quân phục đang phàn nàn với một vị khách khác về việc cục quân giới để lại cho họ một đống suất sản xuất nanoforge trống - kèm một lỗ hổng ngân sách."
+    },
+    "cpcOfferOptionBar2": {
+      "opts_en": [
+        "Talk to the $cpc_manOrWoman in uniform about selling you those military nanoforge production slots"
+      ],
+      "opts_vi": [
+        "Bắt chuyện với $cpc_manOrWoman mặc quân phục về việc mua lại các suất sản xuất nanoforge quân sự"
+      ]
+    },
+    "cpcBlurbBar4": {
+      "en": "In a smoky booth flanked by bodyguards sits a $cpc_manOrWoman who you recognize as a notorious black market arms dealer.",
+      "vi": "Trong một buồng đầy khói thuốc, hai bên là vệ sĩ, có một $cpc_manOrWoman mà bạn nhận ra ngay là một tay lái súng chợ đen khét tiếng."
+    },
+    "cpcOfferOptionBar4": {
+      "opts_en": [
+        "Talk to the arms dealer about buying illegal weapons"
+      ],
+      "opts_vi": [
+        "Nói chuyện với tay lái súng về việc mua vũ khí lậu"
+      ]
+    },
+    "cpcOfferTextContact1": {
+      "en": "\"The slots are valid for up to $cpc_maxCapacity credits worth of industrial production capacity, and I'll let you use them for a very reasonable $cpc_costPercent of base cost. You would have to provide your own blueprints, of course.\"\n\n$HeOrShe gives you a million-credit smile and says, \"It's a good opportunity, captain.\"",
+      "vi": "\"Các suất này cho phép sản xuất công nghiệp tối đa trị giá $cpc_maxCapacity credits, và tôi sẽ để bạn dùng với mức giá rất hợp lý là $cpc_costPercent chi phí gốc. Tất nhiên bạn phải tự cung cấp bản vẽ thiết kế.\"\n\nHọ nở một nụ cười đáng giá cả triệu credits rồi nói: \"Cơ hội tốt đấy, thuyền trưởng.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chọn từ các bản vẽ thiết kế của bạn",
+        "Từ chối"
+      ]
+    },
+    "cpcOfferTextBar1": {
+      "en": "As you approach, the well-dressed $manOrWoman abruptly concludes their comms-call, and sensing your approach, looks you over with an assessor's eye.\n\n\"Captain, I presume,\" $heOrShe says, offering the next seat. \"And I presume you overheard my conversation so let me waste no time in laying out terms.\"\n\n\"You have needs; starships, weapons, and so on. I can provide access to $cpc_maxCapacity credits worth of nanoforge production and I'm willing to input your orders at $cpc_costPercent of base cost. You would have to provide your own blueprints, of course.\"",
+      "vi": "Khi bạn bước tới, $manOrWoman ăn mặc lịch sự đó đột ngột kết thúc cuộc gọi liên lạc, cảm nhận có người lại gần liền đánh giá bạn từ trên xuống dưới bằng ánh mắt của một tay thẩm định.\n\n\"Chắc là thuyền trưởng nhỉ,\" họ nói, chỉ ghế bên cạnh. \"Và tôi đoán bạn đã lỡ nghe thấy cuộc nói chuyện của tôi, nên tôi sẽ đi thẳng vào điều khoản cho đỡ mất thời gian.\"\n\n\"Bạn có nhu cầu; tàu vũ trụ, vũ khí, và nhiều thứ khác. Tôi có thể cung cấp quyền sử dụng $cpc_maxCapacity Credits công suất nanoforge và sẵn sàng nhập đơn đặt hàng của bạn với mức $cpc_costPercent chi phí gốc. Tất nhiên bạn sẽ phải tự cung cấp bản vẽ thiết kế.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chọn từ các bản vẽ thiết kế của bạn",
+        "Từ chối"
+      ]
+    },
+    "cpcOfferTextContact2": {
+      "en": "\"I'm not here to make a sales pitch, captain, so I shall simply state the terms then let you decide. $cpc_maxCapacity credits worth of military-grade nanoforge production at $cpc_costPercent of base cost with delivery of product within $cpc_days days. You can take the slots and provide your own blueprints, or we can input the order under my authority, in which case you would use mine. One or the other.\"",
+      "vi": "\"Tôi không ở đây để chào hàng, thuyền trưởng, nên tôi sẽ nêu thẳng điều khoản rồi để bạn tự quyết. $cpc_maxCapacity credits công suất sản xuất nanoforge chuẩn quân sự với mức $cpc_costPercent chi phí gốc, giao hàng trong vòng $cpc_days ngày. Bạn có thể lấy các suất đó và tự nộp bản vẽ thiết kế, hoặc chúng tôi nhập đơn dưới thẩm quyền của tôi - khi đó bạn dùng bản vẽ của tôi. Một trong hai.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "See what blueprints they have available",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chọn từ các bản vẽ thiết kế của bạn",
+        "Xem các bản vẽ họ đang có sẵn",
+        "Từ chối"
+      ]
+    },
+    "cpcOfferTextBar2": {
+      "en": "\"The other patron shakes their head and stands as you approach, making a civilian attempt at a salute as they leave.\n\nThe $personRank rolls $hisOrHer eyes then offers you a place at the table. \"You're interested in the production slots, captain\" $heOrShe says without greeting.\n\n\"It's beneath my dignity to make a sales pitch, so I shall simply state the terms. $cpc_maxCapacity credits worth of military-grade nanoforge production at $cpc_costPercent of base cost. Delivery of product within $cpc_days days. You can take the slots and provide your own blueprints, or we can input the order under my authority, in which case you would use mine. One or the other.\"",
+      "vi": "Vị khách kia lắc đầu đứng dậy khi bạn bước tới, cố gắng chào kiểu quân đội theo cách dân sự trước khi rời đi.\n\nViên $personRank đảo mắt một cái rồi mời bạn ngồi vào bàn. \"Bạn đang quan tâm đến mấy suất sản xuất đó hả, thuyền trưởng,\" họ nói chẳng buồn chào hỏi.\n\n\"Chào hàng không phải phong cách của tôi, nên tôi chỉ nêu thẳng điều khoản. $cpc_maxCapacity credits công suất sản xuất nanoforge chuẩn quân sự với mức $cpc_costPercent chi phí gốc. Giao hàng trong vòng $cpc_days ngày. Bạn có thể lấy các suất này và dùng bản vẽ của riêng bạn, hoặc chúng tôi nhập đơn dưới thẩm quyền của tôi và dùng bản vẽ của tôi. Một trong hai.\"",
+      "opts_en": [
+        "Make a selection from your own blueprints",
+        "See what blueprints they have available",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chọn từ các bản vẽ thiết kế của bạn",
+        "Xem các bản vẽ họ đang có sẵn",
+        "Từ chối"
+      ]
+    },
+    "cpcOfferTextContact4": {
+      "en": "\"My supplier can provide access to custom production of up to $cpc_maxCapacity credits worth of rare ships and weapons of great interest to a collector such as yourself. Discretion doesn't come cheap of course, and there's the matter of finders' fees and certain bureaucrats to... \" $heOrShe pauses, considering, \"...encourage to mind their other duties, let's say. Oh, and delivery of product is guaranteed within $cpc_days days.\"\n\n\"I can get you a good deal here - let's call it a mere $cpc_costPercent of base cost. Just say the word and I can give you a little manifest we've put together.\"",
+      "vi": "\"Nhà cung cấp của tôi có thể nhận gia công tối đa $cpc_maxCapacity credits các mẫu tàu và vũ khí hiếm mà một nhà sưu tầm như bạn hẳn sẽ rất thích thú. Tất nhiên sự kín đáo không hề rẻ, lại còn phí môi giới và một số quan chức cần phải...\" họ ngừng lại cân nhắc, \"...được khích lệ để tập trung vào nhiệm vụ khác, cứ coi như vậy đi. À, hàng được cam kết giao trong vòng $cpc_days ngày.\"\n\n\"Tôi có thể cho bạn một giá hời đấy - cứ tính là $cpc_costPercent chi phí gốc thôi. Chỉ cần gật đầu, tôi sẽ đưa bạn xem danh mục nhỏ mà chúng tôi đã tổng hợp.\"",
+      "opts_en": [
+        "Make a selection",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chọn một mục",
+        "Từ chối"
+      ]
+    },
+    "cpcOfferTextBar4": {
+      "en": "As you approach, the bodyguards' attention focuses like the sweep of a capship targeting array- the arms dealer stands them down with a flick of $hisOrHer hand.\n\n\"You must know who I am, and I know why you're here,\" $heOrShe says. \"Let us talk, like friends.\" The arms dealer leans in, and a privacy field blurs around the booth, muffling outside sound. The smoke of a trendy drug-stick starts to fill the bubble due to dampened atmospheric motion.\n \n\"I can supply custom construction of up to $cpc_maxCapacity credits worth of rare ships and weapons, at a very reasonable $cpc_costPercent of base cost. I guarantee delivery of product within $cpc_days days, and absolute discretion.\"\n\n$HeOrShe slides a battered TriPad over the table, \"It never hurt to look.\" ",
+      "vi": "Khi bạn tiến tới, ánh mắt đám vệ sĩ khóa chặt vào bạn như cụm radar ngắm bắn của một chiếc Capital - tay lái súng phất tay nhẹ bảo họ lùi lại.\n\n\"Bạn chắc biết tôi là ai, và tôi cũng biết sao bạn tới đây,\" người đó nói. \"Như những người bạn, hãy nói chuyện nhé.\" Tay lái súng nhoài người tới, một trường bảo mật lập tức làm mờ khung cảnh quanh buồng, bóp nghẹt mọi âm thanh từ bên ngoài. Khói từ một điếu ma túy thời thượng bắt đầu lan kín vòm trường vì luồng khí bên trong gần như đứng yên.\n\n\"Tôi có thể nhận gia công các mẫu tàu và vũ khí hiếm trị giá tối đa $cpc_maxCapacity Credits, với mức giá rất phải chăng là $cpc_costPercent chi phí gốc. Tôi đảm bảo giao hàng trong vòng $cpc_days ngày, và kín đáo tuyệt đối.\"\n\nNgười đó trượt một chiếc TriPad cũ kỹ qua mặt bàn: \"Xem qua cũng đâu mất gì.\"",
+      "opts_en": [
+        "Examine the TriPad",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Xem chiếc TriPad",
+        "Từ chối"
+      ]
+    },
+    "cpcOfferTextBarCoilGun": {
+      "en": "As you approach, the  $manOrWoman slams down a datapad just a bit too abruptly and produces a long, drawn-out sigh of frustration.\n\n\"Idiots,\" $heOrShe mutters.",
+      "vi": "Khi bạn bước tới, $manOrWoman đó đập mạnh chiếc datapad xuống bàn hơi quá tay rồi thở dài một hơi dài đầy bực bội.\n\n\"Lũ ngu xuẩn,\" người đó lầm bầm.",
+      "opts_en": [
+        "\"Is this a bad time?\"",
+        "\"Idiots. Me? Can't stand 'em.\"",
+        "\"Have a moment to discuss business?\"",
+        "Take a step back, and look around again"
+      ],
+      "opts_vi": [
+        "\"Tôi đến không đúng lúc à?\"",
+        "\"Lũ ngu xuẩn à? Tôi cũng không chịu nổi chúng.\"",
+        "\"Có rảnh chút nào để bàn chuyện làm ăn không?\"",
+        "Lùi lại một bước và đảo mắt nhìn quanh lần nữa"
+      ]
+    },
+    "cpcOfferTextBarCoilGun1a": {
+      "en": "$HeOrShe looks up. \"Always, with these people.\"",
+      "vi": "Họ ngước lên. \"Lúc nào chả vậy, với đám người này.\""
+    },
+    "cpcOfferTextBarCoilGun1b": {
+      "en": "$HeOrShe manages an insincere smile at your remark.",
+      "vi": "Họ gượng cười trước câu nói của bạn."
+    },
+    "cpcOfferTextBarCoilGun1c": {
+      "en": "A deep breath, and then the rant comes out.\n\n\"It's a coilgun! You can see the coils! Some absolute idiot Domain procurement committee asked for a magnetically-accelerated slug cannon and slapped the name 'railgun' on the thing when they were delivered a coilgun. It's a simple fix, but now we're stuck with this... scientifically, physically, totally inaccurate name. Forever!\"\n\n\"I swear, this is why the Gate System failed. Know-nothing bureaucrats who wouldn't correct a simple error because they don't think it's important. But. This. Is. Important.\"\n\nThese last words are punctuated by $hisOrHer finger striking the table like metallic slugs accelerated by a series of magnetic coils.",
+      "vi": "Người đó hít sâu rồi tuôn ra một tràng.\n\n\"Nó là coilgun! Nhìn bằng mắt thường cũng thấy mấy cuộn dây! Một cái ủy ban mua sắm Domain ngu hết thuốc chữa nào đó đòi một khẩu pháo bắn đạn tăng tốc bằng từ trường, rồi khi nhận hàng coilgun lại dán thẳng cái nhãn 'railgun' lên đó. Sửa lại dễ ợt thôi, nhưng giờ cả đám cứ bị dính chặt với cái tên... sai khoa học, sai vật lý, sai bét này. Mãi mãi!\"\n\n\"Tôi thề đấy, chính vì mấy chuyện này mà Gate System mới sụp đổ. Một lũ quan chức mù tịt không chịu sửa một lỗi đơn giản vì nghĩ nó không quan trọng. Nhưng. Chuyện. Này. Quan. Trọng.\"\n\nNhững từ cuối được nhấn bằng ngón tay gõ xuống mặt bàn mạnh như viên đạn kim loại bị tăng tốc qua một chuỗi cuộn dây từ trường.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "cpcOfferTextBarCoilGun2": {
+      "en": "\"Coil!\" one hand slaps down on the table, \"Rail!\" the other, on the other side. \"Circle! Line! It's not difficult!\" $HeOrShe is shouting now, earning looks from across the bar.\n\n\"Apart from, yes yes, certain classes of hybrid, alternative and exotic design-classes, it is as clear as night and day! Am I not right?!\" $HeOrShe fixes you with $hisOrHer eyes bright with righteous anger.",
+      "vi": "\"Coil!\" một bàn tay đập xuống bàn, \"Rail!\" tay kia đập phía đối diện. \"Hình tròn! Đường thẳng! Khó hiểu lắm sao!\" Giờ họ đã hét toáng lên, khiến mấy bàn khác khắp quán bar phải ngoái lại nhìn.\n\n\"Trừ mấy cái thiết kế lai, biến thể hay kỳ dị ra, thì nó rõ như ban ngày! Tôi nói có đúng không hả?!\" Họ nhìn bạn chằm chằm, đôi mắt sáng rực ngọn lửa chính nghĩa.",
+      "opts_en": [
+        "\"Sure. So are you selling any ra- coilguns?\"",
+        "\"Absolutely! It's vital to correct people about these things.\"",
+        "\"I, uh, prefer to let the experts sort it out.\""
+      ],
+      "opts_vi": [
+        "\"Phải rồi. Thế bạn có bán khẩu ra- à không, coilgun nào không?\"",
+        "\"Hoàn toàn đúng! Chỉnh lý những chuyện này là cực kỳ cần thiết.\"",
+        "\"À, tôi thì thích để các chuyên gia tự giải quyết với nhau hơn.\""
+      ]
+    },
+    "cpcOfferTextBarCoilGun3a": {
+      "en": "$HeOrShe gives you a look, then retrieves and unlocks $hisOrHer datapad. It seems undamaged.",
+      "vi": "Họ liếc bạn một cái, rồi cầm lại và mở khóa chiếc datapad. Có vẻ nó vẫn chưa hỏng."
+    },
+    "cpcOfferTextBarCoilGun3b": {
+      "en": "$HeOrShe nods heartily to a fellow appreciator of the important things in life then retrieves $hisOrHer datapad. It seems undamaged.",
+      "vi": "Họ gật đầu hào sảng với một người đồng điệu hiểu được giá trị của những điều cốt lõi trong cuộc đời, rồi cầm lấy chiếc datapad. Có vẻ nó vẫn chưa hỏng."
+    },
+    "cpcOfferTextBarCoilGun3c": {
+      "en": "$HeOrShe shakes $hisOrHer head at the ignorance of the world, then retrieves and unlocks $hisOrHer datapad. It seems undamaged.",
+      "vi": "Họ lắc đầu ngao ngán trước sự dốt nát của thế giới, rồi cầm lại và mở khóa chiếc datapad. Có vẻ nó vẫn chưa hỏng."
+    },
+    "cpcOfferTextBarCoilGun4": {
+      "en": "The arms dealer taps a command and a privacy field blurs the rest of the bar, muffling its murmur.\n \n\"Right. I can supply custom construction of up to $cpc_maxCapacity credits worth of rare ships and weapons, at a very reasonable $cpc_costPercent of base cost. I guarantee delivery of product within $cpc_days days, and absolute discretion.\" $HeOrShe glances up to give you a hard look, \"I'm also very exacting about technical details.\"\n\n$HeOrShe sighs one more time, some degree of tension leaving $hisOrHer body, then slides the battered datapad over, \"See if there is anything to your taste.\"",
+      "vi": "Người buôn vũ khí bấm một lệnh, khiến trường bảo mật làm mờ phần còn lại của quán bar và át tiếng rì rầm xung quanh.\n\n\"Được rồi. Tôi có thể nhận gia công tàu và vũ khí hiếm trị giá tối đa $cpc_maxCapacity Credits, với giá rất phải chăng, chỉ bằng $cpc_costPercent giá gốc. Tôi đảm bảo giao hàng trong vòng $cpc_days ngày và tuyệt đối kín đáo.\" Họ ngước lên nhìn bạn sắc lẹm. \"Tôi cũng rất khắt khe về chi tiết kỹ thuật đấy.\"\n\nHọ thở dài thêm lần nữa, cơ thể dường như bớt căng thẳng, rồi đẩy chiếc datapad cũ kỹ qua bàn. \"Xem có món nào vừa mắt không.\"",
+      "opts_en": [
+        "Examine the TriPad",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Xem chiếc TriPad",
+        "Từ chối"
+      ]
+    },
+    "psbBlurb": {
+      "en": "\"The local pirates have been getting out of hand and it's cutting into profits. We're willing to offer special incentives if you could hunt some down.\"\nOR\n\"There's been an increase in local pirate activity and I'm unsatisfied with the official response. I've decided to offer a special bounty to trusted individuals who can assist with this problem.\"\nOR\n\"The pirates have established a base nearby and their raids are simply bad for business. I could extend special bounty terms if you help us contain them.\"",
+      "vi": "\"Bọn Pirates quanh đây đang ngày càng lộng hành, ăn mòn lợi nhuận của chúng tôi. Chúng tôi sẵn sàng chi thêm thù lao đặc biệt nếu anh có thể truy lùng vài hạm đội của chúng.\"\nOR\n\"Hoạt động của bọn Pirates tại khu vực này đang tăng vọt và tôi chẳng hài lòng gì với cách xử lý của chính quyền. Tôi quyết định treo một khoản tiền thưởng đặc biệt cho những ai đáng tin cậy có thể giải quyết vấn đề này.\"\nOR\n\"Bọn Pirates đã dựng căn cứ ngay gần đây và những vụ đột kích của chúng đang phá hỏng công việc làm ăn. Tôi có thể mở ra một hợp đồng truy nã đặc biệt nếu anh giúp chúng tôi kìm chân chúng.\""
+    },
+    "psbOfferOption": {
+      "opts_en": [
+        "Ask about the special pirate fleet bounty"
+      ],
+      "opts_vi": [
+        "Hỏi về lệnh truy nã đặc biệt nhắm vào một hạm đội Pirates"
+      ]
+    },
+    "psbBlurbBar": {
+      "en": "A $psb_manOrWoman is motioning to a news feed, haranguing an officer in the local navy patrol uniform about the increased pirate raids.",
+      "vi": "Một $psb_manOrWoman đang chỉ tay lên màn hình bản tin, lớn tiếng chất vấn một sĩ quan mặc quân phục tuần tra địa phương về nạn đột kích của Pirates ngày càng gia tăng."
+    },
+    "psbOfferOptionBar": {
+      "opts_en": [
+        "Talk to the $psb_manOrWoman haranguing the official about the increased pirate raids"
+      ],
+      "opts_vi": [
+        "Bắt chuyện với $psb_manOrWoman đang trách móc viên sĩ quan về nạn đột kích của Pirates"
+      ]
+    }
+  }
+}

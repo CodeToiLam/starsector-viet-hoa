@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_161",
+    "count": 16
+  },
+  "items": {
+    "gaDataBluff1": {
+      "en": "The pirate captain stumbles on $hisOrHer words, confused by the confidence of your bluff. You remind $himOrHer that while Tri-Tachyon pays excellent bonuses for work performed to specifications, they have been known to take rather extreme punitive measures against those who break contracts and endanger important investments.\n\nYou stick to your story, creating believable details on the fly, and manage to take $himOrHer in completely.\n\n\"I, yes, ... you!,\" the pirate captain gestures angrily at some underling, \"Get the fuel and supplies transferred NOW.\" $HeOrShe turns back to the display, sulking \"Please, just don’t tell the boss about this.\"",
+      "vi": "Thuyền trưởng hải tặc ấp úng, rối trí trước sự tự tin trong màn lừa bịp của bạn. Bạn nhắc nhở rằng dù Tri-Tachyon trả thưởng rất hậu cho những ai làm đúng yêu cầu, họ cũng nổi tiếng với những biện pháp trừng phạt cực kỳ tàn khốc dành cho kẻ phá vỡ hợp đồng và gây nguy hiểm cho các khoản đầu tư quan trọng.\n\nBạn bám sát kịch bản, bịa ra những chi tiết thuyết phục ngay tại chỗ, và thành công lừa trọn đối phương.\n\n\"Tôi, vâng, ... mày kia!,\" thuyền trưởng hải tặc chỉ tay tức giận vào một tên thuộc hạ, \"Chuyển nhiên liệu và vật tư qua NGAY.\" Đối phương quay lại màn hình, gương mặt xịu xuống \"Làm ơn, đừng kể với sếp chuyện này.\"",
+      "opts_en": [
+        "\"I won't, I promise.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ không nói đâu, hứa đấy.\""
+      ]
+    },
+    "gaDABlurb": {
+      "en": "\"The $gaDA_department team has requested retrieval of an object of scientific interest from a derelict ship near $gaDA_starName.\"",
+      "vi": "\"Nhóm $gaDA_department yêu cầu thu hồi một vật thể phục vụ nghiên cứu khoa học từ một xác tàu vô chủ gần $gaDA_starName.\""
+    },
+    "gaDAOfferOption": {
+      "opts_en": [
+        "Ask about the scientific object retrieval mission"
+      ],
+      "opts_vi": [
+        "Hỏi về nhiệm vụ thu hồi vật thể khoa học"
+      ]
+    },
+    "gaDAMissionTextBasic": {
+      "en": "\"The $gaDA_department team needs you to pop on over to the $gaDA_systemName, that’s $gaDA_dist light-years away, to retrieve, um,\" he squints at a datapad, \"'$gaDA_widget' from a derelict ship.\"\n\n\"I guess it’s in the ship? Or maybe the cargo? It says here they have a pretty good idea of exactly where it is within the hull itself, anyway. This should be simple, right?\"\n\nHe pauses briefly. \"Oh, the payment! Once you return the $gaDA_widgetNoArticle to the Academy, the finance office will pay you $gaDA_reward credits.\"",
+      "vi": "\"Nhóm $gaDA_department cần bạn ghé qua hệ sao $gaDA_systemName, cách đây $gaDA_dist năm ánh sáng, để thu hồi, à...\" vị học giả nheo mắt nhìn vào datapad, \"'$gaDA_widget' từ một xác tàu trôi dạt.\"\n\n\"Tôi đoán nó nằm trong con tàu? Hay trong khoang hàng? Dù sao thì ở đây ghi họ nắm khá rõ vị trí của nó ngay trong thân tàu rồi. Việc này chắc đơn giản thôi, đúng không?\"\n\nVị học giả ngừng lại một chút. \"Ồ, tiền thù lao! Khi bạn mang $gaDA_widgetNoArticle về Academy, phòng tài chính sẽ trả bạn $gaDA_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Nhận nhiệm vụ",
+        "Từ chối"
+      ]
+    },
+    "gaDAMissionTextRemnants": {
+      "en": "Academician Sebestyen's eyes go wide as he reads over the datapad, then he quickly looks back to you. \n\nHe puts on a bright smile. \"This will be simple, they know exactly where to find the, um,\" $heOrShe looks back to the datapad, brow creased, \"'$gaDA_widgetNoArticle' in the target’s hull. Just send a salvage crew, get the thing, and off you go! And that’s in the $gaDA_systemName, just $gaDA_dist light-years, there and back with,” a few taps on a different datapad, \"around $gaDA_fuel units of fuel for your fleet.\" The academician shifts uncomfortably, as if $heOrShe doesn’t want to deliver bad news.",
+      "vi": "Mắt Học giả Sebestyen mở tròn khi đọc lướt qua chiếc datapad, rồi vội vàng ngước nhìn bạn.\n\nVị học giả nở một nụ cười tươi rói. \"Việc này sẽ đơn giản thôi, họ biết chính xác chỗ để tìm, à,\" ánh mắt lại cúi xuống datapad, mày nhíu lại, \"'$gaDA_widgetNoArticle' bên trong thân tàu mục tiêu. Chỉ cần cử một đội trục vớt xuống, lấy món đồ ra, rồi về thôi! Nó nằm ở hệ sao $gaDA_systemName, chỉ cách $gaDA_dist năm ánh sáng, cả đi lẫn về hết khoảng,\" vài cú chạm vào chiếc datapad khác, \"$gaDA_fuel đơn vị nhiên liệu cho hạm đội của bạn.\" Vị học giả nhúc nhích đầy bối rối, như thể không muốn báo tin xấu.",
+      "opts_en": [
+        "\"And?\""
+      ],
+      "opts_vi": [
+        "\"Còn gì nữa?\""
+      ]
+    },
+    "gaDAMissionTextRemnants2": {
+      "en": "\"And. Well, the last expedition they sent. Um. The last transmission said something about 'hostile AI warships'. Maybe.\" $HeOrShe drops $hisOrHer voice, \"We're not supposed to talk about it. Officially, I mean. But it could be ... maybe dangerous? That’s why this one pays more than usual - $gaDA_reward credits. You can handle it, right?\" Academician $personLastName resumes $hisOrHer previous volume \"- And everything will be fine! Just get in, retrieve the object, and return it to the Academy.\"",
+      "vi": "\"Thì là. Chuyến thám hiểm trước đó họ cử đi. À. Bản tin cuối cùng có nhắc gì đó về 'tàu chiến AI thù địch'. Có lẽ vậy.\" Giọng nói hạ thấp xuống, \"Chúng tôi không được phép bàn tán chuyện đó. Ý tôi là về mặt chính thức. Nhưng nó có thể ... hơi nguy hiểm chăng? Chính vì thế mà vụ này trả cao hơn bình thường - $gaDA_reward Credits. Bạn lo được mà, phải không?\" Học giả $personLastName lấy lại giọng điệu bình thường \"- Và mọi thứ sẽ ổn cả thôi! Chỉ cần tiến vào, thu hồi vật thể, rồi mang về cho Academy.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Nhận nhiệm vụ",
+        "Từ chối"
+      ]
+    },
+    "gaDAMissionReturn": {
+      "en": "\"Oh, you found that thing the $gaDA_department Department was so worried about, um- '$gaDA_widget', of course.\"\n\n$HeOrShe rolls $hisOrHer eyes, \"You wouldn't believe how bothersome they've been about it. This is wonderful, I'll get your payment transferred immediately.\"\nOR\nAcademician $personLastName glances between the two datapads he's holding, one in each hand.\n\n\"Captain, you have no idea how worried $gaDA_department was about this, um.\" He considers for a moment, \"'$gaDA_widget', that's what it was! They'll be absolutely delighted when I let them know you found it!\"\n\n\"First though, I'll let the finance office know to release your payment.\" ",
+      "vi": "\"Ồ, bạn tìm thấy cái thứ mà Khoa $gaDA_department lo sốt vó rồi à, à - '$gaDA_widget', tất nhiên rồi.\"\n\nVị học giả đảo mắt, \"Bạn không tin nổi họ đã làm phiền tôi thế nào đâu. Tuyệt vời quá, tôi sẽ cho chuyển tiền công cho bạn ngay lập tức.\"\nOR\nHọc giả $personLastName liếc qua liếc lại giữa hai chiếc datapad trên tay, mỗi tay một chiếc.\n\n\"Thuyền trưởng, bạn không hình dung nổi $gaDA_department đã lo lắng đến mức nào về cái, à...\" Ngừng lại nghĩ một lát, \"'$gaDA_widget', đúng rồi, nó đấy! Họ sẽ mừng phát điên lên khi tôi báo tin bạn đã tìm thấy nó!\"\n\n\"Nhưng trước tiên, tôi sẽ báo phòng tài chính giải ngân tiền công cho bạn.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaDADerelictHostilesNear": {
+      "en": "Your $shipOrFleet makes a pass by the derelict, allowing your sensors officer to give it a cursory scan. Identity of target is verified positive, but with hostiles nearby you can't safely run a deep scan or dispatch salvage teams to investigate and find $gaDA_widget.",
+      "vi": "$shipOrFleet của bạn lướt ngang qua xác tàu vô chủ, để sĩ quan cảm biến quét sơ bộ. Danh tính mục tiêu đã được xác nhận chính xác, nhưng khi địch còn lởn vởn gần đây, bạn không thể an toàn quét sâu hay cử đội trục vớt thăm dò để tìm $gaDA_widget.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaDADerelictBasic1": {
+      "en": "Your $shipOrFleet intercepts the derelict. Your sensors officer runs a full-spectrum active scan, noting outgassing and signs of residual heat. This is a fresh hulk, as derelicts go. You order telemetry logged to the mission report file for the Academy; they love extra data, and it'll prove you've done the job.\n\nYour operations chief oversees the dispatch of salvage teams as they perform a clean, efficient breach and survey of the hulk. The mission target is missing from its position in the experiment team's project spec, but a young, green spacer follows signs of elevated radiation and soon discovers the $gaDA_widgetNoArticle in a secondary lab space.\n\nYour ops chief meets your eyes and gives a gruff nod. Success. The target is packaged and extracted in record time; all that remains is to return it to the Galatia Academy.",
+      "vi": "$shipOrFleet của bạn tiếp cận xác tàu vô chủ. Sĩ quan cảm biến chạy một lượt quét chủ động toàn phổ, ghi nhận dấu hiệu rò khí và nhiệt dư. Tính theo mặt bằng xác tàu thì con này còn khá mới. Bạn ra lệnh lưu dữ liệu đo xa vào hồ sơ báo cáo cho Academy; họ rất thích dữ liệu bổ sung, và nó cũng là bằng chứng bạn đã hoàn thành công việc.\n\nTrưởng ban tác chiến giám sát các đội trục vớt thực hiện phá vỡ và khảo sát xác tàu gọn gàng, hiệu quả. Mục tiêu nhiệm vụ không còn ở vị trí ghi trong hồ sơ dự án của nhóm thí nghiệm, nhưng một thủy thủ trẻ non kinh nghiệm đã lần theo dấu vết bức xạ tăng cao và sớm tìm thấy $gaDA_widgetNoArticle trong một phòng thí nghiệm phụ.\n\nTrưởng ban tác chiến chạm mắt bạn rồi khẽ gật đầu. Thành công. Mục tiêu được đóng gói và đưa ra trong thời gian kỷ lục; việc còn lại chỉ là mang nó về Galatia Academy.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaDADerelictBasic2": {
+      "en": "Your $shipOrFleet intercepts the derelict. Your sensors officer runs a deep active-scan, noting rad-hot volumes and structure damage. This is a fresh, warm hulk, as derelicts go. Your ops chief sees the look you are about to give and orders the salvage teams to bring extra work-drones for the hot sectors.\n\nYou follow the sweep of salvage teams through the hulk, flicking through display feeds of dead passageways clouded by ghostly debris. The mission target is exactly where it was supposed to be, but you suspect the glaze of carbon-silica on the facing wall was not an intended byproduct of the experiment. The $gaDA_widgetNoArticle appears to be largely intact.\n\nYour ops chief personally oversees packaging and extraction of the target. All that remains is to return it to the Galatia Academy.",
+      "vi": "$shipOrFleet của bạn tiếp cận xác tàu vô chủ. Sĩ quan cảm biến thực hiện quét chủ động sâu, ghi nhận nhiều khu vực nhiễm xạ cao và hư hại kết cấu. So với các xác tàu khác, con này còn mới và vẫn ấm nhiệt. Trưởng ban tác chiến bắt được ánh mắt bạn sắp đưa ra liền lệnh cho đội trục vớt mang thêm drone lao động để vào các khu vực nhiễm xạ.\n\nBạn theo dõi các đội trục vớt càn quét xác tàu qua luồng hình ảnh truyền về từ những hành lang chết phủ đầy mảnh vỡ mờ ảo. Mục tiêu nhiệm vụ nằm đúng vị trí dự kiến, nhưng bạn nghi lớp men carbon-silica bám trên bức vách đối diện không phải sản phẩm phụ nằm trong kế hoạch của thí nghiệm. $gaDA_widgetNoArticle có vẻ vẫn còn khá nguyên vẹn.\n\nTrưởng ban tác chiến đích thân giám sát việc đóng gói và thu hồi mục tiêu. Việc còn lại chỉ là mang nó về Galatia Academy.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaDADerelictPiratesTookItStart": {
+      "en": "As you approach the derelict your sensors officer points out signs that you're not the first to visit. Outgassing and debris around the target’s hull match the profile of a recent salvage operation.\n\n\"More like a smash and grab,\" growls your ops chief. Whoever got here first was not a professional judging by the slipshod breaching cuts and tangle of discarded equipment.\n\nYou send out a salvage team, and they perform a sweep with cautious efficiency. Your mission target is missing, but they do find something unexpected: a leaky suit crudely bolted to a bulkhead, occupant unconscious. The victim of some punishment, evidently. They’re cut free then placed in a quarantined bulkhead while a medic attempts to revive them.",
+      "vi": "Khi bạn tiếp cận xác tàu vô chủ, sĩ quan cảm biến chỉ ra những dấu hiệu cho thấy bạn không phải người đầu tiên ghé thăm. Luồng khí rò rỉ và mảnh vỡ quanh thân tàu mục tiêu trùng khớp với dấu vết của một vụ trục vớt gần đây.\n\n\"Giống một vụ đập phá cướp giật hơn,\" trưởng ban tác chiến gầm gừ. Bất kể kẻ nào đến trước cũng chẳng phải dân chuyên nghiệp, cứ nhìn những vết cắt phá cẩu thả và đống thiết bị vứt bừa bãi là biết.\n\nBạn cử một đội trục vớt xuống để càn quét thận trọng và hiệu quả. Mục tiêu nhiệm vụ đã biến mất, nhưng họ tìm thấy một thứ ngoài dự tính: một bộ đồ bảo hộ bị rò khí được bắt vít sơ sài vào vách ngăn, bên trong là một người đang bất tỉnh. Hiển nhiên là nạn nhân của một kiểu trừng phạt nào đó. Họ cắt dây giải thoát rồi đưa nạn nhân vào khoang cách ly để nhân viên y tế tìm cách cứu tỉnh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaDADerelictContPirates": {
+      "en": "The victim is thankful and eager to talk- and definitely a pirate. You watch through a holofeed as a story comes out about being left behind due to a perceived transgression which, \"-the others got talking and decided just 'cause they didn't like me much that I was the one to blame. I didn't do a thing to deserve it!\"\n\nAll of your questions are answered at the cost of only breathable air, a hot meal, and a bulb of spirits.\n\nIt becomes clear that these pirates knew something special was on the derelict and came here looking for it. They were also caching supplies nearby, so it's likely they'll head there before trying to sell their treasure. If your fleet travels at high speed, you might just catch the pirates before they get away.",
+      "vi": "Nạn nhân tỏ ra biết ơn và rất nóng lòng muốn kể lể - và chắc chắn là một tên hải tặc. Bạn theo dõi qua màn hình hologram khi câu chuyện dần hé lộ: hắn bị bỏ lại vì một tội lỗi nào đó bị quy chụp, mà \"- mấy đứa kia bàn tán với nhau rồi quyết định chỉ vì chúng không ưa tôi lắm nên đổ hết lên đầu tôi. Tôi đâu có làm gì nên tội!\"\n\nMọi câu hỏi của bạn đều được giải đáp chỉ với cái giá là chút không khí thở được, một bữa ăn nóng và một bình rượu.\n\nRõ ràng đám Pirates này biết có thứ gì đó đặc biệt trên xác tàu và tìm đến để lấy. Chúng cũng đang giấu tiếp tế gần đây, nên nhiều khả năng sẽ ghé đó trước khi đem bán chiến lợi phẩm. Nếu hạm đội của bạn di chuyển tốc độ cao, bạn có thể bắt kịp chúng trước khi chúng cao chạy xa bay.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaDADerelictContPirates2": {
+      "en": "All that remains is what is to be done with the unfortunate pirate who seems grateful and claims to have been wronged, but is any pirate out here really innocent? Could they be a security risk?",
+      "vi": "Điều duy nhất còn lại là nên xử lý thế nào với tên hải tặc xui xẻo này - kẻ trông có vẻ biết ơn và một mực kêu oan. Nhưng giữa vùng biển sao này liệu có tên hải tặc nào thực sự vô tội? Liệu hắn có phải là mối đe dọa an ninh?",
+      "opts_en": [
+        "Pirates can't be trusted. Return them to the leaky ship.",
+        "Give them a chance to prove themselves. (+1 crew)"
+      ],
+      "opts_vi": [
+        "Không thể tin hải tặc. Trả hắn về con tàu rò khí đó.",
+        "Cho hắn một cơ hội chứng minh bản thân. (+1 thủy thủ)"
+      ]
+    },
+    "gaDADerelictTakeInPirate": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaDADerelictScavengerStart": {
+      "en": "You approach the derelict. Your sensors officer quickly points out signs that you're not the first to have found it: Outgassing and debris around the target’s hull match the profile of a recent salvage operation. \"... And they were professionals,\" growls your ops chief with more than a hint of respect. Whoever got here first made efficient breaching cuts at key access points, leaving only a neat net of lines secured to borer-pitons favored by deep-space salvage rats.\n\nYou send out a salvage team knowing what they'll find, and they perform their sweep with cautious efficiency. Your mission target is missing; you order the team's telemetry and holo feeds to be attached to the mission file as proof that you performed this job for the Academy to the best of your ability.",
+      "vi": "Bạn tiếp cận xác tàu vô chủ. Sĩ quan cảm biến lập tức chỉ ra dấu vết cho thấy có kẻ đến trước: luồng khí rò rỉ và mảnh vỡ quanh thân tàu trùng khớp với một đợt trục vớt gần đây. \"... Và chúng là dân chuyên nghiệp,\" trưởng ban tác chiến gầm gừ, giọng thoáng nể trọng. Kẻ đi trước đã cắt mở các điểm tiếp cận then chốt cực kỳ gọn ghẽ, chỉ để lại mạng lưới dây cáp neo vào mấy chiếc chốt khoan dân đào xác tàu ưa dùng.\n\nBạn vẫn cử đội trục vớt xuống dù đoán trước kết quả, và họ lục soát con tàu thật thận trọng, gọn gàng. Mục tiêu nhiệm vụ đã biến mất; bạn lệnh đính kèm dữ liệu đo xa cùng hình ảnh holo của đội vào hồ sơ để chứng minh mình đã dốc hết sức cho nhiệm vụ của Academy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaDADerelictScavengerCont": {
+      "en": "\"Captain.\" Your operations chief calls attention to an active screen displaying the residual heat around the breaching cuts. \"They're still hot. We might be able to catch the scavengers who made these cuts.\"\n\nYour mind races, putting a plan together. If you burn fast toward the closest jump-point - their logical destination, possibly after spending more time in-system - you might just catch the scavengers before they jump for hyperspace. Perhaps they can be persuaded to give up the piece you're looking for.",
+      "vi": "\"Thuyền trưởng.\" Trưởng ban tác chiến gọi sự chú ý của bạn tới một màn hình đang hiển thị nhiệt dư quanh các vết cắt phá. \"Chúng vẫn còn nóng. Chúng ta có thể đuổi kịp đám nhặt xác đã tạo ra những vết cắt này.\"\n\nĐầu bạn nảy số kế hoạch thật nhanh. Nếu tăng tốc burn về phía jump-point gần nhất - đích đến hợp lý của chúng, có thể sau khi nán lại thêm chút trong hệ sao - bạn có thể tóm được đám nhặt xác trước khi chúng nhảy vào Hyperspace. Biết đâu có thể thuyết phục chúng giao nộp món đồ bạn đang tìm.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    }
+  }
+}

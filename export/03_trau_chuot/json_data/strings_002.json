@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "source": "data/strings/strings.json",
+    "mode": "polish_current",
+    "part": "strings_002",
+    "count": 59
+  },
+  "items": {
+    "fleetInteractionDialog.enemyShipBoardable": {
+      "en": "Your forces are preparing to begin salvage operations, when suddenly an enemy ship's systems come back online. A quick scan picks up $numLifeSigns lifesign(s) on board.",
+      "vi": "Lực lượng của bạn đang chuẩn bị trục vớt thì đột nhiên một tàu địch khởi động lại hệ thống. Máy quét nhanh phát hiện $numLifeSigns dấu hiệu sự sống trên tàu."
+    },
+    "fleetInteractionDialog.engageBoardableDisabled": {
+      "en": "Your forces engage the enemy ship, and a few well-placed shots quickly neutralize it.",
+      "vi": "Lực lượng của bạn tấn công con tàu địch, chỉ vài phát bắn chuẩn xác đã nhanh chóng vô hiệu hóa nó."
+    },
+    "fleetInteractionDialog.engageBoardableDestroyed": {
+      "en": "Your forces engage the enemy ship. A huge explosion blanks out the viewscreens shortly after a few shots impact its damaged hull, and all that's left when visuals come back online is a slowly expanding ball of debris.",
+      "vi": "Lực lượng của bạn tấn công con tàu địch. Một vụ nổ lớn làm trắng màn hình chỉ sau vài loạt đạn trúng thân tàu hư hại; khi hình ảnh trở lại chỉ còn một đám mảnh vỡ đang tan rã chậm rãi."
+    },
+    "fleetInteractionDialog.engageBoardableEscaped": {
+      "en": "Your forces move to engage the enemy ship, but its crew is able to bring the drive field back online at the last moment and it manages to get away.",
+      "vi": "Lực lượng của bạn lao vào đánh chặn, nhưng thủy thủ đoàn địch kịp kích hoạt trường động lực vào phút chót và thoát thân."
+    },
+    "fleetInteractionDialog.letBoardableGo": {
+      "en": "Your forces stand down and let the enemy ship get away.",
+      "vi": "Lực lượng của bạn hạ súng và để con tàu địch rời đi."
+    },
+    "fleetInteractionDialog.boardingTaskForceSelectedOneShip": {
+      "en": "On receiving its orders, $boardingTaskForceShips moves in to approach the enemy ship.",
+      "vi": "Nhận lệnh, $boardingTaskForceShips tiến lại áp sát con tàu địch."
+    },
+    "fleetInteractionDialog.boardingTaskForceSelectedMultiple": {
+      "en": "On receiving their orders, $boardingTaskForceShips move in to approach the enemy ship.",
+      "vi": "Nhận lệnh, $boardingTaskForceShips tiến lại áp sát con tàu địch."
+    },
+    "fleetInteractionDialog.boardingApproachDock": {
+      "en": "A hard dock with the enemy hull is established and the assault teams quickly override the security systems on airlocks and blast temporary access points in weakened sections of the hull.",
+      "vi": "Tổ tàu cập mạn trực tiếp vào thân địch; các đội đột kích nhanh chóng bẻ khóa cửa áp suất và đặt mìn phá lỗ xuyên qua những mảng giáp yếu."
+    },
+    "fleetInteractionDialog.boardingApproachLaunch": {
+      "en": "Assault teams are launched from about a kilometer out and approach the hull in waves, using personal propulsion systems to brake on the final approach. The defenders have an opportunity to fire on the landing forces with impunity until enough teams land to push inside the hull.",
+      "vi": "Các tổ đột kích được phóng ra từ khoảng cách một kilomet, dùng bộ đẩy cá nhân để giảm tốc khi tiếp cận. Bên phòng thủ có cơ hội nã đạn thoải mái cho đến khi đủ quân bám được vào thân tàu."
+    },
+    "fleetInteractionDialog.boardingOutcomeSelfDestruct": {
+      "en": "As your assault teams start to overcome resistance inside the enemy ship, it self-destructs. Most of the men and women in the boarding party are killed by the explosion.",
+      "vi": "Ngay khi đội đột kích bắt đầu áp đảo bên trong, con tàu địch kích hoạt tự hủy. Phần lớn chiến sĩ trong tổ đổ bộ đã thiệt mạng trong vụ nổ."
+    },
+    "fleetInteractionDialog.boardingOutcomeShipLost": {
+      "en": "The $boardingTaskForceShipName is destroyed.",
+      "vi": "Con $boardingTaskForceShipName bị phá hủy."
+    },
+    "fleetInteractionDialog.boardingOutcomeShipDamaged": {
+      "en": "The $boardingTaskForceShipName is seriously damaged.",
+      "vi": "Con $boardingTaskForceShipName bị hư hại nghiêm trọng."
+    },
+    "fleetInteractionDialog.boardingOutcomeTaskForceLost": {
+      "en": "The entire task force docked with the enemy ship is destroyed.",
+      "vi": "Toàn bộ tổ tàu cập mạn cùng tàu địch đã bị phá hủy."
+    },
+    "fleetInteractionDialog.boardingOutcomeTaskForceLostPartial": {
+      "en": "Some of the ships docked with the enemy ship when it exploded are destroyed, while the rest take serious damage.",
+      "vi": "Một số tàu cập mạn khi tàu địch phát nổ đã bị phá hủy, số còn lại hư hại nặng."
+    },
+    "fleetInteractionDialog.boardingOutcomeTaskForceDamaged": {
+      "en": "Fortunately, none of the ships in the task force are destroyed.",
+      "vi": "May mắn là không có con tàu nào trong tổ đột kích bị phá hủy."
+    },
+    "fleetInteractionDialog.boardingOutcomeSuccess": {
+      "en": "After overcoming all organized resistance and sweeping every compartment, the commander of the boarding party reports the enemy ship secured and ready to accept a prize crew.",
+      "vi": "Sau khi dẹp sạch mọi sự chống cự có tổ chức và rà soát từng khoang, chỉ huy đội đột kích báo cáo đã kiểm soát con tàu địch, sẵn sàng đón thủy thủ đoàn tiếp quản."
+    },
+    "fleetInteractionDialog.boardingOutcomeTooDamaged": {
+      "en": "After overcoming all organized resistance and sweeping every compartment, the commander of the boarding party reports the enemy ship secured. Unfortunately, collateral damage from the fighting has crippled core ship systems beyond repair.",
+      "vi": "Sau khi dẹp sạch mọi sự chống cự có tổ chức và rà soát từng khoang, chỉ huy đội đột kích báo cáo đã chiếm được tàu địch. Đáng tiếc là giao tranh đã phá hỏng các hệ thống lõi không thể sửa chữa."
+    },
+    "fleetInteractionDialog.boardingOutcomeEscape": {
+      "en": "The entrenched enemy forces are able to hold back your assault teams long enough to finish engine repairs and get away.",
+      "vi": "Quân địch cố thủ thành công, cầm chân đủ lâu để hoàn tất sửa chữa động cơ và chạy thoát."
+    },
+    "fleetInteractionDialog.boardingCleanEscapeMissedLaunch": {
+      "en": "At the last moment, the enemy ship regains propulsion and is able to alter its trajectory enough to avoid most of the incoming attackers, gaining enough time to get away. After a recovery effort, $boardingCrewLost crew and $boardingMarinesLost marine(s) remain unaccounted for.",
+      "vi": "Vào phút chót, tàu địch khôi phục được lực đẩy và bẻ lái đủ để né phần lớn quân đột kích, tranh thủ thời gian thoát thân. Sau khi tìm kiếm, $boardingCrewLost thủy thủ và $boardingMarinesLost thủy quân vẫn mất tích."
+    },
+    "fleetInteractionDialog.boardingNoMarines": {
+      "en": "You have no marines available to conduct boarding operations. Somewhat unhelpfully, an automated system chimes in with a projection that a boarding operation would have zero chance of success.",
+      "vi": "Bạn không có thủy quân (Marines) để tổ chức đổ bộ. Hệ thống tự động báo tỷ lệ thành công bằng 0 - chẳng hữu ích mấy."
+    },
+    "fleetInteractionDialog.boardingProjection": {
+      "en": "You have $marines marine(s) available. According to simulations run by a gamma-level AI, a boarding operation would have a $boardingSuccessChance chance of success.",
+      "vi": "Bạn đang có $marines thủy quân. Theo mô phỏng của AI cấp gamma, tỷ lệ thành công của cuộc đổ bộ vào khoảng $boardingSuccessChance."
+    },
+    "fleetInteractionDialog.boardingCasualtyReport": {
+      "en": "An after-action assessment indicates $boardingMarinesLost marine(s) lost during the fighting.",
+      "vi": "Đánh giá sau hành động cho thấy đã mất $boardingMarinesLost thủy quân trong cuộc giao tranh."
+    },
+    "fleetInteractionDialog.friendlyShipBoardable": {
+      "en": "The crew of one of your disabled ships has effected enough repairs for critical systems to come back online. If it's able to regain propulsion, it might be able to rejoin your fleet.",
+      "vi": "Thủy thủ đoàn trên một tàu bị vô hiệu hóa của bạn đã sửa kịp các hệ thống tối quan trọng. Nếu lấy lại được lực đẩy, nó có thể quay về đội hình."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableDisabled": {
+      "en": "Unfortunately, enemy ships close in and fire a few well-placed shots to eliminate any chance of that.",
+      "vi": "Đáng tiếc, tàu địch áp sát và nã vài phát chuẩn xác, dập tắt mọi hy vọng đó."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableDestroyed": {
+      "en": "Unfortunately, enemy ships close in and fire on it before further repairs could be completed. A stray shot must have collapsed the reactor containment field - the ship explodes, leaving behind a slowly expanding field of debris.",
+      "vi": "Đáng tiếc, tàu địch áp sát và khai hỏa trước khi kịp sửa xong. Một viên đạn lạc hẳn đã làm sập trường chứa lò phản ứng - con tàu nổ tung, chỉ còn lại đám mảnh vỡ trôi dạt."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableEscaped": {
+      "en": "Before the enemy can close in, engine repairs are completed and the ship gets away to rejoin your fleet.",
+      "vi": "Trước khi địch kịp áp sát, động cơ đã sửa xong và con tàu thoát được để trở về hạm đội."
+    },
+    "fleetInteractionDialog.engageFriendlyBoardableLetGo": {
+      "en": "The enemy forces stand down and let the ship complete its repairs and limp away to rejoin your fleet.",
+      "vi": "Quân địch ngừng tấn công, để con tàu hoàn tất sửa chữa và lết về hạm đội."
+    },
+    "fleetInteractionDialog.lastFriendlyShipRepairs": {
+      "en": "You take command of the $boardableShipName, quickly organizing repair teams. If it's able to regain propulsion, you might be able to get away.",
+      "vi": "Bạn tiếp quản con $boardableShipName, khẩn trương điều phối đội sửa chữa. Nếu khôi phục được lực đẩy, bạn vẫn có cơ hội thoát thân."
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableDisabled": {
+      "en": "Unfortunately, enemy ships close in and fire a few well-placed shots to eliminate any chance of that.",
+      "vi": "Đáng tiếc, tàu địch áp sát và nã vài phát chuẩn xác, dập tắt mọi hy vọng đó."
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableDestroyed": {
+      "en": "Unfortunately, enemy ships close in and fire on it before further repairs could be completed. A stray shot must have collapsed the reactor containment field - the ship explodes, leaving behind a slowly expanding field of debris.",
+      "vi": "Đáng tiếc, tàu địch áp sát và khai hỏa trước khi kịp sửa xong. Một viên đạn lạc hẳn đã làm sập trường chứa lò phản ứng - con tàu nổ tung, chỉ còn lại đám mảnh vỡ trôi dạt."
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableEscaped": {
+      "en": "Before the enemy can close in, engine repairs are completed and you're able to get away!",
+      "vi": "Trước khi địch kịp áp sát, động cơ đã sửa xong và bạn đã thoát được!"
+    },
+    "fleetInteractionDialog.lastFriendlyBoardableLetGo": {
+      "en": "The enemy forces stand down and let your ship complete repairs and limp away.",
+      "vi": "Quân địch ngừng tấn công, để con tàu sửa xong và lết rời khỏi chiến trường."
+    },
+    "fleetInteractionDialog.finalOutcomeNoShipsLeft": {
+      "en": "The last thing you remember is the sudden burst of acceleration as the escape pod you're in tears away from your doomed ship.",
+      "vi": "Điều cuối cùng bạn còn nhớ là cú giật gia tốc mạnh khi khoang thoát hiểm lao ra khỏi con tàu sắp nổ tung."
+    },
+    "fleetInteractionDialog.creditsLootedReport": {
+      "en": "Salvage crews are able to recover $creditsLooted credit(s) from CPU cores still active in the wreckage.",
+      "vi": "Các đội trục vớt đã thu hồi được $creditsLooted Credits từ những lõi CPU còn hoạt động trong đống đổ nát."
+    },
+    "fleetInteractionDialog.selectedFlagship": {
+      "en": "You transfer command to $flagship for the upcoming engagement.",
+      "vi": "Bạn chuyển quyền chỉ huy sang $flagship cho trận giao tranh sắp tới."
+    },
+    "fleetInteractionDialog.noSalvageReport": {
+      "en": "There's no salvage to be had.",
+      "vi": "Không có gì để trục vớt."
+    },
+    "fleetInteractionDialog.noSalvageReportPlayerDidNothing": {
+      "en": "Your $playerFleetOrShip does not participate in salvage operations due to its limited contributions throughout the encounter.",
+      "vi": "$playerFleetOrShip của bạn không được tham gia trục vớt vì đóng góp quá ít trong trận đấu."
+    },
+    "fleetInteractionDialog.salvageReportPlayer": {
+      "en": "Your $playerFleetOrShip is able to participate in salvage operations due to its contributions throughout the encounter.",
+      "vi": "$playerFleetOrShip của bạn được tham gia trục vớt nhờ những đóng góp trong trận đấu."
+    },
+    "fleetInteractionDialog.crashMothballSelectedOneShip": {
+      "en": "Your order $crashMothballList to power down all combat systems to avoid the risk of malfunctions during battle. The ship's crew directs all available resources to keep the engines running as smoothly as possible.",
+      "vi": "Bạn ra lệnh cho $crashMothballList tắt toàn bộ hệ thống chiến đấu để tránh hỏng hóc khi vào trận. Thủy thủ đoàn dồn hết tài nguyên để giữ động cơ chạy mượt nhất có thể."
+    },
+    "fleetInteractionDialog.crashMothballSelectedMultiple": {
+      "en": "Your order $crashMothballList to power down all combat systems to avoid the risk of malfunctions during battle. The ship's crews direct all available resources to keep the engines running as smoothly as possible.",
+      "vi": "Bạn ra lệnh cho $crashMothballList tắt toàn bộ hệ thống chiến đấu để tránh hỏng hóc khi vào trận. Thủy thủ đoàn dồn hết tài nguyên để giữ động cơ chạy mượt nhất có thể."
+    },
+    "fleetInteractionDialog.tooltipCrashMothball": {
+      "en": "Some of your ships suffer from low combat readiness and could experience malfunctions during battle.\n\nTheir combat systems can be powered down to avoid malfunctions and allow the ships to make their best speed to escape.",
+      "vi": "Một số tàu của bạn có độ sẵn sàng chiến đấu (CR) thấp và dễ bị trục trặc trong trận.\n\nCó thể tạm tắt toàn bộ hệ thống chiến đấu để tránh hỏng hóc và giúp chúng chạy hết tốc lực rút lui."
+    },
+    "fleetInteractionDialog.tooltipCrashMothballUnavailable": {
+      "en": "All of your ships are ready for combat and do not run the risk of suffering malfunctions.",
+      "vi": "Tất cả tàu của bạn đều sẵn sàng chiến đấu, không có nguy cơ trục trặc."
+    },
+    "fleetInteractionDialog.tooltipPursue": {
+      "en": "Forces a battle in which the disengaging forces attempt to get away.",
+      "vi": "Ép địch đánh một trận khi chúng đang cố gắng rút lui."
+    },
+    "fleetInteractionDialog.tooltipPursueAutoresolve": {
+      "en": "Orders your second-in-command to handle the pursuit. Offers no risk to your ships, but likely less effective than commanding the pursuit yourself.",
+      "vi": "Giao phó chỉ huy tự xử lý cuộc truy đuổi. Không rủi ro cho tàu của bạn, nhưng thường kém hiệu quả hơn tự mình chỉ huy."
+    },
+    "fleetInteractionDialog.tooltipPursueLostLast": {
+      "en": "Your forces were defeated in the last engagement and are unable to pursue.",
+      "vi": "Lực lượng của bạn đã thua hiệp vừa rồi nên không thể truy đuổi."
+    },
+    "fleetInteractionDialog.tooltipPursueStoodDown": {
+      "en": "Your forces stood down after the last engagement and are unable to pursue.",
+      "vi": "Lực lượng của bạn đã nghỉ đánh sau hiệp vừa rồi nên không thể truy đuổi."
+    },
+    "fleetInteractionDialog.tooltipPursueSeriousLosses": {
+      "en": "Your forces took serious losses in the last engagement and are unable to pursue.",
+      "vi": "Lực lượng của bạn chịu tổn thất nặng ở hiệp vừa rồi nên không thể truy đuổi."
+    },
+    "fleetInteractionDialog.tooltipPursueTooSlow": {
+      "en": "The enemy fleet is too fast for your forces to catch up to.",
+      "vi": "Hạm đội địch quá nhanh, lực lượng của bạn không đuổi kịp."
+    },
+    "fleetInteractionDialog.tooltipNoReadyShips": {
+      "en": "None of your ships are combat-ready.",
+      "vi": "Không có con tàu nào sẵn sàng chiến đấu."
+    },
+    "fleetInteractionDialog.tooltipNoPersonnel": {
+      "en": "There are no marines available.",
+      "vi": "Không có thủy quân (Marines) nào khả dụng."
+    },
+    "fleetInteractionDialog.tooltipHarassRetreat": {
+      "en": "Reduces the combat readiness of all disengaging ships as if they were deployed into combat.\n\nAlso slows down your fleet for a while as your forces require time to reorganize after the harassing action.",
+      "vi": "Giảm độ sẵn sàng chiến đấu (CR) của mọi tàu địch đang rút lui như thể chúng vừa ra trận.\n\nĐồng thời làm chậm hạm đội của bạn trong một thời gian do cần sắp xếp lại đội hình sau đợt quấy rối."
+    },
+    "fleetInteractionDialog.tooltipHarassRetreatUnavailable": {
+      "en": "Unable to harass the retreating forces either due to standing down or not having any combat-ready ships.",
+      "vi": "Không thể quấy rối lực lượng rút lui vì đang tạm ngưng hoặc không có tàu sẵn sàng chiến đấu."
+    },
+    "fleetInteractionDialog.tooltipLetThemGoNoPenalty": {
+      "en": "Lets the other fleet leave in peace.\n\nYour fleet does not need to reorganize after the encounter and is not slowed down.",
+      "vi": "Để hạm đội kia rời đi yên ổn.\n\nHạm đội của bạn không cần sắp xếp lại và không bị giảm tốc."
+    },
+    "fleetInteractionDialog.tooltipLetThemGo": {
+      "en": "Lets the other fleet leave in peace.\n\nYour fleet does not need to reorganize after the encounter and is not slowed down.",
+      "vi": "Để hạm đội kia rời đi yên ổn.\n\nHạm đội của bạn không cần sắp xếp lại và không bị giảm tốc."
+    },
+    "fleetInteractionDialog.tooltipEngage": {
+      "en": "Attack the opposing fleet.\n\nIf you inflict enough damage before retreating, you will be able to disengage without being pursued.",
+      "vi": "Tấn công hạm đội đối phương.\n\nNếu gây đủ thiệt hại trước khi rút, bạn sẽ có thể rút lui mà không bị truy đuổi."
+    },
+    "fleetInteractionDialog.tooltipCleanDisengage": {
+      "en": "Ends the battle with no risk of being harried by the opposing fleet.\n\nAs the enemy remains in control of the battlespace, you won't be able to conduct any salvage operations.\n\nIf your fleet hasn't taken any hostile actions, disengaging will not do any damage to your standing with the opposing faction.",
+      "vi": "Kết thúc chạm trán mà không lo bị địch quấy rối khi rút.\n\nVì địch vẫn giữ chiến trường, bạn sẽ không thể trục vớt.\n\nNếu hạm đội chưa hề gây hấn, rút lui sẽ không làm giảm quan hệ với phe đối phương."
+    },
+    "fleetInteractionDialog.tooltipHarrassableDisengage": {
+      "en": "Ends the battle without any risk of pursuit. The opposing fleet may still harry your retreat.\n\nAs the enemy remains in control of the battlespace, you won't be able to conduct any salvage operations.\n\nIf your fleet hasn't taken any hostile actions, disengaging will not do any damage to your standing with the opposing faction.",
+      "vi": "Kết thúc chạm trán mà không lo bị truy đuổi, dù địch vẫn có thể quấy rối lúc bạn rút.\n\nVì địch vẫn giữ chiến trường, bạn sẽ không thể trục vớt.\n\nNếu hạm đội chưa hề gây hấn, rút lui sẽ không làm giảm quan hệ với phe đối phương."
+    },
+    "fleetInteractionDialog.tootipAttemptToDisengage": {
+      "en": "Attempt to retreat from battle. The opposing fleet may pursue and force a battle, or may let you go.\n\nAs the enemy remains in control of the battlespace, you won't be able to conduct any salvage operations.\n\nIf your fleet hasn't taken any hostile actions, disengaging - without damaging any pursuing ships - will do the least damage to your standing with the opposing faction.",
+      "vi": "Cố gắng rút lui khỏi trận đấu. Địch có thể đuổi theo ép đánh hoặc để bạn đi.\n\nVì địch vẫn giữ chiến trường, bạn sẽ không thể trục vớt.\n\nNếu hạm đội chưa hề gây hấn, rút lui mà không làm hại tàu truy đuổi sẽ ít ảnh hưởng đến quan hệ nhất."
+    },
+    "fleetInteractionDialog.tooltipBoardingAction": {
+      "en": "Organize a boarding action. Requires marines and likely to result in serious personnel losses.",
+      "vi": "Tổ chức đột kích đổ bộ. Cần có thủy quân (Marines) và rất dễ thương vong nặng."
+    }
+  }
+}

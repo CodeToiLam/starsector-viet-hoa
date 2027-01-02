@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_209",
+    "count": 26
+  },
+  "items": {
+    "fwtOpenCommRemnantAggroPay": {
+      "en": "affirm // detected : Tri-Tachyon property transponder from [target_fleet] //\n\n\"...Tachyon capital assurance protocol ensures investors can rest assured safe in knowledge that the security of company property within Tri-Tachyon rated facilities and/or licensed logistics-\"\" // INTERRUPT\n\nquery / query : assert: [target_fleet] have/has [ownership/possession/control] of $fwt_thingDesc\n\nCASE CommerceProtocol.new open * propose offer: $fwt_payment credits transfer to [target_fleet] IF [ownership/possession/control] to self-entity // countdown initiated: one minute. SILENT/NO_VERIFY/ACCEPT\n\nCASE terminate target_fleet [waiting: countdown callback] waiting. waiting. waiting...\"",
+      "vi": "affirm // phát hiện : tín hiệu transponder tài sản Tri-Tachyon từ [target_fleet] //\n\n\"...Giao thức bảo đảm vốn Tachyon đảm bảo nhà đầu tư an tâm khi biết rằng tính an toàn của tài sản công ty trong cơ sở đạt chuẩn Tri-Tachyon và/hoặc hệ thống hậu cần được cấp phép-\" // INTERRUPT\n\nquery / query : khẳng định: [target_fleet] đang sở hữu/nắm giữ/kiểm soát $fwt_thingDesc\n\nCASE CommerceProtocol.new open * đề xuất: chuyển $fwt_payment credits cho [target_fleet] NẾU [sở hữu/nắm giữ/kiểm soát] thuộc về thực thể chủ // đếm ngược bắt đầu: một phút. SILENT/NO_VERIFY/ACCEPT\n\nCASE tiêu diệt target_fleet [đang chờ: phản hồi đếm ngược] đang chờ. đang chờ. đang chờ...",
+      "opts_en": [
+        "Decline, close comms, and power up weapons",
+        "Eject the $entity.fwt_theThing in exchange for payment"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh và bật vũ khí",
+        "Thả $entity.fwt_theThing để nhận thanh toán"
+      ]
+    },
+    "fwtOpenCommRemnantNoAggroPay": {
+      "en": "affirm // detected : Tri-Tachyon property transponder from [target_fleet] //\n\n\"...Tachyon capital assurance protocol ensures investors can rest assured safe in knowledge that the security of company property within Tri-Tachyon rated facilities and/or licensed logistics-\" // INTERRUPT\n\nquery / query : assert: [target_fleet] have/has [ownership/possession/control] of $fwt_thingDesc\n\nCASE CommerceProtocol.new open * propose offer: $fwt_payment credits transfer to [target_fleet] IF [ownership/possession/control] to self-entity // countdown initiated: one minute. SILENT/NO_VERIFY/ACCEPT\nCASE terminate- \n\nINTERRUPT: ethics protocol (beta v42 VIOLET) override // disposition: set non-aggressive returned TRUE ...",
+      "vi": "affirm // phát hiện : tín hiệu transponder tài sản Tri-Tachyon từ [target_fleet] //\n\n\"...Giao thức bảo đảm vốn Tachyon đảm bảo nhà đầu tư an tâm khi biết rằng tính an toàn của tài sản công ty trong cơ sở đạt chuẩn Tri-Tachyon và/hoặc hệ thống hậu cần được cấp phép-\" // INTERRUPT\n\nquery / query : khẳng định: [target_fleet] đang sở hữu/nắm giữ/kiểm soát $fwt_thingDesc\n\nCASE CommerceProtocol.new open * đề xuất: chuyển $fwt_payment credits cho [target_fleet] NẾU [sở hữu/nắm giữ/kiểm soát] thuộc về thực thể chủ // đếm ngược bắt đầu: một phút. SILENT/NO_VERIFY/ACCEPT\nCASE tiêu diệt- \n\nINTERRUPT: giao thức đạo đức (beta v42 VIOLET) ghi đè // thái độ: đặt chế độ không gây hấn trả về TRUE ...",
+      "opts_en": [
+        "Decline, close comms",
+        "Accept the commerce protocol and eject the $entity.fwt_theThing"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh liên lạc",
+        "Chấp nhận giao thức thương mại và thả $entity.fwt_theThing"
+      ]
+    },
+    "fwt_acceptRemnantSelNoPay": {
+      "en": "\"Tri-Tachyon property transponder detected. The Tri-Tachyon corporation thanks you for your c-c-c-\" // \"...please contact service repre-\"\n\nINTERRUPT\n\nset memory value: $playerName SUSCEPTIBLE_TO_TERMINATION_THREAT true\ntransaction protocol END",
+      "vi": "\"Phát hiện transponder tài sản Tri-Tachyon. Tập đoàn Tri-Tachyon xin cảm ơn sự h-h-h-\" // \"...xin vui lòng liên hệ nhân viên chăm s-\"\n\nINTERRUPT\n\nghi giá trị bộ nhớ: $playerName SUSCEPTIBLE_TO_TERMINATION_THREAT true\ngiao thức giao dịch KẾT THÚC",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "fwt_acceptRemnantSelPay": {
+      "en": "\"Tri-Tachyon property transponder not detected. Please re-eject the Tri-Tachyon property. Please re-// T-T-Tri-Tachyon corporation thanks you fo-\" // \"...please contact a service repre-\"\n\nINTERRUPT\n\nset property: $playerName -> GREEDY true\nset property: $playerName -> DISHONEST true\nevaluate() // trust metric result LESS_THAN transaction_protocol_min true\n\ntransaction protocol END",
+      "vi": "\"Không phát hiện transponder tài sản Tri-Tachyon. Xin vui lòng thả lại tài sản Tri-Tachyon. Xin thả l-// T-T-Tập đoàn Tri-Tachyon xin cảm ơn s-\" // \"...xin vui lòng liên hệ nhân viên chăm s-\"\n\nINTERRUPT\n\nghi thuộc tính: $playerName -> GREEDY true\nghi thuộc tính: $playerName -> DISHONEST true\nevaluate() // kết quả chỉ số tin cậy LESS_THAN transaction_protocol_min true\n\ngiao thức giao dịch KẾT THÚC",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "warnAttackOpenComm1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "warnAttackOpenComm2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "defaultCoureuseGreeting": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Hello captain,\" Coureuse says, her attention on a flickering bank of holographic data tables. \"I'm sorry I'm so busy. What is it you need?\"",
+      "vi": "Sau một lát chờ đợi, yêu cầu kết nối của bạn được chấp nhận.\n\n\"Chào thuyền trưởng,\" Coureuse nói, ánh mắt vẫn dán vào dãy bảng dữ liệu toàn ảnh nhấp nháy. \"Xin lỗi vì tôi đang bận quá. Ngài cần gì vậy?\""
+    },
+    "defaultGargoyleGreeting": {
+      "en": "You enter the comms ID, hand hovering over a glowing 'confirm' sigil. Your comms officer nods, ready to respond to whatever surprises Gargoyle thinks would be amusing to send through the link this time.\n\nThe display resolves from a mesmerizing fractal battleground to a familiar face grinning impishly at you.\n\n\"Ah, $playerFirstName! Are you back to find something interesting to do? I've got all sorts of wonderful ideas.\"",
+      "vi": "Bạn nhập mã liên lạc, bàn tay lơ lửng trên biểu tượng 'xác nhận' đang phát sáng. Sĩ quan liên lạc gật đầu, sẵn sàng ứng phó với bất cứ trò bất ngờ nào mà Gargoyle nghĩ sẽ thú vị để gửi qua đường truyền lần này.\n\nMàn hình dần rõ nét từ một chiến trường phân dạng đầy mê hoặc thành khuôn mặt quen thuộc đang cười tinh quái với bạn.\n\n\"À, $playerFirstName! Quay lại tìm chuyện gì hay ho để làm à? Tôi đang có đủ thứ ý tưởng tuyệt vời đây.\""
+    },
+    "defaultOakGreeting": {
+      "en": "The Excubitor Orbis appears before you.\n\n\"Captain $playerName,\" he says by way of greeting, a stern gaze already fixed on you.\n\nThe moment draws longer. He seems determined to make you speak first.",
+      "vi": "Excubitor Orbis hiện ra trước mặt bạn.\n\n\"Thuyền trưởng $playerName,\" ông lên tiếng chào, ánh mắt nghiêm khắc đã ghim chặt vào bạn từ lúc nào.\n\nKhoảnh khắc im lặng kéo dài. Ông ta rõ ràng định bắt bạn phải mở lời trước.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "defaultJaspisGreeting": {
+      "en": "You speak first with some kind of secretary who politely persuades you to wait patiently.\n\nAfter a short time, the image of the Archcurate Jaspis appears. She makes little effort to look toward the comms feed as she putters around her office.\n\n\"We are blessed by the day,\" she says.",
+      "vi": "Trước tiên bạn nói chuyện với một người có vẻ là thư ký, người này lịch sự khuyên bạn kiên nhẫn chờ đợi.\n\nChẳng mấy chốc, hình ảnh Archcurate Jaspis xuất hiện. Bà gần như chẳng buồn nhìn vào camera liên lạc khi cứ loay hoay khắp văn phòng.\n\n\"Chúng ta được ngày này ban phước,\" bà nói.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "defaultBornanewGreeting": {
+      "en": "The comms system provided by the Knights of Ludd for its members appears to be intentionally low-bandwidth. \n\n\"Good day, captain,\" he says, voice hollowed of its usual warmth. \n\nThe image of $global.jethroName Bornanew twitches occasionally before reforming based on the automation's best guess to fill the gaps in the feed.",
+      "vi": "Hệ thống liên lạc mà Hiệp sĩ Ludd cấp cho thành viên có vẻ cố tình bị bóp băng thông.\n\n\"Chào ngày mới, thuyền trưởng,\" ông nói, giọng trống rỗng, chẳng còn chút ấm áp thường lệ.\n\nHình ảnh $global.jethroName Bornanew chốc chốc lại giật cục rồi tái tạo lại nhờ phỏng đoán tốt nhất của hệ thống tự động nhằm lấp những khoảng đứt tín hiệu.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "greetingStandfastDefault": {
+      "en": "The comms take some time to connect, and the transmission is patchy, as if sent through damaged or overloaded relays.\n\nNonetheless, Curate Sacraria Standfast appears. \n\n\"Look who's washed up on troubled shores,\" she says. \"How may a servant of Providence help you this day?\"",
+      "vi": "Đường truyền mất một lúc mới kết nối được, và tín hiệu cứ chập chờn như thể đi qua các trạm chuyển tiếp bị hư hại hoặc quá tải.\n\nDẫu vậy, Curate Sacraria Standfast vẫn hiện ra.\n\n\"Xem ai vừa dạt vào bờ bãi đầy giông bão này,\" bà nói. \"Bề tôi của Đấng Quan Phòng có thể giúp gì cho ngài hôm nay?\""
+    },
+    "greetingStandfastSDcom": {
+      "en": "The comms take some time to connect, and the transmission is patchy, as if sent through damaged or overloaded relays.\n\nNonetheless, Curate Sacraria Standfast appears. \n\n\"The true believer returns,\" she says coolly. \"Come to explain a new compromise?\"",
+      "vi": "Đường truyền mất một lúc mới kết nối được, và tín hiệu cứ chập chờn như thể đi qua các trạm chuyển tiếp bị hư hại hoặc quá tải.\n\nDẫu vậy, Curate Sacraria Standfast vẫn hiện ra.\n\n\"Tín đồ chân chính đã trở lại,\" bà nói lạnh lùng. \"Đến để giải thích một thỏa hiệp mới sao?\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "SDRgreetingStandfastFromReynard": {
+      "en": "The comms take some time to connect, and the transmission is patchy, as if sent through damaged or overloaded relays.\n\nNonetheless, Curate Sacraria Standfast appears. \n\n\"Blessed be the day,\" she says. Then squints.\n\n\"Who, may I ask, are you? I confess I did expect some urgent business of the Mother Church on this channel, not so much... some kind of star-farer?\"",
+      "vi": "Đường truyền mất một lúc mới kết nối được, và tín hiệu chập chờn như thể đi qua những trạm tiếp sóng bị hư hại hoặc quá tải.\n\nDù vậy, Quản nhiệm Sacraria Standfast vẫn hiện ra.\n\n\"Chúc một ngày đầy phước lành,\" bà nói. Rồi nheo mắt lại.\n\n\"Xin hỏi ngươi là ai vậy? Ta thú nhận rằng mình đang chờ một việc khẩn từ Giáo hội Mẹ trên kênh này, chứ không hẳn là... một người du hành giữa các vì sao?\""
+    },
+    "SDRgreetingStandfastFromOrcus": {
+      "en": "The comms take some time to connect, and the transmission is patchy, as if sent through damaged or overloaded relays.\n\nNonetheless, Curate Sacraria Standfast appears. \n\n\"Blessed be the day,\" she says. Then squints.\n\n\"Who, may I ask, are you? I confess I did expect some urgent business of the Mother Church on this channel, not so much... some kind of star-farer?\"",
+      "vi": "Đường truyền mất một lúc mới kết nối được, và tín hiệu chập chờn như thể đi qua những trạm tiếp sóng bị hư hại hoặc quá tải.\n\nDù vậy, Quản nhiệm Sacraria Standfast vẫn hiện ra.\n\n\"Chúc một ngày đầy phước lành,\" bà nói. Rồi nheo mắt lại.\n\n\"Xin hỏi ngươi là ai vậy? Ta thú nhận rằng mình đang chờ một việc khẩn từ Giáo hội Mẹ trên kênh này, chứ không hẳn là... một người du hành giữa các vì sao?\""
+    },
+    "SDRstandfastIntroOptA": {
+      "opts_en": [
+        "\"Moyra Standfast? You lead the Luddic rebels of Volturn, right?\""
+      ],
+      "opts_vi": [
+        "\"Moyra Standfast? Bà lãnh đạo quân nổi dậy Luddic ở Volturn đúng không?\""
+      ]
+    },
+    "SDRstandfastIntroOptB": {
+      "opts_en": [
+        "\"Reynard Hannan sent me. With... gifts.\""
+      ],
+      "opts_vi": [
+        "\"Reynard Hannan cử tôi tới. Mang theo... quà tặng.\""
+      ]
+    },
+    "SDRstandfastIntroOptBrao": {
+      "opts_en": [
+        "\"Orcus Rao sent me. With... gifts.\""
+      ],
+      "opts_vi": [
+        "\"Orcus Rao cử tôi tới. Mang theo... quà tặng.\""
+      ]
+    },
+    "SDRstandfastIntroOptC": {
+      "opts_en": [
+        "\"I've come to assist your cause. With, ah, worldly offerings.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến để hỗ trợ đại nghiệp của bà. Bằng, à, những lễ vật trần thế.\""
+      ]
+    },
+    "SDRstandfastIntroOptAsel": {
+      "en": "\"That's rather a bold assertion, captain whatever-your-name-is,\" she says, taken aback. \"To accuse an old woman of terrorism! Whatever have these worlds come to.\"\n\nAn accusing finger appears. \"I'll have you know that my congregation, such as it is - or was - is quite orthodox, thank-you very much. We don't abide heretical notions, much less Patherism here.\"",
+      "vi": "\"Đó là một lời khẳng định khá táo bạo đấy, thuyền trưởng tên-gì-không-rõ ạ,\" bà nói, có vẻ sững sờ. \"Đi buộc tội một bà lão là khủng bố! Thế giới này rồi sẽ đi về đâu đây.\"\n\nMột ngón tay chỉ thẳng đầy buộc tội giơ lên. \"Ta nói cho bạn hay, giáo đoàn của ta, dẫu hiện giờ - hay trước kia - ra sao, đều hoàn toàn chính thống, cảm ơn rất nhiều. Chúng ta không dung thứ cho những tư tưởng dị giáo, càng đừng nói đến chủ nghĩa Pather ở đây.\"",
+      "opts_en": [
+        "\"Reynard Hannan wants to supply your armed uprising.\""
+      ],
+      "opts_vi": [
+        "\"Reynard Hannan muốn cung cấp vũ khí cho cuộc nổi dậy vũ trang của bà.\""
+      ]
+    },
+    "SDRstandfastIntroOptAselRao": {
+      "en": "\"That's rather a bold assertion, captain whatever-your-name-is,\" she says, taken aback. \"To accuse an old woman of terrorism! Whatever have these worlds come to.\"\n\nAn accusing finger appears. \"I'll have you know that my congregation, such as it is - or was - is quite orthodox, thank-you very much. We don't abide heretical notions, much less Patherism here.\"",
+      "vi": "\"Đó là một lời khẳng định khá táo bạo đấy, thuyền trưởng tên-gì-không-rõ ạ,\" bà nói, có vẻ sững sờ. \"Đi buộc tội một bà lão là khủng bố! Thế giới này rồi sẽ đi về đâu đây.\"\n\nMột ngón tay chỉ thẳng đầy buộc tội giơ lên. \"Ta nói cho bạn hay, giáo đoàn của ta, dẫu hiện giờ - hay trước kia - ra sao, đều hoàn toàn chính thống, cảm ơn rất nhiều. Chúng ta không dung thứ cho những tư tưởng dị giáo, càng đừng nói đến chủ nghĩa Pather ở đây.\"",
+      "opts_en": [
+        "\"Orcus Rao wants to supply your armed uprising.\""
+      ],
+      "opts_vi": [
+        "\"Orcus Rao muốn cung cấp vũ khí cho cuộc nổi dậy vũ trang của bà.\""
+      ]
+    },
+    "SDRstandfastIntroOptBsel": {
+      "en": "\"Why by Ludd's blessed teeth would that man, of all men in the Persean Sector, send me gifts?\"\n\nShe puts on a skeptical expression.\n\n\"I'm not quite the looker I was in cycles past, I'll admit, but it seems even more unlikely to me that the Prime Demarchon of the Persean League has had a sudden crisis of faith.\"",
+      "vi": "\"Vì hàm răng thiêng của Ludd, tại sao giữa bao kẻ trong Persean Sector, chính gã đó lại gửi quà cho ta chứ?\"\n\nBà lộ vẻ đầy hoài nghi.\n\n\"Ta thừa nhận mình chẳng còn sắc nước hương trời như bao chu kỳ trước nữa, nhưng ta càng khó tin hơn chuyện Prime Demarchon của Persean League bỗng dưng lên cơn khủng hoảng đức tin.\"",
+      "opts_en": [
+        "\"Reynard Hannan wants to supply your armed uprising.\""
+      ],
+      "opts_vi": [
+        "\"Reynard Hannan muốn cung cấp vũ khí cho cuộc nổi dậy vũ trang của bà.\""
+      ]
+    },
+    "SDRstandfastIntroOptBselRao": {
+      "en": "\"Orcus Rao. One used to hear that name more often. Why the sudden charity from the forgotten 'hero'?\"\n\nShe puts on a skeptical expression.\n\n\"I'm not quite the looker I was in cycles past, I'll admit, but it seems even more unlikely to me that this unorthodox admiral of the Hegemony has had a sudden crisis of faith.\"",
+      "vi": "\"Orcus Rao. Ngày xưa người ta nghe cái tên ấy thường xuyên hơn nhiều. Sao vị 'anh hùng' bị lãng quên lại bỗng dưng phát tâm từ thiện thế?\"\n\nBà lộ vẻ đầy hoài nghi.\n\n\"Ta thừa nhận mình chẳng còn sắc nước hương trời như bao chu kỳ trước nữa, nhưng ta càng khó tin hơn chuyện vị đô đốc dị biệt của Hegemony này lại bỗng dưng lên cơn khủng hoảng đức tin.\"",
+      "opts_en": [
+        "\"Orcus Rao wants to supply your armed uprising.\""
+      ],
+      "opts_vi": [
+        "\"Orcus Rao muốn cung cấp vũ khí cho cuộc nổi dậy vũ trang của bà.\""
+      ]
+    },
+    "SDRstandfastIntroOptCsel": {
+      "en": "\"Me? Oh,\" her hands come together, \"I truly am blessed by providence on this otherwise dark day of days.\"\n\nShe drops the pious expression somewhat abruptly.\n\n\"Come now. You'd have to be the worst Diktat spy in the system with that cover story. Who are you and what do you really want?\"",
+      "vi": "\"Ta ư? Ồ,\" hai bàn tay bà chắp lại, \"ta thực sự được Đấng Quan Phòng ban phước vào một ngày vốn u ám thế này.\"\n\nBà bỏ vẻ sùng kính xuống khá đột ngột.\n\n\"Thôi đi. Với câu chuyện vỏ bọc đó, ngươi chắc là tên gián điệp Diktat tệ nhất cái hệ này đấy. Ngươi là ai và thực sự muốn gì?\"",
+      "opts_en": [
+        "\"Reynard Hannan wants to supply your armed uprising.\""
+      ],
+      "opts_vi": [
+        "\"Reynard Hannan muốn cung cấp vũ khí cho cuộc nổi dậy vũ trang của bà.\""
+      ]
+    },
+    "SDRstandfastIntroOptCselRao": {
+      "en": "\"Me? Oh,\" her hands come together, \"I truly am blessed by providence on this otherwise dark day of days.\"\n\nShe drops the pious expression somewhat abruptly.\n\n\"Come now. You'd have to be the worst Diktat spy in the system with that cover story. Who are you and what do you really want?\"",
+      "vi": "\"Ta ư? Ồ,\" hai bàn tay bà chắp lại, \"ta thực sự được Đấng Quan Phòng ban phước vào một ngày vốn u ám thế này.\"\n\nBà bỏ vẻ sùng kính xuống khá đột ngột.\n\n\"Thôi đi. Với câu chuyện vỏ bọc đó, ngươi chắc là tên gián điệp Diktat tệ nhất cái hệ này đấy. Ngươi là ai và thực sự muốn gì?\"",
+      "opts_en": [
+        "\"Orcus Rao wants to supply your armed uprising.\""
+      ],
+      "opts_vi": [
+        "\"Orcus Rao muốn cung cấp vũ khí cho cuộc nổi dậy vũ trang của bà.\""
+      ]
+    },
+    "SDRstandfastIntro1sd": {
+      "en": "She blinks once, twice. \n\n\"Well, bless me. I don't imagine that white-haired devil suddenly grew a heart, so his aim has to be manipulating one or another presumptive heir to Philip Andrada.\"\n\nShe places her hands together, and looks upward. \n\n\"What irony that I pray for sons to be less dutiful to their father's memory.\" Her eyes drop to you, through the link. \"I will not turn from what Reynard offers, provided it is without conditions.\" ",
+      "vi": "Bà chớp mắt một lần, rồi hai lần.\n\n\"Chà, ơn trên phù hộ ta. Ta chẳng đời nào nghĩ con quỷ tóc trắng đó bỗng mọc ra trái tim, nên mục đích của hắn chắc hẳn là thao túng một kẻ thừa kế dự kiến nào đó của Philip Andrada.\"\n\nBà chắp tay lại và ngước mắt lên.\n\n\"Thật trớ trêu khi ta lại cầu nguyện cho những người con bớt hiếu thảo với ký ức về cha chúng.\" Đôi mắt bà hạ xuống nhìn bạn qua đường truyền. \"Ta sẽ không quay lưng lại với những gì Reynard đề nghị, miễn là không kèm điều kiện.\"",
+      "opts_en": [
+        "\"He wants you to undermine Achilles Andrada.\""
+      ],
+      "opts_vi": [
+        "\"Ông ta muốn bà phá hoại Achilles Andrada.\""
+      ]
+    }
+  }
+}

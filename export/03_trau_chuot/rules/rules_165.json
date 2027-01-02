@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_165",
+    "count": 15
+  },
+  "items": {
+    "gaProbeBlurb": {
+      "en": "\"The $gaProbe_department team needs the instrument package from a probe recovered from $gaProbe_starName and returned to the Academy for analysis.\"",
+      "vi": "\"Nhóm $gaProbe_department cần thu hồi cụm thiết bị đo từ một tàu thăm dò tại $gaProbe_starName và đưa về Viện để phân tích.\""
+    },
+    "gaProbeOfferOption": {
+      "opts_en": [
+        "Ask about the instrument package recovery"
+      ],
+      "opts_vi": [
+        "Hỏi về nhiệm vụ thu hồi cụm thiết bị đo"
+      ]
+    },
+    "gaProbeMissionTextBasic1": {
+      "en": "\"Right right right, so this one says $gaProbe_department needs the instrument package from a probe recovered and returned. Hmm. They sent it to the $gaProbe_starName system to study, um, $gaProbe_celestialObjectNameWithType. It doesn't say here what it was for exactly, just that they need it back.\"\n\nSebestyen sees the look you're giving him. \"I know, I know. You're not just here to fetch packages. But this really is important. It's cutting-edge science! It benefits us all!\" He furrows his brow. \"Somehow. Probably.\"\n\n\"So not the whole thing, just the instrument package right? It's small and won't take up any cargo space, I promise. And, good news here, the bursar has authorized a payment of $gaProbe_reward credits for recovery. So what do you think?\"",
+      "vi": "\"Phải, phải, phải, để xem... bản này ghi nhóm $gaProbe_department cần thu hồi cụm thiết bị đo trên một đầu dò rồi mang về. Hmm. Họ phóng nó tới hệ $gaProbe_starName để nghiên cứu, à, $gaProbe_celestialObjectNameWithType. Ở đây không ghi rõ để làm gì, chỉ bảo cần lấy lại.\"\n\nSebestyen bắt gặp ánh mắt của bạn. \"Tôi biết, tôi biết. Thuyền trưởng đâu chỉ tới đây để nhặt bưu kiện. Nhưng chuyện này quan trọng thật đấy. Khoa học mũi nhọn mà! Nó mang lại lợi ích cho tất cả chúng ta!\" Ông chau mày. \"Kiểu gì đó. Chắc thế.\"\n\n\"Không cần kéo cả con tàu về đâu, chỉ cụm thiết bị thôi, đúng không? Nhỏ gọn lắm, không tốn khoang hàng, tôi hứa đấy. À, tin vui đây, phòng tài vụ duyệt chi $gaProbe_reward Credits cho chuyến thu hồi này. Thuyền trưởng thấy sao?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaProbeMissionTextBasic2": {
+      "en": "\"So.\" You generally expect a pleading look at the end of the spiel, not the start.\n\n\"You're a professional. A space captain. Highly skilled! Leadership, command, initiative! These are all essential, because it's dangerous out there. Even if, uh. Well, $gaProbe_department needs the instrument package from a probe sent to the $gaProbe_starName system recovered. It's $gaProbe_dist light-years away. And I know what you're thinking, you're not a packet-minder who fetches packages.\"\n\n\"But this is science!\" Sebestyen slams his datapad down, surprising himself. \"It's important! It can save the Sector from a fall into, into, some kind of new dark age!\"\n\n\"Plus,\" he says, calming down now, \"the bursar has authorized payment of $gaProbe_reward credits.\"",
+      "vi": "\"Thế là...\" Thường thì bạn hay thấy ánh mắt nài nỉ ở cuối bài diễn thuyết, chứ không phải ngay từ đầu.\n\n\"Thuyền trưởng là một chuyên gia. Một chỉ huy vũ trụ. Kỹ năng xuất sắc! Khả năng lãnh đạo, chỉ huy, chủ động! Tất cả những thứ đó đều tối cần thiết, vì ngoài kia đầy rẫy hiểm nguy. Dù là, ừ... thì nhóm $gaProbe_department đang cần thu hồi cụm thiết bị đo từ một tàu thăm dò được phóng đến hệ $gaProbe_starName. Nó cách đây $gaProbe_dist năm ánh sáng. Và tôi biết thuyền trưởng đang nghĩ gì, mình đâu phải tay giao hàng chuyên đi gom kiện.\"\n\n\"Nhưng đây là vì khoa học!\" Sebestyen đập mạnh chiếc datapad xuống bàn, khiến chính ông cũng giật mình. \"Việc này hệ trọng lắm! Nó có thể cứu cả Sector khỏi sa lầy vào, vào... một thời kỳ đen tối mới nào đó!\"\n\n\"Với lại,\" ông nói, lúc này đã bình tĩnh hơn, \"phòng tài vụ đã duyệt khoản chi trả $gaProbe_reward Credits.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaProbePrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, preventing you from sending an EVA team to examine the probe.",
+      "vi": "Một hạm đội thù địch gần đó đang bám sát mọi động tĩnh của bạn, khiến bạn không thể triển khai đội EVA để kiểm tra tàu thăm dò.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaProbeObjectInteractionBasic": {
+      "en": "Your $shipOrFleet approaches the probe, finding it exactly where Academician Sebestyen's specifications told you it would be. \n\n\"Small power source, active,\" your sensors officer reports. \"No debris. Nav ping returns normal. Everything looks clean, $playerSirOrMadam.\"\n\nThe salvage team maneuvers to the probe and you watch the displays flare as a few clean cuts are made through the probe hull. Within minutes the job is done and the salvage team returned with the Academy's instrument package in tow.",
+      "vi": "$shipOrFleet của bạn tiếp cận tàu thăm dò, nó nằm chính xác tại tọa độ mà Học giả Sebestyen đã cung cấp.\n\n\"Nguồn năng lượng nhỏ, đang hoạt động,\" sĩ quan cảm biến báo cáo. \"Không có mảnh vỡ. Tín hiệu dẫn đường phản hồi bình thường. Mọi thứ đều sạch sẽ, $playerSirOrMadam.\"\n\nĐội trục vớt cơ động về phía tàu thăm dò, và bạn nhìn màn hình lóe sáng khi vài đường cắt gọn gàng xuyên qua lớp vỏ. Chỉ trong vài phút, công việc hoàn tất và đội trục vớt quay về cùng cụm thiết bị đo của Viện.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaProbeObjectInteractionScavenger": {
+      "en": "Your $shipOrFleet approaches the probe, finding it exactly where Academician Sebestyen's specifications told you it would be. \n\n\"$PlayerSirOrMadam,\" your sensors officer's tone tells you that it is not good news, \"The probe shell is empty. However...\" \n\nThe main bridge display lights up, showing temperature readings on cut-marks; a small spray of debris whose trajectory can be reversed to a point; slowly dissipating clouds of close-maneuvering propellant. The story these signs tell is clear: a scavenger was here, and very recently.\n\nYour nav officer speaks up, \"$PlayerSirOrMadam, if we burn now for the closest jump-point, we might be able to catch them.\"",
+      "vi": "$shipOrFleet của bạn tiếp cận tàu thăm dò, nó nằm chính xác tại tọa độ mà Học giả Sebestyen đã cung cấp.\n\n\"$PlayerSirOrMadam,\" giọng sĩ quan cảm biến cho bạn biết đây chẳng phải tin lành, \"lớp vỏ tàu thăm dò đã trống rỗng. Tuy nhiên...\"\n\nMàn hình chính trên đài chỉ huy sáng lên, hiển thị thông số nhiệt độ trên các vết cắt; một đám mảnh vỡ nhỏ mà quỹ đạo có thể lần ngược về một điểm duy nhất; những đám mây nhiên liệu cơ động tầm gần đang tan dần. Dấu vết đã quá rõ ràng: một thợ nhặt rác vừa ghé qua đây, rất gần đây thôi.\n\nSĩ quan dẫn đường lên tiếng: \"$PlayerSirOrMadam, nếu chúng ta bung Burn tới jump-point gần nhất ngay bây giờ, có khi vẫn kịp đuổi theo chúng.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp": {
+      "en": "Your $shipOrFleet approaches the probe, finding it exactly where Academician Sebestyen's mission specs told you it would be. What is odd, however, are the derelict ships and debris field surrounding the probe's position.\n\nSensor sweeps confirm that the derelicts are indeed derelict and that they are recent; well within the probe's mission operation period. You order all stations to alert, and order further active scans of the entire volume with all telemetry logged to the mission file.",
+      "vi": "$shipOrFleet của bạn tiếp cận tàu thăm dò, nó nằm chính xác tại tọa độ mà tài liệu nhiệm vụ của Học giả Sebestyen đã chỉ định. Tuy nhiên, điều kỳ lạ là những xác tàu và bãi mảnh vỡ vây quanh vị trí của nó.\n\nCác đợt quét cảm biến xác nhận những xác tàu này đều là tàu hoang và chỉ mới bị phá hủy gần đây, hoàn toàn nằm trong thời gian hoạt động của tàu thăm dò. Bạn ra lệnh đưa tất cả các vị trí vào trạng thái báo động, đồng thời quét chủ động toàn bộ khu vực và lưu toàn bộ dữ liệu đo xa vào hồ sơ nhiệm vụ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp1": {
+      "en": "Reports come in from your bridge crew; sensors, tactical, and ops- a small fleet seems to have been torn apart by highly energetic discharge. Weapons fire? Maybe. But maybe not. Did two groups of scavengers fight over right-of-recovery? Did one fleet turn on itself? It does happen.\n\nDid the probe defend itself with some Domain-era ultratech?\n\n\"$PlayerSirOrMadam,\" your ops chief draws your attention from the reports spread across your display, \"I recommend we pull the $shipOrFleet back to safe distance before EVA.\"",
+      "vi": "Báo cáo từ tổ đài chỉ huy lần lượt gửi về; cảm biến, chiến thuật và tác chiến - một hạm đội nhỏ dường như đã bị xé toạc bởi một luồng xả năng lượng cực lớn. Hỏa lực vũ khí ư? Có thể. Nhưng cũng có thể không phải. Hai nhóm thợ nhặt rác đã giao tranh để giành quyền trục vớt chăng? Hay một hạm đội tự quay súng bắn lẫn nhau? Chuyện đó không phải hiếm.\n\nHay chính tàu thăm dò đã tự vệ bằng thứ siêu công nghệ nào đó từ thời Domain?\n\n\"$PlayerSirOrMadam,\" sĩ quan tác chiến kéo sự chú ý của bạn khỏi chồng báo cáo trên màn hình, \"tôi đề nghị chúng ta rút $shipOrFleet về khoảng cách an toàn trước khi triển khai EVA.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp2": {
+      "en": "The salvage team maneuvers from a trio of carrier drones toward the probe, calling and confirming their approach as you follow their progress. Static crackles in waves across the feed displays on the bridge. Interference from the probe, probably.\n\n\"Report contact.\" The salvage team coordinates readings with your ops chief. Lines are secured to the probe's hull and equipment deployed.\n\n\"Torch ready, making the cut.\" Another wave of static. \n\nYour ops chief exchanges an expressionless look with you as the salvage team breaches the probe casing.",
+      "vi": "Đội trục vớt cơ động từ ba chiếc drone chuyên chở về phía tàu thăm dò, liên tục báo cáo và xác nhận quá trình tiếp cận khi bạn theo dõi họ. Nhiễu sóng rè lên từng đợt trên các màn hình giám sát tại đài chỉ huy. Có lẽ do sóng gây nhiễu từ tàu thăm dò.\n\n\"Báo cáo tiếp xúc.\" Đội trục vớt đối chiếu thông số với sĩ quan tác chiến. Dây neo được cố định vào vỏ tàu thăm dò và thiết bị bắt đầu được triển khai.\n\n\"Đèn cắt sẵn sàng, tiến hành cắt.\" Lại một đợt nhiễu sóng nữa.\n\nSĩ quan tác chiến trao đổi một ánh nhìn lạnh tanh với bạn ngay khi đội trục vớt khoan thủng lớp vỏ ngoài.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp3": {
+      "en": "Your sensors officer cuts in suddenly, \"Advise ops, we see neutrino surge in target. Geometric rise, eight-k tick period.\" \n\nYour ops chief zooms a display into a holo of the instrument package, panning rapidly through a series of highlighted subsystems and annotated conduits. The chief overrides comms to give a precise set of technical instructions in short authoritative barks, receiving confirms as each step is carried out. \"Execute.\" \n\nThe comms roar with white noise, and the over-shoulder display feed flares to static.",
+      "vi": "Sĩ quan cảm biến đột ngột chen vào: \"Báo tác chiến, phát hiện xung neutrino tăng vọt tại mục tiêu. Tăng theo cấp số nhân, chu kỳ tám-nghìn nhịp.\"\n\nSĩ quan tác chiến phóng to hình chiếu holo của cụm thiết bị đo, lướt nhanh qua hàng loạt phân hệ được đánh dấu và các đường dẫn có chú thích. Ông chiếm quyền kênh liên lạc để phát ra một loạt chỉ thị kỹ thuật ngắn gọn, chuẩn xác và đầy uy quyền, nhận xác nhận sau từng bước. \"Thực thi.\"\n\nKênh liên lạc gầm lên tiếng nhiễu trắng, và màn hình hình ảnh truyền từ vai lính trục vớt lóe sáng rồi chỉ còn nhiễu hạt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeObjectInteractionBlewUp4": {
+      "en": "The noise recedes. \"Report confirm.\" \n\nThe over-shoulder display feed re-focuses on the salvage team amid a small cloud of expanding volatiles. One figure is applying sealant to another as a damaged cutting torch drifts on an equipment line. \"Report blue-five minor suit damage. Integrity good.\"\n\nThe after-action report draws an unclear picture. The instrument package was building up some kind of energy discharge only to be interrupted when your salvors cut off main power. Damage was minimal. Nonetheless, you consider that the Galatia Academy could have given some - or indeed any - warning of this possibility. You make a note to bring up the matter of a hazard bonus with Academician Sebestyen.",
+      "vi": "Tiếng ồn dịu dần. \"Báo cáo xác nhận.\"\n\nMàn hình truyền hình từ vai lính trục vớt lấy nét trở lại giữa một đám mây chất bay hơi đang nở rộng. Một người đang đắp keo bít kín cho người kia, còn một chiếc đèn cắt bị hỏng trôi lơ lửng trên dây neo. \"Báo cáo: xanh-năm hỏng nhẹ bộ đồ bảo hộ. Độ kín vẫn tốt.\"\n\nBản báo cáo sau nhiệm vụ vẫn còn nhiều điều mơ hồ. Cụm thiết bị đo đang tích tụ một dạng xả năng lượng nào đó, nhưng đã bị ngắt giữa chừng khi đội trục vớt cắt nguồn điện chính. Thiệt hại không đáng kể. Tuy nhiên, bạn nghĩ rằng Galatia Academy lẽ ra phải đưa ra một vài - hoặc ít nhất là bất kỳ - cảnh báo nào về nguy cơ này. Bạn ghi chú lại để bàn về khoản phụ cấp nguy hiểm với Học giả Sebestyen.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaProbeObjectInteractionMissing": {
+      "en": "Your $shipOrFleet approaches the probe, finding it roughly where Sebestyen's specifications told you it should be. \n\n\"No power source detected. Mass lower than expected. No debris. Nav ping- no response,\" your sensors officer reports. \"Probe hull looks intact, captain.\" \n\nThe salvage team maneuvers toward the probe and you watch the displays flare as a few clean cuts open the casing. Confused chatter fills the comms.\n\n\"Zero that loose talk,\" barks your ops chief. \"EVA team lead, report!\"",
+      "vi": "$shipOrFleet của bạn tiếp cận tàu thăm dò, nó nằm đại khái tại tọa độ mà Học giả Sebestyen đã cung cấp.\n\n\"Không phát hiện nguồn năng lượng. Khối lượng thấp hơn dự tính. Không có mảnh vỡ. Tín hiệu dẫn đường - không phản hồi,\" sĩ quan cảm biến báo cáo. \"Lớp vỏ tàu thăm dò có vẻ còn nguyên vẹn, thưa thuyền trưởng.\"\n\nĐội trục vớt cơ động về phía tàu thăm dò và bạn nhìn màn hình lóe sáng khi vài đường cắt gọn gàng mở toang lớp vỏ. Những tiếng xôn xao đầy ngỡ ngàng lập tức tràn ngập kênh liên lạc.\n\n\"Chấm dứt nói chuyện linh tinh ngay,\" sĩ quan tác chiến quát lớn. \"Đội trưởng EVA, báo cáo!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeObjectInteractionMissing1": {
+      "en": "Over comms, the report comes in, \"It's empty, Chief. Conduits sheared off cleanly. No instrument package. Nothing.\"\n\nLater, after the salvage team returns, you review their findings with your bridge crew. It appears as though a perfect sphere has been scooped from the center of the probe, taking most of the Galatia Academy's precious instrument package with it.\n\nTheories are proposed. Black hole. Aliens; this prompts a round of polite laughter. Your tech officer steps up and explains that it is theoretically possible to bulk phase-shift matter at a distance, though the process was never considered economical even in the later cycles of the Domain. Your operations chief looks skeptical of the entire notion.",
+      "vi": "Qua kênh liên lạc, báo cáo truyền về: \"Trống rỗng rồi, thưa sĩ quan. Các đường dẫn bị cắt đứt ngọt xớt. Không có cụm thiết bị đo. Không có gì cả.\"\n\nSau đó, khi đội trục vớt quay về, bạn xem xét phát hiện của họ cùng tổ đài chỉ huy. Trông như thể một khối cầu hoàn hảo đã bị khoét thẳng ra khỏi trung tâm tàu thăm dò, mang đi gần như toàn bộ cụm thiết bị quý giá của Galatia Academy.\n\nNhiều giả thuyết được đưa ra. Hố đen. Người ngoài hành tinh - câu này khiến cả đài chỉ huy cười xã giao một lượt. Sĩ quan kỹ thuật bước lên giải thích rằng về mặt lý thuyết, hoàn toàn có thể dịch chuyển Phase hàng loạt vật chất từ xa, dù phương pháp đó chưa bao giờ được coi là kinh tế ngay cả vào những chu kỳ cuối của Domain. Sĩ quan tác chiến nhìn có vẻ hoài nghi toàn bộ ý tưởng này.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaProbeObjectInteractionMissing2": {
+      "en": "Whatever did this, it means you don't have an instrument package to return to the Galatia Academy. You order all telemetry and holo-feed from the encounter attached to the encrypted mission file. The academicians love data, the more the better. This should be enough to demonstrate that you did your job to the letter. Maybe the mystery at the heart of it will distract them long enough for you to get paid.",
+      "vi": "Dù thứ gì đã gây ra chuyện này, kết quả là bạn chẳng còn cụm thiết bị đo nào để mang về Galatia Academy. Bạn ra lệnh đính kèm toàn bộ dữ liệu đo xa và hình ảnh holo của cuộc chạm trán vào hồ sơ nhiệm vụ đã mã hóa. Giới học giả rất mê dữ liệu, càng nhiều càng tốt. Như vậy là đủ để chứng minh bạn đã làm tròn trách nhiệm. Biết đâu bí ẩn này sẽ khiến họ mải mê phân tích đủ lâu để bạn nhận được tiền thưởng.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    }
+  }
+}

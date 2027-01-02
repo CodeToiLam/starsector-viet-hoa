@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_211",
+    "count": 38
+  },
+  "items": {
+    "defaultDaudGreeting": {
+      "en": "After an interminable time watching a Hegemony logo, the comm-link connects you with what appears to be a junior cadet. You suspect they haven't even graduated from the naval academy.\n\n\"Hello citizen,\" the cadet chirps at you brightly, \"You've reached the office of the High Hegemon. Tour bookings of the Hegemon Council campus are currently unavailable. If you'd like to know more about how you can assist the restoration of the Domain, please accept the informational packet upload now.\"",
+      "vi": "Sau một quãng thời gian dài lê thê ngồi nhìn biểu trưng của Hegemony, đường truyền mới kết nối bạn với một người có vẻ là học viên sĩ quan cấp thấp. Bạn ngờ rằng họ còn chưa tốt nghiệp học viện hải quân.\n\n\"Xin chào công dân,\" viên học viên cất giọng vui vẻ, \"ngài đã liên hệ đến văn phòng của High Hegemon. Dịch vụ đặt lịch tham quan khuôn viên Hội đồng Hegemon hiện tạm ngưng. Nếu ngài muốn biết thêm cách đóng góp cho công cuộc khôi phục Domain, xin vui lòng chấp nhận gói thông tin tải lên ngay bây giờ.\""
+    },
+    "defaultDaudHolo": {
+      "opts_en": [
+        "Download the holo experience"
+      ],
+      "opts_vi": [
+        "Tải trải nghiệm toàn ảnh"
+      ]
+    },
+    "defaultDaudInquiry": {
+      "opts_en": [
+        "\"I'd like to meet the High Hegemon.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn gặp High Hegemon.\""
+      ]
+    },
+    "defaultDaudInquirySee": {
+      "en": "\"I'm sorry, but the High Hegemon is unavailable.\" The cadet smiles blandly.",
+      "vi": "\"Tôi rất tiếc, nhưng High Hegemon hiện không thể tiếp khách.\" Viên học viên nở nụ cười xã giao vô hồn."
+    },
+    "defaultDaudHolo2": {
+      "en": "\"I hope you enjoy this tasteful celebration of the Hegemony's history,\" the cadet says, \"From the heroic flight of Admiral Molina to save the Persean Sector from collapse to the victory of High Hegemon Daud over the Tri-Tachyon and AI invaders.\"",
+      "vi": "\"Hy vọng ngài sẽ thích buổi trình diễn trang nhã tôn vinh lịch sử của Hegemony này,\" viên học viên nói, \"từ hành trình di tản anh hùng của Đô đốc Molina để cứu Persean Sector khỏi sụp đổ, đến chiến thắng của High Hegemon Daud trước Tri-Tachyon và bọn xâm lăng AI.\""
+    },
+    "devChicoDevOption": {
+      "opts_en": [
+        ">> (dev) Chicomoztoc / Daud dev options"
+      ],
+      "opts_vi": [
+        ">> (dev) tùy chọn dev Chicomoztoc / Daud"
+      ]
+    },
+    "devChicoDevOptionSel": {
+      "opts_en": [
+        "set metDaud to true",
+        "back"
+      ],
+      "opts_vi": [
+        "đặt metDaud thành true",
+        "quay lại"
+      ]
+    },
+    "DevTseenKeAppear": {
+      "opts_en": [
+        "DEV make Tseen Ke appear"
+      ],
+      "opts_vi": [
+        "DEV cho Tseen Ke xuất hiện"
+      ]
+    },
+    "TseenKeAskRao": {
+      "opts_en": [
+        "\"What's your impression of Admiral Orcus Rao?\""
+      ],
+      "opts_vi": [
+        "\"Anh nghĩ thế nào về Đô đốc Orcus Rao?\""
+      ]
+    },
+    "TseenKeAskDaud": {
+      "opts_en": [
+        "\"What do you think of the High Hegemon, Baikal Daud?\""
+      ],
+      "opts_vi": [
+        "\"Anh nghĩ sao về High Hegemon, Baikal Daud?\""
+      ]
+    },
+    "TseenKeAskRao2": {
+      "en": "\"Admiral Rao?\" Tseen Ke rubs his chin. \"He's a bit of a fancy lad, is Rao. Out of Eventide, did you know? Of course you do, it's right there in the name, ha-ha. They're rich, beyond rich. He's not a bad one though, not bad.\"\n\n\"He does things his own way to win, and he's won plenty.\" He lowers his voice - not that it particularly matters over the comms-link, which automatically compensates for volume.\n\n\"I tell you, if he weren't a Rao...\"",
+      "vi": "\"Đô đốc Rao à?\" Tseen Ke xoa cằm. \"Ông ấy hơi kiểu công tử quý tộc, Rao ấy mà. Xuất thân từ Eventide, biết chưa? Tất nhiên là biết rồi, nhìn cái họ là rõ ngay, ha-ha. Nhà đấy giàu, giàu phát khiếp luôn. Nhưng ông ấy không tệ đâu, không tệ chút nào.\"\n\n\"Ông ấy làm theo cách riêng của mình để thắng, và thắng nhiều rồi đấy.\" Anh hạ giọng - dù điều đó chẳng mấy quan trọng qua kênh liên lạc vốn tự cân bằng âm lượng.\n\n\"Nói thật với anh nhé, nếu ông ấy không mang họ Rao...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "TseenKeAskRao3": {
+      "en": "\"If he weren't a Rao, he wouldn't have got away with half of what he did. It'd be court martial, stripped of command and rank. If I tried what he did, my only command would be over disinfection duty for the next 10 cycles.\"\n\nHe shrugs. \"That's how it is though. Like I said, he's not bad.\"",
+      "vi": "\"Nếu không mang họ Rao, ông ấy đời nào thoát tội được phân nửa những chuyện mình làm. Ra tòa án binh ngay, tước quyền chỉ huy, lột quân hàm. Nếu tôi thử làm như ông ấy, chức chỉ huy duy nhất của tôi là coi khử trùng suốt 10 chu kỳ tới.\"\n\nAnh nhún vai. \"Nhưng đời vốn thế mà. Như tôi nói đấy, ông ấy không tệ đâu.\""
+    },
+    "TseenKeAskDaud2": {
+      "en": "\"What is this question, did INTSEC send you to check my loyalty? Ha-ha.\" \n\nDoes the jocular affect cover an edge in his voice?",
+      "vi": "\"Câu hỏi kiểu gì thế này, bên INTSEC cử anh đi kiểm tra lòng trung thành của tôi à? Ha-ha.\"\n\nPhải chăng vẻ đùa cợt ấy đang che giấu một nét căng thẳng trong giọng nói của anh ta?"
+    },
+    "TseenKeAskDaudOptA": {
+      "opts_en": [
+        "\"Ha-ha, of course not.\" (stare intently)"
+      ],
+      "opts_vi": [
+        "\"Ha-ha, tất nhiên là không.\" (nhìn chằm chằm)"
+      ]
+    },
+    "TseenKeAskDaudOptB": {
+      "opts_en": [
+        "\"Do they really send INTSEC to check on your loyalty?\""
+      ],
+      "opts_vi": [
+        "\"Họ thật sự cử INTSEC đi kiểm tra lòng trung thành của anh à?\""
+      ]
+    },
+    "TseenKeAskDaudOptC": {
+      "opts_en": [
+        "\"No, I'm really interested in your perspective on the man.\""
+      ],
+      "opts_vi": [
+        "\"Không, tôi thực sự muốn nghe góc nhìn của anh về ông ấy.\""
+      ]
+    },
+    "TseenKeAskDaudOptD": {
+      "en": "\"How about yourself, captain?\" He turns the question around with cheerful bluster.\n\n\"Are you up or down on the Old Man? Not like we get a vote on it, ha-ha.\"",
+      "vi": "\"Thế còn anh thì sao, thuyền trưởng?\" Anh lật ngược câu hỏi với vẻ hồ hởi cố tỏ ra phóng khoáng.\n\n\"Anh thích hay ghét Ông Già? Có phải chúng ta được bỏ phiếu chọn đâu, ha-ha.\"",
+      "opts_en": [
+        "\"It's not my place to judge.\"",
+        "\"He's practical. Knows how to keep his feet on the deck.\"",
+        "\"He should be bolder. The Hegemony has great power, he should use it!\"",
+        "\"I think he's in over his head. Maybe it's his background, maybe his character.\"",
+        "\"Honestly, I could do a better job as High Hegemon.\"",
+        "\"Someone like Orcus Rao should be in charge. He knows when to bend the rules.\""
+      ],
+      "opts_vi": [
+        "\"Đó không phải việc của tôi để phán xét.\"",
+        "\"Ông ấy thực tế. Biết cách giữ đôi chân vững trên boong tàu.\"",
+        "\"Ông ấy nên táo bạo hơn. Hegemony có sức mạnh lớn, ông ấy nên dùng nó!\"",
+        "\"Tôi nghĩ ông ấy đang quá sức mình. Có lẽ do xuất thân, có lẽ do tính cách.\"",
+        "\"Thật lòng mà nói, tôi làm High Hegemon còn giỏi hơn.\"",
+        "\"Một người như Orcus Rao nên nắm quyền. Ông ấy biết khi nào cần lách luật.\""
+      ]
+    },
+    "TseenKeAskDaudOptF": {
+      "en": "\"Let's leave the old man alone,\" he says. \"He's got enough problems.\"",
+      "vi": "\"Thôi để ông già yên đi,\" anh nói. \"Ông ấy đủ rắc rối rồi.\""
+    },
+    "TseenKeAskDaudSelA": {
+      "en": "\"Ha... ha.\"\n\nHis half-hearted chuckle dies into an awkward silence.\n\n\"Captain, you're not... no,\" he shakes his head. \"You were saying something about the Hegemon?\"",
+      "vi": "\"Ha... ha.\"\n\nTiếng cười gượng gạo của anh tắt ngấm vào một khoảng lặng ngượng ngùng.\n\n\"Thuyền trưởng, anh đâu có... không,\" anh lắc đầu. \"Anh vừa nói gì về Hegemon nhỉ?\""
+    },
+    "TseenKeAskDaudSelB": {
+      "en": "\"They, uh...\" He glances to the side.\n\n\"Well, not like that. INTSEC does... I believe track certain queries, communications, and so on to combat, you know, the usual sort of thing. Terrorists, mutiny, treason...\"\n\nHe trails off with a distant look. Then shakes his head.\n\n\"They're a bunch of grim sticks, that's a truth for you. But they're not going to bother battering my hatch for making a joke or two. If they did, half the brass and all the hands'd be traitors, ha-ha.\"",
+      "vi": "\"Họ, ờ...\" Anh liếc mắt sang một bên.\n\n\"Thì, không hẳn thế. Bên INTSEC đúng là... tôi tin họ có theo dõi vài truy vấn, liên lạc này nọ để chống mấy thứ thường thấy ấy mà. Khủng bố, binh biến, phản quốc...\"\n\nGiọng anh nhỏ dần, ánh mắt xa xăm. Rồi anh lắc đầu.\n\n\"Cả lũ cứng nhắc thấy ớn, sự thật đấy. Nhưng họ chẳng rảnh phá cửa khoang tôi chỉ vì một hai câu đùa đâu. Nếu thế thì nửa bộ sậu chỉ huy với toàn bộ lính tráng đều thành phản đồ hết, ha-ha.\""
+    },
+    "TseenKeAskDaudSelC": {
+      "en": "\"Ah, he's my Hegemon!\" He thumps his chest for emphasis.\n\n\"Old Man Daud came up from the bottom of Chicomoztoc and climbed all the way to the top. Didn't matter what the aristos on Eventide thought, there was a war on, and he went about winning it. Not on his lonesome, of course, but it was him that saved the big Mozzy. Without Mozzy, there's no Hegemony. Without Mozzy, there's no Persean Sector, no future at all. That's not something to shake your head at.\"",
+      "vi": "\"À, ông ấy là Hegemon của tôi đấy!\" Anh đấm mạnh vào ngực mình để nhấn mạnh.\n\n\"Ông Già Daud đi lên từ đáy xã hội Chicomoztoc mà leo tới tận đỉnh cao. Chẳng cần biết đám quý tộc trên Eventide nghĩ gì, chiến tranh nổ ra là ông ấy xông vào đánh cho thắng. Tất nhiên không phải một mình, nhưng chính ông ấy đã cứu đại đô Mozzy này. Không có Mozzy, không có Hegemony. Không có Mozzy, chẳng có Persean Sector, chẳng có tương lai nào hết. Chuyện đó không thể lắc đầu coi nhẹ được đâu.\""
+    },
+    "TseenKeAskDaudOpA": {
+      "en": "\"Oh, ho- you're a diplomat now, are you? Suit yourself.\"",
+      "vi": "\"Ồ, hô - giờ anh thành nhà ngoại giao rồi à? Tùy anh thôi.\""
+    },
+    "TseenKeAskDaudOpB": {
+      "en": "\"Aye, that's right!\" Caliban thumps his console. \"That's why he's the old man! None of those flighty notions aristos and academicians love dreaming up.\"",
+      "vi": "\"Phải, đúng rồi đấy!\" Caliban đập tay xuống bảng điều khiển. \"Bởi thế mới là ông già của tụi này! Chẳng dính dáng gì mấy ý tưởng viển vông mà đám quý tộc với học giả thích mơ mộng.\""
+    },
+    "TseenKeAskDaudOpC": {
+      "en": "\"Well...\" Caliban rubs his head. \"You're right on that, the Hegemony- we've got the guns, the best minds to aim 'em, and the best hands to fire 'em!\"\n\n\"And,\" he grins, \"If they're not the best, no matter. We've got more of all of 'em than anyone else in the big Mozzy alone!\"\n\n\"As for the old man...\" He settles down a little as your subtle criticism of Daud sinks in. \"See, even if we've got more than anyone, he cares about us, right? He won't throw us away. The aristos might be inclined, but we're his people.\"",
+      "vi": "\"Ừ thì...\" Caliban gãi đầu. \"Anh nói đúng vụ đó, Hegemony tụi này có súng to, có những bộ óc giỏi nhất để ngắm, và những đôi tay cừ nhất để bóp cò!\"\n\n\"Mà,\" anh toe toét cười, \"dù không phải giỏi nhất thì cũng chẳng sao. Riêng ở đại đô Mozzy thôi chúng tôi đã đông hơn bất cứ ai rồi!\"\n\n\"Còn về ông già...\" Anh dịu lại đôi chút khi lời phê bình khéo léo của bạn ngấm vào. \"Thấy đấy, dù quân số hơn bất kỳ ai, ông ấy vẫn lo cho chúng tôi, hiểu không? Ông ấy sẽ không vứt bỏ tụi tôi. Đám quý tộc có thể sẵn lòng làm thế, nhưng chúng tôi là người của ông ấy.\"",
+      "opts_en": [
+        "\"You don't think sacrifices are ever necessary?\""
+      ],
+      "opts_vi": [
+        "\"Anh không nghĩ có những lúc sự hy sinh là cần thiết sao?\""
+      ]
+    },
+    "TseenKeAskDaudOpC2": {
+      "en": "He sits back, puffs his cheeks out and blows air. As if to dispense with the heavy implications.\n\n\"That's above my pay-grade, captain. And I'm thankful for it.\" A grim look crosses his face. \"If Daud asks it, I'll do it. That much I'll say.\"",
+      "vi": "Anh ngả lưng ra sau, phồng má thở hắt ra một hơi dài, như muốn xua đi sức nặng của hàm ý đó.\n\n\"Chuyện đó vượt quá bậc lương của tôi rồi, thuyền trưởng. Và tôi cảm ơn trời vì điều đó.\" Một nét mặt nghiêm nghị lướt qua gương mặt anh. \"Nếu Daud yêu cầu, tôi sẽ làm. Tôi chỉ biết nói vậy thôi.\""
+    },
+    "TseenKeAskDaudOpD": {
+      "en": "\"Captain,\" Caliban shakes his head. \"I don't think that's fair to the old man.\"\n\n\"Now, you're entitled to your opinion on the matter, don't get me wrong. That's part of the Hegemony, we can have our own thoughts and our words- within reasonable limits considering the emergency of course.\"\n\n\"But Daud? He's given everything and made the best of a bad situation, and,\" he pre-emptively raises a hand to ward off any objections. \"He's done it under pressure.\"",
+      "vi": "\"Thuyền trưởng,\" Caliban lắc đầu. \"Tôi không nghĩ thế là công bằng với ông già đâu.\"\n\n\"Này, tôi tôn trọng quyền bày tỏ ý kiến của anh, đừng hiểu nhầm nhé. Đó cũng là một phần của Hegemony, chúng ta được phép nghĩ và nói - dĩ nhiên trong giới hạn hợp lý vì tình trạng khẩn cấp hiện tại.\"\n\n\"Nhưng Daud ư? Ông ấy đã dốc cạn tất cả và xoay xở hết mức trong hoàn cảnh ngặt nghèo, và,\" anh giơ tay lên chặn trước mọi lời phản bác, \"ông ấy làm được thế dưới áp lực kinh khủng.\""
+    },
+    "TseenKeAskDaudOpE": {
+      "en": "\"Ha-ha! Could you now? I've heard that said often enough in the mess over one thing or another.\"\n\n\"Those are easy words when there's a logistics mixup or you're on the short end of command policy,\" Caliban says, taking on a philosophical tone. \"But to be up there and have to make the call that's most right for all the millions? The higher you are, the more someone's always on the short end of your decision.\"",
+      "vi": "\"Ha-ha! Anh làm được thật à? Tôi nghe câu đó trong nhà ăn hoài vì đủ chuyện này chuyện nọ.\"\n\n\"Nói thì dễ lắm lúc hậu cần trục trặc hay khi mình phải chịu thiệt vì lệnh cấp trên,\" Caliban nói với giọng đầy triết lý. \"Nhưng thử ngồi ở vị trí đó mà ra quyết định đúng đắn nhất cho hàng triệu con người xem? Càng đứng cao, quyết định của anh càng luôn khiến một ai đó chịu phần thiệt.\""
+    },
+    "TseenKeAskDaudOpE2": {
+      "en": " \"Lot of stress, that. No right decision, sometimes. It makes enemies no matter what you do, sometimes.\" He shakes his head. \"No, I'm best pleased where Command decides I should be. My problems are small and I can set 'em aside after a liter of beer and get a good sleep.\"\n\n\"Hear me, captain,\" he looks at you more seriously. \"You don't want that.\"",
+      "vi": "\"Áp lực khủng khiếp lắm đấy. Có lúc chẳng có quyết định nào đúng cả. Có lúc làm gì cũng chuốc thêm kẻ thù.\" Anh lắc đầu. \"Không, tôi thấy hài lòng nhất ở đúng nơi Bộ chỉ huy sắp đặt cho mình. Chuyện phiền lòng của tôi nhỏ thôi, tu một lít bia là quăng sang một bên ngủ ngon giấc được ngay.\"\n\n\"Nghe tôi đi, thuyền trưởng,\" anh nhìn bạn nghiêm túc hơn. \"Anh không muốn thứ đó đâu.\""
+    },
+    "TseenKeAskDaudOpF": {
+      "en": "\"Ohhh, well now...\" He rubs his chin. \"He's a bit of a fancy lad, is Admiral Rao. Though not a bad one, not bad.\"\n\n\"Maybe when it's the old man's time to step aside,\" Caliban speaks with a shrug. \"Rao wouldn't be so bad, maybe.\"",
+      "vi": "\"Ồ ồ, thế à...\" Anh xoa cằm. \"Đô đốc Rao hơi kiểu công tử quý tộc đấy. Nhưng không tệ đâu, không tệ.\"\n\n\"Biết đâu khi đến lúc ông già lui về,\" Caliban nhún vai nói, \"Rao lên thay cũng chẳng tệ lắm, biết đâu đấy.\""
+    },
+    "defaultRaoGreeting": {
+      "en": "After a short wait spent watching propaganda blurbs scroll past the crest of the Hegemony navy, the comm-link connects you with the office of Admiral Rao.\n\n\"So,\" the hero of the Siege of Raesvelg looks you over. \"What's a freelancer doing at this insignificant outpost?\"",
+      "vi": "Sau một lát chờ đợi nhìn những dòng khẩu hiệu tuyên truyền chạy ngang qua gia huy hải quân Hegemony, đường truyền kết nối bạn với văn phòng của Đô đốc Rao.\n\n\"Vậy,\" người hùng của Cuộc vây hãm Raesvelg đánh giá bạn từ đầu đến chân. \"Một lính đánh thuê đang làm gì ở tiền đồn xoàng xĩnh này?\""
+    },
+    "defaultRaoGreetingAgreed": {
+      "en": "The comm-link only holds briefly on the crest of the Hegemony navy before Admiral Rao appears.\n\n\"$TitleHeg,\" he says. \"Back around Ragnar long? I hope not.\" The hint of a smile flickers.",
+      "vi": "Đường truyền chỉ dừng lại thoáng chốc trên gia huy hải quân Hegemony trước khi Đô đốc Rao xuất hiện.\n\n\"$TitleHeg,\" ông nói. \"Quay lại quanh Ragnar lâu không? Tôi mong là không.\" Một thoáng cười nhẹ khẽ lướt qua."
+    },
+    "defaultRaoCommission": {
+      "opts_en": [
+        "\"I'd like to be commissioned by $theFaction\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn nhận ủy nhiệm từ $theFaction\""
+      ]
+    },
+    "defaultRaoCommissionWillHelp": {
+      "opts_en": [
+        "\"I'd like to be commissioned by $theFaction\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn nhận ủy nhiệm từ $theFaction\""
+      ]
+    },
+    "defaultRaoCommission2": {
+      "en": "\"Hmm,\" he looks you over through the comm-link.\n\n\"That's nice. Go talk to someone who wants to deal with the bureaucracy to make it happen.\"",
+      "vi": "\"Ừm,\" ông đánh giá bạn qua đường truyền.\n\n\"Tốt thôi. Đi mà tìm kẻ nào muốn lo đống thủ tục hành chính để hoàn tất chuyện đó.\""
+    },
+    "defaultRaoCommission2b": {
+      "en": "He looks you over through the comm-link.",
+      "vi": "Ông đánh giá bạn qua đường truyền."
+    },
+    "SD7SconfrontRaoAboutKillingOpt": {
+      "opts_en": [
+        "\"Finlay Siyavong told me you could and would kill the Andrada heirs.\""
+      ],
+      "opts_vi": [
+        "\"Finlay Siyavong nói với tôi rằng ông có thể và sẽ giết các người thừa kế của Andrada.\""
+      ]
+    },
+    "SD7SconfrontRaoAboutKillingSelA": {
+      "en": "You recognize Rao's expression - the stoic face of a commanding officer who is disappointed - but more than that, angry - with a subordinate who has risked the mission through not only ignorance but poor fundamental judgment and character.\n\n\"$TitleHeg. You mingled with a Persean League spy. And then come to me to pour his lies on my desk?\"",
+      "vi": "Bạn nhận ra vẻ mặt của Rao - khuôn mặt khắc khổ của một sĩ quan chỉ huy thất vọng - thậm chí hơn thế, tức giận - trước một cấp dưới đã đặt nhiệm vụ vào nguy hiểm không chỉ vì ngu dốt mà còn vì sự yếu kém về phán đoán và nhân cách cốt lõi.\n\n\"$TitleHeg. Bạn đã giao du với một gián điệp của Persean League. Rồi mò tới đây đổ lời dối trá của hắn lên bàn tôi?\""
+    },
+    "SD7SconfrontRaoAboutKillingSelB": {
+      "en": "You recognize Rao's expression - the stoic, blank face of a commanding officer who is truly angry with a subordinate who has risked the mission through more than ignorance but poor fundamental judgment and character.\n\n\"$TitlePL.\" His voice is controlled. \"I extent great leeway by even accepting your comms request. Then you pour the lies of a League spy on my desk.\"",
+      "vi": "Bạn nhận ra vẻ mặt của Rao - khuôn mặt khắc khổ, vô cảm của một sĩ quan chỉ huy thực sự tức giận trước một cấp dưới đã đặt nhiệm vụ vào nguy hiểm không chỉ vì ngu dốt mà còn vì sự yếu kém về phán đoán và nhân cách cốt lõi.\n\n\"$TitlePL.\" Giọng ông nén chặt. \"Tôi đã cực kỳ rộng lượng mới chấp nhận yêu cầu liên lạc của bạn. Thế mà bạn lại đổ lời dối trá của một tên gián điệp Liên minh lên bàn tôi.\""
+    }
+  }
+}

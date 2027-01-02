@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_169",
+    "count": 23
+  },
+  "items": {
+    "gaVIPRevengeTrick1": {
+      "en": "$HeOrShe sputters, and finally regains composure enough to speak. \"My instructions were very clear. Intercept a kin-seller at these coordinates, eliminate.\" You detect the merest hint of uncertainty in $hisOrHer voice.",
+      "vi": "Gã lắp bắp, cuối cùng cũng trấn tĩnh lại để lên tiếng. \"Chỉ thị của tôi rất rõ ràng. Chặn đánh kẻ bán đứng thân nhân tại tọa độ này, tiêu diệt.\" Bạn nhận ra thoáng một chút do dự trong giọng nói của gã.",
+      "opts_en": [
+        "\"What else would she say, given that the fact of this \"betrayal\" is public knowledge?\""
+      ],
+      "opts_vi": [
+        "\"Việc 'phản bội' này đã lộ ra khắp nơi rồi, còn gì khác để bà ta nói nữa?\""
+      ]
+    },
+    "gaVIPRevengeTrick2": {
+      "en": "$HeOrShe pauses, eyes flickering back and forth as if trying to read your face for a bluff. Thinking. \"I think... I see now. If we fought, the winner would receive updated instructions. Conditional messages hidden in comm systems.\" It's working. \"I've heard stories about the Warlord arranging these kinds of... tests.\"\n\nYou keep quiet, letting $himOrHer talk $himOrHerself into it.\n\n\"-And whoever prevailed would be well supplied, whether the supplies are handed over or picked from the wreckage. They would be the better captain. More aggressive; more ruthless. A stronger fleet.\"",
+      "vi": "Gã khựng lại, ánh mắt đảo qua đảo lại như thể đang cố đọc xem bạn có đang nói dối hay không. Suy nghĩ. \"Tôi nghĩ... giờ tôi hiểu rồi. Nếu chúng ta đánh nhau, kẻ thắng sẽ nhận được chỉ thị mới. Thông điệp điều kiện được giấu trong hệ thống liên lạc.\" Kế đã bắt đầu có tác dụng. \"Tôi từng nghe chuyện về việc Warlord hay bày ra mấy kiểu... thử thách như thế.\"\n\nBạn giữ im lặng, để gã tự thuyết phục chính mình.\n\n\"- Và ai trụ lại được sẽ nhận đầy đủ tiếp tế, dù là được bàn giao hay lượm ra từ đống xác tàu. Họ sẽ là thuyền trưởng giỏi hơn. Hung hăng hơn, tàn nhẫn hơn. Một hạm đội mạnh hơn.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPRevengeTrick3a": {
+      "en": "\"But that's me, isn't it?\" $HeOrShe grins, and it's not a pleasant thing to see as this ruse takes an unexpected turn. \"I am curious about what this mission is, but I suppose that'll have to wait until after you're dead.\"\n\nYou find yourself staring at static as the comm link is abruptly terminated. Your comms officer gives you a sympathetic shrug.",
+      "vi": "\"Mà kẻ đó chính là tôi, đúng không?\" Gã nhe răng cười, và đó chẳng phải một cảnh tượng dễ chịu khi màn lừa đảo này rẽ sang hướng ngoài dự kiến. \"Tôi cũng tò mò về nhiệm vụ này lắm, nhưng chắc phải đợi đến khi anh chết rồi mới biết vậy.\"\n\nBạn ngẩn ngơ nhìn màn hình nhiễu sóng khi kênh liên lạc bị ngắt đột ngột. Sĩ quan liên lạc nhún vai đầy thông cảm.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPRevengeTrick3b": {
+      "en": "\"And between us, it's just in doubt enough that neither of us wants to chance it, eh?\" $HeOrShe grins with unexpected camaraderie. \n\n\"Scum like us gotta stick together, right? I'll transfer the supplies and lay low for a while if you can keep quiet. You go on, and next time we meet you can buy me and mine a few rounds to make up for today.\"",
+      "vi": "\"Mà nói thật nhé, chuyện này mơ hồ đến mức chẳng ai trong hai ta muốn liều mạng cả, đúng không?\" Gã cười đầy hào sảng với tình đồng hội không ngờ.\n\n\"Lũ cặn bã như anh em mình phải biết nương tựa nhau chứ, phải không? Tôi sẽ chuyển hàng tiếp tế qua rồi ẩn mình một thời gian, nếu anh giữ kín miệng. Anh cứ đi đi, lần sau gặp lại nhớ bao tôi và anh em vài chầu để bù cho hôm nay nhé.\"",
+      "opts_en": [
+        "\"Kanta won't hear a word. Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Kanta sẽ chẳng nghe thấy một lời nào đâu. Burn rực rỡ nhé.\""
+      ]
+    },
+    "gaOpBlurb": {
+      "en": "\"The $gaOp_department Department needs a small team of scientists transported to a research outpost in the $gaOp_systemName system.\"",
+      "vi": "\"Khoa $gaOp_department cần chuyển một nhóm nhỏ các nhà khoa học đến một tiền đồn nghiên cứu tại hệ sao $gaOp_systemName.\""
+    },
+    "gaOpOfferOption": {
+      "opts_en": [
+        "Ask about transporting scientists to the research outpost in $gaOp_systemName"
+      ],
+      "opts_vi": [
+        "Hỏi về việc chở các nhà khoa học đến tiền đồn nghiên cứu tại $gaOp_systemName"
+      ]
+    },
+    "gaOpMissionText": {
+      "en": "Sebestyen quickly skims his datapad. \"This one is pretty standard, it's just... well, the research outpost on $gaOp_planetName is pretty remote I guess? That's why the $gaOp_department Department wants a, uh, an expert like you to handle transport.\"\n\n\"Yes, so $gaOp_planetName is in the $gaOp_systemName system, about $gaOp_dist light-years away.\" The academician pauses for a moment, thinking about just how far away this is.\n\n\"Um. Right, you just need to drop off the half dozen or so researchers. They have budget for, oh, $gaOp_reward credits as payment. What do you think?\"",
+      "vi": "Sebestyen lướt nhanh trên chiếc datapad. \"Việc này khá bình thường thôi, chỉ là... chà, cái tiền đồn nghiên cứu trên $gaOp_planetName hơi bị xa xôi một chút? Thế nên Khoa $gaOp_department mới cần một, ừm, một chuyên gia như anh lo chuyện vận chuyển.\"\n\n\"Vâng, vậy $gaOp_planetName nằm trong hệ sao $gaOp_systemName, cách đây khoảng $gaOp_dist năm ánh sáng.\" Vị học giả dừng lại một lát, tự ngẫm nghĩ về khoảng cách xa xôi đó.\n\n\"Ừm. Đúng rồi, anh chỉ cần thả khoảng nửa tá nhà nghiên cứu xuống đó. Họ có ngân sách, ồ, $gaOp_reward Credits làm thù lao. Anh nghĩ sao?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaOpPlanetInteraction": {
+      "en": "Your $shipOrFleet approaches $entityName.",
+      "vi": "$shipOrFleet của bạn tiến gần đến $entityName."
+    },
+    "gaOpPrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, making a ground operation impossible.",
+      "vi": "Một hạm đội thù địch ở gần đang bám theo từng di chuyển của bạn, khiến mọi hoạt động đổ bộ đều bất khả thi."
+    },
+    "gaOpStandardPlanetInteraction": {
+      "opts_en": [
+        "Scan the surface for the Galatia Academy research outpost",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Quét bề mặt để tìm tiền đồn nghiên cứu của Galatia Academy",
+        "Rời đi"
+      ]
+    },
+    "gaOpPlanetBasic": {
+      "en": "You order a scan of the coordinates provided by Academician Sebestyen and a faint power source is detected. Your comms officer transmits a coded greeting to the position, receiving confirmation from a friendly transponder, and you open contact with the small, hidden research outpost operated by the Galatia Academy.\n\nThe research team you've brought to this lonely planet is quickly transported to the surface by shuttle. The leader of the outpost thanks you and says, \"Please give our regards to Provost Baird. We, ah, appreciate this opportunity she's given us to-\", $gaOp_leaderHeOrShe licks $gaOp_leaderHisOrHer lips, considering $gaOp_leaderHisOrHer words. \"- We just, ah, appreciate it very much and look forward to the completion of our research. Thank you.\"\n\nThe comms signal terminates.",
+      "vi": "Bạn ra lệnh quét theo tọa độ do Học giả Sebestyen cung cấp và phát hiện một nguồn năng lượng yếu ớt. Sĩ quan liên lạc phát đi một tín hiệu chào mã hóa về vị trí đó, nhận lại xác nhận từ một Transponder đồng minh, rồi bạn kết nối với tiền đồn nghiên cứu nhỏ bé, ẩn dật do Galatia Academy vận hành.\n\nNhóm nghiên cứu bạn chở tới hành tinh cô quạnh này nhanh chóng được tàu con đưa xuống bề mặt. Trưởng trạm cảm ơn bạn và nói, \"Cho chúng tôi gửi lời chào đến Viện trưởng Baird nhé. Chúng tôi, à, rất trân trọng cơ hội mà bà ấy đã trao để chúng tôi-\", người đó liếm môi, cân nhắc từng từ ngữ. \"- Chúng tôi, à, rất trân trọng điều đó và nóng lòng chờ ngày hoàn tất nghiên cứu. Xin cảm ơn.\"\n\nTín hiệu liên lạc tắt hẳn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetDestroyed": {
+      "en": "You order a scan of the coordinates provided by Academician Sebestyen.\n\nNo stable power source is detected. Comms attempts to transmit the coded greeting provided in Academician Sebestyen's mission package, but there is no transponder response. You order an active-sweep of the surface; this is a less subtle approach which can reveal search targets to nearby ships, but you deem this an acceptable risk. \n\nIn moments, your sensors officer reports, \"Located the outpost. It doesn't look good, captain.\"",
+      "vi": "Bạn ra lệnh quét theo tọa độ do Học giả Sebestyen cung cấp.\n\nKhông phát hiện nguồn năng lượng ổn định nào. Bộ phận liên lạc cố phát đi tín hiệu chào mã hóa trong hồ sơ nhiệm vụ của Học giả Sebestyen, nhưng chẳng hề có tín hiệu Transponder nào đáp lại. Bạn ra lệnh quét chủ động toàn bộ bề mặt; cách này kém kín đáo hơn và có thể làm lộ vị trí với các con tàu gần đó, nhưng bạn đánh giá rủi ro này là chấp nhận được.\n\nChỉ vài khoảnh khắc sau, sĩ quan cảm biến báo cáo, \"Đã xác định được vị trí tiền đồn. Tình hình không ổn lắm đâu, thuyền trưởng.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetDestroyedContPirates": {
+      "en": "A pirate raid destroyed this outpost. An observation drone reveals specimens and material scattered between the main airlock and landing pad. It looks like everything of value was looted and the hab bulkheads breached and vandalized. Members of the research team are nowhere to be found; the lack of bodies is hopeful, at least. You order the complete site survey attached to the encrypted mission file.",
+      "vi": "Một đợt tấn công của hải tặc đã phá hủy tiền đồn này. Một chiếc drone quan sát cho thấy các mẫu vật và thiết bị bị ném vãi khắp khoảng giữa cửa xả áp chính và bãi đáp. Có vẻ mọi thứ đáng giá đều đã bị cướp sạch, các vách khoang sinh hoạt bị phá vỡ và tàn phá. Không thấy bóng dáng các thành viên nhóm nghiên cứu đâu cả; ít nhất thì việc không có thi thể vẫn còn đem lại chút hy vọng. Bạn ra lệnh đính kèm toàn bộ báo cáo khám nghiệm hiện trường vào hồ sơ nhiệm vụ đã mã hóa."
+    },
+    "gaOpPlanetDestroyedContPathers": {
+      "en": "Pathers hit this outpost, and not too long ago from the looks of it. An observation drone reveals that research equipment was piled outside the base and slagged by a combination of explosives and hand-weapons. Any useful supplies have been looted. One poor soul- the research lead, judging by the nearby ID fob- is found executed in the central annex amid scrawled Pather slogans. You shut off the grim display once the relevant site survey is complete.",
+      "vi": "Luddic Path đã tấn công tiền đồn này, và trông như mới xảy ra không lâu. Một chiếc drone quan sát cho thấy trang thiết bị nghiên cứu bị chất đống ngoài căn cứ rồi bị thiêu rụi, đánh sập bằng thuốc nổ và vũ khí cầm tay. Mọi vật tư hữu ích đều đã bị cướp đi. Một linh hồn xấu số - có lẽ là trưởng nhóm nghiên cứu, căn cứ theo thẻ định danh rơi bên cạnh - được tìm thấy bị hành quyết ngay trong gian phụ trung tâm giữa những dòng khẩu hiệu Pather viết nguệch ngoạc. Bạn tắt màn hình ám ảnh đó ngay khi quá trình khám nghiệm hiện trường hoàn tất."
+    },
+    "gaOpPlanetDestroyedContOther1": {
+      "en": "A massive energy discharge seems to have destroyed the primary laboratory space from the inside. Drifts of hot radioactive debris are spewed outward like the fingers of a malevolent hand. There are no survivors. With readings like this, you reflect that even if you did find any of the bodies they would have to be collected by drones and placed in lead-lined caskets.",
+      "vi": "Một vụ xả năng lượng khổng lồ dường như đã phá hủy khu phòng thí nghiệm chính từ bên trong. Những mảng mảnh vỡ phóng xạ nóng rực bắn tung ra ngoài như những ngón tay của một bàn tay độc ác. Không có người sống sót. Trước những chỉ số như thế này, bạn thầm nghĩ dù có tìm thấy thi thể nào đi nữa thì cũng phải dùng drone thu gom và đặt vào quan tài lót chì."
+    },
+    "gaOpPlanetDestroyedContOther2": {
+      "en": "The outpost was hit by an orbital strike by someone with access to fairly heavy weapons, judging by the still-cooling lava at the bottom of the crater. A single stray telemetry repeater from some piece of equipment thrown by the blast remains operational, ticking away a null data set into the night. You order detailed scans of the site attached to the mission file, though you can't see what value they might have.",
+      "vi": "Tiền đồn đã bị một đòn oanh tạc từ quỹ đạo bằng vũ khí khá hạng nặng, cứ nhìn lớp nham thạch vẫn còn đang nguội dưới đáy hố va chạm thì biết. Chỉ còn sót lại một bộ phát tiếp sóng đo lường từ thiết bị nào đó bị vụ nổ văng ra là vẫn hoạt động, cứ đều đặn gửi những dữ liệu rỗng vào đêm đen. Bạn ra lệnh đính kèm kết quả quét chi tiết vào hồ sơ nhiệm vụ, dù chẳng thấy chúng còn giá trị gì nữa."
+    },
+    "gaOpPlanetDestroyedContOther3": {
+      "en": "The outpost is completely abandoned for no reason you can ascertain. You send an observation drone to do a first sweep, then a hazardous ops salvage team. All find the outpost is pristine, eerily silent. All data cores have been triple-wiped. A meal remains uneaten on the common mess table. The research team you've transported refuses to shuttle down, and after some consternation, they agree to take full responsibility for their decision. You order the salvage team quarantined until your techs give them the all-clear.",
+      "vi": "Tiền đồn bị bỏ hoang hoàn toàn mà bạn không sao lý giải được. Bạn cử một chiếc drone quan sát vào quét lượt đầu, sau đó là một đội trục vớt nguy hiểm. Tất cả đều thấy tiền đồn vẫn nguyên vẹn tinh tươm, yên tĩnh đến rợn người. Mọi lõi dữ liệu đều đã bị xóa trắng ba lần. Một bữa ăn vẫn còn nằm nguyên trên bàn nhà ăn chung. Nhóm nghiên cứu bạn chở theo kiên quyết từ chối xuống tàu con, và sau một hồi băn khoăn, họ chấp nhận tự chịu mọi trách nhiệm cho quyết định này. Bạn ra lệnh cách ly đội trục vớt cho đến khi các kỹ thuật viên xác nhận mọi thứ an toàn."
+    },
+    "gaOpPlanetDestroyedContOther4": {
+      "en": "Investigation by observation drone reveals a reasonably intact research outpost, though unresponsive to comms. It turns out to be totally powered down. One suited but helmetless corpse outside the airlock appears to have been the lead researcher. Investigation by your hazardous ops salvage team - armed on this occasion - reveals that a series of bizarre murders took place here, with no survivors remaining. Your salvage teams enact strict quarantine procedures despite finding no anomalous chemical or biological agents. The research team you've transported refuses to shuttle down and their leader demands to be returned to the Galatia Academy.",
+      "vi": "Drone trinh sát ghi nhận một tiền đồn nghiên cứu còn tương đối nguyên vẹn, nhưng hoàn toàn không phản hồi liên lạc. Hệ thống điện tại đây đã tắt ngúm. Một xác chết mặc bộ đồ vũ trụ nhưng không đội mũ nằm ngay bên ngoài khoang giảm áp, xem ra là trưởng nhóm nghiên cứu. Đội trục vớt nguy hiểm của bạn - lần này có mang theo vũ khí - vào kiểm tra và phát hiện một loạt vụ sát hại kỳ dị đã xảy ra tại đây, không còn ai sống sót. Các đội trục vớt lập tức kích hoạt quy trình cách ly nghiêm ngặt dù không tìm thấy hóa chất hay tác nhân sinh học bất thường nào. Nhóm nhà nghiên cứu bạn chở theo kiên quyết từ chối xuống bề mặt, và trưởng nhóm của họ đòi quay trở về Galatia Academy."
+    },
+    "gaOpPlanetDestroyedContLastBit": {
+      "en": "There is nothing to do but return the disheartened researchers to the Galatia Academy along with the data you've collected on the outpost site.",
+      "vi": "Không còn cách nào khác ngoài việc đưa nhóm nhà nghiên cứu chán nản này quay về Galatia Academy cùng với toàn bộ dữ liệu bạn thu thập được tại khu tiền đồn."
+    },
+    "gaOpPlanetRogueAI": {
+      "en": "Your comms officer transmits a coded signal to the coordinates provided by the Galatia Academy and you receive transponder pingback.\n\nA comms-link is established, allowing you to exchange greetings with the leader of the outpost. They seem eager to become your friend, and an invitation is extended to share a meal with the research team leads. It all feels rather false to you but experience with the Galatia Academy has taught you that these academics' careers depend upon fostering networks of influence.\n\nAfter confirming the details of the shuttle flight down, you exchange pleasantries and close the channel.",
+      "vi": "Sĩ quan liên lạc của bạn phát tín hiệu mã hóa tới tọa độ do Galatia Academy cung cấp và nhận được tín hiệu phản hồi từ Transponder.\n\nKênh liên lạc được thiết lập, cho phép bạn trao đổi lời chào với người đứng đầu tiền đồn. Họ tỏ vẻ rất nhiệt tình muốn kết thân với bạn, thậm chí còn ngỏ lời mời dùng bữa cùng các trưởng nhóm nghiên cứu. Mọi thứ nghe có vẻ hơi giả tạo, nhưng kinh nghiệm làm việc với Galatia Academy dạy bạn rằng sự nghiệp của đám học giả này đều sống dựa vào việc xây dựng mạng lưới quan hệ.\n\nSau khi xác nhận chi tiết chuyến tàu con thoi hạ cánh, hai bên trao đổi vài câu xã giao rồi ngắt kênh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAICont": {
+      "en": "\"$PlayerSirOrMadam, there's something you should see,\" your comms officer says. \"We've received a transmission from what looks like a modified telemetry repeater in low orbit.\"\n\nIt is a cry for help.",
+      "vi": "\"$PlayerSirOrMadam, có thứ này ngài nên xem qua,\" sĩ quan liên lạc của bạn báo cáo. \"Chúng ta vừa nhận được một bản tin phát ra từ thứ giống như một trạm tiếp sóng viễn đo đã bị chỉnh sửa trên quỹ đạo thấp.\"\n\nĐó là một tiếng kêu cứu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAICont2": {
+      "en": "A hastily-recorded holo from the outpost leader you just spoke to - here, disheveled, sweating, and fearful- reveals that the research outpost has been taken over by some kind of beta-level AI core. It is forcing the researchers to work on $gaOp_bizarreProjectStr.\n\nAttached surveillance records and systems logs seem to bear out this bizarre claim.",
+      "vi": "Một đoạn holo ghi vội của chính người đứng đầu tiền đồn mà bạn vừa nói chuyện - nhưng trong bản ghi này, họ tóc tai rối bời, mồ hôi nhễ nhại và đầy sợ hãi - tiết lộ rằng tiền đồn nghiên cứu đã bị một loại AI Core cấp beta chiếm quyền kiểm soát. Nó đang cưỡng ép các nhà nghiên cứu phải thực hiện $gaOp_bizarreProjectStr.\n\nCác bản ghi giám sát và nhật ký hệ thống đính kèm dường như đều chứng thực cho lời kể kỳ quái này.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAICont3": {
+      "en": "\"Help us. Please,\" pleads the outpost leader through thickening holo-static snow. \"You're our only-\" \n\nThe signal degenerates to pure noise.\n\nYou consider your options. Rogue AIs are considered extremely dangerous. They are also extremely illegal throughout most of the Sector.",
+      "vi": "\"Cứu chúng tôi với. Làm ơn,\" người đứng đầu tiền đồn van xin giữa đám nhiễu tuyết holo ngày càng dày đặc. \"Các người là hy vọng duy nhất-\"\n\nTín hiệu sụp đổ hoàn toàn thành tiếng ồn trắng.\n\nBạn cân nhắc các phương án của mình. AI nổi loạn cực kỳ nguy hiểm, và cũng là thứ bị cấm tuyệt đối ở hầu hết mọi nơi trong Sector."
+    }
+  }
+}

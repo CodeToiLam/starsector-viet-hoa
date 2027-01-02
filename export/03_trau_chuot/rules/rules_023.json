@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_023",
+    "count": 36
+  },
+  "items": {
+    "lppHookCurateResponse6": {
+      "opts_en": [
+        "\"It's good to finally talk to an adult.\""
+      ],
+      "opts_vi": [
+        "\"Thật tốt khi cuối cùng cũng được nói chuyện với người lớn.\""
+      ]
+    },
+    "lppHookCurateNope": {
+      "en": "\"You are welcome here,\" the curate calls to you as you go. \"Always.\"",
+      "vi": "\"Ngài luôn được chào đón ở đây,\" vị Quản nhiệm gọi với theo khi bạn quay đi. \"Luôn luôn.\""
+    },
+    "lppHookCurateThanks1": {
+      "en": "The curate smiles. \"You have my welcome whether you have come for faith or not.\"",
+      "vi": "Vị Quản nhiệm mỉm cười: \"Ngài luôn nhận được sự chào đón của tôi, dù ngài đến vì đức tin hay không.\""
+    },
+    "lppHookCurateThanks": {
+      "en": "\"Perhaps your interest here is purely secular?\" The curate smiles a little, then says \"You have my welcome whether you come with faith or not.\"",
+      "vi": "\"Có lẽ sự quan tâm của ngài ở đây thuần túy mang tính thế tục chăng?\" Vị Quản nhiệm khẽ mỉm cười, rồi nói: \"Ngài luôn nhận được sự chào đón của tôi, dù ngài đến cùng đức tin hay không.\""
+    },
+    "lppHookCurateAdult": {
+      "en": "\"Forgive them their youth,\" the curate says with a sad smile. \"We live it but once.\"",
+      "vi": "\"Xin hãy thứ lỗi cho tuổi trẻ của họ,\" vị Quản nhiệm nói cùng nụ cười buồn. \"Chúng ta chỉ sống tuổi trẻ ấy có một lần.\""
+    },
+    "lppHookCurateBlessing": {
+      "en": "The curate smiles a little. \"You speak already as if you walk among the Faithful. But as Ludd said, 'The truth of words is revealed by where stands the speaker.'\"",
+      "vi": "Vị Quản nhiệm khẽ mỉm cười. \"Ngài nói năng cứ như đã bước đi giữa hàng ngũ Tín hữu rồi vậy. Nhưng như Ludd từng dạy: 'Chân lý của lời nói được tỏ bày qua nơi người nói đứng chân.'\""
+    },
+    "lppHookCurateUseLine": {
+      "en": "\"Yes.\" The curate smiles a little, \"Yes, I do. You have caught me out from atop a world-weary wall built around your soul.\"",
+      "vi": "\"Đúng vậy.\" Vị Quản nhiệm khẽ mỉm cười, \"Đúng là thế. Ngài đã bắt bài tôi ngay từ đỉnh bức tường từng trải dựng quanh tâm hồn ngài rồi.\""
+    },
+    "lppHookCurateCalled": {
+      "en": "The curate smiles a little. Is $heOrShe hiding something behind $hisOrHer display of piety?",
+      "vi": "Vị Quản nhiệm khẽ mỉm cười. Phải chăng đối phương đang che giấu điều gì đằng sau vẻ mộ đạo ấy?"
+    },
+    "lppHookCurateSegue": {
+      "en": "\"It is my calling to serve the pilgrims who come here.\" \n\nA pause, then, \"And also those who are not pilgrims.\" $HeOrShe looks expectantly at you, $hisOrHer silence asking which one you are - pilgrim or not?",
+      "vi": "\"Thiên chức của tôi là phụng sự những người hành hương tìm tới đây.\"\n\nNgừng một nhịp, rồi nói tiếp: \"Và cả những ai không phải người hành hương.\" Đối phương nhìn bạn đầy mong đợi, sự im lặng như đặt câu hỏi bạn thuộc nhóm nào - người hành hương hay không?"
+    },
+    "lppHookCurateSegueNot": {
+      "en": "\"It is my calling to serve the pilgrims who come here.\" \n\nA pause, then, \"And also those who are not pilgrims.\" $HeOrShe looks expectantly at you.",
+      "vi": "\"Thiên chức của tôi là phụng sự những người hành hương tìm tới đây.\"\n\nNgừng một nhịp, rồi nói tiếp: \"Và cả những ai không phải người hành hương.\" Đối phương nhìn bạn đầy mong đợi."
+    },
+    "lppHookCurateResponseB1": {
+      "opts_en": [
+        "\"Tell me about this place.\""
+      ],
+      "opts_vi": [
+        "\"Hãy kể tôi nghe về nơi này.\""
+      ]
+    },
+    "lppHookCurateResponseB5": {
+      "opts_en": [
+        "\"I am just visiting.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ ghé thăm thôi.\""
+      ]
+    },
+    "lppHookCurateResponseB2": {
+      "opts_en": [
+        "\"I would like to consider myself a pilgrim.\" "
+      ],
+      "opts_vi": [
+        "\"Tôi muốn coi mình là một người hành hương.\""
+      ]
+    },
+    "lppHookCurateResponseB3": {
+      "opts_en": [
+        "\"How do you know I'm not a pilgrim?\""
+      ],
+      "opts_vi": [
+        "\"Sao vị biết tôi không phải người hành hương?\""
+      ]
+    },
+    "lppHookCurateResponseB4": {
+      "opts_en": [
+        "\"Thank you; my interest is purely secular.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn; sự quan tâm của tôi thuần túy là thế tục.\""
+      ]
+    },
+    "lppHookCurateStartPilgrimage": {
+      "en": "\"Then you may rest certain that you have come to the right place,\" the curate says warmly.",
+      "vi": "\"Vậy thì ngài có thể yên tâm rằng mình đã đến đúng nơi rồi,\" vị Quản nhiệm nói đầy ấm áp."
+    },
+    "lppHookCurateHowKnow": {
+      "en": "The curate nods. \"A fair rebuke. It is simply that you do not look like a pilgrim to me. I should not be so rigid of mind.\"",
+      "vi": "Vị Quản nhiệm gật đầu. \"Một lời nhắc nhở xác đáng. Chỉ là trông ngài không giống một người hành hương đối với tôi thôi. Tôi không nên cứng nhắc như vậy.\""
+    },
+    "lppHookCurateAgnosticOut": {
+      "en": "The curate nods. \"Each person finds expression of spirit in their own way. That is the beauty of the gift of consciousness. Or,\" $heOrShe adds with a wink, \"Its evolution, as you may prefer.\"",
+      "vi": "Vị Quản nhiệm gật đầu. \"Mỗi người đều tìm thấy cách biểu đạt tinh thần theo lối riêng của mình. Đó là vẻ đẹp của món quà ý thức. Hoặc,\" đối phương nháy mắt nói thêm, \"sự tiến hóa của nó, tùy theo cách ngài thích gọi.\""
+    },
+    "lppHookCurateInfoDump": {
+      "en": "$HeOrShe clears $hisOrHer throat, then gives a practiced speech: \"Taken together, these shrines form the Pilgrim's Path. It is not merely a linear path through space. Though of course,\" $heOrShe takes a patient tone, \"In secular use the name has been given to the major shipping lanes between Church and Hegemony-controlled volumes.\" \n\nThe curate continues, \"The Pilgrim's Path is a spiritual journey unique to each individual as they explore and discover their faith through our shared teachings, the holy Word gifted to us by the Creator who touched the prophet Ludd. The faithful are encouraged to make a pilgrimage at least once in their life, if they are able.\"",
+      "vi": "Đối phương hắng giọng, rồi cất lời thuyết giảng trôi chảy như đã thuộc lòng: \"Hợp lại cùng nhau, các thánh điện này tạo nên Con đường Hành hương (Pilgrim's Path). Nó không đơn thuần là một lộ trình thẳng tắp xuyên không gian. Dù tất nhiên,\" giọng đối phương trở nên kiên nhẫn, \"trong cách gọi thế tục, cái tên này dùng để chỉ các tuyến hàng hải lớn nối giữa vùng Giáo hội và vùng Hegemony kiểm soát.\"\n\nVị Quản nhiệm tiếp tục: \"Con đường Hành hương là một hành trình tâm linh độc nhất cho từng cá nhân khi họ khám phá và tìm thấy đức tin qua những lời dạy chung, Thánh Ngôn mà Đấng Tạo hóa trao ban khi chạm vào tiên tri Ludd. Các tín hữu được khuyến khích thực hiện cuộc hành hương ít nhất một lần trong đời, nếu có điều kiện.\"",
+      "opts_en": [
+        "\"How many shrines are there?\"",
+        "\"One could make a few credits transporting pilgrims between shrines...\"",
+        "\"It could be charitable to transport pilgrims between shrines...\"",
+        "\"I would like to visit the shrines.\"",
+        "\"Fascinating. Well, I'll be off.\""
+      ],
+      "opts_vi": [
+        "\"Có tất cả bao nhiêu thánh điện?\"",
+        "\"Chắc có thể kiếm chút Credits bằng việc chở khách hành hương giữa các thánh điện...\"",
+        "\"Chở khách hành hương giữa các thánh điện hẳn là một việc thiện...\"",
+        "\"Tôi muốn ghé thăm các thánh điện.\"",
+        "\"Thật thú vị. Thôi, tôi xin phép đi trước.\""
+      ]
+    },
+    "lppHookCurateHowManyA": {
+      "en": "\"Gilead, Jangala, Hesperus... a handful,\" $heOrShe says with a pause, eyes searching. \"Some have been lost over the years; Opis of course. And others sanctified anew. Here of course; Beholder Station orbiting Kumari Aru, though militant elements frequent the volume. And Volturn, though the present authorities are fickle about access.\"\n\n\"There... was, or possibly is, a shrine on Killa. It is a dangerous place however, to say nothing of the system's infestation of pirates.\"",
+      "vi": "\"Gilead, Jangala, Hesperus... chỉ một vài nơi thôi,\" đối phương ngừng lại, ánh mắt dò xét. \"Một số đã thất lạc theo năm tháng; Opis tất nhiên rồi. Và vài nơi khác mới được thánh hiến sau này. Chính tại đây dĩ nhiên; Trạm Beholder quay quanh Kumari Aru, dù các phần tử hiếu chiến hay lui tới vùng đó. Và Volturn, dù nhà chức trách hiện tại khá thất thường trong việc cho phép tiếp cận.\"\n\n\"Từng có... hoặc có thể vẫn còn, một thánh điện trên Killa. Tuy nhiên đó là nơi đầy hiểm họa, chưa kể hệ sao ấy còn tràn ngập hải tặc.\"",
+      "opts_en": [
+        "\"One could make a few credits transporting pilgrims between shrines...\"",
+        "\"It could be charitable to transport pilgrims between shrines...\"",
+        "\"I would like to visit the shrines.\"",
+        "\"I would make a pilgrimage to each of the shrines.\"",
+        "\"Fascinating. Well, I'll be off.\""
+      ],
+      "opts_vi": [
+        "\"Chắc có thể kiếm chút Credits bằng việc chở khách hành hương giữa các thánh điện...\"",
+        "\"Chở khách hành hương giữa các thánh điện hẳn là một việc thiện...\"",
+        "\"Tôi muốn ghé thăm các thánh điện.\"",
+        "\"Tôi muốn thực hiện chuyến hành hương tới từng thánh điện.\"",
+        "\"Thật thú vị. Thôi, tôi xin phép đi trước.\""
+      ]
+    },
+    "lppHookCurateHowManyB": {
+      "en": "\"Gilead, Jangala, Hesperus... a handful,\" $heOrShe says with a pause, eyes searching. \"Some have been lost over the years; Opis of course. And others sanctified anew. There is Beholder Station orbiting Kumari Aru, though militant elements frequent there. And Volturn, though the present authorities are fickle about access.\"\n\n\"There... was, or possibly is, a shrine on Killa. It is a dangerous place however, to say nothing of the system's infestation of pirates.\"",
+      "vi": "\"Gilead, Jangala, Hesperus... chỉ một vài nơi thôi,\" đối phương ngừng lại, ánh mắt dò xét. \"Một số đã thất lạc theo năm tháng; Opis tất nhiên rồi. Và vài nơi khác mới được thánh hiến sau này. Có Trạm Beholder quay quanh Kumari Aru, dù các phần tử hiếu chiến hay lui tới đó. Và Volturn, dù nhà chức trách hiện tại khá thất thường trong việc cho phép tiếp cận.\"\n\n\"Từng có... hoặc có thể vẫn còn, một thánh điện trên Killa. Tuy nhiên đó là nơi đầy hiểm họa, chưa kể hệ sao ấy còn tràn ngập hải tặc.\"",
+      "opts_en": [
+        "\"One could make a few credits transporting pilgrims between shrines...\"",
+        "\"It could be charitable to transport pilgrims between shrines...\"",
+        "\"I would like to visit the shrines.\"",
+        "\"I would make a pilgrimage to each of the shrines.\"",
+        "\"Fascinating. Well, I'll be off.\""
+      ],
+      "opts_vi": [
+        "\"Chắc có thể kiếm chút Credits bằng việc chở khách hành hương giữa các thánh điện...\"",
+        "\"Chở khách hành hương giữa các thánh điện hẳn là một việc thiện...\"",
+        "\"Tôi muốn ghé thăm các thánh điện.\"",
+        "\"Tôi muốn thực hiện chuyến hành hương tới từng thánh điện.\"",
+        "\"Thật thú vị. Thôi, tôi xin phép đi trước.\""
+      ]
+    },
+    "lppHookCurateCredits": {
+      "en": "\"Ye... es,\" the curate says, eyeing you skeptically.\n\n\"I'm sure,\" $heOrShe continues charitably, \"that charging a nominal fare for fuel, air, and foodstuff would not be wholly out of line. The faithful would not expect you to beggar yourself to provide safe transport.\"",
+      "vi": "\"Ừ... ừm,\" vị Quản nhiệm đáp, nhìn bạn đầy hoài nghi.\n\n\"Tôi tin rằng,\" đối phương tiếp lời đầy bao dung, \"thu một khoản phí tượng trưng cho nhiên liệu, không khí và lương thực cũng chẳng có gì quá đáng. Các tín hữu sẽ không đòi hỏi ngài phải khuynh gia bại sản để đưa họ đi lại an toàn đâu.\""
+    },
+    "lppHookCurateCharity": {
+      "en": "The curate smiles at your words. \"Yes, to do so would be a praiseworthy service.\"",
+      "vi": "Vị Quản nhiệm mỉm cười trước lời bạn: \"Phải, làm như vậy sẽ là một công đức đáng ngợi khen.\""
+    },
+    "lppHookCurateVisit": {
+      "en": "\"Might you indeed,\" the curate says with a small smile. \"Even to a secular visitor they represent wonders both beautiful and terrible of human and natural aspects of Creation.\"\n\n\"Some unbelievers, I am told, have inadvertently found their faith while walking the Pilgrim's Path.\" $HeOrShe shrugs coyly, \"Providence works in ways most mysterious.\"",
+      "vi": "\"Thật vậy sao,\" vị Quản nhiệm khẽ mỉm cười. \"Ngay cả với một vị khách thế tục, chúng vẫn đại diện cho những kỳ quan vừa tráng lệ vừa đáng sợ về cả mặt nhân sinh lẫn tự nhiên của Sáng thế.\"\n\n\"Tôi nghe kể một số người vô thần đã vô tình tìm thấy đức tin khi bước đi trên Con đường Hành hương.\" Đối phương nhún vai đầy ẩn ý: \"Thiên ý vận hành theo những cách thật huyền bí.\""
+    },
+    "lppHookCuratePilgrimage": {
+      "en": "The curate lets a broad smile appear. \"Then let me be first to welcome you on your first step on the Pilgrim's Path. You will experience wonders both beautiful and terrible, great and small, of human and natural aspects of Creation.\"\n\n\"Some unbelievers, I am told, have inadvertently found their faith while walking the Pilgrim's Path.\" $HeOrShe shrugs, \"Providence works in ways mysterious to us.\"",
+      "vi": "Vị Quản nhiệm nở một nụ cười rạng rỡ: \"Vậy hãy để tôi là người đầu tiên chào đón bước chân khởi đầu của ngài trên Con đường Hành hương. Ngài sẽ được trải nghiệm những kỳ quan vừa tráng lệ vừa đáng sợ, từ lớn lao đến nhỏ bé, về cả mặt nhân sinh lẫn tự nhiên của Sáng thế.\"\n\n\"Tôi nghe kể một số người vô thần đã vô tình tìm thấy đức tin khi bước đi trên Con đường Hành hương.\" Đối phương nhún vai: \"Thiên ý vận hành theo những cách thật huyền bí đối với chúng ta.\""
+    },
+    "lppHookCurateCredits2": {
+      "en": "\"To those ends, if indeed this is your intended venture, I should provide you with coordinates of all the known shrines of the Pilgrim's Path. Though... some shrines have been lost. Opis, of course, is no more. There was, or possibly is, a shrine on Killa. It is possessed of many dangers, I hear, even beyond that system's infestation of pirates. Nonetheless, ah-\"",
+      "vi": "\"Để phục vụ mục đích đó, nếu đây thực sự là dự định của ngài, tôi nên cung cấp cho ngài tọa độ tất cả các thánh điện đã biết thuộc Con đường Hành hương. Dù rằng... vài thánh điện đã thất lạc. Opis tất nhiên chẳng còn nữa. Từng có, hoặc có lẽ vẫn còn, một thánh điện trên Killa. Tôi nghe nói nơi đó ẩn chứa nhiều hiểm họa, vượt xa cả chuyện hệ sao ấy tràn ngập hải tặc. Dẫu sao thì, à-\""
+    },
+    "lppHookCurateFascinating": {
+      "en": "\"Before you go, captain, I beg you indulge me. I would 'upload' to you the coordinates for all of the known shrines of the Pilgrim's Path. Perhaps you will follow this fascination?\"\n\n$HeOrShe fumbles with a battered off-brand datapad, clearly uncomfortable with its use.",
+      "vi": "\"Trước khi ngài đi, thưa thuyền trưởng, xin hãy chiều lòng tôi một chút. Tôi muốn 'tải lên' cho ngài tọa độ của tất cả các thánh điện đã biết trên Con đường Hành hương. Biết đâu ngài sẽ lần theo niềm hứng thú này?\"\n\nĐối phương lóng ngóng loay hoay với chiếc datapad hàng nhái cũ kỹ, rõ ràng chẳng quen dùng chút nào.",
+      "opts_en": [
+        "Show $himOrHer how to do it"
+      ],
+      "opts_vi": [
+        "Chỉ cho đối phương cách thao tác"
+      ]
+    },
+    "lppHookCurateShrineCoordinates1": {
+      "en": "\"Here, captain, let me 'upload' to you the coordinates for all of the known shrines of the Pilgrim's Path.\"\n\n$HeOrShe fumbles with a battered off-brand datapad, clearly uncomfortable with its use.",
+      "vi": "\"Đây, thưa thuyền trưởng, để tôi 'tải lên' cho ngài tọa độ của tất cả các thánh điện đã biết trên Con đường Hành hương.\"\n\nĐối phương lóng ngóng loay hoay với chiếc datapad hàng nhái cũ kỹ, rõ ràng chẳng quen dùng chút nào.",
+      "opts_en": [
+        "Show $himOrHer how to do it"
+      ],
+      "opts_vi": [
+        "Chỉ cho đối phương cách thao tác"
+      ]
+    },
+    "lppHookCurateUpload": {
+      "en": "After a moment, you point out the correct sequence of commands for transferring the nav data.",
+      "vi": "Sau một lát, bạn chỉ ra đúng trình tự thao tác để chuyển dữ liệu dẫn đường.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "lppHookCurateUpload2": {
+      "en": "\"My thanks,\" $heOrShe says humbly.",
+      "vi": "\"Đa tạ ngài,\" đối phương khiêm nhường nói.",
+      "opts_en": [
+        "\"By the way, do you know one Brother Livewell Cotton?\"",
+        "Say your good-byes and leave",
+        "\"I'm sure this will be interesting, curate.\"",
+        "\"No, thank you. Now I have a journey to begin.\"",
+        "\"Now I know where to avoid. Good-day.\"",
+        "\"Not Moloch nor Mammon shall lead me astray.\""
+      ],
+      "opts_vi": [
+        "\"Nhân tiện, vị có biết một người tên là Sư huynh Livewell Cotton không?\"",
+        "Chào tạm biệt rồi rời đi",
+        "\"Tôi tin chuyện này sẽ rất thú vị đây, Quản nhiệm.\"",
+        "\"Không có gì, cảm ơn vị. Giờ tôi có một hành trình cần bắt đầu.\"",
+        "\"Giờ thì tôi biết chỗ nào cần tránh rồi. Chào nhé.\"",
+        "\"Cả Moloch lẫn Mammon đều sẽ không làm tôi lạc lối.\""
+      ]
+    },
+    "lppHookCurateSeeyaAgnostic": {
+      "en": "$PersonPost $personName nods in acknowledgement as you take the first step on whatever path you might follow.",
+      "vi": "$PersonPost $personName gật đầu chào khi bạn đặt bước chân đầu tiên lên bất kỳ con đường nào bạn chọn đi."
+    },
+    "lppHookCurateSeeyaFaithful": {
+      "en": "$PersonPost $personName motions a sign of blessing as you take your first step on this Pilgrim's Path.",
+      "vi": "$PersonPost $personName làm dấu ban phước khi bạn đặt bước chân đầu tiên lên Con đường Hành hương này."
+    },
+    "lppHookCurateSeeyaCynical": {
+      "en": "$PersonPost $personName gives you a strange look as you walk away, as if $heOrShe knows not what path you might take.",
+      "vi": "$PersonPost $personName nhìn bạn bằng ánh mắt kỳ lạ khi bạn quay đi, như thể chẳng rõ bạn sẽ bước lên con đường nào."
+    },
+    "lppHookCurateSeeyaPather": {
+      "en": "$PersonPost $personName gives you a strange look as you walk away, as if $heOrShe has concern for the path you might take.",
+      "vi": "$PersonPost $personName nhìn bạn bằng ánh mắt kỳ lạ khi bạn quay đi, như thể đang lo ngại cho con đường bạn sắp bước tới."
+    },
+    "lppHookCurateCottonAsk": {
+      "en": "The curate freezes, suddenly wary. \"Ah.\"\n\n$HeOrShe lets a breath out. \"Now there's a name I have not heard in a very long time.\"\n\nBefore you can speak, the curate continues \"It's nothing untoward. I do tend to this shrine and my transient flock, but I am not a hermit. Of course I have heard of Cotton. And met him on one occasion. I made my report to the Knights long ago and that was the end of it.\"\n\n\"I hesitate to ask, but must: why do you inquire so?\"",
+      "vi": "Vị Quản nhiệm khựng lại, đột ngột cảnh giác. \"À.\"\n\nĐối phương thở hắt ra một hơi. \"Đã lâu lắm rồi tôi mới lại nghe cái tên đó.\"\n\nTrước khi bạn kịp lên tiếng, vị Quản nhiệm nói tiếp: \"Chẳng có gì khuất tất đâu. Tôi chăm lo thánh điện này cùng đoàn chiên qua lại, nhưng tôi không phải ẩn sĩ. Tất nhiên tôi từng nghe về Cotton. Và cũng từng gặp ông ta một lần. Tôi đã báo cáo lên các Hiệp sĩ từ lâu và chuyện chấm dứt ở đó.\"\n\n\"Tôi hơi ngại hỏi, nhưng buộc phải hỏi: vì sao ngài lại dò hỏi về ông ta?\"",
+      "opts_en": [
+        "\"I'm looking for him.\"",
+        "\"I wish to join him.\"",
+        "\"I am going to kill him.\"",
+        "\"I'd rather not say.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm ông ta.\"",
+        "\"Tôi muốn gia nhập cùng ông ta.\"",
+        "\"Tôi sẽ giết ông ta.\"",
+        "\"Tôi không tiện nói.\""
+      ]
+    },
+    "lppHookCurateCottonLooking": {
+      "en": "\"And were you to find him?\"",
+      "vi": "\"Và giả sử ngài tìm thấy ông ta thì sao?\"",
+      "opts_en": [
+        "\"I would talk to him.\"",
+        "\"I wish to join him.\"",
+        "\"I am going to kill him.\"",
+        "\"I'd rather not say.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn nói chuyện với ông ta.\"",
+        "\"Tôi muốn gia nhập cùng ông ta.\"",
+        "\"Tôi sẽ giết ông ta.\"",
+        "\"Tôi không tiện nói.\""
+      ]
+    }
+  }
+}

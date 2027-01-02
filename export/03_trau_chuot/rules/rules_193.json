@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_193",
+    "count": 32
+  },
+  "items": {
+    "ucbGoBackSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "Decline - maybe another time"
+      ],
+      "opts_vi": [
+        "\"Tôi muốn một mục tiêu dễ thở hơn.\"",
+        "\"Mục tiêu nào cũng được.\"",
+        "\"Tôi kham nổi một mục tiêu khó nhằn hơn.\"",
+        "Từ chối - để dịp khác"
+      ]
+    },
+    "ucbGoBackBarSel": {
+      "opts_en": [
+        "\"I'd prefer a more manageable target.\"",
+        "\"Whatever you've got works for me.\"",
+        "\"I can handle a more challenging target.\"",
+        "Decline - maybe another time"
+      ],
+      "opts_vi": [
+        "\"Tôi muốn một mục tiêu dễ thở hơn.\"",
+        "\"Mục tiêu nào cũng được.\"",
+        "\"Tôi kham nổi một mục tiêu khó nhằn hơn.\"",
+        "Từ chối - để dịp khác"
+      ]
+    },
+    "CBTrader": {
+      "en": "\"This job is for a trade fleet. The owner needs to receive a stern message.\" \n\n$HeOrShe pulls up what looks like an internal customs inspection order, with attached fleet disposition report. \"We've put in a word to a, ah, friendly officer in the customs department to hold them up for inspection in the $bcb_systemName, $bcb_dist light-years away.\" $HeOrShe smirks, \"Very convenient, that. Less convenient is the patrol on guard to ensure they don't leave too soon, so I'll leave it to you to figure out how to get around that little complication.\"\n\n\"You'll get $bcb_reward credits for taking them out. The time frame is tight - you've got at most $bcb_days days before they get around to the inspection, and then they'll get away. How's that sound?\"",
+      "vi": "\"Phi vụ này nhắm vào một hạm đội thương buôn. Chủ của họ cần nhận một thông điệp cứng rắn.\"\n\nĐối phương mở thứ trông như lệnh kiểm tra hải quan nội bộ, kèm báo cáo điều động hạm đội. \"Chúng tôi đã nhờ một viên chức thân thiện bên hải quan giữ chân họ để kiểm tra tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng.\" Đối phương nhếch mép. \"Khá tiện, phải không? Phiền một chút là đội tuần tra đang canh để họ không rời đi quá sớm. Bạn tự tìm cách xử lý trở ngại đó nhé.\"\n\n\"Hạ được họ, bạn sẽ nhận $bcb_reward Credits. Thời gian rất gấp - bạn chỉ có tối đa $bcb_days ngày trước khi họ bị kiểm tra xong rồi chuồn mất. Thế nào?\""
+    },
+    "CBPatrol": {
+      "en": "\"Just look at this do-gooder.\" $HeOrShe pulls up a standard ID holo of a military officer in uniform. \"Too upright and honest to know when it's time to compromise a bit to make things easier on everyone. Get paid, look the other way, doesn't hurt anyone who doesn't deserve it, right?\" $personName shakes $hisOrHer head at stubborn law-abiders.\n\n\"$bcb_TargetHeOrShe's commanding a $bcb_patrolFaction patrol fleet operating out of $bcb_targetMarketName in the $bcb_systemName, $bcb_dist light-years away. You'll find $bcb_targetHimOrHer patrolling either near there, a nearby jump-point, or one of their orbital strategic assets like a comm relay and the like.\"\n\n$HeOrShe dismisses the ID holo with a contemptuous flick. \"Take $bcb_targetHimOrHer out. You'll get $bcb_reward credits. I'll give you $bcb_days days to complete the job. Think you can handle that?\"",
+      "vi": "\"Nhìn tên đạo đức giả này xem.\" Đối phương mở ảnh holo định danh chuẩn của một sĩ quan quân đội mặc quân phục. \"Quá ngay thẳng, liêm khiết đến mức chẳng biết lúc nào nên nhân nhượng một chút cho mọi người dễ thở. Nhận tiền rồi quay mặt đi, chẳng hại ai không đáng bị hại cả, đúng không?\" $personName lắc đầu ngao ngán trước những kẻ cứng nhắc tuân thủ luật lệ.\n\n\"Mục tiêu đang chỉ huy một hạm đội tuần tra $bcb_patrolFaction hoạt động từ $bcb_targetMarketName tại $bcb_systemName, cách đây $bcb_dist năm ánh sáng. Bạn có thể tìm thấy hạm đội đó ở gần khu vực ấy, tại một điểm nhảy lân cận hoặc gần một cơ sở chiến lược trên quỹ đạo như trạm tiếp sóng liên lạc.\"\n\nĐối phương khinh bỉ hất tay tắt ảnh holo. \"Khử hắn đi. Bạn sẽ nhận $bcb_reward Credits. Tôi cho bạn $bcb_days ngày để hoàn thành. Bạn lo được chứ?\""
+    },
+    "CBMercUW": {
+      "en": "$HeOrShe pulls up a blurry holo taken on a docking concourse. \"This particular mercenary has been causing a lot of problems for an operation a friend of mine is running. I'd like to see you solve my friend's problems... for good.\"\n\n$PersonName swipes the holo away and pulls up a sector map, \"We've set $bcb_targetHimOrHer up on a wild goose chase in the $bcb_systemName, only $bcb_dist light-years away. $bcb_TargetHeOrShe thinks $bcb_targetHeOrShe is tracking down a dead-drop of advanced weapons,\" $heOrShe smiles ruthlessly.\n\n\"I'm arranging this as a favor for my friend, and my friend has agreed to pay whoever takes the job $bcb_reward credits. Time to complete is $bcb_days days. Can you take care of it?\"",
+      "vi": "Đối phương mở một ảnh holo mờ chụp ở sảnh cập cảng. \"Tên lính đánh thuê này đang gây rắc rối cho một phi vụ do bạn tôi điều hành. Tôi muốn bạn giải quyết dứt điểm rắc rối đó cho bạn tôi.\"\n\n$PersonName vuốt ảnh holo đi rồi mở bản đồ khu vực. \"Chúng tôi đã dụ hắn vào một cuộc truy đuổi vô ích tại $bcb_systemName, chỉ cách đây $bcb_dist năm ánh sáng. Hắn tưởng mình đang lần theo một kho vũ khí tối tân được cất giấu,\" đối phương cười lạnh.\n\n\"Tôi thu xếp việc này giúp bạn tôi, và người đó đồng ý trả $bcb_reward Credits cho người nhận hợp đồng. Bạn có $bcb_days ngày để hoàn thành. Lo được chứ?\""
+    },
+    "LOCRMremoveBecauseColony": {
+      "en": "Amid the low-priority updates you receive upon entering the colonial datasphere, a minor report is flagged for your attention.",
+      "vi": "Giữa những bản cập nhật mức độ ưu tiên thấp bạn nhận được khi kết nối vào mạng dữ liệu thuộc địa, một báo cáo nhỏ được đánh dấu để bạn chú ý.",
+      "opts_en": [
+        "View the report"
+      ],
+      "opts_vi": [
+        "Xem báo cáo"
+      ]
+    },
+    "LOCRMremoveBecauseColony2": {
+      "en": "A small crew of miners, abandoned by their exploration company, was been rescued from the surface of $name.\n\nLeft without pay, they've sold the remains of their survey and survival equipment for basic necessities, and now haunt the landing facilities to seek work in local industry, or as crew on newly arriving ships.\n\nColonial MuniSec is monitoring the situation.",
+      "vi": "Một nhóm nhỏ thợ mỏ bị công ty thăm dò bỏ rơi đã được giải cứu từ bề mặt của $name.\n\nKhông được trả lương, họ đã bán số thiết bị khảo sát và sinh tồn còn lại để đổi lấy vật tư thiết yếu tối thiểu, và hiện đang quanh quẩn ở khu bãi đáp để tìm việc trong ngành công nghiệp địa phương, hoặc xin làm thủy thủ trên các con tàu mới cập bến.\n\nLực lượng MuniSec của thuộc địa đang theo dõi tình hình."
+    },
+    "LOCRMstart": {
+      "en": "Upon entering orbit, your comms officer reports \"$PlayerSirOrMadam, we're getting a signal. Point of origin from structure on the surface.\"\n\nSensors takes over the report, \"Scan shows a small power source, several light planetary craft, and robotic drill rigs. Temporary structures. Mining survey?\"",
+      "vi": "Vừa vào quỹ đạo, sĩ quan liên lạc báo cáo: \"$PlayerSirOrMadam, chúng ta nhận được một tín hiệu. Điểm phát từ một công trình trên bề mặt.\"\n\nBộ phận cảm biến tiếp lời: \"Máy quét ghi nhận một nguồn điện nhỏ, vài phương tiện hành tinh hạng nhẹ, và các giàn khoan robot. Công trình tạm thời. Một đợt khảo sát khai khoáng chăng?\""
+    },
+    "LOCRMstartAgain": {
+      "en": "Your comms officer reports that the signal from the surface is still active. Sensors indicate that the mining survey site is largely intact, a cluster of temporary structures with a significant power source, light planetary craft, and robotic drill rigs.",
+      "vi": "Sĩ quan liên lạc báo cáo tín hiệu từ bề mặt vẫn đang hoạt động. Cảm biến cho thấy khu vực khảo sát khai khoáng vẫn còn tương đối nguyên vẹn - một cụm công trình tạm thời với nguồn điện đáng kể, các phương tiện hành tinh hạng nhẹ và giàn khoan robot."
+    },
+    "LOCRMstartOption": {
+      "opts_en": [
+        "Hail the signal coming from the surface"
+      ],
+      "opts_vi": [
+        "Liên lạc với tín hiệu phát ra từ bề mặt"
+      ]
+    },
+    "LOCRMcontact0": {
+      "en": "After a couple of false starts, the comms protocols settle down to establish a fitful connection.",
+      "vi": "Sau vài lần kết nối hụt, giao thức liên lạc cũng ổn định lại và thiết lập được một đường truyền chập chờn."
+    },
+    "LOCRMcontact1": {
+      "en": "\"Calling $shipOrFleet in orbit- a connection! Glorious stars!\" Relief washes over the $manOrWoman's face.\n\n\"Signal clear. Are you the commander of the $shipOrFleet in orbit? We're miners, or we were. There was an accident, our main rig blew. Then the company pulled out, they left us here to die!\"\n\n$HeOrShe grimaces in anger and frustration, \"The bloodsuckers said a return trip 'wasn't in the contract' if we couldn't produce. Will you help us return to the core?\"",
+      "vi": "\"Gọi $shipOrFleet trên quỹ đạo - bắt được sóng rồi! Tạ ơn các vì sao!\" Nét nhẹ nhõm vỡ òa trên gương mặt $manOrWoman.\n\n\"Tín hiệu rõ lắm. Bạn là chỉ huy $shipOrFleet trên quỹ đạo phải không? Chúng tôi là thợ mỏ, hay từng là vậy. Xảy ra tai nạn, giàn khoan chính nổ tung. Rồi công ty rút sạch, bỏ mặc chúng tôi chờ chết ở đây!\"\n\nNgười đó nhăn mặt phẫn uất xen lẫn bất lực: \"Lũ hút máu đó bảo chuyến quay về 'không có trong hợp đồng' nếu tụi tôi không ra sản lượng. Bạn giúp chúng tôi quay về Core Worlds được không?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "LOCRMcontact2": {
+      "en": "After a moment of hesitation, $personName quickly adds \"We've got skilled techs, and operators. Lots of spacefaring experience. We'd be happy to crew for the passage home.\"\n\n$HeOrShe uploads a workcrew manifest displaying relevant skills. It would require 136 crew berths to transport the miners.\n\n\"And, um.\" $HeOrShe looks around $hisOrHer temporary shelter. \"There's equipment. At least 12 units of heavy machinery could be recovered. The company just left it behind, so why not take it?\"",
+      "vi": "Sau một thoáng ngập ngừng, $personName vội vàng nói thêm: \"Chúng tôi có kỹ thuật viên và thợ vận hành lành nghề. Rất nhiều kinh nghiệm bay vũ trụ. Chúng tôi sẵn lòng làm thủy thủ đoàn để đổi lấy chuyến đi về nhà.\"\n\nNgười đó gửi lên một danh sách nhân công ghi rõ các kỹ năng liên quan. Cần 136 giường thủy thủ để vận chuyển nhóm thợ mỏ này.\n\n\"Và, ừm.\" Người đó nhìn quanh nơi trú ẩn tạm bợ. \"Còn thiết bị nữa. Có thể thu hồi ít nhất 12 đơn vị máy móc hạng nặng. Công ty cứ thế vứt lại đó thôi, sao không lấy đi chứ?\""
+    },
+    "LOCRMcontact1again": {
+      "en": "\"Captain!\" The miner $post looks hopeful, but concerned. \"I ask you once again, will you help us return to the core? Although our life support is rated for multiple cycles, it's extremely boring out here.\" $HeOrShe crosses $hisOrHer arms. \"And we're not getting paid.\"",
+      "vi": "\"Thuyền trưởng!\" Người $post thợ mỏ thoáng hy vọng mà vẫn chẳng giấu được vẻ lo lắng. \"Tôi xin hỏi lần nữa, bạn giúp chúng tôi quay về Core Worlds được không? Dù hệ thống hỗ trợ sự sống gồng được nhiều chu kỳ, ngoài này chán chết đi được.\" Người đó khoanh tay. \"Mà có được trả xu nào đâu.\""
+    },
+    "LOCRMcontact1againPromise": {
+      "en": "\"Captain!\" The miner $post looks hopeful. \"You came back! Are you ready to help us return to the core worlds? Although our life support is rated for multiple cycles, it's extremely boring out here.\" $HeOrShe crosses $hisOrHer arms. \"And we're not getting paid.\"",
+      "vi": "\"Thuyền trưởng!\" Người $post thợ mỏ sáng bừng hy vọng. \"Bạn quay lại rồi! Sẵn sàng đưa chúng tôi về Core Worlds chưa? Dù hệ thống hỗ trợ sự sống gồng được nhiều chu kỳ, ngoài này chán chết đi được.\" Người đó khoanh tay. \"Mà có được trả xu nào đâu.\""
+    },
+    "LOCRMcontact1againIonStorm": {
+      "en": "\"Captain,\" the miner $post looks hesitant. \"You've returned. I trust the... ion storm... was not too disruptive? I ask you once more, will you help us? Although our life support is rated for multiple cycles, it's extremely boring out here.\" $HeOrShe crosses $hisOrHer arms. \"And we're not getting paid.\"",
+      "vi": "\"Thuyền trưởng,\" người $post thợ mỏ tỏ vẻ e dè. \"Bạn đã quay lại. Tôi mong là... cơn bão ion... không gây phiền toái quá chứ? Tôi xin hỏi bạn lần nữa, bạn có giúp chúng tôi không? Dù hệ thống hỗ trợ sự sống có thể duy trì nhiều chu kỳ, ở ngoài này chán chết đi được.\" Người đó khoanh tay lại. \"Mà chúng tôi chẳng được trả xu nào cả.\""
+    },
+    "LOCRMcontact2again": {
+      "en": "Per the records already transmitted to you, it will require 136 crew berths to transport these miners. They also offered to recover 12 units of heavy machinery from the worksite.",
+      "vi": "Theo hồ sơ đã truyền cho bạn trước đó, sẽ cần 136 giường thủy thủ để vận chuyển nhóm thợ mỏ này. Họ cũng đề nghị thu hồi 12 đơn vị máy móc hạng nặng từ công trường."
+    },
+    "LOCRMhubOptWhatMining": {
+      "opts_en": [
+        "\"What were you mining? Was there a survey?\""
+      ],
+      "opts_vi": [
+        "\"Các người đang khai thác gì thế? Có báo cáo khảo sát nào không?\""
+      ]
+    },
+    "LOCRMhubOptWhoLeftYou": {
+      "opts_en": [
+        "\"Who left you here? What company?\""
+      ],
+      "opts_vi": [
+        "\"Ai đã bỏ rơi các người ở đây? Công ty nào?\""
+      ]
+    },
+    "LOCRMhubOptMyColony": {
+      "opts_en": [
+        "\"I can take you to my own colony. I could use honest workers.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có thể đưa các người về thuộc địa của tôi. Tôi đang cần công nhân lương thiện.\""
+      ]
+    },
+    "LOCRMhubOptTransport": {
+      "opts_en": [
+        "Offer to transport the miners back to civilization"
+      ],
+      "opts_vi": [
+        "Đề nghị đưa nhóm thợ mỏ quay về nền văn minh"
+      ]
+    },
+    "LOCRMhubOptLeavePromise": {
+      "opts_en": [
+        "\"I can't transport you now, but I promise I'll be back.\""
+      ],
+      "opts_vi": [
+        "\"Bây giờ tôi chưa chở các người đi được, nhưng tôi hứa sẽ quay lại.\""
+      ]
+    },
+    "LOCRMhubOptBreakingUp": {
+      "opts_en": [
+        "\"Um. Ion storm! Comms uh, breaking up...\""
+      ],
+      "opts_vi": [
+        "\"Ừm. Bão ion! Liên lạc, uh, bị nhiễu rồi...\""
+      ]
+    },
+    "LOCRMhubOptBreakingUpAgain": {
+      "opts_en": [
+        "\"Um. It's another ion storm! Comms uh, breaking up...\""
+      ],
+      "opts_vi": [
+        "\"Ừm. Lại một cơn bão ion nữa! Liên lạc, uh, bị nhiễu rồi...\""
+      ]
+    },
+    "LOCRMhubOptNoCanDo": {
+      "opts_en": [
+        "\"Sorry, I have urgent business to attend to.\""
+      ],
+      "opts_vi": [
+        "\"Xin lỗi, tôi có việc khẩn cấp phải giải quyết.\""
+      ]
+    },
+    "LOCRMleaveLie": {
+      "en": "\"That's strange,\" $heOrShe says. \"We don't detect-\" \n\nYou snap the comms off.",
+      "vi": "\"Lạ nhỉ,\" người đó nói. \"Chúng tôi đâu có phát hiện-\"\n\nBạn tắt phụt đường truyền."
+    },
+    "LOCRMleavePromise": {
+      "en": "\"We've got plenty of supplies, so if we don't die of boredom, we'll be waiting.\" $HeOrShe sighs and closes the comm-link.",
+      "vi": "\"Chúng tôi đủ vật tư, nên nếu không chết vì chán thì sẽ cứ đợi bạn ở đây.\" Người đó thở dài rồi ngắt kênh liên lạc."
+    },
+    "LOCRMaskPayment": {
+      "en": "$HeOrShe suppressing some emotion and, after a moment of hesitation, hastily speaks, \"We've got skilled techs, and operators. Lots of spacefaring experience. We'd be... happy to work as crew for the passage home.\"\n\nThe miners' leader uploads a passenger manifest displaying relevant skill-sets. It will require 136 crew berths to transport these miners.\n\n\"And, um.\" $HeOrShe looks around the temporary shelter $heOrShe is occupying. \"There's equipment. Heavy Machinery, at least 12 units that could be salvaged. The Company just left it behind, so why not take it?\"",
+      "vi": "Người đó kìm nén một chút cảm xúc, rồi sau thoáng do dự liền vội vã lên tiếng: \"Chúng tôi có kỹ thuật viên và thợ vận hành lành nghề. Rất nhiều kinh nghiệm bay vũ trụ. Chúng tôi sẽ... rất vui được làm thủy thủ để đổi lấy chuyến về nhà.\"\n\nNgười dẫn đầu nhóm thợ mỏ gửi lên danh sách hành khách ghi rõ các nhóm kỹ năng phù hợp. Sẽ cần 136 giường thủy thủ để vận chuyển nhóm thợ mỏ này.\n\n\"Và, ừm.\" Người đó nhìn quanh nơi trú ẩn tạm bợ đang ở. \"Còn thiết bị nữa. Máy móc hạng nặng, có thể thu hồi ít nhất 12 đơn vị. Công ty cứ bỏ mặc lại đó, sao không lấy đi chứ?\""
+    },
+    "LOCRMaskWhoLeftYou": {
+      "en": "The question makes $personName uncomfortable.\n\n\"I know I spoke in anger, captain. But in these times... lots of miners are looking for work, and the hiring agents, they talk to each other.\" \n\n$HeOrShe frowns, \"I don't want a reputation as... difficult.\"",
+      "vi": "Câu hỏi khiến $personName trở nên không thoải mái.\n\n\"Tôi biết mình đã nói trong lúc nóng giận, thuyền trưởng à. Nhưng trong thời buổi này... rất nhiều thợ mỏ đang tìm việc, và mấy gã môi giới tuyển dụng thì lúc nào cũng truyền tai nhau cả.\"\n\nNgười đó cau mày: \"Tôi không muốn mang tiếng là... khó bảo.\"",
+      "opts_en": [
+        "\"You do what you need to do to make a living, I understand.\"",
+        "\"That's a good attitude, you have to accept your place in the world.\"",
+        "\"That's outrageous! They left you to die out here!\""
+      ],
+      "opts_vi": [
+        "\"Phải làm điều cần thiết để kiếm sống thôi, tôi hiểu mà.\"",
+        "\"Thái độ tốt đấy, phải biết chấp nhận vị trí của mình trên đời.\"",
+        "\"Thật quá đáng! Chúng bỏ mặc các người chờ chết ở ngoài này!\""
+      ]
+    },
+    "LOCRMaskWhoLeftYouBack": {
+      "en": "\"Gotta get by,\" $heOrShe shrugs. \"But first, we need to get back to the core worlds. If... you could help us.\"",
+      "vi": "\"Cố mà sống sót thôi,\" người đó nhún vai. \"Nhưng trước hết, tụi tôi cần quay về Core Worlds. Nếu... bạn giúp được.\""
+    },
+    "LOCRMsurveyOre": {
+      "en": "\"Aye, this place is a real find!\" $HeOrShe speaks with obvious pride.\n\n\"By the Domain standard rating these are classified as ultra-rich ore deposits.\"\n\n\"With a proper mine site, and equipment, and... well, you could feed refineries across half the core. Unfortunately the bloodsuckers took off with the full survey data, but if you ran your own, you'd see for yourself what a bounty we've got here. All yours, as far as I'm concerned.\"",
+      "vi": "\"Đúng là vớ được mỏ quý thật!\" Người đó nói đầy tự hào.\n\n\"Theo thang chuẩn Domain, đây là mỏ quặng cực giàu.\"\n\n\"Chỉ cần dựng mỏ và đủ máy móc... bạn đủ sức nuôi lò lọc quặng khắp nửa Core Worlds. Tiếc là lũ hút máu cuỗm sạch dữ liệu khảo sát chi tiết rồi, nhưng tự khảo sát là bạn thấy ngay kho báu cỡ nào. Với tôi thì cứ coi như tất cả là của bạn.\""
+    },
+    "LOCRMsurveyVolatiles": {
+      "en": "\"Aye, this place is a real find!\" $HeOrShe speaks with obvious pride.\n\n\"By the Domain standard rating these are classified as plentiful volatiles deposits.\"\n\n\"With a proper extraction operation you could feed half the fuel production of the core! Imagine. Unfortunately the bloodsuckers took off with the full survey data, but if you ran your own, you'd see for yourself what a bounty you've got here. And it's all yours, as far as I'm concerned.\"",
+      "vi": "\"Đúng là vớ được mỏ quý thật!\" Người đó nói đầy tự hào.\n\n\"Theo thang chuẩn Domain, đây là mỏ chất bay hơi dồi dào.\"\n\n\"Chỉ cần dựng cơ sở khai thác bài bản, bạn đủ sức gánh nửa sản lượng nhiên liệu cho cả Core Worlds! Thử tưởng tượng xem. Tiếc là lũ hút máu cuỗm sạch dữ liệu khảo sát chi tiết rồi, nhưng tự khảo sát là bạn thấy ngay kho báu cỡ nào. Với tôi thì tất cả đều là của bạn.\""
+    }
+  }
+}

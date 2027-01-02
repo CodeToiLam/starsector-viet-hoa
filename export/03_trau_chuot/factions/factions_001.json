@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "source": "data/world/factions/*",
+    "mode": "polish_current",
+    "part": "factions_001",
+    "count": 100
+  },
+  "items": {
+    "factions::default_fleet_type_names.json::L2::val::trade": {
+      "en": "Mercantile Convoy",
+      "vi": "Đoàn tàu Thương mại"
+    },
+    "factions::default_fleet_type_names.json::L3::val::tradeLiner": {
+      "en": "Liner Convoy",
+      "vi": "Đoàn tàu Khách"
+    },
+    "factions::default_fleet_type_names.json::L4::val::tradeSmuggler": {
+      "en": "Smuggler",
+      "vi": "Buôn lậu"
+    },
+    "factions::default_fleet_type_names.json::L5::val::smallTrader": {
+      "en": "Trader",
+      "vi": "Thương lái"
+    },
+    "factions::default_fleet_type_names.json::L7::val::patrolSmall": {
+      "en": "Fast Picket",
+      "vi": "Tuần tiễu Nhanh"
+    },
+    "factions::default_fleet_type_names.json::L8::val::patrolMedium": {
+      "en": "Patrol",
+      "vi": "Tuần tra"
+    },
+    "factions::default_fleet_type_names.json::L9::val::patrolLarge": {
+      "en": "Detachment",
+      "vi": "Chi đội"
+    },
+    "factions::default_fleet_type_names.json::L11::val::leagueEnforcer": {
+      "en": "Enforcer",
+      "vi": "Chấp pháp"
+    },
+    "factions::default_fleet_type_names.json::L12::val::leagueArmada": {
+      "en": "Grand Armada",
+      "vi": "Đại Hạm đội"
+    },
+    "factions::default_fleet_type_names.json::L13::val::supplyFleet": {
+      "en": "Supply Fleet",
+      "vi": "Hạm đội Tiếp vận"
+    },
+    "factions::default_fleet_type_names.json::L15::val::commerceRaiders": {
+      "en": "Commerce Raiders",
+      "vi": "Toán Đột kích Thương vận"
+    },
+    "factions::default_fleet_type_names.json::L16::val::raider": {
+      "en": "Raider",
+      "vi": "Đột kích"
+    },
+    "factions::default_fleet_type_names.json::L18::val::sacredProtectors": {
+      "en": "Sacred Protectors",
+      "vi": "Hộ vệ Thánh"
+    },
+    "factions::default_fleet_type_names.json::L20::val::investigators": {
+      "en": "Investigators",
+      "vi": "Đoàn Điều tra"
+    },
+    "factions::default_fleet_type_names.json::L22::val::inspectionFleet": {
+      "en": "Inspection Fleet",
+      "vi": "Hạm đội Thanh tra"
+    },
+    "factions::default_fleet_type_names.json::L23::val::taskForce": {
+      "en": "Task Force",
+      "vi": "Đặc nhiệm"
+    },
+    "factions::default_fleet_type_names.json::L25::val::scavengerSmall": {
+      "en": "Prospector",
+      "vi": "Tàu Thăm dò"
+    },
+    "factions::default_fleet_type_names.json::L26::val::scavengerMedium": {
+      "en": "Scavenger",
+      "vi": "Tàu Trục vớt"
+    },
+    "factions::default_fleet_type_names.json::L27::val::scavengerLarge": {
+      "en": "Salvage Fleet",
+      "vi": "Hạm đội Trục vớt"
+    },
+    "factions::default_fleet_type_names.json::L29::val::foodReliefFleet": {
+      "en": "Relief Convoy",
+      "vi": "Đoàn tàu Cứu trợ"
+    },
+    "factions::default_fleet_type_names.json::L31::val::shrinePilgrims": {
+      "en": "Luddic Pilgrims",
+      "vi": "Đoàn Hành hương Luddic"
+    },
+    "factions::default_fleet_type_names.json::L32::val::academyFleet": {
+      "en": "Academy Shuttle Service",
+      "vi": "Tàu con thoi Học viện"
+    },
+    "factions::default_fleet_type_names.json::L34::val::mercScout": {
+      "en": "Mercenary Scout",
+      "vi": "Trinh sát Đánh thuê"
+    },
+    "factions::default_fleet_type_names.json::L35::val::mercBountyHunter": {
+      "en": "Bounty Hunter",
+      "vi": "Thợ săn Tiền thưởng"
+    },
+    "factions::default_fleet_type_names.json::L36::val::mercPrivateer": {
+      "en": "Privateer",
+      "vi": "Tư nhân"
+    },
+    "factions::default_fleet_type_names.json::L37::val::mercPatrol": {
+      "en": "Mercenary Patrol",
+      "vi": "Tuần tra Đánh thuê"
+    },
+    "factions::default_fleet_type_names.json::L38::val::mercArmada": {
+      "en": "Mercenary Company",
+      "vi": "Binh đoàn Đánh thuê"
+    },
+    "factions::default_fleet_type_names.json::L40::val::battlestation": {
+      "en": "Battlestation",
+      "vi": "Trạm Chiến đấu"
+    },
+    "factions::default_ranks.json::L3::name::factionLeader": {
+      "en": "High Commander",
+      "vi": "Tổng Tư lệnh"
+    },
+    "factions::default_ranks.json::L4::name::houseLeader": {
+      "en": "House Parriarch",
+      "vi": "Gia chủ"
+    },
+    "factions::default_ranks.json::L5::name::houseLeaderMale": {
+      "en": "House Patriarch",
+      "vi": "Nam Gia chủ"
+    },
+    "factions::default_ranks.json::L6::name::houseLeaderFemale": {
+      "en": "House Matriarch",
+      "vi": "Nữ Gia chủ"
+    },
+    "factions::default_ranks.json::L8::name::spaceSailor": {
+      "en": "Spacer",
+      "vi": "Dân vũ trụ"
+    },
+    "factions::default_ranks.json::L9::name::spaceChief": {
+      "en": "Chief",
+      "vi": "Thượng sĩ"
+    },
+    "factions::default_ranks.json::L10::name::spaceEnsign": {
+      "en": "Ensign",
+      "vi": "Thiếu úy"
+    },
+    "factions::default_ranks.json::L11::name::spaceLieutenant": {
+      "en": "Lieutenant",
+      "vi": "Trung úy"
+    },
+    "factions::default_ranks.json::L12::name::spaceCommander": {
+      "en": "Commander",
+      "vi": "Chỉ huy"
+    },
+    "factions::default_ranks.json::L13::name::spaceCaptain": {
+      "en": "Captain",
+      "vi": "Thuyền trưởng"
+    },
+    "factions::default_ranks.json::L14::name::spaceAdmiral": {
+      "en": "Admiral",
+      "vi": "Đô đốc"
+    },
+    "factions::default_ranks.json::L15::name::spaceMarshal": {
+      "en": "Space Marshal",
+      "vi": "Thống chế Không gian"
+    },
+    "factions::default_ranks.json::L17::name::groundPrivate": {
+      "en": "Private",
+      "vi": "Binh nhì"
+    },
+    "factions::default_ranks.json::L18::name::groundSergeant": {
+      "en": "Sergeant",
+      "vi": "Trung sĩ"
+    },
+    "factions::default_ranks.json::L19::name::groundLieutenant": {
+      "en": "Lieutenant",
+      "vi": "Trung úy"
+    },
+    "factions::default_ranks.json::L20::name::groundCaptain": {
+      "en": "Captain",
+      "vi": "Thuyền trưởng"
+    },
+    "factions::default_ranks.json::L21::name::groundMajor": {
+      "en": "Major",
+      "vi": "Thiếu tá"
+    },
+    "factions::default_ranks.json::L22::name::groundColonel": {
+      "en": "Colonel",
+      "vi": "Đại tá"
+    },
+    "factions::default_ranks.json::L23::name::groundGeneral": {
+      "en": "General",
+      "vi": "Tướng"
+    },
+    "factions::default_ranks.json::L25::name::knightCaptain": {
+      "en": "Knight-Captain",
+      "vi": "Hiệp sĩ Thuyền trưởng"
+    },
+    "factions::default_ranks.json::L27::name::chiefHighInspector": {
+      "en": "Chief High Inspector",
+      "vi": "Tổng Thanh tra Cấp cao"
+    },
+    "factions::default_ranks.json::L28::name::deputyStarMarshal": {
+      "en": "Deputy Star Marshal",
+      "vi": "Phó Thống chế Không gian"
+    },
+    "factions::default_ranks.json::L29::name::guardHighDeputyExecutor": {
+      "en": "Guard High Deputy Executor",
+      "vi": "Phó Chấp chính Cấp cao Cận vệ"
+    },
+    "factions::default_ranks.json::L31::name::citizen": {
+      "en": "Citizen",
+      "vi": "Công dân"
+    },
+    "factions::default_ranks.json::L32::name::executive": {
+      "en": "Executive",
+      "vi": "Giám đốc"
+    },
+    "factions::default_ranks.json::L33::name::seniorExecutive": {
+      "en": "Senior Executive",
+      "vi": "Giám đốc Cấp cao"
+    },
+    "factions::default_ranks.json::L34::name::agent": {
+      "en": "Agent",
+      "vi": "Đặc vụ"
+    },
+    "factions::default_ranks.json::L35::name::specialAgent": {
+      "en": "Special Agent",
+      "vi": "Đặc vụ Mật"
+    },
+    "factions::default_ranks.json::L36::name::artificialIntelligence": {
+      "en": "Artificial Intelligence",
+      "vi": "Trí tuệ Nhân tạo"
+    },
+    "factions::default_ranks.json::L38::name::pilot": {
+      "en": "Pilot",
+      "vi": "Phi công"
+    },
+    "factions::default_ranks.json::L39::name::unknown": {
+      "en": "Unknown",
+      "vi": "Không rõ"
+    },
+    "factions::default_ranks.json::L40::name::criminal": {
+      "en": "Criminal",
+      "vi": "Tội phạm"
+    },
+    "factions::default_ranks.json::L41::name::fugitive": {
+      "en": "Fugitive",
+      "vi": "Kẻ Đào tẩu"
+    },
+    "factions::default_ranks.json::L43::name::brother": {
+      "en": "Brother",
+      "vi": "Sư huynh"
+    },
+    "factions::default_ranks.json::L44::name::sister": {
+      "en": "Sister",
+      "vi": "Sư muội"
+    },
+    "factions::default_ranks.json::L45::name::father": {
+      "en": "Father",
+      "vi": "Cha"
+    },
+    "factions::default_ranks.json::L46::name::mother": {
+      "en": "Mother",
+      "vi": "Mẹ"
+    },
+    "factions::default_ranks.json::L47::name::elder": {
+      "en": "Elder",
+      "vi": "Trưởng lão"
+    },
+    "factions::default_ranks.json::L48::name::aristocrat": {
+      "en": "Aristocrat",
+      "vi": "Quý tộc"
+    },
+    "factions::default_ranks.json::L49::name::terrorist": {
+      "en": "Terrorist",
+      "vi": "Khủng bố"
+    },
+    "factions::default_ranks.json::L50::name::freedomFighter": {
+      "en": "Freedom Fighter",
+      "vi": "Chiến sĩ Tự do"
+    },
+    "factions::default_ranks.json::L51::name::clone": {
+      "en": "Clone",
+      "vi": "Bản sao"
+    },
+    "factions::default_ranks.json::L56::name::factionLeader": {
+      "en": "High Commander",
+      "vi": "Tổng Tư lệnh"
+    },
+    "factions::default_ranks.json::L58::name::patrolCommander": {
+      "en": "Patrol Commander",
+      "vi": "Chỉ huy Tuần tra"
+    },
+    "factions::default_ranks.json::L59::name::fleetCommander": {
+      "en": "Fleet Commander",
+      "vi": "Tư lệnh Hạm đội"
+    },
+    "factions::default_ranks.json::L61::name::baseCommander": {
+      "en": "Base Commander",
+      "vi": "Chỉ huy Căn cứ"
+    },
+    "factions::default_ranks.json::L62::name::stationCommander": {
+      "en": "Station Commander",
+      "vi": "Chỉ huy Trạm"
+    },
+    "factions::default_ranks.json::L63::name::outpostCommander": {
+      "en": "Outpost Commander",
+      "vi": "Chỉ huy Tiền đồn"
+    },
+    "factions::default_ranks.json::L64::name::portmaster": {
+      "en": "Portmaster",
+      "vi": "Cảng trưởng"
+    },
+    "factions::default_ranks.json::L65::name::personnelOfficer": {
+      "en": "Personnel Officer",
+      "vi": "Sĩ quan Nhân sự"
+    },
+    "factions::default_ranks.json::L67::name::intelligenceDirector": {
+      "en": "Director of Intelligence",
+      "vi": "Giám đốc Tình báo"
+    },
+    "factions::default_ranks.json::L68::name::guardLeader": {
+      "en": "Director of Special Forces",
+      "vi": "Giám đốc Đặc nhiệm"
+    },
+    "factions::default_ranks.json::L70::name::supplyOfficer": {
+      "en": "Quartermaster",
+      "vi": "Sĩ quan Quân nhu"
+    },
+    "factions::default_ranks.json::L71::name::supplyManager": {
+      "en": "Supply Manager",
+      "vi": "Quản lý Tiếp vận"
+    },
+    "factions::default_ranks.json::L72::name::medicalSupplier": {
+      "en": "Medical Supplier",
+      "vi": "Nhà cung cấp Y tế"
+    },
+    "factions::default_ranks.json::L74::name::administrator": {
+      "en": "Administrator",
+      "vi": "Thống đốc"
+    },
+    "factions::default_ranks.json::L75::name::militaryAdministrator": {
+      "en": "Military Governor",
+      "vi": "Thống đốc Quân sự"
+    },
+    "factions::default_ranks.json::L76::name::freeAdmin": {
+      "en": "Freelance Administrator",
+      "vi": "Thống đốc Tự do"
+    },
+    "factions::default_ranks.json::L78::name::guildMaster": {
+      "en": "Guildmaster",
+      "vi": "Hội trưởng"
+    },
+    "factions::default_ranks.json::L79::name::communeLeader": {
+      "en": "Commune Leader",
+      "vi": "Thủ lĩnh Công xã"
+    },
+    "factions::default_ranks.json::L80::name::executive": {
+      "en": "Executive",
+      "vi": "Giám đốc"
+    },
+    "factions::default_ranks.json::L81::name::seniorExecutive": {
+      "en": "Senior Executive",
+      "vi": "Giám đốc Cấp cao"
+    },
+    "factions::default_ranks.json::L82::name::minorCriminal": {
+      "en": "Small-time Criminal",
+      "vi": "Tội phạm Vặt"
+    },
+    "factions::default_ranks.json::L83::name::criminal": {
+      "en": "Criminal",
+      "vi": "Tội phạm"
+    },
+    "factions::default_ranks.json::L84::name::spacer": {
+      "en": "Spacer",
+      "vi": "Dân vũ trụ"
+    },
+    "factions::default_ranks.json::L86::name::genericMilitary": {
+      "en": "Commander",
+      "vi": "Chỉ huy"
+    },
+    "factions::default_ranks.json::L87::name::marineSquadLeader": {
+      "en": "Sergeant",
+      "vi": "Trung sĩ"
+    },
+    "factions::default_ranks.json::L89::name::trader": {
+      "en": "Trader",
+      "vi": "Thương lái"
+    },
+    "factions::default_ranks.json::L90::name::merchant": {
+      "en": "Merchant",
+      "vi": "Thương nhân"
+    },
+    "factions::default_ranks.json::L91::name::investor": {
+      "en": "Investor",
+      "vi": "Nhà đầu tư"
+    },
+    "factions::default_ranks.json::L92::name::commodities_agent": {
+      "en": "Commodities Agent",
+      "vi": "Đại lý Hàng hóa"
+    },
+    "factions::default_ranks.json::L93::name::entrepreneur": {
+      "en": "Entrepreneur",
+      "vi": "Doanh nhân"
+    }
+  }
+}

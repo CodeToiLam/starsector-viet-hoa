@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:patterns",
+    "mode": "polish_current",
+    "part": "java_pat_011",
+    "count": 96
+  },
+  "items": {
+    "jp393": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% hull damage taken$",
+      "vi": "$1-$2% sát thương Hull nhận vào",
+      "note": "regex_replacement"
+    },
+    "jp394": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% overload duration$",
+      "vi": "$1-$2% thời gian Overload",
+      "note": "regex_replacement"
+    },
+    "jp395": {
+      "en": "^(- )?(\\d+(?:\\.\\d+)?)% faster repair rate$",
+      "vi": "$1Tốc độ sửa chữa nhanh hơn $2%",
+      "note": "regex_replacement"
+    },
+    "jp396": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% detected-at range$",
+      "vi": "$1-$2% tầm bị địch phát hiện",
+      "note": "regex_replacement"
+    },
+    "jp397": {
+      "en": "^Leave the old spacer to (?:his|her) rest$",
+      "vi": "Để người thợ không gian già yên nghỉ",
+      "note": "regex_replacement"
+    },
+    "jp398": {
+      "en": "^(- )?\\+%s fuel capacity \\(maximum: %s\\)$",
+      "vi": "$1+%s sức chứa nhiên liệu (tối đa: %s)",
+      "note": "regex_replacement"
+    },
+    "jp399": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% ordnance points$",
+      "vi": "$1+$2% điểm OP",
+      "note": "regex_replacement"
+    },
+    "jp400": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% maneuverability$",
+      "vi": "$1+$2% độ cơ động",
+      "note": "regex_replacement"
+    },
+    "jp401": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% fuel consumption$",
+      "vi": "$1-$2% tiêu hao nhiên liệu",
+      "note": "regex_replacement"
+    },
+    "jp402": {
+      "en": "^ECM rating: (\\d+(?:\\.\\d+)?%)( \\(max\\))?$",
+      "vi": "ECM hạm đội: $1$2",
+      "note": "regex_replacement"
+    },
+    "jp403": {
+      "en": "^(- )?\\+%s damage dealt \\(maximum: %s\\)$",
+      "vi": "$1+%s sát thương gây ra (tối đa: %s)",
+      "note": "regex_replacement"
+    },
+    "jp404": {
+      "en": "^(\\d+(?:\\.\\d+)?)% enemy ecm neutralized$",
+      "vi": "Vô hiệu hóa $1% ECM địch",
+      "note": "regex_replacement"
+    },
+    "jp405": {
+      "en": "^\\\"So good to see you again,\\s*(.+?)!\\\"$",
+      "vi": "\"Rất vui được gặp lại bạn, $1!\"",
+      "note": "regex_replacement"
+    },
+    "jp406": {
+      "en": "^(- )?%s faster command point recovery$",
+      "vi": "$1Hồi điểm chỉ huy nhanh hơn %s",
+      "note": "regex_replacement"
+    },
+    "jp407": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% flux capacity$",
+      "vi": "$1+$2% sức chứa Flux",
+      "note": "regex_replacement"
+    },
+    "jp408": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) command points$",
+      "vi": "$1+$2 điểm chỉ huy",
+      "note": "regex_replacement"
+    },
+    "jp409": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% accessibility$",
+      "vi": "$1+$2% khả năng tiếp cận (Accessibility)",
+      "note": "regex_replacement"
+    },
+    "jp410": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% fuel salvaged$",
+      "vi": "$1+$2% nhiên liệu trục vớt được",
+      "note": "regex_replacement"
+    },
+    "jp411": {
+      "en": "^Out of ([A-Za-z0-9][A-Za-z0-9 \\-']+)$",
+      "vi": "Hết $1",
+      "note": "regex_replacement"
+    },
+    "jp412": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% weapon recoil$",
+      "vi": "$1-$2% độ giật vũ khí",
+      "note": "regex_replacement"
+    },
+    "jp413": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% sensor range$",
+      "vi": "$1+$2% tầm cảm biến",
+      "note": "regex_replacement"
+    },
+    "jp414": {
+      "en": "^-(\\d+(?:\\.\\d+)?)% enemy weapon range$",
+      "vi": "-$1% tầm bắn vũ khí địch",
+      "note": "regex_replacement"
+    },
+    "jp415": {
+      "en": "^(.+): supporting the opposing side\\.$",
+      "vi": "$1: chi viện cho phe đối lập.",
+      "note": "regex_replacement"
+    },
+    "jp416": {
+      "en": "^(- )?\\+%s top speed \\(maximum: %s\\)$",
+      "vi": "$1+%s tốc độ tối đa (tối đa: %s)",
+      "note": "regex_replacement"
+    },
+    "jp417": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% damage taken$",
+      "vi": "$1-$2% sát thương nhận vào",
+      "note": "regex_replacement"
+    },
+    "jp418": {
+      "en": "^(- )?(\\d+(?:\\.\\d+)?)% larger fleets$",
+      "vi": "$1Hạm đội lớn hơn $2%",
+      "note": "regex_replacement"
+    },
+    "jp419": {
+      "en": "^Learned location of (.+?) blueprint$",
+      "vi": "Đã biết vị trí bản thiết kế $1",
+      "note": "regex_replacement"
+    },
+    "jp420": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% fleet size$",
+      "vi": "$1+$2% quy mô hạm đội",
+      "note": "regex_replacement"
+    },
+    "jp421": {
+      "en": "^Deliver AI core to (.+?) at Ancyra$",
+      "vi": "Giao AI Core cho $1 tại Ancyra",
+      "note": "regex_replacement"
+    },
+    "jp422": {
+      "en": "^Deliver report to (.+?) at Jangala$",
+      "vi": "Giao báo cáo cho $1 tại Jangala",
+      "note": "regex_replacement"
+    },
+    "jp423": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% top speed$",
+      "vi": "$1+$2% tốc độ tối đa",
+      "note": "regex_replacement"
+    },
+    "jp424": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) stability$",
+      "vi": "$1+$2 độ ổn định",
+      "note": "regex_replacement"
+    },
+    "jp425": {
+      "en": "^Ready in (\\d+(?:\\.\\d+)?) seconds$",
+      "vi": "Sẵn sàng sau $1 giây",
+      "note": "regex_replacement"
+    },
+    "jp426": {
+      "en": "^(.+) performed emergency repairs$",
+      "vi": "$1 đã sửa chữa khẩn cấp",
+      "note": "regex_replacement"
+    },
+    "jp427": {
+      "en": "^Link in (\\d+(?:\\.\\d+)?) seconds$",
+      "vi": "Kết nối sau $1 giây",
+      "note": "regex_replacement"
+    },
+    "jp428": {
+      "en": "^Contact (.+?) and retrieve data$",
+      "vi": "Liên lạc với $1 và thu thập dữ liệu",
+      "note": "regex_replacement"
+    },
+    "jp429": {
+      "en": "^Deliver data to (.+?) at Ancyra$",
+      "vi": "Giao dữ liệu cho $1 tại Ancyra",
+      "note": "regex_replacement"
+    },
+    "jp430": {
+      "en": "^-(\\d+(?:\\.\\d+)?)% weapon range$",
+      "vi": "-$1% tầm bắn vũ khí",
+      "note": "regex_replacement"
+    },
+    "jp431": {
+      "en": "^Return to (.+?) with the ships$",
+      "vi": "Quay về gặp $1 cùng các tàu thu hồi",
+      "note": "regex_replacement"
+    },
+    "jp432": {
+      "en": "^(.+): supporting your forces\\.$",
+      "vi": "$1: chi viện cho lực lượng của bạn.",
+      "note": "regex_replacement"
+    },
+    "jp433": {
+      "en": "^(.+): supporting the enemy\\.$",
+      "vi": "$1: chi viện cho phe địch.",
+      "note": "regex_replacement"
+    },
+    "jp434": {
+      "en": "^(.+?) Blueprint - Recovered$",
+      "vi": "Bản Thiết Kế $1 - Đã thu hồi",
+      "note": "regex_replacement"
+    },
+    "jp435": {
+      "en": "^Agree to (?:his|her) terms$",
+      "vi": "Đồng ý với điều kiện của người đó",
+      "note": "regex_replacement"
+    },
+    "jp436": {
+      "en": "^The item is inside (.+?)\\.$",
+      "vi": "Món đồ nằm bên trong $1.",
+      "note": "regex_replacement"
+    },
+    "jp437": {
+      "en": "^(- )?\\+%s fuel production$",
+      "vi": "$1+%s sản lượng nhiên liệu",
+      "note": "regex_replacement"
+    },
+    "jp438": {
+      "en": "^The item inside a (.+?)\\.$",
+      "vi": "Món đồ nằm bên trong một $1.",
+      "note": "regex_replacement"
+    },
+    "jp439": {
+      "en": "^Learned location of (.+?)$",
+      "vi": "Đã biết vị trí của $1",
+      "note": "regex_replacement"
+    },
+    "jp440": {
+      "en": "^(.+): joining the enemy\\.$",
+      "vi": "$1: gia nhập phe địch.",
+      "note": "regex_replacement"
+    },
+    "jp441": {
+      "en": "^(- )?\\+%s command points$",
+      "vi": "$1+%s điểm chỉ huy",
+      "note": "regex_replacement"
+    },
+    "jp442": {
+      "en": "^(.+?) Blueprint Location$",
+      "vi": "Vị Trí Bản Thiết Kế $1",
+      "note": "regex_replacement"
+    },
+    "jp443": {
+      "en": "^Neural transfer in (.+)$",
+      "vi": "Chuyển giao thần kinh sau $1",
+      "note": "regex_replacement"
+    },
+    "jp444": {
+      "en": "^Contact (.+?) at Ancyra$",
+      "vi": "Liên lạc với $1 tại Ancyra",
+      "note": "regex_replacement"
+    },
+    "jp445": {
+      "en": "^(.+) \\(partial effect\\)$",
+      "vi": "$1 (hiệu quả một phần)",
+      "note": "regex_replacement"
+    },
+    "jp446": {
+      "en": "^Interdict! \\((\\d+)s\\)$",
+      "vi": "Bị chặn đường! ($1s)",
+      "note": "regex_replacement"
+    },
+    "jp447": {
+      "en": "^(.+) \\(full effect\\)$",
+      "vi": "$1 (hiệu quả tối đa)",
+      "note": "regex_replacement"
+    },
+    "jp448": {
+      "en": "^Destination:\\s*(.+)$",
+      "vi": "Điểm đến: $1",
+      "note": "regex_replacement"
+    },
+    "jp449": {
+      "en": "^Destination: (.+)$",
+      "vi": "Điểm đến: $1",
+      "note": "regex_replacement"
+    },
+    "jp450": {
+      "en": "^(.+?) - Recovered$",
+      "vi": "$1 - Đã thu hồi",
+      "note": "regex_replacement"
+    },
+    "jp451": {
+      "en": "^%s units to (.+)$",
+      "vi": "%s đơn vị đến $1",
+      "note": "regex_replacement"
+    },
+    "jp452": {
+      "en": "^Delivery - (.+)$",
+      "vi": "Giao hàng - $1",
+      "note": "regex_replacement"
+    },
+    "jp453": {
+      "en": "^Sneak into (.+)$",
+      "vi": "Lén đột nhập vào $1",
+      "note": "regex_replacement"
+    },
+    "jp454": {
+      "en": "^(.+?) Location$",
+      "vi": "Vị Trí $1",
+      "note": "regex_replacement"
+    },
+    "jp455": {
+      "en": "^Faction: (.+)$",
+      "vi": "Phe phái: $1",
+      "note": "regex_replacement"
+    },
+    "jp456": {
+      "en": "^(.+) \\(off\\)$",
+      "vi": "$1 (tắt)",
+      "note": "regex_replacement"
+    },
+    "jp457": {
+      "en": "^Target: (.+)$",
+      "vi": "Mục tiêu: $1",
+      "note": "regex_replacement"
+    },
+    "jp458": {
+      "en": "^(.+) \\(on\\)$",
+      "vi": "$1 (bật)",
+      "note": "regex_replacement"
+    },
+    "jp459": {
+      "en": "^You're being hailed by the (.+?)\\.$",
+      "vi": "Bạn đang nhận tín hiệu gọi từ $1.",
+      "note": "regex_replacement"
+    },
+    "jp460": {
+      "en": "^You have ([\\d,]+) credits available\\.$",
+      "vi": "Bạn hiện có $1 Credits.",
+      "note": "regex_replacement"
+    },
+    "jp461": {
+      "en": "^You have ([\\d,]+) credits available\\.\\n\\nThis officer is a highly professional mercenary and does not take orders from anyone else\\.$",
+      "vi": "Bạn hiện có $1 Credits.\n\nSĩ quan này là lính đánh thuê chuyên nghiệp, không nghe lệnh ai khác.",
+      "note": "regex_replacement"
+    },
+    "jp462": {
+      "en": "^Your (.+?) does not require any repairs\\.$",
+      "vi": "$1 của bạn không cần sửa chữa.",
+      "note": "regex_replacement"
+    },
+    "jp463": {
+      "en": "^After a brief wait, the (.+?) transmits the scan results\\.$",
+      "vi": "Sau một lát chờ đợi, $1 truyền kết quả quét sang.",
+      "note": "regex_replacement"
+    },
+    "jp464": {
+      "en": "^Received nav data for (.+)$",
+      "vi": "Đã nhận dữ liệu định vị cho $1",
+      "note": "regex_replacement"
+    },
+    "jp465": {
+      "en": "^Requires 10 supplies\\. You have ([\\d,]+) supplies\\.$",
+      "vi": "Cần 10 vật tư. Bạn hiện có $1 vật tư.",
+      "note": "regex_replacement"
+    },
+    "jp466": {
+      "en": "^Requires that your (.+?) have more than 200 crew\\.$",
+      "vi": "Yêu cầu $1 của bạn phải có hơn 200 thủy thủ.",
+      "note": "regex_replacement"
+    },
+    "jp467": {
+      "en": "^You don't have enough crew accomodations to transport the miners\\. \\((.+?) of 136 required\\)$",
+      "vi": "Bạn không đủ chỗ ở thủy thủ để chở nhóm thợ mỏ. (Hiện có $1 / 136)",
+      "note": "regex_replacement"
+    },
+    "jp468": {
+      "en": "^Acquired (.+?) datacore$",
+      "vi": "Đã thu được datacore của $1",
+      "note": "regex_replacement"
+    },
+    "jp469": {
+      "en": "^Lost ([\\d,]+) credits$",
+      "vi": "Đã mất $1 Credits",
+      "note": "regex_replacement"
+    },
+    "jp470": {
+      "en": "^Full repairs require ([\\d,]+) supplies\\. ([\\d,]+) supplies are available\\.$",
+      "vi": "Sửa chữa toàn bộ cần $1 vật tư. Hiện có $2 vật tư.",
+      "note": "regex_replacement"
+    },
+    "jp471": {
+      "en": "^Full repairs require ([\\d,]+) supplies\\. Only ([\\d,]+) supplies are available\\.$",
+      "vi": "Sửa chữa toàn bộ cần $1 vật tư. Chỉ còn $2 vật tư.",
+      "note": "regex_replacement"
+    },
+    "jp472": {
+      "en": "^Log entry added (.+?) ago\\.$",
+      "vi": "Mục nhật ký được thêm $1 trước.",
+      "note": "regex_replacement"
+    },
+    "jp473": {
+      "en": "^Accepting this (.+?) will commit you to completing it\\. Failing to complete it within the required time will negatively affect your standing with (.+?)\\.$",
+      "vi": "Nhận $1 này đồng nghĩa bạn cam kết hoàn thành. Nếu trễ hạn, quan hệ với $2 sẽ giảm.",
+      "note": "regex_replacement"
+    },
+    "jp474": {
+      "en": "^You can abandon this (.+?) at any time without penalty\\.$",
+      "vi": "Bạn có thể từ bỏ $1 này bất kỳ lúc nào mà không bị phạt.",
+      "note": "regex_replacement"
+    },
+    "jp475": {
+      "en": "^You have accepted this (.+?)\\.$",
+      "vi": "Bạn đã nhận $1 này.",
+      "note": "regex_replacement"
+    },
+    "jp476": {
+      "en": "^This (.+?) will be averted if:$",
+      "vi": "$1 này sẽ được ngăn chặn nếu:",
+      "note": "regex_replacement"
+    },
+    "jp477": {
+      "en": "^This (.+?) will be averted if event progress is reduced to %s points or below\\.$",
+      "vi": "$1 này sẽ bị ngăn chặn nếu tiến độ sự kiện giảm xuống %s điểm hoặc thấp hơn.",
+      "note": "regex_replacement"
+    },
+    "jp478": {
+      "en": "^This (.+?) will be averted if event progress is reduced to %s points or below\\. If this (.+?) is averted, (.+)$",
+      "vi": "$1 này sẽ bị ngăn chặn nếu tiến độ sự kiện giảm xuống %s điểm hoặc thấp hơn. Nếu ngăn chặn được $2, $3",
+      "note": "regex_replacement"
+    },
+    "jp479": {
+      "en": "^Something might occur when event progress reaches %s points\\.$",
+      "vi": "Một biến cố có thể xảy ra khi tiến độ sự kiện đạt %s điểm.",
+      "note": "regex_replacement"
+    },
+    "jp480": {
+      "en": "^The colony has heavy industrial facilities \\((.+?)\\)$",
+      "vi": "Thuộc địa có cơ sở công nghiệp nặng ($1)",
+      "note": "regex_replacement"
+    },
+    "jp481": {
+      "en": "^The colony has military facilities \\((.+?)\\)$",
+      "vi": "Thuộc địa có cơ sở quân sự ($1)",
+      "note": "regex_replacement"
+    },
+    "jp482": {
+      "en": "^A majority of the population of (.+?) are Luddic faithful\\. This may result in a substantial boost to stability and population growth\\.$",
+      "vi": "Đa số cư dân $1 là tín đồ Luddic. Điều này có thể tăng mạnh độ ổn định và tốc độ tăng dân số.",
+      "note": "regex_replacement"
+    },
+    "jp483": {
+      "en": "^Purchase (.+?)'s goodwill for 5,000 credits\\.$",
+      "vi": "Mua lấy thiện cảm của $1 với giá 5,000 Credits.",
+      "note": "regex_replacement"
+    },
+    "jp484": {
+      "en": "^Purchasing (.+?)'s goodwill requires 5,000 credits\\.$",
+      "vi": "Cần 5,000 Credits để mua thiện cảm của $1.",
+      "note": "regex_replacement"
+    },
+    "jp485": {
+      "en": "^You ask (.+?) some questions to establish where (?:his|her) skills lie\\.$",
+      "vi": "Bạn hỏi $1 vài câu để nắm rõ năng lực chuyên môn.",
+      "note": "regex_replacement"
+    },
+    "jp486": {
+      "en": "^Your fleet's sensor range is reduced by %s\\. Your fleet's speed is reduced by %s\\.$",
+      "vi": "Tầm cảm biến của hạm đội giảm %s. Tốc độ hạm đội giảm %s.",
+      "note": "regex_replacement"
+    },
+    "jp487": {
+      "en": "^Reduces the range at which fleets inside it can be detected by %s\\. Also reduces fleet sensor range by %s\\.$",
+      "vi": "Giảm %s tầm phát hiện hạm đội bên trong. Đồng thời giảm %s tầm cảm biến hạm đội.",
+      "note": "regex_replacement"
+    },
+    "jp488": {
+      "en": "^Stabilization will put the pods on a predictable orbit for an additional ([\\d,]+) days\\. Adding or removing cargo may shorten this duration\\.$",
+      "vi": "Ổn định sẽ giữ khoang hàng trên quỹ đạo dự đoán được thêm $1 ngày. Thêm hoặc bớt hàng có thể rút ngắn thời gian này.",
+      "note": "regex_replacement"
+    }
+  }
+}

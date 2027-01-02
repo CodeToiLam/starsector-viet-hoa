@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_100",
+    "count": 45
+  },
+  "items": {
+    "SDRreynardVSDCcommsCheck": {
+      "en": "\"Oh, I suppose you'll need her comms as well.\"\n\nHe snaps his fingers without even glancing aside, and your TriPad pings.\n\n\"Volturn. You can remember 'Volturn', right?\" He doesn't await a response. \"Good.\"",
+      "vi": "\"Ồ, ta đoán ngươi cũng sẽ cần mã liên lạc của bà ta.\"\n\nÔng búng tay mà chẳng thèm liếc sang bên, và chiếc TriPad của bạn kêu bíp.\n\n\"Volturn. Ngươi nhớ được tên 'Volturn' chứ?\" Ông không chờ câu trả lời. \"Tốt.\"",
+      "opts_en": [
+        "\"Yes, everyone knows where Volturn is.\""
+      ],
+      "opts_vi": [
+        "\"Vâng, ai mà chẳng biết Volturn ở đâu.\""
+      ]
+    },
+    "SDRreynardVSDCcommsCheckNaw": {
+      "en": "\"Volturn. You can remember 'Volturn', right?\" He doesn't await a response. \"Good.\"",
+      "vi": "\"Volturn. Ngươi nhớ được tên 'Volturn' chứ?\" Ông không chờ câu trả lời. \"Tốt.\"",
+      "opts_en": [
+        "\"Yes, everyone knows where Volturn is.\""
+      ],
+      "opts_vi": [
+        "\"Vâng, ai mà chẳng biết Volturn ở đâu.\""
+      ]
+    },
+    "SDRreynardOutro1": {
+      "en": "He looks upward, idly, as if staring at the stars.\n\n\"You've an opportunity in Askonia, $titlePL. Raid, plunder, and loot. I'll ensure your reputation is respected in the post-war settlement so you can enjoy the spoils of war. You'll earn it, I'm sure.\"\n\nHe gives you a little wave.",
+      "vi": "Ông ngước mắt lên đầy nhàn nhã, như thể đang ngắm sao.\n\n\"Ngươi đang có một cơ hội ở Askonia, $titlePL. Đột kích, cướp bóc, vơ vét đi. Ta sẽ đảm bảo danh tiếng của ngươi được tôn trọng trong thỏa thuận hậu chiến để ngươi tận hưởng chiến lợi phẩm. Ta chắc ngươi sẽ xứng đáng thôi.\"\n\nÔng vẫy tay nhẹ với bạn."
+    },
+    "SDRreynardOutroOptsA": {
+      "opts_en": [
+        "\"Is that it? What about Achilles?\""
+      ],
+      "opts_vi": [
+        "\"Chỉ vậy thôi sao? Còn Achilles thì sao?\""
+      ]
+    },
+    "SDRreynardOutroOptsMac": {
+      "opts_en": [
+        "\"What about Dolos Macario?\""
+      ],
+      "opts_vi": [
+        "\"Còn Dolos Macario thì sao?\""
+      ]
+    },
+    "SDRreynardOutroMac2a": {
+      "en": "He barely nods acknowledgement.",
+      "vi": "Ông khẽ gật đầu ghi nhận."
+    },
+    "SDRreynardOutroMac2b": {
+      "en": "\"No,\" he corrects you with a warning look. \"It will be a gift. Do not presume otherwise.\"",
+      "vi": "\"Không,\" ông sửa lời bạn bằng một ánh nhìn cảnh cáo. \"Đó sẽ là một món quà. Đừng mạo muội nghĩ khác.\""
+    },
+    "SDRreynardOutroMac2c": {
+      "en": "\"I need not explain myself.\"\n\nHe almost looks annoyed, but more than anything bored with your question.\n\n\"Particularly when giving you a gift. We will not speak of it until it is time, and then you may thank me appropriately.\"",
+      "vi": "\"Ta không cần phải giải thích bản thân.\"\n\nÔng trông gần như bực bội, nhưng hơn hết là chán ngán câu hỏi của bạn.\n\n\"Nhất là khi đang tặng ngươi một món quà. Chúng ta sẽ không nhắc đến nó cho tới khi đúng lúc, và khi đó ngươi có thể cảm ơn ta cho phải phép.\""
+    },
+    "SDRreynardOutroOptsDone": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "SDRreynardOutroOptsAsel": {
+      "en": "\"Achilles, yes.\" He closes his eyes. \"I intend to enjoy watching him spend Fortuna's reserves on a failing cause. Perhaps he'll even have a happy little accident. But not too soon...\"\n\nReynard's eyes open with a fierce gleam. \"Hector requires a humbling too, you see. The boy would do well to learn to appreciate the value of a 'friendly neighbor'.\"",
+      "vi": "\"Achilles, phải rồi.\" Ông khép mắt lại. \"Ta định sẽ thưởng thức cảnh cậu ta đốt sạch nguồn dự trữ của Fortuna vào một sự nghiệp cầm chắc thất bại. Biết đâu cậu ta còn gặp một tai nạn nhỏ vui vẻ nữa. Nhưng đừng quá sớm...\"\n\nĐôi mắt Reynard mở ra với tia sáng hung dữ. \"Hector cũng cần một bài học khiêm nhường, ngươi thấy đấy. Thằng nhóc đó sẽ tốt hơn nhiều nếu học được cách trân trọng giá trị của một 'người hàng xóm thân thiện'.\""
+    },
+    "SDRreynardAskoniaTalk2": {
+      "opts_en": [
+        "\"I wish to discuss the situation in Askonia.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn thảo luận về tình hình ở Askonia.\""
+      ]
+    },
+    "SDRreynardAskoniaTalk2Sel": {
+      "en": "\"Askonia.\" He looks distant. \"What of it?\"",
+      "vi": "\"Askonia.\" Ánh mắt ông xa xăm. \"Có chuyện gì về nó?\""
+    },
+    "SDRreynardAsk2checkARC": {
+      "en": "\"Oh, of course. I received report that you provided for the Gens Kato child's rebellion on Umbra. Good work.\"\n\nHe snaps his fingers at someone off-link.",
+      "vi": "\"Ồ, tất nhiên. Ta nhận được báo cáo ngươi đã chu cấp cho cuộc nổi loạn của đứa trẻ nhà Gia tộc Kato trên Umbra. Làm tốt lắm.\"\n\nÔng búng tay với ai đó ngoài khung hình."
+    },
+    "SDRreynardAsk2checkVSDC": {
+      "en": "\"Mm? Oh, you must want your reward for helping out our Luddie friends on Volturn.\"\n\nHe snaps his fingers at someone off-link.\n\n\"Well done.\"",
+      "vi": "\"Hừm? Ồ, chắc ngươi muốn nhận thưởng vì đã giúp đám bạn Luddic của chúng ta trên Volturn.\"\n\nÔng búng tay với ai đó ngoài khung hình.\n\n\"Làm tốt lắm.\""
+    },
+    "SDRreynardAskoniaTalk2OptsMac": {
+      "opts_en": [
+        "\"What about Dolos Macario.\""
+      ],
+      "opts_vi": [
+        "\"Còn Dolos Macario thì sao.\""
+      ]
+    },
+    "SDRreynardAskoniaTalk2OptsA": {
+      "opts_en": [
+        "Aren't you concerned about the Luddic uprising taking power in Volturn?"
+      ],
+      "opts_vi": [
+        "Ngài không lo ngại cuộc nổi dậy Luddic sẽ nắm quyền trên Volturn sao?"
+      ]
+    },
+    "SDRreynardAskoniaTalk2OptsB": {
+      "opts_en": [
+        "\"You've effectively funded a piratical insurrection on Umbra...\""
+      ],
+      "opts_vi": [
+        "\"Về cơ bản ngài đã tài trợ cho một cuộc nổi loạn hải tặc trên Umbra...\""
+      ]
+    },
+    "SDRreynardAskoniaTalk2OptsC": {
+      "opts_en": [
+        "\"Why not cut a deal with Fortuna?\""
+      ],
+      "opts_vi": [
+        "\"Sao không thương lượng một thỏa thuận với Fortuna?\""
+      ]
+    },
+    "SDRreynardAskoniaTalk2OptsDone": {
+      "opts_en": [
+        "\"I'd like to ask about something else.\" (back)"
+      ],
+      "opts_vi": [
+        "\"Tôi muốn hỏi về chuyện khác.\" (quay lại)"
+      ]
+    },
+    "SDRreynardAskonia2askMac": {
+      "en": "\"Oh yes, your sworn nemesis,\" he says, amused. \"He has disrespected my office, my Gens, and my self.\"\n\n\"It is...\"\n\nReynard drums his fingers on his desk. The muted thrum of rocket batteries unleashing their payload. \"Unacceptable.\"\n\nHe turns his eyes to you. There's an odd gleam.\n\n\"I have an idea.\"",
+      "vi": "\"Ồ phải, tử thù không đội trời chung của ngươi,\" ông cười thích thú. \"Hắn đã xúc phạm chức vị của ta, Gia tộc của ta, và chính bản thân ta.\"\n\n\"Điều đó thật...\"\n\nReynard gõ nhịp các ngón tay lên mặt bàn. Âm thanh trầm đục như những giàn phóng tên lửa trút đạn. \"Không thể chấp nhận được.\"\n\nÔng quay mắt nhìn bạn. Có một ánh sáng kỳ lạ lóe lên.\n\n\"Ta có một ý tưởng.\"",
+      "opts_en": [
+        "\"Yes?\"",
+        "Uh oh."
+      ],
+      "opts_vi": [
+        "\"Vâng?\"",
+        "Chết dở."
+      ]
+    },
+    "SDRreynardAskonia2askMacA": {
+      "en": "\"I'll ensure that you are given Macario,\" he says. \"When this is all over. He'll be a gift.\"\n\n\"All you must do is complete what I have asked, so that I am in an appropriately generous mood.\"",
+      "vi": "\"Ta sẽ đảm bảo ngươi có được Macario,\" ông nói. \"Khi tất cả chuyện này kết thúc. Hắn sẽ là một món quà.\"\n\n\"Tất cả những gì ngươi phải làm là hoàn thành những việc ta giao, để ta có được tâm trạng đủ hào phóng.\"",
+      "opts_en": [
+        "\"I can work with that.\"",
+        "\"It's a deal.\"",
+        "\"Why not something more direct?\""
+      ],
+      "opts_vi": [
+        "\"Tôi chấp nhận điều đó.\"",
+        "\"Thành giao.\"",
+        "\"Sao không chọn cách nào trực tiếp hơn?\""
+      ]
+    },
+    "SDRreynardAskonia2askMacJove": {
+      "en": "\"I'll ensure that you are given Macario,\" he says. \"When this is all over. He'll be a gift.\"\n\n\"All you must do is complete what I have asked, so that I am in an appropriately generous mood.\"",
+      "vi": "\"Ta sẽ đảm bảo ngươi có được Macario,\" ông nói. \"Khi tất cả chuyện này kết thúc. Hắn sẽ là một món quà.\"\n\n\"Tất cả những gì ngươi phải làm là hoàn thành những việc ta giao, để ta có được tâm trạng đủ hào phóng.\"",
+      "opts_en": [
+        "\"I already have an... arrangement with one K-O Jove.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã có một... thỏa thuận với một người tên K-O Jove rồi.\""
+      ]
+    },
+    "SDRreynardAskonia2askMacJove1": {
+      "en": "There's a strange flash of an expression - surprise? And a hint of respect. Reynard quickly suppresses it.\n\n\"You demonstrate proper foresight, $titlePL, but you put perhaps too much trust into the resources of one ambitious young criminal. He has a part to play, but who will ensure that the final settlement of the Second Askonia Crisis will preclude any amnesty or employment for one Dolos Macario?\"\n\nHe leans in. \"Only my Persean League can provide such diplomatic leverage.\"",
+      "vi": "Một biểu cảm lạ thoáng lướt qua - ngạc nhiên chăng? Và một chút tôn trọng. Reynard lập tức kìm nén nó lại.\n\n\"Ngươi thể hiện tầm nhìn rất khá đấy, $titlePL, nhưng có lẽ ngươi đang đặt hơi nhiều niềm tin vào nguồn lực của một tên tội phạm trẻ tuổi đầy tham vọng. Hắn có vai trò của mình, nhưng ai sẽ đảm bảo thỏa thuận cuối cùng của Khủng hoảng Askonia lần thứ Hai sẽ chặn đứng mọi lệnh ân xá hay tuyển dụng dành cho Dolos Macario?\"\n\nÔng nghiêng người tới. \"Chỉ Persean League của ta mới đủ đòn bẩy ngoại giao để làm điều đó.\"",
+      "opts_en": [
+        "\"I can work with that.\"",
+        "\"It's a deal.\"",
+        "\"Why not something more direct?\""
+      ],
+      "opts_vi": [
+        "\"Tôi chấp nhận điều đó.\"",
+        "\"Thành giao.\"",
+        "\"Sao không chọn cách nào trực tiếp hơn?\""
+      ]
+    },
+    "SDRreynardAskonia2askMac2a": {
+      "en": "He barely nods acknowledgement.",
+      "vi": "Ông khẽ gật đầu ghi nhận."
+    },
+    "SDRreynardAskonia2askMac2b": {
+      "en": "\"No,\" he corrects you with a warning look. \"It will be a gift. Do not presume otherwise.\"",
+      "vi": "\"Không,\" ông sửa lời bạn bằng một ánh nhìn cảnh cáo. \"Đó sẽ là một món quà. Đừng mạo muội nghĩ khác.\""
+    },
+    "SDRreynardAskonia2askMac2c": {
+      "en": "\"I need not explain myself.\" He almost looks annoyed. But more than anything, bored with your question.\n\n\"-Particularly when giving you a gift. We will not speak of it until it is time, and then you may thank me appropriately.\"",
+      "vi": "\"Ta không cần phải giải thích bản thân.\" Ông trông gần như bực bội. Nhưng hơn hết là chán ngán câu hỏi của bạn.\n\n\"-Nhất là khi đang tặng ngươi một món quà. Chúng ta sẽ không nhắc đến nó cho tới khi đúng lúc, và khi đó ngươi có thể cảm ơn ta cho phải phép.\""
+    },
+    "SDRreynardAskonia2askVSDC": {
+      "en": "\"Not particularly,\" he says.\n\n\"They hate Gens Kato more than they hate me, and that is useful. Fortuna doesn't have the wisdom to tolerate their little 'irrationalities', nor reign in the excesses of her somewhat dull grandson... What's his name, Dandan? On Mazalot, you'll recall.\"\n\nHe motions a dismissal. \"Those fanatics will make themselves useful, one way or another.\"",
+      "vi": "\"Không hẳn,\" ông nói.\n\n\"Chúng ghét Gia tộc Kato hơn cả ghét ta, và điều đó rất hữu ích. Fortuna không đủ khôn ngoan để dung thứ cho mấy thói 'phi lý' nhỏ nhặt của chúng, cũng chẳng kìm nổi sự quá quắt của thằng cháu trai hơi đần độn của bà ta... Tên nó là gì nhỉ, Dandan à? Ở Mazalot ấy, ngươi còn nhớ chứ.\"\n\nÔng phẩy tay gạt đi. \"Lũ cuồng tín đó sẽ tỏ ra có ích, bằng cách này hay cách khác.\""
+    },
+    "SDRreynardAskonia2askARC": {
+      "en": "\"And I won't have been the first.\"\n\nReynard looks away, quite collected.\n\n\"Take the so-called Thulian raiders, in this very system. I could easily erase them. Quite easily.\" His hand motions a demonstration.\n\n\"But I do not. Why? They provide something useful to interested parties. The people of the League are reminded to be thankful for Kazeron's contributions to Fleet. Fleet is kept focused on patrols and skirmishes, away from politics. Interfactional traders are reminded of the safety their tariffs pay to provide.\"\n\n\"It's a beautiful tension,\" he says, speaking more for himself than for you. \"As in Askonia, as across the Sector entire.\"",
+      "vi": "\"Và ta chẳng phải người đầu tiên làm vậy đâu.\"\n\nReynard ngoảnh mặt đi, vô cùng điềm tĩnh.\n\n\"Lấy ví dụ cái gọi là bọn cướp Thulian, ngay trong chính hệ sao này. Ta có thể dễ dàng xóa sổ chúng. Cực kỳ dễ dàng.\" Bàn tay ông khua nhẹ minh họa.\n\n\"Nhưng ta không làm thế. Tại sao? Chúng mang lại thứ hữu ích cho các bên liên quan. Người dân trong Persean League được nhắc nhở phải biết ơn đóng góp của Kazeron cho Hạm đội. Hạm đội thì bận tập trung tuần tra và đụng độ, tránh xa chính trị. Các thương nhân liên phe thì nhớ rằng mức thuế quan họ đóng là để đổi lấy sự an toàn.\"\n\n\"Đó là một thế giằng co tuyệt đẹp,\" ông nói, như tự nhủ với bản thân hơn là nói với bạn. \"Ở Askonia cũng thế, mà khắp cả Sector cũng thế.\""
+    },
+    "SDRreynardAskTalkFortunaDeal1": {
+      "en": "\"Cut a deal? For what?\" Reynard raises an eyebrow. \"I have credits, I have power, I have my Gens, and I have Kazeron.\"\n\nHe leans forward.\n\n\"My intent, you see, is to provide Fortuna with education.\"",
+      "vi": "\"Thương lượng thỏa thuận? Để làm gì?\" Reynard nhướng mày. \"Ta có Credits, ta có quyền lực, ta có Gia tộc của ta, và ta có Kazeron.\"\n\nÔng nghiêng người tới trước.\n\n\"Ý định của ta, ngươi thấy đấy, là ban cho Fortuna một bài học giáo dục.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SDRreynardAskTalkFortunaDeal2": {
+      "en": "\"She must learn to quell her ambitions, to accept her place in the order of things.\"\n\n\"But she chose... this.\" He shakes his head in mock-sadness. \"She chose this, and now I must teach her why things are as they are.\"",
+      "vi": "\"Bà ta phải học cách kìm nén tham vọng, học cách chấp nhận vị trí của mình trong trật tự vạn vật.\"\n\n\"Nhưng bà ta lại chọn... chuyện này.\" Ông lắc đầu giả vờ buồn bã. \"Bà ta đã chọn con đường này, và giờ ta buộc phải dạy bà ta hiểu vì sao mọi thứ vốn dĩ lại như thế.\""
+    },
+    "PostSDRreynardTalk1": {
+      "en": "\"I've been meaning to speak to you about Askonia.\"",
+      "vi": "\"Ta đang định nói chuyện với ngươi về Askonia.\"",
+      "opts_en": [
+        "\"There is much to discuss.\""
+      ],
+      "opts_vi": [
+        "\"Có rất nhiều điều cần bàn.\""
+      ]
+    },
+    "PostSDRreynardRewardVSDC": {
+      "en": "\"You gave the Luddic fanatics of Volturn their weapons.\" He snaps his fingers.\n\n\"Your reward.\"",
+      "vi": "\"Ngươi đã trao vũ khí cho lũ cuồng tín Luddic ở Volturn.\" Ông búng tay.\n\n\"Phần thưởng của ngươi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PostSDRreynardRewardARC": {
+      "en": "\"You gave Fortuna Kato's wayward granddaughter her revolution on Umbra.\" He snaps his fingers.\n\n\"For your service.\"",
+      "vi": "\"Ngươi đã trao cho đứa cháu gái nổi loạn của Fortuna Kato cuộc cách mạng của nó trên Umbra.\" Ông búng tay.\n\n\"Cho công lao của ngươi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PostSDRreynardRewardSuccess": {
+      "en": "\"You served me well and carried out my instructions,\" he says, quite satisfied - with himself, mostly, from his tone and expression.",
+      "vi": "\"Ngươi đã phục vụ ta tốt và hoàn thành các chỉ thị của ta,\" ông nói, khá hài lòng - chủ yếu là tự hài lòng với chính mình, qua giọng điệu và vẻ mặt."
+    },
+    "PostSDRreynardRewardFailA": {
+      "en": "\"You appear to have had difficulty carrying out my complete instructions,\" he says, frowning. \"If you only half-arm an already doomed insurrection, it doesn't have quite the same effect.\"",
+      "vi": "\"Ngươi có vẻ gặp khó khăn trong việc thực hiện trọn vẹn chỉ thị của ta,\" ông cau mày nói. \"Nếu ngươi chỉ vũ trang nửa vời cho một cuộc nổi dậy vốn đã cầm chắc thất bại, nó sẽ chẳng mang lại hiệu quả như ý đâu.\""
+    },
+    "PostSDRreynardRewardFailB": {
+      "en": "\"You appear to have had difficulty carrying out my complete instructions,\" he says, frowning. \"If you only half-arm an already doomed insurrection, it doesn't have quite the same effect.\"",
+      "vi": "\"Ngươi có vẻ gặp khó khăn trong việc thực hiện trọn vẹn chỉ thị của ta,\" ông cau mày nói. \"Nếu ngươi chỉ vũ trang nửa vời cho một cuộc nổi dậy vốn đã cầm chắc thất bại, nó sẽ chẳng mang lại hiệu quả như ý đâu.\""
+    },
+    "PostSDRreynardRewardFailC": {
+      "en": "\"You appear to have difficulty following instructions,\" he says coldly. \"You failed to fully outfit even a single doomed uprising.\"\n\n\"What use are you?\"",
+      "vi": "\"Ngươi có vẻ gặp khó khăn trong việc làm theo chỉ thị,\" ông lạnh lùng nói. \"Ngươi thậm chí còn chẳng trang bị đầy đủ nổi cho dù chỉ một cuộc nổi dậy cầm chắc thất bại.\"\n\n\"Ngươi còn tích sự gì nữa?\""
+    },
+    "PostSDRreynardTalkCaden": {
+      "en": "\"I must be honest, the results were somewhat more... explosive than ever I thought possible.\" He looks over his fingernails, which are flawless.\n\n\"...Sindria as well as Opis?\" He tsk-tsks.",
+      "vi": "\"Thú thật là kết quả có phần... bùng nổ hơn cả những gì ta từng nghĩ là có thể.\" Ông ngắm nghía bộ móng tay hoàn hảo của mình.\n\n\"...Cả Sindria lẫn Opis ư?\" Ông chặc lưỡi."
+    },
+    "PostSDRreynardTalkAchillesClient": {
+      "en": "\"It's a pity about the Achilles clone, of course. He never did manage to quite throw off Fortuna's overbearing manipulation.\"\n\nReynard speaks dismissively, but there's some bitter undercurrent he cannot, or will not, conceal.",
+      "vi": "\"Tất nhiên cũng đáng tiếc cho bản sao Achilles. Cậu ta rốt cuộc chẳng bao giờ thoát khỏi được sự thao túng độc đoán của Fortuna.\"\n\nReynard nói với giọng khinh khỉnh, nhưng ẩn chứa một mạch ngầm cay đắng mà ông không thể, hoặc không muốn che giấu."
+    },
+    "PostSDRreynardTalkAchilles": {
+      "en": "\"I ought to offer my congratulations to Achilles. He exceeded expectations,\" Reynard says. \"And even managed to throw off Fortuna's fussy oversight. Good for him.\"",
+      "vi": "\"Lẽ ra ta nên gửi lời chúc mừng tới Achilles. Cậu ta vượt ngoài kỳ vọng đấy,\" Reynard nói. \"Thậm chí còn thoát ra được khỏi sự kìm cặp lắm chuyện của Fortuna. Mừng cho cậu ta.\""
+    },
+    "PostSDRreynardTalkHector": {
+      "en": "\"I ought to offer my congratulations to that clone, Hector. He exceeded anyone's expectations.\"",
+      "vi": "\"Lẽ ra ta nên gửi lời chúc mừng tới tên nhân bản đó, Hector. Hắn đã vượt qua kỳ vọng của tất cả mọi người.\""
+    },
+    "PostSDRreynardTalkHectorDev": {
+      "en": "\"I'd offer my congratulations to that Hector clone, but,\" Reynard shrugs. \"He made a bit of a mess of things, didn't he.\"",
+      "vi": "\"Ta cũng định gửi lời chúc mừng tới tên nhân bản Hector đó, nhưng,\" Reynard nhún vai. \"Hắn làm rối tung hết cả lên rồi, phải không.\""
+    },
+    "PostSDRreynardTalkSD": {
+      "en": "\"And the Sindrian Diktat remains a useful buffer.\" He smirks. \"For the security of the Persean League.\"",
+      "vi": "\"Và Sindrian Diktat vẫn là một vùng đệm hữu ích.\" Ông cười khẩy. \"Cho an ninh của Persean League.\""
+    },
+    "PostSDRreynardTalkSDfail": {
+      "en": "\"Pity about the Sindrian Diktat,\" he says. \"It was useful, very useful, for a time.\"",
+      "vi": "\"Đáng tiếc cho Sindrian Diktat,\" ông nói. \"Nó từng hữu ích, rất hữu ích, trong một thời gian.\""
+    },
+    "PostSDRreynardTalkCont": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_014",
+    "count": 29
+  },
+  "items": {
+    "greetingDiktatHostileStronger": {
+      "en": "\"By authority of the Sindrian Diktat, you are ordered to take drives offline, disable weapons, and surrender. Failure to execute will be considered an act of aggression. Out.\"\n\nThe Diktat $personRank's gloating face is replaced by a Diktat crest before the image fades.\nOR\n\"There is no place for degenerate scum in our glorious future.\" $PersonRank $personName turns aside and says \"Lieutenant, do try to avoid taking prisoners this time.\"\n\nThe comm-line goes black.\nOR\nThe comms flicker into being. \n\n\"We'll cleanse the Persean Sector of your kind,\" the $post sneers. \"You will be lost to history.\"\nOR\nThe Diktat $personRank sneers, \"So are you a terrorist, a pirate, or a degenerate? No matter. If you're lucky, you'll die choking vacuum. If not, there's Cruor.\" ",
+      "vi": "\"Nhân danh Sindrian Diktat, ra lệnh cho ngươi ngắt động cơ, tắt vũ khí và đầu hàng. Không chấp hành sẽ bị coi là hành vi gây hấn. Hết.\"\n\nKhuôn mặt đắc ý của $personRank Diktat biến mất sau gia huy trước khi màn hình tắt.\nOR\n\"Không có chỗ cho lũ cặn bã suy đồi trong tương lai huy hoàng của chúng ta.\" $PersonRank $personName quay sang bên: \"Trung úy, lần này đừng có bắt tù binh nữa đấy.\"\n\nKênh liên lạc tối đen.\nOR\nMàn hình nhấp nháy hiện hình.\n\n\"Chúng ta sẽ thanh trừng sạch loại như ngươi khỏi Persean Sector,\" $post cười khẩy. \"Ngươi sẽ bị xóa sổ khỏi lịch sử.\"\nOR\n$personRank Diktat nhếch mép: \"Vậy ngươi là khủng bố, hải tặc hay thứ suy đồi? Chẳng quan trọng. May thì chết ngạt ngoài chân không, xui thì xuống Cruor.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingDiktatNeutral": {
+      "en": "\"You've been scanned, maintain distance. Interference in military affairs will be considered an act of insurrection.\"\n\nThe Diktat $personRank gives a perfunctory salute. \"Victory to the Diktat!\" $heOrShe says before motioning to cut the transmission.\nOR\nThe Diktat $personRank looks impatient. \"Is there a problem? No? Then move along, citizen.\"\nOR\n\"Comms on protocol Saturn-Delta established. If you have information leading to ARCists or ANTIs, submit to your local information officer for possible reward.\"",
+      "vi": "\"Đã quét xong, giữ khoảng cách. Can thiệp vào việc quân sự sẽ bị coi là phản loạn.\"\n\n$personRank Diktat chào kiểu qua loa. \"Thắng lợi cho Diktat!\" đối phương nói rồi ra hiệu ngắt kênh.\nOR\n$personRank Diktat trông sốt ruột. \"Có vấn đề gì không? Không à? Vậy đi tiếp đi, công dân.\"\nOR\n\"Đã mở kênh theo giao thức Saturn-Delta. Nếu có thông tin về bọn ARC hay ANTI, hãy báo cho sĩ quan địa phương để nhận thưởng.\""
+    },
+    "greetingLCFriendly": {
+      "en": "\"The blessing of Ludd be upon you.\"\nOR\n\"Blessings of the stars and pneuma, friend.\"\nOR\n\"Safe travels, friend, and blessing of Ludd be upon you.\"",
+      "vi": "\"Nguyện phước lành của Ludd ở bên anh.\"\nOR\n\"Phước lành của các vì sao và linh hồn đến với anh, bạn hiền.\"\nOR\n\"Thượng lộ bình an, bạn hiền, cầu Ludd ban phước cho anh.\""
+    },
+    "greetingLCHostileWeaker": {
+      "en": "\"We follow the way of Ludd. Though the righteous suffer the lash, our reward will be everlasting grace.\"\nOR\n\"Do your unholy work then, servant of Mammon. When it is our time, Ludd will guide our souls to peace.\"",
+      "vi": "\"Chúng tôi theo con đường của Ludd. Dù người chính trực phải chịu roi vọt, phần thưởng của chúng tôi là ân điển vĩnh hằng.\"\nOR\n\"Cứ làm việc ô uế của ngươi đi, tay sai của Mammon. Đến giờ, Ludd sẽ dẫn linh hồn chúng ta về nơi yên nghỉ.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingLCHostileWeakerDefiant": {
+      "en": "\"We follow the path of Ludd amidst persecution. Yea, the righteous will suffer the lash and our reward will be everlasting grace.\" The Luddic $personRank seems to be talking not to you anymore, but perhaps to $hisOrHer god.\nOR\n\"Are you so corrupted by the false machine gods? Choose wisely your course; there is still time for redemption.\"",
+      "vi": "\"Chúng tôi đi theo đường Ludd giữa cơn bách hại. Phải, người ngay lành sẽ chịu roi vọt nhưng phần thưởng là ân điển vĩnh hằng.\" $personRank Luddic như không còn nói với bạn nữa, mà đang nguyện cầu cùng chúa của mình.\nOR\n\"Ngươi đã bị thần máy giả dối làm tha hóa đến thế sao? Chọn hướng đi cho sáng suốt; vẫn còn kịp để ăn năn.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingLCHostileStronger": {
+      "en": "\"Submit, repent, and your sinful technologies will be smashed; Resist, and only God's holy vacuum will show you mercy.\"\nOR\n\"Servant of the machine! Submit now, repent, and perhaps even you will find redemption. Otherwise the only mercy you shall find will be in God's holy vacuum.\"",
+      "vi": "\"Khuất phục, sám hối, rồi công nghệ tội lỗi của ngươi sẽ bị đập nát; chống cự, thì chỉ có chân không thiêng liêng của Chúa mới tỏ lòng thương xót.\"\nOR\n\"Nô lệ của máy móc! Hãy khuất phục và sám hối ngay, biết đâu ngươi vẫn được cứu chuộc. Không thì sự thương xót duy nhất cho ngươi là chân không của Chúa.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingLCNeutral": {
+      "en": "\"Contact; Do not interfere in our righteous mission.\"\nOR\n\"Contact - please maintain distance. Blessing of Ludd, traveler.\"",
+      "vi": "\"Đã tiếp xúc; đừng cản trở sứ mệnh chính nghĩa của chúng tôi.\"\nOR\n\"Đã tiếp xúc - xin giữ khoảng cách. Phước lành của Ludd đến với lữ khách.\""
+    },
+    "greetingLPFriendly": {
+      "en": "\"Greetings fellow walker. Blessings of Ludd be upon you.\"",
+      "vi": "\"Chào người bạn đồng hành. Phước lành của Ludd ở bên anh.\""
+    },
+    "greetingLPHostileWeaker": {
+      "en": "\"We follow the way of Ludd amidst persecution. Yea, the righteous will suffer the lash and our reward will be everlasting grace.\"",
+      "vi": "\"Chúng tôi đi theo đường Ludd giữa cơn bách hại. Phải, người ngay lành sẽ chịu roi vọt nhưng phần thưởng là ân điển vĩnh hằng.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingLPHostileWeakerDefiant": {
+      "en": "\"We follow the Path of Ludd amidst persecution. Yea, the righteous will suffer the lash and our reward will be everlasting grace.\"\nOR\n\"Slave of Mammon! You cannot stand in the Path of Ludd; we follow unwavering toward redemption in fated death.\"",
+      "vi": "\"Chúng tôi bước trên Con Đường của Ludd giữa bão bách hại. Người ngay lành sẽ chịu roi vọt để nhận ân điển vĩnh hằng.\"\nOR\n\"Nô lệ của Mammon! Ngươi không thể cản đường Ludd đâu; chúng ta kiên định tiến tới sự cứu chuộc trong cái chết định mệnh.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingLPHostileStronger": {
+      "en": "\"Submit, repent, and your sinful technologies will be smashed; Resist, and only God's holy vacuum will show you mercy.\"",
+      "vi": "\"Khuất phục, sám hối, rồi công nghệ tội lỗi của ngươi sẽ bị đập nát; chống cự, thì chỉ có chân không thiêng liêng của Chúa mới tỏ lòng thương xót.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingLPNeutral": {
+      "en": "\"Do not interfere in our righteous mission, for we walk the Path of Ludd.\"",
+      "vi": "\"Đừng cản trở sứ mệnh chính nghĩa của chúng tôi, vì chúng tôi đi trên Con Đường của Ludd.\""
+    },
+    "LPTithePre": {
+      "en": "\"Submit and repent! Your use of sinful technologies may be forgiven, for a tithe of $entity.LP_titheDGS credits.\n\nResist, and only God's holy vacuum will show you mercy.\"\nOR\n\"Servant of Moloch! Redemption is not out of reach even for you. A tithe of $entity.LP_titheDGS credits may set you upon the first step of the Path of Ludd.\"\n\n\"Forswear this penance and be met with annihilation, cursed by Ludd in the next life. The choice is yours.\"",
+      "vi": "\"Khuất phục và sám hối! Tội dùng công nghệ cấm của ngươi vẫn còn đường tha thứ nếu ngươi nộp $entity.LP_titheDGS Credits làm cống nạp.\n\nChống cự thì chỉ có chân không thiêng liêng của Chúa mới thương xót ngươi.\"\nOR\n\"Kẻ hầu của Moloch! Ngay cả ngươi cũng chưa hẳn hết đường cứu chuộc. Khoản cống nạp $entity.LP_titheDGS Credits có thể đưa ngươi bước những bước đầu tiên trên Con Đường Ludd.\"\n\n\"Khước từ sự sám hối này thì hãy chờ bị hủy diệt và chịu lời nguyền của Ludd ở kiếp sau. Quyết định là ở ngươi.\""
+    },
+    "LPTitheHasColonies": {
+      "opts_en": [
+        "\"Perhaps a larger tithe could inspire a broader arrangement.\""
+      ],
+      "opts_vi": [
+        "\"Biết đâu khoản cống nạp lớn hơn sẽ mở ra một thỏa thuận rộng hơn.\""
+      ]
+    },
+    "LPTitheNormal": {
+      "opts_en": [
+        "Pay the tithe"
+      ],
+      "opts_vi": [
+        "Nộp cống nạp"
+      ]
+    },
+    "LPTitheCutComms": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "payMegaTitheSel": {
+      "en": "The $rank's eyes light up at the suggestion of a larger 'tithe'. Struggling to maintain the fiction that this blackmail is a strictly religious matter, $heOrShe declares that $LP_megaTitheDGS credits could persuade Pather raiders to leave all of your colonies - but not fleets - alone for $LP_megaTitheDuration days.\n\n\"My brothers and sisters who have taken up arms are zealous, after all. Righteous passion drives them toward the field of battle, and credits are poor fare compared to the feast of divine justice,\" $heOrShe explains with the barest hint of apology.",
+      "vi": "Mắt $rank sáng rực khi nghe đề nghị tăng khoản 'cống nạp'. Cố giữ vỏ bọc tôn giáo cho màn tống tiền này, đối phương tuyên bố rằng $LP_megaTitheDGS Credits có thể thuyết phục quân Pather không tấn công các thuộc địa của bạn - nhưng hạm đội thì vẫn có thể - trong $LP_megaTitheDuration ngày.\n\n\"Các huynh đệ tỷ muội cầm vũ khí của ta rất nhiệt thành mà. Đam mê chính nghĩa thúc giục họ ra trận, còn Credits thì chẳng đáng là bao so với bữa tiệc công lý thiêng liêng,\" người đó giải thích, thoáng chút áy náy.",
+      "opts_en": [
+        "Pay the agreed-upon amount",
+        "\"Perhaps we could share a more permanent - and bountiful - Path together?\"",
+        "\"I'll need to consider this.\" (stall)"
+      ],
+      "opts_vi": [
+        "Trả số tiền đã thỏa thuận",
+        "\"Biết đâu chúng ta có thể đồng hành lâu dài - và hậu hĩnh hơn?\"",
+        "\"Tôi cần suy nghĩ thêm.\" (câu giờ)"
+      ]
+    },
+    "payMegaTitheOtherSel": {
+      "en": "\"My thanks to Providence!\" the $rank exclaims, then calls back to $hisOrHer bridge crew, \"Persecution proves our devotion! The unbelievers now beg us to share our blessings.\" $HeOrShe turns back, troubled, \"Um. However. My standing is... limited. It is not my place to welcome you to the fold under our hammer and sword, no matter the tithe you offer unto our holy war. You will have to speak with a shepherd of greater authority than I at one of our gathering-places in the fringe worlds.\" \n\n\"Of course,\" $heOrShe is abashed now, \"I cannot tell you where a station of the Luddic Path is located. I am pledged before Providence to secrecy and it would be a sin to swear false oath. That path must be yours to discover.\"\n\n\"I suggest you pray for revelation,\" $heOrShe says earnestly.",
+      "vi": "\"Tạ ơn Quan Phòng!\" $rank thốt lên, rồi quay lại gọi thủy thủ trên cầu tàu: \"Cơn bách hại chứng minh lòng trung thành! Đến cả kẻ ngoại đạo cũng cầu xin chia sẻ phước lành.\" Người đó quay lại, hơi bối rối: \"Ừm. Nhưng mà... địa vị ta... còn thấp. Ta không có quyền đón ngươi gia nhập dưới búa và kiếm của chúng ta, dù khoản cống nạp ngươi dâng cho cuộc thánh chiến lớn đến đâu. Ngươi phải gặp một vị chăn chiên có uy quyền cao hơn ta tại một trong những nơi tụ họp ở các thế giới biên cương.\"\n\n\"Tất nhiên,\" người đó ngượng ngùng nói, \"ta không thể cho ngươi biết trạm Luddic Path nằm ở đâu. Ta đã thề giữ bí mật trước Quan Phòng; thề gian là trọng tội. Ngươi phải tự tìm ra con đường ấy.\"\n\n\"Ta khuyên ngươi hãy thành tâm cầu xin mặc khải,\" người đó nói."
+    },
+    "payMegaTitheConfirmSel": {
+      "en": "\"Perhaps your soul is not yet lost to the machine,\" $heOrShe says cheerfully. \"It is possible your sins may be forgiven without the purge of holy fire.\"\nOR\n\"Truly, Ludd's hand has guided you,\" the Pather says, wiping a tear from $hisOrHer eye.",
+      "vi": "\"Có lẽ linh hồn ngươi vẫn chưa mất hẳn vào tay máy móc,\" đối phương nói vui vẻ. \"Biết đâu tội lỗi sẽ được tha mà không cần ngọn lửa thiêng thanh tẩy.\"\nOR\n\"Quả thật, bàn tay Ludd đã dẫn lối cho ngươi,\" tên Pather lau giọt nước mắt khóe mi."
+    },
+    "payMegaTitheNeverMindSel": {
+      "en": "\"Well,\" the Pather says haltingly. \"Despite our grand talk and how blessed and bountiful our path together could be... Providence only provides to those of us who know to accept the gift laid before them - and to those who humble themselves with a tithe appropriate to the magnitude of their sin.\"\n\n$HisOrHer quickly glances down at a screen then back to you, \"Which would be, ah, on the order of $entity.LP_titheDGS credits.\"",
+      "vi": "\"À thì,\" tên Pather ngập ngừng. \"Dù chúng ta nói chuyện cao xa về con đường chung phước lành đến đâu... Quan Phòng chỉ ban ân cho kẻ biết đón nhận món quà trước mắt - và biết hạ mình bằng khoản lệ phí tương xứng với tội lỗi.\"\n\nÁnh mắt hắn liếc nhanh xuống màn hình rồi quay lại bạn: \"Mà tính ra là... khoảng $entity.LP_titheDGS Credits.\""
+    },
+    "LPTithePay": {
+      "en": "\"Perhaps your soul is not yet lost to the machine.\"\nOR\n\"Truly, Ludd's hand has guided you.\"",
+      "vi": "\"Có lẽ linh hồn ngươi vẫn chưa mất hẳn vào tay máy móc.\"\nOR\n\"Quả thật, bàn tay Ludd đã dẫn lối cho ngươi.\""
+    },
+    "gaVIPWorkingForKanta": {
+      "opts_en": [
+        "Inform the pirate that you are working for the Warlord Kanta"
+      ],
+      "opts_vi": [
+        "Báo với tên hải tặc rằng bạn đang làm việc cho Lãnh chúa Kanta"
+      ]
+    },
+    "gaVIPWorkingForKanta1": {
+      "en": "You hold up your hand, interrupting the pirate captain mid-threat. This seems to catch $himOrHer off guard.\n\nYou use the moment to calmly explain that you are transporting one of the Warlord Kanta's own kin-folk, the $gaVIP_subjectRelation of $gaVIP_kantaRelationFirstName, and it'd really be for the best if they did everything possible to facilitate the success of your mission.",
+      "vi": "Bạn giơ tay ngắt lời tên thuyền trưởng hải tặc giữa lúc hắn đang đe dọa, khiến hắn đứng hình.\n\nBạn bình tĩnh giải thích rằng mình đang chở người thân ruột thịt của chính Lãnh chúa Kanta - $gaVIP_subjectRelation của $gaVIP_kantaRelationFirstName - và tốt nhất hắn nên tạo mọi điều kiện để chuyến đi thành công.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPWorkingForKanta2": {
+      "en": "The pirate looks as though $heOrShe has been struck by a Hellbore shell. \n\n\"Y-yes, of course. Captain.\" $HeOrShe struggles to regain $hisOrHer composure, \"I... apologize, profoundly, for the delay I've caused. Please be on your way and g-give my best regards to the Warlord.\"\n\nYou snap the comms link off while the pirate is still attempting an awkward half-bow.",
+      "vi": "Mặt tên hải tặc biến sắc như vừa ăn một viên đạn Hellbore.\n\n\"V-vâng, tất nhiên rồi. Thuyền trưởng.\" Hắn cố lấy lại bình tĩnh: \"Tôi... vô cùng xin lỗi vì đã làm chậm trễ. Xin cứ đi tiếp và g-gửi lời thăm hỏi tốt đẹp nhất tới Lãnh chúa.\"\n\nBạn cúp máy ngay khi hắn còn đang loay hoay cúi chào nửa vời.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "greetingPirateFriendly": {
+      "en": "\"Don't be a fool, casting at every blip you find out here. You want to get picked up by half the listening stations this side of the Sector?\"\nOR\n\"Keep it jolly, hunter. We'll be on our way.\"\nOR\n\"Good hunting out here 'eh? Yeah, well I wouldn't tell if it was either. Burn bright.\"",
+      "vi": "\"Đừng dại mà phát sóng lung tung ngoài này. Muốn bị nửa số trạm nghe lén ở Sector bắt sóng à?\"\nOR\n\"Vui vẻ nhé, thợ săn. Chúng tôi đi đây.\"\nOR\n\"Săn mồi ngon không? Ừ, nếu ngon thì tôi cũng chẳng nói ra đâu. Bay khỏe nhé.\""
+    },
+    "greetingPirateHostileWeaker": {
+      "en": "\"Greetings, honorable commander! We are a humble League merchant trading fleet headed for resupply. We would be honored to assist you in any way.\"\nOR\n\"I must have left my transponder off; silly me. Here, I'll just be on my way...\"",
+      "vi": "\"Kính chào chỉ huy tôn kính! Chúng tôi chỉ là đoàn buôn khiêm tốn của League đang đi tiếp tế. Rất hân hạnh được phục vụ ngài.\"\nOR\n\"Chắc tôi quên bật transponder thôi, ngu quá đi. Giờ tôi xin phép đi tiếp nhé...\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingPirateHostileWeakerDefiant": {
+      "en": "The pirate $personRank glares at you briefly before shutting down the comm link.\nOR\n$personName glares defiantly. \"You'll never take me alive!\"\nOR\n\"You fight like an algae-farmer! Less talk, more shoot.\"",
+      "vi": "$personRank hải tặc lườm bạn một thoáng rồi cúp máy.\nOR\n$personName trừng mắt bất khuất. \"Mày không bao giờ bắt sống được tao!\"\nOR\n\"Đánh nhau như thằng nông dân trồng tảo! Bớt mồm, bắn đi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingPirateHostileStronger": {
+      "en": "\"Attention, prey. You, and all your possessions are now my personal property. Any resisting ship will be disabled, boarded, and your officers massacred!\"\nOR\n\"Surrender yourself and your goods or you'll be taking a very long walk out the airlock once I've claimed your ship.\"\nOR\nThe pirate $personRank makes a rude gesture and laughs before cutting the transmission.\nOR\n\"When you get to the next life, tell 'em it was $personName that sent you.\"\nOR\nThe open comms-line crackles; after a moment $personName speaks.\n\n\"Wait, someone actually answered this thing? Um. I'm not really sure what to say. Usually they just fight or run. So which is it?\"\nOR\n\"Just die already, you're boring me.\"",
+      "vi": "\"Chú ý, con mồi. Mày và toàn bộ tài sản giờ là của tao. Tàu nào chống cự sẽ bị bắn gục, áp mạn và thảm sát sạch đám sĩ quan!\"\nOR\n\"Nộp mạng và hàng hóa ra, không thì tao cho cả lũ ra đi dạo ngoài cửa ép khí sau khi chiếm tàu.\"\nOR\n$personRank hải tặc giơ ngón tay thô tục rồi cười vang trước khi ngắt kênh.\nOR\n\"Sang thế giới bên kia, nhớ nhắn với chúng là $personName tiễn mày đi.\"\nOR\nKênh rè xẹt; một lát sau $personName lên tiếng.\n\n\"Khoan, có người nghe máy thật à? Ừm. Không biết nói gì luôn. Bình thường toàn đánh hoặc chạy. Vậy giờ sao?\"\nOR\n\"Chết quách đi cho xong, mày làm tao chán chết.\""
+    },
+    "greetingPirateNeutral": {
+      "en": "\"Unless I am reading my scopes wrong, you have no reason to be talkin' right now. Get it?\"\nOR\n\"Go away, I'm trying to be inconspicuous.\"\nOR\n\"What, you scrubbing cryotanks? Get lost.\"",
+      "vi": "\"Trừ khi cảm biến tao hỏng, mày chẳng có lý do gì để bật máy nói chuyện lúc này đâu. Hiểu chưa?\"\nOR\n\"Biến đi, tao đang cố giấu mình.\"\nOR\n\"Gì đấy, đi chùi bồn ngủ đông à? Cút.\""
+    }
+  }
+}

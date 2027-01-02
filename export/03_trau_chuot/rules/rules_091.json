@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_091",
+    "count": 47
+  },
+  "items": {
+    "aiCores_turnInOptionSelLuddic": {
+      "en": "\"You were right to bring these to me. I shall contact the Knight Commander to take possession of these abominations so that they may be properly cleansed.\"",
+      "vi": "\"Ngươi đã làm đúng khi mang những thứ này tới cho ta. Ta sẽ liên hệ với Chỉ huy Hiệp sĩ để tiếp quản những tạo vật gớm ghiếc này hầu thanh tẩy chúng cho đúng phép.\""
+    },
+    "aiCores_turnInOptionSelPath": {
+      "en": "\"You bring demon cores, seeds of Moloch!\" $HisOrHer eyes go wide.\n\n\"Aye, these abominations must be destroyed before they may spread further corruption! The blessed Path led you here because we have the tools and the knowledge to do it properly. And of course,\" $heOrShe allows a slight smile, \"your righteous devotion will not go unrewarded.\"",
+      "vi": "\"Ngươi mang tới những lõi ác quỷ, hạt giống của Moloch!\" Đôi mắt người đó mở to.\n\n\"Phải, những tạo vật gớm ghiếc này phải bị tiêu hủy trước khi chúng phát tán thêm sự ô uế! Con Đường thiêng liêng đã dẫn lối ngươi tới đây vì chúng ta có công cụ và tri thức để xử lý chúng đúng cách. Và tất nhiên,\" người đó nở một nụ cười nhẹ, \"lòng sùng đạo chính nghĩa của ngươi sẽ không bị bỏ quên đâu.\""
+    },
+    "aiCores_turnInOptionSelHegemony": {
+      "en": "\"We don't generally like the public to be aware that these exist, citizen, but the Hegemony is treaty-bound to take possession of any such objects and ensure they're destroyed.\"",
+      "vi": "\"Chúng tôi thường không muốn công chúng biết những thứ này tồn tại đâu, công dân, nhưng Hegemony bị ràng buộc bởi hiệp ước phải tiếp quản mọi vật thể như vậy và đảm bảo chúng bị tiêu hủy.\""
+    },
+    "aiCores_turnInOptionSelDiktat": {
+      "en": "\"A dangerous catch you have there - there's no telling what could happen if one got into the hands of terrorists. I ... that is, we, are sure to be rewarded by the Lion for surrendering this to Diktat Intelligence straightaway.\"\nOR\n\"It's a good thing you came directly to me; a less understanding officer might have you arrested for transporting material deemed a threat to the interests of the Sindrian Cause. Your loyalty shall be rewarded.\"",
+      "vi": "\"Món hàng nguy hiểm đấy - chẳng biết chuyện gì sẽ xảy ra nếu một cái rơi vào tay bọn khủng bố. Tôi... ý tôi là, chúng ta chắc chắn sẽ được Sư tử trọng thưởng vì giao nộp thứ này cho Tình báo Diktat ngay lập tức.\"\nOR\n\"May là bạn tìm thẳng đến tôi; một sĩ quan kém thông cảm hơn hẳn đã bắt giam bạn vì tội vận chuyển vật liệu bị xem là mối đe dọa với lợi ích của Đại nghiệp Sindria rồi. Lòng trung thành của bạn sẽ được đền đáp.\""
+    },
+    "aiCores_turnInOptionSelTriTachyon": {
+      "en": "\"You hold quite the object of fascination there, though you are surely aware that you lack the expertise and capital necessary to exploit its full potential. The Tri-Tachyon Corporation would be more than pleased to offer you a fair market price for your goods.\"",
+      "vi": "\"Bạn đang nắm giữ một vật thể thật đáng mê hoặc đấy, dù chắc chắn bạn cũng rõ mình thiếu chuyên môn lẫn vốn liếng để khai thác hết tiềm năng của nó. Tập đoàn Tri-Tachyon sẽ rất lấy làm hân hạnh trả bạn một mức giá thị trường công bằng cho món hàng của bạn.\""
+    },
+    "aiCores_turnInOptionSelPerseanKazeron": {
+      "en": "\"An excellent find, citizen. The polity of Kazeron, and of course the Persean League as a whole, will recognize and reward your fulfillment of patriotic duty in assisting in finding these dangerous objects.\"",
+      "vi": "\"Một phát hiện xuất sắc, công dân. Chính thể Kazeron, và dĩ nhiên cả Persean League nói chung, sẽ ghi nhận và khen thưởng việc bạn hoàn thành nghĩa vụ yêu nước khi hỗ trợ tìm ra những vật thể nguy hiểm này.\""
+    },
+    "aiCores_turnInOptionSelPerseanNotKazeron": {
+      "en": "\"An excellent find, citizen. We can't allow factions that would seek to impose their tyranny over our Sector to accumulate these dangerous objects.\"",
+      "vi": "\"Một phát hiện xuất sắc, công dân. Chúng ta không thể để những phe phái mưu toan áp đặt chế độ độc tài lên Khu vực tích tụ những vật thể nguy hiểm như thế này.\""
+    },
+    "aiCores_playerHasOption": {
+      "opts_en": [
+        "Select AI cores to turn in"
+      ],
+      "opts_vi": [
+        "Chọn AI Core để giao nộp"
+      ]
+    },
+    "aiCores_neverMindOption": {
+      "opts_en": [
+        "\"Never mind, I don't actually have any.\""
+      ],
+      "opts_vi": [
+        "\"Thôi bỏ đi, thực ra tôi chẳng có cái nào cả.\""
+      ]
+    },
+    "aiCores_turnInResponseDefault": {
+      "en": "$PersonRank $personLastName thanks you and the conversation moves on to other matters.",
+      "vi": "$PersonRank $personLastName cảm ơn bạn và cuộc trò chuyện chuyển sang những chuyện khác."
+    },
+    "aiCores_turnInResponseHegemony": {
+      "en": "$PersonRank $personLastName thanks you on behalf of the Hegemony Council and the conversation moves on to other matters.",
+      "vi": "$PersonRank $personLastName cảm ơn bạn thay mặt Hội đồng Hegemony và cuộc trò chuyện chuyển sang những chuyện khác."
+    },
+    "aiCores_turnInResponseLuddicChurch": {
+      "en": "$PersonRank $personLastName says a quick prayer and thanks you on behalf of the Church.",
+      "vi": "$PersonRank $personLastName đọc nhanh một lời cầu nguyện rồi cảm ơn bạn thay mặt Giáo hội."
+    },
+    "aiCores_turnInResponsePath": {
+      "en": "\"Unto holy fire we consign this evil.\"\n\n$PersonPost $personLastName says a prayer with you, and gives thanks on behalf of the local section of the Luddic Path.",
+      "vi": "\"Ta phó mặc thứ tà ác này cho ngọn lửa thiêng.\"\n\n$PersonPost $personLastName cùng bạn đọc một lời cầu nguyện, rồi cảm ơn thay mặt phân nhánh địa phương của Luddic Path."
+    },
+    "aiCores_turnInResponseDiktat": {
+      "en": "$PersonRank $personLastName salutes in an energetic display of loyalty to the Sindrian Cause before allowing you to turn to other matters.",
+      "vi": "$PersonRank $personLastName giơ tay chào đầy khí thế thể hiện lòng trung thành với Đại nghiệp Sindria trước khi để bạn chuyển sang những chuyện khác."
+    },
+    "aiCores_turnInResponseTriTachyon": {
+      "en": "$personName smiles like a carnivorous animal you saw in a holodoc once.  \"It's a deal.\"",
+      "vi": "$personName mỉm cười như một loài thú ăn thịt bạn từng thấy trong một phim tài liệu holo nào đó. \"Thành giao.\""
+    },
+    "aiCores_turnInResponseLeagueKazeron": {
+      "en": "$PersonRank $personLastName verifies the transfer before moving the conversation to other matters.",
+      "vi": "$PersonRank $personLastName xác nhận giao dịch chuyển giao trước khi chuyển cuộc trò chuyện sang những chuyện khác."
+    },
+    "aiCores_turnInResponseLeagueOther": {
+      "en": "$PersonRank $personLastName thanks you for your devotion to the cause of an independent Persean Sector.",
+      "vi": "$PersonRank $personLastName cảm ơn sự tận tâm của bạn đối với sự nghiệp của một Persean Sector độc lập."
+    },
+    "dstr_aidOptions": {
+      "opts_en": [
+        "\"Sounds reasonable - we'll provide the fuel.\"",
+        "\"No need for payment - I'm not one to gouge someone when they're down.\"",
+        "\"How about I take on some of your crew instead?\"",
+        "\"I'm sorry, we don't have enough to spare right now.\""
+      ],
+      "opts_vi": [
+        "\"Nghe hợp lý đấy - chúng tôi sẽ cung cấp nhiên liệu.\"",
+        "\"Không cần trả tiền đâu - tôi không phải loại người ép giá kẻ đang lâm nạn.\"",
+        "\"Hay là để tôi nhận bớt một số thủy thủ của bạn thay vào đó nhé?\"",
+        "\"Xin lỗi, hiện tại chúng tôi không có đủ để chia sẻ.\""
+      ]
+    },
+    "dstr_showEnoughFuel": {
+      "en": "You have $player.fuel fuel available.",
+      "vi": "Bạn hiện có $player.fuel nhiên liệu khả dụng."
+    },
+    "dstr_showNotEnoughFuel": {
+      "en": "You have $player.fuel fuel available.",
+      "vi": "Bạn hiện có $player.fuel nhiên liệu khả dụng."
+    },
+    "dstr_takeCrewNo": {
+      "en": "\"What, you want to steal some of my crew under the guise of offering to 'help'? I don't think so!\n\nYou're obligated to render what aid you can, so - how about that fuel?\"",
+      "vi": "\"Gì cơ, ngươi muốn cuỗm bớt thủy thủ của ta dưới vỏ bọc đề nghị 'giúp đỡ' à? Đừng hòng!\n\nNgươi có nghĩa vụ hỗ trợ hết sức có thể, vậy - chuyện nhiên liệu thì sao?\""
+    },
+    "dstr_takeCrewNotEnoughRoom": {
+      "en": "\"That's a tough choice to make, but if the alternative is leaving some crew behind in cryopods to hopefully return for later...\"\n\n$HeOrShe pauses, thinking things through.\n\n\"Let me see... will you take on $entity.distressCrewTakeOn crew? That should be within your $shipOrFleet's personnel capacity.\n\nIt won't let us scuttle enough ships to reduce fuel consumption and be able to strike for the core worlds, but at least they'll be safe.\"",
+      "vi": "\"Đó là một lựa chọn khó khăn, nhưng nếu phương án còn lại là bỏ một số thủy thủ trong khoang ngủ đông, hy vọng sau này quay lại đón...\"\n\nNgười đó ngừng lại, suy tính kỹ lưỡng.\n\n\"Để xem nào... bạn sẽ nhận $entity.distressCrewTakeOn thủy thủ chứ? Số người đó hẳn nằm trong sức chứa nhân sự trên $shipOrFleet của bạn.\n\nDù vậy, chừng đó vẫn chưa đủ để chúng tôi tự hủy đủ số tàu cần thiết, giảm mức tiêu thụ nhiên liệu và tìm đường về Core Worlds. Ít nhất thì họ sẽ được an toàn.\"",
+      "opts_en": [
+        "\"Certainly.\"",
+        "\"I've changed my mind.\""
+      ],
+      "opts_vi": [
+        "\"Chắc chắn rồi.\"",
+        "\"Tôi đổi ý rồi.\""
+      ]
+    },
+    "dstr_takeCrewEnoughRoom": {
+      "en": "\"That's a tough choice to make, but if the alternative is leaving some crew behind in cryopods to hopefully return for later...\"\n\n$HeOrShe pauses, clearly thinking things through.\n\n\"With fewer crew to support, we can scuttle some of our ships.\n\nThat'll get us some anti-matter from reactor cores, and with fewer ships, what fuel we have will go farther. We just might be able to make it back.\n\nLet me see... will you take on $entity.distressCrewTakeOn crew? That should be within your $shipOrFleet's capacity.\"",
+      "vi": "\"Đó là một lựa chọn khó khăn, nhưng nếu phương án còn lại là bỏ một số thủy thủ trong khoang ngủ đông với hy vọng sau này quay lại đón...\"\n\nNgười đó ngừng lại, rõ ràng đang suy tính kỹ lưỡng.\n\n\"Với ít thủy thủ phải nuôi hơn, chúng tôi có thể tự hủy bớt vài con tàu.\n\nLàm vậy sẽ thu thêm được chút phản vật chất từ lõi lò phản ứng, và với ít tàu hơn, lượng nhiên liệu hiện có sẽ đi được xa hơn. Rất có thể chúng tôi sẽ quay về được.\n\nĐể xem nào... bạn sẽ nhận $entity.distressCrewTakeOn thủy thủ chứ? Con số đó hẳn nằm trong sức chứa của $shipOrFleet bạn.\"",
+      "opts_en": [
+        "\"Certainly.\"",
+        "\"I've changed my mind.\""
+      ],
+      "opts_vi": [
+        "\"Chắc chắn rồi.\"",
+        "\"Tôi đổi ý rồi.\""
+      ]
+    },
+    "dstr_rejectCrewSel": {
+      "en": "\"Any chance of selling us that fuel, then?\"",
+      "vi": "\"Vậy có khả năng nào bán cho chúng tôi số nhiên liệu đó không?\""
+    },
+    "dstr_denySel": {
+      "en": "\"We'll just have to make do somehow, then. I expect you'll let others know of our plight.\"\n\nThe comm link is cut rather abruptly.",
+      "vi": "\"Vậy chúng tôi đành tự xoay xở bằng cách nào đó vậy. Tôi mong bạn sẽ báo cho người khác biết hoàn cảnh của chúng tôi.\"\n\nĐường truyền liên lạc bị ngắt khá đột ngột."
+    },
+    "dstr_denyTurnHostileSel": {
+      "en": "\"Is that so? I think we'll just have to open up your fuel tanks and make sure. Because our sensors certainly show otherwise.\"",
+      "vi": "\"Thật vậy sao? Tôi nghĩ chúng tôi đành tự cạy bồn nhiên liệu của bạn ra kiểm chứng vậy. Vì cảm biến của chúng tôi chắc chắn cho thấy điều ngược lại đấy.\"",
+      "opts_en": [
+        "\"Ok, ok! You can have the fuel.\"",
+        "\"Give it your best shot, why don't you.\""
+      ],
+      "opts_vi": [
+        "\"Được rồi, được rồi! Các người cứ lấy nhiên liệu đi.\"",
+        "\"Cứ thử hết sức xem sao nào.\""
+      ]
+    },
+    "dstr_defiantSel": {
+      "en": "\"Alright then, we'll do it the hard way.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "\"Được thôi, vậy chúng ta giải quyết bằng cách cứng rắn vậy.\"\n\nĐường truyền liên lạc bị ngắt trước khi bạn kịp đáp lời."
+    },
+    "dcall_openCommsInhospitable": {
+      "en": "\"Oh, it's you. I've heard about you. You're on your own.\"\nOR\n\"You?\" $HeOrShe laughs without mirth then cuts the comm sharply. ",
+      "vi": "\"Ồ, lại là ngươi à. Ta có nghe tiếng ngươi rồi. Tự mà xoay xở lấy đi.\"\nOR\n\"Ngươi à?\" Người đó cười khẩy không chút vui vẻ rồi ngắt liên lạc ngay lập tức."
+    },
+    "dcall_openComms": {
+      "en": "\"Must be a relief we showed instead of some pirates, eh?\"\n\n\"Now, what was it you needed?\"",
+      "vi": "\"Chắc nhẹ nhõm lắm khi thấy chúng tôi tới chứ không phải lũ hải tặc hả?\"\n\n\"Nào, bạn đang cần gì thế?\""
+    },
+    "dcall_openCommsPirates": {
+      "en": "\"Must be a relief we showed up, eh?\"\n\n\"Now, what was it you needed?\"",
+      "vi": "\"Chắc nhẹ nhõm lắm khi thấy chúng tôi tới hả?\"\n\n\"Nào, bạn đang cần gì thế?\""
+    },
+    "dcall_openCommsRepeat": {
+      "en": "\"Need some help after all, do you?\"",
+      "vi": "\"Cuối cùng vẫn cần giúp đỡ à?\""
+    },
+    "dcall_aidOptions": {
+      "opts_en": [
+        "\"We'll be grateful for anything you can spare.\"",
+        "\"It was a mistake - we don't actually need help.\"",
+        "\"We didn't issue a distress call.\""
+      ],
+      "opts_vi": [
+        "\"Chúng tôi sẽ rất biết ơn bất cứ thứ gì bạn có thể chia sẻ.\"",
+        "\"Đó là sự nhầm lẫn - thực ra chúng tôi không cần giúp đỡ.\"",
+        "\"Chúng tôi không hề phát tín hiệu cầu cứu.\""
+      ]
+    },
+    "dcall_aidOptionsRepeat": {
+      "opts_en": [
+        "\"We'll be grateful for anything you can spare.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chúng tôi sẽ rất biết ơn bất cứ thứ gì bạn có thể chia sẻ.\"",
+        "Ngắt liên lạc"
+      ]
+    },
+    "dcall_neverMindSel": {
+      "en": "\"Is that so? Well, I guess we'll hang around here for a bit and wait for who did.\"\n\nYou get the feeling $heOrShe has some doubts about what you've said.",
+      "vi": "\"Thật vậy sao? Chà, tôi đoán chúng tôi sẽ nán lại quanh đây một chút để chờ xem ai đã phát tín hiệu vậy.\"\n\nBạn có cảm giác người đó hơi nghi ngờ những gì bạn vừa nói."
+    },
+    "dcall_mistakeSel": {
+      "en": "\"Well, at least you owned up to it. Still, a distress call is not something to send out lightly.\"\nOR\n$HeOrShe frowns, and says \"Careful, you don't want to earn yourself ... a reputation. It's dangerous out here.\"",
+      "vi": "\"Chà, ít nhất bạn cũng chịu thừa nhận. Dù sao thì tín hiệu cầu cứu không phải thứ muốn phát bừa là phát đâu.\"\nOR\nNgười đó cau mày rồi nói \"Cẩn thận đấy, đừng để mình mang... tiếng xấu. Ngoài này nguy hiểm lắm.\""
+    },
+    "dcall_helpSelNoNeed": {
+      "en": "\"But... my scans show you've got plenty of fuel and supplies. I don't appreciate my time being wasted like this.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "\"Nhưng... máy quét của tôi cho thấy bạn còn thừa mứa nhiên liệu và tiếp tế. Tôi không thích bị lãng phí thời gian kiểu này đâu.\"\n\nĐường truyền liên lạc bị ngắt trước khi bạn kịp đáp lời."
+    },
+    "dcall_helpSelScam": {
+      "en": "\"I can see the cargo pods you've dumped overboard, you know.  I'm not blind. And my sensors indicate the presence of fuel or supplies in those.\n\nI can understand trying to scam a fellow spacer. It's the sheer incompetence of the attempt that's so insulting.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "\"Tôi thấy mấy khoang hàng bạn mới vứt ra ngoài không gian rồi đấy. Tôi không bị mù đâu. Cảm biến của tôi còn báo bên trong có nhiên liệu hoặc tiếp tế.\n\nTôi hiểu chuyện muốn lừa một dân du hành khác. Điều xúc phạm nhất là trò đó vụng về đến thảm hại.\" \n\nĐường truyền liên lạc bị ngắt trước khi bạn kịp đáp lời."
+    },
+    "dcall_helpSel": {
+      "en": "\"Happy to help a stranded spacer. Do try not to make a habit of getting in trouble, though.\"",
+      "vi": "\"Rất vui được giúp một người đi không gian gặp nạn. Nhưng cố gắng đừng biến chuyện gặp rắc rối thành thói quen nhé.\""
+    },
+    "dcall_helpSel1": {
+      "en": "\"You're getting a bit of a reputation for getting yourself in trouble, you know. Try to be more careful in the future.\"",
+      "vi": "\"Bạn bắt đầu mang tiếng là hay tự rước họa vào thân rồi đấy. Lần sau cố mà cẩn thận hơn đi.\""
+    },
+    "dcall_helpSel2": {
+      "en": "\"I'll help you for the sake of your crew. One can't help but think you're being dangerously irresponsible, if you keep needing to be bailed out like this.\"",
+      "vi": "\"Tôi giúp bạn là vì thủy thủ đoàn của bạn thôi. Khó mà không nghĩ bạn đang vô trách nhiệm đến mức nguy hiểm, nếu cứ liên tục phải để người khác đi giải cứu thế này.\""
+    },
+    "dcall_helpSel4": {
+      "en": "\"Take this - I don't think it's enough, but it's all we have to spare.\"",
+      "vi": "\"Cầm lấy đi - tôi không nghĩ nhiêu đây là đủ, nhưng đó là tất cả những gì chúng tôi có thể san sẻ.\""
+    },
+    "dcall_helpSel5": {
+      "en": "\"What we can spare doesn't look like it'll be enough, but you should be thankful to get anything at all considering the number of times you've had to call for help recently.\"",
+      "vi": "\"Chỗ chúng tôi chia sẻ được có vẻ không đủ đâu, nhưng bạn nên thấy biết ơn vì nhận được bất cứ thứ gì đi, xét số lần bạn phải gọi cứu viện dạo gần đây.\""
+    },
+    "dcall_paymentOptions": {
+      "opts_en": [
+        "Offer to pay [$distressPaymentC]",
+        "Thank $himOrHer profusely, but offer no payment"
+      ],
+      "opts_vi": [
+        "Đề nghị thanh toán [$distressPaymentC]",
+        "Cảm ơn rối rít, nhưng không trả tiền"
+      ]
+    },
+    "dcall_paySel": {
+      "en": "\"Thanks, much appreciated. That'll go a long way to offset our costs.\"",
+      "vi": "\"Cảm ơn, rất trân trọng. Khoản này sẽ giúp bù đắp đáng kể chi phí cho chúng tôi.\""
+    },
+    "dcall_thankSel": {
+      "en": "\"Yeah, if you could afford to pay your own way, you probably wouldn't be in this situation in the first place, would you?\"",
+      "vi": "\"Ừ, nếu bạn đủ tiền tự lo cho mình thì ngay từ đầu có lẽ bạn đã chẳng rơi vào hoàn cảnh này rồi, đúng không?\""
+    },
+    "tut_mainContactBegin": {
+      "en": "Your connection request is accepted surprisingly quickly, given that a $personRank has many responsibilities.\n\n\"Ah, you've come - excellent! As you're well aware, recently... well, I suppose we can skip that part.\"",
+      "vi": "Yêu cầu kết nối được chấp nhận nhanh đến bất ngờ, nhất là với một $personRank thường ngày vốn bận trăm công nghìn việc.\n\n\"À, cậu đã đến - tuyệt lắm! Như cậu biết đấy, gần đây... thôi, chắc chúng ta bỏ qua đoạn mở đầu nhé.\"",
+      "opts_en": [
+        "\"I could use a refresher on recent events.\"",
+        "\"Yeah, we all know the situation is less than ideal. Now, where do I fit in?\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn nghe tóm tắt lại chuyện gần đây.\"",
+        "\"Ừ, ai cũng biết tình hình đang rất tệ rồi. Vậy tôi sẽ làm gì?\""
+      ]
+    },
+    "tut_mainBackground1": {
+      "en": "\"A team from the Galatia Academy has been running experiments on the dormant gate in this system, trying to connect it back to the Domain's gate network.\n\nPromising experiments, or so they thought - until an energy pulse we expected would get a response from the gate destabilized the jump-points leading into the system, cutting us off from the rest of the Sector.\n\nIt's rather like how the Sector is cut off from the Domain, writ small- the stars have a sense of irony, do they not?\"",
+      "vi": "\"Một nhóm nghiên cứu từ Galatia Academy đã tiến hành thí nghiệm trên chiếc Gate đang ngủ yên trong hệ sao này, cố kết nối lại nó với mạng lưới Gate của Domain.\n\nKết quả ban đầu rất hứa hẹn - ít nhất là họ tưởng vậy - cho đến khi một xung năng lượng vốn để gọi phản hồi từ Gate lại làm bất ổn toàn bộ các điểm nhảy (Jump Point) dẫn vào hệ sao, cắt đứt chúng ta khỏi phần còn lại của Sector.\n\nCũng giống hệt cách cả Sector bị cắt đứt khỏi Domain vậy, chỉ là thu nhỏ lại - các vì sao quả biết trớ trêu, đúng không?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

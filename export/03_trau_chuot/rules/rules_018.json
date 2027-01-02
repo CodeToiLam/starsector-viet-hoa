@@ -1,0 +1,415 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_018",
+    "count": 63
+  },
+  "items": {
+    "relLevelNeutralLeaguePlanet": {
+      "en": "Officials of the Persean League consider you to be an independent operator with a set of League-guaranteed commerce rights within their controlled volume. Controlling your own colony has made you notable as a potential partner.",
+      "vi": "Quan chức Persean League xem bạn là nhà vận hành độc lập, được hưởng các quyền giao thương do League bảo đảm trong vùng họ kiểm soát. Việc sở hữu thuộc địa khiến bạn trở thành đối tác tiềm năng đáng chú ý."
+    },
+    "relLevelSuspiciousLeague": {
+      "en": "You have been tagged as a person of interest by the Persean League federal apparatus, subject to additional inspection and verification upon port entry. The gens of Kazeron are hesitant to deal with you preferring to do necessary business through intermediaries.",
+      "vi": "Bộ máy liên bang League đã đưa bạn vào diện theo dõi, kiểm tra kỹ khi cập cảng. Các gia tộc Kazeron ngại làm việc trực tiếp và ưa qua trung gian."
+    },
+    "relLevelInhospitableLeague": {
+      "en": "The PLFIS has flagged you as an involved party in suspicious and/or criminal activity. You are denied permission to trade in League world markets, and patrols will treat you as a potential threat, though they do not have shoot-on-sight orders from Fleet command. Yet.",
+      "vi": "PLFIS đánh dấu bạn liên quan tội phạm hoặc hoạt động mờ ám. Cảng League đóng cửa, tuần tra coi bạn là mối đe dọa tiềm tàng - dù chưa có lệnh bắn ngay."
+    },
+    "relLevelHostileLeague": {
+      "en": "Patrols of the Persean League have orders to 'engage at opportunity' if your fleet is spotted, considering you no better than a pirate. Markets of League Worlds are closed to you, and it is rumored that the gens of Kazeron are cooking up plans to be rid of your nuisance once and for all.",
+      "vi": "Tuần tra Persean League có lệnh \"giao chiến khi có cơ hội\" nếu phát hiện hạm đội của bạn, vì họ xem bạn chẳng khác gì hải tặc. Các khu chợ trên thế giới thuộc League đóng cửa với bạn; còn có tin đồn các gia tộc Kazeron đang tính cách loại bỏ bạn vĩnh viễn."
+    },
+    "relLevelVengefulLeague": {
+      "en": "You are a scourge of the spaceways, declared enemy of the Persean League and its free citizens. More concerning, however, is that the great gens of Kazeron are willing to put aside their differences to pool resources to hunt you down.",
+      "vi": "Bạn bị coi là kẻ thù công khai của Persean League. Đáng lo hơn cả là các đại gia tộc Kazeron đã gạt bất đồng sang bên để góp tiền săn lùng bạn."
+    },
+    "relLevelLeagueYaribay": {
+      "en": "You are rumored to be an agent for Gens Yaribay of Kazeron.",
+      "vi": "Có tin đồn bạn là điệp viên của gia tộc Gens Yaribay tại Kazeron."
+    },
+    "relLevelCooperativeHegemony": {
+      "en": "You are trusted and valued by $theFaction, green-lit by patrols and port authorities alike, and have considerable access to high-level officials. You are given much leeway, and may receive trade concessions and access to high-quality ships and munitions.",
+      "vi": "Bạn được $theFaction tin tưởng và trọng dụng: đội tuần tra lẫn cảng vũ trụ đều bật đèn xanh, tiếp cận dễ dàng quan chức cấp cao. Bạn được ưu đãi giao thương và quyền mua tàu cùng vũ khí hàng đầu."
+    },
+    "relLevelFriendlyHegemony": {
+      "en": "You are well known to the Hegemony, and admired. Officers respect your steadfastness and civilian personnel appreciative of your honest dealing. Functionaries learn that not every rule applies to you, and that you are trusted with restricted military hardware.",
+      "vi": "Bạn nổi tiếng và được ngưỡng mộ trong Hegemony. Sĩ quan nể sự kiên định của bạn, còn nhân viên dân sự quý cách làm ăn sòng phẳng. Các quan chức hiểu rằng không phải quy định nào cũng áp dụng với bạn, và bạn được tin tưởng cho tiếp cận trang bị quân sự hạn chế."
+    },
+    "relLevelWelcomingHegemony": {
+      "en": "Your integrity is known in the Hegemony bureaucracy, earning you respect from officers and the welcome of civilian personnel. There is willingness to sell you certain restricted materiel and forgo some of the more tedious inspections.",
+      "vi": "Sự chính trực của bạn được bộ máy Hegemony ghi nhận, giúp bạn mua được một số trang bị hạn chế và bỏ qua vài khâu kiểm tra rườm rà."
+    },
+    "relLevelFavorableHegemony": {
+      "en": "You have earned a begrudging respect from the Hegemony bureaucracy. Officers tend to be less strict with you, though this has few practical implications. At best you might be sold low-grade surplus equipment and avoid being the target of a quota-meeting investigation.",
+      "vi": "Bạn có được sự tôn trọng miễn cưỡng từ bộ máy Hegemony. Sĩ quan ít khắt khe hơn; có thể mua được ít hàng dư thừa và tránh bị điều tra cho đủ chỉ tiêu."
+    },
+    "relLevelNeutralHegemony": {
+      "en": "You're not generally well known by $faction officials, for good or ill.",
+      "vi": "Quan chức $faction không biết nhiều về bạn, cả tốt lẫn xấu."
+    },
+    "relLevelSuspiciousHegemony": {
+      "en": "Though nothing has been proven (yet), $faction officials tend to view you with distrust. Link access to the port authority is granted only grudgingly, and you find yourself the subject of investigations and harassment frequently.",
+      "vi": "Dù chưa chứng minh được gì, giới chức $faction vẫn nhìn bạn đầy nghi kỵ. Họ chỉ miễn cưỡng cấp quyền kết nối với cảng vụ; bạn cũng thường xuyên trở thành mục tiêu của các cuộc điều tra và sách nhiễu."
+    },
+    "relLevelInhospitableHegemony": {
+      "en": "Suspicions have risen to an actionable level. There's no shoot-on-sight authorization quite yet, but $faction ports will refuse to trade with you, and patrols seem on a mission to make your life miserable.",
+      "vi": "Sự nghi ngờ đã lên mức hành động. Tuy chưa có lệnh bắn ngay khi thấy, cảng $faction từ chối giao dịch và tuần tra luôn tìm cách làm khó bạn."
+    },
+    "relLevelHostileHegemony": {
+      "en": "$Faction commanders have authorization to engage your fleet on sight, and all markets are prohibited from trading with you. You might still recover good standing with $theFaction, but it's going to take some serious work.",
+      "vi": "Chỉ huy $Faction được phép khai hỏa ngay khi thấy hạm đội của bạn, mọi cảng đều cấm giao dịch. Khôi phục quan hệ với $theFaction sẽ cực kỳ vất vả."
+    },
+    "relLevelVengefulHegemony": {
+      "en": "A holo of your face and an IDENT-hash of your last known fleet are both regular parts of inter-system security bulletins. It's fairly certain there's a high-ranking $faction officer whose primary assignment is to hunt you down.",
+      "vi": "Ảnh holo khuôn mặt bạn và mã băm IDENT của hạm đội được phát hiện lần gần nhất thường xuyên xuất hiện trên các bản tin an ninh liên sao. Gần như chắc chắn có một sĩ quan cấp cao của $faction được giao nhiệm vụ chính là săn lùng bạn."
+    },
+    "relLevelHegemonyDaud": {
+      "en": "Your meeting with the High Hegemon is a topic of speculation among the higher ranks.",
+      "vi": "Cuộc gặp giữa bạn và High Hegemon đang là chủ đề đồn đoán trong hàng ngũ cấp cao."
+    },
+    "ciLongRangeCommBurst": {
+      "en": "You receive a long-range comm burst from the $faction $otherFleetName directing your $shipOrFleet to come to and prepare for a customs inspection.\n\nThe message contains a standard legal-code attachment detailing the various penalties for evading customs agents, transporting contraband, and other related offenses.\n\nIt's as likely as not that this is nothing more than a legalized shakedown, but it has the weight of $faction authority behind it.",
+      "vi": "Bạn nhận được bản tin liên lạc tầm xa từ $otherFleetName của phe $faction yêu cầu $shipOrFleet của bạn dừng lại chuẩn bị kiểm tra hải quan.\n\nĐính kèm là bộ luật chuẩn liệt kê đủ loại hình phạt cho tội trốn tránh hải quan, chở hàng cấm và các vi phạm liên quan.\n\nNhiều khả năng đây chỉ là một màn trấn lột hợp pháp hóa, nhưng phía sau nó là uy quyền của $faction.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "customsInspectionConvStart": {
+      "en": "$PersonRank $personName looks up from $hisOrHer console briefly. \"Stand by while we scan your cargo. We'll continue this conversation once the scan is complete.\"",
+      "vi": "$PersonRank $personName ngẩng lên khỏi màn hình một chốc. \"Chờ yên để chúng tôi quét hàng hóa. Quét xong sẽ nói tiếp.\"",
+      "opts_en": [
+        "Allow the scan to proceed",
+        "\"I don't think so.\""
+      ],
+      "opts_vi": [
+        "Cho phép quét hàng hóa",
+        "\"Tôi không nghĩ vậy đâu.\""
+      ]
+    },
+    "customsInspectionDisagree": {
+      "en": "\"Oh? That's something you're going to regret.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "\"Ồ? Anh sẽ phải hối hận đấy.\"\n\nKênh liên lạc bị cắt trước khi bạn kịp phản ứng."
+    },
+    "customsInspectionWaitFinished": {
+      "en": "After a long wait, your terminal chimes softly and displays the scan results transmitted by the $faction $otherFleetName.",
+      "vi": "Sau một lúc chờ đợi, màn hình khẽ báo hiệu và hiển thị kết quả quét từ $otherFleetName của $faction."
+    },
+    "customsInspectionAddContinue": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "customsInspectionResultToll": {
+      "en": "$PersonRank $personName looks up from $hisOrHer console. \"Looks like everything checks out. The toll and inspection fees come to a total of $tollAmount credits.\"",
+      "vi": "$PersonRank $personName nhìn lên từ màn hình. \"Có vẻ mọi thứ đều hợp lệ. Lệ phí qua trạm và kiểm tra tổng cộng là $tollAmount Credits.\""
+    },
+    "customsInspectionResultTollFine": {
+      "en": "$PersonRank $personName looks pleased. \"Well, well. Look what we have here! We'll be confiscating all the contraband, of course. The toll, inspection fees, and the fine for possession of illegal goods with intent to sell come to a total of $tollAmount credits.\"",
+      "vi": "$PersonRank $personName trông đắc ý ra mặt. \"Chà, chà. Xem chúng ta tìm thấy gì này! Tất nhiên chúng tôi sẽ tịch thu hết hàng cấm. Lệ phí, phí kiểm tra và tiền phạt tàng trữ hàng cấm tổng cộng là $tollAmount Credits.\""
+    },
+    "customsInspectionResultTollFineHostile": {
+      "en": "$personName looks at the report, looks at you, looks at the report again, and cuts off the comm link without saying a word. Your scanners detect the signatures of weapons powering up.",
+      "vi": "$personName nhìn bản báo cáo, nhìn bạn, rồi lại nhìn báo cáo, xong cắt phụt kênh liên lạc không nói một lời. Cảm biến của bạn phát hiện tín hiệu vũ khí đối phương đang khởi động."
+    },
+    "customsInspectionPayToll": {
+      "opts_en": [
+        "Pay the toll ($tollAmount credits)"
+      ],
+      "opts_vi": [
+        "Nộp phí qua trạm ($tollAmount Credits)"
+      ]
+    },
+    "customsInspectionPayTollAndFine": {
+      "opts_en": [
+        "Surrender illegal goods; pay the toll and fine ($tollAmount credits)"
+      ],
+      "opts_vi": [
+        "Giao nộp hàng cấm; nộp phí và tiền phạt ($tollAmount Credits)"
+      ]
+    },
+    "customsInspectionCantAffordToll": {
+      "opts_en": [
+        "Explain that you can't afford to pay"
+      ],
+      "opts_vi": [
+        "Giải thích rằng bạn không đủ tiền nộp"
+      ]
+    },
+    "customsInspectionCantAffordFine": {
+      "opts_en": [
+        "Explain that you can't afford to pay"
+      ],
+      "opts_vi": [
+        "Giải thích rằng bạn không đủ tiền nộp"
+      ]
+    },
+    "customsInspectionRefuseToll": {
+      "opts_en": [
+        "Refuse to pay"
+      ],
+      "opts_vi": [
+        "Từ chối nộp"
+      ]
+    },
+    "customsInspectionRefuseFine": {
+      "opts_en": [
+        "Refuse to cooperate"
+      ],
+      "opts_vi": [
+        "Từ chối hợp tác"
+      ]
+    },
+    "optionPayCIToll": {
+      "en": "\"Thank you for your cooperation.\" $personRank $personName nods and cuts the comm link.",
+      "vi": "\"Cảm ơn anh đã hợp tác.\" $personRank $personName gật đầu rồi tắt máy."
+    },
+    "optionPayCIFine": {
+      "en": "\"Thank you for your cooperation. It will be noted in your file.\" $personRank $personName nods and cuts the comm link.",
+      "vi": "\"Cảm ơn anh đã hợp tác. Chúng tôi sẽ ghi chú vào hồ sơ.\" $personRank $personName gật đầu rồi tắt máy."
+    },
+    "optionRefuseCITollPassRep": {
+      "en": "$personName glares at you, but, for whatever reason, doesn't press the issue. After a couple of seconds of silence, you cut the comm link.",
+      "vi": "$personName trừng mắt nhìn bạn, nhưng vì lý do nào đó lại không làm căng. Sau vài giây im lặng, bạn cúp máy."
+    },
+    "optionRefuseCIToll": {
+      "en": "\"That's something you're going to regret.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "\"Anh sẽ phải hối hận đấy.\"\n\nKênh liên lạc bị cắt trước khi bạn kịp đáp lại."
+    },
+    "optionRefuseCIFinePassRep": {
+      "en": "$personName looks at you carefully, and, for whatever reason, doesn't press the issue. After a couple of seconds of silence, you cut the comm link.",
+      "vi": "$personName nhìn bạn cẩn thận, nhưng vì lý do nào đó lại không làm căng. Sau vài giây im lặng, bạn cúp máy."
+    },
+    "optionRefuseCIFine": {
+      "en": "\"That's something you're going to regret very, very much.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "\"Anh sẽ phải hối hận rất nhiều đấy.\"\n\nKênh liên lạc bị cắt trước khi bạn kịp đáp lại."
+    },
+    "optionCantAffordToll": {
+      "en": "\"That's very unfortunate. Your failure to pay will be noted in your file.\"",
+      "vi": "\"Thật đáng tiếc. Việc không nộp phí sẽ được ghi vào hồ sơ của anh.\""
+    },
+    "optionCantAffordFine": {
+      "en": "\"That's very unfortunate. I'm certain you're still planning on promptly surrendering the contraband, correct?\"",
+      "vi": "\"Thật đáng tiếc. Nhưng tôi chắc anh vẫn định giao nộp số hàng cấm ngay chứ?\"",
+      "opts_en": [
+        "\"Yes, of course.\"",
+        "\"I don't think so.\""
+      ],
+      "opts_vi": [
+        "\"Vâng, tất nhiên rồi.\"",
+        "\"Tôi không nghĩ vậy đâu.\""
+      ]
+    },
+    "marketPostOpenCustomsInProgress": {
+      "en": "The port authority refuses your $shipOrFleet docking clearance until the customs inspection is resolved. Making contact with any underground parties willing to trade is also impossible due to the patrol breathing down your neck.",
+      "vi": "Cảng vũ trụ từ chối cho $shipOrFleet của bạn cập bến cho đến khi xong thủ tục hải quan. Cũng không thể móc nối với giới ngầm khi đội tuần tra đang thở sát ngay sau lưng.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "initNewGameChoicesDev": {
+      "opts_en": [
+        ">>(dev) quick start"
+      ],
+      "opts_vi": [
+        ">>(dev) quick start"
+      ]
+    },
+    "initNewGameChoicesDev2": {
+      "opts_en": [
+        ">>(dev) quick start custom no time pass"
+      ],
+      "opts_vi": [
+        ">>(dev) quick start custom no time pass"
+      ]
+    },
+    "initNewGameChoices": {
+      "en": "Your most recent occupation was as...",
+      "vi": "Công việc gần đây nhất của bạn là..."
+    },
+    "ngcWolfStart": {
+      "opts_en": [
+        "A bounty hunter, commanding a Wolf-class frigate"
+      ],
+      "opts_vi": [
+        "Thợ săn tiền thưởng, chỉ huy Frigate lớp Wolf"
+      ]
+    },
+    "ngcWayfarerStart": {
+      "opts_en": [
+        "A scavenger, commanding a Wayfarer-class combat freighter"
+      ],
+      "opts_vi": [
+        "Dân trục vớt, chỉ huy tàu chở hàng vũ trang Wayfarer"
+      ]
+    },
+    "ngcExplorerStart": {
+      "opts_en": [
+        "An explorer, leading a salvage expedition from aboard an Apogee-class cruiser (faster start)"
+      ],
+      "opts_vi": [
+        "Nhà thám hiểm, dẫn đoàn trên Cruiser lớp Apogee (khởi đầu nhanh)"
+      ]
+    },
+    "ngcMercStart": {
+      "opts_en": [
+        "A mercenary, leading a small force from aboard a Hammerhead-class destroyer (faster start)"
+      ],
+      "opts_vi": [
+        "Lính đánh thuê, chỉ huy đội nhỏ trên Destroyer lớp Hammerhead (khởi đầu nhanh)"
+      ]
+    },
+    "ngcRandomStartExtLoneShip": {
+      "opts_en": [
+        "A mercenary, recently acquiring a high-tech vessel (randomized start)"
+      ],
+      "opts_vi": [
+        "Lính đánh thuê, vừa sở hữu tàu High Tech (ngẫu nhiên)"
+      ]
+    },
+    "ngcRandomStartExtSmallFleet": {
+      "opts_en": [
+        "A freelancer, cobbling together a modest fleet (randomized start)"
+      ],
+      "opts_vi": [
+        "Kẻ làm thuê tự do, gom được một hạm đội nhỏ (ngẫu nhiên)"
+      ]
+    },
+    "ngcRandomStartExtHyperion": {
+      "opts_en": [
+        "A mechanic, taking a desperate chance and buying a broken-down Hyperion-class frigate from a client"
+      ],
+      "opts_vi": [
+        "Thợ máy liều lĩnh, mua lại chiếc Frigate lớp Hyperion hư hỏng"
+      ]
+    },
+    "ngcRandomStart": {
+      "opts_en": [
+        "A freelancer, doing whatever jobs you've been able to find (randomized start)"
+      ],
+      "opts_vi": [
+        "Kẻ làm thuê tự do, ai thuê gì làm nấy (ngẫu nhiên)"
+      ]
+    },
+    "ngcSpacerStart": {
+      "opts_en": [
+        "\"A spacer. A broken-down shuttle. A lifelong debt.\" (very hard)"
+      ],
+      "opts_vi": [
+        "\"Dân vũ trụ. Con tàu nát. Món nợ cả đời.\" (rất khó)"
+      ]
+    },
+    "ngcSpacerStartExt": {
+      "opts_en": [
+        "\"A spacer. A broken-down shuttle. A lifelong obligation.\" (very hard)"
+      ],
+      "opts_vi": [
+        "\"Dân vũ trụ. Con tàu nát. Nghĩa vụ cả đời.\" (rất khó)"
+      ]
+    },
+    "ngcSpacerPicked": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ngcPickSecondShip": {
+      "en": "In addition, your fleet includes...",
+      "vi": "Ngoài ra, hạm đội của bạn còn có...",
+      "opts_en": [
+        "A Kite-class shuttle, under the command of an experienced subordinate",
+        "A Shepherd class drone tender, with a cargo of heavy machinery"
+      ],
+      "opts_vi": [
+        "Một tàu con lớp Kite do một thuộc cấp giàu kinh nghiệm chỉ huy",
+        "Tàu tiếp tế drone lớp Shepherd chở đầy thiết bị hạng nặng"
+      ]
+    },
+    "ngcDifficulty": {
+      "en": "Select the campaign difficulty level. \"Easy\" is recommended for a first-time player.",
+      "vi": "Chọn độ khó cho chiến dịch. Nếu mới chơi, bạn nên chọn \"Easy\" (Dễ - tàu nhận ít hơn 25% sát thương, tầm cảm biến tăng 500 đơn vị, trục vớt tăng 50%).",
+      "opts_en": [
+        "Normal",
+        "Easy"
+      ],
+      "opts_vi": [
+        "Bình thường (Normal)",
+        "Dễ (Easy)"
+      ],
+      "highlights": [
+        "25%",
+        "500",
+        "50%"
+      ]
+    },
+    "ngcWithTutorial": {
+      "opts_en": [
+        "Start with tutorial!"
+      ],
+      "opts_vi": [
+        "Bắt đầu kèm hướng dẫn!"
+      ]
+    },
+    "ngcSkipTutorial": {
+      "opts_en": [
+        "Skip it"
+      ],
+      "opts_vi": [
+        "Bỏ qua hướng dẫn"
+      ]
+    },
+    "ngcSkipTutorialNoSkip": {
+      "opts_en": [
+        "Skip it"
+      ],
+      "opts_vi": [
+        "Bỏ qua hướng dẫn"
+      ]
+    },
+    "convDefault": {
+      "en": "You transmit the comms ID and wait for the system to establish a connection.",
+      "vi": "Bạn truyền mã liên lạc và đợi hệ thống kết nối."
+    },
+    "convDefaultGreeting": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Hello. What do you want?\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Chào. Anh muốn gì?\""
+    },
+    "defaultGreetingIgnore": {
+      "en": "After a short wait, your connection request is denied.",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối bị từ chối.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "defaultGreetingIgnoreB": {
+      "en": "After a short wait, your connection request is denied.",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối bị từ chối.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "convDefaultGreetingSoldier": {
+      "en": "After a short wait, your connection request is accepted.\n\n\"Comms open, state your request.\"\nOR\nThe comms resolve to show $Post $personLastName sitting stiffly. \n\n\"Channel clear, go ahead.\"",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối được chấp nhận.\n\n\"Kênh mở, nêu yêu cầu.\"\nOR\nHình ảnh rõ dần, $Post $personLastName ngồi thẳng tưng.\n\n\"Kênh thông thoáng, nói đi.\""
+    }
+  }
+}

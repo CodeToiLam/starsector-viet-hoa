@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_273",
+    "count": 18
+  },
+  "items": {
+    "PKPatherRecoverMissionSelGenFail": {
+      "en": "The Pather taps something on an old datapad, then pauses. And carefully looks at you.\n\n\"Something in my spirit hesitates. Why should that be?\" $HeOrShe slowly puts the datapad down. \"How did you, a slave to Moloch, come to speak with me so readily? Is this a ruse to use the information so-revealed to ourselves for your own ends? Or for Tri-Tachyon? The Hegemony?\"\n\nYou can see $hisOrHer expression turning from distrust to disgust. \"I won't be your dupe, your fool, your means of finding the tool of the defiler!\" $HeOrShe stands, shouting, \"Begone from here!\"",
+      "vi": "Tên Pather gõ thứ gì đó lên chiếc máy tính bảng cũ, rồi khựng lại và chăm chú nhìn bạn.\n\n\"Có điều gì đó trong tâm linh ta đang do dự. Vì cớ gì lại thế?\" Người đó chậm rãi đặt máy tính bảng xuống. \"Làm sao một kẻ nô lệ của Moloch như ngươi lại có thể dễ dàng bắt chuyện với ta đến vậy? Đây có phải mưu kế nhằm lợi dụng thông tin vừa hé lộ cho mưu đồ riêng của ngươi? Hay cho Tri-Tachyon? Cho Hegemony?\"\n\nBạn có thể thấy vẻ mặt đối phương chuyển từ nghi kỵ sang ghê tởm. \"Ta sẽ không làm con rối, làm tên ngốc, hay công cụ giúp ngươi tìm ra thứ khí cụ của kẻ làm ô uế đâu!\" Người đó đứng phắt dậy, quát lớn: \"Cút khỏi đây!\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "PKPatherSayYes": {
+      "en": "As long as the Pathers don't use the planetkiller on you, then it's not your problem. Maybe they'll just throw it into a black hole, who can say?",
+      "vi": "Miễn là đám Pather không dùng vũ khí hủy diệt hành tinh lên bạn, thì đó không phải chuyện của bạn. Biết đâu họ chỉ ném nó vào hố đen thôi, ai mà nói trước được?"
+    },
+    "PKPatherSayYesLie": {
+      "en": "It would be madness to actually give the planetkiller to the Pather. But if the lead is good, you could remove it from their potential grasp - and decide for yourself where it should end up.",
+      "vi": "Thực sự giao nộp vũ khí hủy diệt hành tinh cho đám Pather thì quả là điên rồ. Nhưng nếu manh mối đáng tin, bạn có thể đoạt lấy nó khỏi tầm tay chúng - rồi tự mình quyết định số phận của thứ vũ khí đó."
+    },
+    "pkPatherMissionBeginReal": {
+      "en": "\"I shall pray for your safe return,\" $heOrShe says without irony.",
+      "vi": "\"Ta sẽ cầu nguyện để ngươi bình an trở về,\" người đó nói, chẳng hề mang ý mỉa mai.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "pkPatherRcoverMissionAbortSel": {
+      "en": "$PersonName's eyes narrow, fully aware that you now know their lead on the planetkiller and have no stated intent to fulfill the proposed deal.\n\n\"I shall pray for you,\" $heOrShe says without apparent irony.",
+      "vi": "Đôi mắt của $PersonName nheo lại, hoàn toàn biết rõ giờ bạn đã nắm được manh mối về vũ khí hủy diệt hành tinh nhưng lại chẳng tỏ rõ ý định thực hiện thỏa thuận đã đề ra.\n\n\"Ta sẽ cầu nguyện cho ngươi,\" người đó nói, dường như chẳng hề có chút mỉa mai nào.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "pkCacheDefenderPreEmpt": {
+      "en": "\"$PlayerSirOrMadam!\" \n\nYour comms officer calls for your attention with an excited look, \"I'm picking up an anomalous signal, it's an open channel. Just a carrier signal, a low-grade military fallback standard. Very faint and lossy. We're really only picking this up because of the MILAUX package installed in our comms system to help integrate with Hegemony fleet actions.\"\n\n\"Shall I open a link?\" Their hands don't quite tremble over the controls. Whatever is using this frequency is either Hegemony or has some of their less secure emergency codes.",
+      "vi": "\"Thưa $PlayerSirOrMadam!\" \n\nSĩ quan liên lạc gọi bạn với vẻ mặt phấn khích: \"Tôi bắt được một tín hiệu bất thường, trên kênh mở. Chỉ là một tín hiệu sóng mang, theo chuẩn dự phòng quân sự cấp thấp. Rất yếu và hao hụt nhiều. Ta chỉ bắt được nó là nhờ gói phần mềm MILAUX cài trong hệ thống liên lạc để phối hợp tác chiến với Hạm đội Hegemony.\"\n\n\"Tôi mở đường truyền nhé?\" Bàn tay người đó gần như không run trên bảng điều khiển. Bất cứ thứ gì đang phát trên tần số này hoặc thuộc về Hegemony, hoặc đang nắm một số mã khẩn cấp kém bảo mật của họ.",
+      "opts_en": [
+        "Try to open a comm link on this channel",
+        "Ignore it and close in on the asteroid"
+      ],
+      "opts_vi": [
+        "Thử mở kênh liên lạc trên tần số này",
+        "Bỏ qua và tiến sát tiểu hành tinh"
+      ]
+    },
+    "pkCacheDefenderPreEmpt2": {
+      "en": "Your comms officer tags the faint carrier wave which is using an obscure Hegemony signal standard. Someone - or perhaps no one - has been waiting for a response for quite some time.\n \n\"Shall I open a link?\" your comms officer asks, mostly keeping their excitement over a mystery signal under control. Mostly.",
+      "vi": "Sĩ quan liên lạc đánh dấu làn sóng mang yếu ớt đang sử dụng một chuẩn tín hiệu Hegemony ít người biết tới. Ai đó - hoặc có lẽ chẳng ai cả - đã chờ đợi câu trả lời suốt một thời gian rất dài.\n \n\"Tôi mở đường truyền nhé?\" sĩ quan liên lạc hỏi bạn, cố gắng kiềm chế sự phấn khích trước một tín hiệu bí ẩn. Phần lớn là kiềm chế được.",
+      "opts_en": [
+        "Try to open a comm link on this channel",
+        "Ignore it and close in on the asteroid"
+      ],
+      "opts_vi": [
+        "Thử mở kênh liên lạc trên tần số này",
+        "Bỏ qua và tiến sát tiểu hành tinh"
+      ]
+    },
+    "pk_investigateSel": {
+      "en": "Comms opens the link. Your sensors and tactical officers start flickering interfaces on their control consoles, and they exchange a look.\n\nTactical begins with a report, \"SIGINT matches... almost... with previous encounters with autonomous Domain warships.\"\n\n\"I think,\" your comms officer jumps in, \"I think I can convince their governing routines to stand-down from aggressive guard mode. We've got part of a very old Domain codeset in the Hegemony MILAUX package, meant to help auxiliaries avoid getting blasted by auto-defenses. We can't order a complete stand-down though; they didn't give us everything.\"",
+      "vi": "Sĩ quan liên lạc mở đường truyền. Các sĩ quan cảm biến và chiến thuật bắt đầu nhấp nháy giao diện trên bảng điều khiển rồi trao đổi ánh mắt với nhau.\n\nChiến thuật lên tiếng báo cáo trước: \"SIGINT khớp... suýt khớp... với những lần chạm trán trước đây cùng chiến hạm tự hành thời Domain.\"\n\n\"Tôi nghĩ,\" sĩ quan liên lạc chen vào, \"tôi có thể thuyết phục các chương trình điều khiển của chúng hạ trạng thái canh gác hiếu chiến. Chúng ta có một phần bộ mã Domain rất cổ trong gói MILAUX của Hegemony, vốn dùng để giúp lực lượng trợ chiến khỏi bị hệ thống phòng vệ tự động bắn hạ. Nhưng không thể ra lệnh tắt hoàn toàn đâu; họ không đưa chúng ta toàn bộ.\"",
+      "opts_en": [
+        "\"Try the codes. Maybe we can avoid a fight.\"",
+        "\"Tactical, what do you mean 'almost'?\"",
+        "Close the link and close in on the asteroid"
+      ],
+      "opts_vi": [
+        "\"Thử bộ mã đi. Có khi ta tránh được một trận đánh.\"",
+        "\"Chiến thuật, ý cậu 'suýt khớp' là sao?\"",
+        "Đóng kênh liên lạc và tiến sát tiểu hành tinh"
+      ]
+    },
+    "pkAlmost": {
+      "en": "\"It's strange, $playerSirOrMadam,\" your tactical officer says, eyes flicking between displays. \"They're using protocols newer than Domain-era, but certainly not recent Hegemony. It looks like something out of... the First AI War, I'd say.\"\n\nWhich could suggest something dangerous, and potentially more sophisticated than the current standard of Persean Sector military technology.",
+      "vi": "\"Kỳ lạ lắm, thưa $playerSirOrMadam,\" sĩ quan chiến thuật nói, mắt đảo qua lại giữa các màn hình. \"Chúng đang dùng giao thức mới hơn thời Domain, nhưng chắc chắn không phải loại Hegemony dùng gần đây. Trông giống thứ gì đó bước ra từ... Chiến tranh AI lần thứ Nhất, theo tôi là vậy.\"\n\nĐiều đó ám chỉ một mối nguy hiểm thực sự, và có thể còn tinh vi hơn chuẩn công nghệ quân sự hiện tại của Persean Sector."
+    },
+    "pk_proceedSel": {
+      "en": "Your comms officer gives a sanguine \"Aye $playerSirOrMadam!\" and starts transmitting. Your tactical officer turns to their station with a grim look.\n\nYou're not held long in suspense, for a fraction of a second after transmission an acknowledgment ping flashes on your comms officer's console. The asteroid blooms, casting undetected bogeys from itself in glowing icons on the tactical display. The bogeys form up into a standard patrol formation with inhuman synchronization.\n\nIt would have been a spectacular ambush to walk into.",
+      "vi": "Sĩ quan liên lạc đáp lời đầy tự tin: \"Rõ, thưa $playerSirOrMadam!\" rồi bắt đầu truyền tín hiệu. Sĩ quan chiến thuật quay về vị trí với vẻ mặt căng thẳng.\n\nBạn không phải hồi hộp lâu, chỉ một phần nhỏ giây sau khi phát tín hiệu, một xung xác nhận lóe lên trên bảng điều khiển liên lạc. Tiểu hành tinh như bung nở, hất tung hàng loạt mục tiêu chưa rõ danh tính vốn ẩn mình, hiện thành những biểu tượng rực sáng trên màn hình chiến thuật. Chúng lập đội hình tuần tra tiêu chuẩn với sự đồng bộ phi nhân tính.\n\nHẳn đó sẽ là một ổ phục kích ngoạn mục nếu đâm đầu vào.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pk_proceedSel2": {
+      "en": "Hull-ids come in; combat-scarred XIV Battlegroup hulls, repaired without orbital dockyards. A veteran fleet, for sure. Between the fact that they've been hidden here for many cycles and your SIGINT, it is clear that humans do not command these ships.\n\nBut now the way is clear. Tactical mutters to sensors about keeping an eye on the automated swarm.",
+      "vi": "Mã nhận dạng thân tàu bắt đầu hiện lên; những thân tàu XIV Battlegroup đầy vết sẹo chiến trận, được sửa chữa mà không cần đến xưởng tàu quỹ đạo. Chắc chắn đây là một hạm đội dày dạn kinh nghiệm. Giữa việc chúng ẩn mình ở đây suốt nhiều chu kỳ và dữ liệu SIGINT thu được, rõ ràng không phải con người đang chỉ huy những chiến hạm này.\n\nNhưng giờ đường đã thông. Sĩ quan chiến thuật lẩm bẩm nhắc sĩ quan cảm biến phải để mắt chừng đàn tàu tự hành kia.",
+      "opts_en": [
+        "Send a salvor team to access the cache"
+      ],
+      "opts_vi": [
+        "Cử đội trục vớt tiếp cận kho giấu"
+      ]
+    },
+    "pk_salvageSel": {
+      "en": "Your ops chief oversees the operation with familiar gruffness and wariness.\n\nThe salvors use a cloud of microdrones to cast a sensor net over the asteroid, coordinating with your $shipOrFleet's technicians to map density anomalies. There are faster methods, but this is the best way to find the surprises that tend to be left to protect far-flung caches.\n\nThe rock is spotted with hiding holes, empty, and fuel and supply stores, also empty. No surprise fusion mines or pinhead AM traps. Ops finally gives the order, and the salvors move in to uncover the camouflaged access point.",
+      "vi": "Trưởng ban tác chiến của bạn giám sát chiến dịch với vẻ cộc cằn và thận trọng quen thuộc.\n\nĐội trục vớt thả một đám microdrone phủ lưới cảm biến lên tiểu hành tinh, phối hợp với các kỹ thuật viên trên $shipOrFleet của bạn để lập bản đồ các điểm bất thường về mật độ. Vẫn có những cách nhanh hơn, nhưng đây là phương án tốt nhất để phát hiện các \"bất ngờ\" thường được cài sẵn nhằm bảo vệ những kho giấu xa xôi.\n\nKhối đá lốm đốm những hốc ẩn nấp bỏ trống cùng các kho nhiên liệu và vật tư cũng trống không. Không có mìn nhiệt hạch bất ngờ hay bẫy phản vật chất cỡ đầu kim. Cuối cùng, ban tác chiến cũng hạ lệnh, và đội trục vớt tiến vào mở lối tiếp cận được ngụy trang.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pk_salvageSel2": {
+      "en": "The shaky image from a salvor's helmetcam reveals the carapace of terrestrial death, glittering in the chaotic play of suitlamps.\n\nOne planetkiller.\n\nYour ops chief cuts the excited chatter between salvors with a harsh word, and they return to procedural call-and-response. The planetkiller is soon secured in your flagship.",
+      "vi": "Hình ảnh rung lắc từ camera gắn mũ của một nhân viên trục vớt để lộ lớp vỏ giáp của thần chết hành tinh, lấp lánh dưới những luồng đèn mũ đan xen hỗn loạn.\n\nMột vũ khí hủy diệt hành tinh.\n\nTrưởng ban tác chiến dập tắt những tiếng trao đổi phấn khích của đội trục vớt bằng một lời quát gắt, khiến họ lập tức quay về quy trình báo cáo chuẩn mực. Vũ khí hủy diệt hành tinh nhanh chóng được cố định an toàn trên kỳ hạm của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pkCacheDefenderDesc": {
+      "en": "Your $shipOrFleet maneuvers closer to the asteroid.\n\nYour sensors officer gives a shout of alarm - bogeys are spilling out of the asteroid, clouds of loosely-piled regolith and stealth-sheath panels spinning away as they are caught by thruster-bursts. The angular forms of Domain XIV Battlegroup hulls appear, veteran ships judging by the obvious field repairs. The IDs are automatically tagged and collated into the tactical display.\n\nYou have no time to ask why a ghost fleet from the First AI War has ambushed you.",
+      "vi": "Bạn cho $shipOrFleet cơ động tiến sát tiểu hành tinh.\n\nSĩ quan cảm biến hét lên báo động - hàng loạt mục tiêu lạ đang tuôn ra từ tiểu hành tinh, những đám mây bụi đá đắp hờ và các tấm vỏ tàng hình quay cuồng văng ra khi dính luồng phụt động cơ đẩy. Dáng hình góc cạnh của những thân tàu XIV Battlegroup thời Domain dần hiện rõ, toàn chiến hạm kỳ cựu nếu nhìn vào những vết sửa chữa dã chiến rành rành. Mã nhận dạng được gắn thẻ tự động và tổng hợp lên màn hình chiến thuật.\n\nBạn chẳng có thời gian mà thắc mắc vì sao một hạm đội bóng ma từ Chiến tranh AI lần thứ Nhất lại phục kích mình."
+    },
+    "PKNexusDefeated": {
+      "en": "Data recovery from a Tri-Tachyon war-AI nexus is laborious due to the unusual hardware and the AI-designed data architecture which seems to delight in confounding idiosyncrasies. \n\n\"I've heard speculation that it's like art to them,\" your tech officer says, noticing your attention. \"To the AIs, I mean. Like poetry expressed through mathematics.\"\n\nYou know what to look for, however, which makes the often unprofitably onerous data analysis yield results more quickly.",
+      "vi": "Việc khôi phục dữ liệu từ một Nexus AI chiến tranh của Tri-Tachyon rất nhọc nhằn do phần cứng khác thường và kiến trúc dữ liệu do AI thiết kế, thứ dường như rất khoái làm người khác bối rối bởi những nét dị biệt.\n\n\"Tôi từng nghe đồn đoán rằng với chúng thì đó như nghệ thuật vậy,\" sĩ quan kỹ thuật nói khi nhận thấy bạn đang chú ý. \"Ý tôi là với lũ AI ấy. Như thơ ca diễn đạt bằng toán học.\"\n\nTuy nhiên, bạn biết mình cần tìm gì, nhờ vậy việc phân tích dữ liệu vốn tốn công vô ích lại nhanh chóng mang về kết quả."
+    },
+    "PKNexusDefeatedNoMission": {
+      "en": "Data recovery from the AI war-nexus is laborious due to the unusual hardware and confoundingly idiosyncratic data architecture. \n\nYour tech officer stumbles on their words from excitement and exhaustion. \"A detachment from this nexus encountered a Hegemony fleet. Broke them in minutes, a terrible defeat. Tri-Tachyon had intel protocols; they'd assign AIs to trawl captured datastores then feed that back to more AIs and- ah. There's a planetkiller device.\"\n\nYour tech officer is wide-eyed. \"The weapon. A planetkiller,\" they repeat with the excited morbidity of a child who, maybe, glimpsed a dead body. \"The Hegemony fleet cached it in an asteroid. We got the name of the system it's in!\"",
+      "vi": "Việc khôi phục dữ liệu từ Nexus AI chiến tranh rất nhọc nhằn do phần cứng khác thường và kiến trúc dữ liệu dị biệt đầy khó hiểu.\n\nSĩ quan kỹ thuật nói lắp bắp vì vừa phấn khích vừa kiệt sức: \"Một phân đội từ Nexus này đã đụng độ một hạm đội Hegemony. Đánh tan chúng chỉ trong vài phút, một thất bại thảm hại. Tri-Tachyon có các giao thức tình báo; chúng giao cho AI càn quét các kho dữ liệu thu giữ được rồi nạp ngược lại cho những AI khác và- à. Có một vũ khí hủy diệt hành tinh.\"\n\nSĩ quan kỹ thuật mở trừng mắt. \"Thứ vũ khí đó. Một vũ khí hủy diệt hành tinh,\" người đó lặp lại với vẻ phấn khích rợn người như đứa trẻ có lẽ vừa thoáng thấy một xác chết. \"Hạm đội Hegemony đã giấu nó trong một tiểu hành tinh. Chúng ta đã có tên hệ sao chứa nó!\""
+    },
+    "PKSalvageBegin": {
+      "en": "The rock that autonomous fleet was defending is pocked with hiding holes, empty, and fuel and supply stores, also empty. After a thorough sensor sweep, your ops chief finally gives the order, and the salvors move in to uncover a camouflaged access point.\n\nThe shaky image from a helmetcam reveals the carapace of terrestrial death, glittering in the chaotic play of suitlamps.\n\nOne planetkiller.\n\nYour ops chief cuts the excited chatter between salvors with a harsh word, and they return to procedural call-and-response. The planetkiller is soon secured in your flagship.",
+      "vi": "Khối đá mà hạm đội tự hành kia bảo vệ lốm đốm những hốc ẩn nấp bỏ trống cùng các kho nhiên liệu và vật tư cũng trống không. Sau đợt quét cảm biến kỹ lưỡng, trưởng ban tác chiến cuối cùng cũng hạ lệnh, và đội trục vớt tiến vào mở một lối tiếp cận được ngụy trang.\n\nHình ảnh rung lắc từ camera gắn mũ để lộ lớp vỏ giáp của thần chết hành tinh, lấp lánh dưới những luồng đèn mũ đan xen hỗn loạn.\n\nMột vũ khí hủy diệt hành tinh.\n\nTrưởng ban tác chiến dập tắt những tiếng trao đổi phấn khích của đội trục vớt bằng một lời quát gắt, khiến họ lập tức quay về quy trình báo cáo chuẩn mực. Vũ khí hủy diệt hành tinh nhanh chóng được cố định an toàn trên kỳ hạm của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pkRecoveredContSel": {
+      "en": "A lost planetkiller is an object of dread which looms over every human in the Persean Sector; it is the bane of Opis, of Hanan Pacha, and the other worlds such atrocity was unleashed upon. \n\nMany a powerful faction will want to secure this weapon so that they may not be dethroned in a shock-atrocity, and many a minor faction will want to use it to secure respect and protection. Ludd only knows what the Pathers would do with it, to say nothing of pirates.",
+      "vi": "Một vũ khí hủy diệt hành tinh thất lạc là nỗi kinh hoàng phủ bóng lên mọi con người trong Persean Sector; đó là tai ương của Opis, của Hanan Pacha, và những thế giới khác từng hứng chịu thảm kịch tương tự.\n\nNhiều phe phái hùng mạnh sẽ muốn chiếm giữ thứ vũ khí này để không bị lật đổ trong một đòn thảm sát bất ngờ, còn nhiều phe nhỏ hơn sẽ muốn dùng nó để giành lấy sự kính nể và bảo hộ. Chỉ có Ludd mới biết đám Pather sẽ làm gì với nó, chưa kể đến hải tặc.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    }
+  }
+}

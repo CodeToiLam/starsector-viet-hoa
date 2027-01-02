@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_120",
+    "count": 26
+  },
+  "items": {
+    "gaFCKapteynBossBother1": {
+      "en": "$HeOrShe looks you over, licks $hisOrHer lips, and thinks the question over for a moment. \n\n\"Might know someone by the name, might not. Why should I tell you?\"",
+      "vi": "Hắn nhìn bạn từ đầu đến chân, liếm môi, ngẫm nghĩ câu hỏi trong giây lát.\n\n\"Có thể biết người tên đó, có thể không. Tại sao tôi phải nói cho ngươi?\"",
+      "opts_en": [
+        "\"Let's talk about credits.\"",
+        "\"I'm one of you, you can work with me. I've got a reputation.\"",
+        "\"Because uh, Warlord Kanta said so?\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Bàn chuyện credits đi.\"",
+        "\"Tôi cũng là người trong giới cả, làm ăn với tôi được đấy. Tôi có tiếng tăm mà.\"",
+        "\"Vì, à, Warlord Kanta bảo thế?\"",
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCKapteynBossBribeStart": {
+      "en": "The pirate boss leans forward. \"You have my attention, good captain.\"\n\n\"If you could come up with... let's say $gaFC_kapteynBribeCost reasons why I should help you out, it might be that I'd be so inclined.\"",
+      "vi": "Tên trùm hải tặc nhoài người về phía trước. \"Ngươi thu hút được sự chú ý của ta rồi đấy, vị thuyền trưởng tốt bụng.\"\n\n\"Nếu ngươi đưa ra được... giả sử là $gaFC_kapteynBribeCost lý do để ta giúp ngươi, có khi ta cũng sẽ xiêu lòng đấy.\"",
+      "opts_en": [
+        "Accept",
+        "\"Let's talk about Scylla Coureuse again, instead.\""
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "\"Hãy quay lại nói về Scylla Coureuse thì hơn.\""
+      ]
+    },
+    "gaFCKapteynBossKantaAppeal": {
+      "en": "\"No she didn't. Get lost.\" \n\nThe pirate boss slaps at the comms console and the line disconnects, leaving you staring at static over nothing.",
+      "vi": "\"Bà ta không có nói thế đâu. Cút đi.\"\n\nTên trùm hải tặc đập tay lên bảng điều khiển liên lạc, đường truyền đứt phụt, để lại bạn ngồi nhìn màn hình nhiễu hạt vô nghĩa.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCKapteynBossAppeal": {
+      "en": "\"You've got a way with words, you know that?\" $personName says with a conspiratorial smile, flashing gold teeth, \"Very persuasive.\"",
+      "vi": "\"Ngươi khéo ăn khéo nói đấy, biết không?\" $personName nói với nụ cười đầy âm mưu, để lộ hàm răng vàng, \"Thuyết phục lắm.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCKapteynBossAppeal2": {
+      "en": "The pirate boss frowns, then reaches for $hisOrHer console. \"One moment, captain.\"\n\nThe comm feed blanks to an ancient holding pattern for the Eridani-Utopia Corporation.",
+      "vi": "Tên trùm hải tặc cau mày, rồi với tay tới bảng điều khiển. \"Đợi một lát, thuyền trưởng.\"\n\nMàn hình liên lạc chuyển sang hình nền chờ cổ lỗ sĩ của Eridani-Utopia Corporation."
+    },
+    "gaFCKapteynBossAppealFail": {
+      "opts_en": [
+        "Wait"
+      ],
+      "opts_vi": [
+        "Chờ đợi"
+      ]
+    },
+    "gaFCKapteynBossAppealSuccess": {
+      "opts_en": [
+        "Wait"
+      ],
+      "opts_vi": [
+        "Chờ đợi"
+      ]
+    },
+    "gaFCKapteynBossAppealSuccess2": {
+      "en": "The feed flips back on. $personName is examining a datapad in $hisOrHer hands and looking much more relaxed.\n\n\"Ah, $playername. I knew I'd heard that name somewhere. Yeah, alright. You've done some things for us. So I could do a thing for you. Just you don't forget it when the goings get tough, and be sure to tell good like-minded folks that $personName is a friend to all freedom-loving individuals who've been put on the wrong side of the law.\"",
+      "vi": "Tín hiệu liên lạc bật lại. $personName đang soi một chiếc datapad trên tay, vẻ mặt thoải mái hơn hẳn.\n\n\"À, $playername. Ta biết là ta đã nghe cái tên này ở đâu đó rồi mà. Được rồi, nhất trí. Ngươi cũng đã làm được vài việc cho bọn ta. Nên ta cũng có thể giúp lại ngươi một chuyện. Nhưng đừng có quên điều này khi mọi chuyện trở nên căng thẳng, và nhớ nói với những kẻ cùng chí hướng rằng $personName là bạn của tất cả những con người yêu tự do bị đẩy sang phía bên kia pháp luật.\"",
+      "opts_en": [
+        "\"You can count on it, friend.\""
+      ],
+      "opts_vi": [
+        "\"Cứ tin ở tôi, bạn hiền.\""
+      ]
+    },
+    "gaFCKapteynBossAppealFailure": {
+      "en": "The feed flips back on. $personName is examining a datapad in $hisOrHer hands. \n\n\"Very funny, captain... $playerName. Because it looks to me more like if you'd got yourself the chance, you'd turn me in to the closest League fleet for a handful of credits and a pat on the head.\" $HeOrShe drops the datapad with a clatter.\n\n\"If that's how it is, that's how it is. I don't expect anything more, and I'll shoot you down myself if you step out of line on my station. But don't pretend to be my friend when you're nothing but a fawning bootlicker when an official patrol comes sniffing around.\"",
+      "vi": "Tín hiệu liên lạc bật lại. $personName đang soi một chiếc datapad trên tay.\n\n\"Hài hước lắm, thuyền trưởng... $playerName. Vì theo những gì ta thấy, nếu có cơ hội, ngươi sẽ giao nộp ta ngay cho hạm đội League gần nhất chỉ để đổi lấy một nhúm Credits và một cái vỗ đầu khen ngợi.\" Chiếc datapad bị ném xuống bàn kêu lách cách.\n\n\"Nếu đã vậy thì cứ vậy đi. Ta chẳng mong đợi gì hơn, và chính tay ta sẽ bắn hạ ngươi nếu ngươi dám giở trò trên trạm của ta. Nhưng đừng có giả bộ làm bạn của ta khi mà ngươi chẳng khác gì một con chó vẫy đuôi mỗi khi tuần tra chính thức tới đánh hơi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCKapteynBossAppealFailure2": {
+      "en": "The pirate boss slaps at the comms console and the line disconnects, leaving you staring at static.",
+      "vi": "Tên trùm hải tặc đập tay lên bảng điều khiển liên lạc, đường truyền đứt phụt, để lại bạn ngồi nhìn màn hình nhiễu hạt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCKapteynBossInfoDump1": {
+      "en": "\"I may have heard something from someone. It's my business, right, knowing who's making the moves in the Isirah system, and to who.\" \n\n$HeOrShe leans close to the comms pick-up, and speaks quietly \"Word is the Persean League started asking a lot of questions about someone named 'Coureuse', and that was because the Hegemony started asking around first.\"",
+      "vi": "\"Ta có thể đã nghe phong phanh được vài chuyện. Đó là nghề của ta mà, biết ai đang giở trò trong hệ sao Isirah, và nhắm vào ai.\"\n\nGhé sát vào micro liên lạc, giọng nói hạ thấp hẳn xuống, \"Nghe đồn Persean League bắt đầu hỏi han rất nhiều về một người tên là 'Coureuse', và lý do là vì Hegemony đã đi dò hỏi trước.\"",
+      "opts_en": [
+        "\"And?\""
+      ],
+      "opts_vi": [
+        "\"Rồi sao nữa?\""
+      ]
+    },
+    "gaFC_kapteynBossInfoDump2": {
+      "en": "\"And then just about all at once the League snitches all stopped asking about Coureuse. That tells me, $firstName, it looks like someone found who they were looking for. It also tells me they're not a real experienced operation. Leave it to the League, right? Appointing offices by influence more than ability. I'd never abide by that.\" \n\n\"Anyway, shortly after that a unit of top pay-grade League agents fresh from Kazeron set up shop on Laicaille Habitat.\"",
+      "vi": "\"Và rồi gần như cùng một lúc, đám chỉ điểm của League đều ngừng hỏi về Coureuse. Điều đó cho ta biết, $firstName à, có vẻ ai đó đã tìm ra kẻ họ đang săn lùng. Nó cũng cho ta biết chúng chẳng phải một tổ chức dày dạn kinh nghiệm gì. Đúng kiểu của League nhỉ? Bổ nhiệm chức vụ bằng quan hệ thay vì năng lực. Ta chẳng bao giờ chấp nhận chuyện đó.\"\n\n\"Dù sao thì, ngay sau đó một đội đặc vụ hạng sang của League mới từ Kazeron tới đã đặt trụ sở trên Laicaille Habitat.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFC_kapteynBossInfoDump3": {
+      "en": "\"Now, being a curious individual and a friend of the friendless, I was on the lookout for a League crackdown on our legitimate business operations. But it didn't come. Just the same-old same-old. 'So what're those spies doing on Laicaille?', I asked myself.\"\n\n\"I paid a real professional surveillance contractor and they got me list of names, rented properties, and schedule of activities. Looks like they've got some fancy safehouse set-up.\" The Pirate boss taps a datapad and your comms ping to alert you to an incoming file. \"You've bought yourself a copy of the data, my friend.\"",
+      "vi": "\"Giờ thì, vốn là người tò mò và luôn thương xót kẻ cô đơn, ta đã canh chừng xem League có định trấn áp hoạt động kinh doanh hợp pháp của bọn ta không. Nhưng chẳng có gì xảy ra cả. Vẫn yên bình như mọi ngày. 'Vậy đám điệp viên đó làm cái quái gì trên Laicaille?', ta tự hỏi mình.\"\n\n\"Ta thuê một nhà thầu giám sát cực kỳ chuyên nghiệp và họ mang về cho ta danh sách tên tuổi, tài sản thuê lại, và lịch trình hoạt động. Xem ra chúng có hẳn một nhà an toàn khá sang chảnh đấy.\" Tên trùm hải tặc gõ lên datapad và hệ thống liên lạc của bạn vang tiếng báo có tệp dữ liệu mới. \"Ngươi vừa mua một bản sao của dữ liệu đó rồi đấy, bạn hiền.\"",
+      "opts_en": [
+        "\"I do like to keep informed.\""
+      ],
+      "opts_vi": [
+        "\"Tôi luôn thích nắm bắt thông tin mà.\""
+      ]
+    },
+    "gaFC_kapteynBossInfoDump4": {
+      "en": "$HeOrShe leans back, putting on a casual act. \"Me, I just ask questions. Maybe you're looking for answers, maybe you'll find one. Maybe it'll teach those League goons a bit of humility.\" The pirate smiles broadly at this thought.\n\n\"Just don't forget who helped you along, right?\"",
+      "vi": "Ngả người ra sau, tên trùm ra vẻ thản nhiên. \"Ta đây chỉ biết đặt câu hỏi thôi. Có thể ngươi đang tìm câu trả lời, có thể ngươi sẽ tìm thấy. Có khi lại dạy được cho đám tay sai League đó chút khiêm nhường.\" Ý nghĩ đó khiến tên hải tặc cười toe toét.\n\n\"Chỉ đừng quên ai đã giúp ngươi trên đường đi thôi, nhé?\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCAskAroundLaicailleBar1": {
+      "en": "You ask around about the missing academician, buying moderately priced drinks to lubricate the flow of information. This is a spacer bar, and though spacers try to look out for one another, you're finding little in the way of leads, mostly shrugs and apologies.\n\n\"I'm sorry you're having trouble finding your friend,\" says an off-shift dockworker in a utilitarian vacsuit liner. \"I shall pray for your reunion.\"",
+      "vi": "Bạn dạo quanh hỏi thăm về vị học giả mất tích, mời vài ly đồ uống giá phải chăng để kích thích luồng thông tin. Đây là quán bar của dân vũ trụ, dù họ thường cố gắng giúp đỡ lẫn nhau nhưng bạn chẳng thu được manh mối nào đáng kể, hầu hết chỉ là những cái nhún vai và lời xin lỗi.\n\n\"Tôi rất tiếc khi nghe bạn không tìm được người quen,\" một công nhân bến tàu hết ca làm nói, vận trên mình bộ đồ lót vacsuit đơn giản. \"Tôi sẽ cầu nguyện cho hai người sớm đoàn tụ.\""
+    },
+    "gaFCAskLaicailleBar1Option1": {
+      "opts_en": [
+        "\"Wait, are you some kind of Pather?\""
+      ],
+      "opts_vi": [
+        "\"Khoan đã, anh là dân Pather à?\""
+      ]
+    },
+    "gaFCAskLaicailleBar1Option2": {
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quầy bar"
+      ]
+    },
+    "gaFCAskLaicailleBarPather": {
+      "en": "The dockworker's expression shuts down instantly. \"I am not a 'Pather', $playerSirOrMadam. I do follow the teachings of the Church of Galactic Redemption and I'd thank you not to make bigoted assumptions. We are not all fanatics and terrorists.\"\n\nThey stand, leaving an untouched drink. \"Blessings of Ludd be upon all souls, both large and small,\" they say, and stomp away.",
+      "vi": "Nét mặt người công nhân sầm lại ngay lập tức. \"Tôi không phải 'Pather', $playerSirOrMadam. Tôi theo giáo lý của Church of Galactic Redemption, và xin đừng chụp mũ thiển cận như thế. Đâu phải ai trong chúng tôi cũng là kẻ cuồng tín hay khủng bố.\"\n\nHọ đứng dậy, bỏ lại ly rượu chưa chạm môi. \"Phước lành của Ludd ban xuống mọi linh hồn, dù lớn hay nhỏ,\" họ nói rồi hầm hầm bỏ đi.",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quầy bar"
+      ]
+    },
+    "gaFCAskAroundLaicailleBar2": {
+      "en": "The station technicians, in grungy Laicaille Habitat jumpsuits, respond well to your offer to buy them a round and listen to their troubles. You mention having had comms disruption in an ion storm once and ask what sort of trouble they're having.\n\n\"It's strange,\" says the big one, \"There's no real pattern to it. Every few shifts, it just goes zap. Lots of noise gumming up some of the orbital beacons. Bossman makes us go out and check the beacon, and it's nothing. Lotta fooling around for no reason, I say.\"\n\n\"Not no ion storm either, we'd know that,\" says the smaller partner. \"Ain't no natural wossit.\" ",
+      "vi": "Hai kỹ thuật viên trạm, trong bộ áo liền quần bẩn thỉu của Laicaille Habitat, hào hứng nhận lời mời một chầu rượu để kể về rắc rối họ đang gặp. Bạn nhắc đến việc mình từng bị nhiễu liên lạc trong một cơn bão ion rồi hỏi họ đang gặp phải chuyện gì.\n\n\"Kỳ lạ lắm,\" người to con nói, \"Chẳng có quy luật nào cả. Cứ vài ca làm là nó lại réo xòe lên. Rất nhiều nhiễu làm nghẹt cả một số đèn tín hiệu quỹ đạo. Ông sếp bắt bọn tôi ra kiểm tra, nhưng chẳng thấy gì. Toàn chuyện vô bổ tốn công, tôi nói thật.\"\n\n\"Cũng chẳng phải bão ion đâu, bọn tôi biết ngay mà,\" người đồng nghiệp nhỏ con hơn chen vào. \"Chắc chắn không phải thứ gì tự nhiên.\"",
+      "opts_en": [
+        "\"What do you think it is?\""
+      ],
+      "opts_vi": [
+        "\"Hai người nghĩ đó là cái gì?\""
+      ]
+    },
+    "gaFCAskAroundLaicailleBar3": {
+      "en": "\"Ghosties,\" says the big one, eyes wide.\n\nThe smaller one sighs and mumbles under their breath \"...Ludd's sake...\"\n\nThe big one looks annoyed, \"No, let me tell it. I told you I wouldn't run your ear about it anymore, but the captain here asked nicely.\"",
+      "vi": "\"Ma đấy,\" người to con nói, mắt mở to.\n\nNgười nhỏ con thở dài, lầm bầm trong miệng \"...vì Ludd...\"\n\nNgười to con tỏ vẻ bực mình, \"Không, để tôi kể. Tôi đã hứa không lải nhải bên tai cậu nữa rồi, nhưng vị thuyền trưởng đây hỏi han tử tế mà.\"",
+      "opts_en": [
+        "\"Please, go on.\"",
+        "\"I don't need any ghost stories. Enjoy your drinks.\" (leave)"
+      ],
+      "opts_vi": [
+        "\"Xin cứ kể tiếp.\"",
+        "\"Tôi không cần nghe chuyện ma đâu. Uống vui vẻ nhé.\" (rời đi)"
+      ]
+    },
+    "gaFCAskAroundLaicailleBar4": {
+      "en": "\"It's all them people that died in Groombridge when the reactor went critical,\" the big one says. \"No, not went critical. Was made critical. 'Cause it was murder.\"\n\n\"They got no peace, see, 'cause it wasn't a clean death and there's no justice. So they're calling out for someone to help. That's what it is, a signal from Groombridge.\"\n\nThe small one speaks up quietly, \"...can't know that.\"",
+      "vi": "\"Là tất cả những người đã chết ở Groombridge khi lò phản ứng đạt tới hạn,\" người to con nói. \"Không, không phải tự đạt tới hạn. Là bị làm cho tới hạn. Vì đó là một vụ giết người.\"\n\n\"Họ không được yên nghỉ, hiểu không, vì họ chết oan mà chẳng có công lý. Nên họ đang gọi tìm người giúp đỡ. Đó chính là nó, một tín hiệu từ Groombridge.\"\n\nNgười nhỏ con khẽ nói, \"...sao mà biết chắc được.\"",
+      "opts_en": [
+        "\"How do you know the interference is coming from Groombridge?\""
+      ],
+      "opts_vi": [
+        "\"Sao các anh biết nhiễu sóng đến từ Groombridge?\""
+      ]
+    },
+    "gaFCAskAroundLaicailleBar5": {
+      "en": "\"Directional receiver.\" The big one looks proud.\n\n\"Yeah, but,\" the small one interjects, \"I gotta remind you to reset the alignment origin on that thing half the time when we're out checking beacons. The noise could be from anywhere, could be anything. Some pulsar or something.\"",
+      "vi": "\"Máy thu định hướng.\" Người to con trông khá tự hào.\n\n\"Ừ thì đúng,\" người nhỏ con ngắt lời, \"Nhưng một nửa thời gian ra kiểm tra đèn tín hiệu, tôi cứ phải nhắc cậu đặt lại góc căn chỉnh cho cái máy đó. Nhiễu sóng có thể đến từ bất cứ đâu, do bất kỳ thứ gì. Một ngôi sao xung nào đó chẳng hạn.\"",
+      "opts_en": [
+        "\"I thought you said it wasn't a natural source.\""
+      ],
+      "opts_vi": [
+        "\"Tôi tưởng các anh bảo đó không phải nguồn tự nhiên.\""
+      ]
+    },
+    "gaFCAskAroundLaicailleBar6": {
+      "en": "\"Well, no,\" the small one sputters, \"I'm just saying as an example. Anyway,\" they check their datapad, \"We gotta get back on-shift. Bottoms-up!\"\n\nThe techs finish their drinks, give you their regards, and head out. You don't find their mixture of work and intemperance particularly reassuring, but maybe there is something weird going on at Groombridge Habitat. If someone really is sending secret encrypted signals...",
+      "vi": "\"À thì không,\" người nhỏ con lắp bắp, \"Tôi chỉ ví dụ thế thôi. Dù sao thì,\" họ liếc datapad, \"Bọn tôi phải quay lại ca trực rồi. Cạn ly nào!\"\n\nHai kỹ thuật viên nốc cạn ly, chào bạn rồi bước ra ngoài. Cảnh họ vừa trực ca vừa nhậu nhẹt chẳng khiến bạn yên tâm chút nào, nhưng biết đâu ở Groombridge Habitat thực sự đang có chuyện quái đản gì đó. Nếu đúng là có ai đang phát tín hiệu mã hóa bí mật...",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quầy bar"
+      ]
+    },
+    "gaFCAskAroundKapteynBar1": {
+      "en": "You ask around about the missing academician, buying moderately priced drinks to lubricate the flow of information. This is a pirate bar, and despite their well-known enthusiasm for free booze, pirates are loathe to speak openly to anyone asking too many questions.\n\nA shady character at the bar wearing an expensive but worn-looking coat accepts your drink. \"They think you're the Sector's dumbest undercover cop, you know.\"\n\n\"But I know you're not,\" $gaFC_KBAheOrShe takes a long sip. \"A cop, that is. I saw your $shipOrFleet come in, ran some queries. It's my business, you know.\"",
+      "vi": "Bạn dạo quanh hỏi thăm về vị học giả mất tích, mời vài ly đồ uống giá phải chăng để kích thích luồng thông tin. Đây là quán bar hải tặc, và dù nổi tiếng ham rượu miễn phí, dân hải tặc rất dè chừng khi nói chuyện cởi mở với bất kỳ ai hỏi quá nhiều.\n\nMột kẻ mờ ám ở quầy bar, khoác chiếc áo choàng đắt tiền nhưng đã sờn cũ, đón lấy ly rượu của bạn. \"Chúng nghĩ ngươi là cảnh sát chìm ngu nhất cái Sector này đấy, biết không.\"\n\n\"Nhưng tôi biết ngươi không phải,\" kẻ đó nhấp một ngụm dài. \"Ý tôi là không phải cảnh sát. Tôi thấy $shipOrFleet của ngươi cập bến, rồi tra cứu chút ít. Nghề của tôi mà.\"",
+      "opts_en": [
+        "\"And what business is that?\""
+      ],
+      "opts_vi": [
+        "\"Và đó là nghề gì?\""
+      ]
+    },
+    "gaFCAskAroundKapteynBar2": {
+      "en": "\"Knowing things. Selling that knowledge.\"",
+      "vi": "\"Biết nhiều thứ. Và bán những gì mình biết.\"",
+      "opts_en": [
+        "\"Then I've come to the right person.\"",
+        "\"Not interested. See you around.\""
+      ],
+      "opts_vi": [
+        "\"Vậy thì tôi tìm đúng người rồi.\"",
+        "\"Không hứng thú. Hẹn gặp lại.\""
+      ]
+    },
+    "gaFCAskAroundKapteynBar3": {
+      "en": "$gaFC_KBAHeOrShe smiles slyly, \"Indeed you have.\"\n\n\"Problem is, I've sold that knowledge and my customer might take issue if I were to distribute it without respect for our, ah, understanding of the exclusive utility of that knowledge. My customer is very important around here, if you catch my meaning. Now, if you were to approach that customer directly to work something out, you might come away with something useful.\"",
+      "vi": "Kẻ đó nở một nụ cười ranh mãnh, \"Đúng thế thật.\"\n\n\"Vấn đề là tôi đã bán thông tin đó rồi, và khách hàng của tôi sẽ không vui nếu tôi tự tiện phát tán mà chẳng tôn trọng, à, thỏa thuận sử dụng độc quyền giữa hai bên. Khách hàng của tôi là nhân vật rất máu mặt ở đây, nếu ngươi hiểu ý tôi. Giờ thì, nếu ngươi trực tiếp tìm đến vị khách đó để thương lượng, có khi ngươi sẽ thu được thứ gì đó hữu ích đấy.\""
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_013",
+    "count": 29
+  },
+  "items": {
+    "greetingHegemonyFriendly": {
+      "en": "\"Acknowledging receipt of your codes, moving to a secure channel.\" A flicker of a phoenix icon and static, then: \"Yes? All is well I trust? Glad to hear it, citizen. Over and out.\"\nOR\n\"Your $shipOrFleet has been scanned and identified, everything is in order. Burn bright, citizen.\"\nOR\n\"Scanned and identified. You're flying pretty, citizen. Clean jumps and high burn.\" $PersonRank $personName signs off with a flash of the gold phoenix.",
+      "vi": "\"Đã nhận mã xác thực, chuyển sang kênh bảo mật.\" Biểu tượng phượng hoàng lóe lên giữa tiếng rè, rồi: \"Vâng? Mọi chuyện vẫn ổn chứ? Tốt lắm, công dân. Hết.\"\nOR\n\"$shipOrFleet của anh đã được quét và xác nhận, mọi thứ hợp lệ. Chúc thuận buồm xuôi gió, công dân.\"\nOR\n\"Đã quét và nhận diện. Đội hình đẹp lắm, công dân. Nhảy êm và bay nhanh nhé.\" $PersonRank $personName tắt máy kèm dấu hiệu phượng hoàng vàng."
+    },
+    "greetingHegemonyHostileWeaker": {
+      "en": "\"Hostile vessel, be advised, linecast to system patrol craft has already been dispatched, reinforcements are en route. You are advised to power down weapon systems and disengage. Over.\"\nOR\n\"Belligerent contact! Be advised that firing upon a Hegemony vessel is considered an act of insurrection and you'll be hunted down!\" The Hegemony $personRank is sweating. \"When they're done with you, you'll be sold in black markets on worlds across the Sector, I swear it.\"\nOR\n\"We give our lives for the restoration of the Domain and all humanity.\" $HeOrShe pauses for a moment as if to say something more, then cuts the comm.",
+      "vi": "\"Tàu thù địch chú ý, tín hiệu đã truyền đến đội tuần tra hệ sao, viện binh đang trên đường tới. Khuyên anh tắt vũ khí và rút lui. Hết.\"\nOR\n\"Mục tiêu thù địch! Bắn vào tàu Hegemony là hành vi phản loạn và anh sẽ bị truy lùng khắp nơi!\" $personRank Hegemony toát mồ hôi hột. \"Xong việc họ sẽ bán xác anh ngoài chợ đen khắp Sector đấy, tôi thề!\"\nOR\n\"Chúng tôi hiến dâng mạng sống để khôi phục Domain và nhân loại.\" Người đó ngừng lại như định nói thêm gì đó, rồi ngắt kết nối.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingHegemonyHostileWeakerDefiant": {
+      "en": "The Hegemony $personRank looks grim but defiant. \"We will fight you to the last,\" $heOrShe says.\nOR\n\"We fight and we die for the Domain; for humanity.\" The comm-line cuts out.",
+      "vi": "$personRank Hegemony nghiêm nghị nhưng bất khuất. \"Chúng tôi sẽ chiến đấu đến cùng,\" người đó nói.\nOR\n\"Chúng ta chiến đấu và hy sinh vì Domain, vì nhân loại.\" Kênh liên lạc tắt ngúm.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingHegemonyHostileStronger": {
+      "en": "\"By authority of the High Hegemon Administrator, you are ordered to take hyperspace drives offline, disable weapons and surrender. Over.\"\nOR\n\"Resistance to Hegemony authority is an act of insurrection and shall be punished accordingly. Surrender now or be met with force.\"",
+      "vi": "\"Nhân danh High Hegemon Administrator, lệnh cho bạn ngắt động cơ Hyperspace, vô hiệu vũ khí và đầu hàng. Hết.\"\nOR\n\"Chống đối chính quyền Hegemony là tội phản loạn và sẽ bị trừng trị thích đáng. Đầu hàng ngay hoặc chịu trừng phạt bằng hỏa lực.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingHegemonyNeutral": {
+      "en": "\"You have been scanned and identified, citizen. If nothing is amiss, we shall be on our way.\"\nOR\nThe Hegemony $personRank looks impatient. \"Is there an emergency to report? No? Then carry on, citizen.\"",
+      "vi": "\"Đã quét và xác nhận danh tính, công dân. Nếu không có gì bất thường, chúng tôi đi tiếp đây.\"\nOR\n$personRank Hegemony trông sốt ruột. \"Có tình huống khẩn cấp nào cần báo cáo không? Không à? Vậy thì đi tiếp đi, công dân.\""
+    },
+    "greetingTTFriendly": {
+      "en": "\"Identity confirmed. Please accept my greetings on behalf of the Company.\"\nOR\n\"Sorry friend, this Tri-Tachyon vessel is on a classified mission. Burn bright.\"\nOR\n\"Greetings on behalf of the Tri-Tachyon Corporation! Please state your business so that we may assist in meeting your needs -- for a reasonable fee, of course.\"\nOR\n\"Comm open. Oh, do you have the latest Tri-Tachyon catalogue of executive spaceflight accessories? I'll have a customer service representative upload a copy immediately.\"\n\nYour comms officer's console pings.\nOR\n\"Hi, I'd like to add you to my professional network on TriLink.\"",
+      "vi": "\"Đã xác nhận danh tính. Xin gửi lời chào từ Tập đoàn.\"\nOR\n\"Xin lỗi bạn, tàu Tri-Tachyon này đang làm nhiệm vụ mật. Chúc bay an toàn.\"\nOR\n\"Chào mừng đến với Tri-Tachyon Corporation! Xin cho biết nhu cầu để chúng tôi phục vụ - tất nhiên là với mức phí hợp lý.\"\nOR\n\"Kênh đã mở. Ồ, bạn có cuốn catalog phụ kiện vũ trụ dành cho giám đốc mới nhất của Tri-Tachyon chưa? Tôi sẽ bảo bộ phận chăm sóc khách hàng gửi ngay một bản.\"\n\nMàn hình sĩ quan liên lạc phát tiếng báo.\nOR\n\"Chào bạn, tôi muốn kết nối mạng lưới chuyên nghiệp với bạn trên TriLink.\""
+    },
+    "greetingTTHostileWeaker": {
+      "en": "\"Attention. Your vessel has been scanned and identified as hostile to the Tri-Tachyon Corporation. Further attempts at aggression will be recorded.\"\nOR\n\"Any attempt to hinder or damage this Tri-Tachyon owned and operated vessel will result in legal consequences.\" The Tri-Tachyon $personRank looks nervous. \"Trust me, these people don't mess around, you really ought to leave me alone.\"",
+      "vi": "\"Chú ý. Tàu của anh đã bị đánh dấu là thù địch với Tri-Tachyon Corporation. Mọi hành vi gây hấn tiếp theo sẽ được ghi hình lại.\"\nOR\n\"Bất kỳ hành động cản trở hay phá hoại tài sản thuộc sở hữu Tri-Tachyon nào đều sẽ chịu hậu quả pháp lý.\" $personRank Tri-Tachyon trông hơi run. \"Tin tôi đi, mấy người đó không đùa đâu, anh nên để tôi yên.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingTTHostileWeakerDefiant": {
+      "en": "The Tri-Tachyon $personRank looks grim but defiant. \"Corporate regulation 313.33, section A, states that combat-capable vessels must defend themselves in a vigorous manner at all times,\" $heOrShe says.",
+      "vi": "$personRank Tri-Tachyon căng thẳng nhưng kiên quyết. \"Quy định tập đoàn 313.33, mục A, nêu rõ tàu đủ khả năng chiến đấu phải tự vệ quyết liệt mọi lúc,\" người đó nói.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingTTHostileStronger": {
+      "en": "\"Attention. Your vessel has been scanned and identified as hostile to the Tri-Tachyon Corporation. Prepare for annihilation.\"\nOR\n\"On behalf of the Tri-Tachyon Corporation I would like to thank you for providing this opportunity to prove the superiority of our branded line of space defense products.\"\nOR\n\"On behalf of the Tri-Tachyon Corporation it is my duty to inform you that this engagement will be recorded. As a presumed belligerent engaged in destruction of wholly owned Company property, you automatically refuse all rights to distribution and profit-sharing.\" The Tri-Tachyon $personRank grins and cuts the comm-link.",
+      "vi": "\"Chú ý. Tàu của anh đã bị xác định là thù địch với Tri-Tachyon Corporation. Hãy chuẩn bị cho sự hủy diệt.\"\nOR\n\"Thay mặt Tri-Tachyon Corporation, xin cảm ơn anh đã tạo cơ hội để chứng minh sự vượt trội của dòng sản phẩm phòng thủ không gian chính hãng.\"\nOR\n\"Thay mặt Tri-Tachyon Corporation, tôi có nghĩa vụ thông báo cuộc giao chiến này sẽ được ghi lại. Với tư cách kẻ bị cho là gây hấn và phá hoại tài sản thuộc sở hữu hoàn toàn của Tập đoàn, anh tự động từ bỏ mọi quyền phân phối và chia sẻ lợi nhuận.\" $personRank Tri-Tachyon cười nhếch mép rồi tắt máy.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingTTNeutral": {
+      "en": "\"On behalf of the Tri-Tachyon corporation, it is my pleasure to inform you that your $shipOrFleet has been scanned and its tactical loadout evaluated.\"\n\nThe $post drones in a pleasant corporate monotone. \"Have you considered purchasing a Tri-Tachyon upgrade package? Visit the nearest Tri-Tachyon shipyard to find out more.\" \n\n\"Please maintain your distance... and have a nice day.\"\nOR\n\"Greetings on behalf of the Tri-Tachyon corporation!\" The $post produces a cheerful, if hollow, smile.\n\n\"Feel free to admire our ships which are equipped with the latest in Tri-Tachyon space defense products and software, but please maintain a safe distance. The Company takes property damage very seriously.\"",
+      "vi": "\"Thay mặt Tri-Tachyon, hân hạnh thông báo $shipOrFleet của bạn đã được quét và đánh giá cấu hình tác chiến.\"\n\n$post nói bằng giọng tập đoàn đều đều nghe vui tai mà vô hồn. \"Bạn đã cân nhắc mua gói nâng cấp Tri-Tachyon chưa? Ghé xưởng tàu Tri-Tachyon gần nhất để tìm hiểu thêm.\"\n\n\"Xin giữ khoảng cách... và chúc một ngày tốt lành.\"\nOR\n\"Chào mừng từ Tri-Tachyon Corporation!\" $post nở một nụ cười tươi rói nhưng trống rỗng.\n\n\"Cứ thoải mái chiêm ngưỡng tàu chúng tôi với công nghệ phòng thủ mới nhất của Tri-Tachyon, nhưng xin giữ khoảng cách an toàn. Tập đoàn rất nghiêm túc với thiệt hại tài sản.\""
+    },
+    "TTpatrolWeirdMods0": {
+      "en": "\"On behalf of Tri-Tachyon, it is my pleasure to...\"\n\nThe $post halts $hisOrHer cheerfully plastic greeting. \n\n\"Captain.\" $HisOrHer eyes dart to another display, \"... $playerLastName. Please accept my greetings on behalf of the Tri-Tachyon corporation. I...\"",
+      "vi": "\"Thay mặt Tri-Tachyon, hân hạnh được...\"\n\n$post khựng lại giữa lời chào niềm nở giả tạo.\n\n\"Thuyền trưởng.\" Ánh mắt đối phương liếc nhanh sang màn hình phụ, \"... $playerLastName. Xin gửi lời chào từ Tri-Tachyon. Tôi...\"",
+      "opts_en": [
+        "\"Thank you. Is everything alright?\"",
+        "\"Is there some kind of problem, $post?\"",
+        "\"Is this about a bribe? Just tell me how much.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn. Mọi chuyện ổn cả chứ?\"",
+        "\"Có vấn đề gì sao, $post?\"",
+        "\"Định đòi tiền lót tay à? Cứ nói bao nhiêu.\""
+      ]
+    },
+    "TTpatrolWeirdMods1a": {
+      "en": "\"Yes, quite alright,\" $heOrShe says. \"It's just I've never...\"",
+      "vi": "\"Vâng, rất ổn,\" đối phương nói. \"Chỉ là tôi chưa bao giờ...\""
+    },
+    "TTpatrolWeirdMods1b": {
+      "en": "\"No, not at all. Nothing to worry about. I think. I mean, no, but...\"",
+      "vi": "\"Không, không có gì cả. Không có gì phải lo. Tôi nghĩ vậy. Ý tôi là không, nhưng...\""
+    },
+    "TTpatrolWeirdMods1c": {
+      "en": "\"A bribe? Ah, no, not at all. Nothing like that, captain. It's- well, you see...\"",
+      "vi": "\"Lót tay à? À không, không hề. Không phải chuyện đó đâu, thuyền trưởng. Chỉ là - thì anh thấy đấy...\""
+    },
+    "TTpatrolWeirdMods2": {
+      "en": "$HeOrShe pauses, then begins again.\n\n\"Your $shipOrFleet features some unusual modifications.\" $HeOrShe glances at a secondary display. \"Very unusual.\"\n\n$HisOrHer eyes dart back to stare through the comm-link.",
+      "vi": "Người đó ngừng một nhịp, rồi nói tiếp.\n\n\"$shipOrFleet của anh có vài bản nâng cấp khác thường.\" Đối phương liếc sang màn hình phụ. \"Rất khác thường.\"\n\nÁnh mắt người đó lập tức quay lại nhìn xuyên qua kênh liên lạc.",
+      "opts_en": [
+        "\"Is that right? How interesting.\"",
+        "\"Do you like them?\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi": [
+        "\"Vậy sao? Thú vị đấy.\"",
+        "\"Có thích chúng không?\"",
+        "\"Sắp có rắc rối gì à?\""
+      ]
+    },
+    "TTpatrolWeirdMods2OMKI": {
+      "en": "$HeOrShe pauses, then begins again.\n\n\"You appear to be operating a very unusual ship, captain.\" $HeOrShe looks, wide-eyed in disbelief, at a secondary display.\n\n$HisOrHer eyes dart back to stare through the comm-link.",
+      "vi": "Người đó ngừng một nhịp, rồi nói tiếp.\n\n\"Thuyền trưởng, có vẻ anh đang vận hành một con tàu cực kỳ khác thường.\" Đối phương mở to mắt nhìn màn hình phụ, không giấu nổi vẻ kinh ngạc.\n\nÁnh mắt người đó lập tức quay lại nhìn xuyên qua kênh liên lạc.",
+      "opts_en": [
+        "\"Is this about the Onslaught Mk.I?\"",
+        "\"Is that right? How interesting.\"",
+        "\"Is there going to be some kind of trouble?\""
+      ],
+      "opts_vi": [
+        "\"Vì chiếc Onslaught Mk.I sao?\"",
+        "\"Vậy sao? Thú vị đấy.\"",
+        "\"Sắp có rắc rối gì à?\""
+      ]
+    },
+    "TTpatrolWeirdMods3a": {
+      "en": "\"Yes. And... yes.\" $HeOrShe clears $hisOrHer throat.",
+      "vi": "\"Vâng. Và... vâng.\" Đối phương hắng giọng."
+    },
+    "TTpatrolWeirdMods3b": {
+      "en": "A look of deep consternation crosses the $post's face. The answer is clearly 'no', but $heOrShe seems unable to say so. After several agonized seconds, $heOrShe manages to produce a response.\n\n\"I've... never seen anything like it.\"",
+      "vi": "Vẻ bối rối sâu sắc lướt qua khuôn mặt $post. Câu trả lời rõ ràng là 'không', nhưng đối phương như không dám nói ra. Sau vài giây vật vã, người đó mới nặn được một câu.\n\n\"Tôi... chưa từng thấy thứ gì như thế.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "TTpatrolWeirdMods3c": {
+      "en": "\"I don't... no, no trouble.\" $HeOrShe clears $hisOrHer throat.",
+      "vi": "\"Tôi không... không, không rắc rối gì đâu.\" Đối phương hắng giọng."
+    },
+    "TTpatrolWeirdMods3OMKI": {
+      "en": "\"...Yes,\" $heOrShe says. \"Yes, I suppose it is.\"",
+      "vi": "\"...Vâng,\" đối phương nói. \"Vâng, tôi đoán là vì nó.\""
+    },
+    "TTpatrolWeirdMods4": {
+      "en": "\"There's a message I am supposed to deliver.\" $HeOrShe looks at $hisOrHer secondary display.\n\n\"Tri-Tachyon's Director of Special Acquisitions, Zunya Glamor-Rotanev, would like to invite you to a meeting. On Eochu Bres.\"\n\n$HeOrShe looks back to you. \"'At your earliest convenience', it says. And something about a reward.\"",
+      "vi": "\"Tôi được giao chuyển một lời nhắn.\" Đối phương nhìn sang màn hình phụ.\n\n\"Giám đốc Thu mua Đặc biệt của Tri-Tachyon, Zunya Glamor-Rotanev, muốn mời anh đến gặp mặt. Tại Eochu Bres.\"\n\nNgười đó quay lại nhìn bạn. \"Trong này ghi 'khi nào anh thuận tiện nhất'. Kèm cả chuyện thưởng nữa.\""
+    },
+    "TTpatrolWeirdMods5optA": {
+      "opts_en": [
+        "\"There's a reward, you say?\""
+      ],
+      "opts_vi": [
+        "\"Có thưởng cơ à?\""
+      ]
+    },
+    "TTpatrolWeirdMods5optB": {
+      "opts_en": [
+        "\"Tell me, what does 'special acquisitions' entail?\""
+      ],
+      "opts_vi": [
+        "\"Nói xem, 'thu mua đặc biệt' là làm cái gì?\""
+      ]
+    },
+    "TTpatrolWeirdMods5a": {
+      "en": "$HeOrShe looks aside again. \"My apologies, I wasn't meant to tell you that part. The reward is for me.\"\n\nA smile breaks through $hisOrHer nervous demeanor. \"-For finding you. I should thank you, Captain $playerLastName.\"\n\n\"So... Thank you.\"",
+      "vi": "Đối phương lại né mắt sang bên. \"Xin lỗi, tôi không được phép nói phần đó. Phần thưởng là cho tôi.\"\n\nMột nụ cười thoáng qua nét mặt căng thẳng của người đó. \"-Vì đã tìm ra anh. Tôi phải cảm ơn anh, Thuyền trưởng $playerLastName.\"\n\n\"Nên... cảm ơn nhé.\""
+    },
+    "TTpatrolWeirdMods5b": {
+      "en": "$HeOrShe looks skeptical. \"You don't... You haven't heard of Director Glamor-Rotanev? Hmm.\"\n\nThe $post takes a conflicted moment to think.\n\n\"Let's just say it's above my pay grade.\"",
+      "vi": "Đối phương nhìn hoài nghi. \"Anh không... anh chưa từng nghe tên Giám đốc Glamor-Rotanev sao? Hmm.\"\n\n$post do dự mất một chốc.\n\n\"Cứ hiểu là chuyện đó vượt tầm cấp bậc của tôi đi.\""
+    },
+    "TTpatrolWeirdMods6": {
+      "en": "$HeOrShe pretends to cough, then says \"I'll send you the attached address. Good luck.\"",
+      "vi": "Đối phương giả vờ ho, rồi nói \"Tôi sẽ gửi anh địa chỉ đính kèm. Chúc may mắn.\"",
+      "opts_en": [
+        "\"Thanks. I think.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn. Chắc vậy.\""
+      ]
+    },
+    "greetingDiktatFriendly": {
+      "en": "\"Greetings friend, all is well? Good to hear it. Glory to the Lion of Sindria!\"\nOR\n\"Comms open, friendly. Course acknowledged; safe jumps. Victory to the Diktat!\"\nOR\n\"Line established, ID-confirmed. Hail and hoy, doing Saturn-Delta standard. If you run into any extremists out here, just send us their position and the Diktat will take care of it.\"",
+      "vi": "\"Chào bạn, mọi chuyện ổn cả chứ? Tốt lắm. Vinh quang cho Sư tử Sindria!\"\nOR\n\"Kênh mở, đồng minh. Đã ghi nhận lộ trình, nhảy an toàn nhé. Thắng lợi cho Diktat!\"\nOR\n\"Đã kết nối, xác nhận danh tính. Chào buổi sáng, đang vận hành chuẩn Saturn-Delta. Nếu gặp phần tử cực đoan nào ngoài này, cứ gửi tọa độ, Diktat sẽ lo phần còn lại.\""
+    },
+    "greetingDiktatHostileWeaker": {
+      "en": "\"We've linecast to system patrol craft and they've already been dispatched; reinforcements are en route. You are advised to disengage, hostile.\"\nOR\n\"You won't get away with this. You'll rot on Cruor with the rest of the degenerates.\"\nOR\nThe Diktat $personRank stares toward some unfocused point. \"Duty is sacrifice. I give my life for the Lion of Sindria.\"",
+      "vi": "\"Chúng tôi đã báo về đội tuần tra hệ sao, viện binh đang tới. Khuyên anh rút lui đi, kẻ thù địch.\"\nOR\n\"Anh không thoát được đâu. Anh sẽ mục rữa trên Cruor cùng lũ suy đồi kia.\"\nOR\n$personRank Diktat nhìn vô định về phía trước. \"Nghĩa vụ là hy sinh. Tôi hiến dâng mạng sống vì Sư tử Sindria.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingDiktatHostileWeakerDefiant": {
+      "en": "The Diktat $personRank looks grim but defiant. \"We will fight you to the last,\" $heOrShe says, and cuts the transmission.\nOR\n\"The great work will go on, with or without me.\" $HisOrHer expression hardens. \"For the Lion!\" \n\nThe comm blinks off.",
+      "vi": "$personRank Diktat nghiêm nghị nhưng bất khuất. \"Chúng tôi sẽ chiến đấu đến cùng,\" người đó nói, rồi ngắt kết nối.\nOR\n\"Đại nghiệp sẽ tiếp bước, có hay không có tôi.\" Nét mặt đối phương cứng rắn. \"Vì Sư tử!\"\n\nKênh liên lạc tắt ngúm.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    }
+  }
+}

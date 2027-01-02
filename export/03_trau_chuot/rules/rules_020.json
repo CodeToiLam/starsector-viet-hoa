@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_020",
+    "count": 42
+  },
+  "items": {
+    "ome_greetingMerc": {
+      "en": "Your connection request is accepted promptly.\n\n$personName looks you over appraisingly. You get the feeling that $heOrShe could probably guess your credit balance to the nearest hundred-count.\n\n\"If you're looking for an experienced freelance officer - on a strictly temporary basis - I'm looking to take on a client. My asking rate is high, but you'd be losing money trusting one of your ships to someone with less experience.\"\nOR\nYour comms request is promptly accepted.\n\n$personName looks you over for a moment then nods as if you've passed some kind of test.\n\n\"If you are looking to hire an experienced combat officer on a limited-time contract, then you've come to the right place. I think you will find my terms reasonable.  Excellence does not come cheap.\"",
+      "vi": "Kết nối được chấp nhận ngay.\n\n$personName quan sát bạn, vẻ dò xét. Bạn có cảm giác người này đoán được số dư Credits trong tài khoản bạn chính xác đến hàng trăm.\n\n\"Nếu anh cần một sĩ quan tự do dày dạn kinh nghiệm - theo hợp đồng tạm thời thôi - tôi đang tìm khách hàng. Giá tôi không rẻ, nhưng giao tàu cho tay mơ thì anh còn mất tiền hơn.\"\nOR\nKết nối mở rất nhanh.\n\n$personName nhìn bạn một chốc rồi gật đầu như thể bạn vừa qua một bài kiểm tra.\n\n\"Nếu anh muốn thuê một sĩ quan chiến đấu lão luyện theo hợp đồng ngắn hạn, anh tìm đúng người rồi đấy. Điều kiện của tôi rất công bằng. Đẳng cấp không rẻ đâu.\""
+    },
+    "ome_greetingMercPlayerWasJerk": {
+      "en": "Your connection request is accepted after an extended delay.\n\n$personName looks you over with barely concealed suspicion.\n\n\"You have a bit of a reputation in the, ah, freelancing community. But I do need the credits. So: if you need the services of a better ship's captain than you probably deserve, here's your chance. I will, of course, have to charge a premium for the risk entailed by your engagement.\"\nOR\nThe comms link opens after a significant delay.\n\n$personName looks you over with a flicker of disapproval.\n\n\"I've heard of you, $playerName, and despite your... mixed reputation, I am willing to deal. After all,\" $heOrShe takes a philosophical tone, \"I wouldn't be a mercenary if the offer of enough credits didn't turn my head against my better judgment.\"\n\n\"Now impress me.\"",
+      "vi": "Phải chờ khá lâu kết nối mới mở.\n\n$personName nhìn bạn với vẻ nghi kỵ không giấu giếm.\n\n\"Anh cũng có chút 'tiếng tăm' trong giới đánh thuê đấy. Nhưng tôi đang cần Credits. Nên nếu anh cần một thuyền trưởng giỏi hơn mức anh xứng đáng, đây là cơ hội. Tất nhiên tôi sẽ tính phí cao hơn để bù rủi ro.\"\nOR\nKênh liên lạc mở sau một khoảng trễ dài.\n\n$personName nhìn bạn đầy vẻ không tán thành.\n\n\"Tôi có nghe về anh, $playerName, và dù tai tiếng của anh hơi... lộn xộn, tôi vẫn chịu làm ăn. Sau cùng thì,\" người đó đổi giọng triết lý, \"tôi đâu phải lính đánh thuê nếu đủ Credits mà không làm lung lay lý trí.\"\n\n\"Giờ thì cho tôi thấy bản lĩnh đi.\""
+    },
+    "ome_greetingMercPlayerWasJerkReject": {
+      "en": "You input the connection request. The standby signal persists for so long you are about to ask comms to check their equipment - and the channel opens. \n\n$personName looks you over with barely concealed hostility.\n\n\"Your reputation precedes you, $playerName. Frankly, I don't need your credits. And I don't want to see your face.\"\n\n$HeOrShe pauses for a moment. \n\n\"Safe travels.\"\n\n$HeOrShe cuts the comm link.\nOR\nThe commlink blinks on standby for a near eternity. Your comms officer indicates that it is indeed working correctly and shrugs. You are about to order the request canceled when the connection opens.\n\n$personName looks to you in mock surprise. \"I'm so sorry for the delay, it's just that I've heard all the stories about $playerName, and I couldn't believe it was really you. Contacting me! What luck.\"\n\nYou begin to sense an air of sarcasm as $heOrShe continues, \"... Because now I get to tell everyone that I got the chance to tell you to suck vacuum!\"\n\nThe link is hard-cut while $personName is performing a rude-gesture. Your comms officer keeps a stony face toward their console as they clear the screen. ",
+      "vi": "Bạn gửi yêu cầu kết nối. Tín hiệu chờ kéo dài đến mức bạn suýt bảo kiểm tra máy - thì kênh mở.\n\n$personName nhìn bạn với vẻ thù địch rõ rệt.\n\n\"Tiếng xấu của anh đi trước cả anh rồi, $playerName. Nói thẳng ra, tôi không cần tiền của anh. Và cũng không muốn thấy mặt anh.\"\n\nĐối phương ngừng một thoáng.\n\n\"Thượng lộ bình an.\"\n\nĐối phương cúp máy.\nOR\nĐèn chờ nhấp nháy tưởng như vô tận. Khi bạn sắp ra lệnh hủy thì màn hình sáng lên.\n\n$personName làm vẻ ngạc nhiên giả tạo: \"Xin lỗi chậm trễ nhé, tại tôi nghe nhiều chuyện về $playerName quá nên không tin nổi là anh thật! Lại còn gọi cho tôi nữa! May mắn quá.\"\n\nGiọng đối phương sắc lạnh đầy châm biếm: \"... Vì giờ tôi có thể khoe với mọi người là tôi vừa được dịp bảo anh đi hít chân không!\"\n\nKênh bị dập phụt trong lúc $personName làm cử chỉ thô tục. Sĩ quan liên lạc mặt lạnh tanh xóa màn hình.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ome_greetingAdmin": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks you over in eager appraisal.\n\n\"Word is you might be getting into the colony business. If so, I might be of some help - you will find that my credentials are impeccable.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn đầy háo hức.\n\n\"Nghe nói anh đang tính mở thuộc địa. Nếu đúng, tôi có thể giúp sức - hồ sơ của tôi không tì vết đâu.\""
+    },
+    "ome_askSkills": {
+      "opts_en": [
+        "\"Depends. What can you do?\""
+      ],
+      "opts_vi": [
+        "\"Tùy thôi. Bạn làm được những gì?\""
+      ]
+    },
+    "ome_askHireOfficer": {
+      "opts_en": [
+        "Offer to hire $himOrHer"
+      ],
+      "opts_vi": [
+        "Đề nghị tuyển dụng"
+      ]
+    },
+    "ome_askHireAdmin": {
+      "opts_en": [
+        "Offer to hire $himOrHer"
+      ],
+      "opts_vi": [
+        "Đề nghị tuyển dụng"
+      ]
+    },
+    "ome_askHireMerc": {
+      "opts_en": [
+        "Ask $himOrHer about the contract terms"
+      ],
+      "opts_vi": [
+        "Hỏi về điều khoản hợp đồng"
+      ]
+    },
+    "ome_cantHireAdmin": {
+      "opts_en": [
+        "\"I can't hire on any more administrators at the moment.\""
+      ],
+      "opts_vi": [
+        "\"Hiện tôi không thể thuê thêm quản trị viên.\""
+      ]
+    },
+    "ome_wontHireOfficer": {
+      "opts_en": [
+        "End the conversation"
+      ],
+      "opts_vi": [
+        "Kết thúc trò chuyện"
+      ]
+    },
+    "ome_wontHireAdmin": {
+      "opts_en": [
+        "End the conversation"
+      ],
+      "opts_vi": [
+        "Kết thúc trò chuyện"
+      ]
+    },
+    "ome_hireOptionsNormal": {
+      "opts_en": [
+        "\"Sounds good.\"",
+        "\"I've changed my mind.\""
+      ],
+      "opts_vi": [
+        "\"Nghe ổn đấy.\"",
+        "\"Tôi đổi ý rồi.\""
+      ]
+    },
+    "ome_hireOptionsNormalMerc": {
+      "opts_en": [
+        "Accept the terms",
+        "\"I'll need to think about this.\""
+      ],
+      "opts_vi": [
+        "Chấp nhận điều khoản",
+        "\"Để tôi suy nghĩ thêm.\""
+      ]
+    },
+    "ome_hireOptionsCantAfford": {
+      "opts_en": [
+        "\"I can't afford that at the moment.\""
+      ],
+      "opts_vi": [
+        "\"Hiện tại tôi không đủ tiền.\""
+      ]
+    },
+    "ome_hireNoSel": {
+      "en": "You cut the comm link after exchanging a few pleasantries.",
+      "vi": "Bạn ngắt kết nối sau vài câu xã giao."
+    },
+    "ome_hireNoSelJerk": {
+      "en": "You cut the comm link after exchanging a few hollow pleasantries.",
+      "vi": "Bạn ngắt kết nối sau vài câu xã giao nhạt nhẽo."
+    },
+    "ome_hireNoSel2": {
+      "en": "You look around the bridge. The junior officers are all remarkably busy, with no-one even glancing in your direction.",
+      "vi": "Bạn nhìn quanh cầu tàu. Đám sĩ quan cấp dưới ai nấy đều bỗng dưng bận tối mắt tối mũi, không ai dám nhìn về phía bạn."
+    },
+    "tOffPatrolOpenComm": {
+      "opts_en": [
+        "Turn the transponder on and comply",
+        "Talk your way out of it",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Bật Transponder và chấp hành",
+        "Khéo ăn nói để thoát kiểm tra",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "tOffPatrolOpenCommUnknown": {
+      "opts_en": [
+        "Turn the transponder on and comply",
+        "Talk your way out of it",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Bật Transponder và chấp hành",
+        "Khéo ăn nói để thoát kiểm tra",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "tOffPatrolOpenCommTOn": {
+      "opts_en": [
+        "Allow the scan",
+        "Talk your way out of it",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Cho phép quét hàng hóa",
+        "Khéo ăn nói để thoát kiểm tra",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "tOffPatrolOpenCommNotFirstTime": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "tOffPatrolOpenCommWeirdHulls": {
+      "en": "\"Running with the transponder off in $faction space is against the-\" The $post's eyes go suddenly wide at a red flash from a secondary display.\n\n\"By the holy pneuma,\" $heOrShe gasps.",
+      "vi": "\"Tắt Transponder trong lãnh thổ $faction là vi phạm-\" Đôi mắt $post chợt mở to khi màn hình phụ lóe đỏ.\n\n\"Lạy thánh thần,\" người kia thở hắt ra.",
+      "opts_en": [
+        "\"Is there a problem, $post?\""
+      ],
+      "opts_vi": [
+        "\"Có vấn đề gì sao, $post?\""
+      ]
+    },
+    "scanTalkYourWayOut": {
+      "en": "You manage to convince the patrol commander that $heOrShe would get in trouble with $hisOrHer superiors if $heOrShe pressed the issue.\nOR\nThe patrol commander appears to have a venal streak a mile wide, and some vague promises of favors owed and eventual compensation convince $himOrHer to look the other way.",
+      "vi": "Bạn thuyết phục được chỉ huy tuần tra rằng nếu làm căng thì sẽ tự rước rắc rối từ cấp trên.\nOR\nChỉ huy tuần tra lộ rõ bản chất tham tiền; vài lời hứa mơ hồ về ân tình và quà cáp sau này đủ để đối phương nhắm mắt làm ngơ."
+    },
+    "tOffComply": {
+      "en": "You issue an order to activate the transponder and wait for the cargo scan to finish.",
+      "vi": "Bạn ra lệnh bật Transponder và chờ quét hàng hóa xong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "tOffComply2": {
+      "en": "You wait for the cargo scan to finish.",
+      "vi": "Bạn chờ quét hàng xong.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "tOffCargoScanHostile": {
+      "en": "However, instead of proceeding with the scan, the $faction $fleetName shuts down comms and powers up combat systems.",
+      "vi": "Nhưng thay vì quét hàng, $fleetName của $faction lại ngắt liên lạc và kích hoạt hệ thống chiến đấu."
+    },
+    "tOffCargoScanHostileStronger": {
+      "en": "However, instead of proceeding with the scan, the $faction $fleetName shuts down comms and powers up combat systems.",
+      "vi": "Nhưng thay vì quét hàng, $fleetName của $faction lại ngắt liên lạc và kích hoạt hệ thống chiến đấu."
+    },
+    "tOffCargoScanPods": {
+      "en": "The $faction $personRank pauses and looks off-screen.\n\n\"But what about these cargo pods, which, let me check - why, they do contain illegal cargo. Not yours, are they? No? Excellent. We'll be confiscating the contents, then.\"",
+      "vi": "$personRank $faction dừng lại, liếc sang một bên.\n\n\"Còn mấy khoang hàng trôi nổi kia thì sao? Để tôi xem - ồ, chứa hàng cấm đây. Không phải của anh chứ? Không à? Tuyệt, vậy chúng tôi tịch thu hết nhé.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "tOffCargoScanClean": {
+      "en": "$PersonRank $personName looks vaguely displeased.\n\n\"If I catch you running with the transponder off again, you won't get off so easily.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "$PersonRank $personName tỏ vẻ hơi thất vọng.\n\n\"Nếu tôi còn bắt gặp anh tắt Transponder chạy ngoài này nữa, không dễ thoát vậy đâu.\"\n\nKênh bị cắt trước khi bạn kịp đáp.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "tOffCargoScanBoarding1": {
+      "en": "The scan finds no overt contraband, but there is enough suspicion of your involvement in black market activities that the patrol commander is not appeased by this.\n\n\"Prepare to receive a boarding party. We'll be conducting a very thorough, hands-on inspection.\"\n\nYou consider it very likely the inspectors will do some small - but just borderline excusable - damage to the combat worthiness of your ships during the course of this \"thorough\" inspection.",
+      "vi": "Phép quét không phát hiện hàng cấm rõ ràng, nhưng chỉ huy tuần tra vẫn chưa yên tâm vì nghi bạn có dính líu đến hoạt động chợ đen.\n\n\"Chuẩn bị đón đội kiểm tra lên tàu. Chúng tôi sẽ kiểm tra thật kỹ, trực tiếp trên tàu.\"\n\nBạn đoán họ sẽ 'vô tình' gây hư hại nhỏ - nhưng vừa đủ để còn chối được - làm giảm khả năng chiến đấu của các tàu trong cuộc kiểm tra 'kỹ lưỡng' này.",
+      "opts_en": [
+        "Comply and prepare for an inspection",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Chấp hành và chuẩn bị kiểm tra",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "tOffCargoScanBoarding2": {
+      "en": "As you'd half-expected, several of your ships report minor but painful losses of operational capability. Fortunately, the inspectors seemed to be more interested in causing \"accidental\" damage than looking for actual contraband, so no objectionable cargo was found.",
+      "vi": "Đúng như bạn đã phần nào dự đoán, một số tàu báo cáo hư hại nhẹ nhưng ảnh hưởng đáng kể đến khả năng hoạt động. May thay, đội kiểm tra có vẻ thích gây hư hại \"vô tình\" hơn là tìm hàng cấm thật, nên chẳng phát hiện món hàng nào đáng ngại.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "tOffCargoScanContraband": {
+      "en": "\"Well, well. Just as I suspected, we've got a smuggler here. Per standard $faction procedure, you're required to eject the contraband into space, for pickup or incineration at the discretion of the patrol commander.\"\n\n$PersonRank $personLastName looks rather pleased, and you suspect that \"pickup\" rather than \"incineration\" might be the order of the day.",
+      "vi": "\"Chà, chà. Đúng như tôi nghi ngờ, có tay buôn lậu ở đây. Theo quy định thông thường của $faction, anh phải tống hàng cấm ra không gian để chỉ huy tuần tra tùy ý thu gom hoặc thiêu hủy.\"\n\n$PersonRank $personLastName trông khá đắc ý, và bạn đoán hôm nay họ sẽ chọn \"thu gom\" chứ không phải \"thiêu hủy\".",
+      "opts_en": [
+        "Surrender the contraband and cut the comm link",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Giao nộp hàng cấm và ngắt liên lạc",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "cargoScanFirstComms": {
+      "opts_en": [
+        "Allow the scan",
+        "Talk your way out of it",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Cho phép quét hàng hóa",
+        "Khéo ăn nói để thoát kiểm tra",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "cargoScanPods": {
+      "en": "The $faction $personRank pauses and looks off-screen.\n\n\"But what about these cargo pods, which, let me check - why, they do contain illegal cargo. Not yours, are they? No? Excellent. We'll be confiscating the contents, then.\"",
+      "vi": "$personRank $faction dừng lại, liếc sang bên.\n\n\"Còn mấy khoang hàng trôi nổi kia thì sao? Để tôi xem - ồ, chứa hàng cấm đây. Không phải của anh chứ? Không à? Tuyệt, vậy chúng tôi tịch thu hết nhé.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "cargoScanClean": {
+      "en": "$PersonRank $personName looks vaguely displeased.\n\n\"Well, everything looks clean this time.\"\n\nThe comm link is cut before you have a chance to respond.",
+      "vi": "$PersonRank $personName tỏ vẻ hơi thất vọng.\n\n\"Lần này mọi thứ đều sạch sẽ.\"\n\nKênh bị cắt trước khi bạn kịp đáp.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "cargoScanBoarding1": {
+      "en": "The scan finds no overt contraband, but there is enough suspicion of your involvement in black market activities that the patrol commander is not appeased by this.\n\n\"Prepare to receive a boarding party. We'll be conducting a very thorough, hands-on inspection.\"\n\nYou consider it very likely the inspectors will do some small - but just borderline excusable - damage to the combat worthiness of your ships during the course of this \"thorough\" inspection.",
+      "vi": "Phép quét không phát hiện hàng cấm rõ ràng, nhưng chỉ huy tuần tra vẫn chưa yên tâm vì nghi bạn có dính líu đến hoạt động chợ đen.\n\n\"Chuẩn bị đón đội kiểm tra lên tàu. Chúng tôi sẽ kiểm tra thật kỹ, trực tiếp trên tàu.\"\n\nBạn đoán họ sẽ 'vô tình' gây hư hại nhỏ - nhưng vừa đủ để còn chối được - làm giảm khả năng chiến đấu của các tàu trong cuộc kiểm tra 'kỹ lưỡng' này.",
+      "opts_en": [
+        "Comply and prepare for an inspection",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Chấp hành và chuẩn bị kiểm tra",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "cargoScanBoarding2": {
+      "en": "As you'd half-expected, several of your ships report minor but painful losses of operational capability. Fortunately, the inspectors seemed to be more interested in causing \"accidental\" damage than looking for actual contraband, so no objectionable cargo was found.",
+      "vi": "Đúng như bạn đã phần nào dự đoán, một số tàu báo cáo hư hại nhẹ nhưng ảnh hưởng đáng kể đến khả năng hoạt động. May thay, đội kiểm tra có vẻ thích gây hư hại \"vô tình\" hơn là tìm hàng cấm thật, nên chẳng phát hiện món hàng nào đáng ngại.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "cargoScanContraband": {
+      "en": "\"Well, well. Just as I suspected, we've got a smuggler here. Per standard $faction procedure, you're required to eject the contraband into space, for pickup or incineration at the discretion of the patrol commander.\"\n\n$PersonRank $personLastName looks rather pleased, and you suspect that \"pickup\" rather than \"incineration\" might be the order of the day.",
+      "vi": "\"Chà, chà. Đúng như tôi nghi ngờ, có tay buôn lậu ở đây. Theo quy định thông thường của $faction, anh phải tống hàng cấm ra không gian để chỉ huy tuần tra tùy ý thu gom hoặc thiêu hủy.\"\n\n$PersonRank $personLastName trông khá đắc ý, và bạn đoán hôm nay họ sẽ chọn \"thu gom\" chứ không phải \"thiêu hủy\".",
+      "opts_en": [
+        "Surrender the contraband and cut the comm link",
+        "Refuse and cut the comm link"
+      ],
+      "opts_vi": [
+        "Giao nộp hàng cấm và ngắt liên lạc",
+        "Từ chối và ngắt liên lạc"
+      ]
+    },
+    "ise_greetingTOn": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you suspiciously.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation, and have no time for idle chatter.\"\n\nYou get the feeling that you might get further if you came into port without broadcasting your identity by turning off your transponder.",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn đầy nghi kỵ.\n\n\"Chắc anh cũng biết tôi đang điều tra một vụ cực kỳ nhạy cảm, không rảnh buôn chuyện đâu.\"\n\nBạn có cảm giác mọi chuyện sẽ dễ thở hơn nếu tắt Transponder trước khi vào cảng.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "ise_greetingTOff": {
+      "en": "After a short wait, your connection request is accepted.\n\n$personName looks at you for a moment or two before speaking.\n\n\"As I'm sure you're aware, I'm currently conducting a highly sensitive investigation.\"",
+      "vi": "Sau một lúc chờ, kết nối được mở.\n\n$personName nhìn bạn một thoáng rồi mới lên tiếng.\n\n\"Chắc anh cũng biết tôi đang tiến hành một cuộc điều tra cực kỳ nhạy cảm.\""
+    },
+    "ise_greetingPaid": {
+      "en": "After a short wait, your connection request is rejected.",
+      "vi": "Sau một lúc chờ, yêu cầu kết nối bị từ chối."
+    },
+    "ise_offerBribe": {
+      "opts_en": [
+        "\"I understand running a thorough investigation can be expensive...\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu điều tra kỹ càng thì rất tốn kém...\"",
+        "Ngắt kết nối liên lạc"
+      ]
+    }
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_058",
+    "count": 88
+  },
+  "items": {
+    "preSDSEtalkToHorus1f": {
+      "en": "\"They're quite concerning, it's true.\" he says. \"I shan't act prematurely. It is, you understand, a delicate situation and it would be a mistake to expose my Gens to some scandal or crisis.\"",
+      "vi": "\"Chúng quả thực rất đáng lo ngại, đúng thế.\" ông ta nói. \"Tôi sẽ không hành động vội vàng. Bạn hiểu đấy, đây là tình thế hết sức tế nhị và sẽ là sai lầm nếu để Gia tộc của tôi dính vào bê bối hay khủng hoảng nào.\""
+    },
+    "SDSEDiktatCommissionNo": {
+      "en": "\"Impossible,\" $heOrShe says. \"You understand that your commission was stripped by order of the Supreme Executor? Whatever the present circumstance, to contravene the will of the Supreme Executor carries a sentence of death.\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Only the Supreme Executor can restore your commission, $playerName.\"",
+      "vi": "\"Không thể nào,\" người đó nói. \"Bạn hiểu rằng giấy ủy nhiệm của bạn đã bị tước bỏ theo lệnh của Đấng Chấp chính Tối cao chứ? Dù hoàn cảnh hiện tại thế nào, trái ý Đấng Chấp chính Tối cao đều mang án tử hình.\"\n\nVị $rank hít một hơi và tự trấn tĩnh.\n\n\"Chỉ có Đấng Chấp chính Tối cao mới có thể khôi phục giấy ủy nhiệm cho bạn, $playerName.\""
+    },
+    "SDRDiktatCommissionNo": {
+      "en": "\"Impossible,\" $heOrShe says. \"You understand that your commission was stripped by order of the Supreme Executor? Whatever the present circumstance, to contravene the will of the Supreme Executor carries a sentence of death.\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Only the Supreme Executor can restore your commission, $playerName.\"",
+      "vi": "\"Không thể nào,\" người đó nói. \"Bạn hiểu rằng giấy ủy nhiệm của bạn đã bị tước bỏ theo lệnh của Đấng Chấp chính Tối cao chứ? Dù hoàn cảnh hiện tại thế nào, trái ý Đấng Chấp chính Tối cao đều mang án tử hình.\"\n\nVị $rank hít một hơi và tự trấn tĩnh.\n\n\"Chỉ có Đấng Chấp chính Tối cao mới có thể khôi phục giấy ủy nhiệm cho bạn, $playerName.\""
+    },
+    "SDSEDiktatCommissionNoB": {
+      "en": "\"Impossible,\" $heOrShe says. \"We are in a state of existential war... the situation is quite extraordinary. One can't be too careful of treachery, turn-coats, and mutineers!\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Besides, there has been an official decree - only the Supreme Executor can approve a new commission, $playerName.\"",
+      "vi": "\"Không thể nào,\" người đó nói. \"Chúng tôi đang ở trong tình trạng chiến tranh sinh tử... tình thế hết sức đặc biệt. Không thể nào quá cẩn trọng trước sự phản bội, kẻ trở cờ và quân phản loạn được!\"\n\nVị $rank hít một hơi và tự trấn tĩnh.\n\n\"Hơn nữa, đã có sắc lệnh chính thức - chỉ Đấng Chấp chính Tối cao mới có thể phê chuẩn giấy ủy nhiệm mới, $playerName.\""
+    },
+    "SDRDiktatCommissionNoB": {
+      "en": "\"Impossible,\" $heOrShe says. \"We are in a state of existential war... the situation is quite extraordinary. One can't be too careful of treachery, turn-coats, and mutineers!\"\n\nThe $rank takes a breath and calms $himOrHerself.\n\n\"Besides, there has been an official decree - only the Supreme Executor can approve a new commission, $playerName.\"",
+      "vi": "\"Không thể nào,\" người đó nói. \"Chúng tôi đang ở trong tình trạng chiến tranh sinh tử... tình thế hết sức đặc biệt. Không thể nào quá cẩn trọng trước sự phản bội, kẻ trở cờ và quân phản loạn được!\"\n\nVị $rank hít một hơi và tự trấn tĩnh.\n\n\"Hơn nữa, đã có sắc lệnh chính thức - chỉ Đấng Chấp chính Tối cao mới có thể phê chuẩn giấy ủy nhiệm mới, $playerName.\""
+    },
+    "DEVyesodOptions": {
+      "opts_en": [
+        ">> (dev) Yesod SDSE options"
+      ],
+      "opts_vi": [
+        ">> (dev) Yesod SDSE options"
+      ]
+    },
+    "DEVyesodOptsA": {
+      "opts_en": [
+        "Unhide Achilles, please",
+        "set heard Fortuna's plan to take down Reynard",
+        "set told Fortuna you'll help her back Achilles",
+        "set told Fortuna you'll help her back Achilles... for credits",
+        "set told Fortuna you'd work against her / denied her offer",
+        "set told Fortuna you'd be neutral regarding her plans",
+        "set Siyavong helped you contact Achilles",
+        "set player.ethosMercenary to 2"
+      ],
+      "opts_vi": [
+        "Unhide Achilles, please",
+        "set heard Fortuna's plan to take down Reynard",
+        "set told Fortuna you'll help her back Achilles",
+        "set told Fortuna you'll help her back Achilles... for credits",
+        "set told Fortuna you'd work against her / denied her offer",
+        "set told Fortuna you'd be neutral regarding her plans",
+        "set Siyavong helped you contact Achilles",
+        "set player.ethosMercenary to 2"
+      ]
+    },
+    "DEVyesodOptsBack": {
+      "opts_en": [
+        "back"
+      ],
+      "opts_vi": [
+        "back"
+      ]
+    },
+    "DEVyesodSetMerc2": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodFortunaHeardPlan": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodFortunaWillHelp": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodFortunaWillHelpCredits": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodFortunaDenied": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodFortunaNeutral": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodSiyavongHelped": {
+      "en": "Done.",
+      "vi": "Done."
+    },
+    "DEVyesodOptsAsel": {
+      "en": "HE IS REVEALED!",
+      "vi": "HE IS REVEALED!"
+    },
+    "DEVblowUpSindriaOption": {
+      "opts_en": [
+        ">> (dev) SDR blow up Sindria!"
+      ],
+      "opts_vi": [
+        ">> (dev) SDR blow up Sindria!"
+      ]
+    },
+    "DEVsindriaUnsetMarketHostile": {
+      "opts_en": [
+        ">> (dev) unset Sindria hostile"
+      ],
+      "opts_vi": [
+        ">> (dev) unset Sindria hostile"
+      ]
+    },
+    "DEVunsetMarketHostileSindria": {
+      "en": "NOTE: you have to leave and revisit for this to work, probably.",
+      "vi": "NOTE: you have to leave and revisit for this to work, probably."
+    },
+    "DEVblowUpSindriaSel": {
+      "opts_en": [
+        "Better get outta here..."
+      ],
+      "opts_vi": [
+        "Better get outta here..."
+      ]
+    },
+    "DEVnortiaOptions": {
+      "opts_en": [
+        ">> (dev) SDSE options",
+        ">> (dev) Nortia options",
+        ">> (dev) SDR options"
+      ],
+      "opts_vi": [
+        ">> (dev) SDSE options",
+        ">> (dev) Nortia options",
+        ">> (dev) SDR options"
+      ]
+    },
+    "DEVsdseOptionsA": {
+      "opts_en": [
+        "set flag so SDSE will trigger on next bar visit"
+      ],
+      "opts_vi": [
+        "set flag so SDSE will trigger on next bar visit"
+      ]
+    },
+    "DEVsdseOptionsB": {
+      "opts_en": [
+        "OK then, send me directly to the local bar for the SDSE start"
+      ],
+      "opts_vi": [
+        "OK then, send me directly to the local bar for the SDSE start"
+      ]
+    },
+    "DEVsdseOptionsC": {
+      "opts_en": [
+        "start SDSE and skip to end of Macario propaganda for the decision point"
+      ],
+      "opts_vi": [
+        "start SDSE and skip to end of Macario propaganda for the decision point"
+      ]
+    },
+    "DEVsdseOptionsD": {
+      "opts_en": [
+        "force death of Andrada announcement and Hector declares"
+      ],
+      "opts_vi": [
+        "force death of Andrada announcement and Hector declares"
+      ]
+    },
+    "DEVsdseOptionsE": {
+      "opts_en": [
+        "force Achilles announcement"
+      ],
+      "opts_vi": [
+        "force Achilles announcement"
+      ]
+    },
+    "DEVsdseOptionsF": {
+      "opts_en": [
+        "force Achilles announcement - and PC attends the ceremony!"
+      ],
+      "opts_vi": [
+        "force Achilles announcement - and PC attends the ceremony!"
+      ]
+    },
+    "DEVsdseOptionsG": {
+      "opts_en": [
+        "Set ethosCynical to 10"
+      ],
+      "opts_vi": [
+        "Set ethosCynical to 10"
+      ]
+    },
+    "DEVsdseOptionsJ": {
+      "opts_en": [
+        "Add 75 points to Achilles victory"
+      ],
+      "opts_vi": [
+        "Add 75 points to Achilles victory"
+      ]
+    },
+    "DEVsdseOptionsK": {
+      "opts_en": [
+        "Add 75 points to Hector victory"
+      ],
+      "opts_vi": [
+        "Add 75 points to Hector victory"
+      ]
+    },
+    "DEVsdseOptionsL": {
+      "opts_en": [
+        "Add 100 points to Devastation"
+      ],
+      "opts_vi": [
+        "Add 100 points to Devastation"
+      ]
+    },
+    "DEVsdseOptionsM": {
+      "opts_en": [
+        "Subtract 100 points to Devastation"
+      ],
+      "opts_vi": [
+        "Subtract 100 points to Devastation"
+      ]
+    },
+    "DEVsdseOptionsN": {
+      "opts_en": [
+        "set player gave PK to SD (so Caden can use it)"
+      ],
+      "opts_vi": [
+        "set player gave PK to SD (so Caden can use it)"
+      ]
+    },
+    "DEVsdseOptionsO": {
+      "opts_en": [
+        "fire SDR_CMD doHyderDecision"
+      ],
+      "opts_vi": [
+        "fire SDR_CMD doHyderDecision"
+      ]
+    },
+    "DEVsdseOptionsHydOpt": {
+      "opts_en": [
+        "Make Hyder not trust the player"
+      ],
+      "opts_vi": [
+        "Make Hyder not trust the player"
+      ]
+    },
+    "DEVsdseOptionsHydOptC": {
+      "opts_en": [
+        "Make Hyder trust the player"
+      ],
+      "opts_vi": [
+        "Make Hyder trust the player"
+      ]
+    },
+    "DEVsdseOptionsHydSel": {
+      "en": "Removed Hyder trust.",
+      "vi": "Removed Hyder trust."
+    },
+    "DEVsdseOptionsHydSelC": {
+      "en": "Added Hyder trust.",
+      "vi": "Added Hyder trust."
+    },
+    "DEVsdseOptionsOsel": {
+      "en": "Done. Let's see what happens, I guess?",
+      "vi": "Done. Let's see what happens, I guess?"
+    },
+    "DEVsdseOptionsJsel": {
+      "en": "Done",
+      "vi": "Done"
+    },
+    "DEVsdseOptionsKsel": {
+      "en": "Done",
+      "vi": "Done"
+    },
+    "DEVsdseOptionsLsel": {
+      "en": "Done",
+      "vi": "Done"
+    },
+    "DEVsdseOptionsMsel": {
+      "en": "Done",
+      "vi": "Done"
+    },
+    "DEVsdseOptionsNsel": {
+      "en": "Done. Caden now has The Bomb.",
+      "vi": "Done. Caden now has The Bomb."
+    },
+    "DEVsdseOptionsGsel": {
+      "en": "Done. player.ethosCyncial is now $player.ethosCynical",
+      "vi": "Done. player.ethosCyncial is now $player.ethosCynical"
+    },
+    "DEVsdseOptionsBack": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi": [
+        "Back"
+      ]
+    },
+    "DEVsdseHectorAnnounce": {
+      "en": "DEV Proceeding",
+      "vi": "DEV Proceeding"
+    },
+    "DEVsdseAchillesAnnounce": {
+      "en": "DEV Proceeding",
+      "vi": "DEV Proceeding"
+    },
+    "DEVsdseAchillesAnnounceAttend": {
+      "en": "DEV Proceeding",
+      "vi": "DEV Proceeding"
+    },
+    "DEVnortiaOptionsRebelsSDSE": {
+      "opts_en": [
+        "Askonian rebel SDD/SDR effects test options menu"
+      ],
+      "opts_vi": [
+        "Askonian rebel SDD/SDR effects test options menu"
+      ]
+    },
+    "DEVnortiaOptionsA": {
+      "opts_en": [
+        "TEST meet Arnaud Iscare, Charterist recruiter in the bar (requires met Baird and 90+ days since start)"
+      ],
+      "opts_vi": [
+        "TEST meet Arnaud Iscare, Charterist recruiter in the bar (requires met Baird and 90+ days since start)"
+      ]
+    },
+    "DEVnortiaOptionsB": {
+      "opts_en": [
+        "Jump directly into conversation with Arnaud Iscare"
+      ],
+      "opts_vi": [
+        "Jump directly into conversation with Arnaud Iscare"
+      ]
+    },
+    "DEVnortiaOptionsC": {
+      "opts_en": [
+        "Jump directly into conversation with Arnaud Iscare PostSDR"
+      ],
+      "opts_vi": [
+        "Jump directly into conversation with Arnaud Iscare PostSDR"
+      ]
+    },
+    "DEVnortiaOptionsBack": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi": [
+        "Back"
+      ]
+    },
+    "DEVnortiaOptionsCounterPropHeg": {
+      "opts_en": [
+        "Show me Orcus Rao's counter-propaganda"
+      ],
+      "opts_vi": [
+        "Show me Orcus Rao's counter-propaganda"
+      ]
+    },
+    "DEVnortiaOptionsCounterPropTT": {
+      "opts_en": [
+        "Show me Faro Inesis' counter-propaganda"
+      ],
+      "opts_vi": [
+        "Show me Faro Inesis' counter-propaganda"
+      ]
+    },
+    "DEVnortiaOptionsCounterPropBar": {
+      "opts_en": [
+        "OK now send me directly to the local bar to do the counter-propaganda test"
+      ],
+      "opts_vi": [
+        "OK now send me directly to the local bar to do the counter-propaganda test"
+      ]
+    },
+    "DEVnortiaOptCounterPropHegSel": {
+      "en": "Set. Go visit the bar.",
+      "vi": "Set. Go visit the bar."
+    },
+    "DEVnortiaOptCounterPropTTSel": {
+      "en": "Set. Go visit the bar.",
+      "vi": "Set. Go visit the bar."
+    },
+    "DEVstartSDSEselSD7Scheck": {
+      "en": "DEV Set SD7S completed to ensure that all necessary characters have spawned. Note that details of interactions are not set, so default fallbacks will be used where needed.",
+      "vi": "DEV Set SD7S completed to ensure that all necessary characters have spawned. Note that details of interactions are not set, so default fallbacks will be used where needed."
+    },
+    "DEVstartSDSE": {
+      "en": "Go visit a bar which is NOT owned by the Sindrian Diktat for a big surprise.",
+      "vi": "Go visit a bar which is NOT owned by the Sindrian Diktat for a big surprise."
+    },
+    "DEVnortiaOptionsBselSD7Scheck": {
+      "en": "DEV Set SD7S completed to ensure that all necessary characters have spawned. Note that details of interactions are not set, so default fallbacks will be used where needed.\n\n(Also: moved Siyavong to Kazeron, and set player has met him. And unhide Fortuna Kato.)",
+      "vi": "DEV Set SD7S completed to ensure that all necessary characters have spawned. Note that details of interactions are not set, so default fallbacks will be used where needed.\n\n(Also: moved Siyavong to Kazeron, and set player has met him. And unhide Fortuna Kato.)"
+    },
+    "DEVnortiaOptionsBsel": {
+      "en": "Warning: some options and outcomes will be restricted if you don't have a 'history' from The Usurpers and Seven Sons, among others.",
+      "vi": "Warning: some options and outcomes will be restricted if you don't have a 'history' from The Usurpers and Seven Sons, among others."
+    },
+    "DEVsdseAskoniaRebelOptsMenu": {
+      "opts_en": [
+        "Update all rebel effects",
+        "Set ARC fully supplied and refresh",
+        "Set Charterists fully supplied and refresh",
+        "Set VSDC fully supplied and refresh",
+        "back"
+      ],
+      "opts_vi": [
+        "Update all rebel effects",
+        "Set ARC fully supplied and refresh",
+        "Set Charterists fully supplied and refresh",
+        "Set VSDC fully supplied and refresh",
+        "back"
+      ]
+    },
+    "DEVsdseRebelsUpdateAll": {
+      "en": "DONE",
+      "vi": "DONE"
+    },
+    "DEVsdseRebelsARCupdate": {
+      "en": "DONE",
+      "vi": "DONE"
+    },
+    "DEVsdseRebelsSupplyARC": {
+      "en": "Fully supplied ARC, marked it complete, and updated effects.",
+      "vi": "Fully supplied ARC, marked it complete, and updated effects."
+    },
+    "DEVsdseRebelsSupplyACA": {
+      "en": "Fully supplied ACA, marked it complete, and updated effects.",
+      "vi": "Fully supplied ACA, marked it complete, and updated effects."
+    },
+    "DEVsdseRebelsSupplyVSDC": {
+      "en": "Fully supplied VSDC, marked it complete, and updated effects.",
+      "vi": "Fully supplied VSDC, marked it complete, and updated effects."
+    },
+    "DEVsdrOptionsSel": {
+      "en": "More testing options for Askonia Standoff and resolution",
+      "vi": "More testing options for Askonia Standoff and resolution",
+      "opts_en": [
+        "SDR faction influence dev options",
+        "SDR other dev options",
+        "SDR ending flags",
+        "back"
+      ],
+      "opts_vi": [
+        "SDR faction influence dev options",
+        "SDR other dev options",
+        "SDR ending flags",
+        "back"
+      ]
+    },
+    "DEVsdrFactionsOptions": {
+      "opts_en": [
+        "set max Church influence score flags (3 days)",
+        "set max Independent score flags (3 days)",
+        "set max Achilles not Kato client score flags (3 days)",
+        "maximize Tri-Tachyon influence (3 days)",
+        "maximize Hegemony influence (3 days)",
+        "maximize Pirate influence (3 days)",
+        "max League influence (3 days)",
+        "max Gens Kato influence (over Achilles)",
+        "back to SDR root"
+      ],
+      "opts_vi": [
+        "set max Church influence score flags (3 days)",
+        "set max Independent score flags (3 days)",
+        "set max Achilles not Kato client score flags (3 days)",
+        "maximize Tri-Tachyon influence (3 days)",
+        "maximize Hegemony influence (3 days)",
+        "maximize Pirate influence (3 days)",
+        "max League influence (3 days)",
+        "max Gens Kato influence (over Achilles)",
+        "back to SDR root"
+      ]
+    },
+    "DEVsdrOtherOptions": {
+      "en": "btw player.sd_trueBeliever points are: $player.sd_trueBeliever",
+      "vi": "btw player.sd_trueBeliever points are: $player.sd_trueBeliever",
+      "opts_en": [
+        "add 3 points of sd_trueBeliever for glorious Andradaism",
+        "set global.sdr_gotCadenBackHector",
+        "set global.sdr_gotCadenBackHyder",
+        "set global.sdr_gotCadenAntiMacario",
+        "set player.sdse_proHector to true",
+        "set days since game start to 1000",
+        "back to SDR root"
+      ],
+      "opts_vi": [
+        "add 3 points of sd_trueBeliever for glorious Andradaism",
+        "set global.sdr_gotCadenBackHector",
+        "set global.sdr_gotCadenBackHyder",
+        "set global.sdr_gotCadenAntiMacario",
+        "set player.sdse_proHector to true",
+        "set days since game start to 1000",
+        "back to SDR root"
+      ]
+    },
+    "DEV_sdrOptionsEndings": {
+      "en": "Set various ending flags by hand.\n\nsddDevastationLevel is $global.sddDevastationLevel (only valid between 0 and 5, and note that 5 always makes the SD collapse)",
+      "vi": "Set various ending flags by hand.\n\nsddDevastationLevel is $global.sddDevastationLevel (only valid between 0 and 5, and note that 5 always makes the SD collapse)",
+      "opts_en": [
+        "set Achilles won and NOT pl (unset others)",
+        "set Achilles won and is PL (unset others)",
+        "set Hector won (and unset others)",
+        "toggle Sindrian Diktat collapsed flag",
+        "toggle Caden blew up Sindria",
+        "add to SDD devastation",
+        "subtract from SDD devastation",
+        "back to SDR root"
+      ],
+      "opts_vi": [
+        "set Achilles won and NOT pl (unset others)",
+        "set Achilles won and is PL (unset others)",
+        "set Hector won (and unset others)",
+        "toggle Sindrian Diktat collapsed flag",
+        "toggle Caden blew up Sindria",
+        "add to SDD devastation",
+        "subtract from SDD devastation",
+        "back to SDR root"
+      ]
+    },
+    "DEVsdrOptionsOther1000daysSel": {
+      "en": "Done. How time flies...",
+      "vi": "Done. How time flies..."
+    },
+    "DEVsdrEndingsAchillesWonNotPL": {
+      "en": "Set Achilles won, and is in charge of an independent Sindrian Diktat",
+      "vi": "Set Achilles won, and is in charge of an independent Sindrian Diktat"
+    },
+    "DEVsdrEndingsAchillesWonPL": {
+      "en": "Set Achilles won, and is a member of the Persean League under Gens Kato control",
+      "vi": "Set Achilles won, and is a member of the Persean League under Gens Kato control"
+    },
+    "DEVsdrEndingsHectorWon": {
+      "en": "Set Hector won",
+      "vi": "Set Hector won"
+    },
+    "DEVsdrEndingsSDcollapsedToggleA": {
+      "en": "UNSET SD as collapsed",
+      "vi": "UNSET SD as collapsed"
+    },
+    "DEVsdrEndingsSDcollapsedToggleB": {
+      "en": "set SD as collapsed",
+      "vi": "set SD as collapsed"
+    },
+    "DEVsdrEndingsSindriaBlewUpToggleA": {
+      "en": "UNSET Caden blew up Sindria",
+      "vi": "UNSET Caden blew up Sindria"
+    },
+    "DEVsdrEndingsSindriaBlewUpToggleB": {
+      "en": "set Caden blew up Sindria",
+      "vi": "set Caden blew up Sindria"
+    },
+    "DEVsdrOtherCadenA": {
+      "en": "done",
+      "vi": "done"
+    },
+    "DEVsdrOtherCadenB": {
+      "en": "done",
+      "vi": "done"
+    },
+    "DEVsdrOtherCadenC": {
+      "en": "done",
+      "vi": "done"
+    },
+    "DEVsdrOptionsOtherProHector": {
+      "en": "done.",
+      "vi": "done."
+    },
+    "DEVsdrOptionsOtherTrueBeliever": {
+      "en": "Added 3 points to sd_trueBeliever.",
+      "vi": "Added 3 points to sd_trueBeliever."
+    },
+    "DEVsdrOptionsMaxKato": {
+      "en": "Now you're KATOMAXING!\n\nunset all flags that make Achilles more independent\nset all flags that make Achilles more dependent on Fortuna\n\n(note: devastation level is still a very significant factor; higher devastation makes Achilles more reliant on Fortuna.)",
+      "vi": "Now you're KATOMAXING!\n\nunset all flags that make Achilles more independent\nset all flags that make Achilles more dependent on Fortuna\n\n(note: devastation level is still a very significant factor; higher devastation makes Achilles more reliant on Fortuna.)"
+    },
+    "DEVsdrOptionsVtoChurch": {
+      "en": "PC got Arroyo as contact and asked him to supply the rebels in Askonia\nPC gave weapons to Moyra Standfast/VSDC\nPC gave credits to Moyra Standfast/VSDC\nPC gave supplies to Moyra Standfast/VSDC\nPC gave all three options to Moyra Standfast/VSDC\nPC finished \"False Idols\" mission\n\nSet for 3 days. \n\nbe sure to get commissioned with the Church to complete this set.",
+      "vi": "PC got Arroyo as contact and asked him to supply the rebels in Askonia\nPC gave weapons to Moyra Standfast/VSDC\nPC gave credits to Moyra Standfast/VSDC\nPC gave supplies to Moyra Standfast/VSDC\nPC gave all three options to Moyra Standfast/VSDC\nPC finished \"False Idols\" mission\n\nSet for 3 days. \n\nbe sure to get commissioned with the Church to complete this set."
+    }
+  }
+}

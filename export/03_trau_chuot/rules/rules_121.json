@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_121",
+    "count": 37
+  },
+  "items": {
+    "gaFCAskAroundKapteynBar4Option1": {
+      "opts_en": [
+        "\"I already talked to the boss of Kapteyn and got the information.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đã nói chuyện với trùm ở Kapteyn và lấy được thông tin rồi.\""
+      ]
+    },
+    "gaFCAskAroundKapteynBar4Option2": {
+      "opts_en": [
+        "\"Doesn't that cut you out of the loop? What about your profit?\""
+      ],
+      "opts_vi": [
+        "\"Như thế không phải gạt bạn ra rìa sao? Còn lợi nhuận của bạn thì sao?\""
+      ]
+    },
+    "gaFCAskAroundKapteynBar4Option3": {
+      "opts_en": [
+        "\"Thanks for the tip. Enjoy your drink.\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn vì lời khuyên. Thưởng thức ly rượu nhé.\""
+      ]
+    },
+    "gaFCAskAroundKapteynBarKnow": {
+      "en": "\"Well then captain! I am glad to have been of service.\"",
+      "vi": "\"Vậy thì tuyệt quá, thuyền trưởng! Tôi rất vui vì đã giúp ích được.\"",
+      "opts_en": [
+        "\"I still need more on Coureuse. Can you help?\"",
+        "\"Thanks. Enjoy your drink.\""
+      ],
+      "opts_vi": [
+        "\"Tôi vẫn cần thêm thông tin về Coureuse. Bạn giúp được chứ?\"",
+        "\"Cảm ơn. Thưởng thức ly rượu nhé.\""
+      ]
+    },
+    "gaFCAskAroundKapteynBarProfit": {
+      "en": "$gaFC_KBAHeOrShe shrugs. \"It's long-term planning, y'see. If you show up asking questions, it confirms that my customer made a wise purchase. Comes up they need to find something out, they come back to me.\"\n\n\"Long-term planning, my friend. That's the difference between these deadbeat pirate lackeys and myself. I'm going to big places.\"",
+      "vi": "Kẻ đó nhún vai. \"Tính toán dài hạn thôi, hiểu không. Nếu ngươi tìm tới hỏi han, điều đó càng khẳng định khách hàng của tôi đã đầu tư khôn ngoan. Sau này họ cần tra cứu chuyện gì, họ lại tìm tôi đầu tiên.\"\n\n\"Tính toán dài hạn, bạn hiền. Đó là điểm khác biệt giữa đám tay sai hải tặc vô dụng này với tôi. Tôi sẽ còn tiến xa.\""
+    },
+    "gaFCAskAroundKapteynBarDone": {
+      "en": "$gaFC_KBAHeOrShe gives an ironic salute, and says \"Look me up, captain. I'll be around if you want to do business.\" $gaFC_KBAHeOrShe turns away and sips $gaFC_KBAhisOrHer drink.",
+      "vi": "Kẻ đó giơ tay chào kiểu châm biếm rồi nói \"Cứ tìm tôi, thuyền trưởng. Tôi lúc nào cũng ở quanh đây nếu ngươi muốn làm ăn.\" Nói rồi, kẻ đó quay đi, tiếp tục nhâm nhi ly rượu."
+    },
+    "gaFCAskAroundKapteynBarMore": {
+      "en": "$gaFC_KBAHeOrShe sighs. \"Maybe. Look, this is a business. It's ... I'll need something more if I'm going to tell you this. $gaFC_kapteynBarBribeCost credits.\"\n\n$gaFC_KBAHeOrShe taps at $gaFC_KBAhisOrHer datapad and holds it out for you to confirm the transaction with your own.",
+      "vi": "Một tiếng thở dài khẽ vang lên. \"Có thể. Nghe này, đây là chuyện làm ăn. Nó... tôi sẽ cần thêm chút gì đó nếu muốn tiết lộ chuyện này. $gaFC_kapteynBarBribeCost Credits.\"\n\nChiếc datapad được gõ vài cái rồi đưa ra trước mặt bạn để xác nhận giao dịch bằng thiết bị của bạn.",
+      "opts_en": [
+        "Pay the credits",
+        "\"I'll figure it out myself. Enjoy your drink.\""
+      ],
+      "opts_vi": [
+        "Trả Credits",
+        "\"Tôi sẽ tự xoay xở. Thưởng thức ly rượu nhé.\""
+      ]
+    },
+    "gaFCKapteynBarBribe": {
+      "en": "\"Now you didn't hear this from me - because I don't mess with Pathers. They're all crazy. Don't care about credits one bit. Or they do, demanding tithes for this or that infraction against their Ludd-bedamned rules, but I just can't get a read on 'em.\"\n\n\"There's a cell of them infiltrating Laicaille Habitat. Going after Coureuse, I gathered. Nothing else there worth the trouble.\"",
+      "vi": "\"Giờ thì, ngươi không nghe chuyện này từ tôi đâu đấy - vì tôi không dây với Pathers. Chúng điên hết cả rồi. Chẳng thèm màng tới Credits một xu nào. Hoặc có lúc chúng lại đòi tiền thuế cho đủ thứ tội lỗi gì đó chống lại những quy tắc chết tiệt của Ludd mà chúng đặt ra, nói chung tôi không thể nào đoán được chúng.\"\n\n\"Có một tổ hoạt động của chúng đang thâm nhập vào Laicaille Habitat. Tôi đoán là nhắm vào Coureuse. Ở đó chẳng còn gì khác bõ công chúng mò tới đâu.\"",
+      "opts_en": [
+        "\"Do you have proof? Documentation?\""
+      ],
+      "opts_vi": [
+        "\"Có bằng chứng không? Tài liệu gì đó?\""
+      ]
+    },
+    "gaFCKapteynBarBribe1": {
+      "en": "\"Um. Look.\" $gaFC_KBAHeOrShe goes into damage control mode, \"Like I said, I don't mess with Pathers. I found their operation, but I didn't dig. I didn't charge you that much, see? You've got the bodyguards and heavily armed $shipOrFleet, I'm just some thawed-out space-meat trying to make a living.\"\n\n$gaFC_KBAHeOrShe takes a deep breath, then says \"Look, I'm sorry it's not better info. But I'm not going there. Maybe if you ask around you can get their attention - they have a goal, they won't just pop you in a corridor and attract unnecessary attention. Find out how they're communicating with home base, maybe. These Pathers, they're all recent. They've got to be coordinating with leadership somehow.\"\n\n\"Now please.\" $gaFC_KBAHeOrShe finishes the drink in one big gulp, \"Good-bye and good luck.\" $gaFC_KBAHeOrShe stands, and makes for an exit.",
+      "vi": "\"Ừm. Nghe này.\" Kẻ đó vội vàng chữa cháy, \"Như tôi đã nói, tôi không dây với Pathers. Tôi phát hiện ra vụ hoạt động của chúng, nhưng tôi không đào sâu. Tôi cũng đâu có tính giá cao cho ngươi đâu, thấy không? Ngươi có vệ sĩ và $shipOrFleet trang bị tận răng, còn tôi chỉ là một mảng thịt vũ trụ mới rã đông đang cố kiếm sống thôi.\"\n\nHít sâu một hơi, kẻ đó nói tiếp, \"Nghe này, tôi tiếc là không có thông tin tốt hơn. Nhưng tôi không định bước chân vào vùng đó đâu. Biết đâu nếu ngươi hỏi han quanh đó thì sẽ thu hút được sự chú ý của chúng - chúng có mục tiêu, sẽ không tự dưng bắn chết người ngay giữa hành lang để chuốc lấy sự chú ý thừa thãi đâu. Thử tìm xem chúng liên lạc với căn cứ mẹ bằng cách nào xem. Đám Pathers này đều mới tới đây cả. Chúng kiểu gì cũng phải phối hợp với cấp lãnh đạo bằng cách nào đó.\"\n\n\"Giờ thì xin phép.\" Ly rượu được dốc cạn trong một hơi, \"Tạm biệt và chúc may mắn.\" Kẻ đó đứng dậy, đi thẳng về phía lối ra.",
+      "opts_en": [
+        "Turn back to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quầy bar"
+      ]
+    },
+    "gaFCLaicailleCommanderBother": {
+      "opts_en": [
+        "\"I'm looking for Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Scylla Coureuse.\""
+      ]
+    },
+    "gaFCLaicailleCommanderBother2": {
+      "en": "\"I don't know anyone by the name. If this query does not concern station business, I'm going to become very disappointed, captain,\" $heOrShe glances at a readout, \"Whoever you are.\"",
+      "vi": "\"Tôi không biết ai có cái tên đó. Nếu câu hỏi này không liên quan đến công vụ của trạm thì tôi sẽ rất thất vọng đấy, thuyền trưởng,\" ánh mắt liếc qua bảng thông số, \"Dù ngươi là ai đi nữa.\"",
+      "opts_en": [
+        "\"This is very important.\" (explain)",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chuyện này rất quan trọng.\" (giải thích)",
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCLaicailleCommanderBother2PL": {
+      "en": "\"I don't know anyone by the name. If this query does not concern station business then...\" $HeOrShe glances at a readout. \"Demarchon.\"\n\n$HisOrHer tone becomes somewhat more respectful. \"$PlayerSirOrMadam. This is Laicaille. We try to handle our own business and not get involved in yours.\"",
+      "vi": "\"Tôi không biết ai có cái tên đó. Nếu câu hỏi này không liên quan đến công vụ của trạm thì...\" Ánh mắt liếc qua bảng thông số. \"Demarchon.\"\n\nGiọng điệu trở nên tôn trọng hơn đôi chút. \"$PlayerSirOrMadam. Đây là Laicaille. Chúng tôi cố gắng tự lo việc của mình và không xen vào chuyện của ngài.\"",
+      "opts_en": [
+        "\"This is very important.\" (explain)",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chuyện này rất quan trọng.\" (giải thích)",
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCLaicailleCommanderBother3": {
+      "en": "The $post holds up $hisOrHer hand to stop you before you can even lay the groundwork.\n\n\"A wonderful story, I'm sure. Unfortunately I am very busy looking after the safety of this station and the surrounding volume. Between Pathers, pirates, and imaginative independent operators, the few resources given to me by the League are stretched very thin indeed. If you want to help, pay your tariffs, keep your transponder on, and stay out of trouble, thank-you captain.\"\n\nThere is barely a moment between the end of $hisOrHer speech and termination of the comms link.",
+      "vi": "Vị $post giơ tay ra hiệu dừng lại trước khi bạn kịp mở lời đặt vấn đề.\n\n\"Một câu chuyện tuyệt vời, tôi chắc chắn thế. Tiếc là tôi đang rất bận lo an ninh cho trạm này và vùng không gian lân cận. Giữa đám Pathers, hải tặc, và những tay lái buôn độc lập đầy sáng tạo, chút nguồn lực ít ỏi mà League cấp cho tôi đã bị kéo căng hết mức rồi. Nếu ngươi muốn giúp thì hãy nộp thuế, bật Transponder lên, và đừng gây rắc rối, cảm ơn thuyền trưởng.\"\n\nVừa dứt lời, đường truyền liên lạc gần như bị ngắt ngay lập tức.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCLaicailleCommanderBother3PL": {
+      "en": "The $post holds up $hisOrHer hand, stopping you before you begin. \"Please, demarchon.\"\n\n\"Unfortunately I am very busy looking after the safety of this station and the surrounding volume. Between Pathers, pirates, and imaginative independent operators, the few resources given to me by the League are stretched thin.\"\n\nA pause. Then, giving you a apologetic look $heOrShe says, \"If you want to make an official inquiry... talk to the archon. You'll find them in the comm directory.\"",
+      "vi": "Vị $post giơ tay ra hiệu dừng lại trước khi bạn bắt đầu. \"Xin thứ lỗi, demarchon.\"\n\n\"Tiếc là tôi đang rất bận lo an ninh cho trạm này và vùng không gian lân cận. Giữa đám Pathers, hải tặc, và những tay lái buôn độc lập đầy sáng tạo, chút nguồn lực ít ỏi mà League cấp cho tôi đã bị kéo căng hết mức rồi.\"\n\nMột khoảng lặng. Rồi với ánh mắt đầy ái ngại, lời nói vang lên, \"Nếu ngài muốn đặt một câu hỏi chính thức... hãy nói chuyện với archon. Ngài sẽ tìm thấy họ trong danh bạ liên lạc.\""
+    },
+    "gaFCLaicailleNavarchBother": {
+      "opts_en": [
+        "\"I'm looking for Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Scylla Coureuse.\""
+      ]
+    },
+    "gaFCLaicailleNavarchBother2": {
+      "en": "\"Hmm, no ship by that name has come through recently,\" $heOrShe taps at a console.\n\n\"No, I'm afraid not. I don't believe I can help you find your lost ship, captain.\"",
+      "vi": "\"Hmm, gần đây không có con tàu nào mang tên đó đi qua,\" bàn phím bảng điều khiển vang tiếng gõ khẽ.\n\n\"Không, tôi e là không có. Tôi không nghĩ mình có thể giúp ngươi tìm con tàu mất tích đó đâu, thuyền trưởng.\"",
+      "opts_en": [
+        "\"No, I'm not looking for a ship. She's a person.\"",
+        "\"Um. Thank you for your time.\""
+      ],
+      "opts_vi": [
+        "\"Không, tôi không tìm tàu. Bà ấy là một người.\"",
+        "\"Ừm. Cảm ơn đã dành thời gian.\""
+      ]
+    },
+    "gaFCLaicailleNavarchBother3": {
+      "en": "$HeOrShe looks up at you. \"Ah, of course. You'll want to query the station's public comm directory. Good day, citizen. Stay vigilant!\"\n\nBefore you can respond, the comm link terminates and you find yourself staring at the crest of the Persean League Fleet.",
+      "vi": "Ánh mắt ngước lên nhìn bạn. \"À, tất nhiên rồi. Ngươi sẽ muốn tra cứu danh bạ liên lạc công cộng của trạm. Chúc một ngày tốt lành, công dân. Hãy luôn cảnh giác!\"\n\nBạn chưa kịp đáp thì đường truyền đã ngắt, để lại trước mặt bạn là huy hiệu của Persean League Fleet.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCLaicailleQuartermasterBother": {
+      "opts_en": [
+        "\"I'm looking for a Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người tên Scylla Coureuse.\""
+      ]
+    },
+    "gaFCLaicailleQuartermasterBother2": {
+      "en": "\"Oh, is that right? What is it, more black boxes to deliver to a 'need-to-know' location, and you need me to override station protocol?\"\n\n\"Written orders.\" $HeOrShe swipes with $hisOrHer hand to underline the point. \"No exceptions. I told you people this before. If anything goes wrong during intra-station transport of Ludd-knows-what you people are stowing away in your secret warehouse, it'll be my head in the airlock.\"",
+      "vi": "\"Ồ, vậy à? Lại chuyện gì nữa đây, thêm mấy cái hộp đen cần giao tới một địa điểm 'cần biết' và muốn tôi vượt rào quy trình của trạm chứ gì?\"\n\n\"Lệnh bằng văn bản.\" Bàn tay phẩy mạnh để nhấn mạnh. \"Không ngoại lệ. Tôi đã bảo mấy người chuyện này trước đây rồi. Nếu có bất cứ sự cố gì xảy ra khi vận chuyển nội bộ với cái thứ Ludd mới biết đó mấy người cất trong nhà kho bí mật, đầu tôi sẽ là thứ nằm ngoài cửa khoang khí đấy.\"",
+      "opts_en": [
+        "\"Right, of course. I'll be back with those.\"",
+        "\"Wait, what's this about a secret warehouse?\"",
+        "\"I'm going to have to insist!\" (bluff)"
+      ],
+      "opts_vi": [
+        "\"Phải rồi, tất nhiên. Tôi sẽ quay lại cùng văn bản.\"",
+        "\"Khoan đã, nhà kho bí mật nào cơ?\"",
+        "\"Tôi bắt buộc phải yêu cầu!\" (lừa gạt)"
+      ]
+    },
+    "gaFCLaicailleQuartermasterBother3": {
+      "en": "The $post looks at you almost apologetically. Almost.\n\n\"Not with that crew, huh? Good. You should have received customs and tariff forms automatically. Did you have some other business with my office?\"",
+      "vi": "Vị $post nhìn bạn với vẻ gần như ái ngại. Gần như thôi.\n\n\"Không phải cùng đám đó hả? Tốt. Chắc hẳn bạn đã nhận được tờ khai hải quan và thuế quan tự động rồi. Bạn còn việc gì khác với văn phòng của tôi không?\""
+    },
+    "gaFCLaicailleQuartermasterBother4": {
+      "en": "\"No exceptions,\" $HeOrShe says pointedly, then shuts off $hisOrHer end of the link, leaving you staring at the crest of Laicaille Habitat.",
+      "vi": "\"Không ngoại lệ,\" giọng nói nhấn mạnh từng chữ, rồi tắt phụt đầu dây bên kia, để lại bạn nhìn chằm chằm vào huy hiệu của Laicaille Habitat.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCArchonContactAfter": {
+      "en": "Your connection request stalls on the archon's symbol of office, returning only generic out-of-office text.",
+      "vi": "Yêu cầu kết nối của bạn dừng lại ở biểu tượng chức vụ của archon, chỉ trả về một thông báo vắng mặt chung chung.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCArchonSearchHubOptionPL": {
+      "opts_en": [
+        "\"I'm a fellow demarchon of the League. We need to work together.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cũng là một demarchon của League. Chúng ta cần hợp tác.\""
+      ]
+    },
+    "gaFCArchonSearchHubOption": {
+      "opts_en": [
+        "\"I'm looking for Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm Scylla Coureuse.\""
+      ]
+    },
+    "gaFCArchonSearchHubOption2": {
+      "opts_en": [
+        "\"Do you know anything about the Galatia incident?\""
+      ],
+      "opts_vi": [
+        "\"Ngài có biết gì về sự cố Galatia không?\""
+      ]
+    },
+    "gaFCArchonSearchHubOption3": {
+      "opts_en": [
+        "\"I know Coureuse is on this station and I can prove it.\""
+      ],
+      "opts_vi": [
+        "\"Tôi biết Coureuse đang ở trên trạm này và tôi có thể chứng minh.\""
+      ]
+    },
+    "gaFCArchonSearchHubOption4": {
+      "opts_en": [
+        "\"Archon. Let's talk about Coureuse, and the evidence you require...\""
+      ],
+      "opts_vi": [
+        "\"Archon. Hãy nói về Coureuse, và bằng chứng mà ngài yêu cầu...\""
+      ]
+    },
+    "gaFCArchonSearchHubOptionLeave": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCArchonSearchHubOptionDEV": {
+      "opts_en": [
+        "DEV set various PL flags"
+      ],
+      "opts_vi": [
+        "DEV đặt các cờ PL"
+      ]
+    },
+    "gaFCArchonSearchHubOptionDEV2": {
+      "en": "Set the following:\nplayer.isLeagueMember = true\nplayer.didWhyPLharassingTalk = true\nplayer.metReynardHannan = true\nplayer.payingHouseHannan = true\nplayer.toldReynardVoteHimOut = true\nplayer.toldReynardHeWastesHumanLife = true\nplayer.hasGoodPLMembershipDeal = true",
+      "vi": "Set the following:\nplayer.isLeagueMember = true\nplayer.didWhyPLharassingTalk = true\nplayer.metReynardHannan = true\nplayer.payingHouseHannan = true\nplayer.toldReynardVoteHimOut = true\nplayer.toldReynardHeWastesHumanLife = true\nplayer.hasGoodPLMembershipDeal = true"
+    },
+    "gaFCarchonAskDemarchon": {
+      "en": "\"Demarchon.\" $HisOrHer eyes are fixed on you now. \n\n\"Look. I respect your office, and the ideals of the League, the true ideals...\" $HeOrShe trails off with a sigh. \"I've heard that line before, is what I am saying.\"\n\n$PersonName takes a deep breath.\n\n\"Laicaille Habitat is not a large polity, nor a powerful one. And we've got lots of problems. Pirates, Pathers... meddling gens sniffing around for weakness to exploit. From where I'm sitting, I don't know what makes you any different. Perhaps you're working for them.\"",
+      "vi": "\"Demarchon.\" Ánh mắt đầy dò xét ghim chặt vào bạn.\n\n\"Nghe này. Tôi tôn trọng chức vụ của ngài, và những lý tưởng của League, những lý tưởng đích thực...\" Giọng nói đứt đoạn trong một tiếng thở dài. \"Tôi đã nghe câu đó quá nhiều lần rồi, ý tôi là vậy.\"\n\n$PersonName hít một hơi sâu.\n\n\"Laicaille Habitat không phải một chính thể lớn, cũng chẳng hùng mạnh gì. Mà chúng tôi thì có hàng tá vấn đề. Hải tặc, Pathers... đám gens xoi mói cứ quanh quẩn đánh hơi sơ hở để khai thác. Ở vị trí của tôi, tôi không biết ngài có gì khác biệt. Biết đâu ngài đang làm việc cho chúng.\""
+    },
+    "gaFCarchonAskDemarchonAgain": {
+      "en": "\"Demarchon,\" $heOrShe says. \"This again.\"\n\n\"You may have fine words for me, but words don't keep Laicaille Habitat free.\"",
+      "vi": "\"Demarchon,\" lời nói vang lên. \"Lại chuyện này nữa sao.\"\n\n\"Ngài có thể dành cho tôi những lời hay ý đẹp, nhưng lời nói không giữ được tự do cho Laicaille Habitat.\""
+    },
+    "gaFCarchonAskDemarchonAgainNo": {
+      "en": "\"With all due respect to your office, demarchon, we discussed this,\" $heOrShe says.\n\n\"If you need help, I suggest you ask the great Reynard Hannan. I'm sure he'll drop everything to assist the demarchon of a 'minor polity'.\"\n\n\"I have... a meeting.\" $HeOrShe looks aside. \"Burn bright.\"",
+      "vi": "\"Với tất cả sự tôn trọng dành cho chức vụ của ngài, demarchon, chúng ta đã bàn chuyện này rồi,\" archon nói.\n\n\"Nếu cần giúp đỡ, tôi đề nghị ngài tìm đến ngài Reynard Hannan vĩ đại. Tôi chắc hẳn ông ta sẽ bỏ hết mọi việc để hỗ trợ demarchon của một 'chính thể nhỏ bé'.\"\n\n\"Tôi có... một cuộc họp.\" Ánh mắt quay sang một bên. \"Burn bright.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCarchonAskDemarchonOptsC": {
+      "opts_en": [
+        "\"Have you ever met Reynard Hannan?\""
+      ],
+      "opts_vi": [
+        "\"Ngài từng gặp Reynard Hannan chưa?\""
+      ]
+    },
+    "gaFCarchonAskDemarchonOptsB": {
+      "opts_en": [
+        "\"I understand. The Persean League blockaded my colonies to force me to join.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu. Persean League đã phong tỏa thuộc địa để ép tôi gia nhập.\""
+      ]
+    },
+    "gaFCarchonAskDemarchonOptsBack": {
+      "opts_en": [
+        "\"I'm sorry you feel that way. Let's discuss something else.\""
+      ],
+      "opts_vi": [
+        "\"Tôi rất tiếc khi ngài nghĩ vậy. Hãy bàn chuyện khác.\""
+      ]
+    },
+    "gaFCarchonAskDemOptsOutsel": {
+      "en": "\"Let's,\" $heOrShe says.",
+      "vi": "\"Vậy thì bàn đi,\" archon đáp."
+    }
+  }
+}

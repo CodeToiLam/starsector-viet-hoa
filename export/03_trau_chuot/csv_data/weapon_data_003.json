@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "source": "data/weapons/weapon_data.csv",
+    "mode": "polish_current",
+    "part": "weapon_data_003",
+    "count": 92
+  },
+  "items": {
+    "weapon_data.csv::guardian::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::guardian::customPrimary": {
+      "en": "When all sub-beams impact a target in close proximity to each other, the spalling effect produces an explosion that deals up to 100 points of fragmentation damage to other nearby targets.",
+      "vi": "Khi tất cả các tia phụ cùng đánh trúng mục tiêu sát nhau, hiệu ứng vỡ mảnh tạo ra một vụ nổ gây tối đa 100 điểm sát thương phân mảnh lên các mục tiêu lân cận khác."
+    },
+    "weapon_data.csv::tachyonlance::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::tachyonlance::customPrimary": {
+      "en": "Hits on hull or armor frequently arc to weapons and engines, dealing extra EMP and energy damage. Hits on shields have a chance to generate a shield-penetrating arc based on the target's hard flux level.",
+      "vi": "Đòn trúng thân tàu hoặc giáp thường xuyên phóng hồ quang sang vũ khí và động cơ, gây thêm sát thương EMP và năng lượng. Đòn trúng khiên có tỷ lệ tạo hồ quang xuyên khiên dựa trên mức hard Flux của mục tiêu."
+    },
+    "weapon_data.csv::gigacannon::primaryRoleStr": {
+      "en": "Strike",
+      "vi": "Đột kích"
+    },
+    "weapon_data.csv::minipulser::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::shockrepeater::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::shockrepeater::customPrimary": {
+      "en": "Fires an EMP arc at the nearest target close to the weapon's current facing. The arc always hits.",
+      "vi": "Phóng một hồ quang EMP vào mục tiêu gần nhất ở hướng nòng vũ khí đang chĩa tới. Hồ quang luôn trúng đích."
+    },
+    "weapon_data.csv::shockrepeater::accuracyStr": {
+      "en": "Perfect",
+      "vi": "Hoàn hảo"
+    },
+    "weapon_data.csv::riftlance::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::riftbeam::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::riftbeam::customPrimary": {
+      "en": "Creates space-time rifts along the beam length, targeted at nearby enemy missiles and fighters. Each rift deals up to %s energy damage to nearby targets.",
+      "vi": "Tạo ra các vết nứt không-thời gian dọc theo chiều dài tia sáng, nhắm vào tên lửa và Fighter địch gần đó. Mỗi vết nứt gây tối đa %s sát thương năng lượng lên các mục tiêu lân cận."
+    },
+    "weapon_data.csv::cryoflux::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::cryoblaster::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::disintegrator::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::disintegrator::customPrimary": {
+      "en": "Each shot deals an additional 1000 damage to armor over 10 seconds. This damage is not reduced by armor, and, when hitting fighters, can leak through to hull once armor is stripped.",
+      "vi": "Mỗi phát bắn gây thêm 1000 sát thương lên giáp trong 10 giây. Sát thương này không bị giáp giảm trừ, và khi bắn trúng Fighter có thể xuyên vào thân tàu ngay khi giáp bị bóc sạch."
+    },
+    "weapon_data.csv::disintegrator::accuracyStr": {
+      "en": "Spread Pattern",
+      "vi": "Tản đạn"
+    },
+    "weapon_data.csv::riftcascade::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::riftcascade::customPrimary": {
+      "en": "Creates space-time rifts on impact. More rifts are spawned when the beam is fired at short range. Each rift deals between %s and %s energy damage to nearby targets, with successive rifts dealing more damage.",
+      "vi": "Tạo ra các vết nứt không-thời gian khi trúng đích. Bắn ở tầm gần sẽ tạo nhiều vết nứt hơn. Mỗi vết nứt gây từ %s đến %s sát thương năng lượng lên các mục tiêu lân cận, với các vết nứt kế tiếp gây sát thương lớn hơn."
+    },
+    "weapon_data.csv::vpdriver::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::vpdriver::customPrimary": {
+      "en": "Shots may lose cohesion and dissolve. %s of the shots reach half the maximum range and %s of the shots reach full range.",
+      "vi": "Phát bắn có thể mất kết dính và tan rã. %s số phát bắn đạt nửa tầm bắn tối đa và %s số phát bắn đạt tầm bắn tối đa."
+    },
+    "weapon_data.csv::realitydisruptor::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::realitydisruptor::customPrimary": {
+      "en": "Projectile fires EMP arcs at nearby enemy targets while traveling. The damage shown is for the EMP arcs, the projectile itself does not deal damage and will pass over ships. Weapon and engine repairs take %s longer for %s seconds on affected ships.",
+      "vi": "Viên đạn phóng hồ quang EMP vào các mục tiêu địch lân cận trong khi bay. Sát thương hiển thị là của các hồ quang EMP, bản thân viên đạn không gây sát thương và sẽ bay vượt qua các tàu. Thời gian sửa chữa vũ khí và động cơ bị kéo dài thêm %s trong %s giây trên các tàu chịu ảnh hưởng."
+    },
+    "weapon_data.csv::amsrm::primaryRoleStr": {
+      "en": "Anti Small Craft",
+      "vi": "Chống Tàu nhỏ"
+    },
+    "weapon_data.csv::amsrm::speedStr": {
+      "en": "Extremely Fast",
+      "vi": "Cực nhanh"
+    },
+    "weapon_data.csv::amsrm::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::resonatormrm::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::resonatormrm::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::resonatormrm::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::rifttorpedo::primaryRoleStr": {
+      "en": "Guided Torpedo",
+      "vi": "Ngư lôi Dẫn đường"
+    },
+    "weapon_data.csv::rifttorpedo::speedStr": {
+      "en": "Slow",
+      "vi": "Chậm"
+    },
+    "weapon_data.csv::rifttorpedo::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::swarm_launcher::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::swarm_launcher::customPrimary": {
+      "en": "Requires the %s hullmod and uses %s fragments per swarm launched. Can control up to %s swarms concurrently, but will wait to launch new swarms until the existing ones are depleted.",
+      "vi": "Yêu cầu hullmod %s và tiêu thụ %s mảnh vỡ mỗi bầy phóng ra. Có thể điều khiển tối đa %s bầy cùng lúc, nhưng sẽ chờ tới khi các bầy hiện tại cạn kiệt mới phóng bầy mới."
+    },
+    "weapon_data.csv::swarm_launcher::customAncillary": {
+      "en": "This weapon can not be fired manually and will always launch swarms as soon as it is possible to do so.",
+      "vi": "Vũ khí này không thể bắn thủ công và sẽ luôn phóng các bầy mảnh vỡ ngay khi có thể."
+    },
+    "weapon_data.csv::seeker_fragment::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::seeker_fragment::customPrimary": {
+      "en": "Requires the %s hullmod and uses %s fragments per shot.",
+      "vi": "Yêu cầu hullmod %s và tiêu thụ %s mảnh vỡ mỗi phát bắn."
+    },
+    "weapon_data.csv::seeker_fragment::speedStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::seeker_fragment::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::kinetic_fragments::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::kinetic_fragments::customPrimary": {
+      "en": "Requires the %s hullmod and uses %s fragments per shot. Secondary fragments deal %s kinetic damage per impact.",
+      "vi": "Yêu cầu hullmod %s và tiêu thụ %s mảnh vỡ mỗi phát bắn. Các mảnh vỡ thứ cấp gây %s sát thương động năng mỗi lần va chạm."
+    },
+    "weapon_data.csv::kinetic_fragments::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::kinetic_fragments::trackingStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::unstable_fragment::primaryRoleStr": {
+      "en": "Anti Fighter (Area)",
+      "vi": "Chống Fighter (Diện rộng)"
+    },
+    "weapon_data.csv::unstable_fragment::customPrimary": {
+      "en": "Requires the %s hullmod and uses %s fragment per shot. Unguided after a brief initial aiming stage.",
+      "vi": "Yêu cầu hullmod %s và tiêu thụ %s mảnh vỡ mỗi phát bắn. Không dẫn đường sau giai đoạn ngắm ban đầu ngắn ngủi."
+    },
+    "weapon_data.csv::unstable_fragment::speedStr": {
+      "en": "Very Slow",
+      "vi": "Rất chậm"
+    },
+    "weapon_data.csv::unstable_fragment::trackingStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::devouring_swarm::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::devouring_swarm::customPrimary": {
+      "en": "Requires the %s hullmod and at least %s fragments per shot. Deals no damage vs shields.",
+      "vi": "Yêu cầu hullmod %s và tối thiểu %s mảnh vỡ mỗi phát bắn. Không gây sát thương lên khiên."
+    },
+    "weapon_data.csv::devouring_swarm::speedStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::devouring_swarm::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::devouring_swarm::customAncillary": {
+      "en": "A swarm of fragments attacks the target, eating through its armor and dismantling the hull once it's exposed, creating new fragments that return to the launching ship's swarm.",
+      "vi": "Một bầy mảnh vỡ lao vào tấn công mục tiêu, gặm xuyên lớp giáp và xé rã thân tàu khi nó bị lộ ra, đồng thời tạo ra các mảnh vỡ mới quay trở về bầy của tàu phóng."
+    },
+    "weapon_data.csv::voltaic_discharge::primaryRoleStr": {
+      "en": "Point Defense",
+      "vi": "Phòng thủ điểm"
+    },
+    "weapon_data.csv::voltaic_discharge::customPrimary": {
+      "en": "Requires the %s hullmod and at least %s active fragments. Fires a barrage of EMP arcs at nearby targets. The arcs always hit.",
+      "vi": "Yêu cầu hullmod %s và tối thiểu %s mảnh vỡ đang hoạt động. Phóng một loạt hồ quang EMP vào các mục tiêu lân cận. Các hồ quang luôn trúng đích."
+    },
+    "weapon_data.csv::voltaic_discharge::accuracyStr": {
+      "en": "Perfect",
+      "vi": "Hoàn hảo"
+    },
+    "weapon_data.csv::neutron_torpedo::primaryRoleStr": {
+      "en": "Anti Shield Torpedo",
+      "vi": "Ngư lôi Phá Khiên"
+    },
+    "weapon_data.csv::neutron_torpedo::speedStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::neutron_torpedo::trackingStr": {
+      "en": "Limited",
+      "vi": "Hạn chế"
+    },
+    "weapon_data.csv::light_mass_driver::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::heavy_mass_driver::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::neoferric_quadcoil::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::voltaic_cannon::primaryRoleStr": {
+      "en": "Suppression",
+      "vi": "Chế áp"
+    },
+    "weapon_data.csv::voltaic_cannon::customPrimary": {
+      "en": "Hits on hull or armor generate a large number of EMP arcs. Hits on shields have a chance to generate shield-penetrating EMP arcs based on the target's hard flux level.",
+      "vi": "Đòn trúng thân tàu hoặc giáp tạo ra lượng lớn hồ quang EMP. Đòn trúng khiên có tỷ lệ tạo các hồ quang EMP xuyên khiên dựa trên mức hard Flux của mục tiêu."
+    },
+    "weapon_data.csv::voidblaster::primaryRoleStr": {
+      "en": "Anti Armor",
+      "vi": "Chống Giáp"
+    },
+    "weapon_data.csv::voidblaster::customPrimary": {
+      "en": "Deals %s damage to shields, despite not being a beam weapon.",
+      "vi": "Gây %s sát thương lên khiên, dù không phải vũ khí tia."
+    },
+    "weapon_data.csv::pseudoparticle_jet::primaryRoleStr": {
+      "en": "Anti Shield",
+      "vi": "Phá Khiên"
+    },
+    "weapon_data.csv::assaying_rift::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::assaying_rift::customPrimary": {
+      "en": "When impacting hull or armor, heals one of the Shrouded Dweller projections on the battlefield for 1000 points.",
+      "vi": "Khi đánh trúng thân tàu hoặc giáp, hồi phục 1000 điểm cho một trong các hình chiếu Shrouded Dweller trên chiến trường."
+    },
+    "weapon_data.csv::assaying_rift::speedStr": {
+      "en": "Slow",
+      "vi": "Chậm"
+    },
+    "weapon_data.csv::assaying_rift::trackingStr": {
+      "en": "Excellent",
+      "vi": "Xuất sắc"
+    },
+    "weapon_data.csv::assaying_rift::customAncillary": {
+      "en": "A poorly understood property inherent to space-time inhibits the formation of more than 10 total active rifts for all weapons on the battlefield. This limitation does not apply to the Shrouded Dweller.",
+      "vi": "Một đặc tính khó hiểu vốn có của không-thời gian ngăn cản sự hình thành quá 10 vết nứt đang hoạt động trên toàn chiến trường cho mọi loại vũ khí. Giới hạn này không áp dụng với Shrouded Dweller."
+    },
+    "weapon_data.csv::rift_lightning::primaryRoleStr": {
+      "en": "General / Point Defense",
+      "vi": "Đa dụng / Phòng thủ điểm"
+    },
+    "weapon_data.csv::rift_lightning::customPrimary": {
+      "en": "Fires an EMP arc at the target and opens a rift that deals damage in an area around the point of impact. The arc may miss depending on exactly where the weapon is pointing, and can pass over friendly ships.",
+      "vi": "Phóng một hồ quang EMP vào mục tiêu và mở một vết nứt gây sát thương diện rộng quanh điểm va chạm. Hồ quang có thể bắn trượt tùy vào hướng chĩa chính xác của vũ khí, và có thể bay xuyên qua tàu đồng minh."
+    },
+    "weapon_data.csv::rift_lightning::accuracyStr": {
+      "en": "Perfect",
+      "vi": "Hoàn hảo"
+    },
+    "weapon_data.csv::abyssal_glare::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::abyssal_glare::customPrimary": {
+      "en": "Produces explosions that deal up to 100 points of energy damage to all nearby targets, including the one being hit by the beam.",
+      "vi": "Tạo ra các vụ nổ gây tối đa 100 điểm sát thương năng lượng lên mọi mục tiêu gần đó, bao gồm cả mục tiêu đang bị tia bắn trúng."
+    },
+    "weapon_data.csv::inimical_emanation::primaryRoleStr": {
+      "en": "Suppression / Point Defense",
+      "vi": "Chế áp / Phòng thủ điểm"
+    },
+    "weapon_data.csv::inimical_emanation::customPrimary": {
+      "en": "Fires at the nearest target close to the weapon's current facing. Able to target phased ships. Always hits and targets weapons and engines on ships. Hits on hull or armor cause weapon and engine repairs to take %s longer for %s seconds.",
+      "vi": "Bắn vào mục tiêu gần nhất ở hướng nòng vũ khí đang chĩa tới. Có thể nhắm vào tàu đang ở trạng thái Phase. Luôn trúng đích và nhắm vào vũ khí cùng động cơ trên tàu. Đòn trúng thân tàu hoặc giáp khiến thời gian sửa chữa vũ khí và động cơ kéo dài thêm %s trong %s giây."
+    },
+    "weapon_data.csv::inimical_emanation::accuracyStr": {
+      "en": "Perfect",
+      "vi": "Hoàn hảo"
+    },
+    "weapon_data.csv::vortex_launcher::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::vortex_launcher::customPrimary": {
+      "en": "Launches a Shrouded Vortex, which will try to seek out and batter nearby targets and will eventually explode, dealing up to 2000 points of energy damage in an area.",
+      "vi": "Phóng ra một Vòng Xoáy Trùm Phủ (Shrouded Vortex), tự tìm kiếm và nghiền nát các mục tiêu gần đó rồi phát nổ, gây tối đa 2000 điểm sát thương năng lượng trên diện rộng."
+    },
+    "weapon_data.csv::tpc::primaryRoleStr": {
+      "en": "General",
+      "vi": "Đa dụng"
+    },
+    "weapon_data.csv::heavy_adjudicator::primaryRoleStr": {
+      "en": "Anti Armor (Area)",
+      "vi": "Chống Giáp (Diện rộng)"
+    },
+    "weapon_data.csv::heavy_adjudicator::customPrimary": {
+      "en": "Each shell has a proximity fuse and deals damage over a wide area when it explodes.\n\nWill target missiles if no other targets are in range.",
+      "vi": "Mỗi viên đạn có ngòi nổ cận đích và gây sát thương trên diện rộng khi phát nổ.\n\nSẽ nhắm vào tên lửa nếu không còn mục tiêu nào khác trong tầm bắn."
+    },
+    "weapon_data.csv::terminator_missile::primaryRoleStr": {
+      "en": "Missile",
+      "vi": "Tên lửa"
+    },
+    "weapon_data.csv::terminator_missile::speedStr": {
+      "en": "Fast",
+      "vi": "Nhanh"
+    },
+    "weapon_data.csv::terminator_missile::trackingStr": {
+      "en": "Medium",
+      "vi": "Trung bình"
+    },
+    "weapon_data.csv::lidardish::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::novalaser::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::targetinglaser1::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::targetinglaser2::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    },
+    "weapon_data.csv::targetinglaser3::primaryRoleStr": {
+      "en": "Special",
+      "vi": "Đặc biệt"
+    }
+  }
+}

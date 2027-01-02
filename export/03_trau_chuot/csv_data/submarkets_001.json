@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "source": "data/campaign/submarkets.csv",
+    "mode": "polish_current",
+    "part": "submarkets_001",
+    "count": 8
+  },
+  "items": {
+    "submarkets.csv::open_market::name": {
+      "en": "Open\nMarket",
+      "vi": "Chợ\nCông khai"
+    },
+    "submarkets.csv::open_market::desc": {
+      "en": "The open market. Only legal goods may be traded here, and transactions are subject to tariffs. More goods are available when stability is high.\n\nSelling enough of a commodity will temporarily resolve a shortage.",
+      "vi": "Chợ công khai. Chỉ giao dịch hàng hợp pháp và phải chịu thuế. Độ ổn định càng cao, hàng hóa càng phong phú.\n\nBán đủ một mặt hàng sẽ tạm thời giải quyết tình trạng khan hiếm."
+    },
+    "submarkets.csv::black_market::name": {
+      "en": "Black\nMarket",
+      "vi": "Chợ\nĐen"
+    },
+    "submarkets.csv::black_market::desc": {
+      "en": "The black market. Anything and everything can be bought or sold, and there are no tariffs. More goods are available when stability is low.\n\nSelling enough of a commodity will temporarily resolve a shortage.\n\nBlack market transactions may catch the eye of authorities, resulting in cargo scans and reduced faction standing, unless the trades are carried out with the transponder turned off.\n\nEngaging in legitimate trade as a \"cover\" also reduces the probability of attracting the attention of authorities.",
+      "vi": "Chợ đen. Mua bán đủ mọi thứ và không mất thuế. Độ ổn định càng thấp, hàng hóa càng nhiều.\n\nBán đủ một mặt hàng sẽ tạm thời giải quyết tình trạng khan hiếm.\n\nGiao dịch chợ đen dễ lọt vào mắt nhà chức trách, dẫn đến bị soi hàng và mất uy tín với phe cai quản - trừ khi bạn tắt máy phát tín hiệu (Transponder).\n\nKết hợp mua bán hợp pháp làm \"bình phong\" cũng giúp giảm nguy cơ bị chú ý."
+    },
+    "submarkets.csv::storage::name": {
+      "en": "Storage",
+      "vi": "Kho lưu trữ"
+    },
+    "submarkets.csv::storage::desc": {
+      "en": "Storage space for ships and cargo.",
+      "vi": "Kho chứa riêng dành cho tàu và hàng hóa của bạn."
+    },
+    "submarkets.csv::generic_military::desc": {
+      "en": "Trade with $theFaction military base.\n\nWeapons and other military hardware can be bought and sold here even if they're illegal on the open market. A commission and better standing with $theFaction results in higher-grade hardware being available.\n\nWill buy locally illegal goods as part of a no-questions-asked buyback program.\n\nSelling enough of a commodity will temporarily resolve a shortage.",
+      "vi": "Giao dịch với căn cứ quân sự của $theFaction.\n\nVũ khí và trang bị quân sự có thể mua bán tại đây kể cả khi bị cấm ở chợ công khai. Ký hợp đồng ủy nhiệm và có uy tín cao với $theFaction sẽ mở ra nhiều trang bị cao cấp hơn.\n\nNơi đây thu mua cả hàng cấm địa phương theo chính sách không hỏi nguồn gốc.\n\nBán đủ một mặt hàng sẽ tạm thời giải quyết tình trạng khan hiếm."
+    },
+    "submarkets.csv::local_resources::name": {
+      "en": "Resource\nStockpiles",
+      "vi": "Kho\nTài nguyên"
+    }
+  }
+}

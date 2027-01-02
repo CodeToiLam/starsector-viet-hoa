@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "polish_current",
+    "part": "hull_mods_002",
+    "count": 75
+  },
+  "items": {
+    "hull_mods.csv::hardened_subsystems::desc": {
+      "en": "Increases peak operating time for ships that suffer degraded performance from extended deployment by %s.\n\nAlso reduces the rate at which combat readiness degrades by %s.",
+      "vi": "Tăng %s thời gian hoạt động đỉnh (peak time) khi đánh dài.\n\nGiảm %s tốc độ tụt độ sẵn sàng chiến đấu (CR)."
+    },
+    "hull_mods.csv::hardened_subsystems::short": {
+      "en": "Increases peak time, CR degrades more slowly.",
+      "vi": "Tăng peak time, tụt độ sẵn sàng chiến đấu (CR) chậm hơn."
+    },
+    "hull_mods.csv::heavyarmor::name": {
+      "en": "Heavy Armor",
+      "vi": "Giáp Hạng Nặng"
+    },
+    "hull_mods.csv::heavyarmor::desc": {
+      "en": "Increases the ship's armor by %s/%s/%s/%s points, depending on hull size.",
+      "vi": "Tăng %s/%s/%s/%s điểm giáp tùy cỡ thân tàu."
+    },
+    "hull_mods.csv::heavyarmor::short": {
+      "en": "Increases armor.",
+      "vi": "Tăng giáp."
+    },
+    "hull_mods.csv::heavyarmor::sModDesc": {
+      "en": "Reduces the ship's maneuverability by %s.",
+      "vi": "Giảm %s độ cơ động của tàu."
+    },
+    "hull_mods.csv::high_scatter_amp::name": {
+      "en": "High Scatter Amplifier",
+      "vi": "Khuếch Đại Tán Xạ Cao"
+    },
+    "hull_mods.csv::high_scatter_amp::short": {
+      "en": "Reduces beam range; beams deal more damage and apply hard flux to shields.",
+      "vi": "Giảm tầm bắn beam; beam sát thương cao hơn và gây hard Flux lên khiên."
+    },
+    "hull_mods.csv::high_scatter_amp::sModDesc": {
+      "en": "Increases beam weapon damage by an additional %s.",
+      "vi": "Tăng thêm %s sát thương cho vũ khí beam."
+    },
+    "hull_mods.csv::pointdefenseai::name": {
+      "en": "Integrated Point Defense AI",
+      "vi": "AI Phòng Thủ PD"
+    },
+    "hull_mods.csv::pointdefenseai::desc": {
+      "en": "Gives all point-defense weapons the ability to identify - and ignore - decoy flares. In addition, all point-defense weapons get the best possible target leading, regardless of combat readiness, and all damage to missiles is increased by %s. ",
+      "vi": "Mọi vũ khí phòng thủ (PD) tự nhận diện và bỏ qua pháo sáng, ngắm đón đầu mục tiêu chuẩn nhất bất kể độ sẵn sàng chiến đấu (CR), và tăng %s sát thương lên tên lửa."
+    },
+    "hull_mods.csv::pointdefenseai::short": {
+      "en": "PD ignores decoy flares, improved target leading, more damage to missiles.",
+      "vi": "Phòng thủ (PD) bỏ qua pháo sáng, ngắm chuẩn, tăng sát thương lên tên lửa."
+    },
+    "hull_mods.csv::pointdefenseai::sModDesc": {
+      "en": "All small non-missile, non-strike weapons are classified as \"point-defense\", automatically target missiles, and are affected by point-defense stat modifiers.",
+      "vi": "Mọi vũ khí nhỏ (trừ tên lửa và vũ khí công kích) đều thành phòng thủ (PD), tự bắn tên lửa và nhận bonus chỉ số PD."
+    },
+    "hull_mods.csv::targetingunit::name": {
+      "en": "Integrated Targeting Unit",
+      "vi": "Khối Ngắm Tích Hợp"
+    },
+    "hull_mods.csv::targetingunit::desc": {
+      "en": "Extends the range of ballistic and energy weapons by %s/%s/%s/%s, depending on hull size. Cannot work in conjunction with Dedicated Targeting Core.\n\nMost combat ships install either an Integrated Targeting Unit or a Dedicated Targeting Core, with the exception of more specialized variants.",
+      "vi": "Tăng %s/%s/%s/%s tầm bắn của vũ khí đạn đạo và năng lượng tùy cỡ thân tàu. Không thể dùng cùng Lõi Ngắm Chuyên Dụng.\n\nHầu hết tàu chiến lắp Khối Ngắm Tích Hợp hoặc Lõi Ngắm Chuyên Dụng, ngoại trừ các biến thể chuyên biệt hơn."
+    },
+    "hull_mods.csv::targetingunit::short": {
+      "en": "Increases weapon range, more so for larger ships.",
+      "vi": "Tăng tầm bắn vũ khí, mạnh hơn trên tàu lớn."
+    },
+    "hull_mods.csv::nav_relay::name": {
+      "en": "Nav Relay",
+      "vi": "Trạm Dẫn Đường"
+    },
+    "hull_mods.csv::nav_relay::desc": {
+      "en": "When deployed in combat, increases nav rating of your fleet by %s/%s/%s/%s, depending on this ship's hull size.\n\nThe total nav rating of your fleet increases the top speed of your deployed ships.",
+      "vi": "Khi ra trận, cộng %s/%s/%s/%s điểm nav rating cho hạm đội tùy cỡ thân tàu.\n\nTổng nav rating tăng tốc độ tối đa cho mọi tàu đang chiến đấu."
+    },
+    "hull_mods.csv::nav_relay::short": {
+      "en": "Increases top speed of deployed ships.",
+      "vi": "Tăng tốc độ tối đa của tàu ra trận."
+    },
+    "hull_mods.csv::neural_interface::name": {
+      "en": "Neural Interface",
+      "vi": "Giao Diện Thần Kinh"
+    },
+    "hull_mods.csv::neural_interface::desc": {
+      "en": "Links the flagship with another ship, allowing both ships to %s at the same time. As with \"transfer command,\" some skill effects - such as those increasing ammo capacity or combat readiness - do not apply to the other ship.\n\nAlso enables rapid switching between the linked ships without using a shuttle pod. The transfer is instant if the combined deployment points of the ships are %s or less. The destination ship must not be under the command of an officer or an AI core.",
+      "vi": "Kết nối soái hạm với một tàu khác, cho phép cả hai tàu cùng %s một lúc. Tương tự cơ chế \"chuyển giao chỉ huy\", một số hiệu ứng kỹ năng - chẳng hạn như tăng cơ số đạn hay độ sẵn sàng chiến đấu (CR) - sẽ không áp dụng cho tàu còn lại.\n\nCũng cho phép chuyển đổi nhanh giữa hai tàu đã kết nối mà không cần khoang trung chuyển. Việc chuyển quyền lái diễn ra tức thời nếu tổng điểm triển khai (DP) của hai tàu từ %s trở xuống. Tàu đích không được nằm dưới quyền chỉ huy của sĩ quan hay AI Core."
+    },
+    "hull_mods.csv::neural_interface::short": {
+      "en": "Allows rapid switching between ships, resets system cooldown and adds a charge.",
+      "vi": "Đổi tàu lái nhanh, reset hồi chiêu và cộng 1 lượt hệ thống."
+    },
+    "hull_mods.csv::neural_interface::sModDesc": {
+      "en": "Transfers from the ship are always instant, regardless of the deployment point total.",
+      "vi": "Chuyển từ tàu này sang tàu kia luôn tức thời, không quan trọng tổng điểm triển khai (DP)."
+    },
+    "hull_mods.csv::neural_integrator::name": {
+      "en": "Neural Integrator",
+      "vi": "Bộ Tích Hợp Thần Kinh"
+    },
+    "hull_mods.csv::neural_integrator::desc": {
+      "en": "An augmented version of Neural Interface that works with automated ships by enabling direct control of all of the ship's systems via the link and allowing both ships to %s at the same time. As with \"transfer command,\" some skill effects - such as those increasing ammo capacity or combat readiness - do not apply to the other ship.\n\nAlso enables rapid switching between the linked ships without using a shuttle pod. The transfer is instant if the combined deployment points of the ships are %s or less. The destination ship must not be under the command of an officer or an AI core.\n\nThe complexity of the modifications increases the ship's deployment points and supply cost to recover from deployment by %s.",
+      "vi": "Phiên bản nâng cấp của Giao Diện Thần Kinh, tương thích với tàu tự động: kết nối cho phép điều khiển trực tiếp mọi hệ thống của tàu và cả hai tàu cùng %s. Một số hiệu ứng kỹ năng (như tăng sức chứa đạn hoặc CR) không áp dụng cho tàu còn lại.\n\nCó thể chuyển nhanh giữa hai tàu được liên kết mà không cần tàu con. Việc chuyển đổi diễn ra tức thời nếu tổng DP của hai tàu không quá %s. Tàu đích không được do sĩ quan hoặc AI Core điều khiển.\n\nCác cải tiến phức tạp làm tăng DP của tàu và lượng vật tư cần để thu hồi sau khi triển khai thêm %s."
+    },
+    "hull_mods.csv::neural_integrator::short": {
+      "en": "Specialized Neural Interface for automated ships.",
+      "vi": "Phiên bản Giao Diện Thần Kinh chuyên dụng cho tàu tự động."
+    },
+    "hull_mods.csv::neural_integrator::sModDesc": {
+      "en": "Transfers from the ship are always instant, regardless of the deployment point total.",
+      "vi": "Chuyển từ tàu này sang tàu kia luôn tức thời, không quan trọng tổng điểm triển khai (DP)."
+    },
+    "hull_mods.csv::frontemitter::name": {
+      "en": "Shield Conversion - Front",
+      "vi": "Chuyển Đổi Khiên - Trước"
+    },
+    "hull_mods.csv::frontemitter::desc": {
+      "en": "Locks the ship's omni-directional shield emitter to a front-facing position and extends its arc by %s. As with all frontal emitters, the shield will also deploy twice as quickly.",
+      "vi": "Khóa khiên xoay tự do (omni) về phía trước và mở rộng góc khiên thêm %s. Như mọi khiên phía trước, tốc độ bật khiên nhanh gấp đôi."
+    },
+    "hull_mods.csv::frontemitter::short": {
+      "en": "Converts omni shield to front, extends arc.",
+      "vi": "Đổi khiên omni thành khiên trước, mở rộng góc."
+    },
+    "hull_mods.csv::frontemitter::sModDesc": {
+      "en": "Reduces the amount of damage taken by shields by %s.",
+      "vi": "Giảm %s sát thương nhận vào khiên."
+    },
+    "hull_mods.csv::adaptiveshields::name": {
+      "en": "Shield Conversion - Omni",
+      "vi": "Chuyển Đổi Khiên - Toàn Hướng"
+    },
+    "hull_mods.csv::adaptiveshields::desc": {
+      "en": "Converts frontal shields to omni-directional. Reduces the shield's arc by %s.",
+      "vi": "Đổi khiên phía trước sang xoay tự do (omni), đổi lại bị giảm %s góc khiên."
+    },
+    "hull_mods.csv::adaptiveshields::short": {
+      "en": "Converts front shield to omni, reduces arc.",
+      "vi": "Đổi khiên trước thành khiên omni, giảm góc."
+    },
+    "hull_mods.csv::adaptiveshields::sModDesc": {
+      "en": "Negates the shield arc penalty.",
+      "vi": "Xóa bỏ mức phạt bị giảm góc khiên."
+    },
+    "hull_mods.csv::operations_center::name": {
+      "en": "Operations Center",
+      "vi": "Trung Tâm Tác Chiến"
+    },
+    "hull_mods.csv::operations_center::desc": {
+      "en": "Increases the command point recovery rate by %s when installed on the flagship.",
+      "vi": "Tăng %s tốc độ hồi điểm chỉ huy (command point) khi lắp trên soái hạm."
+    },
+    "hull_mods.csv::operations_center::short": {
+      "en": "Increases command point recovery rate when on flagship.",
+      "vi": "Tăng tốc hồi điểm chỉ huy trên soái hạm."
+    },
+    "hull_mods.csv::phase_anchor::name": {
+      "en": "Phase Anchor",
+      "vi": "Mỏ Neo Phase"
+    },
+    "hull_mods.csv::phase_anchor::desc": {
+      "en": "Reduces the phase cloak's activation cost to %s. Increases the soft flux dissipation and weapon recharge rate by %s while phased.\n\nWhen suffering critical damage that would otherwise destroy or disable the ship, able to initiate an emergency dive deep into p-space. The ship counts as retreated and will emerge into normal space when combat is over, suffering an additional penalty to combat readiness equal to %s its deployment cost. The ship must have enough combat readiness to cover this cost to initiate the dive.\n\nDue to the immense distortions in p-space caused by such a maneuver, only one ship per battle - regardless of which side it's on - is able to perform it.",
+      "vi": "Giảm chi phí kích hoạt trường ngụy trang Phase xuống %s. Tăng %s tốc độ xả soft Flux và tốc độ nạp lại vũ khí khi đang trong trạng thái Phase.\n\nKhi chịu sát thương chí mạng vốn sẽ phá hủy hoặc vô hiệu hóa tàu, hệ thống có thể kích hoạt pha lặn khẩn cấp sâu vào không gian p-space. Tàu sẽ được tính là đã rút lui và trồi trở lại không gian thường khi trận chiến kết thúc, nhưng chịu thêm mức phạt độ sẵn sàng chiến đấu (CR) bằng %s điểm triển khai (DP) của tàu. Tàu phải có đủ CR để chi trả mức phạt này mới có thể lặn khẩn cấp.\n\nDo biến dạng cực lớn trong p-space mà thao tác này gây ra, mỗi trận chỉ duy nhất một tàu - bất kể thuộc phe nào - thực hiện được."
+    },
+    "hull_mods.csv::phase_anchor::short": {
+      "en": "Increases flux dissipation and weapon recharge while phased, emergency dive maneuver.",
+      "vi": "Tăng xả Flux và nạp vũ khí khi Phase, cho phép lặn thoát hiểm."
+    },
+    "hull_mods.csv::reinforcedhull::name": {
+      "en": "Reinforced Bulkheads",
+      "vi": "Vách Ngăn Gia Cố"
+    },
+    "hull_mods.csv::reinforcedhull::desc": {
+      "en": "Increases the ship's hull integrity by %s.\n\nIf disabled, the ship will not break apart and is almost always recoverable after the battle. Ships recovered after battle start with %s to %s hull integrity and combat readiness.\n\nThis effect stacks with other similar bonuses, but the combat readiness can not exceed what it would have been had the ship survived the battle.",
+      "vi": "Tăng %s thân tàu.\n\nBị hạ vẫn không vỡ nát và gần như luôn trục vớt được sau trận, bắt đầu lại với %s đến %s thân tàu và độ sẵn sàng chiến đấu (CR).\n\nCộng dồn với bonus tương tự, nhưng CR không vượt mức khi tàu còn sống."
+    },
+    "hull_mods.csv::reinforcedhull::short": {
+      "en": "Increases hull integrity; ship almost always recoverable if lost.",
+      "vi": "Tăng thân tàu; tàu bị hạ gần như luôn trục vớt được."
+    },
+    "hull_mods.csv::fluxbreakers::name": {
+      "en": "Resistant Flux Conduits",
+      "vi": "Ống Dẫn Flux Bền"
+    },
+    "hull_mods.csv::fluxbreakers::desc": {
+      "en": "Decreases the amount of EMP damage taken from weapons such as Ion Cannons by %s. Also increases the ship's flux dissipation rate while venting by %s.",
+      "vi": "Giảm %s sát thương EMP (từ Ion Cannon...). Đồng thời tăng %s tốc độ xả Flux lúc chủ động xả Flux (Vent)."
+    },
+    "hull_mods.csv::fluxbreakers::short": {
+      "en": "Reduces EMP damage taken, improves venting speed.",
+      "vi": "Giảm sát thương EMP, tăng tốc độ xả Flux (Vent)."
+    },
+    "hull_mods.csv::fluxbreakers::sModDesc": {
+      "en": "Increases the flux dissipation rate while venting by a further %s.",
+      "vi": "Tăng thêm %s tốc độ xả Flux lúc chủ động xả Flux (Vent)."
+    },
+    "hull_mods.csv::safetyoverrides::name": {
+      "en": "Safety Overrides",
+      "vi": "Gỡ Bỏ An Toàn"
+    },
+    "hull_mods.csv::safetyoverrides::desc": {
+      "en": "Disabling safety protocols increases the ship's top speed in combat by %s/%s/%s (depending on ship size, with a corresponding increase in acceleration) and allows the zero-flux engine boost to take effect regardless of flux level. The flux dissipation rate, including that of additional vents, is increased by a factor of %s.\n\nReduces the peak performance time by a factor of %s, prevents the use of active venting, and drastically reduces weapon ranges past %s units.\n\nCannot be installed on civilian or capital ships.",
+      "vi": "Gỡ khóa an toàn: tăng %s/%s/%s tốc độ tối đa trong trận (tùy cỡ tàu, kèm gia tốc), luôn giữ buff tốc độ 0 Flux bất kể mức Flux, và nhân %s tốc độ xả Flux (kể cả flux vent gắn thêm).\n\nNhược điểm: giảm peak time theo hệ số %s, cấm chủ động xả Flux (Vent), và cắt cực mạnh tầm bắn vũ khí quá %s đơn vị.\n\nKhông lắp được lên tàu dân sự hoặc Capital."
+    },
+    "hull_mods.csv::safetyoverrides::short": {
+      "en": "Drastic improvement in performance, much lower peak time.",
+      "vi": "Buff cực mạnh tốc độ và xả Flux, rút ngắn peak time."
+    },
+    "hull_mods.csv::stabilizedshieldemitter::name": {
+      "en": "Stabilized Shields",
+      "vi": "Khiên Ổn Định"
+    },
+    "hull_mods.csv::stabilizedshieldemitter::desc": {
+      "en": "Reduces the amount of soft flux raised shields generate per second by %s. Does not affect the hard flux generated as a result of shields taking damage.",
+      "vi": "Giảm %s lượng soft Flux sinh ra mỗi giây khi bật khiên. Không ảnh hưởng đến lượng hard Flux phát sinh khi khiên hứng sát thương."
+    },
+    "hull_mods.csv::stabilizedshieldemitter::short": {
+      "en": "Reduces flux upkeep for shields.",
+      "vi": "Giảm Flux duy trì của khiên."
+    },
+    "hull_mods.csv::stabilizedshieldemitter::sModDesc": {
+      "en": "Converts %s of the hard flux damage taken by shields to soft flux.",
+      "vi": "Chuyển %s hard Flux khiên nhận vào thành soft Flux."
+    },
+    "hull_mods.csv::unstable_injector::name": {
+      "en": "Unstable Injector",
+      "vi": "Bộ Bơm Không Ổn Định"
+    },
+    "hull_mods.csv::unstable_injector::desc": {
+      "en": "Increases the ship's top speed in combat by %s/%s/%s/%s su/second, depending on hull size.\n\nInterferes with weapons targeting and other vulnerable systems, reducing non-missile weapon range by %s and increasing the fighter replacement time by %s.",
+      "vi": "Tăng %s/%s/%s/%s su/giây tốc độ tối đa trong trận tùy cỡ thân tàu.\n\nNhược điểm: giảm %s tầm bắn vũ khí (trừ tên lửa) và tăng %s thời gian thay thế tiêm kích."
+    },
+    "hull_mods.csv::unstable_injector::short": {
+      "en": "Increases speed, reduces weapon range.",
+      "vi": "Tăng tốc độ, giảm tầm bắn vũ khí."
+    },
+    "hull_mods.csv::additional_berthing::name": {
+      "en": "Additional Berthing",
+      "vi": "Mở Rộng Khoang Ở"
+    },
+    "hull_mods.csv::additional_berthing::desc": {
+      "en": "Increases maximum crew capacity by %s/%s/%s/%s, depending on hull size, or by %s, whichever is higher.\n\nFor civilian-grade hulls, also increases maintenance supply use by %s.",
+      "vi": "Tăng %s/%s/%s/%s sức chứa thủy thủ tùy cỡ thân tàu, hoặc %s (lấy mức cao hơn).\n\nVới tàu dân sự, tăng thêm %s vật tư bảo trì."
+    },
+    "hull_mods.csv::additional_berthing::short": {
+      "en": "Increases crew capacity.",
+      "vi": "Tăng sức chứa thủy thủ."
+    },
+    "hull_mods.csv::additional_berthing::sModDesc": {
+      "en": "Doubles the crew capacity increase and, for civilian hulls, negates the maintenance cost increase.",
+      "vi": "Gấp đôi mức tăng sức chứa thủy thủ; với tàu dân sự còn xóa mức tăng chi phí bảo trì."
+    },
+    "hull_mods.csv::augmentedengines::name": {
+      "en": "Augmented Drive Field",
+      "vi": "Trường Động Cơ Tăng Cường"
+    },
+    "hull_mods.csv::augmentedengines::desc": {
+      "en": "Increases maximum burn level by %s.",
+      "vi": "Tăng %s tốc độ bay (Burn) tối đa."
+    },
+    "hull_mods.csv::augmentedengines::short": {
+      "en": "Increases maximum burn level.",
+      "vi": "Tăng tốc độ bay (Burn) tối đa."
+    },
+    "hull_mods.csv::augmentedengines::sModDesc": {
+      "en": "Increases maximum burn level by a further %s.",
+      "vi": "Tăng thêm %s tốc độ bay (Burn) tối đa."
+    },
+    "hull_mods.csv::auxiliary_fuel_tanks::name": {
+      "en": "Auxiliary Fuel Tanks",
+      "vi": "Bồn Nhiên Liệu Phụ"
+    },
+    "hull_mods.csv::auxiliary_fuel_tanks::desc": {
+      "en": "Increases maximum fuel capacity by %s/%s/%s/%s, depending on hull size, or by %s, whichever is higher.\n\nFor civilian-grade hulls, also increases maintenance supply use by %s.",
+      "vi": "Tăng %s/%s/%s/%s sức chứa nhiên liệu tùy cỡ thân tàu, hoặc %s (lấy mức cao hơn).\n\nVới tàu dân sự, tăng thêm %s vật tư bảo trì."
+    },
+    "hull_mods.csv::auxiliary_fuel_tanks::short": {
+      "en": "Increases fuel capacity.",
+      "vi": "Tăng sức chứa nhiên liệu."
+    },
+    "hull_mods.csv::auxiliary_fuel_tanks::sModDesc": {
+      "en": "Doubles the fuel capacity increase and, for civilian hulls, negates the maintenance cost increase.",
+      "vi": "Gấp đôi mức tăng sức chứa nhiên liệu; với tàu dân sự còn xóa mức tăng chi phí bảo trì."
+    },
+    "hull_mods.csv::efficiency_overhaul::name": {
+      "en": "Efficiency Overhaul",
+      "vi": "Đại Tu Hiệu Suất"
+    },
+    "hull_mods.csv::efficiency_overhaul::desc": {
+      "en": "Reduces supply use for maintenance, fuel use, and minimum crew required by %s.\n\nIncreases the combat readiness recovery and repair rates by %s. The per-day supply consumption for CR recovery is increased to account for the increased recovery rate, but the total supply cost remains the same.",
+      "vi": "Giảm %s vật tư bảo trì, nhiên liệu và thủy thủ tối thiểu.\n\nTăng %s tốc độ hồi độ sẵn sàng chiến đấu (CR) và sửa chữa. Vật tư tiêu hao mỗi ngày cho hồi CR tăng theo nhưng tổng chi phí vẫn như cũ."
+    },
+    "hull_mods.csv::efficiency_overhaul::short": {
+      "en": "Reduces ongoing costs and enables more deployments.",
+      "vi": "Giảm chi phí nuôi tàu, hồi độ sẵn sàng chiến đấu (CR) và sửa nhanh hơn."
+    },
+    "hull_mods.csv::efficiency_overhaul::sModDesc": {
+      "en": "Reduces maintenance cost, fuel use, and minimum crew requirement by a further %s.",
+      "vi": "Giảm thêm %s chi phí bảo trì, nhiên liệu và thủy thủ tối thiểu."
+    },
+    "hull_mods.csv::expanded_cargo_holds::name": {
+      "en": "Expanded Cargo Holds",
+      "vi": "Mở Rộng Khoang Hàng"
+    }
+  }
+}

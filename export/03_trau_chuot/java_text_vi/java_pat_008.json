@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "source": "java_text_vi.json:patterns",
+    "mode": "polish_current",
+    "part": "java_pat_008",
+    "count": 75
+  },
+  "items": {
+    "jp122": {
+      "en": "^(- )?Maximum at %s or less total (?:deployment point cost|ordnance points) for ships with Militarized Subsystems, your fleet's total is %s$",
+      "vi": "$1Tối đa khi tổng DP tàu có Militarized Subsystems từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    },
+    "jp123": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% resources - but not rare items, such as blueprints - recovered from abandoned stations and other derelicts$",
+      "vi": "$1+$2% tài nguyên (không tính vật phẩm hiếm như blueprint) thu được từ trạm bỏ hoang và xác tàu",
+      "note": "regex_replacement"
+    },
+    "jp124": {
+      "en": "^A disheveled (?:man|woman) in academic uniform is bothering some of the\\s*better-dressed spacers with (?:his|her) glowing TriPad\\.$",
+      "vi": "Một người mặc đồng phục học thuật bơ phờ luộm thuộm đang quấy rầy vài thợ không gian ăn mặc bảnh bao bằng chiếc TriPad phát sáng.",
+      "note": "regex_replacement"
+    },
+    "jp125": {
+      "en": "^Activate the %s before getting closer to (.+?), both to\\s*avoid unwanted attention from patrols and to receive docking clearance\\.$",
+      "vi": "Hãy kích hoạt %s trước khi tiến gần hơn tới $1, vừa để tránh sự chú ý không mong muốn từ các đội tuần tra, vừa để được cấp phép cập cảng.",
+      "note": "regex_replacement"
+    },
+    "jp126": {
+      "en": "^Shortly after dispatching the pirates, you receive a tight-beam communication from the system's main inhabited world,\\s*(.+?)\\.$",
+      "vi": "Ngay sau khi hạ gục đám hải tặc, bạn nhận được một tín hiệu liên lạc chùm hẹp từ hành tinh chính có người sinh sống trong hệ, $1.",
+      "note": "regex_replacement"
+    },
+    "jp127": {
+      "en": "^The (.+) not currently hostile, and you have been positively identified\\. Are you sure you want to engage one of their fleets\\?$",
+      "vi": "$1 hiện không thù địch với bạn, và danh tính của bạn đã bị xác định. Bạn có chắc muốn tấn công hạm đội của họ không?",
+      "note": "regex_replacement"
+    },
+    "jp128": {
+      "en": "^(- )?At most once every (\\d+(?:\\.\\d+)?) seconds, single-hit hull damage above %s points has the portion above %s reduced by %s$",
+      "vi": "$1Tối đa một lần mỗi $2 giây, sát thương Hull từ một đòn vượt %s điểm sẽ được giảm phần vượt %s đi %s",
+      "note": "regex_replacement"
+    },
+    "jp129": {
+      "en": "^You had accepted (?:a |an )?(.+?) contract to deliver a quantity of (.+?) from (.+?) to (.+?), which is under (.+?) control\\.$",
+      "vi": "Bạn từng nhận một hợp đồng phe $1 để giao một lô $2 từ $3 đến $4, nơi đang dưới quyền kiểm soát của $5.",
+      "note": "regex_replacement"
+    },
+    "jp130": {
+      "en": "^A weary expression passes over the (?:man|woman)'s face for just a moment before\\s*(?:he|she) resumes an energetic demeanor\\.$",
+      "vi": "Một nét mệt mỏi thoáng qua khuôn mặt họ trong giây lát trước khi họ lấy lại vẻ năng nổ.",
+      "note": "regex_replacement"
+    },
+    "jp131": {
+      "en": "^You've accepted (?:a |an )?(.+?) contract to deliver a quantity of (.+?) from (.+?) to (.+?), which is under (.+?) control\\.$",
+      "vi": "Bạn đã nhận một hợp đồng phe $1 để giao một lô $2 từ $3 đến $4, nơi đang dưới quyền kiểm soát của $5.",
+      "note": "regex_replacement"
+    },
+    "jp132": {
+      "en": "^(- )?Deployment points bonus from objectives is at least (\\d+(?:\\.\\d+)?)% of the battle size, even if holding no objectives$",
+      "vi": "$1Điểm DP thưởng từ mục tiêu đạt ít nhất $2% quy mô trận đấu, kể cả khi không giữ mục tiêu nào",
+      "note": "regex_replacement"
+    },
+    "jp133": {
+      "en": "^Your fleet is getting closer to (.+?), which is controlled by the Hegemony -\\s*a major militaristic faction in the Sector\\.$",
+      "vi": "Hạm đội của bạn đang tiến gần tới $1, nơi do Hegemony kiểm soát - một phe quân phiệt lớn trong Sector.",
+      "note": "regex_replacement"
+    },
+    "jp134": {
+      "en": "^(- )?Maximum at %s or less total (?:deployment point cost|ordnance points) for ships with Militarized Subsystems for fleet$",
+      "vi": "$1Tối đa khi tổng DP tàu có Militarized Subsystems từ %s trở xuống",
+      "note": "regex_replacement"
+    },
+    "jp135": {
+      "en": "^(- )?Half of your fleet's excess \\(above (\\d+(?:\\.\\d+)?)%\\) ECM rating reduces the maximum range penalty due to enemy ECM$",
+      "vi": "$1Một nửa chỉ số ECM dư (trên $2%) giúp giảm mức trừ tầm bắn tối đa do ECM địch",
+      "note": "regex_replacement"
+    },
+    "jp136": {
+      "en": "^(- )?\\(D\\) hull deployment cost reduction also applies to maintenance cost, but maximum CR is reduced by %s per d-mod\\*$",
+      "vi": "$1Mức giảm DP khung tàu (D) cũng áp dụng cho bảo trì, nhưng CR tối đa giảm %s mỗi D-mod*",
+      "note": "regex_replacement"
+    },
+    "jp137": {
+      "en": "^(- )?Maximum at %s or less total combat phase ship (?:deployment point cost|ordnance points), your fleet's total is %s$",
+      "vi": "$1Tối đa khi tổng DP tàu Phase chiến đấu từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    },
+    "jp138": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% maneuverability for capital ships and cruisers, \\+(\\d+(?:\\.\\d+)?)% for destroyers and frigates$",
+      "vi": "$1+$2% độ cơ động cho Capital và Cruiser, +$3% cho Destroyer và Frigate",
+      "note": "regex_replacement"
+    },
+    "jp139": {
+      "en": "^A (?:man|woman) with Pather tattoos is staring at you from across the bar with a desperate gleam in (?:his|her) eyes\\.$",
+      "vi": "Một người mang hình xăm Pather đang nhìn chằm chằm vào bạn từ bên kia quán rượu với ánh mắt tuyệt vọng.",
+      "note": "regex_replacement"
+    },
+    "jp140": {
+      "en": "^(?:He|She) is mistrustful at first, but that turns to surprise and gratitude when (?:he|she) realizes you're serious\\.$",
+      "vi": "Ban đầu người đó còn đầy nghi ngờ, nhưng khi nhận ra bạn nói thật thì vẻ mặt liền chuyển sang kinh ngạc và biết ơn.",
+      "note": "regex_replacement"
+    },
+    "jp141": {
+      "en": "^At a corner table, a concerned-looking (?:man|woman) in (?:a |an )?(.+?) uniform glumly examines (?:his|her) TriPad\\.$",
+      "vi": "Tại một chiếc bàn góc, một người mặc đồng phục $1 với vẻ mặt lo âu đang buồn bã nhìn chăm chăm vào chiếc TriPad.",
+      "note": "regex_replacement"
+    },
+    "jp142": {
+      "en": "^To make the delivery, either dock at (.+?) openly or approach it without attracting the attention of nearby patrols\\.$",
+      "vi": "Để giao hàng, hãy cập bến $1 công khai hoặc tiếp cận mà không thu hút sự chú ý của các đội tuần tra gần đó.",
+      "note": "regex_replacement"
+    },
+    "jp143": {
+      "en": "^Turning the transponder on will reveal your identity and make (.+) hostile\\.\\n\\nAre you sure you want to do this\\?$",
+      "vi": "Bật Transponder sẽ để lộ danh tính của bạn và khiến $1 trở nên thù địch.\n\nBạn có chắc chắn muốn làm điều này không?",
+      "note": "regex_replacement"
+    },
+    "jp144": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% maximum combat readiness for all ships, minus (\\d+(?:\\.\\d+)?)% per d-mod \\(minimum of 0%\\)$",
+      "vi": "$1+$2% CR tối đa cho mọi tàu, trừ $3% mỗi D-mod (tối thiểu 0%)",
+      "note": "regex_replacement"
+    },
+    "jp145": {
+      "en": "^The scientist that informed you of this wants the Alpha Core from this cache as payment for (?:his|her) services\\.$",
+      "vi": "Nhà khoa học đã báo tin cho bạn muốn lấy chiếc Alpha Core trong kho đó làm thù lao.",
+      "note": "regex_replacement"
+    },
+    "jp146": {
+      "en": "^(- )?Maximum at %s or less total combat ship (?:deployment point cost|ordnance points), your fleet's total is %s$",
+      "vi": "$1Tối đa khi tổng DP tàu chiến từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    },
+    "jp147": {
+      "en": "^(- )?Your fleet requires a base %s supplies per month for maintenance, which would be reduced by %s, or %s units$",
+      "vi": "$1Hạm đội cần %s vật tư cơ bản mỗi tháng để bảo trì, sẽ được giảm %s, tức %s đơn vị",
+      "note": "regex_replacement"
+    },
+    "jp148": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% missile weapon ammo regeneration rate \\(only for missile weapons that regenerate ammo\\)$",
+      "vi": "$1+$2% tốc độ tái tạo đạn tên lửa (chỉ cho loại có tự hồi đạn)",
+      "note": "regex_replacement"
+    },
+    "jp149": {
+      "en": "^(- )?Chance to remove one d-mod per month from a randomly selected ship in your fleet; faster for low-DP ships$",
+      "vi": "$1Có tỉ lệ gỡ 1 D-mod mỗi tháng từ một tàu ngẫu nhiên trong hạm đội; nhanh hơn với tàu ít DP",
+      "note": "regex_replacement"
+    },
+    "jp150": {
+      "en": "^(- )?At most once every second, single-hit hull damage above %s points has the portion above %s reduced by %s$",
+      "vi": "$1Tối đa một lần mỗi giây, sát thương Hull từ một đòn vượt %s điểm sẽ được giảm phần vượt %s đi %s",
+      "note": "regex_replacement"
+    },
+    "jp151": {
+      "en": "^(- )?Up to \\+(\\d+(?:\\.\\d+)?)% armor for damage reduction calculation only, based on current hard flux level\\*$",
+      "vi": "$1Tăng tối đa +$2% Armor (chỉ khi tính giảm sát thương) theo mức hard Flux hiện tại*",
+      "note": "regex_replacement"
+    },
+    "jp152": {
+      "en": "^You've taken the AI core promised to the scientist for yourself\\. Surely,\\s*(?:he|she) was no-one important\\.$",
+      "vi": "Bạn đã giữ lại cho mình chiếc AI Core từng hứa đưa cho nhà khoa học. Chắc hẳn người đó chẳng phải nhân vật quan trọng gì đâu.",
+      "note": "regex_replacement"
+    },
+    "jp153": {
+      "en": "^You've accepted a loan from (.+?) and must repay it on time,\\s*or your reputation with (.+?) will be ruined\\.$",
+      "vi": "Bạn đã nhận khoản vay từ $1 và phải trả đúng hạn, nếu không uy tín của bạn với $2 sẽ bị hủy hoại.",
+      "note": "regex_replacement"
+    },
+    "jp154": {
+      "en": "^(- )?When below %s hull, repair %s per second; total repair is the higher of %s points or %s of maximum hull$",
+      "vi": "$1Khi Hull dưới %s, tự sửa %s mỗi giây; tổng lượng sửa bằng mức cao hơn giữa %s điểm và %s Hull tối đa",
+      "note": "regex_replacement"
+    },
+    "jp155": {
+      "en": "^(- )?Reduces the weapon range penalty due to superior enemy Electronic Warfare by up to %s percentage points$",
+      "vi": "$1Giảm mức phạt tầm bắn vũ khí tối đa %s điểm phần trăm do tác chiến điện tử của địch vượt trội",
+      "note": "regex_replacement"
+    },
+    "jp156": {
+      "en": "^(- )?%s faster command point recovery unless command was transferred to a ship originally without an officer$",
+      "vi": "$1Hồi điểm chỉ huy nhanh hơn %s trừ khi chuyển quyền chỉ huy sang tàu vốn không có sĩ quan",
+      "note": "regex_replacement"
+    },
+    "jp157": {
+      "en": "^(- )?Energy weapons deal up to %s damage at close range as the firing ship's flux level increases above %s$",
+      "vi": "$1Vũ khí năng lượng gây tối đa %s sát thương ở tầm gần khi mức Flux của tàu vượt qua %s",
+      "note": "regex_replacement"
+    },
+    "jp158": {
+      "en": "^(- )?Your fleet requires a base %s supplies per month for maintenance, which is reduced by %s, or %s units$",
+      "vi": "$1Hạm đội cần %s vật tư cơ bản mỗi tháng để bảo trì, đang được giảm %s, tức %s đơn vị",
+      "note": "regex_replacement"
+    },
+    "jp159": {
+      "en": "^(- )?Your fleet has a base cargo capacity of %s, which would be increased by %s, or approximately %s units$",
+      "vi": "$1Hạm đội có sức chứa hàng hóa cơ bản %s, sẽ được tăng %s, tức khoảng %s đơn vị",
+      "note": "regex_replacement"
+    },
+    "jp160": {
+      "en": "^(- )?Increases the chance to find (.+) during post-battle salvage operations by (\\d+(?:\\.\\d+)?)([x\\u00d7])$",
+      "vi": "$1Tăng tỉ lệ tìm thấy $2 khi trục vớt sau trận lên $3x",
+      "note": "regex_replacement"
+    },
+    "jp161": {
+      "en": "^(- )?Recovered ships start with (\\d+-\\d+%) combat readiness; capped to pre-combat CR minus deployment cost$",
+      "vi": "$1Tàu trục vớt có sẵn $2 CR; giới hạn ở CR trước trận trừ chi phí triển khai",
+      "note": "regex_replacement"
+    },
+    "jp162": {
+      "en": "^(- )?Phase cloak time acceleration increased from (\\d+(?:\\.\\d+)?)([x\\u00d7]) to (\\d+(?:\\.\\d+)?)([x\\u00d7])$",
+      "vi": "$1Tốc độ thời gian khi Phase Cloak tăng từ $2x lên $4x",
+      "note": "regex_replacement"
+    },
+    "jp163": {
+      "en": "^(- )?Maximum at %s or less total ordnance points for ships with Militarized Subsystems, your fleet has %s$",
+      "vi": "$1Tối đa khi tổng OP tàu có Militarized Subsystems từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    },
+    "jp164": {
+      "en": "^(- )?Maximum at %s or less total combat phase ship (?:deployment point cost|ordnance points) for fleet$",
+      "vi": "$1Tối đa khi tổng DP tàu Phase chiến đấu của hạm đội từ %s trở xuống",
+      "note": "regex_replacement"
+    },
+    "jp165": {
+      "en": "^Increases the range at which the fleet can be detected by %s and consumes %s units? of (.+) per day\\.$",
+      "vi": "Tăng tầm phát hiện hạm đội thêm %s và tiêu hao %s đơn vị $1 mỗi ngày.",
+      "note": "regex_replacement"
+    },
+    "jp166": {
+      "en": "^You keep the drinks flowing and mostly just listen, letting the spacer unburden (?:himself|herself)\\.$",
+      "vi": "Bạn cứ tiếp tục rót rượu và chủ yếu lắng nghe, để người thợ không gian trút hết nỗi lòng.",
+      "note": "regex_replacement"
+    },
+    "jp167": {
+      "en": "^(.+?) has tasked you with delivering a report\\s*detailing the recent events to the (.+?) at Jangala\\.$",
+      "vi": "$1 đã giao cho bạn nhiệm vụ chuyển báo cáo chi tiết về các sự kiện gần đây tới $2 tại Jangala.",
+      "note": "regex_replacement"
+    },
+    "jp168": {
+      "en": "^(- )?Maximum at %s or less total (?:deployment point cost|ordnance points), your fleet's total is %s$",
+      "vi": "$1Tối đa khi tổng DP toàn hạm đội từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    },
+    "jp169": {
+      "en": "^(- )?Your fleet has a base cargo capacity of %s, which is increased by %s, or approximately %s units$",
+      "vi": "$1Hạm đội có sức chứa hàng hóa cơ bản %s, đang được tăng %s, tức khoảng %s đơn vị",
+      "note": "regex_replacement"
+    },
+    "jp170": {
+      "en": "^(- )?\\+%s to nav rating\\* of fleet for deployed frigates, \\+%s for destroyers, \\+%s for larger hulls$",
+      "vi": "$1+%s chỉ số điều hướng* hạm đội cho Frigate triển khai, +%s cho Destroyer, +%s cho tàu lớn hơn",
+      "note": "regex_replacement"
+    },
+    "jp171": {
+      "en": "^\\*Ships without a shield or a phase cloak are treated as always having (\\d+(?:\\.\\d+)?%) hard flux\\.$",
+      "vi": "*Tàu không có Khiên hoặc Phase Cloak được xem như luôn có $1 hard Flux.",
+      "note": "regex_replacement"
+    },
+    "jp172": {
+      "en": "^(- )?Deployment point cost reduced by (\\d+(?:\\.\\d+)?%) or (\\d+(?:\\.\\d+)?) points, whichever is less$",
+      "vi": "$1Giảm chi phí DP đi $2 hoặc $3 điểm, tùy mức nào thấp hơn",
+      "note": "regex_replacement"
+    },
+    "jp173": {
+      "en": "^(- )?Reduces monthly supply consumption for ship maintenance by %s or %s units, whichever is lower$",
+      "vi": "$1Giảm tiêu hao vật tư bảo trì hàng tháng đi %s hoặc %s đơn vị, tùy mức nào thấp hơn",
+      "note": "regex_replacement"
+    },
+    "jp174": {
+      "en": "^(- )?Maximum at %s or less total combat ship (?:deployment point cost|ordnance points) for fleet$",
+      "vi": "$1Tối đa khi tổng DP tàu chiến của hạm đội từ %s trở xuống",
+      "note": "regex_replacement"
+    },
+    "jp175": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?)% chance to recover weapons and fighter LPCs from own ships lost in battle$",
+      "vi": "$1+$2% tỉ lệ thu hồi vũ khí và LPC Fighter từ tàu của mình bị mất",
+      "note": "regex_replacement"
+    },
+    "jp176": {
+      "en": "^(- )?Maximum at %s or less total combat phase ship ordnance points in fleet, your fleet has %s$",
+      "vi": "$1Tối đa khi tổng OP tàu Phase chiến đấu từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    },
+    "jp177": {
+      "en": "^(- )?Energy weapons deal up to %s damage at close range, based on the firing ship's flux level$",
+      "vi": "$1Vũ khí năng lượng gây tối đa %s sát thương ở tầm gần theo mức Flux của tàu",
+      "note": "regex_replacement"
+    },
+    "jp178": {
+      "en": "^(- )?%s of hull and armor damage taken repaired after combat ends, at no cost \\(maximum: %s\\)$",
+      "vi": "$1Sửa miễn phí %s sát thương Hull và Armor sau khi hết trận (tối đa: %s)",
+      "note": "regex_replacement"
+    },
+    "jp179": {
+      "en": "^(- )?-(\\d+(?:\\.\\d+)?)% combat readiness degradation rate after peak performance time runs out$",
+      "vi": "$1-$2% tốc độ suy giảm CR sau khi hết thời gian đỉnh cao",
+      "note": "regex_replacement"
+    },
+    "jp180": {
+      "en": "^(- )?Your fleet has a base fuel consumption of %s, which would be reduced by %s, or %s units$",
+      "vi": "$1Hạm đội tiêu hao %s nhiên liệu cơ bản, sẽ được giảm %s, tức %s đơn vị",
+      "note": "regex_replacement"
+    },
+    "jp181": {
+      "en": "^(- )?Chance to remove a d-mod from a randomly selected ship in your fleet every (\\d+) months$",
+      "vi": "$1Có tỉ lệ gỡ 1 D-mod từ một tàu ngẫu nhiên trong hạm đội mỗi $2 tháng",
+      "note": "regex_replacement"
+    },
+    "jp182": {
+      "en": "^(- )?Increases the burn level of all non-militarized civilian-grade ships by (\\d+(?:\\.\\d+)?)$",
+      "vi": "$1Tăng tốc độ Burn của mọi tàu dân dụng chưa quân sự hóa thêm $2",
+      "note": "regex_replacement"
+    },
+    "jp183": {
+      "en": "^\\*The base maximum number of permanent hullmods you're able to build into a ship is (\\d+)\\.$",
+      "vi": "*Số hullmod vĩnh viễn (S-mod) tối đa cơ bản có thể tích hợp vào một tàu là $1.",
+      "note": "regex_replacement"
+    },
+    "jp184": {
+      "en": "^(- )?\\+%s combat readiness \\(maximum: %s\\); partially offsets built-in ([+-]?\\d+%%) penalty$",
+      "vi": "$1+%s CR (tối đa: %s); bù đắp một phần mức phạt $2 có sẵn",
+      "note": "regex_replacement"
+    },
+    "jp185": {
+      "en": "^(- )?EMP damage taken reduced by up to (\\d+(?:\\.\\d+)?)%, based on current hard flux level\\*$",
+      "vi": "$1Giảm sát thương EMP nhận vào tối đa $2% theo mức hard Flux hiện tại*",
+      "note": "regex_replacement"
+    },
+    "jp186": {
+      "en": "^(- )?(\\d+(?:\\.\\d+)?)% of hull and armor damage taken repaired after combat ends, at no cost$",
+      "vi": "$1Sửa miễn phí $2% sát thương Hull và Armor sau khi hết trận",
+      "note": "regex_replacement"
+    },
+    "jp187": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) to burn level at which the fleet is considered to be moving slowly\\*$",
+      "vi": "$1+$2 mức Burn mà hạm đội vẫn được xem là di chuyển chậm*",
+      "note": "regex_replacement"
+    },
+    "jp188": {
+      "en": "^Introduce yourself to the Tri-Tachyon (?:man|woman) and try to land some investment credits$",
+      "vi": "Tự giới thiệu với đại diện Tri-Tachyon và thử kiếm một khoản vốn đầu tư",
+      "note": "regex_replacement"
+    },
+    "jp189": {
+      "en": "^The historian,\\s*(.+?),\\s*has given you information about the location of a valuable item\\.$",
+      "vi": "Nhà sử học $1 đã cung cấp cho bạn thông tin về vị trí một món đồ quý giá.",
+      "note": "regex_replacement"
+    },
+    "jp190": {
+      "en": "^(- )?Chance to remove a d-mod from a randomly selected ship in your fleet every two months$",
+      "vi": "$1Có tỉ lệ gỡ 1 D-mod từ một tàu ngẫu nhiên trong hạm đội mỗi 2 tháng",
+      "note": "regex_replacement"
+    },
+    "jp191": {
+      "en": "^(- )?\\+(\\d+(?:\\.\\d+)?) to maximum number of elite skills\\* for officers under your command$",
+      "vi": "$1+$2 số kỹ năng tinh anh tối đa* cho sĩ quan dưới quyền",
+      "note": "regex_replacement"
+    },
+    "jp192": {
+      "en": "^You estimate that doing as (?:he|she) asks will run you about %s\\. You have %s available\\.$",
+      "vi": "Bạn ước tính làm theo yêu cầu của người đó sẽ tốn khoảng %s. Bạn hiện có %s.",
+      "note": "regex_replacement"
+    },
+    "jp193": {
+      "en": "^At a corner table, a concerned-looking (?:man|woman) glumly examines (?:his|her) TriPad\\.$",
+      "vi": "Ở chiếc bàn trong góc, một người trông lo âu đang ủ rũ nhìn chiếc TriPad.",
+      "note": "regex_replacement"
+    },
+    "jp194": {
+      "en": "^You've learned that there is a cache of pre-Collapse technology to be found in the (.+)\\.$",
+      "vi": "Bạn biết được rằng có một kho công nghệ tiền Collapse đang nằm trong $1.",
+      "note": "regex_replacement"
+    },
+    "jp195": {
+      "en": "^The message is brief and asks you to travel there and contact (.+?) as soon as possible\\.$",
+      "vi": "Bức thông điệp ngắn gọn yêu cầu bạn bay đến đó và liên lạc với $1 càng sớm càng tốt.",
+      "note": "regex_replacement"
+    },
+    "jp196": {
+      "en": "^(- )?Maximum at %s or less total combat ship ordnance points in fleet, your fleet has %s$",
+      "vi": "$1Tối đa khi tổng OP tàu chiến từ %s trở xuống (hiện có %s)",
+      "note": "regex_replacement"
+    }
+  }
+}

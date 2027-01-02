@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_186",
+    "count": 24
+  },
+  "items": {
+    "proComTextRemoteUnderworld": {
+      "en": "\"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName - that's $proCom_dist light-years away. I don't care who you have to shoot to make it happen so long as it gets there.\"\n\n\"Call it $proCom_pricePerUnit per unit. That makes $proCom_totalPrice total, because I know that you'll do what it takes to get it done. You'll need to talk to my, ah, associate, $proCom_personPost $proCom_personName to make the delivery and receive payment. And there's no need to mention my name.\"",
+      "vi": "\"Tôi cần $proCom_quantity đơn vị $proCom_commodityName giao đến $proCom_marketName - cách đây $proCom_dist năm ánh sáng. Tôi không quan tâm ngài phải bắn hạ ai, miễn là hàng tới nơi.\"\n\n\"Cứ tính $proCom_pricePerUnit mỗi đơn vị, tổng cộng $proCom_totalPrice, vì tôi biết ngài đủ cứng rắn để lo trọn việc. Ngài sẽ cần gặp, à, cộng sự của tôi là $proCom_personPost $proCom_personName để bàn giao và nhận tiền. Và không cần nhắc tên tôi đâu.\""
+    },
+    "proComTextLocalBar": {
+      "en": "$HeOrShe looks up with a flicker of hope as you approach, \"You're a starship captain, right?\"\n\n$HeOrShe sighs, and taps at a TriPad, \"I need to get $proCom_quantity units of $proCom_commodityName delivered here as soon as possible. It's very important. I'll even pay above market rates, $proCom_pricePerUnit credits per unit. Is this something you could do?\"\nOR\n$HeOrShe looks up from $hisOrHer TriPad, brow creased. \"Perhaps you can help. Your $shipOrFleet just arrived, did it not?\" $HeOrShe holds up a hand, \"Hear me out, it'll just be a moment. I need $proCom_quantity units of $proCom_commodityName as soon as possible, and I'll pay above market price, $proCom_pricePerUnit credits per unit. Are you interested?\"\nOR\n$HeOrShe interrupts your attempt at a greeting with a quick wave, \"I'm sorry, captain, is it? I don't mean to be abrupt, but I really need to secure a delivery of $proCom_quantity units of $proCom_commodityName as soon as possible.\" \n\n$HeOrShe hesitates, sighs, then says \"I'm willing to pay above market value, $proCom_pricePerUnit per unit. If you're interested.\"",
+      "vi": "Người đó ngước nhìn với tia hy vọng khi bạn bước tới, \"Ngài là thuyền trưởng tàu vũ trụ, đúng không?\"\n\nĐối phương thở dài, chạm vào chiếc TriPad, \"Tôi cần $proCom_quantity đơn vị $proCom_commodityName giao đến đây càng sớm càng tốt. Chuyện này rất quan trọng. Tôi sẽ trả cao hơn giá thị trường, $proCom_pricePerUnit Credits mỗi đơn vị. Ngài nhận được không?\"\nOR\nNgười đó ngước khỏi chiếc TriPad, chân mày nhăn lại. \"Có lẽ ngài giúp được. $shipOrFleet của ngài vừa cập bến phải không?\" Đối phương giơ tay lên, \"Nghe tôi nói đã, nhanh thôi. Tôi cần $proCom_quantity đơn vị $proCom_commodityName càng sớm càng tốt, và tôi trả cao hơn giá thị trường, $proCom_pricePerUnit Credits mỗi đơn vị. Ngài có hứng thú không?\"\nOR\nNgười đó ngắt lời chào của bạn bằng một cái phẩy tay vội vã, \"Xin lỗi, thuyền trưởng, phải không? Không có ý thất lễ, nhưng tôi thực sự cần một chuyến giao $proCom_quantity đơn vị $proCom_commodityName càng sớm càng tốt.\"\n\nĐối phương ngập ngừng, thở dài rồi nói, \"Tôi sẵn lòng trả cao hơn giá thị trường, $proCom_pricePerUnit mỗi đơn vị. Nếu ngài thấy được.\""
+    },
+    "proComTextLocalBarUnderworld": {
+      "en": "$HeOrShe brushes off $hisOrHer coat, muttering \"They don't know who they've-\" then smiles suddenly as you approach. \n\n\"Finally, someone reasonable.\" $HeOrShe pulls you aside as if you're old business partners, and says quietly \"I'm looking for $proCom_quantity units of $proCom_commodityName. Delivered here, as soon as possible, don't care how it gets done so long as it gets done, understand? I'm willing to pay $proCom_pricePerUnit per unit, isn't that generous? It's because I respect what you're capable of.\" \n\n$HeOrShe rolls $hisOrHer eyes at the group nearby, shrugging with one shoulder \"Some people, they have no respect. They'll learn. What do you say?\"",
+      "vi": "Người đó phủi áo khoác, lẩm bẩm \"Chúng nó không biết mình vừa-\" rồi đột ngột mỉm cười khi thấy bạn tiến lại.\n\n\"Cuối cùng cũng có người biết điều.\" Đối phương kéo bạn sang một bên như thể hai bạn là đối tác cũ lâu năm, nói khẽ: \"Tôi đang tìm $proCom_quantity đơn vị $proCom_commodityName. Giao tại đây, càng sớm càng tốt, cách nào cũng được miễn là xong việc, hiểu chứ? Tôi chịu chi $proCom_pricePerUnit mỗi đơn vị, rộng rãi quá còn gì? Vì tôi tôn trọng bản lĩnh của ngài đấy.\"\n\nRồi đảo mắt sang nhóm người gần đó, nhún một bên vai: \"Vài kẻ chẳng biết điều chút nào. Rồi chúng sẽ sáng mắt ra thôi. Ngài thấy sao?\""
+    },
+    "proComTextRemoteBar": {
+      "en": "$HeOrShe looks up with a flicker of hope as you approach, \"You're a starship captain, right?\"\n\n$HeOrShe taps at a TriPad, \"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName, $proCom_dist light-years away. You'd be paid above market rates, $proCom_pricePerUnit per unit for $proCom_totalPrice total on delivery to $proCom_personPost $proCom_personName. Are you interested?\"",
+      "vi": "Người đó ngước nhìn với tia hy vọng khi bạn bước tới, \"Ngài là thuyền trưởng tàu vũ trụ, đúng không?\"\n\nĐối phương chạm vào chiếc TriPad, \"Tôi cần $proCom_quantity đơn vị $proCom_commodityName giao đến $proCom_marketName, cách đây $proCom_dist năm ánh sáng. Ngài sẽ được trả cao hơn giá thị trường, $proCom_pricePerUnit mỗi đơn vị, tổng cộng $proCom_totalPrice khi giao hàng cho $proCom_personPost $proCom_personName. Ngài có hứng thú không?\""
+    },
+    "proComTextRemoteBarUnderworld": {
+      "en": "You approach the $manOrWoman as $heOrShe glares icily, muttering \"-big mistake,\" then turns to you with a cool smile. \"Ah, captain.\" $HisOrHer eye twitches, the tell of a black market ocular implant, \"Your $shipOrFleet just arrived, yes? Let's talk.\" \n\n$HeOrShe raises two fingers at the bartender, \"I need $proCom_quantity units of $proCom_commodityName delivered to $proCom_marketName. $proCom_dist light-years away. I won't ask or answer any questions. It's full payment above market rate- $proCom_pricePerUnit per unit, for $proCom_totalPrice total on delivery to the contact,  $proCom_personName. They'll pay. And don't mention my name.\"\n\n$HisOrHer cool smile returns just as the bartender arrives with two small, potent drinks. \"Do we have a deal?\"",
+      "vi": "Bạn bước tới khi người ($manOrWoman) kia đang trừng ánh nhìn lạnh lẽo, lẩm bẩm \"-sai lầm lớn rồi,\" rồi quay sang bạn với một nụ cười điềm tĩnh. \"À, thuyền trưởng.\" Khóe mắt khẽ giật - dấu hiệu của một mô cấy mắt chợ đen - \"$shipOrFleet của ngài vừa cập bến phải không? Nói chuyện chút nào.\"\n\nĐối phương giơ hai ngón tay ra hiệu cho người pha chế: \"Tôi cần $proCom_quantity đơn vị $proCom_commodityName giao đến $proCom_marketName, cách đây $proCom_dist năm ánh sáng. Tôi sẽ không hỏi han hay trả lời bất kỳ câu hỏi nào. Thanh toán đầy đủ trên giá thị trường - $proCom_pricePerUnit mỗi đơn vị, tổng cộng $proCom_totalPrice khi giao cho đầu mối là $proCom_personName. Bên đó sẽ trả tiền. Và đừng nhắc đến tên tôi.\"\n\nNụ cười lạnh lùng trở lại đúng lúc nhân viên pha chế đặt xuống hai ly rượu nhỏ nhưng nặng đô. \"Chốt giao kèo chứ?\""
+    },
+    "proComDeliverGreetingNotEnough": {
+      "en": "\"Yes, hello.\" $HeOrShe appears to be busy browsing a shipping manifest on an adjacent display, \"I'm expecting a cargo of $proCom_quantity units of $proCom_commodityName. To be paid for,\" $hisOrHer eyes turn to you. \"Upon delivery. In full.\"\nOR\n\"I'm expecting a delivery of $proCom_commodityName, $proCom_quantity units, exact.\" $HeOrShe idly reads from a datapad. \"That's the deal.\"",
+      "vi": "\"Vâng, chào ngài.\" Đối phương có vẻ bận xem bảng kê khai vận chuyển trên màn hình bên cạnh, \"Tôi đang chờ lô hàng $proCom_quantity đơn vị $proCom_commodityName. Thanh toán,\" ánh mắt quay sang bạn, \"Khi giao hàng. Đầy đủ.\"\nOR\n\"Tôi đang chờ chuyến giao $proCom_commodityName, đúng $proCom_quantity đơn vị không sai một ly.\" Đối phương liếc qua chiếc datapad. \"Thỏa thuận là vậy.\""
+    },
+    "proComDeliverGreetingNotEnoughUW": {
+      "en": "\"You're here to deliver $proCom_quantity units of $proCom_commodityName? This manifest says you can't fulfill the shipment.\"\n\n$HeOrShe drops the datapad to $hisOrHer desk with, you sense, more force than necessary. \n\n\"So why are you here?\" $heOrShe asks.\nOR\n\"I'm expecting a cargo of exactly $proCom_quantity units of $proCom_commodityName.\" $HeOrShe says, reading from a datapad. \"Delivery in full.\" $HeOrShe looks up, finally, \"That's the deal.\"",
+      "vi": "\"Ngài đến giao $proCom_quantity đơn vị $proCom_commodityName à? Bản kê khai này bảo ngài chưa đủ hàng đâu.\"\n\nĐối phương đặt mạnh chiếc datapad xuống bàn, dường như có phần nặng tay hơn cần thiết.\n\n\"Vậy ngài đến đây làm gì?\" người đó hỏi.\nOR\n\"Tôi đang chờ lô hàng đúng $proCom_quantity đơn vị $proCom_commodityName.\" Đối phương đọc từ datapad. \"Giao đủ một lượt.\" Cuối cùng người đó ngước mắt lên, \"Luật là thế.\""
+    },
+    "proComDeliverGreeting": {
+      "en": "\"Ah, you must be $playerName. We've been expecting you.\" $personName reads a datapad, \"And I believe- yes, it says here you're delivering $proCom_quantity units of $proCom_commodityName. Is that correct?\"",
+      "vi": "\"À, hẳn ngài là $playerName. Chúng tôi đã chờ ngài.\" $personName xem lại datapad. \"Và tôi thấy - đúng rồi, ở đây ghi ngài đến giao $proCom_quantity đơn vị $proCom_commodityName. Có đúng vậy không?\"",
+      "opts_en": [
+        "Deliver the $proCom_commodityName",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Giao lô hàng $proCom_commodityName",
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "proComDeliverGreetingUnderworld": {
+      "en": "$personName looks you over nervously. \"You have the goods. And they're ready to be offloaded - as agreed, $proCom_quantity units at $proCom_pricePerUnit per?\"\nOR\n$personName eyes you suspiciously, \"You're $playerName? I thought you'd look different.\" $HisOrHer eyes flick over to a secondary display, \"It says here you've got the cargo, all $proCom_quantity units. We'll go ahead with the agreed $proCom_pricePerUnit per unit. I'll provide you with a drop-off point.\"",
+      "vi": "$personName liếc nhìn bạn đầy lo lắng. \"Ngài có hàng rồi. Và sẵn sàng bốc dỡ - như đã chốt, $proCom_quantity đơn vị với giá $proCom_pricePerUnit mỗi đơn vị chứ?\"\nOR\n$personName soi xét bạn đầy ngờ vực, \"Ngài là $playerName? Tôi tưởng trông sẽ khác cơ.\" Ánh mắt đảo sang màn hình phụ, \"Ở đây ghi ngài có đủ cả $proCom_quantity đơn vị. Chúng ta cứ theo giá đã thỏa thuận $proCom_pricePerUnit mỗi đơn vị. Tôi sẽ gửi tọa độ điểm giao hàng cho ngài.\"",
+      "opts_en": [
+        "Deliver the $proCom_commodityName",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Giao lô hàng $proCom_commodityName",
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "proComDeliverCompleted": {
+      "en": "\"Thank you, this cargo of $proCom_commodityName is more important than you might think.\"\nOR\n\"I knew we could count on you. Thank you for the shipment.\"\nOR\n\"Good work, you've really saved us a lot of trouble.\"\nOR\n\"This was handled perfectly, captain. I'll be sure to put in a good word for you.\"",
+      "vi": "\"Cảm ơn ngài, lô hàng $proCom_commodityName này quan trọng hơn ngài nghĩ nhiều đấy.\"\nOR\n\"Tôi biết có thể trông cậy vào ngài mà. Cảm ơn vì chuyến hàng.\"\nOR\n\"Làm tốt lắm, ngài vừa cứu chúng tôi khỏi một phen khốn đốn đấy.\"\nOR\n\"Xử lý trọn vẹn lắm, thuyền trưởng. Tôi nhất định sẽ nói tốt cho ngài.\""
+    },
+    "proComDeliverCompletedUnderworld": {
+      "en": "$HeOrShe nods, \"The boss will be pleased.\"\nOR\n\"Good. Very good,\" $heOrShe looks more relieved than the situation calls for. \"You have no idea how important this was.\"\nOR\n\"Okay, it's done.\" $HeOrShe seems to key in some kind of confirmation on an off-brand datapad, then looks back up at you. \"This never happened.\"",
+      "vi": "Đối phương gật đầu, \"Ông trùm sẽ hài lòng đấy.\"\nOR\n\"Tốt. Rất tốt,\" vẻ nhẹ nhõm trên mặt có phần quá mức cần thiết. \"Ngài không biết chuyện này quan trọng đến mức nào đâu.\"\nOR\n\"Xong xuôi.\" Đối phương bấm một mã xác nhận nào đó trên chiếc datapad trôi nổi, rồi ngước nhìn bạn. \"Chuyện này chưa từng xảy ra.\""
+    },
+    "PROCOMPirateHail": {
+      "en": "\"Oh, captain,\" the pirate $personRank looks almost apologetic. \"It's about the $proCom_commodityName procurement you've taken on. A minor matter,\" $heOrShe waggles a hand as if it's not quite important enough to explain, but $heOrShe will indulge you, \"But there is a competitor who hired me to send a message about the risks of doing business with that particular individual.\"",
+      "vi": "\"Ồ, thuyền trưởng,\" tên hải tặc mang cấp bậc $personRank tỏ vẻ gần như hối lỗi. \"Chuyện này liên quan đến hợp đồng thu mua $proCom_commodityName mà ngài vừa nhận. Chuyện nhỏ thôi,\" tên hải tặc phẩy tay như thể chẳng đáng giải thích, nhưng vẫn sẵn lòng nói rõ cho bạn nghe: \"Có một đối thủ đã thuê tôi gửi một thông điệp về rủi ro khi làm ăn với riêng nhân vật đó.\"",
+      "opts_en": [
+        "\"This isn't personal? That's a relief.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Không phải thù hận cá nhân à? Thế thì nhẹ cả người.\"",
+        "Im lặng"
+      ]
+    },
+    "hmdfBlurb": {
+      "en": "\"I have an old freighter that's just taking up hangar space. Perhaps you could use it.\"",
+      "vi": "\"Tôi có một chiếc tàu chở hàng cũ chỉ toàn chiếm chỗ trong khoang đậu. Biết đâu bạn lại cần đến nó.\""
+    },
+    "hmdfBlurbAristo": {
+      "en": "\"I've an old freighter taking up precious volume in the family hangar which I'd much rather fill with a new purchase. Perhaps you'd like it?\"",
+      "vi": "\"Tôi có một chiếc tàu chở hàng cũ đang chiếm chỗ quý giá trong khoang đậu của gia tộc, mà tôi lại muốn dành chỗ đó để tậu một chiếc mới hơn. Có khi nào bạn lại ưng nó chăng?\""
+    },
+    "hmdfOfferOption": {
+      "opts_en": [
+        "Ask about the old freighter"
+      ],
+      "opts_vi": [
+        "Hỏi về chiếc tàu chở hàng cũ"
+      ]
+    },
+    "hmdfBlurbBar": {
+      "en": "At a corner table a spacer in a dirty uniform is quietly drowning $hmdf_hisOrHer sorrows.",
+      "vi": "Ở một bàn góc, một thợ vũ trụ mặc bộ đồng phục cáu bẩn đang lặng lẽ dìm nỗi buồn của $hmdf_hisOrHer vào men rượu."
+    },
+    "hmdfOfferOptionBar": {
+      "opts_en": [
+        "Talk to the hard-drinking spacer"
+      ],
+      "opts_vi": [
+        "Bắt chuyện với thợ vũ trụ đang uống rượu không ngừng"
+      ]
+    },
+    "hmdfOfferTextBar": {
+      "en": "\"I've got a $hmdf_hullClass freighter. I won't... I won't be needing it any more.\" $HeOrShe looks at you with reddened eyes that suggest sorrows which require quite a lot of drowning.\n\n\"I can sell it to you for $hmdf_price credits,\" $heOrShe says, then looks down at $hisOrHer half-empty drink. \"It was good to me, once.\"",
+      "vi": "\"Tôi có một chiếc tàu chở hàng $hmdf_hullClass. Tôi không... tôi sẽ không còn cần đến nó nữa.\" Họ nhìn bạn bằng đôi mắt đỏ ngầu, lộ rõ nỗi buồn mà chắc phải đổ rất nhiều rượu mới dìm được.\n\n\"Tôi có thể bán lại cho bạn với giá $hmdf_price credits,\" họ nói, rồi cúi nhìn cốc rượu vơi nửa. \"Có một thời, nó từng rất trung thành với tôi.\"",
+      "opts_en": [
+        "Ask for detailed info on the freighter",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Hỏi thông tin chi tiết về chiếc tàu chở hàng",
+        "Từ chối"
+      ]
+    },
+    "hmdfOfferTextContactAristo": {
+      "en": "\"It's a vintage $hmdf_hullClass freighter, and I was told by the seller that it'd seen some real adventures. Terribly exciting, I feel, and would have made a fabulous conversation piece had I got around to fixing it up. With my schedule, however...\"\n\n\"I suppose I ought to charge a fair price - I understand you have your pride, captain, and you would hardly accept charity. $hmdf_price credits, perhaps?\"",
+      "vi": "\"Đây là một chiếc tàu chở hàng $hmdf_hullClass cổ điển; người bán bảo với tôi rằng nó từng trải qua không ít chuyến phiêu lưu ngoạn mục. Thú vị đến tuyệt vời, và hẳn sẽ là một đề tài tán gẫu ra trò nếu tôi rảnh rỗi đem đi tân trang. Có điều lịch trình của tôi lại...\"\n\n\"Tôi nghĩ mình cũng nên lấy một cái giá phải chăng - tôi hiểu thuyền trưởng như bạn có lòng tự trọng, đâu dễ gì nhận đồ bố thí. $hmdf_price credits, được chứ?\"",
+      "opts_en": [
+        "Ask for detailed info on the freighter",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Hỏi thông tin chi tiết về chiếc tàu chở hàng",
+        "Từ chối"
+      ]
+    },
+    "hmdfOfferTextContact": {
+      "en": "\"This $hmdf_hullClass freighter has seen some light-years, but it'll fly. Would be a waste to simply scrap it. I can sell it to you for $hmdf_price credits.\"",
+      "vi": "\"Chiếc tàu chở hàng $hmdf_hullClass này đã cày khá nhiều năm ánh sáng rồi, nhưng vẫn bay tốt. Đem ra phế liệu thì phí quá. Tôi có thể để lại cho bạn với giá $hmdf_price credits.\"",
+      "opts_en": [
+        "Ask for detailed info on the freighter",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Hỏi thông tin chi tiết về chiếc tàu chở hàng",
+        "Từ chối"
+      ]
+    },
+    "hmdfBarLookAtFreighter": {
+      "en": "The spacer taps a few buttons on a greasy TriPad so you can see the freighter's schematics. \n\n\"Got a few light-years on 'er, for sure. But it'll burn bright and true,\" $heOrShe says wistfully.",
+      "vi": "Thợ vũ trụ chạm vài phím trên chiếc TriPad dính đầy dầu mỡ để hiện bản vẽ kỹ thuật của con tàu.\n\n\"Chạy được khá nhiều năm ánh sáng rồi đấy. Nhưng động cơ vẫn Burn sáng và chuẩn lắm,\" họ nói, giọng đầy tiếc nuối.",
+      "opts_en": [
+        "Buy the freighter for $hmdf_price credits",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Mua tàu chở hàng với giá $hmdf_price credits",
+        "Từ chối"
+      ]
+    },
+    "hmdfLookAtFreighterAristo": {
+      "en": "$personName taps a few buttons to pull up the freighter schematics for your examination.\n\n\"I was thinking to augment the engines and install black market safety overrides to achieve a truly impressive burn. What do you make of it?\"",
+      "vi": "$personName chạm vài phím để mở bản vẽ kỹ thuật chiếc tàu chở hàng lên cho bạn xem.\n\n\"Tôi từng định nâng cấp động cơ và lắp thêm bộ bỏ qua an toàn từ chợ đen để có được tốc độ Burn thật ấn tượng. Bạn thấy sao?\"",
+      "opts_en": [
+        "Buy the freighter for $hmdf_price credits",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Mua tàu chở hàng với giá $hmdf_price credits",
+        "Từ chối"
+      ]
+    },
+    "hmdfLookAtFreighter": {
+      "en": "$personName taps a few buttons to pull up the freighter schematics for your examination. \"For me, it's just taking up space, which is why I'm offering a reasonable price.\"",
+      "vi": "$personName chạm vài phím để mở bản vẽ kỹ thuật chiếc tàu chở hàng lên cho bạn xem. \"Với tôi thì nó chỉ chiếm chỗ thôi, nên tôi mới ra một cái giá hợp lý như vậy.\"",
+      "opts_en": [
+        "Buy the freighter for $hmdf_price credits",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Mua tàu chở hàng với giá $hmdf_price credits",
+        "Từ chối"
+      ]
+    },
+    "dcomBlurb": {
+      "en": "\"I trust you, captain,\" $heOrShe says carefully, \"There's a sensitive matter regarding the facilities of a long-time competitor of mine...\" \nOR\n\"We've built up a good rapport, I think,\" $heOrShe says, watching you carefully. \"I have a sensitive matter to discuss regarding the facilities of a... competitor.\"",
+      "vi": "\"Tôi tin tưởng bạn, thuyền trưởng,\" họ nói thận trọng. \"Có một chuyện khá nhạy cảm liên quan đến cơ sở của một đối thủ lâu năm của tôi...\"\nOR\n\"Chúng ta đã gây dựng được sự ăn ý khá tốt, tôi nghĩ vậy,\" họ nói, quan sát bạn kỹ lưỡng. \"Tôi có một chuyện nhạy cảm muốn bàn về cơ sở của một... đối thủ cạnh tranh.\""
+    }
+  }
+}

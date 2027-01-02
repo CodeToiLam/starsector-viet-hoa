@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_272",
+    "count": 37
+  },
+  "items": {
+    "PSKMercOptionsThreaten": {
+      "opts_en": [
+        "\"That station is my concern only. It is you who shall leave. Now.\""
+      ],
+      "opts_vi": [
+        "\"Cái trạm đó là việc của riêng tôi. Kẻ phải rời đi là các người. Ngay lập tức.\""
+      ]
+    },
+    "PSKMercOptionsStory": {
+      "opts_en": [
+        "\"That may not be a good idea.\" (talk them out of it)"
+      ],
+      "opts_vi": [
+        "\"Có lẽ đó không phải ý hay đâu.\" (thuyết phục họ rút lui)"
+      ]
+    },
+    "PSKMercOptionsCutLink": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "PSKMercOptionsNoncommitalSel": {
+      "en": "\"Indeed,\" $heOrShe says. \"When necessity calls for force, matters are best left to an expert - such as myself.\"",
+      "vi": "\"Đúng vậy,\" đối phương đáp. \"Khi tình thế buộc phải dùng đến vũ lực, tốt nhất nên giao phó cho chuyên gia - chẳng hạn như tôi.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "PSKMercOptionsAttackSel": {
+      "en": "You dispense with the pleasantries.",
+      "vi": "Bạn bỏ qua mọi lời khách sáo."
+    },
+    "PSKMercOptionsThreatenSel": {
+      "en": "\"I see,\" $heOrShe says, scrolling through a display, doing some mental calculation. \"I see very well that you shall appeal to brute force of numbers to dissuade me from my contract.\"\n\n\"A crude bargaining tactic, but,\" $heOrShe slaps away a datapad, presumably containing $hisOrHer tactical officer's report. \"Effective nonetheless. Good day, $playerSirOrMadam. I will be sure to keep you in my thoughts.\"",
+      "vi": "\"Tôi hiểu rồi,\" đối phương nói, tay lướt trên màn hình như đang nhẩm tính nhanh. \"Tôi hiểu quá rõ rằng ngài sẽ dựa vào sức mạnh áp đảo về quân số để buộc tôi từ bỏ hợp đồng.\"\n\n\"Một chiêu mặc cả thô thiển, nhưng mà,\" đối phương gạt phăng một chiếc datapad sang bên, có lẽ đang chứa báo cáo của sĩ quan tác chiến, \"dù sao vẫn hiệu quả. Chúc một ngày tốt lành, thưa $playerSirOrMadam. Tôi nhất định sẽ ghi nhớ ngài.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PSKMercOptionsThreatenWeakerSel": {
+      "en": "\"I will do you the favor of interpreting your words as a joke,\" $heOrShe says. \"And not a very good one.\"\n\n\"I'll waste no more time with you.\" $HeOrShe nods to someone and the link freezes, the data stream cut without even a termination code.",
+      "vi": "\"Tôi sẽ ban cho ngài đặc ân hiểu những lời đó như một câu đùa,\" đối phương nói. \"Mà còn là một câu đùa chẳng mấy duyên dáng.\"\n\n\"Tôi không phí thêm thời gian với ngài nữa.\" Đối phương gật đầu ra hiệu cho ai đó và đường truyền đông cứng lại, luồng dữ liệu bị cắt phụt mà chẳng thèm gửi mã ngắt kết nối.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PSKMercOptionsStorySel": {
+      "en": "\"Oh? Do tell.\" $HeOrShe looks both offended and just a little bit intrigued. As if $heOrShe wants to see what pathetic excuse you come up with so that $heOrShe may reject it.",
+      "vi": "\"Ồ? Nói nghe thử xem.\" Đối phương trông vừa phật ý lại vừa đôi chút tò mò. Cứ như thể muốn xem bạn nặn ra được cái cớ thảm hại nào để còn tiện bề bác bỏ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PSKMercOptionsStory1": {
+      "en": "You explain that this particular group of pirates has had their threat deliberately under-rated by a conspiracy of mercenary companies. Black Quiver, Ilm's Orphans, Panoply Allied, Tactistar; they're all in on it, including the pirates.\n\nMercenary contracts aren't paying what they used to, you explain, as of course $heOrShe probably knows. They think they can get top-quality work - you indicate $personName's fleet - for prices that barely turn a profit once the fuel, supplies, and crew wages are paid out post-operation. You see $himOrHer nodding along.",
+      "vi": "Bạn giải thích rằng mối đe dọa của riêng đám hải tặc này đã bị cố tình đánh giá thấp bởi một âm mưu thông đồng giữa các công ty lính đánh thuê. Black Quiver, Ilm's Orphans, Panoply Allied, Tactistar; tất cả đều nhúng tay vào, kể cả bọn hải tặc.\n\nHợp đồng lính đánh thuê dạo này chẳng còn trả hậu hĩnh như trước, bạn phân tích, và hẳn đối phương cũng rõ điều đó. Chúng tưởng có thể thuê được đội ngũ hạng nhất - bạn chỉ tay về phía Hạm đội của $personName - với cái giá chẳng bõ bèn gì sau khi trừ hết tiền nhiên liệu, vật tư và lương thủy thủ hậu chiến dịch. Bạn thấy đối phương khẽ gật gù lắng nghe.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PSKMercOptionsStory2": {
+      "en": "The problem is that all the competition is driving prices down - and this cartel of mercs decided to cut a deal with some pirates to solve the problem.\n\nIt's the perfect trap, really: a stream of under-prepared prey gets fed to the pirates, enhancing their reputation. The supply of mercs taking low-ball contracts is reduced, driving up the prices of the old guard cartel. And, best of all, it's deniable: if the pirates are destroyed, so are the cartel's partners in their conspiracy.",
+      "vi": "Vấn đề nằm ở chỗ cạnh tranh quá gắt đã kéo tụt giá hợp đồng - thế là liên minh lính đánh thuê này quyết định bắt tay với vài băng hải tặc để giải quyết tận gốc.\n\nThật sự là một cái bẫy hoàn hảo: một dòng mồi ngon thiếu chuẩn bị cứ thế bị ném cho bọn hải tặc, đánh bóng danh tiếng cho chúng. Nguồn cung lính đánh thuê nhận hợp đồng giá rẻ mạt bị cắt giảm, đẩy mức giá của nhóm cựu binh độc quyền lên cao. Và hay nhất là chẳng thể nào truy vết: nếu bọn hải tặc bị diệt, thì đồng lõa của liên minh trong vụ thông đồng cũng bốc hơi theo.",
+      "opts_en": [
+        "\"I'm not saying you're under-prepared. Quite the opposite...\""
+      ],
+      "opts_vi": [
+        "\"Tôi không bảo bên ngài thiếu chuẩn bị đâu. Ngược lại hoàn toàn...\""
+      ]
+    },
+    "PSKMercOptionsStory3": {
+      "en": "\"Bring only enough materiel to complete the job,\" $heOrShe finishes for you. \"Otherwise you're burning net profit to bring extra warships not needed for the fight. Yes, I'm a professional and have done the calculations.\"\n\nThe merc pauses for a moment, thinking over what you've said.\n\n\"Very clever,\" $heOrShe says, seeming to regard you more as a comrade now than an interloper. \"Naturally this cartel will deny it if confronted. Almost wish I'd thought of the scheme myself,\" a ruthless grin appears, \"But I'll settle for the higher rates resulting from their cull of the herd.\"\n\n\"Thanks for the tip, captain. There's another job on the docket that I liked better anyway.\"",
+      "vi": "\"Chỉ mang vừa đủ trang bị để xong việc thôi,\" đối phương nói nốt ý bạn. \"Nếu không thì lợi nhuận ròng cháy sạch chỉ vì lôi thêm những chiến hạm chẳng cần tới cho trận đánh. Đúng, tôi là dân chuyên và tôi đã tính toán kỹ rồi.\"\n\nTay lính đánh thuê im lặng giây lát, nghiền ngẫm những gì bạn vừa nói.\n\n\"Khôn ngoan lắm,\" đối phương nhận xét, vẻ mặt giờ xem bạn giống một đồng nghiệp hơn là kẻ chen ngang. \"Đương nhiên nếu bị chất vấn thì cái liên minh kia sẽ chối bay chối biến thôi. Suýt chút nữa thì tôi ước gì mình tự nghĩ ra được trò này,\" một nụ cười tàn nhẫn thoáng hiện, \"nhưng tôi cũng bằng lòng với mức thù lao cao hơn nhờ màn thanh lọc bầy đàn của bọn chúng.\"\n\n\"Cảm ơn vì lời mách nước, thuyền trưởng. Đằng nào thì tôi cũng có một kèo khác trong danh sách mà tôi ưng hơn rồi.\"",
+      "opts_en": [
+        "\"Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Burn bright.\""
+      ]
+    },
+    "patherBaseCommanderGreetingDev": {
+      "opts_en": [
+        "Start the PK mission",
+        "Start the PK conversation"
+      ],
+      "opts_vi": [
+        "Bắt đầu nhiệm vụ PK",
+        "Bắt đầu hội thoại PK"
+      ]
+    },
+    "pk_recoverMissionDevSel": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "PKPatherComPKOption": {
+      "opts_en": [
+        "\"I need you people to stop sabotaging my industries.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần các người ngừng phá hoại các ngành công nghiệp của tôi.\""
+      ]
+    },
+    "PKPatherComPKOptionPather": {
+      "opts_en": [
+        "\"We are not enemies. Why do you attack my people?\""
+      ],
+      "opts_vi": [
+        "\"Chúng ta đâu phải kẻ thù. Tại sao các người lại tấn công người của tôi?\""
+      ]
+    },
+    "PKPatherComPKOptionLuddic": {
+      "opts_en": [
+        "\"I share your Luddic faith, if not your methods. Why do you attack my people?\""
+      ],
+      "opts_vi": [
+        "\"Tôi cùng chung đức tin Luddic với các người, dù khác phương pháp. Tại sao lại tấn công người của tôi?\""
+      ]
+    },
+    "PKPatherComPKOptionChurch": {
+      "opts_en": [
+        "\"You attack my people. Though I serve the Church, have you not greater enemies?\""
+      ],
+      "opts_vi": [
+        "\"Các người tấn công người của tôi. Dù tôi phụng sự Giáo hội, lẽ nào các người chẳng còn kẻ thù lớn hơn sao?\""
+      ]
+    },
+    "PKPatherComStart": {
+      "en": "$HeOrShe takes your words in for a moment, thinking.\n\n\"Wide is the chasm between us,\" $heOrShe says. \"You know our aims, and our resolve. We know of the madness which drives you to construct ever larger shrines to Moloch. Alas, if but our prayers were answered! If but your heart was not deaf to Ludd's Word.\"\n\n\"At an impasse, we resort to holy war. But perhaps you and I could explore an alternative - I am not without compromise, despite the lies you've been told.\"",
+      "vi": "Đối phương lắng nghe lời bạn trong giây lát, trầm ngâm suy nghĩ.\n\n\"Vực thẳm ngăn cách giữa chúng ta thật sâu rộng,\" đối phương nói. \"Ngài biết mục đích cũng như quyết tâm của chúng tôi. Chúng tôi cũng biết nỗi điên rồ đang thúc đẩy ngài dựng lên những đền thờ ngày càng đồ sộ hơn dâng hiến cho Moloch. Than ôi, giá mà lời cầu nguyện của chúng tôi được hồi đáp! Giá mà trái tim ngài không điếc đặc trước Lời của Ludd.\"\n\n\"Trong thế bế tắc, chúng tôi buộc phải tiến hành thánh chiến. Nhưng biết đâu ngài và tôi có thể cân nhắc một lối đi khác - tôi không phải kẻ không biết thỏa hiệp, bất chấp những lời dối trá ngài từng nghe.\"",
+      "opts_en": [
+        "\"You're open to some kind of deal, then.\"",
+        "\"I don't negotiate with terrorists.\"",
+        "\"No, I'm done with you.\" (cut comms)"
+      ],
+      "opts_vi": [
+        "\"Vậy là các người sẵn lòng thương lượng.\"",
+        "\"Tôi không đàm phán với lũ khủng bố.\"",
+        "\"Không, tôi hết chuyện để nói rồi.\" (ngắt liên lạc)"
+      ]
+    },
+    "PKPatherComDontNegotiate": {
+      "en": "\"Nor we with a defiler of Creation,\" $heOrShe says calmly. \"But you know that's not always true.\"",
+      "vi": "\"Chúng tôi cũng không đàm phán với kẻ làm ô uế Công trình Tạo hóa,\" đối phương điềm tĩnh đáp. \"Nhưng ngài biết điều đó đâu phải lúc nào cũng đúng.\""
+    },
+    "PKPathRecoverMission1": {
+      "en": "A hint of a smile crosses $hisOrHer lips. \"We understand one another.\"\n\n\"There is little we want from you; not credits, not ships. However,\" $heOrShe pauses deliberately. \"There is something.\"\n\n\"It would persuade me, and others of like mind in my organization, to set aside the purification of your industries... until Armageddon, of course, when our armies will meet yours in final battle. But until that glorious day you could enjoy your trinkets and idols.\"",
+      "vi": "Một nét cười thoáng qua trên môi đối phương. \"Chúng ta hiểu nhau rồi đấy.\"\n\n\"Chẳng có mấy thứ chúng tôi muốn từ ngài; không phải Credits, chẳng phải tàu chiến. Tuy nhiên,\" đối phương cố ý ngắt lời giây lát. \"Có một thứ.\"\n\n\"Nó sẽ thuyết phục được tôi, cùng những người đồng chí hướng trong tổ chức của tôi, gác lại việc thanh tẩy các ngành công nghiệp của ngài... cho tới Armageddon, dĩ nhiên rồi, khi đạo quân của chúng tôi nghênh chiến đạo quân của ngài trong trận đánh cuối cùng. Nhưng cho đến ngày vinh quang ấy, ngài cứ việc hưởng thụ đám đồ chơi và ngẫu tượng của mình.\"",
+      "opts_en": [
+        "\"What is it you want? Speak plainly.\""
+      ],
+      "opts_vi": [
+        "\"Các người muốn gì? Nói thẳng ra đi.\""
+      ]
+    },
+    "PKPathRecoverMission2": {
+      "en": "$HeOrShe gives a nod, \"One planetkiller weapon.\"",
+      "vi": "Đối phương khẽ gật đầu. \"Một vũ khí diệt hành tinh.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "PKPathRecoverMission3": {
+      "en": "\"I see by your face that you know of these abominations; that unholy craft of the Domain, murderer of Opis and its billions; and Hanan Pacha, and countless others.\"\n\n\"I know where one may be found. Bring it to me and our holy war against you shall end.\" $HeOrShe lowers $hisOrHer head just a little, \"Until the end of the world.\"",
+      "vi": "\"Nhìn vẻ mặt ngài là tôi biết ngài rõ về những thứ ghê tởm đó; tạo vật bất kính ấy của Domain, kẻ đã sát hại Opis cùng hàng tỷ sinh mạng trên đó; cả Hanan Pacha, và vô số thế giới khác.\"\n\n\"Tôi biết nơi có thể tìm thấy một thứ như thế. Hãy mang nó về cho tôi, và cuộc thánh chiến của chúng tôi nhằm vào ngài sẽ chấm dứt.\" Đối phương hơi cúi đầu xuống một chút. \"Cho đến ngày tận thế.\""
+    },
+    "PKPatherComOptZ": {
+      "opts_en": [
+        "\"What do you mean by 'End of the world'?\""
+      ],
+      "opts_vi": [
+        "\"'Ngày tận thế' nghĩa là sao?\""
+      ]
+    },
+    "PKPatherComOptA": {
+      "opts_en": [
+        "\"What would you do with a PK? Is it not unholy?\""
+      ],
+      "opts_vi": [
+        "\"Các người định làm gì với một vũ khí PK? Chẳng phải nó là thứ bất kính sao?\""
+      ]
+    },
+    "PKPatherComOptB": {
+      "opts_en": [
+        "\"If you know where it is, why don't you get it yourself?\""
+      ],
+      "opts_vi": [
+        "\"Nếu biết nó ở đâu rồi thì sao không tự đi mà lấy?\""
+      ]
+    },
+    "PKPatherComOptC": {
+      "opts_en": [
+        "\"How do you know this? Is your information good?\""
+      ],
+      "opts_vi": [
+        "\"Làm sao các người biết chuyện này? Thông tin có đáng tin không đấy?\""
+      ]
+    },
+    "PKPatherComOptD": {
+      "opts_en": [
+        "\"I'm going to need time to think about this.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần thời gian để suy nghĩ về chuyện này.\""
+      ]
+    },
+    "PKPatherComOptE": {
+      "opts_en": [
+        "\"No! Giving a PK to the Path is beyond reckless.\""
+      ],
+      "opts_vi": [
+        "\"Không! Giao một vũ khí PK cho phe Path là chuyện liều lĩnh vượt quá mọi giới hạn.\""
+      ]
+    },
+    "PKPatherComOptF": {
+      "opts_en": [
+        "\"A planetkiller for peace, then. Where do I need to go?\""
+      ],
+      "opts_vi": [
+        "\"Một vũ khí diệt hành tinh đổi lấy hòa bình, vậy sao. Tôi cần đi đâu?\""
+      ]
+    },
+    "PKPatherAskEndOfWorld": {
+      "en": "\"That as which was foretold by Ludd,\" $heOrShe says. \"There are a number of signs which were prophesied. Some, but not all, have come to pass.\" ",
+      "vi": "\"Điều đã được Ludd tiên tri,\" đối phương đáp. \"Có một số dấu hiệu đã được báo trước. Vài dấu hiệu đã ứng nghiệm, nhưng chưa phải tất cả.\""
+    },
+    "PKPatherAskEndOfWorldA": {
+      "en": "\"This should be an easy deal for you, captain. As an unbeliever, you do not know the rightful fear - and glorious anticipation - of Armageddon.\"",
+      "vi": "\"Đây hẳn là một món hời dễ dàng cho ngài, thuyền trưởng. Là kẻ vô tín, ngài không biết đến nỗi sợ hãi chính đáng - cũng như niềm mong chờ vinh quang - trước Armageddon.\""
+    },
+    "PKPatherAskWhatDo": {
+      "en": "\"Revealing our stratagems is not part of the deal,\" $heOrShe says.\n\nThe Pather won't say, of course.\n\nThey could very well be trying to make you party to the Path's greatest atrocity since the destruction of the world of Mairaath. Where would they use a PK, Chicomoztoc? Culann? Kazeron?\n\nMillions would die, and the strategic keystone of a major faction reduced to ash.",
+      "vi": "\"Tiết lộ mưu lược của chúng tôi không nằm trong thỏa thuận,\" đối phương nói.\n\nTên Pather đương nhiên sẽ không chịu hé răng.\n\nChúng hoàn toàn có thể đang tìm cách biến bạn thành đồng phạm trong tội ác tàn khốc nhất của phe Path kể từ sau vụ hủy diệt thế giới Mairaath. Chúng sẽ dùng thứ PK đó ở đâu chứ - Chicomoztoc? Culann? Hay Kazeron?\n\nHàng triệu người sẽ bỏ mạng, và trụ cột chiến lược của cả một thế lực lớn sẽ hóa thành tro bụi."
+    },
+    "PKPatherAskWhyYouNot": {
+      "en": "\"Some have tried.\" $HeOrShe pauses, eyes lost for just a moment. \"They did not return.\"\n\nWherever it is, it must be very dangerous or somehow beyond the technical capacity of the Luddic Path to retrieve.\n\nSo it's probably well-guarded.",
+      "vi": "\"Đã có vài người thử rồi.\" Đối phương ngừng lại, ánh mắt lạc đi trong thoáng chốc. \"Họ không quay về.\"\n\nDù nó nằm ở đâu đi nữa, hẳn nơi đó cực kỳ nguy hiểm, hoặc vì lý do nào đó vượt quá năng lực kỹ thuật của Luddic Path để có thể thu hồi.\n\nCho nên khả năng cao là nó được canh phòng rất cẩn mật."
+    },
+    "PKPatherAskHowInfo": {
+      "en": "$HisOrHer lip quirks, something like amusement. \"The Persean Sector is filled with slaves of Mammon. They would sell even their family for mere lucre. A cold lead to a planetkiller, one they believe is hidden behind the claws and teeth of their own AI abominations?\"\n\n\"That is a whisper easily bought.\"",
+      "vi": "Khóe môi đối phương khẽ nhếch lên, lộ ra nét gì đó na ná vẻ thích thú. \"Persean Sector đầy rẫy lũ nô lệ của Mammon. Chúng sẵn sàng bán đứng cả gia đình mình chỉ để đổi lấy chút lợi lộc phù phiếm. Một đầu mối nguội lạnh về một vũ khí diệt hành tinh, thứ mà chúng tin là đang ẩn sau nanh vuốt của chính đám máy móc AI ghê tởm do chúng tạo ra?\"\n\n\"Đó là lời thì thầm rất dễ mua bằng tiền.\""
+    },
+    "PKPatherSayThink": {
+      "en": "\"Then think, and return if you find wisdom,\" $heOrShe says, and drums $hisOrHer fingers a couple times on the comms-console.\n\n\"Perhaps a braver, or greedier, heretic will accept my offer first. Perhaps not.\"",
+      "vi": "\"Vậy hãy suy nghĩ đi, và quay lại nếu ngài tìm thấy sự sáng suốt,\" đối phương nói rồi gõ nhẹ ngón tay vài nhịp lên bảng điều khiển liên lạc.\n\n\"Biết đâu một kẻ dị giáo dũng cảm hơn, hoặc tham lam hơn, sẽ nhận lời đề nghị của tôi trước. Cũng có thể không.\""
+    },
+    "PKPatherSayNo": {
+      "en": "$HeOrShe nods without surprise or consternation. \"Then the holy war shall continue.\"",
+      "vi": "Đối phương gật đầu, chẳng hề ngạc nhiên hay nao núng. \"Vậy thì cuộc thánh chiến sẽ tiếp tục.\""
+    },
+    "PKPatherRecoverMissionSel": {
+      "en": "The Pather taps something on a datapad, opening a shared dataspace. \"There's a den of abominations - what you would call a Remnant Nexus - which contains data about a Hegemony fleet that had a planetkiller. It is in the $pk_nexusSystemName.\" \n\n$HeOrShe holds up a hand in anticipation of your questions. \"We have confirmed that this Tri-Tachyon source is reliable; their details match Hegemony records concerning a strategic data breach, and a subsequent fleet lost during the first AI War.\"\n\n\"Don't look so surprised, captain,\" $heOrShe says, chidingly. \"Faith in Ludd's Word does not contradict worldly expertise.\"",
+      "vi": "Tên Pather chạm vào chiếc datapad, mở ra một không gian dữ liệu dùng chung. \"Có một hang ổ của lũ ghê tởm - nơi các người vẫn gọi là Remnant Nexus - đang lưu giữ dữ liệu về một Hạm đội Hegemony từng mang theo một vũ khí diệt hành tinh. Nó nằm tại $pk_nexusSystemName.\"\n\nĐối phương giơ tay lên như đoán trước những câu hỏi của bạn. \"Chúng tôi đã xác nhận nguồn tin Tri-Tachyon này hoàn toàn đáng tin cậy; các chi tiết của họ khớp với hồ sơ của Hegemony liên quan đến một vụ rò rỉ dữ liệu chiến lược, và một Hạm đội mất tích sau đó trong Cuộc chiến AI lần thứ nhất.\"\n\n\"Đừng tỏ vẻ ngạc nhiên thế, thuyền trưởng,\" đối phương khẽ trách móc. \"Đức tin nơi Lời của Ludd không hề mâu thuẫn với sự am hiểu thế sự.\"",
+      "opts_en": [
+        "\"I'll find the planetkiller and return it to you.\"",
+        "\"I'll catch this bird for you.\" (lie)",
+        "\"Actually, I've changed my mind.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ tìm vũ khí diệt hành tinh đó và mang về cho các người.\"",
+        "\"Tôi sẽ tóm con chim này về cho các người.\" (nói dối)",
+        "\"Nghĩ lại rồi, tôi đổi ý.\""
+      ]
+    }
+  }
+}

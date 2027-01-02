@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "source": "data/hullmods/hull_mods.csv",
+    "mode": "polish_current",
+    "part": "hull_mods_004",
+    "count": 82
+  },
+  "items": {
+    "hull_mods.csv::vast_hangar::desc": {
+      "en": "The ship has a huge hangar and a commensurate small fleet of support craft.\n\nThe number of fighter bays added by Converted Hangar is increased by %s, and its performance matches that of a dedicated fighter bay - all of the penalties and modifiers, including those to the ship's deployment cost, are negated.",
+      "vi": "Tàu có khoang chứa khổng lồ cùng một phi đội tàu hỗ trợ tương xứng.\n\nTăng thêm %s số khoang tiêm kích mà Khoang Chứa Hoán Cải bổ sung; các khoang này hoạt động như khoang tiêm kích chuyên dụng và không chịu bất kỳ bất lợi hay hiệu chỉnh nào, kể cả mức tăng điểm triển khai (DP)."
+    },
+    "hull_mods.csv::vast_hangar::short": {
+      "en": "Increases the effect of Converted Hangar and removes its penalties.",
+      "vi": "Tăng hiệu quả Khoang Chứa Hoán Cải và loại bỏ các bất lợi."
+    },
+    "hull_mods.csv::rugged::name": {
+      "en": "Rugged Construction",
+      "vi": "Kết Cấu Bền Bỉ"
+    },
+    "hull_mods.csv::rugged::desc": {
+      "en": "Reduces most negative effects of d-mods by %s. If disabled or destroyed in combat, the ship has a %s chance to avoid new d-mods, and is almost always recoverable after the battle.\n\nIn addition, the supply cost to recover from deployment - and to effect repairs if the ship is disabled - is reduced by %s.",
+      "vi": "Giảm %s hầu hết tác hại của D-mod. Khi bị hạ trong trận, có %s cơ hội tránh dính D-mod mới và gần như luôn trục vớt được.\n\nGiảm thêm %s vật tư hồi phục sau trận và sửa chữa."
+    },
+    "hull_mods.csv::rugged::short": {
+      "en": "Reduces impact of d-mods; ship almost always recoverable if lost.",
+      "vi": "Giảm tác hại D-mod; tàu bị hạ gần như luôn trục vớt được."
+    },
+    "hull_mods.csv::automated::name": {
+      "en": "Automated Ship",
+      "vi": "Tàu Tự Động"
+    },
+    "hull_mods.csv::automated::desc": {
+      "en": "This ship is fully automated, and does not require - and cannot take on - any human crew.",
+      "vi": "Tàu tự động 100%, không cần và không cho phép mang thủy thủ."
+    },
+    "hull_mods.csv::automated::short": {
+      "en": "Does not require and can not support crew.",
+      "vi": "Không cần và không mang thủy thủ."
+    },
+    "hull_mods.csv::advancedcore::name": {
+      "en": "Advanced Targeting Core",
+      "vi": "Lõi Ngắm Cao Cấp"
+    },
+    "hull_mods.csv::advancedcore::desc": {
+      "en": "Extends the range of ballistic and energy weapons by %s. The range of point-defense weapons is only extended by %s.\n\nPrecludes the installation of a Dedicated Targeting Core or an Integrated Targeting Unit.",
+      "vi": "Tăng %s tầm bắn của vũ khí đạn đạo và năng lượng. Tầm bắn của vũ khí phòng thủ (PD) chỉ tăng %s.\n\nKhông thể lắp cùng Lõi Ngắm Chuyên Dụng hoặc Khối Ngắm Tích Hợp."
+    },
+    "hull_mods.csv::advancedcore::short": {
+      "en": "Greatly extends non-missile weapon range.",
+      "vi": "Tăng mạnh tầm bắn vũ khí (trừ tên lửa)."
+    },
+    "hull_mods.csv::supercomputer::name": {
+      "en": "Targeting Supercomputer",
+      "vi": "Siêu Máy Tính Ngắm"
+    },
+    "hull_mods.csv::supercomputer::desc": {
+      "en": "Extends the range of ballistic and energy weapons by %s. The range of point-defense weapons is only extended by %s.\n\nAlso increases target-leading accuracy and greatly increases in-combat sensor range.",
+      "vi": "Tăng %s tầm bắn của vũ khí đạn đạo và năng lượng. Tầm bắn của vũ khí phòng thủ (PD) chỉ tăng %s.\n\nNgoài ra, tăng độ chính xác khi ngắm đón đầu và cải thiện đáng kể tầm nhìn trong chiến đấu."
+    },
+    "hull_mods.csv::supercomputer::short": {
+      "en": "Greatly extends non-missile weapon range.",
+      "vi": "Tăng mạnh tầm bắn vũ khí (trừ tên lửa)."
+    },
+    "hull_mods.csv::ex_phase_coils::name": {
+      "en": "Experimental Phase Coils",
+      "vi": "Cuộn Phase Thử Nghiệm"
+    },
+    "hull_mods.csv::ex_phase_coils::desc": {
+      "en": "Reduces phase cloak cooldown by %s.",
+      "vi": "Giảm %s hồi chiêu (cooldown) của phase cloak."
+    },
+    "hull_mods.csv::ex_phase_coils::short": {
+      "en": "Greatly reduces phase cloak cooldown.",
+      "vi": "Giảm mạnh cooldown phase cloak."
+    },
+    "hull_mods.csv::high_frequency_attractor::name": {
+      "en": "High Volition Attractor",
+      "vi": "Bộ Hút Ý Chí Cao"
+    },
+    "hull_mods.csv::high_frequency_attractor::desc": {
+      "en": "An experimental modification allowing high-frequency motes to be warped in by the rift core on board the ship.",
+      "vi": "Cho phép lõi rift trên tàu tạo hạt mote tần số cao mạnh hơn."
+    },
+    "hull_mods.csv::high_frequency_attractor::short": {
+      "en": "Launches more powerful high-frequency motes.",
+      "vi": "Thả hạt mote tần số cao mạnh hơn."
+    },
+    "hull_mods.csv::ablative_armor::name": {
+      "en": "Ablative Armor",
+      "vi": "Giáp Hao Mòn"
+    },
+    "hull_mods.csv::ablative_armor::desc": {
+      "en": "An ancient design intended to stop micro-meteorites through sheer volume of material in place, before the advent of \"spaced\" armor.\n\nReduces the effective armor strength for the damage reduction calculation to %s of its actual value. However, ships of this design tend to carry extremely heavy armor.",
+      "vi": "Một thiết kế cổ xưa ra đời trước thời giáp \"cách khoảng\", vốn dùng khối lượng vật liệu dày đặc thuần túy để chặn vi thiên thạch.\n\nGiảm độ bền giáp hiệu dụng dùng trong phép tính giảm sát thương xuống còn %s giá trị thực tế. Tuy vậy, các tàu mang thiết kế này thường được bọc giáp cực kỳ dày."
+    },
+    "hull_mods.csv::ablative_armor::short": {
+      "en": "Reduces damage reduction by armor.",
+      "vi": "Giảm hiệu quả giảm sát thương của giáp."
+    },
+    "hull_mods.csv::distributed_fire_control::name": {
+      "en": "Distributed Fire Control",
+      "vi": "Hỏa Lực Phân Tán"
+    },
+    "hull_mods.csv::distributed_fire_control::desc": {
+      "en": "Much of the damage that takes weapons offline is to external control runs and power conduits. This ship's weapons are engineered to operate more independently, reducing their exposure to damage by %s and reducing the EMP damage taken by the ship overall by %s.",
+      "vi": "Phần lớn hư hại khiến vũ khí ngừng hoạt động xuất phát từ các đường dây điều khiển và ống dẫn điện bên ngoài. Hệ thống vũ khí của tàu này được chế tạo để hoạt động độc lập hơn, giảm %s nguy cơ hứng sát thương cho vũ khí và giảm %s tổng sát thương EMP mà tàu phải gánh chịu."
+    },
+    "hull_mods.csv::distributed_fire_control::short": {
+      "en": "Increases weapon durability and reduces EMP damage taken.",
+      "vi": "Vũ khí bền hơn và giảm sát thương EMP."
+    },
+    "hull_mods.csv::converted_bay::name": {
+      "en": "Converted Cargo Bay",
+      "vi": "Khoang Hàng Hoán Cải"
+    },
+    "hull_mods.csv::converted_bay::desc": {
+      "en": "This ship's cargo hold has been converted to house a pair of fighter bays. The improvised manufactory that produces fighter chassis is unreliable, and most components have minor defects. Fighter speed reduced by %s, and damage taken increased by %s.",
+      "vi": "Khoang hàng của tàu đã được cải tạo để bố trí một cặp khoang tiêm kích. Xưởng chế tạo tự chế chuyên sản xuất khung tiêm kích hoạt động kém ổn định, và hầu hết linh kiện đều có lỗi nhỏ. Tốc độ tiêm kích giảm %s, còn sát thương nhận vào tăng %s."
+    },
+    "hull_mods.csv::converted_bay::short": {
+      "en": "Pair of improvised fighter bays.",
+      "vi": "2 khoang tiêm kích độ chế."
+    },
+    "hull_mods.csv::andrada_mods::name": {
+      "en": "Special Modifications",
+      "vi": "Cải Tiến Đặc Biệt"
+    },
+    "hull_mods.csv::andrada_mods::desc": {
+      "en": "During an inspection of an early prototype, the Supreme Executor was heard to comment unfavorably on exposed conduits running along the passageways, and the danger these must pose to the brave and loyal crew under combat conditions. \n\nThe new chief designer, a loyal officer appointed by the Supreme Executor himself, instructed the forge-programmers to make accommodations for the installation of special blast-proof insulated paneling produced by Sindria itself.\n\nIf the passages are a bit narrower, conduits prone to overheating, and flush-set panels somewhat unwieldy to access, the official readiness reports include no criticism of the changes. Everyone agrees in both public and - as the Internal Security Ministry can attest - in private, that the stark grandeur of the Lion's Guard fleet is breathtaking.\n\nCrew casualties in combat are increased by %s. The base flux dissipation rate is reduced by %s, and the repair rate for disabled weapons and engines is reduced by %s.",
+      "vi": "Trong một lần thị sát nguyên mẫu đời đầu, người ta nghe thấy Chấp chính Tối cao chê bai những đường ống dẫn lộ thiên chạy dọc hành lang và mối hiểm họa mà chúng chắc hẳn gây ra cho thủy thủ đoàn dũng cảm, trung thành trong điều kiện chiến đấu.\n\nTổng công trình sư mới - một sĩ quan trung thành do chính Chấp chính Tối cao bổ nhiệm - đã chỉ thị cho các lập trình viên xưởng đúc điều chỉnh thiết kế để lắp đặt loại tấm ốp cách nhiệt chống nổ đặc biệt do chính Sindria sản xuất.\n\nDù hành lang có chật hẹp hơn chút ít, đường ống dễ quá nhiệt, và các tấm ốp lắp phẳng khá khó mở ra bảo trì, thì các báo cáo sẵn sàng chiến đấu chính thức vẫn chẳng ghi nhận lời chỉ trích nào về những thay đổi ấy. Mọi người đều đồng thuận cả công khai lẫn - như Bộ An ninh Nội bộ có thể chứng thực - trong riêng tư rằng vẻ uy nghi lạnh lùng của hạm đội Cận vệ Sư tử quả thực ngoạn mục.\n\nThương vong thủy thủ trong giao tranh tăng %s. Tốc độ xả Flux gốc giảm %s, và tốc độ sửa chữa vũ khí cùng động cơ bị vô hiệu hóa giảm %s."
+    },
+    "hull_mods.csv::andrada_mods::short": {
+      "en": "Reduces the ship's performance.",
+      "vi": "Giảm hiệu suất hoạt động của tàu."
+    },
+    "hull_mods.csv::vastbulk::name": {
+      "en": "Vast Bulk",
+      "vi": "Thân Khổng Lồ"
+    },
+    "hull_mods.csv::vastbulk::desc": {
+      "en": "The main body of this structure is vast and is, for practical purposes, capable of absorbing any amount of damage from conventional weapons without being destroyed.",
+      "vi": "Phần thân chính của cấu trúc này rộng lớn đến mức xét trên thực tế, nó có thể hứng chịu bất kỳ lượng sát thương nào từ vũ khí thông thường mà không bị phá hủy."
+    },
+    "hull_mods.csv::axialrotation::name": {
+      "en": "Axial Rotation",
+      "vi": "Xoay Trục"
+    },
+    "hull_mods.csv::axialrotation::desc": {
+      "en": "This structure constantly rotates around its axis.",
+      "vi": "Công trình liên tục xoay quanh trục."
+    },
+    "hull_mods.csv::anchorrotation::name": {
+      "en": "Anchor Rotation",
+      "vi": "Xoay Neo"
+    },
+    "hull_mods.csv::anchorrotation::desc": {
+      "en": "This structure rotates around its anchor attachment point. For station modules only.",
+      "vi": "Module trạm xoay quanh điểm neo gắn kết."
+    },
+    "hull_mods.csv::reduced_explosion::name": {
+      "en": "Reduced Explosion",
+      "vi": "Giảm Vụ Nổ"
+    },
+    "hull_mods.csv::reduced_explosion::desc": {
+      "en": "Reduced explosion radius and damage.",
+      "vi": "Giảm bán kính và sát thương nổ khi vỡ."
+    },
+    "hull_mods.csv::always_detaches::name": {
+      "en": "Always Detaches",
+      "vi": "Luôn Tách Rời"
+    },
+    "hull_mods.csv::always_detaches::desc": {
+      "en": "Always detaches from parent structure when destroyed.",
+      "vi": "Luôn tách khỏi công trình chính khi bị phá."
+    },
+    "hull_mods.csv::never_detaches::name": {
+      "en": "Never Detaches",
+      "vi": "Không Bao Giờ Tách"
+    },
+    "hull_mods.csv::never_detaches::desc": {
+      "en": "Never detaches from parent structure when destroyed.",
+      "vi": "Không bao giờ tách khỏi công trình chính khi bị phá."
+    },
+    "hull_mods.csv::no_weapon_flux::name": {
+      "en": "No Weapon Flux",
+      "vi": "Vũ Khí Không Flux"
+    },
+    "hull_mods.csv::no_weapon_flux::desc": {
+      "en": "Weapon fire costs no flux. Used on fighters for fine-grained control of effective shield hitpoints.",
+      "vi": "Bắn vũ khí không tốn Flux. Dùng trên tiêm kích để căn chỉnh độ bền khiên."
+    },
+    "hull_mods.csv::do_not_fire_through::name": {
+      "en": "Do Not Fire Through",
+      "vi": "Không Bắn Xuyên Qua"
+    },
+    "hull_mods.csv::do_not_fire_through::desc": {
+      "en": "Weapons on other modules of a station will avoid firing through this module, even though the shots would go over it and not hit.",
+      "vi": "Vũ khí trên các module khác của trạm sẽ tránh khai hỏa xuyên qua module này, ngay cả khi phát bắn sẽ bay vọt qua trên đầu chứ không hề bắn trúng nó."
+    },
+    "hull_mods.csv::shard_spawner::name": {
+      "en": "Shard Spawner",
+      "vi": "Bộ Tạo Mảnh"
+    },
+    "hull_mods.csv::shard_spawner::desc": {
+      "en": "Spawns shard ships when ship is disabled/destroyed.",
+      "vi": "Tách ra các tàu shard khi bị hạ."
+    },
+    "hull_mods.csv::do_not_back_off::name": {
+      "en": "Do Not Back Off",
+      "vi": "Không Rút Lui"
+    },
+    "hull_mods.csv::do_not_back_off::desc": {
+      "en": "Sets DO_NOT_BACK_OFF AIFlag",
+      "vi": "Bật cờ AI DO_NOT_BACK_OFF (không rút lui)."
+    },
+    "hull_mods.csv::threat_hullmod::name": {
+      "en": "Threat Hull",
+      "vi": "Thân Tàu Threat"
+    },
+    "hull_mods.csv::threat_hullmod::desc": {
+      "en": "Hidden hullmod for managing the special properties of Threat ships. Description created in script.",
+      "vi": "Hullmod ẩn quản lý cơ chế riêng của tàu Threat (mô tả tạo bằng script)."
+    },
+    "hull_mods.csv::fragment_swarm::name": {
+      "en": "Fragment Swarm",
+      "vi": "Bầy Mảnh Vỡ"
+    },
+    "hull_mods.csv::fragment_swarm::desc": {
+      "en": "A swarm of Threat fragments roils around the ship, providing a regenerating supply of fragments for fragment-based weapons.\n\nThe base number of fragments is %s/%s/%s/%s, and replacement fragments are launched %s/%s/%s/%s times a second, depending on hull size.\n\nThis hullmod is required for fragment weapons to function, if the hullmod is not present or there are not enough fragments in the swarm, fragment weapons will be disabled.",
+      "vi": "Một bầy mảnh Threat cuộn xoáy quanh tàu, cung cấp nguồn mảnh tự tái tạo cho các loại vũ khí dùng mảnh.\n\nSố lượng mảnh cơ bản là %s/%s/%s/%s, và các mảnh thay thế được phóng ra %s/%s/%s/%s lần mỗi giây, tùy theo kích cỡ thân tàu.\n\nBắt buộc phải có Hullmod này để vũ khí dùng mảnh hoạt động; nếu không lắp Hullmod này hoặc bầy không còn đủ mảnh, vũ khí dùng mảnh sẽ bị vô hiệu hóa."
+    },
+    "hull_mods.csv::fragment_swarm::short": {
+      "en": "A swarm of Threat fragments roils around the ship.",
+      "vi": "Bầy mảnh Threat quay quanh tàu."
+    },
+    "hull_mods.csv::fragment_swarm::sModDesc": {
+      "en": "Reduces maximum combat readiness by %s and increases the maintenance cost by %s.",
+      "vi": "Giảm %s độ sẵn sàng chiến đấu (CR) tối đa và tăng %s chi phí bảo trì."
+    },
+    "hull_mods.csv::secondary_fabricator::name": {
+      "en": "Secondary Fabricator",
+      "vi": "Máy Chế Tạo Phụ"
+    },
+    "hull_mods.csv::secondary_fabricator::desc": {
+      "en": "Increases the rate at which replacement fragments are launched by %s.",
+      "vi": "Tăng %s tốc độ tạo mảnh fragment thay thế."
+    },
+    "hull_mods.csv::secondary_fabricator::short": {
+      "en": "Increases the fragment replacement rate.",
+      "vi": "Tăng tốc độ thay thế mảnh fragment."
+    },
+    "hull_mods.csv::secondary_fabricator::sModDesc": {
+      "en": "Increases the fragment replacement rate by a further %s.",
+      "vi": "Tăng thêm %s tốc độ thay thế mảnh fragment."
+    },
+    "hull_mods.csv::fragment_coordinator::name": {
+      "en": "Fragment Coordinator",
+      "vi": "Bộ Điều Phối Mảnh"
+    },
+    "hull_mods.csv::fragment_coordinator::desc": {
+      "en": "Increases the maximum number of fragments in the ship's fragment swarm by %s.",
+      "vi": "Tăng %s số mảnh fragment tối đa trong bầy."
+    },
+    "hull_mods.csv::fragment_coordinator::short": {
+      "en": "Increases the size of the fragment swarm around the ship.",
+      "vi": "Tăng số mảnh fragment tối đa."
+    },
+    "hull_mods.csv::fragment_coordinator::sModDesc": {
+      "en": "Increases the size of the fragment swarm by a further %s.",
+      "vi": "Tăng thêm %s kích thước bầy mảnh fragment."
+    },
+    "hull_mods.csv::dweller_hullmod::name": {
+      "en": "Dweller Hullmod",
+      "vi": "Hullmod Dweller"
+    },
+    "hull_mods.csv::dweller_hullmod::desc": {
+      "en": "Adds Shrouded Dweller visuals and any custom mechanics. Not visible to the player.",
+      "vi": "Thêm hiệu ứng và cơ chế riêng cho Shrouded Dweller (ẩn với người chơi)."
+    },
+    "hull_mods.csv::shrouded_mantle::name": {
+      "en": "Shrouded Mantle",
+      "vi": "Áo Choàng Shrouded"
+    },
+    "hull_mods.csv::shrouded_mantle::desc": {
+      "en": "The ship will attempt to recoil (hopefully) away from danger when taking substantial hull damage.\n\nIncreases the ship's hull integrity by %s. Crew casualties in combat are increased by %s.",
+      "vi": "Tàu sẽ cố giật lùi (hy vọng là) ra xa mối nguy hiểm khi phải hứng chịu sát thương thân tàu đáng kể.\n\nTăng %s độ bền thân tàu. Thương vong thủy thủ trong giao tranh tăng %s."
+    },
+    "hull_mods.csv::shrouded_mantle::short": {
+      "en": "The ship recoils away from damage.",
+      "vi": "Tự giật lùi khi chịu sát thương lớn."
+    },
+    "hull_mods.csv::shrouded_mantle::sModDesc": {
+      "en": "The ship benefits from %s of the healing provided by Hungering Rift.",
+      "vi": "Tàu được hưởng %s lượng hồi máu từ Hungering Rift."
+    },
+    "hull_mods.csv::shrouded_thunderhead::name": {
+      "en": "Shrouded Thunderhead",
+      "vi": "Mây Sấm Shrouded"
+    },
+    "hull_mods.csv::shrouded_thunderhead::short": {
+      "en": "The ship fires Rift Lightning bolts at recent targets of its weapons.",
+      "vi": "Tự bắn tia Rift Lightning vào mục tiêu vừa trúng đòn."
+    },
+    "hull_mods.csv::shrouded_lens::name": {
+      "en": "Shrouded Lens",
+      "vi": "Thấu Kính Shrouded"
+    },
+    "hull_mods.csv::shrouded_lens::short": {
+      "en": "The Lens automatically focuses on nearby targets, dealing damage in an area.",
+      "vi": "Lens tự khóa mục tiêu gần, gây sát thương diện rộng."
+    },
+    "hull_mods.csv::shrouded_lens::sModDesc": {
+      "en": "Increases the rate of fire of the Lens by %s.",
+      "vi": "Tăng %s tốc độ bắn của Lens."
+    },
+    "hull_mods.csv::fourteenth::name": {
+      "en": "Fourteenth Battlegroup",
+      "vi": "Chiến Đoàn XIV"
+    },
+    "hull_mods.csv::fourteenth::desc": {
+      "en": "This ship is a survivor of the original 14th Domain Battlegroup which founded the Hegemony. It is a prime specimen of the Domain Navy's \"decisive battle\" doctrine, particularly exhibited by a series of radical structural modifications (performed with pre-Collapse industrial methods) which allow the mounting of heavier armor plating by a flat increase of %s standard units, with only a %s reduction in speed and maneuverability. Exceptionally well-tuned energy systems increase flux throughput and capacity by %s over standard examples of this hull.",
+      "vi": "Con tàu này sống sót từ Chiến Đoàn XIV nguyên thủy của Domain, lực lượng khai sinh Hegemony. Đây là mẫu mực cho học thuyết \"trận quyết chiến\" của Hải quân Domain, thể hiện qua loạt cải biến kết cấu táo bạo bằng kỹ thuật công nghiệp tiền-Collapse, cho phép tăng thẳng %s đơn vị giáp mà chỉ giảm %s tốc độ và độ cơ động. Hệ thống năng lượng được tinh chỉnh xuất sắc giúp thông lượng và sức chứa Flux tăng %s so với các tàu cùng mẫu tiêu chuẩn."
+    },
+    "hull_mods.csv::heg_militarized::name": {
+      "en": "Militarized Hegemony Auxiliary",
+      "vi": "Phụ Trợ Hegemony Quân Sự"
+    },
+    "hull_mods.csv::heg_militarized::desc": {
+      "en": "This ship is - or was - on the Hegemony auxiliary list. Uparmour kits applied at Hegemony Naval yards resulting in no loss of performance for a %s/%s/%s/%s increase in armor strength, depending on hull size. Core power systems have been upgraded to military standards resulting in a %s improvement in overall handling, %s increase in flux capacity, a %s increase in flux dissipation, and an increase of maximum burn level by %s.",
+      "vi": "Con tàu này đang - hoặc từng - nằm trong danh sách tàu phụ trợ của Hegemony. Các gói gia cố giáp được lắp tại xưởng đóng tàu Hải quân Hegemony giúp tăng %s/%s/%s/%s độ bền giáp tùy theo kích cỡ thân tàu mà không làm suy giảm hiệu năng. Hệ thống năng lượng lõi được nâng cấp theo chuẩn quân sự, cải thiện %s khả năng cơ động tổng thể, tăng %s sức chứa Flux, tăng %s tốc độ xả Flux và tăng %s mức tốc độ bay (Burn) tối đa."
+    },
+    "hull_mods.csv::comp_armor::name": {
+      "en": "Compromised Armor",
+      "vi": "Giáp Hư Hại"
+    }
+  }
+}

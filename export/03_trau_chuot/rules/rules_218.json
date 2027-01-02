@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_218",
+    "count": 26
+  },
+  "items": {
+    "kdSKgaATGSentToken1": {
+      "en": "You hit the send command and the token is transmitted. Instantly you see the pirate's face change expression.\n\n\"Oh. Family, huh? Didn't recognize your face, cap. You don't got the family look; but ha-ha, the Kantas' they are everywhere 'eh? Ludd's hells, you should have said something before I go off broadsiding you.\"\n\n\"You know the drill. The warlord doesn't like comms, so we'll have to make you an appointment with the court. Get your boots on-station and I'll have someone meet you.\"",
+      "vi": "Bạn nhấn lệnh gửi và mã xác thực được truyền đi. Ngay lập tức, sắc mặt tên hải tặc biến đổi hẳn.\n\n\"Ồ. Người nhà à? Không nhận ra mặt ngài đấy, thuyền trưởng. Ngài không có nét giống dòng họ; mà ha ha, nhà Kanta thì đi đâu chẳng có nhỉ? Địa ngục của Ludd ơi, ngài phải nói sớm trước khi tôi nổi khùng xả pháo chứ.\"\n\n\"Ngài biết luật lệ rồi đấy. Lãnh chúa không thích liên lạc qua sóng, nên chúng tôi sẽ thu xếp cho ngài một cuộc hẹn với triều đình. Cứ đặt chân lên trạm đi, tôi sẽ cử người ra đón.\""
+    },
+    "kdSKnowStartShuttle": {
+      "opts_en": [
+        "Take a shuttle to Kanta's Den"
+      ],
+      "opts_vi": [
+        "Lên tàu con thoi tới Kanta's Den"
+      ]
+    },
+    "kdSKkeepTakingShuttle": {
+      "opts_en": [
+        "Dock at Kanta's Den"
+      ],
+      "opts_vi": [
+        "Cập bến tại Kanta's Den"
+      ]
+    },
+    "kdStationKingIntroRevisit": {
+      "en": "\"Yeah, who're you?\" $personName snarls before bothering to glance at a grimy datapad. \n\n\"Ah,\" $hisOrHer demeanor shifts hostility down several levels. \"You again. Right, right.\"",
+      "vi": "\"Ừ, mày là ai?\" $personName gầm gừ trước khi chịu liếc nhìn chiếc datapad cáu bẩn.\n\n\"À,\" vẻ thù địch hạ xuống vài bậc. \"Lại là ngươi. Phải rồi, phải rồi.\""
+    },
+    "kdStationKingAudienceNormal": {
+      "en": "\"Yeah, yeah. That'll be $kpBribeAmount credits,\" $heOrShe says. \"For, ah, administrative expenses.\"",
+      "vi": "\"Ừ, ừ. Phí sẽ là $kpBribeAmount Credits,\" vua trạm đáp. \"Cho, à, chi phí hành chính.\"",
+      "opts_en": [
+        "\"This is... piracy. I'll make the transfer now.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Đây đúng là... ăn cướp giữa ban ngày. Tôi chuyển tiền ngay đây.\"",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "kdKPAudienceAlreadyArranged": {
+      "en": "\"Um,\" the pirate chews on something while appearing to examine you.\n\n\"You already paid up. It's all arranged. Though uh, if you don't remember... you wanna pay again?\"\n\nThe pirate grins.",
+      "vi": "\"Ừm,\" tên hải tặc nhai thứ gì đó trong miệng trong khi ra vẻ soi xét bạn.\n\n\"Ngươi trả đủ rồi. Mọi thứ đã thu xếp xong. Dù vậy à, nếu ngươi không nhớ... có muốn trả lại lần nữa không?\"\n\nTên hải tặc cười toe toét."
+    },
+    "kdStationKingAudienceRepeat": {
+      "en": "\"Yeah, uh. I am once again asking for $kpBribeAmount credits for...\" $heOrShe thinks for a moment. \"Administrative expenses. Yeah, that was it.\"",
+      "vi": "\"Ừ, ờ. Ta lại một lần nữa yêu cầu $kpBribeAmount Credits cho...\" vua trạm ngẫm nghĩ giây lát. \"Chi phí hành chính. Phải, đúng là cái đó.\"",
+      "opts_en": [
+        "\"This is... piracy, again. I'll make the transfer now.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Đây lại đúng là... ăn cướp giữa ban ngày. Tôi chuyển tiền ngay đây.\"",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "kdKPAudienceAcceptSel": {
+      "en": "Kanta's Station King grins as the transfer comes through.\n\n\"Anyone gives you trouble? Tell 'em I said you're seeing the Warlord 'cause I said so.\"\n\n$HeOrShe gives you a nod that's probably meant to be equal parts intimidating and reassuring. ",
+      "vi": "Vua trạm của Kanta cười toe toét khi khoản chuyển tiền vừa tới nơi.\n\n\"Có ai gây khó dễ cho ngươi à? Cứ bảo họ tao nói rằng ngươi được vào gặp Lãnh chúa vì chính tao đã cho phép.\"\n\nVua trạm gật đầu với bạn một cái, hẳn là định tỏ ra vừa đáng sợ vừa đáng tin ngang nhau."
+    },
+    "kdLandingDenied": {
+      "en": "You leave four guards and the pilot with your shuttle. Two more guards follow you. A pirate enforcer gives you an unpleasant look and steps directly into your path.\n\nSurprisingly, they begin with what sounds like an attempt at a conciliatory tone, \"Look friend, Kanta won't be seeing you this time. The warlord only speaks when there's real big business to talk. If you're not family or lord an' master of your own planet, might as well give up.\" \n\nThey smile crookedly, \"Give the bars a visit, get destroyed, have some fun. Market's open, or the docks.\"",
+      "vi": "Bạn để lại bốn lính gác cùng viên phi công bên cạnh tàu con thoi. Hai lính gác nữa theo sau bạn. Một tên tay sai hải tặc ném cho bạn ánh nhìn khó chịu rồi bước thẳng ra chặn đường.\n\nĐáng ngạc nhiên là hắn mở lời bằng giọng điệu nghe như đang cố hòa nhã: \"Nghe này bạn hiền, lần này Kanta không tiếp ngươi đâu. Lãnh chúa chỉ mở lời khi có phi vụ thật sự lớn thôi. Nếu ngươi không phải người nhà hay chúa tể của một hành tinh riêng, tốt nhất bỏ cuộc đi.\"\n\nHắn cười méo xệch: \"Ghé qua mấy quán bar, uống cho say bí tỉ, vui chơi chút đi. Khu chợ đang mở cửa, hoặc bến tàu cũng vậy.\"",
+      "opts_en": [
+        "\"I really must speak with Kanta.\"",
+        "\"Are you going to stop me?\"",
+        "See what else can be bought on Kanta's Den"
+      ],
+      "opts_vi": [
+        "\"Tôi thật sự phải nói chuyện với Kanta.\"",
+        "\"Ngươi định cản tôi sao?\"",
+        "Xem còn mua được gì khác ở Kanta's Den"
+      ]
+    },
+    "kdLandingDeniedTransponder": {
+      "en": "You leave four guards and the pilot with your shuttle. Two more guards follow you. A pirate enforcer gives you an unpleasant look and steps directly into your path.\n\nThey begin in a surprisingly conciliatory tone, \"Look friend, Kanta won't be seeing you this time. The warlord only speaks when there's real big business to talk. If you're not family or lord an' master of your own planet, might as well give up.\" \n\n\"Give the bars a visit, get destroyed, have some fun. Market's open, or the docks. I won't even make trouble about your transponder being on.\"\n\nThey smile crookedly.",
+      "vi": "Bạn để lại bốn lính gác cùng viên phi công bên cạnh tàu con thoi. Hai lính gác nữa theo sau bạn. Một tên tay sai hải tặc ném cho bạn ánh nhìn khó chịu rồi bước thẳng ra chặn đường.\n\nHắn mở lời bằng giọng điệu hòa nhã đáng ngạc nhiên: \"Nghe này bạn hiền, lần này Kanta không tiếp ngươi đâu. Lãnh chúa chỉ mở lời khi có phi vụ thật sự lớn thôi. Nếu ngươi không phải người nhà hay chúa tể của một hành tinh riêng, tốt nhất bỏ cuộc đi.\"\n\n\"Ghé qua mấy quán bar, uống cho say bí tỉ, vui chơi chút đi. Khu chợ đang mở cửa, hoặc bến tàu cũng vậy. Ta thậm chí sẽ không gây khó dễ chuyện ngươi đang bật Transponder đâu.\"\n\nHắn cười méo xệch.",
+      "opts_en": [
+        "\"I really must speak with Kanta.\"",
+        "\"Are you going to stop me?\"",
+        "See what else can be bought on Kanta's Den"
+      ],
+      "opts_vi": [
+        "\"Tôi thật sự phải nói chuyện với Kanta.\"",
+        "\"Ngươi định cản tôi sao?\"",
+        "Xem còn mua được gì khác ở Kanta's Den"
+      ]
+    },
+    "kdLandingDeniedMust": {
+      "en": "You get a regretful look.\n\n\"Like I said, it's only happening if you're family or overlord of your own little corner of the corpse of the Sector. Them's the rules.\"",
+      "vi": "Hắn nhìn bạn với vẻ lấy làm tiếc.\n\n\"Như ta đã nói, chuyện đó chỉ xảy ra nếu ngươi là người nhà hoặc bá chủ của một góc nhỏ trên cái xác chết của Sector này. Luật lệ là vậy.\""
+    },
+    "kdLandingDeniedStopMe": {
+      "en": "\"Naw, friend.\"\n\nThey glance over a shoulder at a squad of heavily armed ruffians lounging around an enormous armored door inscribed with a skull motif.\n\n\"But they will.\"",
+      "vi": "\"Không đời nào, bạn hiền.\"\n\nHắn liếc qua vai về phía một toán côn đồ trang bị tận răng đang nằm ườn quanh cánh cửa bọc thép khổng lồ khắc họa tiết đầu lâu.\n\n\"Nhưng bọn kia thì có đấy.\""
+    },
+    "kdLandingDeniedOther": {
+      "en": "You step away and take in the concourse as if you never meant to talk to Kanta anyway. The pirate makes no comment.",
+      "vi": "Bạn bước lùi ra và đảo mắt quan sát sảnh chính như thể vốn dĩ chưa từng có ý định gặp Kanta. Tên hải tặc chẳng buông lời nào."
+    },
+    "devKDlandingVisitOverride": {
+      "opts_en": [
+        "DEV do landing first time override"
+      ],
+      "opts_vi": [
+        "DEV ghi đè sự kiện hạ cánh lần đầu"
+      ]
+    },
+    "devKDlandingFirstTime": {
+      "en": "You leave four guards and the pilot at your shuttle. Two more guards follow you, and the lanky pirate lieutenant sent to meet you nods that this is correct.\n\nYou're led through a primary access corridor toward the center of the station. You adjust quickly to disjointed agrav fields, an effect you suspect is intentional as ranks of pirates of all shapes and ages eye you for weakness, murmuring crude comments and jostling for prestige.",
+      "vi": "Bạn để lại bốn lính gác cùng viên phi công tại tàu con thoi. Hai lính gác nữa theo sau bạn, và tên phó tướng hải tặc gầy gò được cử ra đón gật đầu xác nhận đúng thủ tục.\n\nBạn được dẫn qua một hành lang tiếp cận chính hướng về trung tâm trạm. Bạn nhanh chóng thích nghi với các trường phản trọng lực lệch pha - một hiệu ứng mà bạn ngờ là cố tình sắp đặt khi từng hàng hải tặc đủ mọi hình dáng lẫn độ tuổi săm soi tìm điểm yếu nơi bạn, lầm bầm những lời thô tục và chen lấn để ra oai.",
+      "opts_en": [
+        "Keep on walking"
+      ],
+      "opts_vi": [
+        "Tiếp tục bước đi"
+      ]
+    },
+    "kdLandingFirstTime": {
+      "en": "You leave four guards and the pilot at your shuttle. Two more guards follow you, and the pirate lieutenant sent to meet you nods that this is correct.\n\nYou're led through a primary access corridor toward the center of the station. You adjust quickly to disjointed agrav fields, an effect you suspect is intentional as ranks of pirates of all shapes and ages eye you for weakness, murmuring crude comments and jostling for prestige.",
+      "vi": "Bạn để lại bốn lính gác và phi công ở chỗ tàu con thoi. Hai lính gác khác theo sát sau lưng bạn, và tên sĩ quan hải tặc được cử ra đón gật đầu tán thành.\n\nHắn dẫn bạn đi dọc theo một hành lang chính hướng về trung tâm trạm. Bạn nhanh chóng thích nghi với các trường phản trọng lực lệch pha chập chờn - một hiệu ứng bạn nghi là cố tình sắp đặt - khi từng hàng hải tặc đủ mọi hình dáng và độ tuổi săm soi tìm sơ hở trên người bạn, lầm bầm những lời thô tục và chen lấn nhau để khoe mẽ thanh thế.",
+      "opts_en": [
+        "Keep on walking"
+      ],
+      "opts_vi": [
+        "Tiếp tục bước đi"
+      ]
+    },
+    "kdKantaFirstIntro1": {
+      "en": "You can almost pick out a pattern of relations in their faces - this is a family business - and in their anarchic uniforms.\n\nThey're bedecked in prizes, modified combat armor plated with gold and gems, stolen high-end vacsuits redone in off-brand colors, Tri-Tachyon neck-scarves crudely knotted; ostentatious luxury wear.\n\nThe pirates wear their wealth on the outside, the more garish the better.",
+      "vi": "Bạn gần như có thể nhận ra mối quan hệ huyết thống qua từng khuôn mặt - đây là chuyện làm ăn gia đình - cũng như qua mớ đồng phục vô chính phủ của chúng.\n\nChúng khoác đầy chiến lợi phẩm trên người: giáp chiến đấu độ chế dát vàng và nạm đá quý, đồ phi hành gia cao cấp đánh cắp rồi sơn lại theo màu sắc kỳ quặc, khăn quàng cổ Tri-Tachyon thắt nút cẩu thả, toàn những món xa xỉ phô trương.\n\nLũ hải tặc đeo hết sự giàu có lên người, càng lòe loẹt càng tốt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "kdKantaFirstIntro2": {
+      "en": "Past pitted blast doors hung with crimson skull-banners, a large bay opens. The lingering acrid scent of energy weapon discharge hangs in the air, almost but not quite concealing the odor of rotting meat.\n\nYou're brought before what can only be described as a throne, tastelessly backlit in blood-red for maximum effect. The caps, badges, and insignia of various naval officers are impaled on fused blossoms of trophy weapons. You recognize kit from all of the polities of the Persean Sector.",
+      "vi": "Qua cánh cửa chống nổ chằng chịt vết đạn treo đầy cờ đầu lâu đỏ thẫm, một khoang rộng lớn mở ra trước mắt. Mùi khét lẹt của vũ khí năng lượng còn vương trong không khí, gần như - nhưng không hẳn - che lấp đi mùi thịt thối rữa.\n\nBạn bị đưa đến trước thứ chỉ có thể gọi là ngai vàng, phía sau hắt ánh đèn đỏ máu rẻ tiền để tạo vẻ rùng rợn tối đa. Mũ, phù hiệu và quân hàm của đủ loại sĩ quan hải quân bị cắm xuyên trên những chùm vũ khí chiến lợi phẩm hàn dính lại như hoa sắt. Bạn nhận ra trang bị đến từ mọi thế lực lớn trong Persean Sector.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "kdKantaFirstIntro3": {
+      "en": "Above all is the hissing, thrumming figure of Warlord Jorien Kanta, more machine now than human. Her face is a mask. What skin you can see is leathery like the rad scarring of old spacers.\n\nA synthesized voice booms from the throne, \"Submit before Kanta!\"",
+      "vi": "Ngự trên tất cả là thân hình rít lên, rền vang của Lãnh chúa Jorien Kanta, giờ đây là máy móc nhiều hơn con người. Gương mặt mụ là một chiếc mặt nạ. Chút da thịt lộ ra nhăn nheo, chai sạm như vết sẹo phóng xạ của những dân không gian lão luyện.\n\nMột giọng nói tổng hợp gầm vang từ ngai vàng: \"Quỳ phục trước Kanta!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "kdKantaFirstIntro4": {
+      "en": "Before her a strange, small man hunches. He wears some parody of a doctor's surgical garb.\n\n\"You had best kneel,\" the doctor hisses.",
+      "vi": "Trước mặt mụ, một gã đàn ông nhỏ bé, kỳ quái khom lưng đứng chờ. Gã mặc một bộ đồ trông như bản nhại lố bịch của trang phục phẫu thuật bác sĩ.\n\n\"Khôn hồn thì quỳ xuống đi,\" gã bác sĩ rít lên.",
+      "opts_en": [
+        "Kneel",
+        "Stand"
+      ],
+      "opts_vi": [
+        "Quỳ xuống",
+        "Đứng thẳng"
+      ]
+    },
+    "kdKantaFirstIntro4kneel": {
+      "en": "If a broken atmo scrubber could laugh, it might sound like the noise that comes from Kanta. \n\n\"A kneeler!\" she shouts. Her guards remain relaxed. \"We see you know who is strong here. Know your place. Kanta will watch over you.\"\n\nThe doctor grimaces bloodlessly.",
+      "vi": "Nếu một bộ lọc khí quyển hỏng có thể cười, âm thanh nó phát ra chắc hẳn sẽ giống tiếng vọng từ cổ họng Kanta.\n\n\"Một kẻ biết quỳ!\" mụ hét lớn. Lính gác của mụ vẫn giữ vẻ thoải mái. \"Ta thấy ngươi hiểu rõ ai là kẻ mạnh ở đây. Hãy biết thân biết phận. Kanta sẽ che chở cho ngươi.\"\n\nGã bác sĩ nhăn mặt, gương mặt trắng bệch không còn giọt máu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "kdKantaFirstIntro4stand": {
+      "en": "If a broken atmo scrubber could laugh, it might sound like the noise that comes from Kanta. \n\n\"A stander!\" she shouts.\n\nYou note that her guards remain relaxed. \"We like you. A heggie would kneel in the mud because all they know is following and groveling. You stand like a spacer.\"\n\nHer head tracks you. \"Kanta will hear you.\"",
+      "vi": "Nếu một bộ lọc khí quyển hỏng có thể cười, âm thanh nó phát ra chắc hẳn sẽ giống tiếng vọng từ cổ họng Kanta.\n\n\"Một kẻ chịu đứng thẳng!\" mụ hét lớn.\n\nBạn để ý thấy lính gác của mụ vẫn giữ vẻ thoải mái. \"Ta thích ngươi rồi đấy. Một thằng Heggie sẽ quỳ mọp xuống bùn vì lũ chúng nó chỉ biết tuân lệnh và luồn cúi. Ngươi đứng thẳng đúng dáng dân không gian.\"\n\nCái đầu mụ dõi theo bạn. \"Kanta sẽ nghe ngươi nói.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "kdKantaFirstIntro5": {
+      "en": "The small doctor steps forward and clears his throat, and says \"I am Doctor Cydonia, personal assistant to the warlord.\" ",
+      "vi": "Gã bác sĩ thấp bé bước lên trước, hắng giọng rồi nói: \"Tôi là Bác sĩ Cydonia, trợ lý riêng của lãnh chúa.\""
+    },
+    "kdLandingRevisit": {
+      "en": "Two guards accompany you onto the station while the rest wait with the shuttle. This is how it is done here.\n\nYou're led by one of Kanta's lieutenants toward the center of the station, adjusting to the disjointed agrav fields. Pirates of all shapes and ages eye you for weakness; they're bedecked in prizes, modified combat armor plated with gold and gems, stolen high-end vacsuits, knotted neck-scarves, ostentatious luxury wear.\n\nThey wear their spoils, the more garish the better.",
+      "vi": "Hai lính gác hộ tống bạn lên trạm, số còn lại ở lại trông tàu con thoi. Ở đây luật là vậy.\n\nMột trong các sĩ quan của Kanta dẫn bạn tiến về trung tâm trạm, giữa những trường phản trọng lực lệch pha chập chờn. Lũ hải tặc đủ mọi hình dáng và độ tuổi săm soi tìm sơ hở trên người bạn; chúng khoác đầy chiến lợi phẩm: giáp chiến đấu độ chế dát vàng nạm đá quý, đồ phi hành gia cao cấp ăn cắp, khăn quàng cổ thắt nút, toàn những món xa xỉ phô trương.\n\nChúng phô hết chiến lợi phẩm ra ngoài, càng lòe loẹt càng tốt.",
+      "opts_en": [
+        "Keep on walking"
+      ],
+      "opts_vi": [
+        "Tiếp tục bước đi"
+      ]
+    },
+    "kdLandingRevisit2": {
+      "en": "Past pitted blast doors hung with crimson skull-banners, a large bay opens. The lingering acrid scent of energy weapon discharge hangs in the air, almost but not quite concealing the odor of rotting meat.\n\nYou're brought before Kanta's throne, tastelessly backlit in blood-red. The caps, badges, and insignia of various naval officers are impaled on fused blossoms of trophy weapons. Above all is the hissing, thrumming figure of Warlord Jorien Kanta, more machine now than human. Her face is a mask. What skin you can see is space-cured leather.\n\nThe maybe-doctor, Cydonia, lurks near the base of her throne. He steps forward, \"Behold!\" he shrieks, \"The court of Warlord Kanta, queen by blood-conquest, is in session!\"",
+      "vi": "Qua cánh cửa chống nổ chằng chịt vết đạn treo đầy cờ đầu lâu đỏ thẫm, một khoang rộng lớn mở ra. Mùi khét lẹt của vũ khí năng lượng còn vương trong không khí, gần như - nhưng không hẳn - che lấp đi mùi thịt thối rữa.\n\nBạn bị đưa đến trước ngai vàng của Kanta, phía sau hắt ánh đèn đỏ máu rẻ tiền. Mũ, phù hiệu và quân hàm của đủ loại sĩ quan hải quân bị cắm xuyên trên những chùm vũ khí chiến lợi phẩm hàn dính lại như hoa sắt. Ngự trên tất cả là thân hình rít lên, rền vang của Lãnh chúa Jorien Kanta, giờ đây là máy móc nhiều hơn con người. Gương mặt mụ là một chiếc mặt nạ. Chút da thịt lộ ra sạm cứng như da thuộc phơi sương vũ trụ.\n\nGã có-lẽ-là-bác-sĩ Cydonia lẩn khuất gần bệ ngai vàng. Gã bước lên, ré lên: \"Hãy nhìn đây! Triều đình của Lãnh chúa Kanta, nữ vương chinh phạt bằng máu, đã khai đình!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "kdKantaAudienceInGAATG": {
+      "en": "Cydonia nods stiff-necked, the tiniest hint of a bow, then addresses you before the entire court: \"You bear a token of Kanta's kin, Nashyan, who is of the outer family! But Nashyan never gave you this token- I checked.\"\n\nNow the guards react, leveling their weapons. Not training them on you yet.",
+      "vi": "Cydonia gật đầu cứng nhắc, thoáng cúi nhẹ gần như không thấy, rồi cất tiếng chất vấn bạn trước toàn thể triều đình: \"Ngươi mang tín vật của thân tộc Kanta, Nashyan thuộc nhánh ngoại tộc! Nhưng Nashyan chưa bao giờ trao tín vật này cho ngươi - ta đã kiểm tra rồi.\"\n\nLúc này lũ lính gác mới phản ứng, nâng vũ khí lên. Chưa chĩa thẳng vào bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

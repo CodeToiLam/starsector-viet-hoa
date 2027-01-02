@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_119",
+    "count": 25
+  },
+  "items": {
+    "gaFCIsirahMercOtherDeal2": {
+      "en": "\"Captain, there are things money simply can't buy.\"\n\nIs that a hint of some expression on the merc's face? It is difficult to tell.\n\n\"Let me put it like this,\" $heOrShe says. \"If you were in a position to purchase my services, you would not be in the position you are in. Therefore, your proposal is quite impossible.\"",
+      "vi": "\"Thuyền trưởng, có những thứ mà tiền đơn giản là không mua được.\"\n\nCó phải một thoáng biểu cảm vừa lướt qua mặt tên lính đánh thuê không? Khó mà đoán.\n\n\"Nói thế này cho dễ hiểu,\" người đó bảo. \"Nếu ngài có đủ vị thế để mua dịch vụ của tôi, thì ngài đã không rơi vào tình cảnh hiện tại rồi. Vì vậy, đề nghị của ngài hoàn toàn bất khả thi.\"",
+      "opts_en": [
+        "\"Let's talk about something else...\"",
+        "\"Let's talk about you bribing me, then.\"",
+        "\"Then you'll get nothing from me.\""
+      ],
+      "opts_vi": [
+        "\"Nói chuyện khác đi...\"",
+        "\"Vậy thì bàn chuyện anh hối lộ tôi đi.\"",
+        "\"Vậy thì anh sẽ chẳng nhận được gì từ tôi đâu.\""
+      ]
+    },
+    "gaFCIsirahMercRespondThreats": {
+      "en": "\"Oh,\" the merc tilts $hisOrHer head a few degrees to one side. \"Did I make a threat?\"",
+      "vi": "\"Ồ,\" tên lính đánh thuê nghiêng đầu vài độ sang một bên. \"Tôi có đe dọa sao?\""
+    },
+    "gaFCIsirahMercWhoWorkFor": {
+      "en": "\"My employer.\" The merc crosses $hisOrHer arms.\n\n\"-Who is interested in exclusive access to your information. Who also... has a passion for discretion, so you need not worry about your reputation if you sold out your own employer.\" $HeOrShe considers. \"Much.\"",
+      "vi": "\"Chủ thuê của tôi.\" Tên lính đánh thuê khoanh tay.\n\n\"-Một người muốn độc quyền thông tin của ngài. Cũng là người... cực kỳ coi trọng tính kín đáo, nên ngài không cần lo danh tiếng của mình bị ảnh hưởng nếu bán đứng chủ thuê.\" Người đó cân nhắc. \"Nhiều lắm đâu.\""
+    },
+    "gaFCIsirahMercGetNothing": {
+      "en": "After your reply, the mercenary sits unmoving for a full ten seconds.\n\nThen $heOrShe closes $hisOrHer eyes and nods $hisOrHer head. \"I see.\"\n\nThe merc opens $hisOrHer eyes again, and looks at you again, unblinking. \"How disappointing. Good shift, captain.\"",
+      "vi": "Sau câu trả lời của bạn, tên lính đánh thuê ngồi bất động trọn mười giây.\n\nRồi người đó nhắm mắt và gật đầu. \"Tôi hiểu rồi.\"\n\nÁnh mắt không chớp mở ra nhìn thẳng vào bạn. \"Thật đáng tiếc. Chúc một ca trực tốt lành, thuyền trưởng.\"",
+      "opts_en": [
+        "\"That's it? You're just going to leave?\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Vậy thôi hả? Anh định cứ thế mà đi sao?\"",
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCIsirahMercGetNothing2": {
+      "en": "\"That's it,\" $heOrShe says, then pauses, unblinking.\n\n\"Until next time, captain,\" the mercenary says finally. $HeOrShe shuts the comms link on you; static devolves to black.",
+      "vi": "\"Vậy thôi,\" người đó đáp, ngừng một nhịp, mắt vẫn không chớp.\n\n\"Hẹn gặp lại lần sau, thuyền trưởng,\" tên lính đánh thuê nói câu cuối. Kênh liên lạc tắt phụt; tiếng rè tan dần vào bóng tối.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCBaird_SEARCH_ISIRAH": {
+      "opts_en": [
+        "Tell Baird that Coureuse is in the Isirah system"
+      ],
+      "opts_vi": [
+        "Báo với Baird rằng Coureuse đang ở hệ Isirah"
+      ]
+    },
+    "gaFCTellBairdIsirah1": {
+      "en": "Provost Baird looks over her spectacles at you, \"But you have not made contact yet. Because if you had, that is what you would be telling me.\"\n\nShe sighs, and raises her eyes briefly to the firmament, such as it is. \"Very well...\"\n\n\"If your information can be trusted, it may be effective to simply confront the local authorities with that knowledge and see what you might ascertain.\" She's gone into full lecture mode. \"Bluff, perhaps. Competing authorities in-system might have knowledge of the activities of their counterparts; intel and counter-intel. Those less scrupulous might be bribed - and before you ask, I believe we've paid you quite enough already to carry out this mission one way or another without another creative entry for the bursar's office.\"",
+      "vi": "Viện trưởng Baird nhìn bạn qua vành kính. \"Nhưng ngươi vẫn chưa tiếp xúc được. Vì nếu có rồi, đó mới là điều ngươi đang báo cáo.\"\n\nBà thở dài, nhếch mắt lên trên vòm trời nhân tạo. \"Được thôi...\"\n\n\"Nếu thông tin đó đáng tin cậy, cách hiệu quả có thể là thẳng thừng chất vấn chính quyền địa phương để xem họ phản ứng thế nào.\" Bà đã bắt đầu vào giọng giảng bài quen thuộc. \"Có thể dọa suông. Các phe cạnh tranh quyền lực trong hệ sao thường nắm rõ hoạt động của nhau - tình báo và phản gián. Những kẻ kém liêm khiết hơn thì có thể mua chuộc - mà trước khi ngươi kịp hỏi, tôi tin chúng ta đã trả đủ nhiều để ngươi hoàn thành nhiệm vụ này bằng cách này hay cách khác mà không cần thêm khoản chi sáng tạo nào cho phòng kế toán nữa.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCTellBairdIsirah2": {
+      "en": "Pacing, she turns from the bay windows illuminating her office, \"On the other hand, you might adopt an even less direct approach. Certain low-lifes and radicals, even Luddic Pathists, may follow in the wake of Coureuse. Or be looking for her themselves. I'm confident that you can handle such scum.\"\n\nShe stops, and faces you, \"Not every problem can be solved with direct application of force,\" a slight smile appears, \"All knowledge, perhaps, is the result of this human frustration. Now, go. You will be rewarded once I am in contact with Scylla Coureuse.\"",
+      "vi": "Vừa đi lại, bà vừa rời khỏi khung cửa kính lớn chiếu sáng văn phòng. \"Mặt khác, thuyền trưởng có thể chọn cách tiếp cận vòng vo hơn. Một số thành phần đáy xã hội và quá khích, kể cả bọn Luddic Path, có khi đang bám theo dấu vết của Coureuse. Hoặc tự chúng cũng đang lùng bà ta. Tôi tin thuyền trưởng đủ sức xử lý đám cặn bã đó.\"\n\nBà dừng lại, đối mặt với bạn. \"Không phải vấn đề nào cũng giải quyết được bằng vũ lực trực diện,\" một nụ cười thoáng qua, \"Có lẽ mọi tri thức đều sinh ra từ sự bực bội đó của con người. Giờ thì đi đi. Sẽ có thưởng khi tôi liên lạc được với Scylla Coureuse.\"",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCSearchIsirahSummaryComms2": {
+      "en": "With only one piece of evidence that Coureuse is at Laicaille Habitat you're not absolutely certain it would not be dismissed as merely circumstantial if you attempted to leverage it against the authorities.\n\nYou need to find one more piece of corroborating evidence.",
+      "vi": "Chỉ với một mảnh bằng chứng rằng Coureuse đang ở Laicaille Habitat, bạn chưa chắc chắn nó sẽ không bị bác bỏ là mang tính gián tiếp nếu đem ra gây sức ép với chính quyền.\n\nBạn cần tìm thêm một bằng chứng đối chiếu nữa.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCSearchIsirahSummaryComms3": {
+      "en": "With multiple pieces of evidence, you feel confident that you have sufficient leverage to confront authorities at Laicaille Habitat about Scylla Coureuse.\n\nIt is time to talk to the archon of Laicaille Habitat.",
+      "vi": "Với nhiều bằng chứng trong tay, bạn tự tin mình đã đủ con bài gây sức ép khi chất vấn chính quyền Laicaille Habitat về Scylla Coureuse.\n\nĐã đến lúc nói chuyện với vị Archon của Laicaille Habitat.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCSearchIsirahSummaryDialog2": {
+      "en": "With only one piece of evidence that Coureuse is at Laicaille Habitat you're not absolutely certain it would not be dismissed as merely circumstantial if you attempted to leverage it against the authorities.\n\nYou need to find one more piece of corroborating evidence.",
+      "vi": "Chỉ với một mảnh bằng chứng rằng Coureuse đang ở Laicaille Habitat, bạn chưa chắc chắn nó sẽ không bị bác bỏ là mang tính gián tiếp nếu đem ra gây sức ép với chính quyền.\n\nBạn cần tìm thêm một bằng chứng đối chiếu nữa.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCSearchIsirahSummaryDialog3": {
+      "en": "With multiple pieces of evidence, you feel confident that you have sufficient leverage to confront authorities at Laicaille Habitat about Scylla Coureuse.\n\nIt is time to talk to the archon of Laicaille Habitat.",
+      "vi": "Với nhiều bằng chứng trong tay, bạn tự tin mình đã đủ con bài gây sức ép khi chất vấn chính quyền Laicaille Habitat về Scylla Coureuse.\n\nĐã đến lúc nói chuyện với vị Archon của Laicaille Habitat.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCGroombridgeSearchStart": {
+      "opts_en": [
+        "Search the station for a makeshift hypercomm receiver",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Lục soát trạm tìm bộ thu hypercomm tự chế",
+        "Rời đi"
+      ]
+    },
+    "gaFCGroombridgeSearch1": {
+      "en": "You assemble your senior officers to discuss the matter of the Coureuse-related hypercomms directed at the Isirah System. A preliminary scan of the Groombridge Habitat rotates slowly in the holoprojector's display. \n\n\"Theoretically,\" your nav officer says, \"A hyperspace-interacting field could be pulsed only periodically. It'd be impossible to detect unless we caught it at the right moment. And we don't know the schedule.\"",
+      "vi": "Bạn triệu tập các sĩ quan cấp cao để bàn về những tín hiệu hypercomm liên quan đến Coureuse đang hướng về hệ Isirah. Bản quét sơ bộ của Groombridge Habitat xoay chậm trên màn chiếu holo.\n\n\"Về lý thuyết,\" hoa tiêu lên tiếng, \"Một trường tương tác hyperspace có thể chỉ phát xung định kỳ. Không thể phát hiện ra nếu không bắt đúng thời điểm. Mà ta lại chẳng biết lịch trình của nó.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCGroombridgeSearch2": {
+      "en": "Comms speaks up, \"The same principle could be applied to the intra-system relay. Data could be cached, then pulsed to a habitat, ship, another relay...\" \n\nYour ops chief speaks, \"-And that reactor shootin' rads like it is, no one would look too close. Or hang around long. Only way to search is,\" a thoughtful pause, \"Rad-armored drones. One-way trip. If a relay is in there, it'll have a damn strong rad-shield.\"",
+      "vi": "Sĩ quan liên lạc nói tiếp. \"Nguyên lý tương tự có thể áp dụng cho trạm chuyển tiếp nội hệ. Dữ liệu được lưu đệm, rồi bắn xung sang một trạm cư trú, một con tàu, hay một trạm chuyển tiếp khác...\"\n\nTrưởng ban tác nghiệp chen vào, \"-Còn cái lò phản ứng đổ phóng xạ ầm ầm thế kia thì chẳng ai thèm nhìn kỹ đâu. Hay nán lại lâu. Cách duy nhất để lục soát là,\" ông ngừng lại nghĩ ngợi, \"Drone bọc giáp chống xạ. Chuyến đi một chiều. Nếu có trạm chuyển tiếp bên trong, nó chắc chắn phải có lớp chắn bức xạ cực dày.\"",
+      "opts_en": [
+        "\"Then you know what to look for. Make it happen.\""
+      ],
+      "opts_vi": [
+        "\"Vậy thì các người biết phải tìm gì rồi đấy. Làm đi.\""
+      ]
+    },
+    "gaFCGroombridgeSearch3": {
+      "en": "Your bridge crew exchanges looks - their captain is giving another one of those orders - while your ops chief leans back, deep in thought.",
+      "vi": "Các sĩ quan cầu tàu đưa mắt nhìn nhau - thuyền trưởng của họ lại vừa ra một trong những mệnh lệnh quen thuộc kiểu đó - còn trưởng ban tác nghiệp ngả lưng ra sau, chìm vào suy tính.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCGroombridgeSearch4": {
+      "en": "At the turn of the next shift the armored drones are prepared, and your ops chief oversees their deployment. You follow their progress through the projection of Groombridge Habitat, filling in fuzzy volumes - shielded from your scans or too radioactive to get a good read - with sharp details. An anomalous shielded mass is found soon enough in a damaged work bay in close proximity to the deadly core of the station.  \n\nTech and comms begin discussing how to breach and hack the relay; your ops chief growls an interruption, \"If I were them, I'd rig it to blow if it got looked at funny.\" The other officers go quiet.\n\nSensors speaks up, \"We just have to intercept an in-system signal, right? Assuming it's tightcast, we could deploy a, um, cloud of detectors.\" Your ops chief looks at your sensors officer and sighs.\n",
+      "vi": "Đến đầu ca trực tiếp theo, số drone bọc giáp đã sẵn sàng và trưởng ban tác nghiệp giám sát việc triển khai. Bạn theo dõi tiến trình qua mô hình chiếu của Groombridge Habitat, lấp đầy những vùng mờ - vốn bị che khuất khỏi máy quét hoặc quá nặng bức xạ - bằng những đường nét sắc gọn. Một khối vật thể có lớp chắn bất thường sớm lộ ra trong một khoang xưởng bị hư hại ngay sát lõi chết chóc của trạm.\n\nNhóm kỹ thuật và liên lạc bắt đầu bàn cách phá khóa và hack trạm chuyển tiếp; trưởng ban tác nghiệp gầm giọng ngắt lời, \"Nếu là tôi, tôi sẽ gài nổ nếu có ai dám dòm ngó tới nó.\" Các sĩ quan kia lặng thinh.\n\nSĩ quan cảm biến lên tiếng. \"Ta chỉ cần chặn bắt tín hiệu nội hệ thôi, đúng không? Nếu nó truyền tia hẹp, ta có thể thả một, um, đám mây cảm biến.\" Trưởng ban tác nghiệp nhìn sĩ quan cảm biến rồi thở dài.",
+      "opts_en": [
+        "\"Do it.\""
+      ],
+      "opts_vi": [
+        "\"Triển khai đi.\""
+      ]
+    },
+    "gaFCGroombridgeSearch5": {
+      "en": "Within hours of establishing a makeshift detection cloud, the relay sends a comms squirt. The whiff of an outbound signal is projected by your navigator on your flagship bridge main holodisplay, the line points toward Laicaille Habitat. Not quite, but close enough. Maybe a relay in a close orbit.\n\n\"We just have to follow the path of the beam,\" your comms officer comments.",
+      "vi": "Chỉ vài giờ sau khi thiết lập đám mây cảm biến tạm bợ, trạm chuyển tiếp phát ra một luồng tin ngắn. Vệt tín hiệu hướng ra ngoài được hoa tiêu chiếu lên màn holo chính trên cầu tàu kỳ hạm, đường truyền chỉ thẳng về phía Laicaille Habitat. Không hoàn toàn trùng khít, nhưng đủ gần. Có thể là một trạm chuyển tiếp ở quỹ đạo sát đó.\n\n\"Ta chỉ cần lần theo đường tia tín hiệu là xong,\" sĩ quan liên lạc bình luận."
+    },
+    "gaFCGroombridgeSearchBStart": {
+      "opts_en": [
+        "Search the station for the source of the mysterious signals",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Lục soát trạm tìm nguồn phát những tín hiệu bí ẩn",
+        "Rời đi"
+      ]
+    },
+    "gaFCGroombridgeSearchB1": {
+      "en": "You assemble your senior officers to discuss the matter of secret comms bursts directed at the Isirah System. A preliminary scan of the Groombridge Habitat rotates slowly in the holoprojector's display. \n\n\"Why here? I mean, rhetorically speaking,\" your nav officer says, \"Because the only reason to relay signals from here to Laicaille is if your signals were coming from a hidden hypercomm relay.\"\n\nYour comms officer raises a hand, and at your nod speaks, \"It's unconventional. But Groombridge is uninhabited, so no one would complain about hyperwave wash.\"\n\nYour ops chief speaks next, \"The reactor shootin' rads like it is, no one would look too close. No scavengers.\" ",
+      "vi": "Bạn triệu tập các sĩ quan cấp cao để bàn về những cụm tín hiệu bí mật đang hướng về hệ Isirah. Bản quét sơ bộ của Groombridge Habitat xoay chậm trên màn chiếu holo.\n\n\"Sao lại ở đây? Ý tôi là, hỏi để tự hỏi thôi,\" hoa tiêu nói, \"Vì lý do duy nhất để chuyển tiếp tín hiệu từ đây sang Laicaille là khi chúng xuất phát từ một trạm hypercomm ẩn giấu.\"\n\nSĩ quan liên lạc giơ tay, được bạn gật đầu mới nói. \"Hơi khác thường. Nhưng Groombridge không có người ở, nên chẳng ai phàn nàn chuyện nhiễu sóng hyperwave.\"\n\nTrưởng ban tác nghiệp tiếp lời. \"Lò phản ứng xả bức xạ ầm ầm thế kia, chẳng ai dám soi kỹ. Đến cả dân trục vớt cũng tránh xa.\"",
+      "opts_en": [
+        "\"If there was a hypercomm relay here, how would we find it?\""
+      ],
+      "opts_vi": [
+        "\"Nếu ở đây có trạm chuyển tiếp hypercomm, làm sao ta tìm được nó?\""
+      ]
+    },
+    "gaFCGroombridgeSearchB2": {
+      "en": "\"Rad-armored drones,\" your ops chief says. \"One-way trip. If a relay is in there, it'd have a damn strong rad-shield, so we'll know what to look for.\"",
+      "vi": "\"Drone bọc giáp chống xạ,\" trưởng ban tác nghiệp đáp. \"Chuyến đi một chiều. Nếu có trạm chuyển tiếp ở trong, nó sẽ có lớp chắn bức xạ cực dày, cứ nhìn dấu hiệu đó mà tìm.\"",
+      "opts_en": [
+        "\"Do it.\""
+      ],
+      "opts_vi": [
+        "\"Làm đi.\""
+      ]
+    },
+    "gaFCGroombridgeSearchB3": {
+      "en": "At the turn of the next shift, the armored drones are prepared and your ops chief oversees their deployment. You follow their progress through the projection of Groombridge Habitat, filling in fuzzy volumes - shielded from your scans or too radioactive to get a good read - with sharp details. An anomalous shielded mass is found soon enough in a damaged work bay in close proximity to the deadly core of the station.  \n\nTech and comms begin discussing how to breach and hack the relay; your ops chief growls an interruption, \"If I were them, I'd rig it to blow if it got looked at funny.\" The other officers go quiet.\n\nSensors speaks up, \"We just have to intercept an in-system signal, right? Assuming it's tightcast, we could deploy a, um, cloud of detectors.\" Your ops chief looks at your sensors officer and sighs.",
+      "vi": "Đến đầu ca trực tiếp theo, số drone bọc giáp đã sẵn sàng và trưởng ban tác nghiệp giám sát việc triển khai. Bạn theo dõi tiến trình qua mô hình chiếu của Groombridge Habitat, lấp đầy những vùng mờ - vốn bị che khuất khỏi máy quét hoặc quá nặng bức xạ - bằng những đường nét sắc gọn. Một khối vật thể có lớp chắn bất thường sớm lộ ra trong một khoang xưởng bị hư hại ngay sát lõi chết chóc của trạm.\n\nNhóm kỹ thuật và liên lạc bắt đầu bàn cách phá khóa và hack trạm chuyển tiếp; trưởng ban tác nghiệp gầm giọng ngắt lời, \"Nếu là tôi, tôi sẽ gài nổ nếu có ai dám dòm ngó tới nó.\" Các sĩ quan kia lặng thinh.\n\nSĩ quan cảm biến lên tiếng. \"Ta chỉ cần chặn bắt tín hiệu nội hệ thôi, đúng không? Nếu nó truyền tia hẹp, ta có thể thả một, um, đám mây cảm biến.\" Trưởng ban tác nghiệp nhìn sĩ quan cảm biến rồi thở dài.",
+      "opts_en": [
+        "\"Make it so.\""
+      ],
+      "opts_vi": [
+        "\"Cứ thế mà làm.\""
+      ]
+    },
+    "gaFCGroombridgeSearchB4": {
+      "en": "Within hours of establishing a makeshift detection cloud, the relay sends a comms squirt. The whiff of an outbound signal is projected by your navigator on your flagship bridge main holodisplay, the line points toward Laicaille Habitat. Not quite, but close enough. Maybe a relay in a close orbit.\n\nThis is the sort of tech Coureuse is familiar with, and even if it is arguably circumstantial, it's a weird enough setup that you can probably scare the authorities at Laicaille with the revelation.\n\nGhosties indeed. ",
+      "vi": "Chỉ vài giờ sau khi thiết lập đám mây cảm biến tạm bợ, trạm chuyển tiếp phát ra một luồng tin ngắn. Vệt tín hiệu hướng ra ngoài được hoa tiêu chiếu lên màn holo chính trên cầu tàu kỳ hạm, đường truyền chỉ thẳng về phía Laicaille Habitat. Không hoàn toàn trùng khít, nhưng đủ gần. Có thể là một trạm chuyển tiếp ở quỹ đạo sát đó.\n\nĐây đúng là loại công nghệ Coureuse quen thuộc, và dù có thể coi là gián tiếp, cách bố trí kỳ quái này đủ sức làm chính quyền Laicaille giật mình nếu bạn phơi bày nó ra.\n\nĐúng là ma quái thật."
+    },
+    "gaFCKapteynAdminGreetAgain": {
+      "en": "The pirate boss looks annoyed as soon as $heOrShe turns to the comm feed. \"You again.\"",
+      "vi": "Tên trùm hải tặc tỏ vẻ khó chịu ngay khi quay sang kênh liên lạc. \"Lại là ngươi à.\""
+    },
+    "gaFCKapteynBotherAdministrator": {
+      "opts_en": [
+        "\"I'm looking for someone called Scylla Coureuse.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người tên là Scylla Coureuse.\""
+      ]
+    }
+  }
+}

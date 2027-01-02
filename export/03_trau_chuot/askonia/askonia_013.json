@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_013",
+    "count": 42
+  },
+  "items": {
+    "inesisLeoPay100k": {
+      "en": "* * *\n\nThe arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit to Achaman Station. The telemetry from the subtle tracking device you had installed on the unit cuts off not long after the agents of Faro Inesis take possession. They're used to covertly moving unmarked goods without asking questions.\n\nLeonidas has a chance, at least. If Inesis' word is as good as his greed.",
+      "vi": "* * *\n\nMọi thu xếp đã hoàn tất.\n\nMột chiếc tàu con thoi vô danh chở buồng ngủ đông không dấu hiệu nhận dạng đến Trạm Achaman. Tín hiệu từ thiết bị theo dõi tinh vi bạn cài sẵn trên buồng ngủ đông bị ngắt không lâu sau khi người của Faro Inesis tiếp nhận. Họ đã quá quen với việc bí mật vận chuyển hàng không nhãn mác mà chẳng hỏi han gì.\n\nÍt nhất Leonidas cũng có một cơ hội. Nếu lời hứa của Inesis đáng tin bằng lòng tham của ông ta."
+    },
+    "inesisLeoPayTooMuch": {
+      "en": "\"Perhaps,\" he says, smile unwavering.",
+      "vi": "\"Có lẽ vậy,\" ông ta nói, nụ cười chẳng hề lay chuyển."
+    },
+    "inesisLeoOptsA": {
+      "opts_en": [
+        "\"So you reject my gift.\""
+      ],
+      "opts_vi": [
+        "\"Vậy là ông từ chối món quà của tôi.\""
+      ]
+    },
+    "inesisLeoOptsB": {
+      "opts_en": [
+        "\"What if I sell Leonidas to Orcus Rao? Would that be preferable?\""
+      ],
+      "opts_vi": [
+        "\"Nếu tôi bán Leonidas cho Orcus Rao thì sao? Ông thích thế hơn à?\""
+      ]
+    },
+    "inesisLeoOptsDone": {
+      "opts_en": [
+        "\"We're done here.\""
+      ],
+      "opts_vi": [
+        "\"Ta xong chuyện ở đây rồi.\""
+      ]
+    },
+    "inesisLeoReject": {
+      "en": "\"I am not in the business of 'gifts', captain,\" he says. \"I am in the business of deals. When you want to make a deal, come to me.\"\n\nAn automatic smile.\n\n\"Until then? Both Tri-Tachyon and I hope you have a very profitable day.\"\n\nThe comms cut.",
+      "vi": "\"Tôi không làm ăn theo kiểu 'quà cáp', thuyền trưởng,\" ông ta nói. \"Tôi làm ăn theo kiểu giao kèo. Khi nào ngài muốn chốt kèo, cứ tìm tôi.\"\n\nMột nụ cười máy móc.\n\n\"Còn từ giờ tới lúc đó? Cả Tri-Tachyon và tôi đều chúc ngài một ngày làm ăn phát đạt.\"\n\nKênh liên lạc ngắt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "inesisLeoToChurch": {
+      "en": "\"I'm sure they'd enjoy that. Very self-sacrificing and pious, the sort of thing Luddics claim to relish.\"\n\nHe waves dismissively.\n\n\"You'd be doing them a favor. Please! Go on.\"",
+      "vi": "\"Tôi chắc họ sẽ thích lắm đấy. Vừa hy sinh vừa ngoan đạo, đúng kiểu chuyện dân Luddic vẫn hay rao giảng.\"\n\nÔng ta phẩy tay xem nhẹ.\n\n\"Ngài làm vậy là giúp họ một ân huệ lớn đấy. Xin mời! Cứ tự nhiên.\""
+    },
+    "inesisLeoToRao": {
+      "en": "\"That's good, captain! Very good,\" he says, smile growing. \"Now we're negotiating.\"\n\nHe taps his chin twice, as if thinking.\n\n\"I'll give you 50,000 credits for Leonidas. Take it or leave it.\"",
+      "vi": "\"Hay lắm, thuyền trưởng! Rất hay,\" ông ta nói, nụ cười rộng thêm. \"Giờ mới đúng là đang thương lượng chứ.\"\n\nÔng ta gõ hai cái lên cằm như đang suy tính.\n\n\"Tôi trả ngài 50,000 Credits cho Leonidas. Chốt hay bỏ.\""
+    },
+    "inesisLeoToRaoOpts": {
+      "opts_en": [
+        "\"Deal.\"",
+        "\"I think one of the few remaining heirs to the Supreme Executor is worth more than 50k.\"",
+        "\"You know what, never mind.\""
+      ],
+      "opts_vi": [
+        "\"Chốt.\"",
+        "\"Tôi nghĩ một trong số ít người thừa kế còn lại của Đấng Chấp chính Tối cao phải đáng giá hơn 50k.\"",
+        "\"Thôi bỏ đi.\""
+      ]
+    },
+    "inesisLeoToRaoOptsHelp": {
+      "opts_en": [
+        "\"And will you help Leonidas? Or will you keep him on ice or dump him in space?\"",
+        "\"Deal.\"",
+        "\"You know what, never mind.\""
+      ],
+      "opts_vi": [
+        "\"Và ông sẽ giúp Leonidas chứ? Hay ông sẽ cứ ướp lạnh cậu ta hoặc quẳng ra ngoài không gian?\"",
+        "\"Chốt.\"",
+        "\"Thôi bỏ đi.\""
+      ]
+    },
+    "inesisLeoToRaoWantHelp2": {
+      "en": "\"Dump him in... captain!\" Inesis is taken aback. \"I'm no monster.\"\n\n\"I'd keep him on ice, of course. The expense is not so great, and if nothing else comes of it, I'm sure a collector would be interested... I seem to recall one of the Yaribays was putting out feelers.\"\n\n\"Ah,\" he holds up a finger and smiles, as if at your cleverness. \"But I should say no more about my potential buyers.\"",
+      "vi": "\"Quẳng cậu ta ra... thuyền trưởng!\" Inesis tỏ ra sửng sốt. \"Tôi đâu phải quái vật.\"\n\n\"Tất nhiên tôi sẽ giữ cậu ta trong tủ đông. Chi phí chẳng đáng là bao, và nếu không dùng vào việc gì khác, tôi chắc một nhà sưu tầm nào đó sẽ hứng thú... tôi nhớ mang máng có người nhà Yaribay đang đánh tiếng dò hỏi.\"\n\n\"À,\" ông ta giơ một ngón tay lên mỉm cười, như khen bạn sắc sảo. \"Nhưng tôi không nên nói thêm về những khách mua tiềm năng của mình.\"",
+      "opts_en": [
+        "\"You'd sell him to a collector? You ARE a monster!\"",
+        "\"Deal.\"",
+        "\"You know what, never mind.\""
+      ],
+      "opts_vi": [
+        "\"Ông định bán cậu ta cho một nhà sưu tầm sao? Ông ĐÚNG LÀ quái vật!\"",
+        "\"Chốt.\"",
+        "\"Thôi bỏ đi.\""
+      ]
+    },
+    "inesisLeoToRaoWantHelp3": {
+      "en": "\"That's a very unkind thing to say, captain. I'm sorry this conversation has become such an emotional tax for you- I suggest we leave it here, and perhaps you'll be more considerate when next we meet.\" \n\nHe puts on a saintly look. \"I'll hold no hard feelings over some ill-considered words. Good day, captain.\"\n\nThe comms cut.",
+      "vi": "\"Lời nói đó thật nặng nề đấy, thuyền trưởng. Tôi rất tiếc khi cuộc trò chuyện này trở thành gánh nặng cảm xúc cho ngài đến vậy - tôi đề nghị ta dừng ở đây, biết đâu lần gặp tới ngài sẽ ăn nói chừng mực hơn.\"\n\nÔng ta trưng ra vẻ mặt từ bi thánh thiện. \"Tôi sẽ không để bụng vài lời thiếu cân nhắc đâu. Chào ngài, thuyền trưởng.\"\n\nKênh liên lạc ngắt.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "inesisLeoToRaoAccept": {
+      "en": "* * *\n\nThe arrangements are made.\n\nAn anonymous shuttle carries an unmarked cryosleep-unit to Achaman Station. The telemetry from the subtle tracking device you had installed on the unit cuts off not long after the agents of Faro Inesis take possession. They're used to covertly moving unmarked goods without asking questions.\n\nIt's no longer your problem and you're 50,000 credits richer. As for Leonidas? You don't have to think about him at all ever again.",
+      "vi": "* * *\n\nMọi thu xếp đã hoàn tất.\n\nMột chiếc tàu con thoi vô danh chở buồng ngủ đông không dấu hiệu nhận dạng đến Trạm Achaman. Tín hiệu từ thiết bị theo dõi tinh vi bạn cài sẵn trên buồng ngủ đông bị ngắt không lâu sau khi người của Faro Inesis tiếp nhận. Họ đã quá quen với việc bí mật vận chuyển hàng không nhãn mác mà chẳng hỏi han gì.\n\nChuyện này không còn là vấn đề của bạn nữa và túi bạn vừa dày thêm 50,000 Credits. Còn Leonidas ư? Bạn chẳng bao giờ phải nghĩ về cậu ta nữa."
+    },
+    "inesisLeoToRaoMore": {
+      "en": "\"Maybe,\" he says. Then looks directly at you.\n\n\"But maybe the question he's an answer to has far more viable contenders, with far more influential backers.\"\n\n\"But I merely speculate. Who could say? It's a risk, which is why I lower my bid accordingly. 50,000 credits, then?\"\n\nHe puts on his smile for you.",
+      "vi": "\"Có lẽ vậy,\" ông ta nói. Rồi nhìn thẳng vào bạn.\n\n\"Nhưng biết đâu câu hỏi mà cậu ta là đáp án lại có những ứng viên khả thi hơn nhiều, với những kẻ chống lưng quyền lực hơn nhiều.\"\n\n\"Nhưng tôi chỉ đoán mò thôi. Ai mà biết được? Có rủi ro, nên tôi hạ giá mua tương ứng. 50,000 Credits nhé?\"\n\nÔng ta nở nụ cười dành cho bạn."
+    },
+    "SD7SinesisDecryptOpt": {
+      "opts_en": [
+        "\"I'm told you can help me decrypt some sensitive files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghe nói ông có thể giúp tôi giải mã một số tệp nhạy cảm.\""
+      ]
+    },
+    "SD7SinesisDecryptDirectOpt": {
+      "opts_en": [
+        "\"I need your help to decrypt some sensitive files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần ông giúp giải mã một số tệp nhạy cảm.\""
+      ]
+    },
+    "SD7SinesisDecryptOptSel": {
+      "en": "An automatic smile.\n\n\"It would be my pleasure to provide that service for a reasonable fee. May I perform a cursory analysis of the files in order to determine the charge?\"\n\nAn upload prompt appears. His hands didn't move.",
+      "vi": "Một nụ cười máy móc.\n\n\"Tôi rất hân hạnh cung cấp dịch vụ đó với mức phí hợp lý. Tôi có thể phân tích sơ bộ các tệp tin để định giá được không?\"\n\nMột khung tải lên hiện ra. Tay ông ta thậm chí không hề nhúc nhích."
+    },
+    "SD7SinesisDiscussAndrada": {
+      "opts_en": [
+        "\"Let's talk about the ANDRADA files.\""
+      ],
+      "opts_vi": [
+        "\"Hãy nói về các tệp ANDRADA.\""
+      ]
+    },
+    "SD7SinesisHubStart": {
+      "en": "\"What would you like to discuss, captain?\"\n\nHe speaks with a pleasant blandness that feels out of place with his occupation.",
+      "vi": "\"Ngài muốn bàn về chuyện gì, thuyền trưởng?\"\n\nÔng ta nói với giọng nhạt nhẽo lịch thiệp đến kỳ lạ so với nghề nghiệp thực sự của mình."
+    },
+    "SD7SinesisHubFee": {
+      "opts_en": [
+        "\"You'd be gaining a copy of very valuable intel. I should like a fee from you.\""
+      ],
+      "opts_vi": [
+        "\"Ông sẽ có được bản sao của một nguồn tin tình báo rất giá trị. Tôi muốn ông trả phí cho tôi.\""
+      ]
+    },
+    "SD7SinesisHubA": {
+      "opts_en": [
+        "\"May I be assured of your discretion concerning these files?\""
+      ],
+      "opts_vi": [
+        "\"Tôi có thể yên tâm về sự bảo mật của ông đối với các tệp này không?\""
+      ]
+    },
+    "SD7SinesisHubAskBlackSiteOpt": {
+      "opts_en": [
+        "\"Will you be using AI cores to decrypt these files?\""
+      ],
+      "opts_vi": [
+        "\"Ông sẽ dùng AI Core để giải mã các tệp này chứ?\""
+      ]
+    },
+    "SD7SinesisHubUpload": {
+      "opts_en": [
+        "Upload the ANDRADA files"
+      ],
+      "opts_vi": [
+        "Tải lên các tệp ANDRADA"
+      ]
+    },
+    "SD7SinesisDecryptOptSelAgain": {
+      "en": "\"I have access to top-level expertise in decryption. I would have to perform a cursory analysis, but it is likely I can have your files for you with little delay.\"",
+      "vi": "\"Tôi có quyền tiếp cận chuyên môn giải mã hàng đầu. Tôi sẽ cần phân tích sơ bộ, nhưng khả năng cao tôi có thể trao lại các tệp tin cho ngài mà không chậm trễ bao lâu.\""
+    },
+    "SD7SinesisDiscussValuable": {
+      "en": "He laughs, delighted.\n\n\"I applaud your enterprise, $playerSirOrMadam! Nonetheless, I must confirm the value of these files before I would be authorized to transfer you a payment.\"\n\n\"And before you ask - look at it like this,\" he says. \"I won't simply take the files. I'm invested in you, and I'm invested in you because you discover and create opportunities for long-term profit. I anticipate being rewarded for being trustworthy and friendly in my dealings with you, so that is how I act.\"\n\nA warm smile appears on his face.",
+      "vi": "Ông ta bật cười thích thú.\n\n\"Tôi khen ngợi tinh thần kinh doanh của ngài, thưa $playerSirOrMadam! Dẫu vậy, tôi phải xác nhận giá trị của các tệp này trước khi được phép chuyển khoản thanh toán cho ngài.\"\n\n\"Và trước khi ngài hỏi - hãy nhìn theo hướng này,\" ông ta nói. \"Tôi sẽ không đơn giản cuỗm mất tệp của ngài. Tôi đang đầu tư vào ngài, và tôi đầu tư vào ngài vì ngài luôn khám phá và tạo ra những cơ hội sinh lời dài hạn. Tôi tin mình sẽ được đền đáp xứng đáng khi hành xử đáng tin cậy và thân thiện với ngài, nên tôi hành động như vậy.\"\n\nMột nụ cười ấm áp hiện trên gương mặt ông ta.",
+      "opts_en": [
+        "\"I understand. Now about the files...\"",
+        "\"So you're just being nice because I can make you credits?\"",
+        "\"A few credits would be a good start to your... investment.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu rồi. Giờ quay lại chuyện các tệp tin...\"",
+        "\"Vậy ông chỉ tử tế vì tôi có thể kiếm Credits cho ông thôi à?\"",
+        "\"Vài Credits sẽ là khởi đầu tốt đẹp cho khoản... đầu tư của ông đấy.\""
+      ]
+    },
+    "SD7SinesisDiscussValuableA": {
+      "en": "\"Of course. Nothing wrong with that.\" He resumes the smile with practiced perfection. \"You see? I imagined you'd appreciate my honesty in saying so.\"\n\nHe folds his hands together, neatly.",
+      "vi": "\"Tất nhiên rồi. Chẳng có gì sai với điều đó cả.\" Ông ta dựng lại nụ cười hoàn hảo nhờ tập luyện. \"Thấy không? Tôi đoán ngài sẽ trân trọng sự trung thực của tôi khi nói thẳng như thế.\"\n\nÔng ta chắp hai tay lại gọn gàng."
+    },
+    "SD7SinesisDiscussValuableB": {
+      "en": "\"Your focus on financial gain is laudable, but have patience- there is a world to earn!\"\n\nHe folds his hands together, neatly.",
+      "vi": "\"Sự tập trung vào lợi ích tài chính của ngài rất đáng khen, nhưng hãy kiên nhẫn - còn cả một thế giới chờ ta kiếm chác!\"\n\nÔng ta chắp hai tay lại gọn gàng."
+    },
+    "SD7SinesisDecryptDiscretion": {
+      "en": "\"Please, captain.\" He produces an expression which looks almost embarrassed for you while maintaining a customer-reassuring warmth.\n\nHe definitely practices this.\n\n\"As an agent of the company, a key indicator of the value I create for Tri-Tachyon is your satisfaction with my work.\"",
+      "vi": "\"Thôi nào, thuyền trưởng.\" Ông ta trưng ra biểu cảm gần như ngượng giùm bạn trong khi vẫn giữ vẻ ấm áp trấn an khách hàng.\n\nChắc chắn ông ta có tập trước gương.\n\n\"Là một đặc vụ của công ty, thước đo then chốt cho giá trị tôi tạo ra cho Tri-Tachyon chính là sự hài lòng của ngài với công việc của tôi.\""
+    },
+    "SD7SinesisAskBlackSite": {
+      "en": "He gives you a stern look.\n\n\"I assure you, captain, that the Tri-Tachyon corporation is fully compliant with the terms of the treaty of Crom Cruach.\"\n\n\"We take our dedication to operating within the Persean Sector legal consensus very seriously, which is why Tri-Tachyon donates to several foundations pursuing the study of ethical dynamics involved in the complex challenges faced by post-Domain corporate leadership.\"\n\nYou could swear he just winked, but he didn't.",
+      "vi": "Ông ta ném cho bạn một cái nhìn nghiêm nghị.\n\n\"Tôi cam đoan với ngài, thuyền trưởng, rằng Tập đoàn Tri-Tachyon tuân thủ tuyệt đối các điều khoản của hiệp ước Crom Cruach.\"\n\n\"Chúng tôi cực kỳ coi trọng cam kết hoạt động trong khuôn khổ đồng thuận pháp lý của Persean Sector, đó là lý do Tri-Tachyon tài trợ cho nhiều quỹ nghiên cứu động lực đạo đức trong những thách thức phức tạp mà giới lãnh đạo tập đoàn thời hậu Domain phải đối mặt.\"\n\nBạn có thể thề ông ta vừa nháy mắt, nhưng thực ra thì không."
+    },
+    "SD7SinesisDecryptUpload": {
+      "en": "\"Received.\" His eyes twitch. \"Ah. Of course.\"",
+      "vi": "\"Đã nhận.\" Mắt ông ta giật nhẹ. \"À. Ra vậy.\"",
+      "opts_en": [
+        "\"You recognize the files?\""
+      ],
+      "opts_vi": [
+        "\"Ông nhận ra các tệp này sao?\""
+      ]
+    },
+    "SD7SinesisDecryptUpload2": {
+      "en": "\"I recognize the encryption.\"\n\nHe produces his pleasant smile again. \"And the implications of the file headers are... well, this may take a couple days.\"\n\n\"We should have an answer for you within 48 hours.\"",
+      "vi": "\"Tôi nhận ra kiểu mã hóa này.\"\n\nÔng ta lại nở nụ cười lịch thiệp. \"Và hàm ý từ tiêu đề các tệp là... chà, việc này có thể mất vài ngày.\"\n\n\"Chúng tôi sẽ có câu trả lời cho ngài trong vòng 48 giờ.\"",
+      "opts_en": [
+        "\"And what's this going to cost?\""
+      ],
+      "opts_vi": [
+        "\"Và chi phí cho việc này là bao nhiêu?\""
+      ]
+    },
+    "SD7SinesisDecryptUpload3": {
+      "en": "\"Let's discuss the fee after 48 hours,\" he says as if it's perfectly routine for the Tri-Tachyon corporation to defer payment.",
+      "vi": "\"Ta hãy bàn phí dịch vụ sau 48 giờ nữa,\" ông ta nói cứ như chuyện Tập đoàn Tri-Tachyon hoãn thu tiền là việc bình thường như cơm bữa."
+    },
+    "SD7SinesisDecryptWait": {
+      "en": "The comms snap crisply open.\n\n\"We haven't forgotten about your files,\" Inesis says without bothering with a greeting. \"I'll have them for you very soon.\"\n\nHis smile is uncannily reassuring.",
+      "vi": "Kênh liên lạc bật mở gọn ghẽ.\n\n\"Chúng tôi chưa quên mấy tệp của ngài đâu,\" Inesis nói chẳng buồn chào hỏi. \"Tôi sẽ gửi lại cho ngài rất sớm thôi.\"\n\nNụ cười của ông ta khiến người ta thấy yên tâm đến rờn rợn."
+    },
+    "SD7SinesisTrigger": {
+      "en": "The comm-link instantly connects you with Faro Inesis.\n\n\"Your files are ready for you, captain.\" He smiles pleasantly. \"You will find the contents fascinating, I think.\"",
+      "vi": "Kênh liên lạc lập tức kết nối bạn với Faro Inesis.\n\n\"Các tệp của ngài đã sẵn sàng rồi, thuyền trưởng.\" Ông ta mỉm cười lịch thiệp. \"Tôi tin ngài sẽ thấy nội dung của chúng vô cùng hấp dẫn.\""
+    },
+    "SD7SinesisDecryptHubA": {
+      "opts_en": [
+        "\"So what's this cost?\""
+      ],
+      "opts_vi": [
+        "\"Vậy chi phí hết bao nhiêu?\""
+      ]
+    },
+    "SD7SinesisDecryptHubC": {
+      "opts_en": [
+        "\"You read the files? What happened to discretion?\""
+      ],
+      "opts_vi": [
+        "\"Ông đã đọc các tệp rồi sao? Lời hứa bảo mật đâu mất rồi?\""
+      ]
+    },
+    "SD7SinesisDecryptHubD": {
+      "opts_en": [
+        "\"Wait, are you working with Macario?\""
+      ],
+      "opts_vi": [
+        "\"Khoan đã, ông có đang làm việc với Macario không?\""
+      ]
+    },
+    "SD7SinesisDecryptDidYou": {
+      "en": "\"Not as such, $playerSirOrMadam,\" he says. \"I am, however, incidentally aware of the general essence of the contents.\"",
+      "vi": "\"Không hẳn là đọc theo nghĩa đó, thưa $playerSirOrMadam,\" ông ta nói. \"Tuy nhiên, tình cờ tôi có nắm được tinh thần chung của nội dung.\""
+    },
+    "SD7SinesisDecryptWorkingMacario": {
+      "en": "\"No, captain,\" he says, smiling reassuringly. \"I am not working for Dolos Macario. I am honored to be a loyal employee of the Tri-Tachyon corporation, and shareholder as well.\"\n\n\"I suggest you read your files, then we may speak further.\"",
+      "vi": "\"Không, thuyền trưởng,\" ông ta mỉm cười trấn an. \"Tôi không làm việc cho Dolos Macario. Tôi vinh dự là một nhân viên trung thành của Tập đoàn Tri-Tachyon, đồng thời cũng là cổ đông.\"\n\n\"Tôi khuyên ngài nên đọc các tệp của mình đi, rồi ta hãy nói chuyện tiếp.\""
+    },
+    "SD7SinesisDecryptWhatCost": {
+      "en": "\"The fee has been waived,\" Inesis says warmly, making a little brush-away motion.",
+      "vi": "\"Khoản phí đã được miễn,\" Inesis nói ấm áp, làm một động tác xua tay nhẹ.",
+      "opts_en": [
+        "\"Why would you waive the fee?\"",
+        "\"Good, thank you.\""
+      ],
+      "opts_vi": [
+        "\"Tại sao ông lại miễn phí?\"",
+        "\"Tốt, cảm ơn ông.\""
+      ]
+    },
+    "SD7SinesisDecryptWhatCost2": {
+      "en": "\"It was decided that your investigation of the contents of the files will be sufficient.\"",
+      "vi": "\"Đã có quyết định rằng việc ngài tự điều tra nội dung các tệp này là quá đủ rồi.\"",
+      "opts_en": [
+        "\"I haven't yet agreed to do anything, much less a job for Tri-Tachyon.\"",
+        "\"And what if I choose not to 'investigate' these files further?\"",
+        "\"If you think I'm going to do something worth credits, then I want an advance.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chưa hề đồng ý làm gì cả, càng không nhận việc cho Tri-Tachyon.\"",
+        "\"Còn nếu tôi chọn không 'điều tra' thêm các tệp này thì sao?\"",
+        "\"Nếu ông nghĩ tôi sắp làm việc gì đáng giá Credits, thì tôi muốn nhận tiền ứng trước.\""
+      ]
+    },
+    "SD7SinesisDecryptWhatCost2b": {
+      "en": "He smiles.\n\n\"It was decided that your investigation of the contents of the files will be sufficient.\"",
+      "vi": "Ông ta mỉm cười.\n\n\"Đã có quyết định rằng việc ngài tự điều tra nội dung các tệp này là quá đủ rồi.\"",
+      "opts_en": [
+        "\"I haven't yet agreed to do anything, much less a job for Tri-Tachyon.\"",
+        "\"And what if I choose not to 'investigate' these files further?\"",
+        "\"If you think I'm going to do something worth credits, then I want an advance.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chưa hề đồng ý làm gì cả, càng không nhận việc cho Tri-Tachyon.\"",
+        "\"Còn nếu tôi chọn không 'điều tra' thêm các tệp này thì sao?\"",
+        "\"Nếu ông nghĩ tôi sắp làm việc gì đáng giá Credits, thì tôi muốn nhận tiền ứng trước.\""
+      ]
+    }
+  }
+}

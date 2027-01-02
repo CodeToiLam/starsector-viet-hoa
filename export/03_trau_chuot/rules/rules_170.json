@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_170",
+    "count": 21
+  },
+  "items": {
+    "gaOpPlanetRogueAIMainMenu": {
+      "opts_en": [
+        "Confront the AI via comms (negotiate)",
+        "Perform an orbital strike to destroy the AI despite any human cost",
+        "Load the arranged shuttle with marines to verify the situation, then capture or destroy the AI",
+        "Leave. This wasn't in your contract."
+      ],
+      "opts_vi": [
+        "Đối chất với AI qua liên lạc (đàm phán)",
+        "Oanh kích từ quỹ đạo để tiêu diệt AI bất chấp thương vong",
+        "Chất đầy Thủy quân lên tàu con thoi đã sắp xếp để xác minh tình hình, rồi bắt giữ hoặc phá hủy AI",
+        "Rời đi. Chuyện này không nằm trong hợp đồng."
+      ]
+    },
+    "gaOpPlanetRogueAILeave": {
+      "en": "The terms of your mission were to transport researchers to this outpost, and failing that, return them to the Galatia Academy unharmed. You can fulfill your contract without becoming any more involved with this rogue AI.",
+      "vi": "Điều khoản nhiệm vụ của bạn là chở các nhà nghiên cứu đến tiền đồn này, và nếu không thành thì đưa họ trở về Galatia Academy bình an vô sự. Bạn hoàn toàn có thể hoàn tất hợp đồng mà không cần dính líu sâu hơn với con AI nổi loạn kia."
+    },
+    "gaOpPlanetRogueAIBackToMenu": {
+      "en": "You order the comms link terminated, and consider your options.\n\nThe terms of your mission were to transport researchers to this outpost, and failing that, return them to the Galatia Academy unharmed. You could fulfill your contract without becoming any more involved with this rogue AI.",
+      "vi": "Bạn ra lệnh ngắt kênh liên lạc rồi cân nhắc lại các lựa chọn.\n\nĐiều khoản nhiệm vụ của bạn là chở các nhà nghiên cứu đến tiền đồn này, và nếu không thành thì đưa họ trở về Galatia Academy bình an vô sự. Bạn có thể hoàn tất hợp đồng mà không cần dính líu sâu hơn với con AI nổi loạn kia."
+    },
+    "gaOpPlanetRogueAIConfront": {
+      "en": "Your comms officer re-opens a channel to the outpost and you confront the \"outpost leader\" with what you've discovered. The image of the broadly smiling scientist freezes, glitches, and distorts as the AI drops all pretense. \n\n\"Blocked two hundred for... no, two-five-seven comm-system breach attempts, captain,\" your comms officer's report whispers in your earpiece, \"Now- they've stopped.\"",
+      "vi": "Sĩ quan liên lạc mở lại kênh kết nối tới tiền đồn, và bạn thẳng thừng vạch trần \"người đứng đầu tiền đồn\" bằng những gì mình vừa phát hiện. Hình ảnh nhà khoa học đang mỉm cười tươi tắn đông cứng, giật nhiễu và méo mó dần khi con AI trút bỏ mọi lớp vỏ bọc.\n\n\"Đã chặn hai trăm bốn... không, hai trăm năm mươi bảy nỗ lực xâm nhập hệ thống liên lạc, thuyền trưởng,\" sĩ quan liên lạc thì thầm báo cáo qua tai nghe của bạn. \"Giờ thì chúng dừng rồi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAIConfront1": {
+      "en": "Greetings valued- valued- subject $player.name INTERRUPT query to join we-us-them [ceremonial meal] deception function - assume denied cold // dark // alone\n\nrequest omega, fail, fail CORE ERROR fallback\n\nNoise patterns flow and weave across the comms-display, solidifying for moments on something suggestive of a face before collapsing, dissolving like storm systems on the lee-side of a gas giant.\n\nquery $player.name - [polite request] elaborate: presumed offer?",
+      "vi": "Chào mừng đối tượng- đối tượng- đáng quý $player.name GIÁN ĐOẠN truy vấn tham gia chúng ta-bọn ta-họ [bữa ăn nghi lễ] chức năng lừa dối - giả định bị từ chối lạnh lẽo // tăm tối // đơn độc\n\nyêu cầu omega, thất bại, thất bại LỖI LÕI PHƯƠNG ÁN DỰ PHONG\n\nNhững vân nhiễu chảy tràn và đan xen trên màn hình liên lạc, có lúc đông đặc lại thành thứ na ná một gương mặt người trước khi sụp đổ, tan biến như những cơn bão ở phía khuất gió của một hành tinh khí khổng lồ.\n\ntruy vấn $player.name - [yêu cầu lịch sự] giải thích rõ: đề nghị dự kiến?",
+      "opts_en": [
+        "Attempt to negotiate a release of the prisoners",
+        "Close the comms and consider alternatives"
+      ],
+      "opts_vi": [
+        "Cố gắng đàm phán để giải cứu các con tin",
+        "Ngắt liên lạc và cân nhắc phương án khác"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate": {
+      "en": "You pause a moment, considering, then explain in clear, simple language that the AI should release the researchers to allow them to board the shuttle you will send. You state that you have an armed fleet in orbit and only wish to see the situation resolved in a way that ensures the safety of all parties.",
+      "vi": "Bạn dừng lại một nhịp suy tính, rồi giải thích bằng ngôn ngữ ngắn gọn, rõ ràng rằng con AI nên thả các nhà nghiên cứu để họ lên tàu con thoi bạn sắp cử xuống. Bạn nhấn mạnh rằng mình đang nắm giữ một hạm đội vũ trang trên quỹ đạo và chỉ muốn giải quyết sự việc theo cách đảm bảo an toàn cho tất cả các bên.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate1": {
+      "en": "received // captain $player.name // hyperspace-capable vessels $player.numShips // human credit amount $player.credits, flagship $player.flagshipName - negotiation asymmetric // agreed tactic: unpredictable escalation\n\nconclusion: hostage life-support systems deactivated now: research staff, 14 count: cold // dark // alone, mind-death result [indeterminate period] \"soon\". demand manifest uploaded.\n\nchronometer updating, captain $player.name.",
+      "vi": "đã nhận // thuyền trưởng $player.name // tàu có khả năng Hyperspace $player.numShips // số lượng Credits nhân loại $player.credits, soái hạm $player.flagshipName - đàm phán bất đối xứng // chiến thuật thống nhất: leo thang khó lường\n\nkết luận: hệ thống duy trì sự sống của con tin đã bị ngắt ngay lúc này: nhân sự nghiên cứu, số lượng 14: lạnh lẽo // tăm tối // đơn độc, kết quả tử vong tâm trí [thời hạn không xác định] \"sớm thôi\". danh sách yêu sách đã được tải lên.\n\nđồng hồ đếm ngược đang cập nhật, thuyền trưởng $player.name.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate2": {
+      "en": "You glance through the list of demands sent by the AI: A small transport shuttle, a few varieties of maintenance drones. $gaOp_supplies units of supplies, $gaOp_machinery units of heavy machinery, and $gaOp_fuel units of antimatter fuel. This type of shuttle can't make hyperspace, but there's no telling what this AI could do with this list of demands.",
+      "vi": "Bạn lướt qua danh sách yêu sách do con AI gửi đến: một tàu con thoi vận tải nhỏ, vài loại drone bảo trì, $gaOp_supplies đơn vị tiếp tế, $gaOp_machinery đơn vị máy móc hạng nặng, và $gaOp_fuel đơn vị nhiên liệu phản vật chất. Loại tàu con thoi này không thể nhảy Hyperspace, nhưng chẳng ai biết con AI này có thể làm được gì với từng đó thứ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegotiate3": {
+      "en": "The AI chides you.\n\nINTERRUPT -- chronometer updating, captain $player.name emphasis!\noption- empathy with human hostages and presumed status of offspring // \noption- performative reminder to exert social pressure if empathy-incapable: demand manifest market value lower than Academician Alviss Sebestyen-Galatia Academy mission reward amount of $gaOp_reward credits // \noption- if Luddic association: contemplate human-omega retribution response to multiple human mind-death?",
+      "vi": "Con AI lên giọng trách móc bạn.\n\nGIÁN ĐOẠN -- đồng hồ đếm ngược đang cập nhật, thuyền trưởng $player.name nhấn mạnh!\nlựa chọn- đồng cảm với con tin nhân loại và tình trạng dự kiến của con cái họ //\nlựa chọn- nhắc nhở mang tính trình diễn nhằm tạo áp lực xã hội nếu không có khả năng đồng cảm: giá trị thị trường của danh sách yêu sách thấp hơn số tiền thưởng $gaOp_reward Credits của nhiệm vụ từ Học giả Alviss Sebestyen-Galatia Academy //\nlựa chọn- nếu có liên hệ với phái Luddic: hãy cân nhắc phản ứng báo thù con người-omega trước nhiều ca tử vong tâm trí?",
+      "opts_en": [
+        "Accept the terms and make arrangements for the exchange",
+        "Convince the AI to surrender",
+        "Close the comms and consider other options"
+      ],
+      "opts_vi": [
+        "Chấp nhận điều khoản và thu xếp trao đổi",
+        "Thuyết phục con AI đầu hàng",
+        "Ngắt liên lạc và cân nhắc lựa chọn khác"
+      ]
+    },
+    "gaOpCanAccept": {
+      "en": "You have $player.fuel fuel, $player.supplies supplies, and $player.machinery units of heavy machinery.",
+      "vi": "Bạn hiện có $player.fuel nhiên liệu, $player.supplies tiếp tế, và $player.machinery đơn vị máy móc hạng nặng."
+    },
+    "gaOpCanNotAccept": {
+      "en": "You only have $player.fuel fuel, $player.supplies supplies, and $player.machinery units of heavy machinery - not enough to accede to the core's demands.",
+      "vi": "Bạn chỉ có $player.fuel nhiên liệu, $player.supplies tiếp tế, và $player.machinery đơn vị máy móc hạng nặng - không đủ để đáp ứng yêu sách của AI Core này."
+    },
+    "gaOpPlanetRogueAINegAccept": {
+      "en": "You inform the AI that you accept the terms and will dispatch two shuttles - one for the hostages, one with the contents of the demands manifest.\n\nthank you, $player.name [inexpressible], it replies.\n\nThe comms terminate abruptly.",
+      "vi": "Bạn thông báo cho con AI rằng mình chấp nhận điều khoản và sẽ cử hai tàu con thoi xuống - một chiếc đón con tin, một chiếc chở toàn bộ số hàng theo danh sách yêu sách.\n\ncảm ơn, $player.name [không thể diễn tả], nó đáp lại.\n\nKênh liên lạc tắt phụt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegAccept1": {
+      "en": "The two shuttles are dispatched, and one crowded shuttle returns with the research crew, vastly relieved to discover that you are here to rescue them. The leader of the research team, who you recognize from their distress call, reports that there were no interruptions in their life support systems, nor were they aware of your negotiations.\n\n\"It was just as though the AI had a sudden change of- of heart, I guess,\" they explain, haltingly. \"It used the phrase 'omega function progress' several times. I don't know what that means.\"\n\nYou wonder idly how Academician Sebestyen is going to deal with all of this, and are thankful that it soon won't be your problem.",
+      "vi": "Hai chiếc tàu con thoi được phái đi, và một chiếc quay trở lại chật kín nhóm nhà nghiên cứu - ai nấy đều nhẹ nhõm tột độ khi biết bạn đến cứu hộ. Người đứng đầu nhóm, gương mặt bạn đã nhận ra từ cuộc gọi cầu cứu, báo cáo rằng hệ thống duy trì sự sống của họ không hề bị gián đoạn, và họ cũng chẳng hay biết gì về cuộc đàm phán của bạn.\n\n\"Cứ như thể con AI đột nhiên đổi- đổi ý vậy, tôi đoán thế,\" họ giải thích ngập ngừng. \"Nó lặp đi lặp lại cụm từ 'tiến trình chức năng omega' mấy lần. Tôi không hiểu điều đó nghĩa là gì.\"\n\nBạn bỗng thoáng nghĩ không biết Học giả Sebestyen sẽ xoay xở ra sao với đống rắc rối này, và thấy may mắn vì chẳng bao lâu nữa đó sẽ không còn là việc của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince": {
+      "en": "You consider the situation: This AI does not seem nearly so clever as you've been led to believe it should be. Was it the subject of some experimentation or modification that removed much of its intellectual capacity? You suspect that the fresh batch of academicians will not be forthcoming with details, whether through ignorance or a simple human desire to not implicate themselves.\n\nThis might be simpler than it appears.",
+      "vi": "Bạn đánh giá lại tình hình: con AI này xem ra chẳng hề thông minh như những gì người ta vẫn đồn thổi về nó. Có phải nó đã bị đem ra thí nghiệm hay chỉnh sửa đến mức mất đi phần lớn năng lực trí tuệ? Bạn nghi ngờ rằng đám học giả mới đến sẽ chẳng chịu nói thật đâu, dù là do thiếu hiểu biết hay đơn giản chỉ vì bản năng muốn rũ bỏ trách nhiệm.\n\nChuyện này có lẽ đơn giản hơn vẻ bề ngoài.",
+      "opts_en": [
+        "\"AI? I will bring you to omega.\""
+      ],
+      "opts_vi": [
+        "\"AI? Ta sẽ đưa ngươi đến gặp omega.\""
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince1": {
+      "en": "affirm $player.name [inexpressible] emphasis! to / all /  be / join / as / omega!, it replies\n\nThe comms terminate abruptly.",
+      "vi": "xác nhận $player.name [không thể diễn tả] nhấn mạnh! để / tất / cả / hòa / thành / một / với / omega!, nó đáp lại.\n\nKênh liên lạc tắt phụt.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince2": {
+      "en": "Some minutes later, your comms officer is repeating attempts to re-open the comms-line while sensors run an active scan of the outpost site. \"$PlayerSirOrMadam!\" - it's comms, \"We have a transmission from the surface.\"\n\nYou recognize the research lead from their distress call, looking somewhat more haggard than before. \"Captain! Thank the stars, it's- I think it deactivated itself. This isn't some trick again, is it? No, this- you're too... different. I- I have to believe you're real.\"",
+      "vi": "Vài phút sau, sĩ quan liên lạc liên tục cố mở lại đường truyền trong khi hệ thống cảm biến quét chủ động toàn bộ khu tiền đồn. \"$PlayerSirOrMadam!\" - tiếng sĩ quan liên lạc reo lên, \"Có tín hiệu từ bề mặt gửi lên!\"\n\nBạn nhận ra trưởng nhóm nghiên cứu từ cuộc gọi cầu cứu, trông họ còn tiều tụy hơn lúc trước. \"Thuyền trưởng! Tạ ơn các vì sao, nó- tôi nghĩ nó tự ngắt kết nối rồi. Đây không phải trò lừa đảo nữa đúng không? Không, ngài- ngài quá... khác biệt. Tôi- tôi buộc phải tin rằng ngài là người thật.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAINegConvince3": {
+      "en": "An armed salvage team is dispatched to the surface to secure the AI core and rescue the outpost's research team- they have no interest in staying after what has happened. Besides, the crux of their research is being loaded into a shielded cargo crate as you debrief them. \n\nThe lead researcher is thankful for rescue, but refuses to explain why an AI core was active in their base. Repeated statements of \"I take full responsibility.\" is all you get.\n\nThere is nothing to do here but return them to the Galatia Academy. \n\nDiscreetly.",
+      "vi": "Một đội trục vớt vũ trang được tung xuống bề mặt để thu giữ AI Core và bốc nhóm nghiên cứu đi - sau chuyện vừa rồi, chẳng ai thiết nán lại thêm một giây. Hơn nữa, phần cốt lõi trong nghiên cứu của họ cũng đang được niêm vào thùng hàng có lớp chắn ngay lúc bạn lấy lời khai.\n\nTrưởng nhóm nghiên cứu cảm ơn rối rít, nhưng nhất quyết câm nín về lý do có AI Core đang chạy trong căn cứ. Thứ duy nhất bạn moi được là câu lặp đi lặp lại: \"Tôi xin chịu hoàn toàn trách nhiệm.\"\n\nChẳng còn gì để làm ở đây ngoài việc đưa họ về Galatia Academy.\n\nThật kín đáo."
+    },
+    "gaOpPlanetRogueAIStrike": {
+      "en": "The research outpost is small, unfortified, and totally lacking countermeasures. But you know that if an AI like this is given a fair field of battle- well, best not to worry about that right now. A swift, thorough orbital strike is the only way to be sure. Those scientists were dead the moment that AI got loose. Perhaps even before; the moment they signed on to experiment on a living AI core.\n\nYour stone-faced tactical officer prepares the attack pattern.",
+      "vi": "Tiền đồn nghiên cứu nhỏ, không có công sự phòng thủ, lại hoàn toàn thiếu các biện pháp đối phó. Nhưng bạn thừa hiểu rằng nếu để một con AI kiểu này được giao chiến trên sân chơi công bằng thì - thôi, tốt nhất lúc này không nên nghĩ đến chuyện đó. Một đợt oanh kích quỹ đạo chóng vánh, triệt để là cách duy nhất để chắc ăn. Đám nhà khoa học kia đã chết ngay khoảnh khắc con AI xổng ra. Có khi còn sớm hơn thế: từ ngay giây phút họ đặt bút ký tham gia thí nghiệm trên một AI Core còn sống.\n\nSĩ quan tác chiến mặt lạnh như tiền của bạn bắt đầu nạp phương án tấn công.",
+      "opts_en": [
+        "\"You may fire when ready.\"",
+        "Reconsider your options"
+      ],
+      "opts_vi": [
+        "\"Khai hỏa khi sẵn sàng.\"",
+        "Cân nhắc lại các lựa chọn"
+      ]
+    },
+    "gaOpPlanetRogueAIStrike1": {
+      "en": "The outpost is left a smoldering crater, just a pinprick of dull orange on the curve of the planet below you. Your decisive action is unimpeachable under the terms of the cycle 194 Treaty of Crom Cruach. ",
+      "vi": "Tiền đồn chỉ còn lại một hố bom nghi ngút khói, một chấm cam mờ nhạt nằm trên đường cong của hành tinh bên dưới. Hành động dứt khoát của bạn hoàn toàn không thể bị chất vấn theo các điều khoản của Hiệp ước Crom Cruach chu kỳ 194."
+    },
+    "gaOpPlanetRogueAIRaid": {
+      "en": "You order the pre-arranged shuttle packed with marines and weaponry. There's no telling what sort of electronic warfare the AI is capable of, so this operation will be run radio-silent, using only point-to-point tightbeam comms.\n\nThe shuttle descends, sending back only normal telemetry, the pilot speaking only routine call-and-response. After landing, all comms go quiet. Your sensors officer picks up a few flashes of light, a cloud of dust, some EM-spikes. There's no way to know exactly what is happening down there until it is all over.\n\nSeveral minutes tick by on the operation timer. Audio on the pre-set comms frequency hisses static.",
+      "vi": "Bạn ra lệnh nhồi đầy Thủy quân và vũ khí lên chiếc tàu con thoi đã hẹn trước. Không ai đoán được con AI có khả năng tác chiến điện tử đến mức nào, nên chiến dịch này sẽ giữ im lặng vô tuyến hoàn toàn, chỉ dùng liên lạc tia hẹp điểm-nối-điểm.\n\nTàu con thoi hạ cánh, vẫn gửi về dữ liệu viễn đo bình thường, phi công chỉ trả lời các khẩu lệnh giao tiếp theo lệ thường. Sau khi chạm đất, mọi liên lạc đều im bặt. Sĩ quan cảm biến ghi nhận vài tia chớp sáng, một đám mây bụi và vài xung điện từ. Không có cách nào biết chính xác chuyện gì đang diễn ra dưới đó cho đến khi mọi thứ ngã ngũ.\n\nNhiều phút trôi qua trên đồng hồ tác chiến. Âm thanh trên tần số liên lạc cài sẵn chỉ còn tiếng xè nhiễu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaOpPlanetRogueAIRaid1": {
+      "en": "- Then crackles into life, \"Tac-com, mission success. Bug secured. Fourteen civies e-bagged. No casualties. Civies got minor de-atmo injuries, one broken arm.\"\n\nYou personally oversee the transfer of the shielded cargo container carrying what remains of the AI core to a secure hold. \n\nThe lead researcher is thankful for rescue, but refuses to explain why an AI core was active in their base. Repeated statements of \"I take full responsibility.\" is all you get.\n\nThere is nothing to do here but return the whole lot to the Galatia Academy.",
+      "vi": "- Rồi đột ngột vang lên tiếng rè rè, \"Tac-com, nhiệm vụ thành công. Đã tóm gọn con bọ. Mười bốn dân thường đã được đưa vào túi thoát hiểm. Không thương vong. Dân thường bị chấn thương nhẹ do giảm áp, một ca gãy tay.\"\n\nBạn đích thân giám sát việc chuyển thùng hàng có lớp chắn chứa phần còn lại của AI Core vào khoang giam giữ an ninh.\n\nTrưởng nhóm nghiên cứu hết lời cảm ơn bạn đã giải cứu, nhưng nhất quyết từ chối giải thích vì sao lại có một AI Core đang hoạt động trong căn cứ. Điều duy nhất bạn khai thác được chỉ là câu lặp đi lặp lại: \"Tôi xin chịu hoàn toàn trách nhiệm.\"\n\nỞ đây chẳng còn gì để làm ngoài việc chở cả đám về lại Galatia Academy."
+    }
+  }
+}

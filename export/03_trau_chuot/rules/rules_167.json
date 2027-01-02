@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_167",
+    "count": 26
+  },
+  "items": {
+    "gaProbeConfrontAfter2": {
+      "en": "You explain that, as every scavenger knows, an uncrewed probe with an operational transponder is not legal salvage. And that the Galatia Academy is a very well connected institution. And that the Academy is extremely litigious when it comes to meddling with their research equipment.\n\nGuilt is written across the captain's face. $HeOrShe stammers \"We just... we were going to-\"",
+      "vi": "Bạn giải thích rằng, như bất kỳ thợ nhặt rác nào cũng biết, một tàu thăm dò không người lái có Transponder đang hoạt động không phải là đồ trục vớt hợp pháp. Và Galatia Academy là một tổ chức có quan hệ cực kỳ sâu rộng. Chưa kể Viện nổi tiếng là cực kỳ thích kiện tụng mỗi khi có kẻ dám dính líu đến thiết bị nghiên cứu của họ.\n\nVẻ tội lỗi hiện rõ trên gương mặt viên thuyền trưởng. Người kia lắp bắp: \"Bọn tôi chỉ... bọn tôi định-\"",
+      "opts_en": [
+        "\"Immediately transfer the instrument package to my ship.\""
+      ],
+      "opts_vi": [
+        "\"Bàn giao ngay cụm thiết bị đo sang tàu của tôi.\""
+      ]
+    },
+    "gaProbeConfrontAfter3": {
+      "en": "\"Yes. Of course.\" \n\nDefeated, $heOrShe turns to an underling and says something that isn't quite picked up by the comms. \"It'll be in-transit in just a moment, captain.\"\n\n$HeOrShe mumbles an abashed fare-well platitude and signs off just as your logistics officer reports an incoming cargo drone.",
+      "vi": "\"Vâng. Tất nhiên rồi.\"\n\nChịu thua, viên thuyền trưởng quay sang một thuộc hạ và nói điều gì đó mà kênh liên lạc không thu rõ. \"Nó sẽ được chuyển đi ngay đây, thưa thuyền trưởng.\"\n\nNgười kia lí nhí vài câu tạm biệt xã giao đầy ngượng ngùng rồi ngắt máy, đúng lúc sĩ quan hậu cần báo cáo có một drone vận tải đang tiến tới.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPBlurb": {
+      "en": "\"A student from an influential family requires priority transport to $gaVIP_marketName in the $gaVIP_starName system within a short timeframe.\"",
+      "vi": "\"Một sinh viên xuất thân từ gia tộc quyền thế cần được hộ tống khẩn cấp đến $gaVIP_marketName tại hệ sao $gaVIP_starName trong thời gian ngắn.\""
+    },
+    "gaVIPBlurbOfferOption": {
+      "opts_en": [
+        "Ask about the VIP transport"
+      ],
+      "opts_vi": [
+        "Hỏi về chuyến hộ tống VIP"
+      ]
+    },
+    "gaVIPBlurbMissionTextBasic": {
+      "en": "\"The Academy provides secure and, and discreet transport to the very, very important students who attend. These are often rich or famous families you know, and there have been...\" Sebestyen looks like he's trying not to look concerned. \"Threats? Maybe. You never know. So.\" \n\nHe taps a datapad on his desk a couple times before deciding he should just plow ahead.\n\n\"This student is the $gaVIP_subjectRelation of $gaVIP_VIPName - that's the $gaVIP_VIPPost of $gaVIP_marketName, did you know? How exciting! Ah, and they require priority transport to $gaVIP_marketName in the $gaVIP_starName system for $gaVIP_event within $gaVIP_timeLimit days. We've been authorized an honorarium of... \", Sebestyen checks another datapad, \"$gaVIP_reward credits. That's pretty good for an easy trip through the Core Worlds, right?\"",
+      "vi": "\"Academy luôn cung cấp dịch vụ đưa đón an toàn và, và kín đáo cho những sinh viên cực kỳ quan trọng theo học tại đây. Họ thường xuất thân từ các gia tộc giàu có hoặc nổi tiếng, anh biết đấy, và cũng đã từng có những...\" Sebestyen cố tỏ ra không lo lắng. \"Đe dọa ư? Có thể lắm. Ai mà biết trước được. Thế nên.\"\n\nÔng gõ nhẹ vài cái lên chiếc datapad trên bàn rồi quyết định đi thẳng vào vấn đề.\n\n\"Sinh viên này là $gaVIP_subjectRelation của $gaVIP_VIPName - chính là $gaVIP_VIPPost tại $gaVIP_marketName đó, anh có biết không? Thật thú vị! À, và họ cần được hộ tống khẩn cấp đến $gaVIP_marketName trong hệ sao $gaVIP_starName để kịp dự $gaVIP_event trong vòng $gaVIP_timeLimit ngày. Chúng tôi đã được duyệt một khoản thù lao là...\" Sebestyen kiểm tra một chiếc datapad khác, \"$gaVIP_reward Credits. Khá hậu hĩnh cho một chuyến đi nhẹ nhàng qua vùng Core Worlds, đúng không?\"",
+      "opts_en": [
+        "Accept",
+        "Decline",
+        "\"Threats?\""
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối",
+        "\"Đe dọa ư?\""
+      ]
+    },
+    "gaVIPBlurbMissionTextBasicThreats": {
+      "en": "He goes a shade paler. \"Oh um. You know. Threats.\" \n\nYou wait for him to elaborate. He gives in almost instantly.\n\n\"There are a lot of very bad people out there that say all kinds of things about important people and their, er, relations. And possibly, specifically, targeting a $gaVIP_subjectRelation of said family. They're usually not serious. Usually.\"\n\n\"...So are you still interested?\"",
+      "vi": "Mặt ông tái đi một chút. \"Ồ, ừm. Anh biết đấy. Những lời đe dọa.\"\n\nBạn im lặng chờ ông nói rõ hơn. Ông nhượng bộ gần như ngay lập tức.\n\n\"Ngoài kia có rất nhiều kẻ xấu xa hay nói đủ thứ chuyện về các nhân vật quan trọng và, à, người thân của họ. Và rất có thể, nhắm thẳng vào $gaVIP_subjectRelation của gia đình đó. Thường thì chúng không làm thật đâu. Thường là vậy.\"\n\n\"...Vậy anh vẫn hứng thú chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaVIPBlurbMissionTextKanta": {
+      "en": "\"Oh.\" Sebestyen looks again at the datapad in his hands. \"Oh! My.\"\n\nThe academician seems to realize what this mission entails, suddenly. \"That's ... that Kanta, isn't it? Oh. Wow, well yes. The Academy guarantees discretion and security to every family that entrusts us with their young students, no matter who. Whom, I mean.\"\n\nSebestyen puts on a serious look into the middle distance, \"I am proud that we stand for the principles of education and knowledge, no matter where you, or anyone, comes from!\"",
+      "vi": "\"Ồ.\" Sebestyen cúi xuống nhìn lại chiếc datapad trên tay. \"Ồ! Trời ơi.\"\n\nVị học giả đột nhiên nhận ra nhiệm vụ này dính líu đến ai. \"Đó là... Kanta đó sao? Ồ. Chà, vâng, đúng vậy. Academy đảm bảo sự kín đáo và an toàn cho mọi gia đình tin tưởng giao phó con em cho chúng tôi, bất kể họ là ai.\"\n\nSebestyen làm vẻ mặt nghiêm trang, nhìn xa xăm vào khoảng không, \"Tôi tự hào vì chúng tôi giữ vững nguyên tắc giáo dục và tri thức, bất kể bạn, hay bất kỳ ai, đến từ đâu!\"",
+      "opts_en": [
+        "Without comment, let him finish"
+      ],
+      "opts_vi": [
+        "Không bình luận, để ông nói hết"
+      ]
+    },
+    "gaVIPBlurbMissionTextKanta2": {
+      "en": "He shakes his head and turns back to the datapad, \"Where was- right, so the $gaVIP_subjectRelation of $gaVIP_kantaRelationFirstName Kanta - I wonder how closely they're related to the... Uh, never mind- they're a somebody at Kanta's Den. That will be priority transport to Kanta's Den in the Magec system within $gaVIP_timeLimit days. We've authorized an honorarium of, oh that's more than usual fee! $gaVIP_reward. Good, right?\"\n\n\"Just-\" he looks over his shoulder, then says quietly, \"-be careful around those people, okay?\"",
+      "vi": "Ông lắc đầu rồi quay lại với chiếc datapad, \"Tôi nói đến đâu rồi nhỉ - đúng rồi, vậy là $gaVIP_subjectRelation của $gaVIP_kantaRelationFirstName Kanta - không biết họ có quan hệ gần gũi đến đâu với vị... Ừm, thôi bỏ qua đi - dù sao đó cũng là một nhân vật có số má ở Kanta's Den. Chuyến này là hộ tống khẩn cấp đến Kanta's Den trong hệ sao Magec trong vòng $gaVIP_timeLimit ngày. Chúng tôi đã duyệt một khoản thù lao - ồ, còn cao hơn mức bình thường nữa! $gaVIP_reward Credits. Khá hời, đúng không?\"\n\n\"Chỉ là -\" ông ngoái nhìn qua vai, rồi hạ giọng nói khẽ, \"- hãy cẩn thận khi ở gần đám người đó nhé, được chứ?\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "gaVIP_checkCompletionCont": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIP_checkCompletion": {
+      "en": "They've been expecting you. Upon entering the traffic controlled volume of $gaVIP_marketName, you receive an incoming comms transmission from the offices of $gaVIP_VIPName. You arrange a dropoff point for $gaVIP_VIPhisOrHer $gaVIP_subjectRelation.\n\nBefore stepping off the transport, the young student turns back toward you and speaks.",
+      "vi": "Họ đã chờ sẵn bạn. Vừa tiến vào vùng kiểm soát lưu lượng của $gaVIP_marketName, bạn nhận được tín hiệu liên lạc từ văn phòng của $gaVIP_VIPName. Bạn thu xếp điểm bàn giao $gaVIP_subjectRelation của họ.\n\nTrước khi bước ra khỏi khoang trung chuyển, vị sinh viên trẻ quay lại nhìn bạn và cất lời.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIP_completedButNoDocking": {
+      "en": "You're unable to complete the VIP delivery right now.",
+      "vi": "Hiện tại bạn không thể hoàn tất việc bàn giao khách VIP.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIP_completeDelivery": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIP_checkCompletionKanta": {
+      "en": "They've been expecting you. What passes for traffic control provides you a course past a field of stealth mines to enter the volume of $gaVIP_marketName. Soon you receive an incoming comms transmission from a grim boss of the Kanta dynasty, instructing you to make a drop-off for their $gaVIP_subjectRelation.\n\nBefore stepping off the transport, the young student turns back toward you and speaks.",
+      "vi": "Họ đã chờ sẵn bạn. Cái gọi là đài kiểm soát không lưu chỉ cho bạn một lộ trình xuyên qua bãi mìn tàng hình để tiến vào vùng $gaVIP_marketName. Chẳng mấy chốc, bạn nhận được liên lạc từ một tên trùm mặt lạnh thuộc gia tộc Kanta, chỉ thị điểm bàn giao $gaVIP_subjectRelation của chúng.\n\nTrước khi bước ra khỏi khoang trung chuyển, vị sinh viên trẻ quay lại nhìn bạn và cất lời.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "GAVIPStudentComment1": {
+      "en": "\"The trip home was interminable. I don't understand at all why I should be confined to quarters during a hyperspace storm alert. Still, I believe I've learned something. Like, you know, about myself? Thank you, captain.\"",
+      "vi": "\"Chuyến về nhà dài đến mức ngộp thở. Tôi chẳng hiểu tại sao mình lại bị nhốt trong khoang suốt đợt báo động bão Hyperspace. Nhưng mà tôi nghĩ mình cũng học được điều gì đó. Kiểu như, về chính bản thân mình chẳng hạn? Cảm ơn nhé, thuyền trưởng.\""
+    },
+    "GAVIPStudentComment2": {
+      "en": "\"Travelling with you was the most terrifying experience of my life and I hope to never return to space again.\" A loud sigh. \"But I suppose I'll have to. If I do, I hope you're the captain on my next trip.\"",
+      "vi": "\"Đi cùng anh là trải nghiệm đáng sợ nhất đời tôi, và tôi mong mình sẽ không bao giờ phải quay lại ngoài không gian nữa.\" Một tiếng thở dài ngao ngán. \"Nhưng tôi đoán là mình vẫn sẽ phải đi thôi. Nếu có ngày đó, tôi mong anh lại là thuyền trưởng trên chuyến tàu tiếp theo của tôi.\""
+    },
+    "GAVIPStudentComment3": {
+      "en": "\"That was amazing! Wow, I mean, that was really living, you know? I'm going to drop out of the Academy and become the captain of my own fleet...\" their eyes fill with an alarming gleam of admiration, \"Just like you.\"",
+      "vi": "\"Tuyệt vời không thể tin được! Chà, ý tôi là, vậy mới đúng là sống chứ, anh hiểu không? Tôi sẽ bỏ học ở Academy và trở thành thuyền trưởng của một hạm đội riêng...\" ánh mắt người trẻ tuổi rực lên một tia ngưỡng mộ đến đáng lo ngại, \"Giống hệt như anh vậy.\""
+    },
+    "GAVIPStudentComment4": {
+      "en": "\"Space is awful, how can you stand it? And the crew,\" they glance at some off-boarding spacers with disgust. \"It's a good thing that lot has you to lead them and set a good example. Imagine if they were in charge! Ha- haha.\"",
+      "vi": "\"Không gian thật kinh khủng, sao anh chịu nổi vậy? Còn đám thủy thủ nữa,\" ánh mắt đó liếc nhìn mấy người thợ tàu đang xuống khoang với vẻ khinh miệt. \"May mà lũ đó còn có anh dẫn dắt và làm gương. Thử tưởng tượng xem chúng mà tự nắm quyền thì sẽ ra sao! Ha- haha.\""
+    },
+    "gaVIPPirateOpenComm": {
+      "en": "The pirate captain saunters into view as the comms line flickers to clarity.\n\n\"Captain! Are you in such a hurry?\" $heOrShe says theatrically. \"Let us talk a moment about a small matter.\" $HeOrShe leans in, and you can almost smell the acrid sweat and vacuum-burn. \"We are here to take your very special little passenger.\"\n\n$HeOrShe smiles carnivorously.\n\n\"No one will be hurt, it's a simple kidnap and ransom job. We are civilized folk, after all. It's not worth dyin' and killin' over some aristo's fancy spawn eh?\"",
+      "vi": "Tên thuyền trưởng hải tặc uốn éo bước vào khung hình khi kênh liên lạc dần rõ nét.\n\n\"Thuyền trưởng! Sao vội vàng thế?\" hắn cất giọng đầy kịch tính. \"Dừng lại nói chuyện đôi lời về một vấn đề nhỏ chút nào.\" Hắn nhoài người tới trước, gần như bạn có thể ngửi thấy mùi mồ hôi khê và mùi cháy khét của chân không. \"Chúng tôi đến để đón vị hành khách bé nhỏ cực kỳ đặc biệt của anh đây.\"\n\nHắn cười nhe răng như loài thú ăn thịt.\n\n\"Sẽ chẳng ai phải đổ máu đâu, chỉ là một phi vụ bắt cóc đòi tiền chuộc đơn giản thôi. Chúng ta đều là người văn minh cả mà. Đâu có đáng để chết chóc vì mấy đứa con cưng sang chảnh của giới quý tộc, đúng không nào?\"",
+      "opts_en": [
+        "Refuse",
+        "Agree to give up the VIP passenger",
+        "\"Only if you pay $gaVIP_piratePayment credits. Up-front.\"",
+        "Bluff the pirate by saying you're working for Warlord Kanta"
+      ],
+      "opts_vi": [
+        "Từ chối",
+        "Đồng ý giao nộp hành khách VIP",
+        "\"Chỉ khi ngươi trả trước $gaVIP_piratePayment Credits.\"",
+        "Hù dọa rằng bạn đang làm việc cho Warlord Kanta"
+      ]
+    },
+    "gaVIPPirateRefuse": {
+      "en": "The pirate captain gives you a philosophical frown when you refuse $hisOrHer terms.\n\n\"It is to be expected,\" $heOrShe says, \"We each have a role to play in this great drama.\" $HeOrShe turns away from you, \"Charge the guns and set the engines to full burn!\" $HeOrShe turns back to you with a wild grin on $hisOrHer face, \"My good captain, I shall meet you in Ludd's blackest hell!\"\n\nThe comms are cut as the pirate fleet moves to engage.",
+      "vi": "Tên thuyền trưởng hải tặc cau mày đầy triết lý khi bạn bác bỏ yêu sách của hắn.\n\n\"Cũng dễ hiểu thôi,\" hắn nói, \"Mỗi người chúng ta đều có một vai diễn trong vở kịch vĩ đại này.\" Hắn quay đi ra lệnh, \"Nạp đạn pháo và đẩy động cơ lên mức Burn tối đa!\" Rồi hắn quay lại nhìn bạn với nụ cười điên dại trên mặt, \"Thuyền trưởng thân mến, tôi sẽ gặp anh dưới địa ngục đen tối nhất của Ludd!\"\n\nKênh liên lạc bị ngắt ngay khi hạm đội hải tặc lao vào tấn công.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPPirateAgree": {
+      "en": "The pirate grins with merciless glee. \"Excellent, wonderful! You couldn't have made a better decision, my good captain. I am so pleased we could come to an agreement.\"\n\nAs arrangements are made to surrender the VIP passenger to the pirate fleet, you consider how best to break the bad news to the Galatia Academy. The Persean Sector is a dangerous place, you reflect, so perhaps they will be understanding.",
+      "vi": "Tên hải tặc cười nhe răng đầy đắc ý tàn nhẫn. \"Xuất sắc, tuyệt vời! Anh không thể nào đưa ra quyết định sáng suốt hơn đâu, thuyền trưởng thân mến. Tôi rất vui vì chúng ta đã tìm được tiếng nói chung.\"\n\nTrong lúc tiến hành thủ tục giao nộp hành khách VIP cho hạm đội hải tặc, bạn cân nhắc xem nên báo tin xấu này cho Galatia Academy theo cách nào cho khéo. Persean Sector là một nơi đầy rẫy hiểm nguy, bạn tự nhủ, chắc họ cũng sẽ thông cảm thôi."
+    },
+    "gaVIPPirateAgreeResult": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPPirateAgreeResult2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPPirateDemandPayment": {
+      "en": "The pirate gives you a scandalized look, then lets out a hearty laugh.\n\n\"Captain! I had no idea,\" $heOrShe says, \"Your heart is so black; I am smitten, truly. Of course I agree to your terms. The sheer audacity! You would truly sell out your little sop to me?\"",
+      "vi": "Tên hải tặc tỏ vẻ sửng sốt, rồi bật lên một tràng cười sảng khoái.\n\n\"Thuyền trưởng! Tôi thật sự không ngờ đấy,\" hắn nói, \"Trái tim của anh đen tối quá; tôi mê mẩn mất rồi. Tất nhiên tôi đồng ý với điều kiện của anh. Liều lĩnh đến thế là cùng! Anh thật sự sẵn sàng bán đứng cái cục vàng bé nhỏ của mình cho tôi sao?\"",
+      "opts_en": [
+        "Confirm the deal",
+        "\"Actually, no.\" "
+      ],
+      "opts_vi": [
+        "Xác nhận giao dịch",
+        "\"Nghĩ lại thì, thôi đi.\""
+      ]
+    },
+    "gaVIPPirateDemandPaymentConfirm": {
+      "en": "The pirate laughs again, shaking $hisOrHer head. $HeOrShe waves an arm at an underling, \"The credits; see to it that my good friend here is paid their silver.\"\n\nThe credits come in, and you arrange for a very confused VIP passenger to be transferred via escape pod to the pirate fleet. As you refresh your credit account balance on your personal TriPad you consider the lie you'll have to use to cover for this little incident. The Academy won't be happy no matter what, so it's all down to damage control.",
+      "vi": "Tên hải tặc lại cười, lắc đầu. Hắn phất tay ra hiệu cho một tên đàn em, \"Tiền đâu; chuyển bạc cho người bạn tốt của ta ngay đi.\"\n\nKhoản Credits được chuyển tới, và bạn thu xếp đưa vị hành khách VIP đang vô cùng ngơ ngác sang tàu hải tặc qua khoang thoát hiểm. Khi kiểm tra lại số dư tài khoản trên chiếc TriPad cá nhân, bạn bắt đầu nghĩ xem nên bịa ra lời nói dối nào để che đậy sự cố nhỏ này. Academy sẽ chẳng vui vẻ gì dù có ra sao, nên giờ tất cả chỉ còn tùy vào khả năng khắc phục hậu quả."
+    },
+    "gaVIPPirateDemandPaymentNo": {
+      "en": "The pirate looks betrayed and inhales, presumably to say something overwrought in response to your bold-faced turnaround, but you cut the comms before they can speak.\n\nYou order tactical to high alert. From here, it's fight or flight.",
+      "vi": "Tên hải tặc trừng mắt như thể vừa bị phản bội rồi hít một hơi sâu, có lẽ định phun ra một tràng diễn thuyết màu mè trước pha lật kèo trắng trợn của bạn, nhưng bạn đã ngắt liên lạc trước khi hắn kịp mở miệng.\n\nBạn ra lệnh chuyển trung tâm tác chiến sang trạng thái báo động cao. Từ giờ chỉ còn đường chiến hoặc chạy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaVIPPirateBluff": {
+      "en": "The pirate reels at this notion as if struck by a Hellbore shell.\n\nYou use the moment to calmly explain how you are transporting one of the Warlord Kanta's own precious kin-folk, and it'd really be for the best if everything possible was done to facilitate the success of your mission.",
+      "vi": "Tên hải tặc choáng váng trước câu nói đó như thể vừa trúng phải một phát đạn Hellbore.\n\nBạn tận dụng khoảnh khắc này để bình thản giải thích rằng mình đang hộ tống một người thân ruột thịt quý báu của chính Warlord Kanta, và tốt nhất là mọi người nên tạo mọi điều kiện thuận lợi để nhiệm vụ của bạn thành công tốt đẹp.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

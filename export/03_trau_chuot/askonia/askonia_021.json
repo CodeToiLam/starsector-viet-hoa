@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_021",
+    "count": 52
+  },
+  "items": {
+    "SD7SirkMercHail": {
+      "en": "\"Oh, oh, it IS you, it is.\" \n\nThe mercenary $post is twitchy, eyes darting around, hands in constant motion. You've seen it before; combat stim abuse.\n\n\"It is time... to die, $playerSirOrMadam.\" $HisOrHer eyes manage to focus on you for nearly a second.\n\n\"To die, you see. The contract. I will be paid.\"",
+      "vi": "\"Ồ, ồ, ĐÚNG LÀ ngươi rồi, đúng rồi.\"\n\nVị $post lính đánh thuê co giật bồn chồn, mắt đảo liên tục, hai tay không ngừng cử động. Bạn từng thấy cảnh này rồi; lạm dụng thuốc kích thích chiến đấu.\n\n\"Đã đến lúc... chết rồi, thưa $playerSirOrMadam.\" Đôi mắt đối phương cố giữ tập trung vào bạn được gần một giây.\n\n\"Phải chết, ngươi hiểu không. Hợp đồng mà. Ta sẽ được trả tiền.\""
+    },
+    "SD7SirkMercOptTT": {
+      "opts_en": [
+        "\"Stand down - I hold a Tri-Tachyon commission. We're on the same team.\""
+      ],
+      "opts_vi": [
+        "\"Hạ vũ khí - tôi mang giấy ủy nhiệm Tri-Tachyon. Chúng ta cùng một phe.\""
+      ]
+    },
+    "SD7SirkMercOptA": {
+      "opts_en": [
+        "\"Are you feeling okay?\""
+      ],
+      "opts_vi": [
+        "\"Ngươi thấy trong người ổn không đấy?\""
+      ]
+    },
+    "SD7SirkMercOptB": {
+      "opts_en": [
+        "\"What if I paid you to not kill me?\""
+      ],
+      "opts_vi": [
+        "\"Nếu tôi trả tiền để ngươi đừng giết tôi thì sao?\""
+      ]
+    },
+    "SD7SirkMercOptC": {
+      "opts_en": [
+        "\"A bit of professional advice - you've misjudged the strength of my $shipOrFleet.\""
+      ],
+      "opts_vi": [
+        "\"Một lời khuyên nghề nghiệp - ngươi đã đánh giá sai sức mạnh $shipOrFleet của tôi rồi.\""
+      ]
+    },
+    "SD7SirkMercOptD": {
+      "opts_en": [
+        "\"A bit of professional advice - you've misjudged the strength of my $shipOrFleet.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Một lời khuyên nghề nghiệp - ngươi đã đánh giá sai sức mạnh $shipOrFleet của tôi rồi.\" (nói dối)"
+      ]
+    },
+    "SD7SirkMercOptTTsel": {
+      "en": "\"I... no-no, that's not going- no problem at all.\" $HeOrShe speaks rapidly, stumbling over $hisOrHer own thoughts. \"We, I don't have a Tachy commission, so it's OK, you see?\"\n\n\"I see,\" $heOrShe says, nodding.",
+      "vi": "\"Ta... không-không, thế không sao- chẳng vấn đề gì hết.\" Đối phương nói liến thoắng, vấp cả vào dòng suy nghĩ của chính mình. \"Chúng ta, ta không có giấy ủy nhiệm Tachy, nên cứ thế là ỔN, hiểu không?\"\n\n\"Ta hiểu,\" đối phương nói rồi gật đầu."
+    },
+    "SD7SirkMercOptAsel": {
+      "en": "\"Yes! Of-course yes.\"\n\nThe answer comes too quick, thoughtlessly, as $hisOrHer wandering eyes snap intently on yours through the link.\n\nIt takes a moment for the meaning of the question to parse.\n\n\"You waste my time! We shall engage.\"",
+      "vi": "\"Ổn! Tất-nhiên là ổn.\"\n\nCâu trả lời bật ra quá nhanh, thiếu suy nghĩ, trong khi đôi mắt đảo loạn của đối phương bỗng dán chặt vào bạn qua đường truyền.\n\nPhải mất một lát ý nghĩa câu hỏi mới thấm vào đầu gã.\n\n\"Ngươi làm tốn thời gian của ta! Ta sẽ giao chiến.\""
+    },
+    "SD7SirkMercOptBsel": {
+      "en": "\"No, no. That would break the contract.\"\n\n$HisOrHer hands look like a pair of fighting eels, the pale kind grown as tank-protein.\n\n\"You can't break the contract. Bad business. Contract penalty, pay 50k. I should review...\" One hand attaches itself to a datapad, trembling. \"-Later. Not now. Irrelevant. Delivering...\"\n\nThe merc looks back at you.\n\n\"You violated client property. Consequences, consequences.\"",
+      "vi": "\"Không, không. Thế là vi phạm hợp đồng.\"\n\nĐôi bàn tay của đối phương trông như một cặp lươn đánh nhau, loại lươn trắng bệch nuôi làm đạm bể.\n\n\"Không được phá hợp đồng. Làm ăn tệ. Phạt hợp đồng, đền 50k. Ta nên xem lại...\" Một bàn tay bám chặt lấy bảng dữ liệu, run bần bật. \"-Để sau. Không phải lúc này. Không liên quan. Đang giao hàng...\"\n\nTay lính đánh thuê ngước lên nhìn bạn.\n\n\"Ngươi xâm phạm tài sản thân chủ. Hậu quả, hậu quả.\""
+    },
+    "SD7SirkMercOptCsel": {
+      "en": "$HisOrHer eyes twitch alarmingly.\n\n\"Impossible! Sensors, tactical, recalc! Another scan! Now!\"\n\nFingers drum on the console as the merc's bulging eyes do their best to stare you down.",
+      "vi": "Đôi mắt đối phương giật lên đáng ngại.\n\n\"Không thể nào! Cảm biến, chiến thuật, tính lại! Quét lại lần nữa! Ngay!\"\n\nCác ngón tay gõ dồn dập lên bảng điều khiển trong khi đôi mắt lồi của tay lính đánh thuê cố gắng trừng trừng nhìn bạn.",
+      "opts_en": [
+        "Take this opportunity to cut comms and disengage"
+      ],
+      "opts_vi": [
+        "Tranh thủ cơ hội này ngắt liên lạc và rút lui"
+      ]
+    },
+    "SD7SirkMercOptDsel": {
+      "en": "$HisOrHer eyes twitch alarmingly.\n\n\"Impossible! Sensors, tactical, recalc! Another scan! Now!\"\n\nFingers drum on the console as the merc's bulging eyes do their best to stare you down.",
+      "vi": "Đôi mắt đối phương giật lên đáng ngại.\n\n\"Không thể nào! Cảm biến, chiến thuật, tính lại! Quét lại lần nữa! Ngay!\"\n\nCác ngón tay gõ dồn dập lên bảng điều khiển trong khi đôi mắt lồi của tay lính đánh thuê cố gắng trừng trừng nhìn bạn.",
+      "opts_en": [
+        "Take this opportunity to cut comms and disengage"
+      ],
+      "opts_vi": [
+        "Tranh thủ cơ hội này ngắt liên lạc và rút lui"
+      ]
+    },
+    "SD7SqarasDevOpt": {
+      "opts_en": [
+        ">> DEV open SD7S Jason test options"
+      ],
+      "opts_vi": [
+        ">> DEV open SD7S Jason test options"
+      ]
+    },
+    "SD7SqarasDevOptsA": {
+      "opts_en": [
+        "SD7S dev spaced Loke w/o helmet"
+      ],
+      "opts_vi": [
+        "SD7S dev spaced Loke w/o helmet"
+      ]
+    },
+    "SD7SqarasDevOptsB": {
+      "opts_en": [
+        "SD7S dev set have Kanta's protection"
+      ],
+      "opts_vi": [
+        "SD7S dev set have Kanta's protection"
+      ]
+    },
+    "SD7SqarasDevOptsB2": {
+      "opts_en": [
+        "SD7S dev set gaATG_workingForKanta for 1 day"
+      ],
+      "opts_vi": [
+        "SD7S dev set gaATG_workingForKanta for 1 day"
+      ]
+    },
+    "SD7SqarasDevOptsB3": {
+      "opts_en": [
+        "SD7S dev setgaVIP_workingForKanta for 1 day"
+      ],
+      "opts_vi": [
+        "SD7S dev setgaVIP_workingForKanta for 1 day"
+      ]
+    },
+    "SD7SqarasDevOptsC": {
+      "opts_en": [
+        "SD7S dev set found Jason"
+      ],
+      "opts_vi": [
+        "SD7S dev set found Jason"
+      ]
+    },
+    "SD7SqarasDevOptsD": {
+      "opts_en": [
+        "create Qaras agent and fleeing fleet"
+      ],
+      "opts_vi": [
+        "create Qaras agent and fleeing fleet"
+      ]
+    },
+    "SD7SqarasDevOptsFaith": {
+      "en": "player.luddicAttitudeFaithful == $player.luddicAttitudeFaithful",
+      "vi": "player.luddicAttitudeFaithful == $player.luddicAttitudeFaithful",
+      "opts_en": [
+        "add 4 player.luddicAttitudeFaithful points"
+      ],
+      "opts_vi": [
+        "add 4 player.luddicAttitudeFaithful points"
+      ]
+    },
+    "SD7SqarasDevOptsCredits": {
+      "opts_en": [
+        "add 1000000 credits"
+      ],
+      "opts_vi": [
+        "add 1000000 credits"
+      ]
+    },
+    "SD7SqarasDevOptsBack": {
+      "opts_en": [
+        "Back"
+      ],
+      "opts_vi": [
+        "Back"
+      ]
+    },
+    "SD7SqarasDevOptsAsel": {
+      "en": "You now have murdered Clone Loke for 1 day.",
+      "vi": "You now have murdered Clone Loke for 1 day."
+    },
+    "SD7SqarasDevOptsBsel": {
+      "en": "You now have Kanta's Protection for 1 day.",
+      "vi": "You now have Kanta's Protection for 1 day."
+    },
+    "SD7SqarasDevOptsBsel2": {
+      "en": "You now have gaATG_workingForKanta for 1 day.",
+      "vi": "You now have gaATG_workingForKanta for 1 day."
+    },
+    "SD7SqarasDevOptsBsel3": {
+      "en": "You now have gaVIP_workingForKanta for 1 day.",
+      "vi": "You now have gaVIP_workingForKanta for 1 day."
+    },
+    "SD7SqarasDevOptsCsel": {
+      "en": "TODO\nFound Jason. He's been killed.\n... Oops, also ran into the kill team and have a firefight. They're contractors, but someone big is paying them.\n\nBTW this is going to get blamed on you.\n\n(maybe local \"authorities\" such as they are tell you to get lost? They don't actually care about assassinations, but it's a bad look if Kanta didn't authorize it?)",
+      "vi": "TODO\nFound Jason. He's been killed.\n... Oops, also ran into the kill team and have a firefight. They're contractors, but someone big is paying them.\n\nBTW this is going to get blamed on you.\n\n(maybe local \"authorities\" such as they are tell you to get lost? They don't actually care about assassinations, but it's a bad look if Kanta didn't authorize it?)"
+    },
+    "SD7SqarasDevOptSelFaith": {
+      "en": "Added 4 to player.luddicAttitudeFaithful",
+      "vi": "Added 4 to player.luddicAttitudeFaithful"
+    },
+    "SD7SqarasVIPjasonOpt": {
+      "opts_en": [
+        "\"I'm looking for a man named Jason Korin.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người đàn ông tên Jason Korin.\""
+      ]
+    },
+    "SD7SqarasVIPjasonOpt2": {
+      "opts_en": [
+        "\"Maybe 10,000 credits would change your mind?\""
+      ],
+      "opts_vi": [
+        "\"Biết đâu 10,000 Credits sẽ khiến ngài đổi ý?\""
+      ]
+    },
+    "SD7SqarasVIPjoveOpt": {
+      "opts_en": [
+        "\"Do you know K-O Jove?\""
+      ],
+      "opts_vi": [
+        "\"Ngài có biết K-O Jove không?\""
+      ]
+    },
+    "SD7SqarasVIPaskJason1spacer": {
+      "en": "$HeOrShe doesn't even blink. \"Do I look like a comm directory?\" \n\n\"Got work to do, cappy. That all?\"\nOR\n$HeOrShe thinks for a moment. \"Don't know one of those.\"\nOR\n\"Never heard of 'em,\" $heOrShe says without hesitation.",
+      "vi": "Đối phương thậm chí chẳng chớp mắt. \"Tôi trông giống danh bạ liên lạc lắm à?\"\n\n\"Tôi còn việc phải làm, thuyền trưởng. Hết chuyện chưa?\"\nOR\nĐối phương suy nghĩ một lát. \"Không biết ai tên thế.\"\nOR\n\"Chưa từng nghe tên,\" đối phương đáp không chút do dự."
+    },
+    "SD7SqarasVIPaskJason1sprAdm": {
+      "en": "\"Below my paygrade.\" $HeOrShe doesn't even blink.\n\n\"Unless you've got some business to chew, kindly burn off.\"",
+      "vi": "\"Dưới tầm của tôi.\" Đối phương thậm chí chẳng chớp mắt.\n\n\"Trừ khi ngài có phi vụ gì đáng bàn, vui lòng lượn đi cho.\""
+    },
+    "SD7SqarasVIPaskJason1soldier": {
+      "en": "$HeOrShe makes a thinking-face.\n\n\"Nope, don't know 'em,\" $heOrShe says after a moment.\nOR\n$HeOrShe considers for a moment. \"I don't recognize the name, $playerSirOrMadam.\"",
+      "vi": "Đối phương làm bộ suy ngẫm.\n\n\"Không, chẳng biết gã nào như thế,\" đối phương nói sau một lát.\nOR\nĐối phương cân nhắc một lát. \"Tôi không nhận ra cái tên đó, thưa $playerSirOrMadam.\""
+    },
+    "SD7SqarasVIPaskJason1default": {
+      "en": "\"Never heard of 'em,\" $heOrShe says without hesitation.",
+      "vi": "\"Chưa từng nghe tên,\" đối phương đáp không chút do dự."
+    },
+    "SD7SqarasVIPbribe1spacer": {
+      "en": "\"Look now, you won't like if I took your credits for nothing. I've a policy to don't make blood with anyone who owns their own $shipOrFleet unless there's real good reason.\"\nOR\n$HeOrShe shrugs. \"Would love to take the credits, cap, but you'd still get nothing.\"",
+      "vi": "\"Nghe này, ngài sẽ chẳng vui đâu nếu tôi lấy tiền mà không cho được gì. Nguyên tắc của tôi là không gây thù chuốc oán với bất kỳ ai có $shipOrFleet riêng trừ phi có lý do thật chính đáng.\"\nOR\nĐối phương nhún vai. \"Rất muốn lấy Credits đó, thuyền trưởng, nhưng ngài vẫn sẽ chẳng moi được gì đâu.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SqarasVIPbribe2spacer": {
+      "en": "\"Don't take it wrong,\" $heOrShe says almost apologetically.\n\n\"We're Qaras. Qaras don't bow in the dirt to outsiders, warships or no, and that ain't changing. But I've got concerns that ain't you and I'm content to keep 'em that way.\"\nOR\n\"That being said, there's those around that make their business snooping. Might ask one of 'em. They'd be good to ping a runner.\"\n\n$HeOrShe looks you over. \"That's what this is about, right?\"",
+      "vi": "\"Đừng hiểu lầm,\" đối phương nói giọng gần như áy náy.\n\n\"Chúng tôi là dân Qaras. Dân Qaras không cúi đầu trước người ngoài, có tàu chiến hay không cũng thế, và chuyện đó không đổi đâu. Nhưng tôi đang bận tâm những chuyện khác không phải ngài và tôi muốn cứ giữ nguyên như vậy.\"\nOR\n\"Nói vậy chứ, quanh đây có mấy kẻ chuyên sống bằng nghề dò la. Thử hỏi một trong số chúng xem. Chúng giỏi lần dấu người trốn lắm.\"\n\nĐối phương đánh giá bạn. \"Chuyện này là tìm kẻ bỏ trốn, đúng không?\""
+    },
+    "SD7SqarasVIPbribe1soldier": {
+      "en": "\"I don't have that intel,\" $heOrShe says. \"Credits won't change that.\"\n\n$HeOrShe pauses, then says, \"You might recon the spacer bars off the portside concourse.\"\nOR\n\"Negative,\" $heOrShe says. \"Might be I could lie, but I don't need more enemies.\"\n\nThe pirate almost smiles. \"Got a full deck of 'em already, thank you and over.\"",
+      "vi": "\"Tôi không có tin đó,\" đối phương đáp. \"Credits cũng chẳng thay đổi được điều đó.\"\n\nĐối phương ngừng một nhịp rồi nói, \"Ngài có thể đi trinh sát mấy quán bar phi hành gia dọc hành lang mạn trái.\"\nOR\n\"Không có,\" đối phương đáp. \"Tôi có thể nói dối, nhưng tôi chẳng cần thêm kẻ thù.\"\n\nTên hải tặc suýt bật cười. \"Tôi có sẵn cả bộ bài kẻ thù rồi, cảm ơn và hết.\""
+    },
+    "SD7SqarasVIPbribe1default": {
+      "en": "$HeOrShe sighs. \"I'd love to take your money, captain, but I'd have to give you the same answer - I don't know any whatever-his-name-is.\"\n\n\"Then you'd be angry that I took your money. And I make it a policy not to make enemies who have their own $shipOrFleet.\"\n\n$HeOrShe leans forward, \"Don't take that the wrong way - this is Qaras, we don't bow to outsiders here, ships or no. But I've got ongoing concerns that aren't you and I'm content to keep it that way.\"",
+      "vi": "Đối phương thở dài. \"Tôi rất muốn lấy tiền của ngài, thuyền trưởng, nhưng tôi vẫn chỉ có đúng một câu trả lời - tôi không biết gã tên-gì-đó kia.\"\n\n\"Rồi ngài sẽ nổi cáu vì tôi lấy tiền của ngài. Mà nguyên tắc của tôi là không kết thù với ai có $shipOrFleet riêng.\"\n\nĐối phương nghiêng người về trước, \"Đừng hiểu lầm - đây là Qaras, chúng tôi không cúi đầu trước người ngoài, tàu chiến hay không cũng mặc. Nhưng tôi đang có những mối bận tâm khác không phải ngài và tôi muốn cứ giữ nguyên như vậy.\""
+    },
+    "SD7SqarasVIPaskJove": {
+      "en": "$HeOrShe pauses deliberately before answering.\n\n\"Might know one by that name. might not. Why?\"",
+      "vi": "Đối phương cố tình ngừng một nhịp trước khi trả lời.\n\n\"Có thể biết một người tên đó. Cũng có thể không. Sao nào?\"",
+      "opts_en": [
+        "\"Can he be trusted? Is his information good?\"",
+        "\"Why's he called 'K-O?' It's a strange name.\"",
+        "\"That's all, thanks.\""
+      ],
+      "opts_vi": [
+        "\"Gã đó có đáng tin không? Tin tức của gã có chuẩn không?\"",
+        "\"Sao gã lại được gọi là 'K-O'? Cái tên nghe lạ thật.\"",
+        "\"Thế thôi, cảm ơn.\""
+      ]
+    },
+    "SD7SqarasVIPaskJoveTrust": {
+      "en": "$HeOrShe looks at you for a long moment.\n\n\"Those are very different questions when it comes to Jove.\" $HeOrShe looks down. \"That's all I'll say about that.\"\nOR\n\"I suppose as much as anyone around here,\" $heOrShe says with a grin. \"Do you trust me?\"\n\n\"Don't answer that. Don't care to know.\"",
+      "vi": "Đối phương nhìn bạn hồi lâu.\n\n\"Nhắc đến Jove thì đó là hai câu hỏi hoàn toàn khác nhau.\" Đối phương cúi mặt xuống. \"Tôi chỉ nói thế thôi.\"\nOR\n\"Chắc cũng ngang bất kỳ ai quanh đây thôi,\" đối phương nhếch mép cười. \"Ngài có tin tôi không?\"\n\n\"Đừng trả lời. Tôi cũng chẳng muốn biết.\""
+    },
+    "SD7SqarasVIPaskJoveName": {
+      "en": "\"K-O.\" $HeOrShe repeats the name. \"I always assumed it meant 'knockout'. From a bar fight, you know?\"\nOR\n\"Is it?\" $HeOrShe looks genuinely confused. \"People go by initials from time to time.\"\n\n\"It's a strange question, don't you think?\" $HeOrShe looks satisfied to have turned this around on you.\nOR\n\"Never asked.\" $HeOrShe shrugs. \"Seemed like it'd be rude. People call themselves all sorts of things.\"\nOR\n\"This is Qaras,\" $heOrShe says, matter-of-fact. \"People come here all the time and find a new name, new face. New all sorts of things. I don't make it my business to find out if they're not volunteering why. We all got a past.\"\n\n\"Some more than others,\" $heOrShe says, giving you a significant look.",
+      "vi": "\"K-O.\" Đối phương lặp lại cái tên. \"Tôi cứ tưởng nó là viết tắt của 'knockout'. Từ một trận ẩu đả quán bar ấy mà?\"\nOR\n\"Lạ sao?\" Đối phương trông thực sự khó hiểu. \"Thỉnh thoảng người ta vẫn gọi nhau bằng chữ cái viết tắt mà.\"\n\n\"Câu hỏi mới là lạ đấy, ngài không thấy thế sao?\" Đối phương trông hài lòng vì đã lật ngược thế cờ sang bạn.\nOR\n\"Chưa bao giờ hỏi.\" Đối phương nhún vai. \"Cảm giác hỏi vậy sẽ bất lịch sự. Người ta tự đặt đủ thứ tên ấy mà.\"\nOR\n\"Đây là Qaras,\" đối phương nói tỉnh bơ. \"Người ta tới đây suốt ngày để kiếm tên mới, gương mặt mới. Đủ thứ mới mẻ. Tôi chẳng hơi đâu tìm hiểu nếu họ không tự kể lý do. Ai mà chẳng có quá khứ.\"\n\n\"Có người nhiều hơn kẻ khác,\" đối phương nói, liếc bạn đầy ẩn ý."
+    },
+    "SD7SqarasVIPaskJoveDone": {
+      "en": "$HeOrShe gives an unenthusiastic nod of acknowledgement.",
+      "vi": "Đối phương gật đầu xác nhận chiếu lệ, chẳng mấy mặn mà."
+    },
+    "KOjoveSD7SpostAgent1": {
+      "en": "\"So you caught up with the tiger cub?\" He looks as pleased with himself as ever. \"Well done, captain.\"\n\n\"If I may?\" Jove holds up a finger. \"I anticipate a certain indignation based on your phrasing and tone.\"\n\n\"It's true, more detailed data was discovered upon further inquiry made by myself and my organization following our own conversation. Jason Korin is, after all, a much more interesting person than I could ever have imagined.\"\n\nHe blinks innocently.\n\n\"I meant 'was', of course.\"",
+      "vi": "\"Vậy ngài đã tóm được chú hổ con rồi à?\" Gã trông vẫn tự đắc như mọi khi. \"Làm tốt lắm, thuyền trưởng.\"\n\n\"Xin phép nhé?\" Jove giơ một ngón tay lên. \"Tôi đoán trước được một chút phẫn nộ qua cách dùng từ và giọng điệu của ngài.\"\n\n\"Đúng là sau cuộc trò chuyện của chúng ta, tôi và tổ chức của mình đã điều tra thêm và phát hiện dữ liệu chi tiết hơn nhiều. Xét cho cùng, Jason Korin là một nhân vật thú vị hơn nhiều so với những gì tôi từng tưởng tượng.\"\n\nGã chớp mắt đầy vô tội.\n\n\"Ý tôi là 'từng là', tất nhiên rồi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "KOjoveSD7SpostAgent2a": {
+      "en": "\"You, in fact, held back certain essential facts from me. Well, one particularly crucial fact about Jason... Andrada's heritage.\"\n\nHe leans back, looking satisfied.",
+      "vi": "\"Thực ra, ngài đã giấu tôi một vài sự thật thiết yếu. Chà, đặc biệt là một sự thật tối quan trọng về gia thế của Jason... Andrada.\"\n\nGã ngả người ra sau, đầy mãn nguyện."
+    },
+    "KOjoveSD7SpostAgent2b": {
+      "en": "\"Pardon me. Jason Andrada, I mean.\"\n\n\"There's profit to be found in the wake of important people, you see. Besides, we had no exclusive arrangement,\" he gives a little wave. \"You have no basis for complaint.\"",
+      "vi": "\"Thứ lỗi cho tôi. Ý tôi là Jason Andrada.\"\n\n\"Đằng sau những nhân vật quan trọng luôn có món hời để kiếm, ngài hiểu mà. Hơn nữa, chúng ta đâu có thỏa thuận độc quyền,\" gã phẩy nhẹ tay. \"Ngài chẳng có cơ sở gì để phàn nàn cả.\""
+    },
+    "KOjoveSD7SpostAgent3HubA": {
+      "opts_en": [
+        "\"So you figured it out.\""
+      ],
+      "opts_vi": [
+        "\"Vậy là gã đã lần ra được rồi.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubA2": {
+      "opts_en": [
+        "\"Pedantry won't make you any friends.\""
+      ],
+      "opts_vi": [
+        "\"Thói bắt bẻ câu chữ chẳng giúp ngươi kiếm thêm bạn bè đâu.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubB": {
+      "opts_en": [
+        "\"I'm not confirming your speculation.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không xác nhận những suy đoán của ngươi.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubC": {
+      "opts_en": [
+        "\"I would appreciate a little discretion.\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ đánh giá cao một chút kín tiếng đấy.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubD": {
+      "opts_en": [
+        "\"You assisted the Sindrian Diktat. That's my complaint.\""
+      ],
+      "opts_vi": [
+        "\"Ngươi đã tiếp tay cho Sindrian Diktat. Đó mới là điều tôi phàn nàn.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubE": {
+      "opts_en": [
+        "\"You betrayed secrets of the Sindrian Diktat. That's my complaint.\""
+      ],
+      "opts_vi": [
+        "\"Ngươi đã bán đứng bí mật của Sindrian Diktat. Đó mới là điều tôi phàn nàn.\""
+      ]
+    },
+    "KOjoveSD7SpostAgent3HubF": {
+      "opts_en": [
+        "\"I've heard enough.\""
+      ],
+      "opts_vi": [
+        "\"Tôi nghe thế là đủ rồi.\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_289",
+    "count": 25
+  },
+  "items": {
+    "bqfsAskForSuppliesOptionAgain": {
+      "opts_en": [
+        "\"Do you have any supplies to spare?\""
+      ],
+      "opts_vi": [
+        "\"Bạn có nguồn tiếp tế nào dư để chia sẻ không?\""
+      ]
+    },
+    "bqfsAskedForSuppliesFirstNo": {
+      "en": "$HeOrShe glances at a secondary display, checking your $shipOrFleet ID.\n\n\"This isn't a charity, spacer,\" $heOrShe says, turning back to you. \"I'd only even consider your request if you held a $faction commission. And you don't. So don't waste my time.\"",
+      "vi": "Người đó liếc sang màn hình phụ, kiểm tra mã nhận diện $shipOrFleet của bạn.\n\n\"Đây không phải hội từ thiện đâu, dân du hành vũ trụ ạ,\" người đó nói rồi quay lại phía bạn. \"Tôi chỉ cân nhắc yêu cầu của bạn nếu bạn có giấy ủy nhiệm của $faction. Mà bạn thì không. Nên đừng làm mất thời gian của tôi.\""
+    },
+    "bqfsAskedForSuppliesFirstNoLuddic": {
+      "en": "$HeOrShe glances at a secondary display, checking your $shipOrFleet ID.\n\n\"Charity may be a virtue, spacer,\" $heOrShe says, \"but I'd only even consider your request if you were actually in need - and commissioned in service of the Church of Galactic Redemption.\"\n\n\"Mind you that greed is a vice, so pray on that as you move along.\"",
+      "vi": "Người đó liếc sang màn hình phụ, kiểm tra mã nhận diện $shipOrFleet của bạn.\n\n\"Lòng bác ái có thể là một đức hạnh, dân du hành vũ trụ ạ,\" người đó nói, \"nhưng tôi chỉ cân nhắc yêu cầu của bạn nếu bạn thực sự đang khốn khó - và được ủy nhiệm phục vụ Giáo hội Cứu chuộc Thiên hà.\"\n\n\"Hãy nhớ tham lam là một thói xấu, nên cứ cầu nguyện về điều đó trên đường đi nhé.\""
+    },
+    "bqfsAskedForSupplies": {
+      "en": "\"Hmm,\" the $post looks over a secondary display, casually tapping through a few reports.",
+      "vi": "\"Ừm,\" vị $post xem qua màn hình phụ, thản nhiên chạm lướt qua vài bản báo cáo."
+    },
+    "bqfsAskedForSuppliesB": {
+      "en": "\"Hmm,\" the $post looks over a secondary display, casually tapping through a few reports.",
+      "vi": "\"Ừm,\" vị $post xem qua màn hình phụ, thản nhiên chạm lướt qua vài bản báo cáo."
+    },
+    "bqfsAskedForSuppliesHostile": {
+      "en": "The $post gives you a strange look, then glances at a secondary display. Then, looking slightly alarmed, back at you.\n\n\"Wait, are you-\" $HisOrHer eyes dart to the display. \"You're $playerName! Get yourself off of my comm-link.\"\n\n$HeOrShe mashes at the cut-off button.",
+      "vi": "Vị $post nhìn bạn đầy kỳ lạ, rồi liếc sang màn hình phụ. Tiếp đó, với vẻ hơi hoảng hốt, người đó quay lại nhìn bạn.\n\n\"Khoan đã, ngươi có phải-\" Đôi mắt người đó phóng sang màn hình. \"Ngươi là $playerName! Cút ngay khỏi kênh liên lạc của ta.\"\n\nNgười đó đập mạnh vào nút ngắt kết nối."
+    },
+    "bqfsAskedForSuppliesScam": {
+      "en": "Something comes up, $hisOrHer eyes narrow, expression growing harder. More tapping. Then $heOrShe turns to you, frowning.",
+      "vi": "Một thông tin hiện lên, đôi mắt người đó nheo lại, vẻ mặt đanh hẳn đi. Thêm vài cú chạm nữa. Rồi người đó quay sang bạn, cau mày."
+    },
+    "bqfsAskedForSuppliesScam2generic": {
+      "en": "Something comes up, $hisOrHer eyes narrow, expression growing harder. More tapping. Then $heOrShe turns to you, frowning.\n\n\"You don't become the $post without having seen a few tricks over the cycles. I just didn't expect a captain bearing a $faction commission to attempt the old cargo dump on me.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\"",
+      "vi": "Một thông tin hiện lên, đôi mắt người đó nheo lại, vẻ mặt đanh hẳn đi. Thêm vài cú chạm nữa. Rồi người đó quay sang bạn, cau mày.\n\n\"Người ta không lên nổi chức $post mà chưa từng thấy vài mánh khóe qua bao chu kỳ đâu. Tôi chỉ không ngờ một thuyền trưởng mang giấy ủy nhiệm của $faction lại đi giở trò xả hàng cũ rích đó với tôi.\"\n\nNgười đó thở dài, lắc đầu. \"Tôi sẽ gắn cờ mã ủy nhiệm của bạn trong một chu kỳ. Giờ thì cút khỏi kênh liên lạc của tôi đi.\""
+    },
+    "bqfsAskedForSuppliesScamHeg": {
+      "en": "\"I'm a $post for the Hegemony, not some two-credit League world. I've seen the old dump-the-cargo done by an upstart who thinks they're more clever than the system before, and I will again. You should be hauled before a court martial. But lucky you, I've got enough bureaucratic make-work, so I'm going to pretend this was one big, stupid mistake.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\"",
+      "vi": "\"Tôi là một $post của Hegemony, không phải cái thế giới Liên minh rẻ mạt nào đó. Tôi từng thấy trò xả-hàng-ra-ngoài cũ rích của đám lính mới tự tưởng mình khôn hơn hệ thống rồi, và chắc chắn sẽ còn thấy nữa. Đáng ra bạn phải bị lôi ra tòa án binh. Nhưng may cho bạn là tôi đã ngập đầu trong mớ giấy tờ hành chính rồi, nên tôi sẽ giả vờ đây chỉ là một sai lầm ngớ ngẩn to đùng.\"\n\nNgười đó thở dài, lắc đầu. \"Tôi sẽ gắn cờ mã ủy nhiệm của bạn trong một chu kỳ. Giờ thì cút khỏi kênh liên lạc của tôi đi.\""
+    },
+    "bqfsAskedForSuppliesScamTT": {
+      "en": "\"I see your trick, captain, and while I admire your drive to maximize profit, I cannot respect that you're too incompetent to dump your supplies further afield before requesting assistance. You understand that if I was found misappropriating Tri-Tachyon property, they'd bond me into debt-service? I've got wealth, but not much. It'd be life.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\"",
+      "vi": "\"Tôi thấy mánh của bạn rồi, thuyền trưởng, và dù tôi ngưỡng mộ động lực tối đa hóa lợi nhuận của bạn, tôi không thể tôn trọng chuyện bạn quá vụng về đến mức chẳng thèm vứt đồ tiếp tế xa hơn một chút trước khi xin hỗ trợ. Bạn có hiểu nếu tôi bị phát hiện biển thủ tài sản Tri-Tachyon, họ sẽ trói tôi vào chế độ lao động trả nợ không? Tôi có chút của cải, nhưng chẳng đáng là bao. Sẽ là chung thân đấy.\"\n\nNgười đó thở dài, lắc đầu. \"Tôi sẽ gắn cờ mã ủy nhiệm của bạn trong một chu kỳ. Giờ thì cút khỏi kênh liên lạc của tôi đi.\""
+    },
+    "bqfsAskedForSuppliesScamChurch": {
+      "en": "\"I may walk with Ludd, but you don't become the $post by taking every spacer's word on faith alone. I'd hoped a captain commissioned by the Church would never attempt a cargo dump scam on me, but here you are.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission for a cycle, that you might reflect and pray for forgiveness. Now remove your sinning face from my comms.\"",
+      "vi": "\"Ta có thể bước đi cùng Ludd, nhưng người ta không trở thành $post chỉ bằng cách tin lời mọi dân đi không gian bằng đức tin suông đâu. Ta từng hy vọng một thuyền trưởng được Giáo hội ủy nhiệm sẽ chẳng bao giờ giở trò lừa đảo xả hàng với ta, thế mà ngươi lại đứng đây.\"\n\nNgười đó thở dài, lắc đầu. \"Ta sẽ gắn cờ giấy ủy nhiệm của ngươi trong một chu kỳ, để ngươi tự kiểm điểm và cầu nguyện xin tha thứ. Giờ hãy đưa cái bản mặt đầy tội lỗi của ngươi khỏi kênh liên lạc của ta.\""
+    },
+    "bqfsAskedForSuppliesScamLeague": {
+      "en": "\"I'm no gens-get, captain; I earned my position by serving from Laicaille to Salamanca and I didn't become $post because I'm a fool. I just didn't expect a League captain to attempt the old smuggler's dump on me.\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. Now get off my comms.\"",
+      "vi": "\"Tôi không phải con ông cháu cha nhà quý tộc đâu, thuyền trưởng; tôi kiếm được vị trí này nhờ chinh chiến từ Laicaille tới Salamanca và tôi không trở thành $post vì mình là kẻ ngốc. Tôi chỉ không ngờ một thuyền trưởng Liên minh lại đi giở cái trò xả hàng của dân buôn lậu với tôi.\"\n\nNgười đó thở dài, lắc đầu. \"Tôi sẽ gắn cờ mã ủy nhiệm của bạn trong một chu kỳ. Giờ thì cút khỏi kênh liên lạc của tôi đi.\""
+    },
+    "bqfsAskedForSuppliesScamSD": {
+      "en": "\"You don't become the $post here without knowing a few tricks employed by terrorists and smugglers. I'd have expected if you'd pledged to the Sindrian Diktat you'd know better than to attempt the old cargo dump scam. Stars beyond, you'd get us both sent to Cruor!\"\n\n$HeOrShe sighs, shaking his or her head. \"I'm flagging your commission ID for a cycle. You'd best hope the Spider doesn't take an interest. Now get off my comms.\"",
+      "vi": "\"Người ta không giữ chức $post ở đây mà không biết vài mánh khóe của lũ khủng bố và buôn lậu đâu. Tôi cứ tưởng đã thề trung thành với Sindrian Diktat thì bạn phải khôn hơn là đi giở cái trò lừa xả hàng cũ rích đó chứ. Các vì sao ơi, bạn sẽ làm cả hai đứa ta bị tống tới Cruor mất!\"\n\nNgười đó thở dài, lắc đầu. \"Tôi sẽ gắn cờ mã ủy nhiệm của bạn trong một chu kỳ. Tốt nhất bạn nên cầu cho Nhện đừng để ý tới. Giờ thì cút khỏi kênh liên lạc của tôi đi.\""
+    },
+    "bqfsAskedForSuppliesScamOut": {
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc"
+      ]
+    },
+    "bqfsAskedForSuppliesAcceptA": {
+      "en": "\"Hmm. Your $shipOrFleet is in decent shape, but your readiness has suffered. Seeing as how you bear a $faction commission, it looks like I might be able to justify providing you with assistance.\"\n\n$HeOrShe gives you a severe look. \"Are you sure you want to call this in now? A commissioned captain is only authorized to receive emergency supplies once per cycle.\"",
+      "vi": "\"Ừm. $shipOrFleet của bạn trông vẫn khá ổn, nhưng độ sẵn sàng chiến đấu đã giảm sút. Xét việc bạn có giấy ủy nhiệm của $faction, có vẻ tôi có thể hợp thức hóa việc cấp hỗ trợ cho bạn.\"\n\nNgười đó nhìn bạn đầy nghiêm khắc. \"Bạn có chắc muốn sử dụng quyền này ngay bây giờ không? Một thuyền trưởng ủy nhiệm chỉ được phép nhận tiếp tế khẩn cấp mỗi chu kỳ một lần thôi.\"",
+      "opts_en": [
+        "\"I need supplies. Badly.\"",
+        "\"No, I'll do without.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần đồ tiếp tế. Rất gấp.\"",
+        "\"Thôi, tôi sẽ tự xoay xở vậy.\""
+      ]
+    },
+    "bqfsAskedForSuppliesAcceptAbort": {
+      "en": "The $post simply nods.",
+      "vi": "Vị $post chỉ gật đầu."
+    },
+    "bqfsAskedForSuppliesAcceptB": {
+      "en": "\"It looks like your $shipOrFleet has taken some hits. Seeing as how you bear a $faction commission, it looks like I can justify providing you with assistance.\"",
+      "vi": "\"Có vẻ $shipOrFleet của bạn đã trúng kha khá đòn đấy. Xét việc bạn có giấy ủy nhiệm của $faction, tôi có thể hợp thức hóa việc cấp hỗ trợ cho bạn.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "bqfsAskedForSuppliesAcceptC": {
+      "en": "\"Your $shipOrFleet has taken some serious damage. You have a $faction commission and this is a clear case of need, so I shall provide you with emergency supplies.\"",
+      "vi": "\"$shipOrFleet của bạn đã chịu hư hại nghiêm trọng. Bạn có giấy ủy nhiệm của $faction và đây rõ ràng là trường hợp cần thiết, nên tôi sẽ cấp đồ tiếp tế khẩn cấp cho bạn.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "bqfsAskedForSuppliesDecline": {
+      "en": "\"Looks like you've got a handle on your $shipOrFleet's upkeep. I'll not give supplies away for them to end up on the black market.\"\n\n$HeOrShe holds up one rough hand, \"Not accusing you, captain. It's simply a matter of policy that I must justify any emergency supply transfer. If I can't prove they're used to serve $faction interests, then I have to answer for the expense.\"",
+      "vi": "\"Có vẻ bạn vẫn tự lo tốt phần bảo trì cho $shipOrFleet của mình đấy. Tôi sẽ không phát không đồ tiếp tế để rồi chúng trôi ra chợ đen đâu.\"\n\nNgười đó giơ một bàn tay thô ráp lên, \"Không phải tôi buộc tội bạn đâu, thuyền trưởng. Đơn giản là quy định bắt buộc tôi phải giải trình mọi đợt chuyển giao tiếp tế khẩn cấp. Nếu tôi không chứng minh được chúng được dùng để phục vụ lợi ích của $faction, chính tôi sẽ phải chịu trách nhiệm cho khoản chi đó.\""
+    },
+    "bqfsASkedForSuppliesDeclineColony": {
+      "en": "$HeOrShe back looks to you, perplexed. \"You own your own planet and you've come to me begging for supplies?\"\n\n\"I'll count this as a joke in poor taste, $playerSirOrMadam.\"\n\n$HeOrShe doesn't look amused, and doesn't manage to imbue $hisOrHer words with quite the tone of respect $hisOrHer words alone would imply.",
+      "vi": "Người đó quay lại nhìn bạn đầy khó hiểu. \"Bạn sở hữu cả một hành tinh của riêng mình mà lại chạy đến chỗ tôi xin xỏ đồ tiếp tế à?\"\n\n\"Tôi sẽ xem đây là một câu nói đùa kém duyên nhé, $playerSirOrMadam.\"\n\nNgười đó trông chẳng hề thấy buồn cười, và cũng chẳng thèm cố giấu sự thiếu tôn trọng đằng sau lời lẽ lịch sự suông kia."
+    },
+    "bqfsAskedForSuppliesAccept2": {
+      "en": "You make the arrangements, and before the passing of a workshift, a small batch of emergency supplies is transferred to your $shipOrFleet for repairs.\n\n\"The funds you receive from $theFaction are meant to cover operational expenses,\" $personName says brusquely. \"Your commission ID will be flagged for one full cycle due to this emergency supply transfer, so don't make a habit of not having a backup plan.\"",
+      "vi": "Bạn thu xếp mọi việc, và chưa đầy một ca làm việc sau, một lô đồ tiếp tế khẩn cấp nhỏ được chuyển sang $shipOrFleet của bạn để sửa chữa.\n\n\"Khoản tiền bạn nhận từ $theFaction là để trang trải chi phí vận hành,\" $personName nói cộc lốc. \"Mã ủy nhiệm của bạn sẽ bị gắn cờ trọn một chu kỳ do đợt chuyển giao tiếp tế khẩn cấp này, nên đừng tạo thói quen không có phương án dự phòng nhé.\""
+    },
+    "salSMOLstart": {
+      "en": "Your salvors spread out through the $nameInText in teams under the gruff direction of your Ops Chief. Salvage is rapidly identified, assessed, logged, and tagged with trackers, when appropriate, for follow-up teams to extract.\n\nComputers and datastores are accessed via disposable interfacers, rough and quick hardware jobs that send back any information they can lift from poorly shielded databanks. Back on your $shipOrFleet, your tech teams crack security and decrypts anything they can, forwarding useful information - maps, cargo manifests, engineering diagrams - back to the salvors to use.",
+      "vi": "Các đội trục vớt chia thành từng toán, tiến sâu vào $nameInText dưới sự chỉ huy cộc lốc của Sĩ quan vận hành. Các vật phẩm nhanh chóng được nhận diện, đánh giá, ghi sổ và gắn bộ phát tín hiệu nếu cần để các đội tiếp ứng đến thu hồi.\n\nMáy tính và kho dữ liệu được truy cập bằng các thiết bị giao tiếp dùng một lần - phần cứng thô sơ nhưng thao tác nhanh, có thể lấy được thông tin nào từ những kho dữ liệu che chắn sơ sài thì gửi về bấy nhiêu. Trở lại $shipOrFleet của bạn, đội kỹ thuật bẻ khóa bảo mật và giải mã mọi thứ có thể, rồi chuyển những thông tin hữu ích - bản đồ, bảng kê hàng hóa, sơ đồ kỹ thuật - cho các đội trục vớt sử dụng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "salSMOLstory1": {
+      "en": "These teams are experts at rapidly reconstructing the relevant events of a starship or space station's demise; such a narrative provides useful information about dangers and valuables.\n\nHere, comms logs and surveillance gives meaning to the evidence of scattered damage caused by light firearms - local security was in the process of a major crackdown on a drug smuggling operation, and in an explosive confrontation appears to have caused a blowout of the primary hab section. This seems to have tipped the state of the station, already precarious, into a full evacuation.\n\nThe rest of the story is mere salvage for your waiting holds.",
+      "vi": "Những đội này rất giỏi trong việc dựng lại diễn biến chính dẫn đến sự sụp đổ của một con tàu hay trạm vũ trụ; câu chuyện đó luôn mang lại thông tin quý giá về cả mối nguy lẫn kho báu.\n\nỞ đây, nhật ký liên lạc và dữ liệu giám sát đã giải thích được những dấu vết hư hại rải rác do vũ khí cá nhân để lại - lực lượng an ninh địa phương đang mở một đợt truy quét lớn nhằm vào đường dây buôn lậu ma túy, và trong một cuộc đọ súng dữ dội đã vô tình gây ra vụ nổ thủng khu cư trú chính. Sự cố đó dường như đã đẩy tình trạng vốn đã mong manh của trạm vũ trụ vượt qua ngưỡng, buộc toàn bộ phải sơ tán khẩn cấp.\n\nPhần còn lại của câu chuyện chỉ còn là hàng trục vớt cho khoang chứa của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "salSMDSstart": {
+      "en": "Your salvors fan out through the station, discovering makeshift barricades around the access tubes to the executive and security modules. There's interior combat damage caused by handheld weapons, many of which appear to have been adapted from mining tools. A strike turned deadly.\n\nThe security forces employed riot-suppression armaments at first, then rapidly escalated to their cache of \"vac-safe\" weapons intended for boarding and infantry action within ship hulls or station modules. \n\nThe miners appear to have responded by up-armoring standard haz suits, adding breastplates worked from mining drones' blast panels, slotted visors cut from rolls of nuke-rated anti-spall sheeting, and much other imaginative makeshift panoply.",
+      "vi": "Các đội trục vớt tỏa ra khắp trạm và phát hiện những rào chắn tự chế quanh các đường ống dẫn vào khu điều hành và khu an ninh. Khắp nơi là dấu vết giao tranh tầm gần bằng vũ khí cầm tay, trong đó rất nhiều món được chế lại từ dụng cụ khai mỏ. Một cuộc đình công đã biến thành thảm sát.\n\nLực lượng an ninh ban đầu dùng trang bị chống bạo động, nhưng nhanh chóng leo thang sang kho vũ khí 'an toàn trong chân không' vốn dành cho tác chiến đổ bộ và bộ binh bên trong thân tàu hay khoang trạm.\n\nVề phía thợ mỏ, họ đáp trả bằng cách gia cố bộ đồ bảo hộ tiêu chuẩn, gắn thêm tấm giáp ngực cắt từ vỏ chống nổ của drone khai mỏ, kính che mặt có khe hẹp xẻ ra từ cuộn tấm chắn mảnh chống bức xạ hạt nhân, cùng vô số trang bị tự chế đầy sáng tạo khác.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "salSMDSstory1": {
+      "en": "With the tides turning against them once more, security forces fought a break-out action toward central life support.\n\nSuccessful, they choked off atmo and water to those modules held by the strikers. This won the fight, if the heavily armored but nonetheless desiccated corpses floating through the corridors have anything to say about it, but the war was still lost.\n\nThe station appears to have been abandoned as-is, too much of a scandal to reactivate or, perhaps, merely a write-off.",
+      "vi": "Khi tình thế một lần nữa xoay chuyển bất lợi, lực lượng an ninh đã mở một mũi đột phá liều chết về phía hệ thống duy trì sự sống trung tâm.\n\nThành công, họ khóa chặt đường khí thở và nước uống dẫn tới những khoang do người đình công chiếm giữ. Nước cờ đó giúp họ thắng trận - nếu những thi thể khô quắt trong lớp giáp dày đang trôi lập lờ giữa hành lang có thể lên tiếng - nhưng cuộc chiến vẫn coi như thất bại.\n\nTrạm vũ trụ dường như bị bỏ hoang nguyên hiện trạng, có lẽ vì bê bối quá lớn để mở lại, hoặc đơn giản chỉ là một khoản lỗ cần gạch sổ.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

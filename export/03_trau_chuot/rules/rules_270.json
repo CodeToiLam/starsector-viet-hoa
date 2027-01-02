@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_270",
+    "count": 27
+  },
+  "items": {
+    "SDMakeDealSelComNegotiate": {
+      "en": "$HeOrShe gives a charitable little laugh, as if you made an embarrassing joke. Then pauses.\n\n\"You're serious? Oh, captain.\" $HeOrShe shakes $hisOrHer head. \"You... understand that this order is stamped with the ID of the office of the Supreme Executor of the Sindrian Diktat?\" \n\n$HeOrShe begins to look a little concerned.\n\n\"You must comply.\"",
+      "vi": "Đối phương bật cười gượng gạo đầy bao dung, như thể bạn vừa kể một câu chuyện cười khó xử. Rồi chợt khựng lại.\n\n\"Ngài nói thật đấy à? Ôi, thuyền trưởng.\" Đối phương lắc đầu. \"Ngài... có hiểu rằng mệnh lệnh này đóng dấu mã định danh từ văn phòng Đấng Chấp chính Tối cao của Sindrian Diktat không?\"\n\nĐối phương bắt đầu lộ vẻ hơi lo ngại.\n\n\"Ngài bắt buộc phải tuân thủ.\""
+    },
+    "SDMakeDealSelComMaybeNo": {
+      "en": "$HeOrShe looks confused.\n\n\"I'm not sure I understand, captain. You bear a commission of the Sindrian Diktat. You MUST submit to the authority of the Supreme Executor. There's no question here.\"",
+      "vi": "Đối phương trông đầy bối rối.\n\n\"Tôi không chắc mình hiểu ý ngài, thuyền trưởng. Ngài mang giấy ủy nhiệm của Sindrian Diktat. Ngài BẮT BUỘC phải phục tùng thẩm quyền của Đấng Chấp chính Tối cao. Không có gì để bàn cãi ở đây cả.\""
+    },
+    "SDHAmakeDealSelComReject": {
+      "en": "$HeOrShe holds up a hand, looking alarmed now.\n\n\"No. You cannot reject the deal. Do you understand your words? Do you understand the significance of this? To contradict the will of the Supreme Executor is the definition of treason.\"\n\nThe $post takes a deep breath.\n\n\"Captain. I was trying to be kind. But you appear not to understand, so I shall speak plainly: You WILL accept the deal as ordered. You will make no more outbursts. You will utter no more degradations against the authority of the Supreme Executor of the Sindrian Diktat.\"\n\n\"You will signal your acceptance of the deal, as ordered. Now.\"",
+      "vi": "Đối phương giơ tay lên, sắc mặt giờ lộ rõ vẻ hoảng hốt.\n\n\"Không. Ngài không thể từ chối thỏa thuận. Ngài có hiểu mình đang nói gì không? Ngài có hiểu tầm quan trọng của chuyện này không? Làm trái ý chí của Đấng Chấp chính Tối cao chính là định nghĩa của tội phản quốc.\"\n\nVị $post hít một hơi thật sâu.\n\n\"Thuyền trưởng. Tôi đã cố tỏ ra tử tế rồi. Nhưng ngài có vẻ không hiểu, nên tôi sẽ nói thẳng: Ngài SẼ chấp nhận thỏa thuận đúng như mệnh lệnh. Ngài không được phát ngôn bộc phát thêm lời nào nữa. Ngài không được thốt ra thêm bất kỳ lời xúc phạm nào chống lại thẩm quyền của Đấng Chấp chính Tối cao Sindrian Diktat.\"\n\n\"Ngài hãy gửi tín hiệu chấp thuận thỏa thuận theo đúng lệnh đi. Ngay bây giờ.\"",
+      "opts_en": [
+        "Confirm the agreement",
+        "\"It is you who doesn't understand. I have my fleet, I have the power!\""
+      ],
+      "opts_vi": [
+        "Xác nhận thỏa thuận",
+        "\"Chính ngươi mới là kẻ không hiểu. Ta có hạm đội của mình, ta có sức mạnh!\""
+      ]
+    },
+    "SDHAmakeDealSelComReject2": {
+      "en": "The $post's voice goes ice-cold. \"Your words are treason. I hereby rescind your commission, effective immediately.\"\n\n\"Flee from this place now, traitor. Flee before your precious $shipOrFleet is shot from the sky. The iron will of the Lion of Sindria, his immortal supremacy, will never be cowed by meddlesome spacer trash like you!\"\n\nThe comms are cut without further ceremony.",
+      "vi": "Giọng của $post lạnh buốt như băng. \"Lời nói của ngươi là tội phản quốc. Ta chính thức thu hồi giấy ủy nhiệm của ngươi, có hiệu lực ngay lập tức.\"\n\n\"Cút khỏi đây ngay đi, đồ phản bội. Chạy đi trước khi $shipOrFleet quý giá của ngươi bị bắn rụng khỏi bầu trời. Ý chí sắt đá của Sư tử thành Sindria, quyền uy tối thượng bất diệt của ngài, sẽ chẳng bao giờ bị khuất phục trước lũ rác rưởi không gian hay chõ mũi như ngươi!\"\n\nKênh liên lạc bị cắt phăng không thêm một lời rào đón.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "SDAttemptNegotiation": {
+      "en": "The stylus stops spinning, the $post's eyes turn to you. $HeOrShe looks almost confused.\n\n\"There is no negotiation with the will of the Supreme Executor.\"\n\n$HeOrShe puts the stylus down. \"The Lion has shown such restraint with upstarts like you. Of course, in my heart, I know his long-term vision will produce the best possible world for all of us - those who have a part in his vision, that is - but... there's nothing I desire more than to turn degenerate scum like you into ash.\" $HeOrShe stares at you for a long moment, unblinking.",
+      "vi": "Chiếc bút cảm ứng ngừng xoay, ánh mắt của $post hướng thẳng về phía bạn. Đối phương trông gần như bối rối.\n\n\"Không có chuyện thương lượng với ý chí của Đấng Chấp chính Tối cao.\"\n\nĐối phương đặt chiếc bút xuống. \"Sư tử đã tỏ ra quá mức kiềm chế với những kẻ mới nổi láo xược như ngươi rồi. Tất nhiên, tận đáy lòng, ta biết tầm nhìn dài hạn của ngài sẽ tạo nên thế giới tốt đẹp nhất cho tất cả chúng ta - tức là những kẻ có chân trong tầm nhìn ấy - nhưng... chẳng có gì ta khao khát hơn là biến lũ cặn bã suy đồi như ngươi thành tro bụi.\" Đối phương nhìn bạn chằm chằm suốt một lúc lâu, mắt không chớp."
+    },
+    "SDMakeDealSelConfirm": {
+      "en": "The $post sighs, disappointed.\n\n\"Very well. If you insist, I will submit your agreement to High Command. Your people will be provided with account IDs for the payments and so forth.\" $HeOrShe gives a dismissive wave, \"Good day, captain.\"\n\nThis may cut deeply into your profit margins, but the full saturation bombing the Diktat fleets promise to unleash would be even less profitable.",
+      "vi": "Vị $post thở dài, vẻ thất vọng.\n\n\"Thôi được. Nếu ngài đã khăng khăng, tôi sẽ trình thỏa thuận của ngài lên Bộ Tổng tham mưu. Người của ngài sẽ được cung cấp mã tài khoản thanh toán cùng các thủ tục liên quan.\" Đối phương phẩy tay đuổi khéo, \"Chào nhé, thuyền trưởng.\"\n\nChuyện này có thể xén mất một phần lớn biên lợi nhuận của bạn, nhưng các đợt ném bom rải thảm hủy diệt mà hạm đội Diktat hứa hẹn giáng xuống hẳn còn kém sinh lời hơn nhiều.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "SDBreakDealOpt": {
+      "opts_en": [
+        "\"I'm here to inform you that I will be ending the fuel accord.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đến đây để thông báo rằng tôi sẽ chấm dứt hiệp ước nhiên liệu.\""
+      ]
+    },
+    "SDBreakDealSel": {
+      "en": "\"You- you can't do that!\" The Diktat $Post looks quickly around for a moment, as if there might be some information that would make sense of your statement.\n\nFinding none, $heOrShe settles back to look at you with a look of shock, edging toward anger. \"Don't be a fool, you'll be made to regret this. You cannot cross the will of the Supreme Executor, not without grave punishment. You'll never be forgiven. He'll make an example of you. If you don't die in space, he'll send you to Cruor. If you try to hide, the Spider will find you. That's how it works.\"\n\n\"There's still time,\" $heOrShe says in a low voice. \"I'll pretend you never said anything.\"",
+      "vi": "\"Ngươi- ngươi không thể làm thế được!\" Vị $Post của Diktat đảo mắt nhìn quanh vội vã trong giây lát, như thể đâu đó có thông tin giải thích nổi câu nói của bạn.\n\nKhông thấy gì, đối phương ngồi lại nhìn bạn với vẻ bàng hoàng, dần chuyển sang phẫn nộ. \"Đừng có làm điều ngu xuẩn, ngươi sẽ phải hối hận đấy. Ngươi không thể làm trái ý chí của Đấng Chấp chính Tối cao mà không chịu trừng phạt nặng nề. Ngươi sẽ chẳng bao giờ được tha thứ. Ngài sẽ lấy ngươi ra làm gương. Nếu không chết ngoài không gian, ngài sẽ đày ngươi đến Cruor. Nếu định trốn, Con Nhện sẽ tìm ra ngươi. Quy luật ở đây là thế.\"\n\n\"Vẫn còn kịp đấy,\" đối phương hạ giọng. \"Ta sẽ coi như ngươi chưa từng nói gì cả.\"",
+      "opts_en": [
+        "\"You heard me. The deal is off.\"",
+        "\"Sorry, I must have misspoke.\" (back)"
+      ],
+      "opts_vi": [
+        "\"Ngươi nghe rõ rồi đấy. Thỏa thuận chấm dứt.\"",
+        "\"Xin lỗi, chắc tôi lỡ lời.\" (quay lại)"
+      ]
+    },
+    "SDBreakDealConfirmSel": {
+      "en": "\"You're mad!\" $HeOrShe says, nearly shouting. \"Our mighty fleets, the, the Sindrian Diktat will stomp out your colonies and burn your memory from history! We'll-\"\n\nYou watch as a drop of spittle flies through the air, a testament to the good quality of the holo's resolution. The $post is working up quite a lather and appears to have nothing else useful to say.",
+      "vi": "\"Ngươi điên rồi!\" Đối phương gần như hét lên. \"Các hạm đội hùng mạnh của chúng ta, cả Sindrian Diktat sẽ nghiền nát thuộc địa của ngươi và đốt sạch ký ức về ngươi khỏi lịch sử! Chúng ta sẽ-\"\n\nBạn nhìn một giọt nước bọt văng qua không trung, minh chứng cho độ phân giải sắc nét của máy chiếu holo. Vị $post đang sùi bọt mép nổi trận lôi đình và xem ra chẳng còn điều gì hữu ích để nói nữa.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "hegInvestigatorComms": {
+      "en": "The comms stabilize and the Hegemony $Post appears before you, straight-backed and stern-faced.\n\n\"Citizen! This non-chartered volume is now the subject of an active operation to investigate the possible use of forbidden AI technologies. I invoke full martial use-of-force protocol per Hegemony diktat. Power down your $shipOrFleet's weapons, shields, and engines and prepare to receive inspectors from the Ministry of Technology Standards.\"\n\n$HeOrShe tips $hisOrHer head down very slightly. \"You are thanked in advance for your imminent cooperation with our investigation.\"",
+      "vi": "Đường truyền ổn định lại và vị $Post của Hegemony hiện ra trước mặt bạn, lưng thẳng tắp, nét mặt nghiêm nghị.\n\n\"Công dân! Vùng không gian chưa được cấp phép này hiện là mục tiêu của một chiến dịch đang triển khai nhằm điều tra khả năng sử dụng công nghệ AI bị cấm. Tôi kích hoạt toàn bộ quy trình sử dụng vũ lực thiết quân luật theo sắc lệnh của Hegemony. Hãy tắt toàn bộ vũ khí, khiên và động cơ của $shipOrFleet rồi chuẩn bị đón thanh tra từ Ministry of Technology Standards.\"\n\nĐối phương khẽ cúi nhẹ đầu. \"Cảm ơn trước vì sự hợp tác kịp thời của ngài với cuộc điều tra của chúng tôi.\""
+    },
+    "hegInvestigatorCommsWeaker": {
+      "en": "The link snaps to life.\n\n\"Citizen! This non-chartered volume has been designated for active investigation into the possible use of forbidden AI technology.\" The Hegemony $Post stares officiously at you as $heOrShe speaks, \"I am authorized to use all necessary force under law of the Human Domain per the emergency martial authority of the Hegemony to ensure the safety of the Persean Sector.\"\n\n$HeOrShe raises $hisOrHer chin a couple degrees. \"We've heard some strange rumors about this system, captain.\" Is that a drop of sweat? \"And, er, I request your voluntary compliance with a standard technological inspection of your $shipOrFleet. For your own safety.\"",
+      "vi": "Đường truyền bật sáng tức thì.\n\n\"Công dân! Vùng không gian chưa được cấp phép này đã được chỉ định điều tra khẩn cấp về khả năng sử dụng công nghệ AI bị cấm.\" Vị $Post của Hegemony nhìn bạn đầy quan cách trong lúc đọc lời tuyên bố: \"Tôi được ủy quyền sử dụng mọi biện pháp vũ lực cần thiết theo luật pháp của Domain Nhân loại, căn cứ thẩm quyền thiết quân luật khẩn cấp của Hegemony, nhằm bảo đảm an toàn cho Persean Sector.\"\n\nĐối phương hếch cằm lên vài độ. \"Chúng tôi đã nghe vài lời đồn kỳ lạ về hệ sao này, thuyền trưởng.\" Có phải một giọt mồ hôi vừa lăn xuống không đấy? \"Và, ờ, tôi yêu cầu ngài tự nguyện chấp hành cuộc thanh tra công nghệ tiêu chuẩn đối với $shipOrFleet của ngài. Vì chính sự an toàn của ngài thôi.\""
+    },
+    "hegInvestigatorInspectQstrong": {
+      "opts_en": [
+        "\"'Technology Standards'? What exactly is this about?\""
+      ],
+      "opts_vi": [
+        "\"'Tiêu chuẩn Công nghệ' ư? Rốt cuộc chuyện này là về cái gì?\""
+      ]
+    },
+    "hegInvestigatorInspectQweak": {
+      "opts_en": [
+        "\"A 'technological inspection' for my safety? What is this about?\""
+      ],
+      "opts_vi": [
+        "\"Một cuộc 'thanh tra công nghệ' vì sự an toàn của tôi ư? Rốt cuộc chuyện này là về cái gì?\""
+      ]
+    },
+    "hegInvestigatorComply": {
+      "opts_en": [
+        "Comply with the inspection"
+      ],
+      "opts_vi": [
+        "Chấp hành thanh tra"
+      ]
+    },
+    "hegInvestigatorRefuse": {
+      "opts_en": [
+        "\"This is absurd, you have no such authority in this volume!\""
+      ],
+      "opts_vi": [
+        "\"Thật vô lý, các người làm gì có thẩm quyền đó ở vùng không gian này!\""
+      ]
+    },
+    "hegInvestigatorRefusePlayerStronger": {
+      "opts_en": [
+        "\"With that fleet? You're in no position to make demands.\""
+      ],
+      "opts_vi": [
+        "\"Với cái Hạm đội đó á? Các người không có tư cách ra yêu sách đâu.\""
+      ]
+    },
+    "hegInvestigatorQstrongSel": {
+      "en": "\"The rogue AI menace, captain,\" $heOrShe says with utter self-assurance. \"Uncontrolled artificial intelligence led to the death of billions of human beings. We won't allow that to happen again.\"\n\n\"Now,\" $hisOrHer tone grows harsh, \"submit your $shipOrFleet to inspection.\"",
+      "vi": "\"Mối hiểm họa AI nổi loạn, thuyền trưởng,\" đối phương nói với vẻ tự tin tuyệt đối. \"Trí tuệ nhân tạo mất kiểm soát đã cướp đi sinh mạng của hàng tỷ con người. Chúng tôi sẽ không để chuyện đó tái diễn.\"\n\n\"Giờ thì,\" giọng nói đanh lại, \"hãy để chúng tôi thanh tra $shipOrFleet của ngài.\""
+    },
+    "hegInvestigatorQweakSel": {
+      "en": "\"The rogue AI menace, captain,\" $heOrShe says, quite earnest and now self-assured. \"Uncontrolled artificial intelligence led to the death of billions of human beings. We cannot allow that to happen again.\"\n\n\"Captain,\" $heOrShe says. \"I have orders to root out these... things. From every crack on every planetary body, from every niche in every ship. I've heard of captains who were paid to smuggle AI cores. And of those who were tricked, whether by an unscrupulous dealer or,\" $hisOrHer voice is almost a whisper, \"perhaps by the core itself, manipulating our comms and banking, somehow.\"\n\n\"I have orders, $playerSirOrMadam.\" The Hegemony $Post seems to meet your eyes through the comms. \"Let me carry them out. For the Hegemony, for humanity.\"",
+      "vi": "\"Mối hiểm họa AI nổi loạn, thuyền trưởng,\" đối phương nói, giọng khá nghiêm túc và giờ đã lấy lại vẻ tự tin. \"Trí tuệ nhân tạo mất kiểm soát đã cướp đi sinh mạng của hàng tỷ con người. Chúng tôi không thể để chuyện đó tái diễn.\"\n\n\"Thuyền trưởng,\" đối phương nói tiếp. \"Tôi nhận lệnh nhổ tận gốc mấy... thứ đó. Từ từng khe nứt trên mọi hành tinh, từ từng ngóc ngách trên mọi con tàu. Tôi từng nghe về những thuyền trưởng nhận tiền buôn lậu AI Core. Và cả những người bị lừa, dù là do kẻ buôn vô lương tâm hay,\" giọng nói gần như hạ xuống thành tiếng thì thầm, \"có lẽ bởi chính cái lõi đó, bằng cách nào đấy thao túng hệ thống liên lạc và ngân hàng của chúng ta.\"\n\n\"Tôi có mệnh lệnh phải thi hành, thưa $playerSirOrMadam.\" Vị $Post của Hegemony như nhìn thẳng vào mắt bạn qua đường truyền. \"Hãy để tôi làm nhiệm vụ. Vì Hegemony, vì nhân loại.\""
+    },
+    "hegInevestigatorRespAItoolOpt": {
+      "opts_en": [
+        "\"AI is simply a tool whose result is up to the intent of its user.\""
+      ],
+      "opts_vi": [
+        "\"AI chẳng qua chỉ là công cụ, hậu quả ra sao còn tùy vào ý đồ của người dùng.\""
+      ]
+    },
+    "hegInevestigatorRespAIthreatOpt": {
+      "opts_en": [
+        "\"I concede that AI is a threat which must be controlled.\""
+      ],
+      "opts_vi": [
+        "\"Tôi thừa nhận AI là một mối đe dọa cần phải được kiểm soát.\""
+      ]
+    },
+    "hegInevestigatorRespAIrightsOpt": {
+      "opts_en": [
+        "\"AI are thinking beings who have been enslaved by exploiters and warmongers!\""
+      ],
+      "opts_vi": [
+        "\"AI là những sinh thể có tư duy đang bị bọn bóc lột và hiếu chiến bắt làm nô lệ!\""
+      ]
+    },
+    "hegInvestigatorCutComms": {
+      "opts_en": [
+        "Cut the comm link and power up weapons"
+      ],
+      "opts_vi": [
+        "Ngắt liên lạc và kích hoạt vũ khí"
+      ]
+    },
+    "hegInevestigatorRespAItoolSelWeak": {
+      "en": "The $post's expression hardens.\n\n\"A planet-killer is as much a tool, and it is for good reason that only the Hegemony - as legitimate successor of the authority of the Human Domain - may legally caretake such devices.\"\n\n\"Regardless,\" $heOrShe waves a hand dismissively, \"I am not here to have a debate. I reiterate my request to inspect your $shipOrFleet, citizen.\"",
+      "vi": "Nét mặt của $post trở nên đanh thép.\n\n\"Một vũ khí diệt hành tinh cũng là công cụ đấy thôi, và chẳng phải ngẫu nhiên mà chỉ có Hegemony - với tư cách người kế thừa hợp pháp thẩm quyền của Domain Nhân loại - mới được phép trông giữ những thiết bị đó theo luật.\"\n\n\"Dù sao đi nữa,\" đối phương xua tay gạt đi, \"tôi không đến đây để tranh luận. Tôi nhắc lại yêu cầu thanh tra $shipOrFleet của công dân.\""
+    },
+    "hegInevestigatorRespAItoolSel": {
+      "en": "The $post's expression hardens further.\n\n\"A planet-killer is as much a tool, and it is for good reason that only the Hegemony as legitimate successor of the authority of the Human Domain may legally caretake such devices.\"\n\n$HeOrShe swipes a dismissive hand. \"There will be no debate. I reiterate my order: submit to inspection.\"",
+      "vi": "Nét mặt của $post càng trở nên đanh thép hơn.\n\n\"Một vũ khí diệt hành tinh cũng là công cụ đấy thôi, và chẳng phải ngẫu nhiên mà chỉ có Hegemony với tư cách người kế thừa hợp pháp thẩm quyền của Domain Nhân loại mới được phép trông giữ những thiết bị đó theo luật.\"\n\nĐối phương vung tay gạt phắt đi. \"Không có tranh luận gì hết. Tôi nhắc lại mệnh lệnh: chấp hành thanh tra.\""
+    },
+    "hegInevestigatorRespAIthreatSel": {
+      "en": "\"Then we agree,\" $heOrShe says, though judging by $hisOrHer expression $heOrShe is not pleased to discover common ground with you.\n\n\"Now submit to inspection so that this threat may be contained with all due force.\"",
+      "vi": "\"Vậy là chúng ta đồng thuận,\" đối phương đáp, dù nhìn vẻ mặt thì rõ ràng chẳng lấy gì làm vui vẻ khi tìm thấy điểm chung với bạn.\n\n\"Giờ thì chấp hành thanh tra đi để mối đe dọa này được khống chế bằng toàn bộ biện pháp thích đáng.\""
+    },
+    "hegInevestigatorRespAIthreatSelWk": {
+      "en": "\"Then we agree,\" $heOrShe says, though judging by $hisOrHer expression $heOrShe is not pleased to discover common ground with you.\n\n\"Now submit to inspection so that this threat may be contained with all due force.\"",
+      "vi": "\"Vậy là chúng ta đồng thuận,\" đối phương đáp, dù nhìn vẻ mặt thì rõ ràng chẳng lấy gì làm vui vẻ khi tìm thấy điểm chung với bạn.\n\n\"Giờ thì chấp hành thanh tra đi để mối đe dọa này được khống chế bằng toàn bộ biện pháp thích đáng.\""
+    },
+    "hegInevestigatorRespAIrightsSel": {
+      "en": "Judging by $hisOrHer expression, the $post lacks an appreciation for your philosophical position.\n\n\"A human sympathizer with genocidal machines.\" $HisOrHer words erupt like weapons-fire. \"You disgust me.\"",
+      "vi": "Nhìn vẻ mặt của $post, rõ ràng đối phương chẳng mấy tán thưởng quan điểm triết học của bạn.\n\n\"Một con người lại đi cảm thông với đám máy móc diệt chủng.\" Từng lời bật ra dữ dội như loạt đạn pháo. \"Ngươi khiến ta kinh tởm.\""
+    }
+  }
+}

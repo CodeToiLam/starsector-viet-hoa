@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_252",
+    "count": 46
+  },
+  "items": {
+    "anhDiktatPatrolMixedEnd": {
+      "en": "The old man goes calmly to the shuttle for transfer.\n\n\"Your service to the Supreme Executor will be noted in the official records,\" the Diktat $personRank says as if $heOrShe is reading a script for $hisOrHer bridge crew. \"Your loyalty to the Great Movement is commended, and the reward for turning in a known terrorist will now be transferred to your accounts.\"\n\n$PersonRank $personLastName performs a bizarre salute and shouts something about \"final victory\"; your comms officer manages to extract you from the comms-link without further exchange.",
+      "vi": "Ông lão bình thản bước lên tàu con thoi để chuyển giao.\n\n\"Công lao phụng sự Đại Chấp Chính của bạn sẽ được ghi nhận trong hồ sơ chính thức,\" viên $personRank của Diktat nói như thể đang đọc kịch bản cho đội ngũ đài chỉ huy nghe. \"Lòng trung thành của bạn với Phong trào Vĩ đại được tán dương, và khoản tiền thưởng vì đã giao nộp một tên khủng bố khét tiếng sẽ lập tức được chuyển vào tài khoản của bạn.\"\n\n$PersonRank $personLastName thực hiện một kiểu chào kỳ quặc rồi hô vang gì đó về \"chiến thắng cuối cùng\"; sĩ quan liên lạc của bạn kịp thời cắt kết nối trước khi đôi bên phải trao đổi thêm lời nào.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "anhDiktatPatrolBothEnd": {
+      "en": "You have the old man and the kid transferred to the Sindrian Diktat flagship. They even want the robot \"for evidence\", so you have that old piece of junk sent as well.\n\n\"Your service to the Supreme Executor will be noted in the official records,\" $personRank $personLastName says like $heOrShe is reading a script for $hisOrHer bridge crew. \"Your loyalty to the Great Movement is commended, and your reward for turning in a known terrorist and his accomplice will now be transferred.\"\n\n$HeOrShe performs a bizarre salute and shouts something about \"final victory\"; your comms officer manages to extract you from the comm-link without further engagement.",
+      "vi": "Bạn cho chuyển giao cả ông lão lẫn cậu bé sang kỳ hạm của Sindrian Diktat. Họ thậm chí còn đòi luôn con robot \"để làm bằng chứng\", nên bạn cũng gửi luôn đống sắt vụn cũ kỹ đó đi.\n\n\"Công lao phụng sự Đại Chấp Chính của bạn sẽ được ghi nhận trong hồ sơ chính thức,\" $personRank $personLastName nói như thể đang đọc kịch bản cho đội ngũ đài chỉ huy nghe. \"Lòng trung thành của bạn với Phong trào Vĩ đại được tán dương, và khoản tiền thưởng vì đã giao nộp một tên khủng bố khét tiếng cùng đồng phạm sẽ lập tức được chuyển đi.\"\n\nNgười đó thực hiện một kiểu chào kỳ quặc rồi hô vang gì đó về \"chiến thắng cuối cùng\"; sĩ quan liên lạc của bạn kịp thời cắt kết nối trước khi phải dây dưa thêm.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "anhDiktatPatrolHostileEnd": {
+      "en": "\"We shall take no prisoners!\" the Diktat officer shouts, \"Those who harbor terrorists are themselves terrorists, and will be treated as-\"\n\nThe link cuts out. Your comms officer gives you an apologetic look.",
+      "vi": "\"Chúng ta sẽ không bắt tù binh!\" viên sĩ quan Diktat gầm lên, \"Những kẻ bao che khủng bố chính là khủng bố, và sẽ bị đối xử như - \"\n\nĐường truyền đứt phựt. Sĩ quan liên lạc nhìn bạn với vẻ áy náy.",
+      "opts_en": [
+        "\"Battle stations.\""
+      ],
+      "opts_vi": [
+        "\"Vào vị trí chiến đấu.\""
+      ]
+    },
+    "anhDiktatPatrolBluffEnd": {
+      "en": "You hear an angry call of \"Run it again!\" that perhaps was not intended to get picked up by comms. It takes a few more minutes. \n\n\"Very well,\" the Diktat officer says with what sounds like clenched teeth, \"Your manifest has been verified. Technically.\"\n\nWith a sharp motion, $heOrShe signals to $hisOrHer comms to cut the link.",
+      "vi": "Bạn nghe thấy tiếng quát giận dữ \"Chạy lại lần nữa!\" có lẽ vốn không định để lọt vào đường truyền. Mất thêm vài phút nữa.\n\n\"Được rồi,\" viên sĩ quan Diktat rít qua kẽ răng, \"Danh sách của bạn đã được xác minh. Về mặt kỹ thuật.\"\n\nVới một cái phất tay dứt khoát, người đó ra hiệu cho bộ phận liên lạc ngắt đường truyền.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "anhDiktatPatrolQuestEnd": {
+      "en": "And that's the end of it. You start to wonder how things might have gone differently if you'd carried out the job and snuck what was clearly some kind of former military officer and his protege into contact with a faction of the Askonian underground... \n\nYou call to navigation to lay in a new course.",
+      "vi": "Và thế là chấm hết. Bạn bất giác tự hỏi mọi chuyện sẽ rẽ sang hướng nào nếu mình hoàn thành hợp đồng, lén đưa một kẻ rõ ràng từng là sĩ quan quân đội cùng đệ tử của ông ta tiếp xúc với một phe phái ngầm ở Askonia...\n\nBạn gọi sang bộ phận hoa tiêu yêu cầu vạch hải trình mới.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "anhCheckCompletionCont": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "anhCheckCompletion": {
+      "en": "You receive a comms transmission from an obviously illicit orbital repeater which provides directions to a dropoff point for the old man, the kid, and their robot. And the promise of anonymous payment.\n\nAs they walk down the shuttle's ramp, the kid exclaims, \"Wow, a planet made entirely of water!\"",
+      "vi": "Bạn nhận được tín hiệu liên lạc từ một trạm tiếp sóng quỹ đạo rõ ràng là bất hợp pháp, hướng dẫn đến địa điểm đưa ông lão, cậu bé và con robot của họ xuống tàu. Kèm theo đó là lời hứa thanh toán ẩn danh.\n\nKhi bước xuống cầu dẫn tàu con thoi, cậu bé trầm trồ: \"Chà, một hành tinh làm toàn bằng nước!\"",
+      "opts_en": [
+        "\"It's just a moon, kid. With a rocky core.\"",
+        "Let it go"
+      ],
+      "opts_vi": [
+        "\"Nó chỉ là một mặt trăng thôi, nhóc. Có lõi đá bên trong đấy.\"",
+        "Kệ đi"
+      ]
+    },
+    "anhCheckCompletion2": {
+      "en": "The kid manages not to look disappointed at this revelation.",
+      "vi": "Cậu bé cố gắng không lộ vẻ thất vọng trước sự thật phũ phàng này."
+    },
+    "anhCheckCompletionOnlyKid": {
+      "en": "You receive a comms transmission from an obviously illicit orbital repeater which provides directions to a dropoff point for the kid, and their robot. And the promise of payment.\n\nThe kid walks sullenly down the shuttle's ramp, his loyal robot trundling behind. As he steps onto the rolling deckplates of Volturn, he looks back.\n\n\"Take care of yourself, I guess,\" he says. \"That's what you're best at, isn't it.\"",
+      "vi": "Bạn nhận được tín hiệu liên lạc từ một trạm tiếp sóng quỹ đạo rõ ràng là bất hợp pháp, hướng dẫn đến địa điểm đưa cậu bé và con robot xuống tàu. Kèm theo đó là lời hứa thanh toán.\n\nCậu bé lầm lũi bước xuống cầu dẫn tàu con thoi, con robot trung thành lạch bạch theo sau. Khi đặt chân lên mặt sàn kim loại chòng chành của Volturn, cậu ngoái lại nhìn.\n\n\"Chắc là... tự lo lấy thân đi,\" cậu nói. \"Đó là điều bạn giỏi nhất mà, phải không.\"",
+      "opts_en": [
+        "\"We all do what we gotta do to survive, kid.\"",
+        "Let it go"
+      ],
+      "opts_vi": [
+        "\"Ai chẳng phải làm điều cần làm để sống sót, nhóc.\"",
+        "Kệ đi"
+      ]
+    },
+    "anhCheckCompletionOnlyKidReroute": {
+      "en": "He looks like he's going to take the bait, but the robot bleeps at him, defusing his anger.",
+      "vi": "Cậu trông như sắp cắn câu nổi nóng, nhưng con robot kêu lên mấy tiếng bíp, làm dịu cơn giận của cậu lại."
+    },
+    "anhCheckCompletionOnlyKid2": {
+      "en": "The kids gives you a look, a mix of sadness and a checked rage that you can tell will risk boiling over for a long time to come.\n\nHe turns to his robot. \"Com'on, let's go,\" he says.",
+      "vi": "Cậu bé ném cho bạn một ánh nhìn pha lẫn nỗi buồn và cơn thịnh nộ bị kìm nén mà bạn biết sẽ còn chực bùng lên suốt một thời gian dài nữa.\n\nCậu quay sang con robot. \"Đi thôi, chúng ta đi,\" cậu nói."
+    },
+    "anhCompletedButNoDocking": {
+      "en": "You're unable to safely deliver your passengers to Volturn right now.",
+      "vi": "Hiện tại bạn không thể đưa hành khách lên Volturn an toàn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "anhCompleteDelivery": {
+      "en": "The old man smiles and simply says, \"Thank you, my friend,\" then turns up the hood of his robe and leads the strange party into the underworld of Volturn.",
+      "vi": "Ông lão mỉm cười và chỉ nói gọn, \"Cảm ơn, người bạn của tôi,\" rồi kéo mũ trùm áo choàng lên và dẫn nhóm người kỳ lạ ấy hòa vào thế giới ngầm của Volturn."
+    },
+    "umbraWarbossHelpFightOption": {
+      "opts_en": [
+        "\"I want to help you fight the Diktat. What can I do?\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn giúp các người chống lại Diktat. Tôi có thể làm gì?\""
+      ]
+    },
+    "umbraWarbossHelpFight1": {
+      "en": "\"Oh, you're one of those? Easy! Just go kill some Sindies,\" with a laugh, $heOrShe mimes shooting a pistol.\n\n\"Any questions?\"",
+      "vi": "\"Ồ, ngươi cũng thuộc loại đó à? Dễ ợt! Cứ đi khử vài tên Sindie,\" kèm một tràng cười, kẻ đó làm bộ động tác bóp cò súng lục.\n\n\"Có câu hỏi gì nữa không?\""
+    },
+    "umbraWarbossHelpFight1b": {
+      "en": "\"Oh, it's you asking? Imoinu warned me about you.\" \n\n\"Guess it doesn't hurt to give some free advice - listen, it's easy. Just go kill some Sindies,\" $heOrShe mimes shooting a pistol.\n\n\"Now I don't know what spy-game you're playing, but watch your back.\" $HeOrShe smirks, \"I'm watching mine 'round you, truth.\"",
+      "vi": "\"Ồ, lại là ngươi hỏi à? Imoinu có cảnh báo ta về ngươi rồi.\"\n\n\"Chắc cũng chẳng mất gì khi cho vài lời khuyên miễn phí - nghe này, dễ ợt. Cứ đi khử vài tên Sindie,\" kẻ đó làm bộ động tác bóp cò súng lục.\n\n\"Giờ thì ta không biết ngươi đang chơi trò gián điệp gì, nhưng lo mà liệu hồn giữ lấy cái lưng đấy.\" Kẻ đó nhếch mép, \"Nói thật, đứng gần ngươi ta cũng phải dè chừng sau lưng.\""
+    },
+    "ImoinuGreetDefault": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to Andrada,\" she says as a greeting. \"What do you want?\"",
+      "vi": "Sau một thoáng chờ đợi và một tràng nhiễu rè, mạng liên lạc chắp vá của Umbra cuối cùng cũng chuyển tiếp tín hiệu của bạn qua.\n\n\"Andrada phải chết,\" cô nói thay lời chào. \"Bạn muốn gì?\""
+    },
+    "ImoinuGreetDefaultNice": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to Andrada,\" she says as a greeting. \"Captain $playerName, it's good to see you.\"",
+      "vi": "Sau một thoáng chờ đợi và một tràng nhiễu rè, mạng liên lạc chắp vá của Umbra cuối cùng cũng chuyển tiếp tín hiệu của bạn qua.\n\n\"Andrada phải chết,\" cô nói thay lời chào. \"Thuyền trưởng $playerName, rất vui được gặp bạn.\""
+    },
+    "ImoinuGreetDefaultLiar": {
+      "en": "\"$playerName the liar.\" She scowls. \"Didn't I tell you to go suck vacuum?\"\nOR\n\"The liar returns.\" She sniffs, and somehow looks down at you through the comms.\n\n\"Back to waste my time?\"",
+      "vi": "\"Kẻ dối trá $playerName.\" Cô cau mày. \"Chẳng phải tôi đã bảo bạn đi mà hít chân không rồi sao?\"\nOR\n\"Kẻ dối trá đã quay lại.\" Cô khịt mũi, bằng cách nào đó vẫn toát ra vẻ khinh khỉnh xuyên qua màn hình liên lạc.\n\n\"Lại đến làm phí thời gian của tôi à?\""
+    },
+    "ImoinuGreetDefaultAgain": {
+      "en": "\"Back again.\" She gives you a look. \"Did you forget something?\"\nOR\n\"Didn't you just comms?\" She looks annoyed. \"Out with it.\"",
+      "vi": "\"Lại quay lại.\" Cô liếc nhìn bạn. \"Bạn quên gì sao?\"\nOR\n\"Chẳng phải bạn vừa liên lạc xong à?\" Cô tỏ vẻ bực bội. \"Nói nhanh đi.\""
+    },
+    "ImoinuGreetDefaultAgainNice": {
+      "en": "\"Back again.\" She gives you a look. \"Can I help you with something?\"\nOR\n\"Didn't you just comms?\" She raises an eyebrow.\n\n\"Well, out with it.\"",
+      "vi": "\"Lại quay lại.\" Cô liếc nhìn bạn. \"Tôi có thể giúp gì cho bạn không?\"\nOR\n\"Chẳng phải bạn vừa liên lạc xong à?\" Cô nhướng mày.\n\n\"Nào, nói ra đi.\""
+    },
+    "ImoinuGreetDefaultSDR": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to all Andradas,\" she says as a greeting. \"What do you want?\"",
+      "vi": "Sau một thoáng chờ đợi và một tràng nhiễu rè, mạng liên lạc chắp vá của Umbra cuối cùng cũng chuyển tiếp tín hiệu của bạn qua.\n\n\"Tất cả lũ Andrada phải chết,\" cô nói thay lời chào. \"Bạn muốn gì?\""
+    },
+    "ImoinuGreetPostSDR": {
+      "en": "\"Yeah, what is it?",
+      "vi": "\"Ừ, có chuyện gì?\""
+    },
+    "ImoinuGreetPostSDRsad": {
+      "en": "\"Oh. $PlayerName.\" She looks tired. \"What are you here for?\"",
+      "vi": "\"Ồ. $PlayerName.\" Cô trông mệt mỏi. \"Bạn tới đây làm gì?\""
+    },
+    "ImoinuGreetPostSDRhappy": {
+      "en": "\"Captain,\" she says in greeting, defiant as ever. \"Welcome to Askonia.\"",
+      "vi": "\"Thuyền trưởng,\" cô lên tiếng chào, vẫn ngang tàng bất khuất như xưa. \"Chào mừng đến với Askonia.\""
+    },
+    "ImoinuGreetPostSDRblowup": {
+      "en": "\"$PlayerName,\" she says, defiant as ever.",
+      "vi": "\"$PlayerName,\" cô nói, vẫn ngang tàng bất khuất như xưa."
+    },
+    "ImoinuUmbraGreetingSDcom": {
+      "en": "After a short wait and a burst of static the makeshift comms network of Umbra finally relays you through.\n\n\"Death to Andrada,\" she says as a greeting. Her eyes narrow as she takes you in.\n\n\"Aren't you... you're $playerName!\"\n\nShe doesn't sound pleased to see you.",
+      "vi": "Sau một lát chờ đợi và tiếng nhiễu rè rè, mạng liên lạc chắp vá của Umbra cuối cùng cũng nối máy được cho bạn.\n\n\"Andrada phải chết,\" cô cất lời chào. Đôi mắt cô nheo lại khi đánh giá bạn.\n\n\"Chẳng phải... ngươi là $playerName sao!\"\n\nGiọng cô nghe chẳng lấy gì làm vui khi thấy bạn.",
+      "opts_en": [
+        "\"Yes, that's me.\"",
+        "\"Ah, so you've heard of me. Very good.\"",
+        "\"Perhaps you've mistaken me for someone else.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Đúng, là tôi đây.\"",
+        "\"À, hóa ra cô có nghe tiếng tôi rồi. Tốt lắm.\"",
+        "\"Có lẽ cô nhầm tôi với ai khác rồi.\" (nói dối)"
+      ]
+    },
+    "ImoinuUmbraGreetingSDcomB": {
+      "en": "\"No,\" she says deadpan. \"Not good.\"",
+      "vi": "\"Không,\" cô đáp tỉnh bơ. \"Không tốt chút nào.\""
+    },
+    "ImoinuUmbraGreetingSDcomC": {
+      "en": "\"No,\" she says deadpan. \"I have not.\"",
+      "vi": "\"Không,\" cô đáp tỉnh bơ. \"Tôi chẳng nghe nói gì cả.\""
+    },
+    "ImoinuKatoSDcomConfront2": {
+      "en": "\"You're a bloody-booted minion of the Diktat and I'll have you spaced for your crimes the moment I get the chance.\"\n\nHer dismissal is backed by the arrogance of a gens-heir.\n\nAnd is made complete as she slams the comms shut-off.",
+      "vi": "\"Ngươi là tên tay sai giày vấy máu của Diktat, và hễ có cơ hội là ta sẽ ném ngươi ra ngoài không gian vì những tội ác đó.\"\n\nSự xua đuổi của cô được chống lưng bởi thói kiêu ngạo của một người thừa kế gens.\n\nVà kết thúc trọn vẹn khi cô dập mạnh nút ngắt liên lạc."
+    },
+    "ImoinuKatoUmbraSupported": {
+      "opts_en": [
+        "\"I'd like to help your cause.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn giúp đỡ chính nghĩa của cô.\""
+      ]
+    },
+    "ImoinuKatoUmbraAnnoyedSupport": {
+      "opts_en": [
+        "\"We've had differences, but I wish to provision the ARC.\""
+      ],
+      "opts_vi": [
+        "\"Chúng ta từng có bất đồng, nhưng tôi muốn tiếp tế cho ARC.\""
+      ]
+    },
+    "ImoinuKatoUmbraAskWhat": {
+      "opts_en": [
+        "\"Aren't you Gens Kato? What are you doing on Umbra?\""
+      ],
+      "opts_vi": [
+        "\"Chẳng phải cô thuộc Gens Kato sao? Cô đang làm gì ở Umbra thế?\""
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada": {
+      "opts_en": [
+        "\"Speaking of Andrada... I've got some good news for you.\""
+      ],
+      "opts_vi": [
+        "\"Nhắc tới Andrada... tôi có tin tốt cho cô đây.\""
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada1": {
+      "en": "\"What about him?\" She watches you carefully.",
+      "vi": "\"Hắn làm sao?\" Cô quan sát bạn đầy dè chừng.",
+      "opts_en": [
+        "\"I'm pretty sure he's braindead. Dolos Macario as much as admitted it to me.\""
+      ],
+      "opts_vi": [
+        "\"Tôi khá chắc hắn đã chết não rồi. Dolos Macario gần như đã thừa nhận điều đó với tôi.\""
+      ]
+    },
+    "ImoinuKatoUmbraSayAndrada2": {
+      "en": "She frowns, considering your claim.\n\n\"Could be. We don't think there's been a legitimate holo-cast from him for at least a cycle.\"\n\nShe shifts the tilt of her head. \"But this raises two questions. One, why should we believe anything that comes from that ghoul Macario's mouth? Two, and this is the more pressing question to me, why in the name of Old Earth are you having personal conversations with Dolos Macario, Andrada's chief torturer and spymaster?\"",
+      "vi": "Cô cau mày, cân nhắc lời bạn nói.\n\n\"Cũng có thể. Chúng tôi không nghĩ đã có bản phát hình Holo chính thức nào từ hắn trong ít nhất một chu kỳ qua rồi.\"\n\nCô nghiêng đầu đổi góc nhìn. \"Nhưng chuyện này đặt ra hai câu hỏi. Một là, tại sao chúng tôi phải tin bất cứ thứ gì thốt ra từ miệng tên ác quỷ Macario đó? Hai là - và đây mới là điều tôi thấy bức thiết hơn - nhân danh Trái Đất Cổ, tại sao ngươi lại trò chuyện riêng tư với Dolos Macario, tên trùm tra tấn và mật vụ của Andrada?\""
+    },
+    "ImoinuKatoUmbraSayAndrada3": {
+      "en": "You barely get half the words out before Imoinu speaks forcefully over you.\n\n\"I don't care about Macario's lies! Answer my question. How are you talking to him?\"",
+      "vi": "Bạn chưa kịp nói hết nửa câu thì Imoinu đã gay gắt cắt ngang.\n\n\"Tôi chẳng quan tâm mấy lời dối trá của Macario! Trả lời câu hỏi của tôi đi. Sao ngươi lại liên lạc được với hắn?\""
+    },
+    "ImoinuUmbraMacarioHubOptZ": {
+      "opts_en": [
+        "\"I think, given the circumstances, he was being relatively honest.\""
+      ],
+      "opts_vi": [
+        "\"Xét hoàn cảnh lúc đó, tôi nghĩ hắn nói tương đối thật lòng.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptA": {
+      "opts_en": [
+        "\"I'm just a merc. He was extremely assertive about giving me a job.\""
+      ],
+      "opts_vi": [
+        "\"Tôi chỉ là lính đánh thuê. Hắn khăng khăng đòi giao việc cho tôi.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptB": {
+      "opts_en": [
+        "\"I'm on a personal mission to undermine the Sindrian Diktat.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang thực hiện nhiệm vụ cá nhân nhằm phá hoại Sindrian Diktat.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptC": {
+      "opts_en": [
+        "\"I'm on a personal mission to undermine the Sindrian Diktat.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi đang thực hiện nhiệm vụ cá nhân nhằm phá hoại Sindrian Diktat.\" (nói dối)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptD": {
+      "opts_en": [
+        "\"I'm a secret Hegemony agent working to undermine the Diktat.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi là điệp viên mật của Hegemony hoạt động để phá hoại Diktat.\" (nói dối)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptE": {
+      "opts_en": [
+        "\"I'm in a deep-cover ARC cell you've never heard of working as a double agent.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi nằm trong một tổ ngầm của ARC mà cô chưa từng nghe tới, làm điệp viên hai mang.\" (nói dối)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptF": {
+      "opts_en": [
+        "\"I am of the Luddic faith and I'm taking them down from the inside.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi là tín đồ Luddic và đang lật đổ chúng từ bên trong.\" (nói dối)"
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptG": {
+      "opts_en": [
+        "\"I am of the Luddic faith and I'm taking them down from the inside.\""
+      ],
+      "opts_vi": [
+        "\"Tôi là tín đồ Luddic và đang lật đổ chúng từ bên trong.\""
+      ]
+    },
+    "ImoinuUmbraMacarioHubOptH": {
+      "opts_en": [
+        "\"I'm Persean League fleet intelligence. My real name is 'Siyavong'.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi là người của tình báo hạm đội Persean League. Tên thật của tôi là 'Siyavong'.\" (nói dối)"
+      ]
+    }
+  }
+}

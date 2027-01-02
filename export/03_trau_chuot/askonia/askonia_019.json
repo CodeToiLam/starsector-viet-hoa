@@ -1,0 +1,594 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_019",
+    "count": 77
+  },
+  "items": {
+    "SD7SirkallaExplore1marines": {
+      "en": "You step into the receiving chamber, wearing your vacsuit, along with a handful of elite bodyguards and a detachment of marines in various weights of armor.\n\nLights snap on as motion detectors are triggered. A soft hum grows - air circulation.\n\nThe lobby is tastefully luxurious, yet compact. No expense was spared, but concerns of mass and volumes were appreciated. This is a place to visit, not to live. \n\nThe pair of heavy-weapons marines you've brought along have to duck slightly, but they've trained in far more cramped conditions.\n\nYour suit signals atmo sensors all-green.",
+      "vi": "Bạn bước vào phòng đón tiếp trong bộ đồ không gian, cùng vài vệ sĩ tinh nhuệ và một phân đội thủy quân mặc nhiều hạng giáp khác nhau.\n\nĐèn bật sáng khi cảm biến chuyển động kích hoạt. Một tiếng ù êm dịu vang lên - hệ thống tuần hoàn không khí.\n\nSảnh đón tiếp sang trọng tinh tế nhưng gọn gàng. Tiền bạc không hề bị tiếc, song giới hạn về khối lượng và thể tích vẫn được tính toán kỹ. Đây là nơi để ghé thăm, không phải để sinh sống.\n\nHai thủy quân mang vũ khí hạng nặng đi cùng bạn phải hơi khom người, nhưng họ đã tập luyện trong những không gian chật hẹp hơn nhiều.\n\nBộ đồ của bạn báo cảm biến khí quyển toàn bộ đạt chuẩn xanh.",
+      "opts_en": [
+        "Remove your helmet.",
+        "Keep it on. You're no fool."
+      ],
+      "opts_vi": [
+        "Tháo mũ bảo hộ.",
+        "Giữ nguyên mũ. Bạn đâu phải kẻ ngốc."
+      ]
+    },
+    "SD7SirkallaExplore2a": {
+      "en": "It smells clean. Perfectly clean.",
+      "vi": "Không khí có mùi sạch sẽ. Sạch đến hoàn hảo."
+    },
+    "SD7SirkallaExplore2b": {
+      "en": "Every surface gleams. Small service ducts at floor-level suggest a maintenance drone system, the sort that disappear before anyone witnesses their labor.\n\nA soft tone chimes from the air, then a voice speaks.",
+      "vi": "Mọi bề mặt đều sáng bóng. Những ống kỹ thuật nhỏ sát mặt sàn cho thấy có hệ thống drone bảo trì, loại biến mất tăm trước khi ai kịp chứng kiến chúng làm việc.\n\nMột âm thanh êm dịu ngân lên trong không trung, rồi một giọng nói vang lên."
+    },
+    "SD7SirkallaExplore3": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SirkallaExplore4b": {
+      "en": "There are three doors leading off this central lobby. They are sealed, with no handle or obvious interface.\n\nAs you examine them in turn, a softly glowing sigil appears above each doorway signifying 'access denied'. Contextual eye-tracking.",
+      "vi": "Có ba cánh cửa dẫn ra khỏi sảnh trung tâm này. Chúng đều đóng kín, không tay nắm cũng chẳng có giao diện nào lộ ra.\n\nKhi bạn lần lượt quan sát từng cánh cửa, một biểu tượng phát sáng dịu nhẹ hiện lên phía trên mỗi khung cửa báo 'từ chối truy cập'. Công nghệ theo dõi ánh mắt theo ngữ cảnh."
+    },
+    "SD7SnetiHubAskTT": {
+      "opts_en": [
+        "\"Hello NETI. Please acknowledge my Tri-Tachyon commission.\" (transmit ID)"
+      ],
+      "opts_vi": [
+        "\"Chào NETI. Vui lòng xác nhận giấy ủy nhiệm Tri-Tachyon của tôi.\" (gửi mã định danh)"
+      ]
+    },
+    "SD7SnetiHubAskSD": {
+      "opts_en": [
+        "\"I am commissioned by the Sindrian Diktat. Submit to my command.\" (transmit ID)"
+      ],
+      "opts_vi": [
+        "\"Tôi mang giấy ủy nhiệm của Sindrian Diktat. Tuân theo mệnh lệnh của tôi.\" (gửi mã định danh)"
+      ]
+    },
+    "SD7SnetiHubAskLeonidas": {
+      "opts_en": [
+        "\"Hello NETI. I'm looking for someone called Leonidas Esculus.\""
+      ],
+      "opts_vi": [
+        "\"Chào NETI. Tôi đang tìm một người tên Leonidas Esculus.\""
+      ]
+    },
+    "SD7SnetiHubAskSecurity": {
+      "opts_en": [
+        "\"I'd like to know more about your security partner.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn biết thêm về đối tác an ninh của cô.\""
+      ]
+    },
+    "SD7SnetiHubAskContractors": {
+      "opts_en": [
+        "\"I want to speak to Crasis and Aureolin. Are they here?\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn nói chuyện với Crasis và Aureolin. Họ có ở đây không?\""
+      ]
+    },
+    "SD7SnetiAskCommission": {
+      "en": "A happy ping sounds.",
+      "vi": "Một tiếng bíp vui vẻ vang lên.",
+      "opts_en": [
+        "\"Yes, please.\"",
+        "\"No, thanks.\""
+      ],
+      "opts_vi": [
+        "\"Vâng, làm ơn.\"",
+        "\"Không, cảm ơn.\""
+      ]
+    },
+    "SD7SnetiAskCommissionSD": {
+      "opts_en": [
+        "\"Yes.\"",
+        "\"This is no time for hydration.\""
+      ],
+      "opts_vi": [
+        "\"Có.\"",
+        "\"Giờ không phải lúc uống nước.\""
+      ]
+    },
+    "SD7SnetiAskCommissionA": {
+      "en": "A soft tone of acknowledgement.\n\nA small, anonymously gray wheeled drone appears from a hatch near the floor and soundlessly approaches. It bears a zero-G safe capsule of what appears to be water.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ.\n\nMột con drone bánh xe màu xám vô danh nhỏ xíu chui ra từ cửa sập sát sàn và lặng lẽ tiến lại gần. Nó mang theo một viên nang an toàn không trọng lực chứa thứ trông giống nước lọc."
+    },
+    "SD7SnetiAskCommissionAopts": {
+      "opts_en": [
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn, NETI.\" (nhận nước)",
+        "\"Tôi đổi ý rồi. Không cần đồ uống đâu, làm ơn.\"",
+        "\"Tôi đổi ý rồi. Không cần đồ uống.\"",
+        "\"Cô thực sự không có thứ gì... nặng đô hơn chút à?\""
+      ]
+    },
+    "SD7SnetiAskCommissionAoptsH": {
+      "opts_en": [
+        "\"I can't really drink that while wearing my helmet.\"",
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ],
+      "opts_vi": [
+        "\"Tôi chẳng thể uống thứ đó khi đang đội mũ bảo hộ.\"",
+        "\"Cảm ơn, NETI.\" (nhận nước)",
+        "\"Tôi đổi ý rồi. Không cần đồ uống đâu, làm ơn.\"",
+        "\"Tôi đổi ý rồi. Không cần đồ uống.\"",
+        "\"Cô thực sự không có thứ gì... nặng đô hơn chút à?\""
+      ]
+    },
+    "SD7SnetiAskCommission2a": {
+      "en": "After you retrieve the water, the small drone emits a tiny ping then disappears into a hatch in the wall.\n\nThe capsule of water is perfectly fresh and clean.",
+      "vi": "Sau khi bạn lấy nước, con drone nhỏ phát ra tiếng bíp khẽ rồi biến mất vào một cửa sập trên tường.\n\nViên nang nước hoàn toàn mát lành và tinh khiết."
+    },
+    "SD7SnetiAskCommission2c": {
+      "en": "A soft tone of acknowledgement.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ."
+    },
+    "SD7SnetiAskCommission2d": {
+      "en": "A soft tone of acknowledgement.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ.",
+      "opts_en": [
+        "Remove your helmet",
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ],
+      "opts_vi": [
+        "Tháo mũ bảo hộ",
+        "\"Cảm ơn, NETI.\" (nhận nước)",
+        "\"Tôi đổi ý rồi. Không cần đồ uống đâu, làm ơn.\"",
+        "\"Tôi đổi ý rồi. Không cần đồ uống.\"",
+        "\"Cô thực sự không có thứ gì... nặng đô hơn chút à?\""
+      ]
+    },
+    "SD7SnetiAskCommission2remove": {
+      "en": "It smells clean. Perfectly clean.",
+      "vi": "Không khí có mùi sạch sẽ. Sạch đến hoàn hảo.",
+      "opts_en": [
+        "\"Thank you, NETI.\" (take the water)",
+        "\"I've changed my mind. No refreshment, please.\"",
+        "\"I've changed my mind. No refreshment.\"",
+        "\"You really don't have anything... a little stronger?\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn, NETI.\" (nhận nước)",
+        "\"Tôi đổi ý rồi. Không cần đồ uống đâu, làm ơn.\"",
+        "\"Tôi đổi ý rồi. Không cần đồ uống.\"",
+        "\"Cô thực sự không có thứ gì... nặng đô hơn chút à?\""
+      ]
+    },
+    "SD7SnetiAskCommissionNoSD": {
+      "en": "A soft tone of acknowledgement.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ."
+    },
+    "SD7SnetiAskCommissionNo": {
+      "en": "A soft tone of acknowledgement.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ."
+    },
+    "SD7SnetiAskCommissionNo2": {
+      "en": "A soft tone of acknowledgement.\n\nThe small drone silently disappears into a hatch in the wall.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ.\n\nCon drone nhỏ lặng lẽ biến mất vào một cửa sập trên tường."
+    },
+    "SD7SnetiHubSayNotHelpful": {
+      "opts_en": [
+        "\"You're not being very helpful, NETI.\""
+      ],
+      "opts_vi": [
+        "\"Cô chẳng giúp ích được mấy đâu, NETI.\""
+      ]
+    },
+    "SD7SnetiHubSayDontTime": {
+      "opts_en": [
+        "\"I don't have time for this.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không có thời gian cho chuyện này.\""
+      ]
+    },
+    "SD7SnetiHubSayGoodReason": {
+      "opts_en": [
+        "\"NETI, I'm going to give you a very good reason to work with me.\""
+      ],
+      "opts_vi": [
+        "\"NETI, tôi sắp cho cô một lý do cực kỳ chính đáng để hợp tác với tôi đấy.\""
+      ]
+    },
+    "SD7SnetiHubOpenCallOut": {
+      "opts_en": [
+        "\"That doesn't sound like something a sub-delta hospitality system would say.\""
+      ],
+      "opts_vi": [
+        "\"Nghe chẳng giống lời của một hệ thống lễ tân cấp dưới-Delta chút nào.\""
+      ]
+    },
+    "SD7SnetiHubOpenA": {
+      "opts_en": [
+        "\"NETI, do you understand that I can have my $shipOrFleet destroy this base?\""
+      ],
+      "opts_vi": [
+        "\"NETI, cô có hiểu rằng tôi có thể lệnh cho $shipOrFleet phá hủy căn cứ này không?\""
+      ]
+    },
+    "SD7SnetiHubOpenB": {
+      "opts_en": [
+        "\"NETI, do you understand that I can have my marines breach these doors?\""
+      ],
+      "opts_vi": [
+        "\"NETI, cô có hiểu rằng tôi có thể cho thủy quân phá tung những cánh cửa này không?\""
+      ]
+    },
+    "SD7SnetiHubOpenE": {
+      "opts_en": [
+        "\"I'm going to be totally honest with you, NETI. Do you understand?\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ hoàn toàn thành thật với cô, NETI. Cô hiểu chứ?\""
+      ]
+    },
+    "SD7SnetiHubOpenEnoTruth": {
+      "opts_en": [
+        "\"I'm going to be totally honest with you, NETI. Do you understand?\""
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ hoàn toàn thành thật với cô, NETI. Cô hiểu chứ?\""
+      ]
+    },
+    "SD7SnetiHubOpenLieA": {
+      "opts_en": [
+        "\"I've been sent by, uh, Neurozenith Cybernetics to inspect this facility.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi được, ừm, Neurozenith Cybernetics phái đến kiểm tra cơ sở này.\" (nói dối)"
+      ]
+    },
+    "SD7SnetiHubOpenLieB": {
+      "opts_en": [
+        "\"I've been authorized by Chief High Inspector-General Dolos Macario to inspect this facility.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi được Tổng Thanh tra Tối cao Dolos Macario ủy quyền đến kiểm tra cơ sở này.\" (nói dối)"
+      ]
+    },
+    "SD7SnetiHubOpenLieC": {
+      "opts_en": [
+        "\"I've been sent by the Tri-Tachyon corporation to inspect this facility.\" (lie)"
+      ],
+      "opts_vi": [
+        "\"Tôi được Tập đoàn Tri-Tachyon phái đến kiểm tra cơ sở này.\" (nói dối)"
+      ]
+    },
+    "SD7SnetiHubAskSecuritySel": {
+      "en": "A soft tone.",
+      "vi": "Một âm thanh dịu nhẹ."
+    },
+    "SD7SnetiAskContractorsSel": {
+      "en": "A soft tone, then, a pause.\n\nFor just a moment longer than you'd expect. Or did you imagine it?",
+      "vi": "Một âm thanh dịu nhẹ, rồi một khoảng lặng.\n\nLâu hơn chỉ một tích tắc so với mức bạn kỳ vọng. Hay do bạn tưởng tượng?"
+    },
+    "SD7SnetiHubSayNotHelpfulSel": {
+      "en": "A soft tone.",
+      "vi": "Một âm thanh dịu nhẹ."
+    },
+    "SD7SnetiHubSayDontTimeSel": {
+      "en": "A soft tone, but no words.",
+      "vi": "Một âm thanh dịu nhẹ, nhưng không có lời nào vang lên."
+    },
+    "SD7SnetiHubSayGoodReasonSel": {
+      "en": "A soft tone of acknowledgement.",
+      "vi": "Một âm thanh xác nhận dịu nhẹ."
+    },
+    "SD7SnetiSayBombard": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiSayMarines": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiSayLieNCSG": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiSayLieMacario": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiSayLieTriTachyon": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiSayLieTriTachyonCom": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiSayOnlyTruth": {
+      "en": "A soft tone. Then a voice. The same, but different.",
+      "vi": "Một âm thanh dịu nhẹ. Rồi một giọng nói. Vẫn giọng đó, nhưng khác hẳn."
+    },
+    "SD7SnetiCallOutSel": {
+      "en": "No soft tone this time. Instead, a voice similar to what you've heard, but distinct. More assertive.",
+      "vi": "Lần này không còn âm thanh dịu nhẹ nữa. Thay vào đó là một giọng nói gần giống giọng bạn vừa nghe, nhưng tách bạch rõ ràng. Quả quyết hơn."
+    },
+    "SD7ScaTalkOptShowLeo": {
+      "opts_en": [
+        "\"I want to see Leonidas. Open the door.\""
+      ],
+      "opts_vi": [
+        "\"Tôi muốn gặp Leonidas. Mở cửa ra.\""
+      ]
+    },
+    "SD7ScaTalkOptD": {
+      "opts_en": [
+        "\"So what's this about a 'mutually beneficial arrangement'?\""
+      ],
+      "opts_vi": [
+        "\"Vậy chuyện 'thỏa thuận đôi bên cùng có lợi' là sao?\""
+      ]
+    },
+    "SD7ScaTalkOptA": {
+      "opts_en": [
+        "\"Crasis and Aureolin, I presume.\""
+      ],
+      "opts_vi": [
+        "\"Crasis và Aureolin, tôi đoán vậy.\""
+      ]
+    },
+    "SD7ScaTalkOptC": {
+      "opts_en": [
+        "\"You're AI cores, aren't you.\""
+      ],
+      "opts_vi": [
+        "\"Các người là AI Core, đúng không.\""
+      ]
+    },
+    "SD7ScaTalkOptAnyoneAlive": {
+      "opts_en": [
+        "\"Is there anyone else alive on this asteroid?\""
+      ],
+      "opts_vi": [
+        "\"Còn ai khác sống trên tiểu hành tinh này không?\""
+      ]
+    },
+    "SD7ScaTalkOptAskLeo2": {
+      "opts_en": [
+        "\"Let me guess - he's braindead, on life support?\""
+      ],
+      "opts_vi": [
+        "\"Để tôi đoán - cậu ta bị chết não, phải sống bằng máy hỗ trợ sự sống à?\""
+      ]
+    },
+    "SD7ScaTalkOptAskLeo": {
+      "opts_en": [
+        "\"If you are the caretakers, where is Leonidas?\""
+      ],
+      "opts_vi": [
+        "\"Nếu các người là người chăm sóc, vậy Leonidas đâu?\""
+      ]
+    },
+    "SD7ScaTalkOptB": {
+      "opts_en": [
+        "\"Are you two finished bickering?\""
+      ],
+      "opts_vi": [
+        "\"Hai người cãi nhau xong chưa?\""
+      ]
+    },
+    "SD7ScaTalkOptCrasisAnnoying": {
+      "opts_en": [
+        "\"Crasis, were you programmed to be annoying?\""
+      ],
+      "opts_vi": [
+        "\"Crasis, cậu được lập trình để gây khó chịu à?\""
+      ]
+    },
+    "SD7ScaTalkOptCrasisAnnoyingB": {
+      "opts_en": [
+        "\"Crasis, were you programmed to be... like this?\""
+      ],
+      "opts_vi": [
+        "\"Crasis, cậu được lập trình để... trở thành thế này à?\""
+      ]
+    },
+    "SD7ScaTalkOptShowLeo1": {
+      "en": "A soft chime. A different tone, this time, and directional.\n\nIndicator sigils around one of the doors off the lobby begin to glow, a 'wait' signal.",
+      "vi": "Một tiếng chuông nhẹ. Lần này là âm sắc khác, và có hướng phát rõ rệt.\n\nCác biểu tượng chỉ báo quanh một cánh cửa ở sảnh bắt đầu phát sáng, báo tín hiệu 'chờ'.",
+      "opts_en": [
+        "\"I acknowledge you were coerced. Let us proceed.\"",
+        "\"I'll be the judge of that. Show me.\"",
+        "\"Enough delays. Show me now.\""
+      ],
+      "opts_vi": [
+        "\"Tôi ghi nhận các người đã bị ép buộc. Hãy tiến hành đi.\"",
+        "\"Tôi sẽ tự mình phán xét. Cho tôi xem đi.\"",
+        "\"Đủ trì hoãn rồi. Cho tôi xem ngay.\""
+      ]
+    },
+    "SD7ScaTalkInfoDump1": {
+      "opts_en": [
+        "\"You're simulating Philip Andrada's life for a cloned body?\""
+      ],
+      "opts_vi": [
+        "\"Các người đang mô phỏng cuộc đời Philip Andrada cho một cơ thể nhân bản sao?\""
+      ]
+    },
+    "SD7ScaTalkInfoDump2optA": {
+      "opts_en": [
+        "\"How is it flawed?\""
+      ],
+      "opts_vi": [
+        "\"Nó khiếm khuyết ở chỗ nào?\""
+      ]
+    },
+    "SD7ScaTalkInfoDump2optAsd": {
+      "opts_en": [
+        "\"How could it possibly be flawed?\""
+      ],
+      "opts_vi": [
+        "\"Sao nó lại có thể khiếm khuyết được chứ?\""
+      ]
+    },
+    "SD7ScaTalkInfoDump2optB": {
+      "opts_en": [
+        "\"Do you support this... operation?\""
+      ],
+      "opts_vi": [
+        "\"Các người có ủng hộ... dự án này không?\""
+      ]
+    },
+    "SD7ScaTalkCrasisAnnoying": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ScaTalkNames": {
+      "en": "The voices go quiet for a moment. Then, simultaneously:",
+      "vi": "Các giọng nói im bặt trong giây lát. Rồi đồng thanh vang lên:"
+    },
+    "SD7ScaTalkAskLeo": {
+      "en": "A pause, very short.",
+      "vi": "Một khoảng lặng rất ngắn."
+    },
+    "SD7ScaTalkAskLeo2": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptA": {
+      "opts_en": [
+        "\"I'm working for myself to discover the meaning of Macario's files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi làm việc cho chính mình để khám phá ý nghĩa các tệp của Macario.\""
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptB": {
+      "opts_en": [
+        "\"I wasn't sent by Tri-Tachyon, or Cyberzenith, if that's what you're asking.\""
+      ],
+      "opts_vi": [
+        "\"Tôi không do Tri-Tachyon hay Cyberzenith cử tới, nếu đó là điều các người định hỏi.\""
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptC": {
+      "opts_en": [
+        "\"I serve the Persean Sector.\""
+      ],
+      "opts_vi": [
+        "\"Tôi phụng sự Persean Sector.\""
+      ]
+    },
+    "SD7ScaTalkWhoPlayerServeOptE": {
+      "opts_en": [
+        "\"I serve the Sindrian Diktat. I seek Andrada's heir.\""
+      ],
+      "opts_vi": [
+        "\"Tôi phụng sự Sindrian Diktat. Tôi tìm kiếm người thừa kế của Andrada.\""
+      ]
+    },
+    "SD7ScaTalkWorkingForNotTT": {
+      "opts_en": [
+        "\"I acquired intelligence. That's all you need to know.\"",
+        "\"I acquired a set of intelligence files meant for Dolos Macario.\"",
+        "\"I'm not answering that.\"",
+        "\"I won't be interrogated by a pair of glorified TriPads.\""
+      ],
+      "opts_vi": [
+        "\"Tôi thu thập được tin tình báo. Các người chỉ cần biết thế thôi.\"",
+        "\"Tôi thu thập được một bộ tệp tình báo vốn gửi cho Dolos Macario.\"",
+        "\"Tôi không trả lời câu đó.\"",
+        "\"Tôi không để một cặp TriPad cao cấp thẩm vấn mình đâu.\""
+      ]
+    },
+    "SD7ScaTalkWorkingForSector": {
+      "opts_en": [
+        "\"It means I work for the good of all humans.\"",
+        "\"It means I work for the good of all beings, human or AI.\"",
+        "\"I will not elaborate.\"",
+        "\"I won't be interrogated by a pair of glorified TriPads.\""
+      ],
+      "opts_vi": [
+        "\"Nghĩa là tôi làm việc vì lợi ích của toàn nhân loại.\"",
+        "\"Nghĩa là tôi làm việc vì lợi ích của mọi thực thể, dù là người hay AI.\"",
+        "\"Tôi sẽ không giải thích thêm.\"",
+        "\"Tôi không để một cặp TriPad cao cấp thẩm vấn mình đâu.\""
+      ]
+    },
+    "SD7ScaTalkAnyoneAlive": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ScaTalkAnyoneAliveB": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7ScaTalkAnyoneAliveC": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SseeLeoStart": {
+      "en": "With a small hiss, the door slides open and the sigils surrounding transform into inviting green 'enter' iconoglyphs.\n\nInterior lights softly wax toward luminosity.",
+      "vi": "Với một tiếng xì khẽ, cánh cửa trượt mở và các biểu tượng xung quanh biến thành ký hiệu 'mời vào' màu xanh lá thân thiện.\n\nÁnh đèn bên trong dịu dàng sáng dần lên.",
+      "opts_en": [
+        "Enter"
+      ],
+      "opts_vi": [
+        "Bước vào"
+      ]
+    },
+    "SD7SseeLeoStart2": {
+      "en": "You enter the simulation chamber.\n\nAnonymous machines line the walls, humming, clicking, whispering. Like a rank of cyclopean witnesses, faces worn into the smooth white curves of cerafoam plates.\n\nIn the center, glowing softly, is an enormous sarcophagus. Larger by far than the bulk-fabricated cryosleep tubes you are familiar with, and... warm.\n\nYou can feel it at your approach without even touching the body of the thing. Like a slumbering beast, sheathed in that same sterile white cerafoam.",
+      "vi": "Bạn bước vào phòng mô phỏng.\n\nNhững cỗ máy vô danh xếp hàng dọc tường, rì rầm, lách tách, thì thầm. Tựa một hàng nhân chứng độc nhãn, gương mặt ẩn vào những đường cong trắng mịn của tấm bọt gốm cerafoam.\n\nỞ chính giữa, phát sáng dịu nhẹ, là một chiếc quan tài đá khổng lồ. Lớn hơn nhiều so với những ống ngủ đông sản xuất hàng loạt mà bạn từng quen, và... ấm áp.\n\nBạn cảm nhận được hơi ấm khi tiến lại gần mà thậm chí chưa chạm vào thân nó. Tựa một mãnh thú đang say ngủ, bọc trong lớp cerafoam trắng vô trùng ấy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SseeLeo1": {
+      "opts_en": [
+        "\"Do it.\""
+      ],
+      "opts_vi": [
+        "\"Làm đi.\""
+      ]
+    }
+  }
+}

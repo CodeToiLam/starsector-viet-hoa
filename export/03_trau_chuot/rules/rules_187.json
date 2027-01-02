@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_187",
+    "count": 27
+  },
+  "items": {
+    "dcomOfferOption": {
+      "opts_en": [
+        "Ask about the 'sensitive matter'"
+      ],
+      "opts_vi": [
+        "Hỏi về 'chuyện nhạy cảm'"
+      ]
+    },
+    "dcomBlurbBar": {
+      "en": "A $dcom_manOrWoman in an expensive business suit is clutching a TriPad with what seems like barely-restrained rage. Just staring into space.",
+      "vi": "Một $dcom_manOrWoman trong bộ vest đắt tiền đang siết chặt chiếc TriPad như thể cố kìm nén cơn thịnh nộ. Mắt chỉ nhìn vô định vào khoảng không."
+    },
+    "dcomOfferOptionBar": {
+      "opts_en": [
+        "Carefully approach the angry $dcom_manOrWoman in the expensive suit"
+      ],
+      "opts_vi": [
+        "Thận trọng tiếp cận $dcom_manOrWoman đang tức giận trong bộ vest đắt tiền"
+      ]
+    },
+    "dcomOfferTextBar": {
+      "en": "You exude understanding. If someone needed to vent a little flux, why, you'd be the perfect audience. It takes only halfway through a light drink before you have the angry $manOrWoman opening up about $hisOrHer problems. \n\nYou murmur vague agreement at the injustice done to honest folk, the irony of laws used as a shield by dishonest actors. Someone could do something, maybe.",
+      "vi": "Bạn tỏ ra thấu hiểu. Nếu ai đó đang cần xả bớt chút Flux, bạn chính là người lắng nghe lý tưởng. Mới uống được nửa ly rượu nhẹ, $manOrWoman đang nổi giận đã bắt đầu trút bầu tâm sự.\n\nBạn gật gù đồng tình mơ hồ trước những bất công giáng xuống người làm ăn lương thiện, và sự trớ trêu khi luật pháp bị kẻ gian dùng làm lá chắn. Biết đâu ai đó nên làm một điều gì đó.",
+      "opts_en": [
+        "\"Someone should do something, maybe.\"",
+        "Decline"
+      ],
+      "opts_vi": [
+        "\"Biết đâu ai đó nên làm một điều gì đó.\"",
+        "Từ chối"
+      ]
+    },
+    "dcomOfferTextBar2": {
+      "en": "\"It'd be a rational response. Proportional, even,\" $heOrShe says intensely, $hisOrHer rage now the deathly cold of a cryovolcano. \"If their warehouse $dcom_marketOnOrAt $dcom_marketName was raided by an unassociated third party,\" $heOrShe smiles vengefully, lifting a drink in a salute to you, \"I could arrange $dcom_reward credits to find their way into your account if that happened. I'll provide all the necessary tactical details, of course.\"\n\nA quick review of $hisOrHer TriPad suggests that you'd need around $dcom_marines marines to carry off the operation. You note that it lies within $dcom_marketFactionArticle $dcom_marketFaction logistics zone, so performing such a raid may anger the local authorities. Even taking stealth measures may not entirely avert suspicion.",
+      "vi": "\"Đó sẽ là một phản ứng hợp lý. Thậm chí là tương xứng,\" họ nói, giọng sắc lạnh - cơn giận giờ đã lạnh ngắt như một núi lửa băng. \"Nếu nhà kho của chúng $dcom_marketOnOrAt $dcom_marketName bị một bên thứ ba không liên quan đột kích,\" họ mỉm cười đầy hận thù, nâng ly chào bạn, \"tôi có thể sắp xếp để $dcom_reward credits tự chảy vào tài khoản của bạn. Tất nhiên tôi sẽ cung cấp đầy đủ chi tiết chiến thuật.\"\n\nLướt nhanh trên TriPad, bạn ước tính cần khoảng $dcom_marines thủy quân để thực hiện vụ này. Bạn cũng lưu ý rằng mục tiêu nằm trong vùng hậu cần của $dcom_marketFactionArticle $dcom_marketFaction, nên một cuộc đột kích có thể chọc giận chính quyền địa phương. Dù có giấu dấu vết đến đâu cũng chưa chắc tránh hết được nghi ngờ.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "dcomOfferTextContact": {
+      "en": "\"If my competitor's warehouse $dcom_marketOnOrAt $dcom_marketName was raided by some third party,\" $heOrShe nods at you, $hisOrHer meaning clear \"I would arrange for $dcom_reward credits to be transferred to your account.\"\n\n\"My tacticians' analysis suggests that $dcom_marines marines would be sufficient.\" $HeOrShe pauses a moment, then adds \"And I would suggest going in quietly; this is $dcom_marketFactionArticle $dcom_marketFaction logistics zone and my intent is to send a message, not a broadcast.\"",
+      "vi": "\"Nếu nhà kho của đối thủ tôi $dcom_marketOnOrAt $dcom_marketName bị một bên thứ ba nào đó đột kích,\" họ gật đầu với bạn, hàm ý đã quá rõ ràng, \"tôi sẽ sắp xếp chuyển $dcom_reward credits vào tài khoản của bạn.\"\n\n\"Phân tích của đội ngũ chiến thuật bên tôi cho thấy $dcom_marines thủy quân là đủ.\" Họ im lặng một lát rồi nói thêm: \"Và tôi khuyên bạn nên hành động kín đáo; đây là khu vực hậu cần của $dcom_marketFactionArticle $dcom_marketFaction, mà ý tôi là muốn gửi một thông điệp chứ không phải phát sóng toàn Sector.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "DCOMRaidFinished": {
+      "en": "You review a ground-level feed from a marine's suit cam. Flashbulbs of demolition charges stutter then after half a breath a heavy roll of thunder catches up with the photons.\n\nWith the raid completed and proof uploaded to a secure darknet address, your datapad pings softly to indicate that an anonymous payment has been received.",
+      "vi": "Bạn xem lại đoạn ghi hình mặt đất từ camera gắn trên giáp của một thủy quân. Ánh chớp từ các khối thuốc nổ lóe lên từng nhịp, rồi nửa nhịp thở sau, một tràng sấm rền vang mới đuổi kịp ánh sáng.\n\nVụ đột kích hoàn tất và bằng chứng đã được tải lên một địa chỉ darknet bảo mật; máy tính bảng của bạn khẽ kêu lên báo một khoản thanh toán ẩn danh vừa chuyển tới."
+    },
+    "DCOMMercHail": {
+      "en": "The mercenary $personRank looks very pleased, and perhaps a touch overconfident as the comms display stabilizes. \n\n\"Tsk, tsk,\" $heOrShe says. \"One can't expect to raid the holdings of major business concerns $dcom_marketOnOrAt $dcom_marketName and not have to deal with the consequences.\" $HeOrShe smiles, satisfied, as $heOrShe motions to someone off-display. The tell-tale glint of combat alerts appear in $hisOrHer eyes.",
+      "vi": "Viên $personRank lính đánh thuê trông vô cùng đắc ý, thậm chí có phần quá tự tin, khi màn hình liên lạc ổn định lại.\n\n\"Chẹp, chẹp,\" họ nói. \"Đâu ai có thể đột kích tài sản của các tập đoàn lớn $dcom_marketOnOrAt $dcom_marketName mà không phải gánh hậu quả chứ.\" Họ cười mãn nguyện, ra hiệu cho ai đó ngoài khung hình. Ánh lóe đặc trưng của cảnh báo tác chiến đã hiện rõ trong đôi mắt ấy.",
+      "opts_en": [
+        "\"If that's so, sending you was a mistake.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Nếu vậy thì để anh tới đây đúng là sai lầm rồi.\"",
+        "Im lặng"
+      ]
+    },
+    "cpmBlurb": {
+      "en": "\"I'd like to set up an economic arrangement with a reliable colonial producer of $cpm_commodityName covering a period of several cycles.\"\nOR\n\"I'm looking to invest in a colony which can produce $cpm_commodityName reliably for several cycles.\"",
+      "vi": "\"Tôi muốn thiết lập một thỏa thuận kinh tế với một thuộc địa sản xuất $cpm_commodityName ổn định trong nhiều chu kỳ.\"\nOR\n\"Tôi đang tìm cách đầu tư vào một thuộc địa có khả năng sản xuất $cpm_commodityName đều đặn trong nhiều chu kỳ.\""
+    },
+    "cpmOfferOption": {
+      "opts_en": [
+        "Ask about becoming a supplier of $cpm_commodityName"
+      ],
+      "opts_vi": [
+        "Hỏi về việc trở thành nhà cung cấp $cpm_commodityName"
+      ]
+    },
+    "cpmBlurbBar": {
+      "en": "A $cpm_manOrWoman in a business suit sits in a private booth thoughtfully perusing a top-line TriPad alongside a bottle of something expensive.",
+      "vi": "Một $cpm_manOrWoman trong bộ vest doanh nhân đang ngồi ở buồng riêng, chăm chú xem một chiếc TriPad đời mới bên cạnh chai rượu đắt tiền."
+    },
+    "cpmOfferOptionBar": {
+      "opts_en": [
+        "Approach the thoughtful-looking business$cpm_manOrWoman in the private booth"
+      ],
+      "opts_vi": [
+        "Tiếp cận doanh nhân $cpm_manOrWoman đang trầm tư trong buồng riêng"
+      ]
+    },
+    "cpmBlurbBarPirate": {
+      "en": "A $cpm_manOrWoman in a private booth thoughtfully peruses a top-line TriPad alongside a bottle of something expensive. Definitely a rich smuggler.",
+      "vi": "Một $cpm_manOrWoman trong bộ vest doanh nhân đang ngồi ở buồng riêng, chăm chú xem một chiếc TriPad đời mới bên cạnh chai rượu đắt tiền. Chắc chắn là một tay buôn lậu lắm tiền."
+    },
+    "cpmOfferOptionBarPirate": {
+      "opts_en": [
+        "Approach the thoughtful-looking smuggler in the private booth"
+      ],
+      "opts_vi": [
+        "Tiếp cận tay buôn lậu đang trầm tư trong buồng riêng"
+      ]
+    },
+    "cpmBlurbBarPather": {
+      "en": "A $cpm_manOrWoman in a private booth thoughtfully peruses a top-line TriPad alongside a bottle of something expensive. Definitely a rich smuggler.",
+      "vi": "Một $cpm_manOrWoman trong bộ vest doanh nhân đang ngồi ở buồng riêng, chăm chú xem một chiếc TriPad đời mới bên cạnh chai rượu đắt tiền. Chắc chắn là một tay buôn lậu lắm tiền."
+    },
+    "cpmOfferOptionBarPather": {
+      "opts_en": [
+        "Approach the thoughtful-looking smuggler in the private booth"
+      ],
+      "opts_vi": [
+        "Tiếp cận tay buôn lậu đang trầm tư trong buồng riêng"
+      ]
+    },
+    "cpmOfferTextBar": {
+      "en": "You approach the private booth, doing your best to look both important and well-connected. It seems to work; the $cpm_manOrWoman looks up from $hisOrHer TriPad and motions for you to join $himOrHer.\n\n\"Captain $playerName. Please, sit.\" $heOrShe gives a small smile at catching you off-guard, and pours a tiny glass of something decadent from the bottle. \"I've heard so much about your accomplishments. It's all very enterprising. Bravo.\"\n\n$HeOrShe raises the tiny glass, \"To opportunity,\" sips, then places the glass down beside $hisOrHer TriPad. \"I have a proposal for you. An opportunity.\"",
+      "vi": "Bạn tiến tới buồng riêng, cố gắng tỏ ra mình vừa có tầm ảnh hưởng vừa lắm quen rộng. Có vẻ đã hiệu quả; $cpm_manOrWoman đó ngước lên khỏi chiếc TriPad và ra hiệu mời bạn ngồi.\n\n\"Thuyền trưởng $playerName. Xin mời ngồi.\" Họ mỉm cười nhẹ khi thấy bạn hơi bất ngờ, rồi rót một ly nhỏ thứ rượu xa xỉ từ chai. \"Tôi đã nghe rất nhiều về những thành tích của bạn. Rất biết nắm bắt cơ hội. Giỏi lắm.\"\n\nHọ nâng chiếc ly nhỏ: \"Chúc cho cơ hội,\" nhấp một ngụm rồi đặt xuống cạnh TriPad. \"Tôi có một đề nghị dành cho bạn. Một cơ hội.\"",
+      "opts_en": [
+        "\"What kind of opportunity?\"",
+        "Decline"
+      ],
+      "opts_vi": [
+        "\"Cơ hội gì vậy?\"",
+        "Từ chối"
+      ]
+    },
+    "cpmOfferTextBar2": {
+      "en": "\"I need a steady supply of $cpm_needed units of $cpm_commodityName from a reliable colonial administrator. My organization would expect first delivery within $cpm_missionCycles cycles. Once established, I would arrange for monthly payments of $cpm_monthlyPayment credits over $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n$HeOrShe slides $hisOrHer TriPad across the table for your review. It states the terms of the contract as described. \"I believe this arrangement could benefit both of us for a long time.\"",
+      "vi": "\"Tôi cần một nguồn cung ổn định gồm $cpm_needed đơn vị $cpm_commodityName từ một quản trị viên thuộc địa đáng tin cậy. Tổ chức của tôi mong đợi chuyến giao hàng đầu tiên trong vòng $cpm_missionCycles chu kỳ. Khi mọi thứ đã vào guồng, tôi sẽ sắp xếp thanh toán hằng tháng $cpm_monthlyPayment credits trong $cpm_contractCycles chu kỳ, tổng cộng là $cpm_totalPayment credits.\"\n\nHọ trượt chiếc TriPad qua mặt bàn để bạn xem qua. Các điều khoản hợp đồng đúng như những gì vừa nói. \"Tôi tin thỏa thuận này sẽ đem lại lợi ích lâu dài cho cả hai bên.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "cpmOfferTextContact": {
+      "en": "\"I need a steady supply of $cpm_needed units of $cpm_commodityName from a reliable colonial administrator. I would expect full production brought online within $cpm_missionCycles cycles. Once established, I would arrange for monthly payments of $cpm_monthlyPayment credits over $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n\"This could prove quite lucrative if you could guarantee the stable supply chain our operation requires,\" $heOrShe says.",
+      "vi": "\"Tôi cần một nguồn cung ổn định gồm $cpm_needed đơn vị $cpm_commodityName từ một quản trị viên thuộc địa đáng tin cậy. Tôi mong đợi dây chuyền sản xuất đi vào hoạt động đầy đủ trong vòng $cpm_missionCycles chu kỳ. Khi đã ổn định, tôi sẽ sắp xếp thanh toán hằng tháng $cpm_monthlyPayment credits trong $cpm_contractCycles chu kỳ, tổng cộng là $cpm_totalPayment credits.\"\n\n\"Thương vụ này có thể sinh lời khá lớn nếu bạn đảm bảo được chuỗi cung ứng ổn định mà chúng tôi cần,\" họ nói.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "cpmBlurbUW": {
+      "en": "\"I need someone I can count on to arrange for a colonial producer of $cpm_commodityName over a period of several cycles.\"",
+      "vi": "\"Tôi cần một người đáng tin cậy để thu xếp nguồn cung $cpm_commodityName từ thuộc địa trong nhiều chu kỳ.\""
+    },
+    "cpmOfferOptionUW": {
+      "opts_en": [
+        "Ask about becoming a supplier of $cpm_commodityName"
+      ],
+      "opts_vi": [
+        "Hỏi về việc trở thành nhà cung cấp $cpm_commodityName"
+      ]
+    },
+    "cpmBlurbBarUW": {
+      "en": "A $cpm_manOrWoman sits alone in a private booth, flanked by discreet bodyguards. There is a sinister vibe to their bearing.",
+      "vi": "Một $cpm_manOrWoman ngồi một mình trong buồng riêng, hai bên là các vệ sĩ kín đáo. Phong thái của họ toát lên vẻ hiểm độc."
+    },
+    "cpmOfferOptionBarUW": {
+      "opts_en": [
+        "Approach the sinister $cpm_manOrWoman in the private booth"
+      ],
+      "opts_vi": [
+        "Tiếp cận $cpm_manOrWoman đầy nguy hiểm trong buồng riêng"
+      ]
+    },
+    "cpmOfferTextBarUW": {
+      "en": "You approach the private booth, doing your best to look both important and well-connected. It seems to work; the $cpm_manOrWoman waves back $hisOrHer bodyguards and motions for you to join $himOrHer.\n\n\"Is it Captain $playerName? Of course it is.\" $HeOrShe pours $himOrHerself something from the fabulously expensive bottle at the center of the table. \"My informants have told me so much about you. Your accomplishments,\" $hisOrHer eyebrows lift, \"Your exploits. I admire your pursuit of power. No, don't deny it,\" $heOrShe says, swirling $hisOrHer glass, \"You do it well, and that is why we are speaking.\"\n\n$HeOrShe empties $hisOrHer glass, then says \"I would very much like us to work together.\"",
+      "vi": "Bạn tiến tới buồng riêng, cố gắng tỏ ra mình vừa có tầm ảnh hưởng vừa lắm quen rộng. Có vẻ đã hiệu quả; $cpm_manOrWoman đó phất tay bảo vệ sĩ lùi lại rồi ra hiệu mời bạn ngồi.\n\n\"Có phải thuyền trưởng $playerName không? Tất nhiên là phải rồi.\" Họ tự rót cho mình một ly từ chai rượu đắt tiền kinh khủng đặt giữa bàn. \"Người của tôi đã kể rất nhiều về bạn. Những thành tích của bạn,\" cặp lông mày khẽ nhướng lên, \"những chiến tích của bạn. Tôi ngưỡng mộ khao khát quyền lực đó. Không, đừng chối,\" họ nói, khẽ xoay chiếc ly, \"bạn làm rất giỏi, và đó là lý do chúng ta đang ngồi nói chuyện.\"\n\nHọ cạn ly rồi nói: \"Tôi rất muốn chúng ta hợp tác.\"",
+      "opts_en": [
+        "Continue",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Tiếp tục",
+        "Từ chối"
+      ]
+    },
+    "cpmOfferTextBarUW2": {
+      "en": "\"I require a steady supply of $cpm_needed units of $cpm_commodityName from a colonial administrator who is willing to ensure reliability by any means necessary.\"\n\n\"Any.\" $HeOrShe pounds $hisOrHer glass on the table to emphasize the point. \n\n\"My organization would expect a first delivery within $cpm_missionCycles cycles. Once established, I would arrange for monthly payments of $cpm_monthlyPayment credits over $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n$HeOrShe pours two glasses from the bottle. \"If you agree, I will accept you on your word.\" $HeOrShe produces a chilling smile and motions toward the glasses. \"This partnership could prove to be very profitable, $playerName.\" ",
+      "vi": "\"Tôi đòi hỏi một nguồn cung ổn định gồm $cpm_needed đơn vị $cpm_commodityName từ một quản trị viên thuộc địa sẵn sàng đảm bảo độ tin cậy bằng mọi giá.\"\n\n\"Mọi giá.\" Họ dằn mạnh chiếc ly xuống bàn để nhấn mạnh.\n\n\"Tổ chức của tôi sẽ chờ chuyến hàng đầu tiên trong vòng $cpm_missionCycles chu kỳ. Khi đã đi vào nề nếp, tôi sẽ sắp xếp chi trả hằng tháng $cpm_monthlyPayment credits trong $cpm_contractCycles chu kỳ, tổng cộng $cpm_totalPayment credits.\"\n\nHọ rót hai ly từ chai rượu. \"Nếu bạn đồng ý, tôi sẽ tin vào lời hứa của bạn.\" Một nụ cười lạnh toát hiện trên môi khi họ ra hiệu về phía hai chiếc ly. \"Mối quan hệ hợp tác này có thể mang lại lợi nhuận khổng lồ đấy, $playerName.\"",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "cpmOfferTextContactUW": {
+      "en": "\"I require a steady supply of $cpm_needed units of $cpm_commodityName from a colonial administrator who is willing to ensure reliability by any means necessary. My organization would expect your operation to be set up within $cpm_missionCycles cycles. Once established, I would make monthly payments to you of $cpm_monthlyPayment credits. These would continue for $cpm_contractCycles cycles, for a total of $cpm_totalPayment credits.\"\n\n\"If you agree, I will accept you on your word,\" $heOrShe says. \"We make a good team, $playerName. Who would dare stand against such a partnership?\" $HeOrShe produces a chilling smile.",
+      "vi": "\"Tôi đòi hỏi một nguồn cung ổn định gồm $cpm_needed đơn vị $cpm_commodityName từ một quản trị viên thuộc địa sẵn sàng đảm bảo độ tin cậy bằng mọi giá. Tổ chức của tôi mong đợi cơ sở của bạn được thiết lập trong vòng $cpm_missionCycles chu kỳ. Sau khi ổn định, tôi sẽ chuyển cho bạn $cpm_monthlyPayment credits mỗi tháng. Khoản này kéo dài trong $cpm_contractCycles chu kỳ, tổng cộng $cpm_totalPayment credits.\"\n\n\"Nếu bạn đồng ý, tôi sẽ tin vào lời hứa của bạn,\" họ nói. \"Chúng ta là một cặp bài trùng tuyệt vời, $playerName. Ai dám đứng ra cản đường một liên minh như vậy chứ?\" Họ nở một nụ cười lạnh lẽo.",
+      "opts_en": [
+        "Accept",
+        "Decline"
+      ],
+      "opts_vi": [
+        "Chấp nhận",
+        "Từ chối"
+      ]
+    },
+    "CPMPirateHail": {
+      "en": "\"Captain $playerName.\" The pirate $personRank looks almost apologetic on the comm display. \"This is about the big $cpm_commodityName transport operation you're involved in. An anonymous competitor wants to send a message. Not to you, of course. You'll be dead. To the individual who hired you. I just figured I should let you know why out of professional courtesy.\"\n\n\"I mean, it's not all bad news,\" $heOrShe shrugs, \"I'm going to be paid very, very well. Enough to retire somewhere nice.\" $HeOrShe sighs wistfully, then interrupts $himOrHerself to raise a scolding finger, \"Paid on completion, mind you. So don't even think of trying to buy me off.\"",
+      "vi": "\"Thuyền trưởng $playerName.\" Viên hải tặc $personRank trên màn hình liên lạc trông gần như có vẻ ái ngại. \"Chuyện này liên quan đến phi vụ vận chuyển $cpm_commodityName cỡ lớn mà bạn đang tham gia. Một đối thủ ẩn danh muốn gửi một thông điệp. Tất nhiên không phải gửi cho bạn - bạn sẽ chết thôi. Mà là cho người đã thuê bạn. Tôi chỉ nghĩ mình nên báo rõ lý do vì phép lịch sự nghề nghiệp.\"\n\n\"Nói sao nhỉ, cũng không hẳn toàn là tin xấu,\" họ nhún vai, \"tôi sẽ được trả hậu hĩnh lắm, rất hậu hĩnh. Đủ để nghỉ hưu ở một nơi nào đó dễ chịu.\" Họ thở dài đầy tiếc nuối, rồi tự ngắt lời, giơ ngón tay lên cảnh báo: \"Nhưng tiền chỉ về khi xong việc thôi. Nên đừng nghĩ đến chuyện mua chuộc tôi.\"",
+      "opts_en": [
+        "\"I'm happy for you, truly.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Tôi thực sự mừng cho bạn đấy.\"",
+        "Im lặng"
+      ]
+    }
+  }
+}

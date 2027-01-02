@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_117",
+    "count": 21
+  },
+  "items": {
+    "gaFCProbeSwitched": {
+      "en": "A common class of probe used for research, surveying, and surveillance. There is no active transponder, but your comms officer's active ping returns an ID-packet bearing codes for the Galatia Academy.\n\nEM leakage suggests functioning subsystems, perhaps collecting telemetry for some esoteric research project.",
+      "vi": "Một loại đầu dò phổ biến chuyên dùng cho nghiên cứu, khảo sát và giám sát. Transponder không bật, nhưng tín hiệu ping chủ động từ sĩ quan liên lạc trả về một gói ID mang mã của Galatia Academy.\n\nHiện tượng rò rỉ điện từ cho thấy các hệ thống phụ vẫn đang hoạt động, có lẽ đang thu thập dữ liệu đo đạc từ xa cho một dự án nghiên cứu cao siêu nào đó.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCProbePrintHostilesText": {
+      "en": "A nearby hostile fleet is tracking your movements, preventing you from sending an EVA team to examine the probe.",
+      "vi": "Một hạm đội thù địch ở gần đang bám theo mọi di chuyển của bạn, khiến bạn không thể triển khai đội EVA để kiểm tra đầu dò.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCProbeObjectInteractionFirst": {
+      "en": "Your $shipOrFleet approaches the probe. It is not transmitting an active transponder ID, but when your comms officer performs a direct ping, the return identifies the probe as property of the Galatia Academy. This is followed by a block of legal language threatening fines and alluding to unspecified dangers inherent in tampering with said property. \n\nYou suspect that these mere words, a ghost of an EM pulse sent across cold vacuum, would dissuade few of the outer systems scavengers you've crossed paths with.",
+      "vi": "$shipOrFleet của bạn tiếp cận đầu dò. Nó không phát mã Transponder chủ động, nhưng khi sĩ quan liên lạc gửi tín hiệu ping trực tiếp, phản hồi xác nhận đầu dò này là tài sản của Galatia Academy. Kèm theo sau đó là một loạt điều khoản pháp lý dọa phạt tiền và ám chỉ những mối nguy không xác định nếu tự ý can thiệp vào tài sản trên.\n\nBạn nghĩ rằng chỉ vài dòng chữ này, một bóng ma xung điện từ gửi xuyên qua khoảng không lạnh lẽo, sẽ chẳng ngăn nổi mấy gã đào phế liệu ở các hệ sao ngoại viền mà bạn từng chạm mặt.",
+      "opts_en": [
+        "Investigate the probe",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Kiểm tra đầu dò",
+        "Rời đi"
+      ]
+    },
+    "gaFCProbeObjectInteraction": {
+      "en": "Your $shipOrFleet approaches the probe. Your comms officer performs an active transponder request and identifies the probe as property of the Galatia Academy with a serial number matching equipment assigned to Coureuse's hyperspace physics group.",
+      "vi": "$shipOrFleet của bạn tiếp cận đầu dò. Sĩ quan liên lạc gửi yêu cầu Transponder chủ động và xác nhận đầu dò thuộc sở hữu của Galatia Academy, với số seri trùng khớp thiết bị cấp cho nhóm vật lý Hyperspace của Coureuse.",
+      "opts_en": [
+        "Investigate the probe",
+        "Leave"
+      ],
+      "opts_vi": [
+        "Kiểm tra đầu dò",
+        "Rời đi"
+      ]
+    },
+    "gaFCProbeInteractionStartEmpty": {
+      "en": "Your $shipOrFleet approaches the probe. It is not transmitting an active transponder ID, and when your comms officer performs a direct transponder ping there is no return.\n\nA scan reveals unusually low mass according to the probe's specs. You order a salvage crew to deploy and investigate - carefully. ",
+      "vi": "$shipOrFleet của bạn tiếp cận đầu dò. Nó không phát mã Transponder chủ động, và khi sĩ quan liên lạc gửi ping trực tiếp thì chẳng có hồi âm nào.\n\nKết quả quét cho thấy khối lượng nhẹ bất thường so với thông số kỹ thuật. Bạn lệnh cho đội trục vớt triển khai xuống điều tra - thật cẩn trọng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCProbeEmpty1": {
+      "en": "The salvors operate a maintenance drone to make cuts in the hull at a standard access point. After the flash of plasma goes dark, the drone swivels its spotlights to reveal... nothing.\n\nThe probe hull is empty aside from dangling rough-cut ends of conduits. Someone has completely cleaned out the internal hardware chassis.\n\n\"It wasn't long ago,\" your sensors officer reports. \"Radar sweep for debris spread from intrusion incident shows minimal spread. Whoever did this, they're probably still in-system.\"\n\nIn system. With the probe hardware you need.",
+      "vi": "Các thợ trục vớt điều khiển một drone bảo trì cắt lớp vỏ ở cửa tiếp cận tiêu chuẩn. Sau khi tia lửa plasma tắt hẳn, con drone xoay đèn pha rọi vào... trống rỗng.\n\nBên trong đầu dò chẳng còn gì ngoài những đầu ống dẫn bị cắt nham nhở lơ lửng. Ai đó đã dọn sạch toàn bộ khung phần cứng bên trong.\n\n\"Chưa lâu lắm đâu,\" sĩ quan cảm biến báo cáo. \"Quét radar cho thấy mảnh vỡ từ vụ xâm nhập chưa phân tán xa. Kẻ nào làm chuyện này rất có thể vẫn đang ở trong hệ sao.\"\n\nỞ trong hệ sao này. Cùng với bộ phần cứng đầu dò mà bạn đang cần.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCProbeEmpty1Dropped": {
+      "en": "The salvors operate a maintenance drone to make cuts in the hull at a standard access point. After the flash of plasma goes dark, the drone swivels its spotlights to reveal... nothing.\n\nThe probe hull is empty aside from dangling rough-cut ends of conduits. Someone has completely cleaned out the internal hardware chassis.\n\n\"Radar sweep for debris spread from intrusion incident shows minimal spread,\" your sensors officer reports. \"Very recent. Must be the casing of the probe those scavengers looted.\"\n\nThen there's nothing more to do here.",
+      "vi": "Các thợ trục vớt điều khiển một drone bảo trì cắt lớp vỏ ở cửa tiếp cận tiêu chuẩn. Sau khi tia lửa plasma tắt hẳn, con drone xoay đèn pha rọi vào... trống rỗng.\n\nBên trong đầu dò chẳng còn gì ngoài những đầu ống dẫn bị cắt nham nhở lơ lửng. Ai đó đã dọn sạch toàn bộ khung phần cứng bên trong.\n\n\"Quét radar cho thấy mảnh vỡ từ vụ xâm nhập chưa phân tán xa,\" sĩ quan cảm biến báo cáo. \"Rất gần đây thôi. Chắc chắn là vỏ của đầu dò mà đám đào phế liệu kia đã cướp.\"\n\nVậy thì chẳng còn gì để làm ở đây nữa.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCProbe1InvestigationStart": {
+      "en": "A salvage crew is dispatched under your operations chief's watchful eye. Using codes provided by Provost Baird, the team opens the probe to install a short-range relay which allows your technicians full reign of the probe's data environment.\n\nTech reports feed active; the probe's hull is sealed with a few quick bursts of a plasma torch. Your ops chief recalls the salvage crew.",
+      "vi": "Một đội trục vớt được cử đi dưới sự giám sát chặt chẽ của chỉ huy tác chiến. Sử dụng mã truy cập do Provost Baird cung cấp, đội mở đầu dò để lắp một bộ tiếp sóng tầm ngắn, cho phép kỹ thuật viên toàn quyền truy cập môi trường dữ liệu của nó.\n\nĐường truyền báo cáo kỹ thuật đã kết nối; lớp vỏ đầu dò được hàn kín lại chỉ bằng vài lượt tia plasma nhanh gọn. Chỉ huy tác chiến thu hồi đội trục vớt.",
+      "opts_en": [
+        "Get a sitrep from the tech team"
+      ],
+      "opts_vi": [
+        "Nhận báo cáo tình hình từ đội kỹ thuật"
+      ]
+    },
+    "gaFCProbe1Investigation1": {
+      "en": "You meet your tech officer in a briefing room. They've already unfolded a portable workstation and connected a holoprojector to present findings.\n\nThe probe contains a cluster of redundant cores grouped into a small network; a holo-cloud of connected glyphs rotates slowly: navigation and stationholding thrusters; power supply and thermostability; rad sensors and civ-grade field emitters.\n\nTech finishes the overview, then with a sly smile sets half the icons aside and upscales the remaining, revealing sub-icons identifying particular research project packages. \"Now here's the good stuff,\" they say.\n\nYellow warning glyphs denote packages that do not follow the Galatia Academy specs you have on-file.",
+      "vi": "Bạn gặp sĩ quan kỹ thuật tại phòng họp giao ban. Người này đã bày sẵn một máy trạm di động và nối với máy chiếu holo để báo cáo kết quả.\n\nTàu thăm dò chứa một cụm lõi dự phòng ghép thành mạng nhỏ; đám mây holo gồm các ký hiệu liên kết xoay chậm: động cơ đẩy định hướng và giữ vị trí, bộ nguồn và hệ ổn định nhiệt, cảm biến bức xạ và bộ phát trường dân dụng.\n\nSĩ quan kỹ thuật lướt qua phần tổng quan, rồi nhoẻn miệng cười ranh ma gạt nửa số biểu tượng sang một bên và phóng to phần còn lại, lộ ra các biểu tượng phụ gắn liền với từng gói dự án nghiên cứu cụ thể. \"Đây mới là phần hay ho này,\" người đó nói.\n\nCác ký hiệu cảnh báo màu vàng đánh dấu những gói không khớp với thông số Galatia Academy mà bạn đang lưu.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCProbe1Investigation2": {
+      "en": "\"What's most interesting is... this one,\" Tech says, bringing an unknown package into focus. \"There's a modified hyperdrive core in there, the kind a very small starship might use.\" \n\nWith a few key presses and a wave, the component icon explodes out into something like a glowing circuit diagram embedded in the shadow of the probe's schematics.\n\n\"It's like a hyperwave comms relay on combat stims.\" A tone of admiration emerges, \"Beautiful work. No idea how they stabilize pulse strength on such cheap hardware.\"",
+      "vi": "\"Thứ thú vị nhất là... cái này,\" sĩ quan kỹ thuật nói, kéo một gói không rõ nguồn gốc vào tầm nhìn. \"Bên trong có một lõi hyperdrive đã độ lại, loại mà tàu vũ trụ cỡ cực nhỏ hay dùng.\"\n\nSau vài phím bấm và một cái phẩy tay, biểu tượng linh kiện bung nở thành một sơ đồ mạch phát sáng ẩn sâu trong bóng bản vẽ tàu thăm dò.\n\n\"Nó giống như trạm chuyển tiếp liên lạc hyperwave được chích thuốc kích thích chiến đấu vậy.\" Giọng người đó lộ rõ vẻ thán phục. \"Tay nghề đỉnh thật. Không hiểu họ ổn định cường độ xung kiểu gì trên đám phần cứng rẻ tiền này.\"",
+      "opts_en": [
+        "\"So who's it talking to? Where are they?\""
+      ],
+      "opts_vi": [
+        "\"Vậy nó đang liên lạc với ai? Họ ở đâu?\""
+      ]
+    },
+    "gaFCProbe1Investigation3": {
+      "en": "Tech blinks, as if this was hardly a consideration in the light of such interesting engineering. \"Um. It's not precisely a question of 'where' when we're speaking of hyperspace... \"\n\nYou give the withering look which prompts what your underlings refer to behind your back as an 'executive summary'.\n\n\"What I mean to say is, we'll need to interface with a couple more probes like this to be able to pinpoint the transmission target within hyperspectral... we need to find two more probes. Then we'll know. $PlayerSirOrMadam.\"\n\nOne down, two to go.",
+      "vi": "Sĩ quan kỹ thuật chớp mắt, như thể đó chẳng phải chuyện đáng bận tâm trước một kỹ thuật điêu luyện như vậy. \"Um. Khi nói về hyperspace thì đây không hẳn là câu hỏi 'ở đâu'...\"\n\nBạn ném ra cái nhìn lạnh ngắt khiến cấp dưới phải đưa ra thứ mà sau lưng họ vẫn gọi là 'bản tóm tắt cho sếp'.\n\n\"Ý tôi là, chúng ta cần kết nối thêm vài tàu thăm dò kiểu này nữa để định vị đích phát tin trong dải hyperspectral... chúng ta cần tìm thêm hai tàu thăm dò nữa. Khi đó sẽ biết ngay. $PlayerSirOrMadam.\"\n\nXong một cái, còn hai.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCProbe2InvestigationStart": {
+      "en": "All crews perform their job with exemplary efficiency; your salvage team reports that an interface was successfully installed, and they've handed off control to your tech team who are already investigating the probe remotely. \n\n\"Hyperwave analysis is not a merely linear process,\" your tech officer explains. \"We will need one more data set to complete the... hmm, well it isn't triangulation, but you can think of it like that if it helps. Um.\"\n\nThey clear their throat. \"Captain. $PlayerSirOrMadam.\" \n\nYou dismiss them to return to their work. Two down, one to go.",
+      "vi": "Toàn bộ thủy thủ đoàn thực hiện nhiệm vụ hết sức gọn gàng; đội trục vớt báo cáo đã lắp xong giao diện kết nối và bàn giao quyền điều khiển cho nhóm kỹ thuật, những người đang kiểm tra tàu thăm dò từ xa.\n\n\"Phân tích hyperwave không đơn thuần là quá trình tuyến tính,\" sĩ quan kỹ thuật giải thích. \"Chúng ta cần thêm một tập dữ liệu nữa để hoàn tất phép... hmm, nó không hẳn là định vị tam giác, nhưng cứ hiểu theo kiểu đó cho dễ hình dung. Um.\"\n\nNgười đó hắng giọng. \"Thuyền trưởng. $PlayerSirOrMadam.\"\n\nBạn cho họ quay lại công việc. Xong hai cái, còn một.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCProbe3InvestigationStart": {
+      "en": "This is the third time undertaking this operation so your crews know exactly what to do, and do it quickly.\n\nThe schematics of the third probe float before you in the briefing room.\n\n\"Our tinkerer has been at work,\" your tech officer explains, highlighting the ghostly specs of a highly modified miniature hyperdrive core, \"Here we see much the same setup as previous examples, but they've made a few improvements.\"",
+      "vi": "Đây đã là lần thứ ba thực hiện quy trình này nên thủy thủ đoàn của bạn thuộc lòng từng bước và làm rất nhanh.\n\nBản vẽ của tàu thăm dò thứ ba lơ lửng trước mặt bạn trong phòng họp giao ban.\n\n\"Tay thợ độ máy của chúng ta lại ra tay,\" sĩ quan kỹ thuật giải thích, đánh dấu thông số mờ ảo của một lõi hyperdrive thu nhỏ được cải biến sâu. \"Ở đây ta thấy cấu hình gần giống mấy cái trước, nhưng họ đã nâng cấp thêm một chút.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCProbe3InvestigationStart2": {
+      "en": "Tangles of inscrutably annotated component icons are highlighted.\n\n\"You can see here, and here. A collection of parts from a... a variety of sources.\" Tech skims through the holo-model, rapt.\n\n\"Some of this is officially restricted Hegemony miltech. And see here? This might be a piece of Tri-Tachyon black hardware...\"",
+      "vi": "Những chùm biểu tượng linh kiện chi chít chú thích khó hiểu được làm sáng lên.\n\n\"Nhìn ở đây này, và ở đây nữa. Một bộ sưu tập phụ tùng từ... đủ thứ nguồn.\" Sĩ quan kỹ thuật lướt mắt qua mô hình holo, say mê.\n\n\"Một số món là công nghệ quân sự hạn chế chính thức của Hegemony. Còn đây? Có khi là một mảnh phần cứng đen của Tri-Tachyon...\"",
+      "opts_en": [
+        "\"Fascinating. Conclusions?\""
+      ],
+      "opts_vi": [
+        "\"Thú vị đấy. Kết luận là gì?\""
+      ]
+    },
+    "gaFCProbeInvestigaitonWrapUp1": {
+      "en": "\"Um,\" the tech notices a certain time-sensitive implication in your voice. \"This is good. Very good. We got a much more accurate read for the meta-array, which, um.\" Frantic tapping at a TriPad. \n\n\"It looks like... an orbit somewhere in the Isirah system. Whoever is running these things, that's where their receiver is.\"",
+      "vi": "\"Um,\" sĩ quan kỹ thuật nhận ra sự sốt ruột trong giọng bạn. \"Tin này tốt. Rất tốt. Chúng ta có được chỉ số chính xác hơn nhiều cho mạng meta, mà nó... um.\" Ngón tay gõ thoăn thoắt trên TriPad.\n\n\"Có vẻ là... một quỹ đạo nào đó trong hệ Isirah. Dù ai đang điều hành mấy thứ này, bộ thu của họ nằm ở đó.\"",
+      "opts_en": [
+        "\"What would this receiver look like?\""
+      ],
+      "opts_vi": [
+        "\"Bộ thu này trông sẽ như thế nào?\""
+      ]
+    },
+    "gaFCProbeInvestigaitonWrapUp2": {
+      "en": "Your tech officer thinks for a moment.\n\n\"It wouldn't be as large as a normal comm array. There's very clever miniaturization here - fragile, yes, if stealth is the goal... Whoever built this used scavenged parts. Wild variety of sources. Maybe pirate? But more sophisticated than any pirate work I've seen.\"",
+      "vi": "Sĩ quan kỹ thuật nghĩ ngợi một lát.\n\n\"Nó sẽ không to như trạm liên lạc thường. Kỹ thuật thu nhỏ ở đây rất tinh xảo - mong manh, phải, nếu mục tiêu là tàng hình... Ai dựng ra cái này đã tận dụng đồ gom nhặt. Nguồn gốc hỗn tạp kinh khủng. Có khi là hải tặc? Nhưng tinh vi hơn bất kỳ món đồ hải tặc nào tôi từng thấy.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCProbeInvestigaitonWrapUp3": {
+      "en": "\"The receiver would show up as a neutrino source, just like any starship drive or civilian reactor. The hyperwave effects would be - well, it couldn't be placed somewhere populated, that's for sure. So this hyperwave comm relay would then tightbeam to the final receiver, whoever was listening, presumably. If we found the relay, we would know whoever is at the other end of this thing is nearby.\"\n\nStable orbit, neutrino source, uninhabited. The Isirah system.",
+      "vi": "\"Bộ thu sẽ lộ ra như một nguồn neutrino, giống bất kỳ động cơ tàu vũ trụ hay lò phản ứng dân dụng nào. Tác động hyperwave của nó - nói chung chắc chắn không thể đặt ở nơi có dân cư. Như vậy trạm chuyển tiếp hyperwave này sẽ bắn tia hẹp đến bộ thu cuối cùng, cho bất kỳ ai đang nghe lén. Nếu tìm được trạm chuyển tiếp, ta sẽ biết kẻ đứng sau thứ này ở ngay gần đó.\"\n\nQuỹ đạo ổn định, nguồn neutrino, không người ở. Hệ Isirah.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFCScavengerDefeated": {
+      "en": "Your sensors officer reports that an ejected cargo pod floating in a spray of post-battle debris contains something that matches the mission target specifications.",
+      "vi": "Sĩ quan cảm biến báo cáo một khoang hàng bị phóng ra đang trôi giữa đám mảnh vỡ sau trận đánh, bên trong có vật thể khớp với thông số mục tiêu nhiệm vụ."
+    },
+    "gaFCScavengerGreeting": {
+      "en": "The scavenger captain flickers into your comm display.\n\n\"Greetings. Pardon my presumption, but I hope all is well? It's a long way back to the core worlds my friend, and we must look after one another.\"",
+      "vi": "Hình ảnh thuyền trưởng đội trục vớt chập chờn hiện lên trên màn hình liên lạc.\n\n\"Xin chào. Thứ lỗi nếu tôi mạo muội, hy vọng mọi chuyện bên đó vẫn ổn? Đường về Core Worlds còn xa lắm, bạn hiền ạ, chúng ta phải biết nương tựa nhau mà sống.\"",
+      "opts_en": [
+        "\"Did you happen to find a probe belonging to the Galatia Academy?\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Các người có tình cờ tìm thấy một tàu thăm dò của Galatia Academy không?\"",
+        "Ngắt liên lạc"
+      ]
+    },
+    "gaFCScavengerGreetingLeaving": {
+      "en": "The scavenger captain is ignoring your comm request.",
+      "vi": "Thuyền trưởng đội trục vớt phớt lờ tín hiệu liên lạc của bạn."
+    },
+    "gaFCScavengerAsk": {
+      "en": "\"Ah...\" The scavenger looks aside to avoid your gaze. \"One finds all sorts of things out here and I, I couldn't really say if we did or not. I'd uh, have to have my assessor check the logs.\"\n\n$HeOrShe shrugs with one shoulder, \"Might take a while.\"",
+      "vi": "\"À...\" Tên trục vớt đảo mắt tránh ánh nhìn của bạn. \"Ngoài này nhặt đủ thứ linh tinh cả, tôi... tôi cũng không dám chắc có thấy hay không. Chắc phải bảo tay kiểm định bên tôi rà lại nhật ký.\"\n\nHắn nhún một bên vai. \"Chắc mất hơi lâu đấy.\"",
+      "opts_en": [
+        "\"I have all the time in the world.\"",
+        "\"Perhaps a 'donation' could help speed things along.\"",
+        "\"I'm authorized to recover Academy property- by force, if necessary.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có đủ thời gian trên đời này.\"",
+        "\"Có lẽ một khoản 'quyên góp' sẽ giúp mọi thứ nhanh hơn.\"",
+        "\"Tôi được ủy quyền thu hồi tài sản của Academy - bằng vũ lực nếu cần.\""
+      ]
+    }
+  }
+}

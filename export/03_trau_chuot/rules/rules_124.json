@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_124",
+    "count": 27
+  },
+  "items": {
+    "gaFCArchonLetMeSeeHerAvoid2": {
+      "en": "The archon's voice steadies with a cold rage that's been building for many cycles, it seems. \"I'm going to show you and whoever you represent who Laicaille really belongs to - and it's not a bunch of Kazeron gens-babies tracking dirt onto our fine station.\"",
+      "vi": "Giọng vị Archon trở nên vững vàng, mang theo cơn thịnh nộ lạnh lẽo dường như đã tích tụ qua nhiều chu kỳ. \"Tôi sẽ cho ông và bất kỳ kẻ nào đứng sau ông thấy Laicaille thực sự thuộc về ai - và đó không phải một lũ cậu ấm gens Kazeron leo lên trạm vũ trụ tinh tươm của chúng tôi mà vấy bẩn.\""
+    },
+    "gaFCArchonSuccessEnd": {
+      "en": "\"Captain. Take a shuttle. Meet me at the executive docking ring. Let's go see this Scylla Coureuse.\"\n\nThe archon doesn't await your reply before $heOrShe pounds the comms disconnect. You're left staring at the spinning crest of Laicaille Habitat's executive council.",
+      "vi": "\"Thuyền trưởng. Lấy một chiếc shuttle. Gặp tôi tại vòng cập bến điều hành. Ta đi gặp cô Scylla Coureuse nào.\"\n\nVị Archon không đợi bạn trả lời mà đập thẳng nút ngắt liên lạc. Bạn chỉ còn lại với biểu tượng đang xoay của hội đồng điều hành Laicaille Habitat.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFC_relayObjectInteraction": {
+      "en": "You could run a snoop algorithm through the message cache to find \"Scylla Coureuse\" and related keywords. Only recent messages and unencrypted stores will be accessible, but there may be useful intel, and the process is nondestructive.",
+      "vi": "Bạn có thể chạy một thuật toán nghe lén qua bộ nhớ đệm tin nhắn để tìm \"Scylla Coureuse\" và các từ khóa liên quan. Chỉ những tin nhắn gần đây và kho dữ liệu chưa mã hóa mới truy cập được, nhưng có thể có tình báo hữu ích, và quá trình này không gây hư hại gì.",
+      "opts_en": [
+        "Install and run the snoop algorithm"
+      ],
+      "opts_vi": [
+        "Cài đặt và chạy thuật toán nghe lén"
+      ]
+    },
+    "gaFC_relayPrintHostilesText": {
+      "en": "Your $shipOrFleet was recently detected - or is currently being tracked by - a nearby fleet, making a covert hack impossible.",
+      "vi": "$shipOrFleet của bạn vừa bị phát hiện - hoặc đang bị một hạm đội gần đó bám đuổi - khiến việc xâm nhập bí mật là bất khả thi.",
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaFC_relayInstallHack0": {
+      "en": "A two-spacer team rides a work drone to the relay and makes a quick hull cut to access a hard data connection. Within a minute, the snoop algorithm is set loose, the hull re-sealed, and the ops team returns.\n\nNow you wait for it to do its work.",
+      "vi": "Một đội gồm hai thủy thủ điều khiển drone công tác áp sát trạm tiếp sóng và cắt nhanh vỏ tàu để mở đường kết nối dữ liệu trực tiếp. Chỉ trong một phút, thuật toán nghe lén được thả vào hệ thống, lớp vỏ được hàn kín lại và đội tác nghiệp trở về.\n\nGiờ bạn chỉ còn việc chờ nó phát huy tác dụng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFC_relayInstallHack1": {
+      "en": "After a tense hour or so, your comms officer informs you that the snoop is complete. A team of officers and specialists proficient in techops, infosec, and comms has been analyzing the snoop's data as it has come in, and have already prepared a preliminary report.\n\n\"The team is still finishing the detailed analysis and decrypting what we can,\" your comms officer reports, \"But we've got a pretty good idea of the big picture.\"",
+      "vi": "Sau khoảng một giờ căng thẳng, sĩ quan liên lạc báo rằng quá trình nghe lén đã hoàn tất. Một đội sĩ quan và chuyên viên giỏi về techops, infosec và liên lạc đã phân tích dữ liệu ngay khi nó truyền về, và đã chuẩn bị sẵn báo cáo sơ bộ.\n\n\"Đội vẫn đang hoàn thiện phân tích chi tiết và giải mã những gì có thể,\" sĩ quan liên lạc báo cáo, \"Nhưng chúng ta đã nắm khá rõ bức tranh toàn cảnh rồi.\"",
+      "opts_en": [
+        "\"Which is?\""
+      ],
+      "opts_vi": [
+        "\"Là gì vậy?\""
+      ]
+    },
+    "gaFC_relayInstallHack2": {
+      "en": "\"It looks like most major factions and a few freelancers and underworld agents have been showing an anomalous level of activity in the Isirah system. There are plausible explanations for this of course, but what tipped us off was some sloppy infosec by a Pather infiltrator.\"\n\nHere, your comms officer pulls up a communication ID and a League ID summary.",
+      "vi": "\"Xem ra hầu hết các phe phái lớn cùng vài tay đánh thuê và đặc vụ thế giới ngầm đều có hoạt động bất thường tại hệ sao Isirah. Tất nhiên cũng có những cách giải thích hợp lý, nhưng điều khiến chúng tôi chú ý là sự cẩu thả về bảo mật thông tin của một tên thâm nhập Pather.\"\n\nNói đến đây, sĩ quan liên lạc kéo lên một mã định danh liên lạc và bản tóm tắt thẻ căn cước League.",
+      "opts_en": [
+        "\"Who am I looking at?\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang nhìn ai đây?\""
+      ]
+    },
+    "gaFC_relayInstallHack3": {
+      "en": "\"Jensen Gallegos. All the signs of a Pather infiltrator. The ID doesn't hold up to scrutiny as you can see... er, yes captain. The big picture,\" they flip through some irrelevant data logs then focus again on a series of messages sent as text, \"They slipped up here, mentioning Coureuse by name, though misspelled. That led us to discover a simple code system used by what appears to be a cell of Pathers operating on Laicaille Habitat.\"\n\nThe League ID of not-Jensen Gallegos is joined by a handful more IDs with annotated discrepancies and errors.",
+      "vi": "\"Jensen Gallegos. Đầy đủ dấu hiệu của một tên thâm nhập Pather. Mã định danh này không chịu nổi kiểm tra kỹ như thuyền trưởng thấy đấy... à, vâng, thuyền trưởng. Bức tranh toàn cảnh,\" họ lướt qua vài bản ghi dữ liệu vô nghĩa rồi tập trung trở lại vào một loạt tin nhắn văn bản, \"Chúng sơ ý ở đây, nhắc thẳng tên Coureuse dù viết sai chính tả. Điều đó giúp chúng ta phát hiện ra một hệ mã hóa đơn giản mà một nhóm Pather đang dùng để hoạt động trên Laicaille Habitat.\"\n\nThẻ căn cước League của kẻ giả danh Jensen Gallegos giờ đứng cạnh một nhóm thẻ khác đầy những điểm mâu thuẫn và sai lệch được chú thích rõ ràng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFC_relayInstallHack4": {
+      "en": "\"Lots of communication, both text and holo. They think Coureuse is on Laicaille Habitat, but they can't get close to her, and they don't think their identities will hold up to a security check. Which is correct,\" your comms officer says with a touch of pride. \"It sounds like they're asking home base to call in some big guns, whatever that might be. Or whoever.\"\n\nThe full report will be completed within the shift, but you know what you need to know: Laicaille Habitat.",
+      "vi": "\"Rất nhiều liên lạc, cả văn bản lẫn holo. Chúng nghi Coureuse đang ở Laicaille Habitat, nhưng không thể tiếp cận cô ta, và chúng cũng không nghĩ thân phận giả của mình vượt qua nổi kiểm tra an ninh. Nhận định đó hoàn toàn chính xác,\" sĩ quan liên lạc nói với một chút tự hào. \"Nghe có vẻ chúng đang xin tổng hành dinh điều vài tay cộm cán đến, bất kể đó là thứ gì. Hay là ai.\"\n\nBáo cáo đầy đủ sẽ xong trong ca trực này, nhưng bạn đã biết điều cần biết: Laicaille Habitat."
+    },
+    "gaFCLaicaileVisitOption": {
+      "opts_en": [
+        "Meet the Archon and visit the safehouse of Scylla Coureuse"
+      ],
+      "opts_vi": [
+        "Gặp Archon và thăm nhà an toàn của Scylla Coureuse"
+      ]
+    },
+    "gaFCLaicaileVisitStartText": {
+      "en": "You step off your shuttle to meet the grim-faced Archon $personLastName and $hisOrHer entourage. You are introduced to the other six members of the Laicaille Executive Council; the archon assures you of their full support, though a surreptitious eye roll by one of the council members in the back suggests that the archon's enthusiasm is not shared by all.",
+      "vi": "Bạn bước xuống shuttle để gặp Archon $personLastName với vẻ mặt nghiêm nghị cùng đoàn tùy tùng. Bạn được giới thiệu với sáu thành viên còn lại của Hội đồng Điều hành Laicaille; vị Archon khẳng định họ ủng hộ bạn hết mình, dù cái đảo mắt lén lút của một thành viên phía sau cho thấy sự nhiệt tình của vị Archon không phải ai cũng tán đồng."
+    },
+    "gaFCLaicaileVisitStartAlamangYes": {
+      "en": "The archon's eyes find the package of krill paste tucked under one of your arms (Sub-Kay brand, blue-bar special). $HeOrShe raises an eyebrow but makes no comment.",
+      "vi": "Ánh mắt vị Archon rơi vào gói bột krill kẹp dưới nách bạn (nhãn hiệu Sub-Kay, bản đặc biệt vạch xanh). Vị Archon khẽ nhướng mày nhưng không bình luận gì."
+    },
+    "gaFCLaicailleVisit1": {
+      "en": "Archon $personLastName speaks a quiet word into $hisOrHer commband and a small squad of diversely equipped Laicaille militia appears. \n\n\"Captain, let's go see that safehouse,\" $heOrShe says, and turns to lead your party toward a station transport shaft.",
+      "vi": "Archon $personLastName nói khẽ vài lời vào vòng liên lạc, và một tiểu đội dân quân Laicaille trang bị đủ kiểu lập tức xuất hiện.\n\n\"Thuyền trưởng, ta đi xem cái nhà an toàn đó thôi,\" vị Archon nói rồi quay người dẫn cả đoàn về phía trục vận chuyển của trạm.",
+      "opts_en": [
+        "Follow the archon"
+      ],
+      "opts_vi": [
+        "Đi theo Archon"
+      ]
+    },
+    "gaFCLaicailleVisit2": {
+      "en": "The safehouse is a low-rent commercial warehouse in a medium-security volume of this station ring. The thin bulkheads leave you just within earshot of the thudding bass of the twilit entertainment concourse a couple sections over. \n\nAs a score of officials and station militia approach the entrance of the safehouse - a standard cargo lock - a trio of lounging League agents leap to their feet.",
+      "vi": "Nhà an toàn hóa ra là một nhà kho thương mại giá rẻ nằm trong khu vực an ninh trung bình của vòng trạm này. Những vách ngăn mỏng tang chỉ đủ để âm thanh bass đập thình thịch từ khu phố giải trí lờ mờ cách đó vài phân khu dội thẳng vào tai.\n\nKhi khoảng hai chục quan chức và dân quân trạm tiến đến lối vào nhà an toàn - một cửa khóa hàng hóa tiêu chuẩn - ba đặc vụ League đang lười biếng nghỉ ngơi giật mình bật dậy.",
+      "opts_en": [
+        "Watch what happens"
+      ],
+      "opts_vi": [
+        "Quan sát diễn biến"
+      ]
+    },
+    "gaFCLaicailleVisit3": {
+      "en": "The station archon strides forward, and channeling the resentment you stoked, harangues the League agents for endangering the station, stomping on the rights of League citizenry, and above all gross incompetence. \n\nThe young Kazeronian agent in command wipes a drop of sweat from their forehead, \"Archon, we've got this. League security demands-\"\n\n\"No, you don't got this. This operation is riddled with leaks,\" the archon glances briefly at you, \"And your meltdown of an operation is a direct threat to our security. Laicaille Habitat is exerting its sovereign rights in this matter as of now, with the full support of the executive council.\"",
+      "vi": "Vị Archon trạm bước lên trước, trút hết nỗi ấm ức mà bạn đã khơi dậy, xối xả quở trách các đặc vụ League vì đã đẩy trạm vào nguy hiểm, chà đạp lên quyền lợi của công dân League, và trên hết là sự bất tài tột cùng.\n\nViên đặc vụ trẻ tuổi người Kazeron nắm quyền chỉ huy quệt một giọt mồ hôi trên trán: \"Archon, chúng tôi đang kiểm soát tình hình. An ninh của League đòi hỏi-\"\n\n\"Không, các người không kiểm soát được gì cả. Chiến dịch này đầy lỗ hổng,\" vị Archon liếc nhanh sang bạn, \"Và sự sụp đổ của chiến dịch các người là mối đe dọa trực tiếp đến an ninh của chúng tôi. Laicaille Habitat chính thức thực thi quyền tự chủ trong vấn đề này kể từ giây phút này, với sự ủng hộ tuyệt đối của hội đồng điều hành.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaFCLaicailleVisit4": {
+      "en": "The League agent lowers their wavering pistol, and at that, the flanking agents lose the strength of their composure. \n\nThe archon takes the agent's pistol, checks the safety, then shoves the agent away, leading you to the airlock. The control panel gives way to executive override codes, and the archon motions for you to pass through the armored doorway.",
+      "vi": "Tên đặc vụ của League hạ khẩu súng ngắn đang run rẩy xuống; thấy vậy, những tên đi cạnh cũng mất hẳn vẻ bình tĩnh.\n\nVị archon giật lấy khẩu súng, kiểm tra chốt an toàn, rồi đẩy tên đặc vụ sang một bên và dẫn bạn tới khoang điều áp. Bảng điều khiển mở ra theo mã vượt quyền điều hành, và vị archon ra hiệu cho bạn bước qua cánh cửa bọc thép.",
+      "opts_en": [
+        "Enter the airlock"
+      ],
+      "opts_vi": [
+        "Bước vào khoang điều áp"
+      ]
+    },
+    "gaFCLaicailleVisit4b": {
+      "en": "A woman stands before you, holding a datapad, looking quizzically at the newcomers.\n\nYou look around the dark space, taking in the shadowy equipment racks, humming machines, and cargo crates. A small zero-G style hab pod in the corner must be her domestic space.",
+      "vi": "Một người phụ nữ đứng trước mặt bạn, tay cầm chiếc datapad, nhìn những kẻ mới đến đầy nghi hoặc.\n\nBạn đưa mắt quan sát căn phòng tối tăm: những giá thiết bị chìm trong bóng râm, máy móc rè rè hoạt động và các thùng hàng xếp chồng. Một khoang sinh hoạt nhỏ kiểu không trọng lực ở góc phòng hẳn là chỗ ở của cô ta.",
+      "opts_en": [
+        "\"Scylla Coureuse, I presume.\""
+      ],
+      "opts_vi": [
+        "\"Scylla Coureuse, nếu tôi không nhầm.\""
+      ]
+    },
+    "gaFCLaicailleVisit5": {
+      "en": "\"Yes. That's me,\" she says cautiously. \"And... Archon $personLastName. This is unexpected. To what do I owe the honor?\"\n\nThe archon nods toward you, \"Captain $playerName. Who has a way of poking around in other people's business. Now it's your turn.\"",
+      "vi": "\"Phải. Là tôi đây,\" cô ta nói đầy cảnh giác. \"Và... Archon $personLastName. Thật bất ngờ. Cơn gió nào đưa ngài tới đây vậy?\"\n\nVị archon hất hàm về phía bạn, \"Thuyền trưởng $playerName. Một người rất thích xỏ mũi vào chuyện thiên hạ. Giờ đến lượt hai người.\""
+    },
+    "gaFCLaicailleVisit5Alamang": {
+      "en": "Coureuse spots the package of krill paste under your arm. \"Is that... Sub-Kay blue-bar? Where- how did you-\"",
+      "vi": "Coureuse bắt gặp gói bột nhuyễn thể kẹp dưới nách bạn. \"Kia có phải... thanh xanh Sub-Kay không? Sao- bạn kiếm đâu ra-\"",
+      "opts_en": [
+        "\"A gift from Elissa.\""
+      ],
+      "opts_vi": [
+        "\"Quà từ Elissa.\""
+      ]
+    },
+    "gaFCLaicailleVisit5Alamang2": {
+      "en": "Coureuse breaks into a smile of genuine joy.\n\n\"Of course! We always talked about how bad it smelled, but nothing is as good.\" She takes it, almost caressing the plastic while lost in some memory. She returns to herself with a start, \"Oh, I'm sorry, just. Old times.\" She puts the package on a workbench, \"Please, explain. Why are you here?\"",
+      "vi": "Coureuse nở một nụ cười rạng rỡ đầy niềm vui chân thành.\n\n\"Tất nhiên rồi! Chúng tôi lúc nào cũng kêu nó hôi rình, nhưng chẳng có gì ngon bằng.\" Cô ta đón lấy gói quà, gần như vuốt ve lớp vỏ nhựa trong lúc đắm chìm vào ký ức xưa cũ. Rồi cô ta giật mình trở về thực tại, \"Ồ, tôi xin lỗi, chỉ là... chuyện cũ thôi.\" Cô ta đặt gói bột lên bàn làm việc, \"Xin hãy giải thích đi. Sao bạn lại tới đây?\"",
+      "opts_en": [
+        "\"I have a message for you.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có tin nhắn cho cô.\""
+      ]
+    },
+    "gaFCLaicailleVisit5AlamangNo": {
+      "opts_en": [
+        "\"I have a message for you.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có tin nhắn cho cô.\""
+      ]
+    },
+    "gaFCLaicailleVisit6": {
+      "en": "Archon $personLastName eyes you, a nonverbal inquiry about whether $heOrShe is intruding, and concludes that $heOrShe is.\n\n\"I'll let you two speak privately. Citizen Coureuse, I am informing you that you are now under the direct protection of the Laicaille Executive Council. We shall ensure your safety on this station, and,\" $heOrShe casts a glance back at the League agents, \"And ensure your right to freedom of movement as per the Persean League Charter.\" \n\nAs if just remembering its existence, the archon slips the League agent's pistol into $hisOrHer belt, nods, and steps toward the ongoing shouting match back in the airlock.  \n\n\"Baird wants me back, doesn't she.\" Coureuse crosses her arms.",
+      "vi": "Archon $personLastName nhìn bạn, một cái liếc thầm hỏi xem mình có đang làm phiền không, rồi tự kết luận là có.\n\n\"Tôi sẽ để hai người nói chuyện riêng. Công dân Coureuse, tôi xin thông báo rằng giờ đây cô nằm dưới sự bảo hộ trực tiếp của Laicaille Executive Council. Chúng tôi sẽ đảm bảo an toàn cho cô trên trạm này, và,\" vị archon liếc ngược lại đám đặc vụ League, \"cũng như đảm bảo quyền tự do đi lại của cô theo đúng Persean League Charter.\"\n\nNhư thể chợt nhớ ra sự tồn tại của nó, vị archon nhét khẩu súng của tên đặc vụ League vào thắt lưng, gật đầu, rồi tiến về phía cuộc cãi vã vẫn đang ồn ào trong khoang điều áp.\n\n\"Baird muốn tôi quay về, đúng không.\" Coureuse khoanh tay.",
+      "opts_en": [
+        "Give her Baird's message on your datapad"
+      ],
+      "opts_vi": [
+        "Đưa tin nhắn của Baird trên datapad cho cô ta"
+      ]
+    },
+    "gaFCLaicailleVisit7": {
+      "en": "You pass the datapad to Coureuse, and she takes it to a chair set at a workstation a few meters away, activating a privacy field that dulls the sound and blurs her image.",
+      "vi": "Bạn chuyển chiếc datapad cho Coureuse. Cô ta mang nó đến chiếc ghế cạnh trạm làm việc cách đó vài mét, kích hoạt trường riêng tư giúp làm dịu âm thanh và làm mờ hình ảnh của mình.",
+      "opts_en": [
+        "Wait",
+        "Look around"
+      ],
+      "opts_vi": [
+        "Chờ đợi",
+        "Quan sát xung quanh"
+      ]
+    },
+    "gaFCLaicailleVisit8": {
+      "en": "You hear muffled speech, Baird's tone is unmistakable. The indistinct outline of Coureuse is still, listening. Then, when Baird's speech ends, it slumps in the chair as if all will had been drained away.",
+      "vi": "Bạn nghe thấy tiếng nói nhỏ đứt quãng, âm điệu của Baird không thể lẫn đi đâu được. Bóng dáng mờ ảo của Coureuse ngồi bất động, chăm chú lắng nghe. Rồi khi lời nhắn của Baird kết thúc, cô ta chùng hẳn xuống ghế như thể mọi ý chí đều đã bị rút cạn."
+    },
+    "gaFCLaicailleVisit8b": {
+      "en": "You turn to examine the workshop: racks of sub-AI processing cores sleep in coolant cradles, festooned with wires. An agrav-equipped overhead winch holds a machine casing in safety locks above a macroassembler with its modular components exposed. The workbench nearby holds several multipurpose engineering arms hovering over some device, its innards arranged like an exploded engineering diagram.",
+      "vi": "Bạn quay sang quan sát xưởng làm việc: những giá lõi xử lý sub-AI nằm im trong khay làm mát, chằng chịt dây dẫn. Một tời treo có chống trọng lực giữ chặt vỏ máy trong khóa an toàn phía trên máy lắp ráp vi mô đang phơi bày các cụm mô-đun. Trên bàn bên cạnh, vài cánh tay kỹ thuật đa năng lơ lửng quanh một thiết bị có ruột gan được bày ra như bản vẽ kỹ thuật tách lớp."
+    },
+    "gaFCLaicailleVisit9": {
+      "en": "A couple minutes later, the privacy field collapses and Coureuse emerges. She looks tired.\n\nShe hands the datapad back to you, and says \"I'll come with you.\"",
+      "vi": "Vài phút sau, trường riêng tư tắt hẳn và Coureuse bước ra. Trông cô ta mệt mỏi.\n\nCô ta trả lại chiếc datapad cho bạn rồi nói, \"Tôi sẽ đi cùng bạn.\"",
+      "opts_en": [
+        "\"Great. Let's go.\"",
+        "\"What did Baird say?\""
+      ],
+      "opts_vi": [
+        "\"Tuyệt. Đi thôi.\"",
+        "\"Baird đã nói gì vậy?\""
+      ]
+    },
+    "gaFCLaicailleVisit10": {
+      "en": "Coureuse looks at you with eyes hardened, and gives an ironic half-smile. \"Baird always gets her way, didn't you know?\"",
+      "vi": "Coureuse nhìn bạn với ánh mắt cứng rắn, nở một nụ cười nửa miệng đầy mỉa mai. \"Baird lúc nào chẳng đạt được thứ bà ta muốn, bạn không biết à?\"",
+      "opts_en": [
+        "\"Well. Let's go, then.\""
+      ],
+      "opts_vi": [
+        "\"Thôi được. Vậy ta đi thôi.\""
+      ]
+    }
+  }
+}

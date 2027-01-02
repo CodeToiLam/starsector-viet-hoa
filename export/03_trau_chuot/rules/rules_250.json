@@ -1,0 +1,326 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_250",
+    "count": 40
+  },
+  "items": {
+    "sdtuMercGreetingGotDebris": {
+      "en": "The comms open with a soft chime.\n\n\"Independent $shipOrFleet,\" the merc says in a perfunctory monotone, \"I have been contracted to destroy any ship or fleet,\" $heOrShe pauses politely so you may understand that you are just such a ship or fleet, \"-which interferes with the debris field you just plundered. This communication is made not as a negotiation, but simply a matter of professional courtesy.\"\n\n$HeOrShe produces a perfectly bland customer-service smile then hits the comms cut-off.",
+      "vi": "Kênh liên lạc mở ra kèm tiếng chuông nhẹ.\n\n\"$shipOrFleet độc lập,\" tay lính đánh thuê cất giọng đều đều máy móc, \"tôi được thuê để tiêu diệt bất kỳ con tàu hay hạm đội nào,\" người đó ngừng lại đầy lịch sự để bạn hiểu rằng bạn chính là con tàu hay hạm đội ấy, \"-can thiệp vào bãi mảnh vỡ mà ngài vừa cướp phá. Cuộc gọi này không phải để thương lượng, mà chỉ đơn thuần là phép lịch sự nghề nghiệp.\"\n\nNgười đó nặn ra một nụ cười chăm sóc khách hàng vô hồn hoàn hảo rồi bấm nút ngắt liên lạc.",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "sdtuMercGreetingGotDebrisHeg": {
+      "en": "The comms open with a soft chime.\n\n\"Independent $shipOrFleet,\" the merc says in a perfunctory monotone, \"I have been contracted to destroy any ship or fleet which interferes with the debris field you just salvaged. This communication is not a negotiation, but rather-\" \n\nThe merc pauses, lifting a finger to $hisOrHer ear as if being told something on a private channel.\n\n\"You are $playerName,\" $heOrShe says, looking at you anew. \"Commissioned auxiliary of the Hegemony.\"",
+      "vi": "Kênh liên lạc mở ra kèm tiếng chuông nhẹ.\n\n\"$shipOrFleet độc lập,\" tay lính đánh thuê cất giọng đều đều máy móc, \"tôi được thuê để tiêu diệt bất kỳ con tàu hay hạm đội nào can thiệp vào bãi mảnh vỡ mà ngài vừa trục vớt. Cuộc gọi này không phải để thương lượng, mà đúng hơn là-\"\n\nTay lính đánh thuê khựng lại, đưa một ngón tay lên tai như đang nghe ai đó báo tin qua kênh riêng.\n\n\"Ngài là $playerName,\" người đó nói, nhìn bạn bằng ánh mắt hoàn toàn khác. \"Sĩ quan dự bị mang giấy ủy nhiệm của Hegemony.\"",
+      "opts_en": [
+        "\"I am.\"",
+        "\"May I assume that this fact changes your disposition?\""
+      ],
+      "opts_vi": [
+        "\"Đúng vậy.\"",
+        "\"Tôi có thể cho rằng sự thật này làm thay đổi thái độ của anh chứ?\""
+      ]
+    },
+    "sdtuMercGreetingGotDebrisHeg2a": {
+      "en": "\"You may,\" $heOrShe admits, almost embarrassed.",
+      "vi": "\"Ngài có thể cho là vậy,\" người đó thừa nhận, giọng gần như ngượng ngùng."
+    },
+    "sdtuMercGreetingGotDebrisHeg2": {
+      "en": "\"My apologies, captain. I have specific orders not to interfere with your activities, and,\" $heOrShe double-checks a datapad, \"It seems I am to, um, render assistance insofar as it does not compromise my mission.\"\n\n\"You've put me in an awkward spot,\" the merc rubs $hisOrHer brow.  \"But I suppose I must simply let you go. Bright burns?\"",
+      "vi": "\"Xin lỗi ngài, thuyền trưởng. Tôi có lệnh cụ thể không được cản trở hoạt động của ngài, và,\" người đó kiểm tra lại bảng dữ liệu, \"có vẻ tôi còn phải, ừm, hỗ trợ chừng nào không làm lộ nhiệm vụ của mình.\"\n\n\"Ngài đẩy tôi vào thế kẹt rồi đấy,\" tay lính đánh thuê xoa trán. \"Nhưng chắc tôi đành để ngài đi thôi. Cháy sáng lên nhé?\"",
+      "opts_en": [
+        "\"Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Cháy sáng lên nhé.\""
+      ]
+    },
+    "sdtuMercGreetingGotDebrisHeg2b": {
+      "en": "\"My apologies, captain. I have specific orders not to interfere with your activities, and,\" $heOrShe double-checks a datapad, \"It seems I am to, um, render assistance insofar as it does not compromise my mission.\"\n\n\"Ah, there was one more thing,\" the merc rubs $hisOrHer brow. \"Oh yes. You should visit the Ragnar Complex, in the Valhalla system. Great opportunities for someone like... you.\" $HeOrShe pauses, eyes fixed and unblinking to ensure that you got the message.\n\nThat accomplished, $heOrShe transitions to a thin smile, as if this business was concluded to everyone's satisfaction. \"Bright burns,\" $heOrShe says.",
+      "vi": "\"Xin lỗi ngài, thuyền trưởng. Tôi có lệnh cụ thể không được cản trở hoạt động của ngài, và,\" người đó kiểm tra lại bảng dữ liệu, \"có vẻ tôi còn phải, ừm, hỗ trợ chừng nào không làm lộ nhiệm vụ của mình.\"\n\n\"À, còn một chuyện nữa,\" tay lính đánh thuê xoa trán. \"Phải rồi. Ngài nên ghé thăm Khu phức hợp Ragnar ở hệ Valhalla. Cơ hội tuyệt vời cho một người như... ngài đấy.\" Người đó ngừng lại, ánh mắt ghim chặt không chớp để chắc chắn bạn đã hiểu thông điệp.\n\nXong xuôi, người đó chuyển sang một nụ cười mỉm mỏng manh như thể mọi việc đã kết thúc êm đẹp cho cả đôi bên. \"Cháy sáng lên nhé,\" người đó nói.",
+      "opts_en": [
+        "\"Explain your meaning- why Ragnar Complex?\"",
+        "\"Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Nói rõ xem - tại sao lại là Khu phức hợp Ragnar?\"",
+        "\"Cháy sáng lên nhé.\""
+      ]
+    },
+    "sdtuMercSeeRao": {
+      "en": "As you begin to speak, the link has already been terminated.",
+      "vi": "Ngay khi bạn vừa mở lời, đường truyền đã bị ngắt."
+    },
+    "sdtuMacarioNewsEnd": {
+      "en": "He wastes no time with greetings or posturing.\n\n\"I would not be so naive to ask you to delete your copy of this data,\" Macario says with inhuman calm. \"I'm sure your people are quite capable of creating a thorough charade of compliance.\"",
+      "vi": "Gã chẳng buồn phí thời gian chào hỏi hay làm màu.\n\n\"Tôi không ngây thơ đến mức yêu cầu ngài xóa bản sao dữ liệu này đi đâu,\" Macario nói bằng giọng điềm tĩnh đến rợn người. \"Tôi chắc người của ngài thừa sức diễn trọn một màn kịch tuân thủ hoàn hảo.\"",
+      "opts_en": [
+        "\"What happened to Perseus?\"",
+        "\"Who are these seven Andradas?\"",
+        "\"Are these the heirs of Andrada? Only six left.\"",
+        "\"I appreciate you not wasting my time. So was Perseus your doing?\"",
+        "\"My silence is very much for sale.\""
+      ],
+      "opts_vi": [
+        "\"Chuyện gì đã xảy ra với Perseus?\"",
+        "\"Bảy người mang họ Andrada này là ai?\"",
+        "\"Đây là những người thừa kế của Andrada sao? Chỉ còn lại sáu người.\"",
+        "\"Tôi đánh giá cao vì ông không làm mất thời gian của tôi. Vậy vụ Perseus là do ông làm à?\"",
+        "\"Sự im lặng của tôi hoàn toàn có thể mua được đấy.\""
+      ]
+    },
+    "sdtuNewsEndWhat": {
+      "en": "Macario stares unblinking. \"Have I so underestimated you?\"",
+      "vi": "Macario nhìn chằm chằm không chớp mắt. \"Chẳng lẽ tôi đã đánh giá thấp ngài đến thế sao?\""
+    },
+    "sdtuNewsEndWho": {
+      "en": "\"Andrada, of course.\" Macario simply raises an eyebrow, \"I thought that was obvious.\"",
+      "vi": "\"Là Andrada chứ ai nữa.\" Macario chỉ đơn giản nhướn một bên mày, \"Tôi tưởng chuyện đó quá rõ ràng rồi.\""
+    },
+    "sdtuNewsEndHeirs": {
+      "en": "\"On so few the future hangs, captain,\" Macario says hollowly, unblinking.",
+      "vi": "\"Cả tương lai lại treo lơ lửng trên số ít ỏi đến vậy, thuyền trưởng à,\" Macario nói bằng giọng rỗng tuếch, mắt không chớp."
+    },
+    "sdtuNewsEndOnlySix": {
+      "en": "\"Tragic,\" Macario says automatically. \"Isn't it.\"",
+      "vi": "\"Thật bi thương,\" Macario đáp như cái máy. \"Phải không nào.\""
+    },
+    "sdtuNewsEndYourDoing": {
+      "en": "\"You wound me with the accusation, captain,\" Macario says with a hint of cold amusement.",
+      "vi": "\"Lời buộc tội đó làm tôi tổn thương đấy, thuyền trưởng,\" Macario nói với thoáng vẻ thích thú lạnh lẽo."
+    },
+    "sdtuNewsEndSale": {
+      "en": "\"Naturally,\" Macario says, taking a moment to tap at a datapad.",
+      "vi": "\"Tất nhiên rồi,\" Macario nói, dành một lát gõ lên bảng dữ liệu."
+    },
+    "sdtuNewsEndOptions": {
+      "en": "\"There will come a time soon when decisions must be made, dear captain,\" he takes a moment to tap at a datapad.\n\n\"I trust you have gained some appreciation for my... generous leadership style.\"",
+      "vi": "\"Sẽ sớm đến lúc phải đưa ra những quyết định, thuyền trưởng thân mến,\" gã dừng lại một chút để gõ lên bảng dữ liệu.\n\n\"Tôi tin ngài đã phần nào cảm nhận được phong cách lãnh đạo... hào phóng của tôi.\"",
+      "opts_en": [
+        "\"What are you loyal to, Macario?\"",
+        "\"You mentioned 'advanced spacecraft hull' in a previous conversation...\""
+      ],
+      "opts_vi": [
+        "\"Ông trung thành với thứ gì vậy, Macario?\"",
+        "\"Trong lần nói chuyện trước ông có nhắc tới 'thân tàu vũ trụ tối tân'...\""
+      ]
+    },
+    "sdtuNewsEndOptionsSD": {
+      "en": "\"There will come a time soon when decisions must be made, dear captain,\" he takes a moment to tap at a datapad.\n\n\"I trust you have gained some appreciation for my... generous leadership style.\"",
+      "vi": "\"Sẽ sớm đến lúc phải đưa ra những quyết định, thuyền trưởng thân mến,\" gã dừng lại một chút để gõ lên bảng dữ liệu.\n\n\"Tôi tin ngài đã phần nào cảm nhận được phong cách lãnh đạo... hào phóng của tôi.\"",
+      "opts_en": [
+        "\"I serve the Sindrian Diktat. Glory to the Supreme Executor!\"",
+        "\"What are you loyal to, Macario?\"",
+        "\"You mentioned 'advanced spacecraft hull' in a previous conversation...\""
+      ],
+      "opts_vi": [
+        "\"Tôi phụng sự Sindrian Diktat. Vinh quang cho Đấng Chấp chính Tối cao!\"",
+        "\"Ông trung thành với thứ gì vậy, Macario?\"",
+        "\"Trong lần nói chuyện trước ông có nhắc tới 'thân tàu vũ trụ tối tân'...\""
+      ]
+    },
+    "sdtuNewsEndHullEagle": {
+      "en": "\"Did I?\" He chuckles. \"Mercenary to the end eh? I'll have arrangements made.\"\n\n\"I am so pleased that you value what I can provide. This will be important, and soon.\"",
+      "vi": "\"Tôi có nói thế à?\" Gã cười khẽ. \"Đúng chất lính đánh thuê tới phút chót nhỉ? Tôi sẽ cho thu xếp.\"\n\n\"Tôi rất hài lòng khi ngài biết trân trọng những gì tôi có thể cung cấp. Điều này sẽ rất quan trọng, và sớm thôi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuNewsEndHull": {
+      "en": "\"Did I?\" He chuckles. \"Mercenary to the end eh? I'll have arrangements made.\"\n\n\"I am so pleased that you value what I can provide. This will be important, and soon.\"",
+      "vi": "\"Tôi có nói thế à?\" Gã cười khẽ. \"Đúng chất lính đánh thuê tới phút chót nhỉ? Tôi sẽ cho thu xếp.\"\n\n\"Tôi rất hài lòng khi ngài biết trân trọng những gì tôi có thể cung cấp. Điều này sẽ rất quan trọng, và sớm thôi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuNewsEndLoyal": {
+      "en": "\"Power, of course. I'm just like you.\"\n\n He slowly rubs his hands together, watching.\n\n\"Don't bother denying it.\"",
+      "vi": "\"Quyền lực, tất nhiên rồi. Tôi cũng giống hệt ngài thôi.\"\n\nGã chậm rãi xoa hai tay vào nhau, quan sát.\n\n\"Đừng mất công chối làm gì.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuNewsEndGlory": {
+      "en": "\"Yes, glory to all of that. Of course,\" he says quickly.\n\n\"You are simply... the perfect specimen to serve the Supreme Executor.\"\n\nA mix of expressions crosses his face as he continues to examine you, like something he found but did not expect. Then, like a phase-shift, he is suddenly calm.",
+      "vi": "\"Phải, vinh quang cho tất cả những thứ đó. Dĩ nhiên rồi,\" gã đáp vội.\n\n\"Ngài đơn giản là... hình mẫu hoàn hảo để phụng sự Đấng Chấp chính Tối cao.\"\n\nMột loạt biểu cảm đan xen thoáng qua gương mặt gã khi tiếp tục săm soi bạn, như thể tìm thấy thứ gì đó ngoài dự liệu. Rồi, tựa một cú dịch chuyển pha, gã đột ngột trở lại điềm tĩnh.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "sdtuReturnNewsEnd": {
+      "en": "His eyes open wide, \"Don't you see it, captain? I have no need to emblazon my face upon history. Merely... \" he grows quiet, \"Mm, to direct it. Correct it. Trim the loose ends which hold us back, tie us down.\"\n\n\"That is all captain,\" he says, re-asserting a mask of calm. \"For now. I'm sure we shall speak again soon.\"\n\nThe comms cut to the crest of the Sindrian Diktat internal security ministry.",
+      "vi": "Mắt gã mở lớn, \"Ngài không thấy sao, thuyền trưởng? Tôi chẳng cần khắc mặt mình lên sử sách. Chỉ cần...\" giọng gã hạ thấp, \"Ừm, định hướng nó. Chỉnh đốn nó. Cắt tỉa những mối rối đang níu chân, trói buộc chúng ta.\"\n\n\"Thế thôi, thuyền trưởng,\" gã nói, đeo lại chiếc mặt nạ điềm tĩnh. \"Tạm thời là vậy. Tôi chắc chúng ta sẽ sớm nói chuyện lại.\"\n\nKênh liên lạc chuyển sang hình huy hiệu Bộ An ninh Nội bộ Sindrian Diktat.",
+      "opts_en": [
+        "Close the comm-link"
+      ],
+      "opts_vi": [
+        "Đóng kênh liên lạc"
+      ]
+    },
+    "devAnhStartOption": {
+      "opts_en": [
+        "DEV start \"Passage to Volturn\" / ANH"
+      ],
+      "opts_vi": [
+        "DEV bắt đầu \"Passage to Volturn\" / ANH"
+      ]
+    },
+    "anhCantinaAskStartCap": {
+      "en": "The old man looks like a hermit who's been living out in the wastes for countless cycles. His robes are dusty, his skin creased and tanned.\n\nHe smiles mysteriously as you approach, and you can see he is accompanied by a mop-haired kid, a youth of not yet 20 cycles.\n\n\"I have a feeling that you're not the captain we're looking for,\" he says amiably. \"Your $shipOrFleet is far too large. We seek simple transport, not a warfleet.\"\n\nWith that, he puts his hands together and gives a nod, almost a bow.",
+      "vi": "Ông lão trông như một ẩn sĩ đã sống ngoài vùng hoang mạc suốt vô số chu kỳ. Áo choàng phủ đầy bụi, làn da rám nắng hằn sâu nếp nhăn.\n\nÔng mỉm cười đầy bí ẩn khi bạn tiến lại gần, và bạn thấy đi cùng ông là một cậu thanh niên tóc xù, mới chưa đầy 20 chu kỳ tuổi.\n\n\"Tôi có linh cảm rằng bạn không phải vị thuyền trưởng mà chúng tôi đang tìm,\" ông ôn tồn nói. \"$shipOrFleet của bạn quá lớn. Chúng tôi chỉ cần một chuyến đi đơn giản, không phải một hạm đội chiến tranh.\"\n\nNói rồi, ông chắp hai tay lại và khẽ gật đầu, gần như cúi chào.",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quán bar"
+      ]
+    },
+    "anhCantinaAskStart": {
+      "en": "The old man looks like a hermit who's been living out in the wastes for countless cycles. His robes are dusty, his skin creased and tanned.\n\nHe smiles mysteriously as you approach, and speaks both to you and the mop-haired kid, more a youth of not yet 20 cycles.\n\n\"I have a good feeling about this one.\"",
+      "vi": "Ông lão trông như một ẩn sĩ đã sống ngoài vùng hoang mạc suốt vô số chu kỳ. Áo choàng phủ đầy bụi, làn da rám nắng hằn sâu nếp nhăn.\n\nÔng mỉm cười đầy bí ẩn khi bạn tiến lại gần, rồi lên tiếng với cả bạn lẫn cậu thanh niên tóc xù, trông còn chưa đầy 20 chu kỳ tuổi.\n\n\"Tôi có linh cảm tốt về người này đấy.\""
+    },
+    "anhCantinaAskAccept": {
+      "opts_en": [
+        "\"Okay, you have a deal.\""
+      ],
+      "opts_vi": [
+        "\"Được thôi, thành giao.\""
+      ]
+    },
+    "anhCantinaAskTransport": {
+      "opts_en": [
+        "\"Let me guess- you need transport, no need to involve the authorities.\""
+      ],
+      "opts_vi": [
+        "\"Để tôi đoán nhé - ông cần một chuyến đi không có sự nhúng tay của nhà chức trách.\""
+      ]
+    },
+    "anhCantinaAskFeelings": {
+      "opts_en": [
+        "\"I'd be careful about trusting your feelings around here, old man.\""
+      ],
+      "opts_vi": [
+        "\"Tôi khuyên ông đừng quá tin vào linh cảm của mình ở chốn này, ông lão ạ.\""
+      ]
+    },
+    "anhCantinaAskRobot": {
+      "opts_en": [
+        "\"What's with the robot, got some kind of AI in there?\""
+      ],
+      "opts_vi": [
+        "\"Con robot kia là sao, bên trong có lắp AI nào không đấy?\""
+      ]
+    },
+    "anhCantinaAskTerroristA": {
+      "opts_en": [
+        "\"If you're some kind of terrorist, I don't want to know.\""
+      ],
+      "opts_vi": [
+        "\"Nếu ông là hạng khủng bố nào đó thì tôi không muốn biết đâu.\""
+      ]
+    },
+    "anhCantinaAskTerroristB": {
+      "opts_en": [
+        "\"If you're some kind of terrorist, I want to know.\""
+      ],
+      "opts_vi": [
+        "\"Nếu ông là hạng khủng bố nào đó thì tôi muốn biết rõ.\""
+      ]
+    },
+    "anhCantinaAskTerroristC": {
+      "opts_en": [
+        "\"If you're some kind of terrorist, I want to charge more.\""
+      ],
+      "opts_vi": [
+        "\"Nếu ông là hạng khủng bố nào đó thì tôi đòi thêm tiền đấy.\""
+      ]
+    },
+    "anhCantinaAskTerroristD": {
+      "opts_en": [
+        "\"It's probably best that I not ask.\""
+      ],
+      "opts_vi": [
+        "\"Chắc tốt hơn hết là tôi không nên hỏi.\""
+      ]
+    },
+    "anhCantinaDenyHot": {
+      "opts_en": [
+        "\"The job sounds too hot for me. Find another captain.\""
+      ],
+      "opts_vi": [
+        "\"Vụ này nghe có vẻ quá nóng tay. Tìm thuyền trưởng khác đi.\""
+      ]
+    },
+    "ankCantinaDeny": {
+      "opts_en": [
+        "\"Not worth my time. Find someone else.\""
+      ],
+      "opts_vi": [
+        "\"Không đáng tốn thời gian của tôi. Tìm người khác đi.\""
+      ]
+    },
+    "anhCantinaTransport": {
+      "en": "\"You are quite correct, captain,\" the old man says. \"You shall be paid 10,000 credits upon arrival in Volturn, in the Askonia system. It is as you say: we should like to avoid any patrols or inspections.\"",
+      "vi": "\"Bạn đoán hoàn toàn chính xác, thuyền trưởng,\" ông lão nói. \"Bạn sẽ nhận 10,000 Credits ngay khi tới Volturn, thuộc hệ Askonia. Đúng như bạn nói: chúng tôi muốn tránh mọi cuộc tuần tra hay kiểm tra.\"",
+      "opts_en": [
+        "\"It's a deal.\"",
+        "\"Why do the authorities want you so badly?\""
+      ],
+      "opts_vi": [
+        "\"Thành giao.\"",
+        "\"Sao nhà chức trách lại ráo riết truy tìm ông đến thế?\""
+      ]
+    },
+    "anhCantinaAuthorities": {
+      "en": "The youth starts to speak, \"Because he's a- \" and the old man lifts a finger in warning, shutting the kid up.\n\n\"Just some old history that most people have forgotten by now. It is best that you not ask, I think.\"",
+      "vi": "Cậu thanh niên định lên tiếng, \"Tại vì ông ấy là một - \" thì ông lão giơ một ngón tay cảnh báo, cắt ngang lời cậu.\n\n\"Chỉ là chuyện cũ mà hầu hết mọi người giờ đều đã quên thôi. Tôi nghĩ tốt nhất là bạn đừng nên hỏi.\""
+    },
+    "anhCantinaKnowMore": {
+      "en": "The old man makes a show of exchanging a glance with the kid, who looks worried. \"I don't think we look like terrorists, do you?\"",
+      "vi": "Ông lão cố ý đưa mắt nhìn sang cậu bé, khiến cậu trông đầy lo lắng. \"Tôi không nghĩ trông chúng tôi giống khủng bố đâu, phải không?\""
+    },
+    "anhCantinaDontLookTerrorists": {
+      "en": "The old man's smile returns, like he expected you to say this.",
+      "vi": "Nụ cười của ông lão lại nở trên môi, cứ như ông đã đoán trước bạn sẽ nói vậy."
+    },
+    "anhCantinaChargeMore": {
+      "en": "The old man nods like he expected this. The kid looks offended, \"We could buy an old ship for that much! I bet I could get it working in no time, then we just-\" the old man raises a hand to quiet him.\n\n\"I can offer you 17,000 credits upon arrival,\" he says calmly, \"and no more.\"\n\nThe kid crosses his arms and sulks.",
+      "vi": "Ông lão gật đầu như thể đã liệu trước. Cậu bé trông phật ý: \"Bấy nhiêu tiền đủ mua cả con tàu cũ rồi! Tôi cá là sửa lại bay được ngay, rồi chúng ta chỉ việc - \" ông lão giơ tay ra hiệu cậu im lặng.\n\n\"Tôi có thể trả bạn 17,000 Credits khi tới nơi,\" ông bình thản đáp, \"và không thêm một xu.\"\n\nCậu bé khoanh tay hậm hực."
+    },
+    "anhCantinaFeelings": {
+      "en": "\"They led you to me, did they not?\" he says, as if it means anything.\n\nThe kid gets a look of awe, eating this line up like ancient wisdom.",
+      "vi": "\"Chẳng phải chính linh cảm đó đã dẫn bạn đến chỗ tôi sao?\" ông nói, nghe như thể câu đó có ý nghĩa sâu xa lắm.\n\nCậu bé trợn mắt ngưỡng mộ, nuốt trọn từng lời như thể chân lý cổ xưa.",
+      "opts_en": [
+        "\"Sure, whatever.\"",
+        "\"I suppose they did.\""
+      ],
+      "opts_vi": [
+        "\"Ừ, sao cũng được.\"",
+        "\"Coi như là vậy đi.\""
+      ]
+    },
+    "anhCantinaFeelings2": {
+      "en": "The old man says nothing, the hint of a smile on his lips. The kid looks back and forth between you and the old man, waiting to see what will happen next.",
+      "vi": "Ông lão không nói gì, chỉ thoáng một nụ cười nơi khóe môi. Cậu bé cứ nhìn qua nhìn lại giữa bạn và ông lão, chờ xem chuyện gì sẽ xảy ra tiếp theo."
+    }
+  }
+}

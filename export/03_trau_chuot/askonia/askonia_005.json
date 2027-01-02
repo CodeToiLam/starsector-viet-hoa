@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_005",
+    "count": 52
+  },
+  "items": {
+    "SD7SarroyoAsk3c": {
+      "en": "\"No,\" he says. \"The answer was 'no'. Then I say that this is probably the sort of stupid scheme Gargoyle would love.\"\n\nArroyo cuts the comms.",
+      "vi": "\"Không,\" ông ta nói. \"Câu trả lời là 'không'. Rồi tôi sẽ nói thêm rằng đây chắc chắn là kiểu trò ngu ngốc mà Gargoyle sẽ mê tít.\"\n\nArroyo ngắt kênh liên lạc.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "SD7SarroyoAsk3d": {
+      "en": "This catches him off-guard.\n\n\"Maybe you're not as hopeless as I thought,\" he says. \"I still don't want to be involved. Take this to Gargoyle, it sounds like the sort of stupid scheme they'd love.\"\n\n\"Now get out of here,\" he turns away. \"I need to comms my volatiles guy.\"\n\nArroyo cuts the feed.",
+      "vi": "Câu đó khiến ông ta thoáng bất ngờ.\n\n\"Biết đâu ngài không vô phương cứu chữa như tôi tưởng,\" ông ta nói. \"Tôi vẫn không muốn dính líu đâu. Mang thứ này cho Gargoyle đi, nghe đúng kiểu trò ngu ngốc mà Gargoyle sẽ thích đấy.\"\n\n\"Giờ thì biến đi,\" ông ta quay mặt đi. \"Tôi cần liên lạc với tay môi giới chất dễ bay hơi của tôi.\"\n\nArroyo ngắt đường truyền.",
+      "opts_en": [
+        "Cut the comms"
+      ],
+      "opts_vi": [
+        "Ngắt kênh liên lạc"
+      ]
+    },
+    "SD7ScontactHegOption": {
+      "opts_en": [
+        "\"I have unique intel concerning the Sindrian Mutiny.\" (send files)"
+      ],
+      "opts_vi": [
+        "\"Tôi có nguồn tin tình báo độc nhất liên quan đến Cuộc Binh biến Sindria.\" (gửi tệp)"
+      ]
+    },
+    "SD7ScontactDaudOption": {
+      "opts_en": [
+        "\"I have unique intel concerning the Sindrian Mutiny.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có nguồn tin tình báo độc nhất liên quan đến Cuộc Binh biến Sindria.\""
+      ]
+    },
+    "SD7ShegVIPoption": {
+      "opts_en": [
+        "\"I have unique intel concerning the Sindrian Mutiny.\" (send files)"
+      ],
+      "opts_vi": [
+        "\"Tôi có nguồn tin tình báo độc nhất liên quan đến Cuộc Binh biến Sindria.\" (gửi tệp)"
+      ]
+    },
+    "SD7SPLVIPoption": {
+      "opts_en": [
+        "\"I have possibly critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có nguồn tin tình báo có thể cực kỳ quan trọng về Sindrian Diktat. Tuy nhiên, nó đang bị mã hóa.\""
+      ]
+    },
+    "SD7SPLContactOption": {
+      "opts_en": [
+        "\"I have what may be critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có thứ có thể là tin tình báo cực kỳ quan trọng về Sindrian Diktat. Tuy nhiên, nó đang bị mã hóa.\""
+      ]
+    },
+    "SD7SintelReynardOption": {
+      "opts_en": [
+        "\"I have critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có tin tình báo cực kỳ quan trọng về Sindrian Diktat. Tuy nhiên, nó đang bị mã hóa.\""
+      ]
+    },
+    "SD7SintelHorusOptions": {
+      "opts_en": [
+        "\"I have possibly critical intel about the Sindrian Diktat. It is encrypted, however.\""
+      ],
+      "opts_vi": [
+        "\"Tôi có tin tình báo có thể cực kỳ quan trọng về Sindrian Diktat. Tuy nhiên, nó đang bị mã hóa.\""
+      ]
+    },
+    "SD7SintelHorusOptionsNoCom": {
+      "opts_en": [
+        "\"Siyavong won't decrypt the files unless I have a Persean League commission...\""
+      ],
+      "opts_vi": [
+        "\"Siyavong không chịu giải mã các tệp trừ khi tôi có giấy ủy nhiệm của Persean League...\""
+      ]
+    },
+    "SD7ShorusDeniedNoCom": {
+      "en": "\"Hmm,\" Horus rubs his chin. \"A wise and necessary precaution, no doubt.\"\n\n\"I suppose you'll have to earn a commission with the League, granted by a senior official with that power,\" he continues. \"I can help you find reputable work but it is up to you to prove yourself sufficient to that honor.\"",
+      "vi": "\"Hừm,\" Horus xoa cằm. \"Một biện pháp phòng ngừa khôn ngoan và cần thiết, không nghi ngờ gì.\"\n\n\"Tôi cho rằng ngài sẽ phải giành lấy giấy ủy nhiệm của Liên minh, do một quan chức cấp cao có thẩm quyền cấp,\" ông nói tiếp. \"Tôi có thể giúp ngài tìm những công việc uy tín, nhưng chứng tỏ bản thân xứng đáng với vinh dự đó là tùy ở ngài.\""
+    },
+    "SD7SPLdecryptionSel": {
+      "en": "\"Critical intel, you say? Hmm.\"\n\n$PersonName closes $hisOrHer eyes, thinking for a moment.\n\n\"This sounds like something Fleet Intel should know about. I think I may know who will know what to do with this...\"",
+      "vi": "\"Tin tình báo cực kỳ quan trọng ư? Hừm.\"\n\n$PersonName nhắm mắt lại, suy nghĩ trong giây lát.\n\n\"Nghe có vẻ là chuyện Tình báo Hạm đội nên biết. Tôi nghĩ mình biết ai sẽ rõ phải xử lý việc này thế nào...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SPLdecryptionSel2a": {
+      "en": "$HeOrShe taps at a TriPad. \"I'm going to give you the comms ID for Special Agent Finlay Siyavong. He has an office on Kazeron. He'll know what to do.\"",
+      "vi": "Đối phương gõ lên TriPad. \"Tôi sẽ gửi ngài mã liên lạc của Đặc vụ Finlay Siyavong. Ông ấy có văn phòng trên Kazeron. Ông ấy sẽ biết phải làm gì.\""
+    },
+    "SD7SPLdecryptionSel2b": {
+      "en": "$HeOrShe taps at a TriPad. \"I'm going to give you the comms ID...\"",
+      "vi": "Đối phương gõ lên TriPad. \"Tôi sẽ gửi ngài mã liên lạc...\"",
+      "opts_en": [
+        "\"Is it for Special Agent Finlay Siyavong?\""
+      ],
+      "opts_vi": [
+        "\"Có phải của Đặc vụ Finlay Siyavong không?\""
+      ]
+    },
+    "SD7SPLdecryptionSel2c": {
+      "en": "\"I- yes. Yes it is,\" $heOrShe says, looking surprised. \"I guess you're better connected than I thought.\"",
+      "vi": "\"Tôi- phải. Đúng là ông ấy,\" đối phương đáp, lộ vẻ ngạc nhiên. \"Xem ra ngài có quan hệ rộng hơn tôi tưởng đấy.\""
+    },
+    "SD7SPLdecryptionSel3": {
+      "en": "\"Well, good luck. Hope your find turns out to be something useful.\"",
+      "vi": "\"Chà, chúc may mắn. Hy vọng phát hiện của ngài thực sự hữu ích.\""
+    },
+    "SD7SdecryptionPLreynardSel": {
+      "en": "Reynard considers your words as a felid might consider a shiproach. A smug grin appears.\n\n\"If this intel is encrypted how do you know it is as 'critical' as you so claim?\"",
+      "vi": "Reynard nhìn xét lời bạn như một con mèo nhìn con gián tàu. Một nụ cười tự mãn hiện lên.\n\n\"Nếu nguồn tin này bị mã hóa, làm sao ngươi biết nó 'cực kỳ quan trọng' đúng như lời ngươi khoác lác?\"",
+      "opts_en": [
+        "\"Because this was meant for Dolos Macario.\" (explain)"
+      ],
+      "opts_vi": [
+        "\"Bởi vì nó vốn được gửi cho Dolos Macario.\" (giải thích)"
+      ]
+    },
+    "SD7SdecryptionPLreynard2": {
+      "en": "You explain the situation. Macario's bizarre requests, the sudden interruption and the recovery from the skull of a courier killed in space by a merc on the edge of Askonia.\n\nReynard pretends to stifle a yawn.\n\n\"Fine, fine, perhaps it is something,\" he says. \"Take it to Fleet Intelligence. Special Agent Finlay Siyavong.\"\n\nA tap at his TriPad and a comms ID appears in your interface. Reynard sets his face, not giving a look of approval - or, for once, condescension.\n\n\"Off you go. I'll receive a report if it's anything.\"",
+      "vi": "Bạn giải thích tình hình: những yêu cầu kỳ quặc của Macario, cuộc gọi chen ngang đột ngột, và việc thu hồi lõi dữ liệu từ hộp sọ một tay giao liên bị lính đánh thuê hạ sát ngoài không gian ở rìa Askonia.\n\nReynard giả vờ nén một cái ngáp.\n\n\"Được rồi, được rồi, có lẽ nó cũng có giá trị gì đó,\" ông ta nói. \"Mang nó đến cho Tình báo Hạm đội. Đặc vụ Finlay Siyavong.\"\n\nMột cú chạm lên TriPad và một mã liên lạc hiện ra trên giao diện của bạn. Reynard giữ mặt lạnh tanh, không lộ vẻ tán thưởng - hay lần hiếm hoi, cũng chẳng tỏ ra bề trên.\n\n\"Đi đi. Nếu nó đáng giá, tôi sẽ nhận được báo cáo.\""
+    },
+    "SD7SdecryptionPLhorusSel": {
+      "en": "\"The Sindrian Diktat,\" Horus says, repeating your words. He thinks for a moment.\n\n\"The League has maintained a distasteful partnership with the Diktat against the Hegemony for many cycles. I do wonder, however...\"",
+      "vi": "\"Sindrian Diktat,\" Horus lặp lại lời bạn. Ông trầm ngâm giây lát.\n\n\"Liên minh đã duy trì một mối hợp tác chẳng lấy gì làm dễ chịu với Diktat nhằm đối trọng Hegemony suốt nhiều chu kỳ. Tuy nhiên, tôi tự hỏi liệu...\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SdecryptionPLhorus2": {
+      "en": "He looks back to the feed.\n\n\"If this is 'critical intel', as you say, I can only hope for an opportunity to shake up the status quo established by Reynard Hannan. Considering the character of the Sindrian Diktat, any presumed intelligence data should prove... troublesome. Therefore it is important that it be presented objectively, and to do so we need it to get into the professional bureaucracy before it becomes 'handled' by a major gens.\"\n\n\"That includes Gens Yaribay,\" he says with a self-effacing look. \"Your trust is appreciated, as a matter of course.\"",
+      "vi": "Ông hướng mắt trở lại màn hình.\n\n\"Nếu đây đúng là 'tin tình báo trọng yếu' như ngài nói, tôi chỉ có thể hy vọng vào cơ hội làm lung lay hiện trạng do Reynard Hannan dựng nên. Xét bản chất của Sindrian Diktat, bất kỳ dữ liệu tình báo nào liên quan hẳn đều sẽ rất... rắc rối. Bởi thế, cốt lõi là nó phải được trình bày khách quan, và muốn vậy ta phải đưa nó vào guồng máy chuyên nghiệp trước khi bị một gia tộc Gens lớn 'lo liệu' mất.\"\n\n\"Kể cả Gens Yaribay,\" ông nói với vẻ khiêm nhường tự trào. \"Tất nhiên tôi rất trân trọng sự tin tưởng của ngài.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SdecryptionPLhorus3": {
+      "en": "\"Take the files to Fleet Intelligence,\" he says, a tone of aristocratic command entering his voice. \"Special Agent Finlay Siyavong.\"\n\nHe taps at a TriPad and a comms ID appears in your interface.\n\n\"Gens Yaribay shall be watching the situation, captain.\"\n\nHe allows the hint of a smile, though there's worry in his eyes.",
+      "vi": "\"Hãy mang các tệp này đến Tình báo Hạm đội,\" ông nói, một âm sắc ra lệnh quý tộc thoáng hiện trong giọng nói. \"Đặc vụ Finlay Siyavong.\"\n\nÔng gõ lên TriPad và một mã liên lạc hiện ra trên giao diện của bạn.\n\n\"Gens Yaribay sẽ theo dõi sát tình hình, thuyền trưởng.\"\n\nÔng hé một nụ cười nhẹ, dù ánh mắt vẫn vương nỗi lo âu."
+    },
+    "SD7SttVIPoption": {
+      "opts_en": [
+        "\"I need to access some very sensitive, heavily encrypted files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần truy cập vào một số tệp cực kỳ nhạy cảm, được mã hóa dày đặc.\""
+      ]
+    },
+    "SD7SttContactOption": {
+      "opts_en": [
+        "\"I need to access some very sensitive, heavily encrypted files.\""
+      ],
+      "opts_vi": [
+        "\"Tôi cần truy cập vào một số tệp cực kỳ nhạy cảm, được mã hóa dày đặc.\""
+      ]
+    },
+    "SD7StriDecryptAskSel": {
+      "en": "\"Decryption?\" $HeOrShe smiles.\n\n\"That won't be a problem. No one beats Tri-Tachyon at data technology, and I'm sure we can come to a discreet arrangement... if you've got the credits.\"\n\n$HeOrShe puts $hisOrHer hands together, eager to do business. \"If you upload a sample of the files, I can give you a better idea of what level of... investment you're going to need.",
+      "vi": "\"Giải mã sao?\" Đối phương mỉm cười.\n\n\"Chuyện nhỏ thôi. Không ai qua mặt nổi Tri-Tachyon về công nghệ dữ liệu, và tôi chắc chúng ta có thể đạt một thỏa thuận kín đáo... nếu ngài có đủ Credits.\"\n\nĐối phương chắp hai tay lại, háo hức làm ăn. \"Nếu ngài tải lên một mẫu thử của các tệp tin, tôi có thể báo cho ngài rõ hơn mức... đầu tư mà ngài sẽ cần.",
+      "opts_en": [
+        "Upload a sample of the ANDRADA files",
+        "\"Maybe later.\" (back)"
+      ],
+      "opts_vi": [
+        "Tải lên một mẫu thử của các tệp ANDRADA",
+        "\"Để lúc khác vậy.\" (quay lại)"
+      ]
+    },
+    "SD7StriDecryptAsk2": {
+      "en": "You watch $personLastName's eyes as $heOrShe skims the file header.\n\n\"This won't be cheap,\" $heOrShe says. \"If this is what it looks like.\"",
+      "vi": "Bạn dõi theo ánh mắt của $personLastName khi đối phương lướt qua phần tiêu đề tệp.\n\n\"Cái này sẽ không rẻ đâu,\" đối phương nói. \"Nếu nó đúng là thứ trông giống như vậy.\"",
+      "opts_en": [
+        "\"What would you say this looks like?\"",
+        "\"Let's discuss credits.\""
+      ],
+      "opts_vi": [
+        "\"Theo ngài thì nó giống thứ gì?\"",
+        "\"Hãy bàn chuyện Credits đi.\""
+      ]
+    },
+    "SD7StriDecryptAsk2appears": {
+      "en": "\"It might be sensitive information of interest to... a commercial partner of the Tri-Tachyon Corporation,\" $heOrShe says with a slightly more strained smile.",
+      "vi": "\"Nó có thể là thông tin nhạy cảm liên quan đến... một đối tác thương mại của Tập đoàn Tri-Tachyon,\" đối phương nói với nụ cười hơi gượng hơn một chút.",
+      "opts_en": [
+        "\"The Sindrian Diktat is a partner of Tri-Tachyon?\"",
+        "\"Then we'll be careful. Let's discuss credits.\""
+      ],
+      "opts_vi": [
+        "\"Sindrian Diktat là đối tác của Tri-Tachyon sao?\"",
+        "\"Vậy chúng ta sẽ cẩn thận. Hãy bàn chuyện Credits đi.\""
+      ]
+    },
+    "SD7StriDecryptAsk2appears2": {
+      "en": "\"Ah,\" $heOrShe spreads his hands, thinks better of it, and puts $hisOrHer hands together again. \"Every major faction in the Persean Sector is a commercial partner of the Tri-Tachyon Corporation! Even the Luddic Church. Isn't that something?\"\n\n\"It is true that there are occasional conflicts - 'kinetic negotiations', if you will - which put profitable ventures on hold. But in the end everyone recognizes that the market is the ultimate driver of prosperity, whatever political rhetoric they claim to embrace.\"\n\n\"After the dust settles, Tri-Tachyon is always open for business.\" $HeOrShe produces a business-friendly smile.",
+      "vi": "\"À,\" đối phương xòe tay ra, rồi nghĩ lại và chắp hai tay vào nhau như cũ. \"Mọi phe lớn trong Persean Sector đều là đối tác thương mại của Tập đoàn Tri-Tachyon! Ngay cả Luddic Church. Thú vị phải không?\"\n\n\"Đúng là thỉnh thoảng có vài cuộc xung đột - gọi là 'đàm phán động năng' vậy - khiến các thương vụ sinh lời tạm đình trệ. Nhưng suy cho cùng ai cũng nhận ra thị trường mới là động lực tối thượng của thịnh vượng, bất kể họ rao giảng thứ luận điệu chính trị nào.\"\n\n\"Khi khói bụi lắng xuống, Tri-Tachyon luôn mở cửa làm ăn.\" Đối phương nở một nụ cười chuẩn mực thương trường.",
+      "opts_en": [
+        "\"How inspiring. Let's discuss credits.\""
+      ],
+      "opts_vi": [
+        "\"Thật truyền cảm hứng. Hãy bàn chuyện Credits đi.\""
+      ]
+    },
+    "SD7StriDecryptAsk2proceed": {
+      "en": "\"As we discussed, for a 20,000 credit finders-fee I can forward you to someone who will take care of everything.\"",
+      "vi": "\"Như ta đã bàn, với khoản phí môi giới 20,000 Credits, tôi có thể chuyển ngài tới người sẽ lo liệu mọi thứ.\"",
+      "highlights": [
+        "20,000"
+      ]
+    },
+    "SD7StriDecryptAsk2proceedB": {
+      "en": "\"As we discussed,\" $heOrShe sighs, \"I'll accept a 16,000 credit finders-fee then forward you to someone who will take care of everything.\"",
+      "vi": "\"Như ta đã bàn,\" đối phương thở dài, \"tôi sẽ chấp nhận mức phí môi giới 16,000 Credits rồi chuyển ngài tới người sẽ lo liệu mọi thứ.\"",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptAsk2proceedC": {
+      "en": "\"As we discussed,\" $heOrShe sighs, \"I'll accept a 12,000 credit finders-fee then forward you to someone who will take care of everything.\"",
+      "vi": "\"Như ta đã bàn,\" đối phương thở dài, \"tôi sẽ chấp nhận mức phí môi giới 12,000 Credits rồi chuyển ngài tới người sẽ lo liệu mọi thứ.\"",
+      "highlights": [
+        "12,000"
+      ]
+    },
+    "SD7StriDecryptFeeHubPay10k": {
+      "opts_en": [
+        "\"20,000 credits. I accept.\""
+      ],
+      "opts_vi": [
+        "\"20,000 Credits. Tôi chấp nhận.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubPay8k": {
+      "opts_en": [
+        "\"16,000 credits. I accept.\""
+      ],
+      "opts_vi": [
+        "\"16,000 Credits. Tôi chấp nhận.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubPay6k": {
+      "opts_en": [
+        "\"12,000 credits. I accept.\""
+      ],
+      "opts_vi": [
+        "\"12,000 Credits. Tôi chấp nhận.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubA": {
+      "opts_en": [
+        "\"Absurd! How about 10,000 credits?\""
+      ],
+      "opts_vi": [
+        "\"Vô lý! 10,000 Credits thì sao?\""
+      ]
+    },
+    "SD7StriDecryptFeeHubB": {
+      "opts_en": [
+        "\"I could just take this to Gargoyle. You know, the hacker?\""
+      ],
+      "opts_vi": [
+        "\"Tôi có thể cứ mang cái này tới Gargoyle. Ngài biết tay tin tặc đó chứ?\""
+      ]
+    },
+    "SD7StriDecryptFeeHubC": {
+      "opts_en": [
+        "\"I could probably just sell these files to another faction and make quite a profit.\""
+      ],
+      "opts_vi": [
+        "\"Chắc tôi cứ bán thẳng mấy tệp này cho phe khác kiếm một món hời còn hơn.\""
+      ]
+    },
+    "SD7StriDecryptFeeHubOut": {
+      "opts_en": [
+        "\"I'll find someone else.\" (decline)"
+      ],
+      "opts_vi": [
+        "\"Tôi sẽ tìm người khác.\" (từ chối)"
+      ]
+    },
+    "SD7StriDecrypt5kPropose": {
+      "en": "\"16,000 credits,\" $heOrShe shoots back.",
+      "vi": "\"16,000 Credits,\" đối phương đáp trả ngay lập tức.",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptGargoyle8k": {
+      "en": "$HeOrShe licks $hisOrHer lips, consternated.\n\n\"16,000 credits,\" $heOrShe says.",
+      "vi": "Đối phương liếm môi, có vẻ khó chịu.\n\n\"16,000 Credits,\" đối phương nói.",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptGargoyle6k": {
+      "en": "$HeOrShe licks $hisOrHer lips, consternated.\n\n\"12,000 credits,\" $heOrShe says. \"Take it or leave it.\"",
+      "vi": "Đối phương liếm môi, có vẻ khó chịu.\n\n\"12,000 Credits,\" đối phương nói. \"Chịu thì làm, không thì thôi.\"",
+      "highlights": [
+        "12,000"
+      ]
+    },
+    "SD7StriDecryptGargoyleNo": {
+      "en": "$HeOrShe licks $hisOrHer lips, consternated.\n\n\"Then see what you can get out of that anarchist,\" $heOrShe says. \"You'll probably end up with a virus in your flagship for the trouble.\"",
+      "vi": "Đối phương liếm môi, có vẻ khó chịu.\n\n\"Vậy cứ xem ngài moi được gì từ tên vô chính phủ đó,\" đối phương nói. \"Chắc rước thêm cả virus vào soái hạm cho bỏ công thôi.\""
+    },
+    "SD7StriDecryptSell": {
+      "en": "\"You think you're the first spacer,\" $heOrShe says, \"with a datacore full of noise claiming to have essential intel for sale?\"",
+      "vi": "\"Ngài nghĩ mình là tay phi hành gia đầu tiên,\" đối phương nói, \"ôm một lõi dữ liệu toàn nhiễu rác rồi rao bán tin tình báo tối mật sao?\""
+    },
+    "SD7StriDecryptSell8k": {
+      "en": "\"But because I admire your spirit, I'll do 16,000 credits,\" $heOrShe says.",
+      "vi": "\"Nhưng vì tôi nể khí phách của ngài, tôi lấy 16,000 Credits,\" đối phương nói.",
+      "highlights": [
+        "16,000"
+      ]
+    },
+    "SD7StriDecryptSell6k": {
+      "en": "\"Only because I admire your assertive negotiation, I'll do it for 12,000 credits,\" $heOrShe says. \"Are you in or out?\"",
+      "vi": "\"Chỉ vì tôi nể lối mặc cả quyết liệt của ngài, tôi làm với giá 12,000 Credits,\" đối phương nói. \"Ngài làm hay thôi?\"",
+      "highlights": [
+        "12,000"
+      ]
+    },
+    "SD7StriDecryptSellNo": {
+      "en": "$HeOrShe crosses $hisOrHer arms. \"Go on, try it. It'll be a waste of time, and time is credits.\"",
+      "vi": "Đối phương khoanh tay lại. \"Cứ thử xem. Chỉ tổ tốn thời gian, mà thời gian là Credits.\""
+    },
+    "SD7StriDecryptDecline": {
+      "en": "\"You'll be back,\" $heOrShe says, projecting confidence.",
+      "vi": "\"Ngài sẽ quay lại thôi,\" đối phương nói với vẻ đầy tự tin."
+    },
+    "SD7StriDecryptAccept1": {
+      "en": "$PersonName glances at a TriPad. \"Payment received. Thank you, captain.\"",
+      "vi": "$PersonName liếc xuống TriPad. \"Đã nhận thanh toán. Cảm ơn ngài, thuyền trưởng.\""
+    },
+    "SD7StriDecryptAccept2a": {
+      "en": "$HeOrShe gives you a 20,000 credit smile.",
+      "vi": "Đối phương tặng bạn một nụ cười đáng giá 20,000 Credits."
+    },
+    "SD7StriDecryptAccept2b": {
+      "en": "$HeOrShe gives you a 16,000 credit smile.",
+      "vi": "Đối phương tặng bạn một nụ cười đáng giá 16,000 Credits."
+    },
+    "SD7StriDecryptAccept2c": {
+      "en": "$HeOrShe gives you a 12,000 credit smile.",
+      "vi": "Đối phương tặng bạn một nụ cười đáng giá 12,000 Credits."
+    },
+    "SD7StriDecryptAccept3": {
+      "en": "\"Faro Inesis is your man. I'll forward you his contact information...\"",
+      "vi": "\"Faro Inesis chính là người ngài cần tìm. Tôi sẽ chuyển thông tin liên lạc của ông ấy cho ngài...\""
+    },
+    "SD7StriDecryptAccept4a": {
+      "opts_en": [
+        "\"Thank you. I think.\"",
+        "\"I've already met Faro Inesis! What'd I pay you for?\""
+      ],
+      "opts_vi": [
+        "\"Cảm ơn. Chắc vậy.\"",
+        "\"Tôi gặp Faro Inesis rồi! Thế tôi trả tiền cho ngài làm quái gì?\""
+      ]
+    }
+  }
+}

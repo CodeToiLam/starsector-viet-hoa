@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_173",
+    "count": 20
+  },
+  "items": {
+    "gaBAPirateBluff1": {
+      "en": "\"We, of course, are different animals,\" you explain as you smile ruthlessly back at the pirate.\n\n$HeOrShe quickly comes around to the idea that you're an up-and-coming force, and if they want to stay relevant they're going to have to foster a good working relationship to ensure... viability.\n\nThe first step toward a brighter future is, naturally, reducing the proposed ransom to something more reasonable, like $gaBA_costVeryLow credits. It's important that money exchanges hands to signal a willingness to do business, but to ask too much would be a poor investment \"In our future as business partners,\" you explain.",
+      "vi": "\"Chúng ta, dĩ nhiên, là hạng khác,\" bạn giải thích, nở một nụ cười lạnh lùng nhìn thẳng vào tên hải tặc.\n\nNgười đó nhanh chóng tiếp thu ý tưởng rằng bạn là một thế lực đang lên, và nếu muốn giữ vững vị thế thì họ phải vun đắp mối quan hệ hợp tác tốt để đảm bảo... khả năng tồn tại.\n\nBước đầu tiên hướng tới tương lai tươi sáng, hiển nhiên, là hạ mức tiền chuộc xuống con số hợp lý hơn, như $gaBA_costVeryLow Credits. Việc tiền trao cháo múc là cần thiết để thể hiện thiện chí làm ăn, nhưng đòi quá cao sẽ là một khoản đầu tư tồi tệ \"Cho tương lai đối tác của chúng ta,\" bạn giải thích.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaBAPirateBluff2": {
+      "en": "You order the much smaller payment of $gaBA_costVeryLow credits transferred to the bewildered pirate boss. Your logistics officer gets the ping from the local merchants' concourse for a crate ready for pick-up, and the technology package for the Galatia Academy is soon on board your flagship.\n\n\"I'm, uh, I thank you for this opportunity, captain,\" the pirate says, now unsure of $himOrHerself. \"I'm... sure taking a bit of a loss here will pay off. In the end.\"",
+      "vi": "Bạn ra lệnh chuyển khoản thanh toán nhỏ hơn nhiều là $gaBA_costVeryLow Credits cho tên trùm hải tặc đang ngơ ngác. Sĩ quan hậu cần nhận được tín hiệu từ khu thương nhân địa phương báo thùng hàng đã sẵn sàng để nhận, và gói công nghệ cho Galatia Academy chẳng mấy chốc đã nằm trên kỳ hạm của bạn.\n\n\"Ta, à, ta cảm ơn ngài vì cơ hội này, thuyền trưởng,\" tên hải tặc nói, giờ đã không còn chắc chắn về bản thân mình nữa. \"Ta... chắc là chịu lỗ một chút ở đây rồi sẽ sinh lời về sau thôi. Đến cuối cùng.\"",
+      "opts_en": [
+        "\"Absolutely.\" (lie)",
+        "\"I imagine you'll receive the reward you deserve.\" (truth)",
+        "Shrug and order your comms officer to close the call"
+      ],
+      "opts_vi": [
+        "\"Chắc chắn rồi.\" (nói dối)",
+        "\"Tôi tin là ngươi sẽ nhận được phần thưởng xứng đáng với mình.\" (nói thật)",
+        "Nhún vai và ra lệnh sĩ quan liên lạc ngắt cuộc gọi"
+      ]
+    },
+    "gaBAPirateBluff3c": {
+      "en": "You terminate the signal. The flakey comms line glitches and fades to black.",
+      "vi": "Bạn ngắt tín hiệu. Đường truyền chập chờn giật nhiễu rồi mờ dần vào bóng tối.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaBAMissionReturn": {
+      "en": "Sebestyen points excitedly at a datapad in his hand, \"Captain! I've just got word from Logistics that your crew has delivered the $gaBA_item - intact! They're going to be so excited in $gaBA_department, they never expected to get it back.\"",
+      "vi": "Sebestyen phấn khích chỉ vào chiếc datapad trên tay, \"Thuyền trưởng! Tôi vừa nhận được tin từ bên Hậu cần báo rằng thủy thủ đoàn của bạn đã giao $gaBA_item - nguyên vẹn! Bên $gaBA_department sẽ mừng phát điên mất, họ chẳng bao giờ ngờ sẽ lấy lại được nó đâu.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaBAMissionReturnPlayerOwes": {
+      "en": "\"Ah, uh, captain.\" Sebestyen stammers awkwardly at you for a moment.\n\n\"The, um, bursar's office contacted me. And um, they're taking back the credits allocated to you for the purchase payment for the $global.gaBA_failedItem. They tell me that the situation has been resolved by... alternative means?\"",
+      "vi": "\"À, ừ, thuyền trưởng.\" Sebestyen ấp úng lúng túng trước mặt bạn một lát.\n\n\"Bên, um, văn phòng thủ quỹ có liên lạc với tôi. Và um, họ đang thu hồi số Credits đã cấp cho bạn để chi trả cho $global.gaBA_failedItem. Họ bảo với tôi là vấn đề đã được giải quyết bằng... biện pháp thay thế?\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwiOpenComm": {
+      "en": "The comms-link crackles to life and the pirate captain swaggers before you. \"Greetings, starfarer. A little bird told me you have something very valuable to some people who think they're smarter than the rest of us.\" \n\n$HeOrShe pretends to be pondering deeply, \"Now, 'way I see it is, are you gonna make the smart decision to give us this pretty trinket, or are you gonna suck vacuum after I blow your $shipOrFleet out of the sky? Think, now.\"",
+      "vi": "Kênh liên lạc rè lên xào xạc rồi tên thuyền trưởng hải tặc nghênh ngang xuất hiện trước màn hình. \"Chào nhé, lữ khách tinh không. Có con chim nhỏ mách tôi rằng ngươi đang giữ một thứ cực kỳ giá trị với mấy kẻ tự cho là mình khôn hơn thiên hạ.\"\n\nTên hải tặc làm bộ trầm ngâm sâu sắc, \"Giờ thế này đi - ngươi sẽ khôn ngoan giao cái món đồ chơi xinh xắn đó ra đây, hay muốn hít chân không sau khi ta bắn tan xác $shipOrFleet của ngươi ngay giữa không trung? Nghĩ kỹ đi.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Bluff to get rid of the pirate",
+        "Accept, and eject the technology package"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh liên lạc",
+        "Lừa bịp để đuổi tên hải tặc",
+        "Đồng ý, thả gói công nghệ ra ngoài"
+      ]
+    },
+    "pwiBluff": {
+      "en": "Your stare bores into the pirate like twin tachyon lances, and you say \"No. It belongs to Warlord Kanta.\"\n\nThe blood drains from the pirate captain's face. \"She... but... stars and blood. Captain, please accept my apologies. I would never impede our, our patron and better and- please, accept a token of $entity.pwi_credits credits for the delay.\"\n\n$HeOrShe is almost pleading now, \"And, and perhaps there's no need to mention this little incident, yes?\"",
+      "vi": "Bạn nhìn xoáy vào tên hải tặc bằng ánh mắt sắc như hai mũi thương Tachyon rồi nói: \"Không. Nó thuộc về Lãnh chúa Kanta.\"\n\nMặt tên thuyền trưởng hải tặc tái mét. \"Bà ấy... nhưng... máu và sao trời. Thuyền trưởng, xin hãy nhận lời xin lỗi của tôi. Tôi nào dám cản đường ân chủ, bề trên của chúng tôi - xin hãy nhận chút tiền $entity.pwi_credits Credits để bù cho sự chậm trễ.\"\n\nTên hải tặc gần như van nài: \"Và, và có lẽ không cần nhắc đến chuyện nhỏ này, phải không?\"",
+      "opts_en": [
+        "\"We'll see.\""
+      ],
+      "opts_vi": [
+        "\"Để xem đã.\""
+      ]
+    },
+    "pwiBluff1": {
+      "en": "The pirate nods grimly, staring into the middle distance as if contemplating some horror that will be performed upon $himOrHer for crossing the will of Kanta. You take this cue to terminate the comms and roll your eyes at the whole obsequious performance.",
+      "vi": "Tên hải tặc gật đầu nặng nề, mắt dán vào khoảng không như đang hình dung ra cực hình kinh khủng nào đó sẽ giáng xuống mình vì dám trái ý Kanta. Bạn tranh thủ thời cơ ngắt kênh liên lạc, đảo mắt ngao ngán trước màn kịch nịnh bợ khúm núm ấy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwiBluff1gaba": {
+      "en": "The pirate nods grimly, staring into the middle distance as if contemplating some horror that will be performed upon $himOrHer for crossing the will of Kanta. You take this cue to terminate the comms and roll your eyes at the whole obsequious performance.",
+      "vi": "Tên hải tặc gật đầu nặng nề, mắt dán vào khoảng không như đang hình dung ra cực hình kinh khủng nào đó sẽ giáng xuống mình vì dám trái ý Kanta. Bạn tranh thủ thời cơ ngắt kênh liên lạc, đảo mắt ngao ngán trước màn kịch nịnh bợ khúm núm ấy.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwi_accept": {
+      "en": "The Pirate captain looks more than a little surprised that you accepted $hisOrHer terms. $HeOrShe confirms that you have ejected the technology package via a battered datapad, and looks a bit- let down, perhaps. But also a little relieved.\n\n\"Well. So you're just giving it to me? I guess- good, uh... \" $HeOrShe seems unsure of what to say at this point, and just goes with the first thing that comes to mind. \"So let that be a lesson to ya. Don't no one can mess with the fearsome pirate $personName!\" \n\nThe comms snap off. You roll your eyes and consider your next move.",
+      "vi": "Tên thuyền trưởng hải tặc có vẻ ngạc nhiên hơn dự kiến khi bạn chấp nhận điều kiện. Đối phương xác nhận bạn đã thả gói công nghệ qua chiếc datapad te tua, trông có chút hụt hẫng - nhưng cũng nhẹ nhõm phần nào.\n\n\"Chà. Ngươi cứ thế mà giao cho ta sao? Đoán là... tốt, ừ...\" Tên hải tặc loay hoay không biết nói gì tiếp, đành tuôn ra câu đầu tiên nghĩ tới. \"Lấy đó làm bài học đi! Chẳng ai được phép lộn xộn với tên hải tặc khét tiếng $personName đâu!\"\n\nKênh liên lạc tắt phụt. Bạn đảo mắt rồi tính nước đi tiếp theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwi2OpenComm": {
+      "en": "\"O, what is this- a servant of Moloch before me?\" says the Pather in sing-song cadence, \"Repent, repent and eject this daemonic technological horror you carry to do evil in far stars!\"\n\n\"Yes, we know what you have. And we will destroy it, either in your cargo hold, or in Holy Vacuum. Choose now.\"",
+      "vi": "\"Ồ, gì thế này - một tay sai của Moloch ngay trước mặt ta sao?\" tên tín đồ Pather ngân nga bằng giọng tụng kinh, \"Hãy sám hối đi, hãy sám hối và vứt bỏ thứ công nghệ ma quỷ ngươi đang mang theo để gieo rắc tai ương nơi những vì sao xa xôi!\"\n\n\"Phải, chúng ta biết ngươi đang giữ gì. Và chúng ta sẽ hủy diệt nó - hoặc trong khoang hàng của ngươi, hoặc giữa Chân Không Thiêng Liêng. Chọn ngay đi.\"",
+      "opts_en": [
+        "Decline, close comms",
+        "Bluff to get rid of the Pather",
+        "Accept, and eject the technology package"
+      ],
+      "opts_vi": [
+        "Từ chối, ngắt kênh liên lạc",
+        "Lừa bịp để đuổi tên Pather",
+        "Đồng ý, thả gói công nghệ ra ngoài"
+      ]
+    },
+    "pwi2Bluff": {
+      "en": "You put on a look of grave concern, “$BrotherOrSister, I fear you have misunderstood the situation completely. I walk the Path, as you do, but I?\" You lower your voice to a whisper, \"In the shadow.\"\n\nConfusion grows on the Pather's face as $heOrShe tries to process your meaning.\n\n\"Remember Mairaath,\" you growl like a prophet-hermit of Old Earth, your head lowered but not bowed, your eyes burning with holy vengeance. \"There are works in motion among the inner circles of our organization that you cannot conceive. You will leave me to my mission, but first-\"",
+      "vi": "Bạn ra vẻ lo lắng nghiêm trọng: \"$BrotherOrSister, ta e ngươi đã hiểu sai hoàn toàn tình hình. Ta cũng bước theo Con Đường như ngươi, nhưng ta?\" Bạn hạ giọng thì thầm: \"Trong bóng tối.\"\n\nTên Pather lộ vẻ bối rối khi cố hiểu ý bạn.\n\n\"Hãy nhớ Mairaath,\" bạn gầm lên như một nhà tiên tri ẩn dật thời Trái Đất Cổ, đầu cúi nhưng không khuất phục, mắt rực lửa báo thù thiêng liêng. \"Trong nội bộ tổ chức chúng ta đang có những kế hoạch mà ngươi không thể tưởng tượng nổi. Hãy để ta tiếp tục sứ mệnh, nhưng trước hết-\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwi2Bluff1": {
+      "en": "You clasp hands together dramatically, and recite as if to the congregation: \"I pray for you, $brotherOrSister, to follow my lead on this Path given to us by Holy Ludd.\"\n\nYou lead a classic Luddic prayer without missing a word, then dismiss the Pather captain from the comms-line. After you close the channel, you stop a moment to find your bridge crew looking at you with a combination of awe and confusion.",
+      "vi": "Bạn chắp tay đầy kịch tính và đọc như đang nói với giáo đoàn: \"Ta cầu nguyện cho ngươi, $brotherOrSister, hãy theo bước ta trên Con Đường mà Ludd Thiêng Liêng đã ban cho chúng ta.\"\n\nBạn đọc trọn bài cầu nguyện Luddic kinh điển không sai một chữ, rồi tiễn thuyền trưởng Pather khỏi kênh liên lạc. Sau khi ngắt kênh, bạn dừng lại và thấy cả kíp trực cầu tàu đang nhìn mình, vừa kinh ngạc vừa bối rối.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwi2Bluff1gaBA": {
+      "en": "You clasp hands together dramatically, and recite as if to the congregation: \"I pray for you, $brotherOrSister, to follow my lead on this Path given to us by Holy Ludd.\"\n\nYou lead a classic Luddic prayer without missing a word, then dismiss the Pather captain from the comms-line. After you close the channel, you stop a moment to find your bridge crew looking at you with a combination of awe and confusion.",
+      "vi": "Bạn chắp tay đầy kịch tính và đọc như đang nói với giáo đoàn: \"Ta cầu nguyện cho ngươi, $brotherOrSister, hãy theo bước ta trên Con Đường mà Ludd Thiêng Liêng đã ban cho chúng ta.\"\n\nBạn đọc trọn bài cầu nguyện Luddic kinh điển không sai một chữ, rồi tiễn thuyền trưởng Pather khỏi kênh liên lạc. Sau khi ngắt kênh, bạn dừng lại và thấy cả kíp trực cầu tàu đang nhìn mình, vừa kinh ngạc vừa bối rối.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwi2_accept": {
+      "en": "The Pather captain looks more than a little surprised that you accepted $hisOrHer terms. $HeOrShe confirms that you have ejected the technology package via a battered datapad, and looks a bit- let down, perhaps. But also relieved.\n\n\"Now,\" $heOrShe intones, \"together we pray.\"\n\nThe Pather captain leads you through a classic Luddic prayer, begging forgiveness and doing least-harm to holy Creation. You make a show of mumbling along because it seems to make the Pather happy. $HeOrShe seems content with your effort.",
+      "vi": "Tên thuyền trưởng Pather có vẻ khá ngạc nhiên khi bạn chấp nhận điều kiện. Đối phương xác nhận bạn đã thả gói công nghệ qua chiếc datapad cũ nát; trông có vẻ hơi hụt hẫng, nhưng cũng nhẹ nhõm.\n\n\"Giờ thì,\" tên Pather trầm giọng, \"chúng ta cùng cầu nguyện.\"\n\nTên Pather dẫn bạn đọc một bài kinh Luddic kinh điển, cầu xin tha thứ và nguyện giảm thiểu tổn hại đến Công Trình Sáng Tạo thiêng liêng. Bạn làm bộ lẩm nhẩm theo để kẻ đó vui lòng. Đối phương có vẻ hài lòng với nỗ lực của bạn.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "pwi2_accept1": {
+      "en": "\"It is a long path to redemption,\" the Pather captain tells you, finally, \"And this is but the first step in your atonement. Blessings of Ludd be upon you, starfarer.\"\n\nYou cut the comms, roll your eyes, and consider your next move.",
+      "vi": "\"Con đường chuộc tội còn dài lắm,\" tên thuyền trưởng Pather cuối cùng cũng nói, \"Và đây mới chỉ là bước đầu tiên. Cầu mong phước lành của Ludd ở bên ngươi, kẻ du hành vì sao.\"\n\nBạn ngắt kênh liên lạc, đảo mắt ngao ngán rồi tính nước đi tiếp theo.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ttwiOpenComm": {
+      "en": "The comms-link plays a catchy Tri-Tachyon jingle before the logo fades to show the finely-dressed Tri-Tachyon captain before you.\n\n\"Greetings, starfarer. Might I interest you in a little business proposal?\" $HeOrShe holds up a hand covered in tastefully minimalist yet glittering rings, \"Now I know you are carrying a very particular technological device in your cargo hold. Who's to say if it went missing before you even got here?\" \n\n$HeOrShe smiles, perfectly.  \n\n\"Let me offer you $entity.ttwi_credits credits to transfer it to my ship, and we'll all go home enriched.\"",
+      "vi": "Kênh liên lạc phát lên một đoạn nhạc hiệu Tri-Tachyon bắt tai; logo mờ dần, để lộ vị thuyền trưởng Tri-Tachyon ăn vận sang trọng.\n\n\"Chào lữ khách tinh không. Tôi có thể mời ngài nghe qua một đề nghị kinh doanh nhỏ không?\" Vị thuyền trưởng giơ bàn tay đeo đầy nhẫn tối giản nhưng lấp lánh tinh tế. \"Tôi biết ngài đang chở một thiết bị công nghệ đặc biệt trong khoang hàng. Ai dám chắc nó không biến mất trước cả khi ngài tới đây?\"\n\nĐối phương mỉm cười hoàn hảo.\n\n\"Tôi đề nghị trả ngài $entity.ttwi_credits Credits để chuyển nó sang tàu tôi; như vậy tất cả chúng ta đều có lợi.\"",
+      "opts_en": [
+        "Accept the deal",
+        "Decline the deal"
+      ],
+      "opts_vi": [
+        "Đồng ý giao dịch",
+        "Từ chối giao dịch"
+      ]
+    },
+    "ttwi_accept": {
+      "en": "The Tri-Tach captain's face lights up, \"Wonderful- let me transfer the credits immediately.\" A tap on the latest model TriPad, and you hear the soft tone of incoming credits. At your signal, your logistics officer oversees the transfer of the technology package via cargo drone.\n\n\"I am certain that we will have even more fruitful dealings in the future, aren't you?\" $heOrShe says. \"For now, captain, I bid you safe travels. Be sure to add me on TriLink when you receive my request, yes?\"\n\nYou close the channel, then dismiss the notification on your TriPad without reading it.",
+      "vi": "Khuôn mặt vị thuyền trưởng Tri-Tachyon sáng bừng. \"Tuyệt vời - để tôi chuyển Credits ngay.\" Một cú chạm lên chiếc TriPad đời mới nhất, rồi tiếng báo có Credits vang lên êm tai. Theo hiệu lệnh của bạn, sĩ quan hậu cần giám sát việc chuyển gói công nghệ bằng drone vận tải.\n\n\"Tôi tin chắc sau này chúng ta còn nhiều vụ làm ăn sinh lời, phải không?\" đối phương nói. \"Còn giờ, thuyền trưởng, chúc ngài thượng lộ bình an. Nhớ chấp nhận lời mời kết bạn trên TriLink nhé?\"\n\nBạn đóng kênh liên lạc rồi gạt thông báo trên TriPad mà chẳng buồn đọc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ttwi_accept1": {
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "ttwi_decline": {
+      "en": "\"Ah. Well then.\" The Tri-Tach captain displays $hisOrHer disappointment in $hisOrHer face - but not so much as to be unseemly. A sadly missed opportunity, $heOrShe seems to say with a small gesture.\n\n\"I'm sure we can do business again in the future,\" $heOrShe says. \"For now, captain, I bid you safe travels. Be sure to add me on TriLink when you receive my request, yes?\"\n\nYou close the channel, then dismiss the notification on your TriPad without reading it.",
+      "vi": "\"À. Ra là vậy.\" Vị thuyền trưởng Tri-Tachyon thoáng vẻ thất vọng trên gương mặt - nhưng vừa đủ để không mất vẻ thanh lịch. Một cơ hội đáng tiếc bị bỏ lỡ, cử chỉ nhỏ của đối phương như muốn nói thế.\n\n\"Tôi tin chúng ta sẽ còn làm ăn với nhau trong tương lai,\" vị thuyền trưởng nói. \"Còn giờ, thuyền trưởng, chúc ngài thượng lộ bình an. Nhớ đồng ý kết bạn trên TriLink khi nhận được lời mời của tôi nhé?\"\n\nBạn đóng kênh liên lạc, rồi gạt bỏ thông báo trên TriPad mà chẳng buồn đọc.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "source": "data/strings/strings.json",
+    "mode": "polish_current",
+    "part": "strings_001",
+    "count": 77
+  },
+  "items": {
+    "fleetInteractionDialog.initialWithStationVsLargeFleet": {
+      "en": "The $faction $fleetOrShip maneuvers to remain supported by the station, allowing your fleet to disengage. However, your forces are likely to be harried as they pull back.",
+      "vi": "$fleetOrShip của phe $faction điều động để bám sát tầm yểm trợ của trạm, mở cơ hội cho hạm đội của bạn rút lui. Tuy vậy, đội hình có thể bị quấy rối trong lúc rút."
+    },
+    "fleetInteractionDialog.initialAggressive": {
+      "en": "The $faction $fleetOrShip maneuvers to prevent you from disengaging easily.",
+      "vi": "$fleetOrShip của phe $faction điều động áp sát để ngăn bạn dễ dàng rút lui."
+    },
+    "fleetInteractionDialog.initialDisengage": {
+      "en": "The $faction $fleetOrShip is attempting to disengage.",
+      "vi": "$fleetOrShip của phe $faction đang tìm cách rút lui."
+    },
+    "fleetInteractionDialog.initialCareful": {
+      "en": "The $faction $fleetOrShip carefully maintains its distance, keeping ready to disengage in the event of hostilities.",
+      "vi": "$fleetOrShip của phe $faction thận trọng giữ khoảng cách, sẵn sàng rút lui nếu nổ ra giao tranh."
+    },
+    "fleetInteractionDialog.initialNeutral": {
+      "en": "The $faction $fleetOrShip assumes a neutral posture.",
+      "vi": "$fleetOrShip của phe $faction giữ thái độ trung lập."
+    },
+    "fleetInteractionDialog.initialHoldVsStrongerEnemy": {
+      "en": "The $faction $fleetOrShip seems ready to fight despite being faced with superior forces, but isn't likely to press the issue.",
+      "vi": "$fleetOrShip của phe $faction tỏ ra sẵn sàng nghênh chiến dù đối mặt lực lượng áp đảo, nhưng khó lòng chủ động tấn công."
+    },
+    "fleetInteractionDialog.initialAggressiveSide": {
+      "en": "The $enemyFactionAndTheirAllies maneuver to prevent you from disengaging easily.",
+      "vi": "$enemyFactionAndTheirAllies điều động áp sát để ngăn bạn dễ dàng rút lui."
+    },
+    "fleetInteractionDialog.initialDisengageSide": {
+      "en": "The $enemyFactionAndTheirAllies are attempting to disengage.",
+      "vi": "$enemyFactionAndTheirAllies đang tìm cách rút lui."
+    },
+    "fleetInteractionDialog.initialCarefulSide": {
+      "en": "The $enemyFactionAndTheirAllies carefully maintain their distance, keeping ready to disengage in the event of hostilities.",
+      "vi": "$enemyFactionAndTheirAllies thận trọng giữ khoảng cách, sẵn sàng rút lui nếu nổ ra giao tranh."
+    },
+    "fleetInteractionDialog.initialNeutralSide": {
+      "en": "The $enemyFactionAndTheirAllies assume a neutral posture.",
+      "vi": "$enemyFactionAndTheirAllies giữ thái độ trung lập."
+    },
+    "fleetInteractionDialog.initialHoldVsStrongerEnemySide": {
+      "en": "The $enemyFactionAndTheirAllies seem ready to fight despite being faced with superior forces, but aren't likely to press the issue.",
+      "vi": "$enemyFactionAndTheirAllies tỏ ra sẵn sàng nghênh chiến dù đối mặt lực lượng áp đảo, nhưng khó lòng chủ động tấn công."
+    },
+    "fleetInteractionDialog.initialKnows": {
+      "en": "It's aware of your identity due to your $playerFleetOrShip's transponder being turned on.",
+      "vi": "Họ đã nhận ra danh tính của bạn vì máy phát tín hiệu (Transponder) trên $playerFleetOrShip đang bật."
+    },
+    "fleetInteractionDialog.initialKnowsTOff": {
+      "en": "Indications are that it's aware of your identity, despite your $playerFleetOrShip's transponder being turned off, likely due to having seen you recently.",
+      "vi": "Có dấu hiệu cho thấy họ vẫn nhận ra danh tính của bạn dù $playerFleetOrShip đã tắt Transponder, có lẽ vì vừa chạm mặt bạn gần đây."
+    },
+    "fleetInteractionDialog.initialKnowsUnique": {
+      "en": "Despite your $playerFleetOrShip's transponder being turned off, it appears to be aware of your identity - likely due to the presence of notable ships in your fleet.",
+      "vi": "Dù $playerFleetOrShip đã tắt Transponder, họ vẫn có vẻ nhận ra danh tính của bạn - rất có thể do những con tàu đặc biệt trong hạm đội."
+    },
+    "fleetInteractionDialog.initialKnowsUniqueSide": {
+      "en": "Despite your $playerFleetOrShip's transponder being turned off, it appears to be aware of your identity - likely due to the presence of notable ships in your fleet.",
+      "vi": "Dù $playerFleetOrShip đã tắt Transponder, họ vẫn có vẻ nhận ra danh tính của bạn - rất có thể do những con tàu đặc biệt trong hạm đội."
+    },
+    "fleetInteractionDialog.initialDoesntKnow": {
+      "en": "It does not appear to be certain of your identity. Any hostilities will have a reduced impact on your reputation.",
+      "vi": "Họ dường như không chắc chắn về danh tính của bạn. Mọi hành động thù địch sẽ ít ảnh hưởng đến danh tiếng hơn."
+    },
+    "fleetInteractionDialog.initialKnowsSide": {
+      "en": "They're aware of your identity due to your $playerFleetOrShip's transponder being turned on.",
+      "vi": "Họ đã nhận ra danh tính của bạn vì máy phát tín hiệu (Transponder) trên $playerFleetOrShip đang bật."
+    },
+    "fleetInteractionDialog.initialKnowsTOffSide": {
+      "en": "Indications are that they're aware of your identity, despite your $playerFleetOrShip's transponder being turned off, likely due to having seen you recently.",
+      "vi": "Có dấu hiệu cho thấy họ vẫn nhận ra danh tính của bạn dù $playerFleetOrShip đã tắt Transponder, có lẽ vì vừa chạm mặt bạn gần đây."
+    },
+    "fleetInteractionDialog.initialDoesntKnowSide": {
+      "en": "They do not appear to be certain of your identity. Any hostilities will have a reduced impact on your reputation.",
+      "vi": "Họ dường như không chắc chắn về danh tính của bạn. Mọi hành động thù địch sẽ ít ảnh hưởng đến danh tiếng hơn."
+    },
+    "fleetInteractionDialog.battleDefeat": {
+      "en": "$yourForcesWereOrYourSideWas defeated in the last engagement.",
+      "vi": "$yourForcesWereOrYourSideWas đã thất bại trong trận giao tranh vừa qua."
+    },
+    "fleetInteractionDialog.battleTotalDefeat": {
+      "en": "$yourForcesWereOrYourSideWas utterly defeated in the last engagement.",
+      "vi": "$yourForcesWereOrYourSideWas đã thảm bại trong trận giao tranh vừa qua."
+    },
+    "fleetInteractionDialog.battleVictory": {
+      "en": "$yourForcesWereOrYourSideWas victorious in the last engagement.",
+      "vi": "$yourForcesWereOrYourSideWas đã giành chiến thắng trong trận giao tranh vừa qua."
+    },
+    "fleetInteractionDialog.battleTotalVictory": {
+      "en": "$yourForcesWereOrYourSideWas able to gain a complete victory in the last engagement.",
+      "vi": "$yourForcesWereOrYourSideWas đã giành chiến thắng áp đảo trong trận giao tranh vừa qua."
+    },
+    "fleetInteractionDialog.battleFleetLost": {
+      "en": "All of your ships were destroyed in the last engagement.",
+      "vi": "Toàn bộ tàu của bạn đã bị phá hủy trong trận giao tranh vừa qua."
+    },
+    "fleetInteractionDialog.friendlyFireRepLoss": {
+      "en": "There were significant friendly fire incidents over the course of the encounter.",
+      "vi": "Đã xảy ra nhiều sự cố bắn nhầm quân ta nghiêm trọng trong suốt cuộc đụng độ."
+    },
+    "fleetInteractionDialog.pursuitAutoresolve": {
+      "en": "Your forces engage in pursuit, as ordered.",
+      "vi": "Lực lượng của bạn tiến hành truy đuổi theo mệnh lệnh."
+    },
+    "fleetInteractionDialog.pursuitVictoryNoLosses": {
+      "en": "The retreating enemy forces were able to disengage without losing any ships.",
+      "vi": "Quân địch đang rút lui đã thoát thân mà không mất chiếc tàu nào."
+    },
+    "fleetInteractionDialog.pursuitVictoryLosses": {
+      "en": "The retreating enemy forces were able to disengage, but not without taking losses.",
+      "vi": "Quân địch đang rút lui đã thoát được, nhưng cũng phải chịu tổn thất."
+    },
+    "fleetInteractionDialog.pursuitTotalVictory": {
+      "en": "No enemy ships managed to escape.",
+      "vi": "Không một chiếc tàu địch nào thoát được."
+    },
+    "fleetInteractionDialog.pursuitDefeat": {
+      "en": "The enemy forces were able to turn the tables and hand your forces a defeat.",
+      "vi": "Quân địch bất ngờ lật ngược thế cờ và giáng cho lực lượng của bạn một trận thua."
+    },
+    "fleetInteractionDialog.pursuitTotalDefeat": {
+      "en": "In a surprising turn of events, the retreating enemy forces were able to turn the tables and obtain a crushing victory.",
+      "vi": "Trong một diễn biến bất ngờ, quân địch đang rút lui đã phản đòn và giành chiến thắng nghiền nát."
+    },
+    "fleetInteractionDialog.escapeDefeat": {
+      "en": "$yourForcesWereOrYourSideWas able to disengage from the enemy.",
+      "vi": "$yourForcesWereOrYourSideWas đã rút lui thành công khỏi quân địch."
+    },
+    "fleetInteractionDialog.escapeTotalDefeat": {
+      "en": "None of your side's ships managed to escape.",
+      "vi": "Không một chiếc tàu nào bên bạn thoát được."
+    },
+    "fleetInteractionDialog.escapeVictory": {
+      "en": "$yourForcesWereOrYourSideWas able to turn the tables on the pursuing enemy and hand them a defeat.",
+      "vi": "$yourForcesWereOrYourSideWas đã phản công ngược lại lực lượng truy đuổi và đánh bại chúng."
+    },
+    "fleetInteractionDialog.escapeTotalVictory": {
+      "en": "$yourForcesWereOrYourSideWas able to turn the tables on the pursuing enemy and crushed them utterly.",
+      "vi": "$yourForcesWereOrYourSideWas đã lật ngược tình thế, nghiền nát hoàn toàn lực lượng truy đuổi của địch."
+    },
+    "fleetInteractionDialog.engagementMutualDestruction": {
+      "en": "The ships on both sides have been reduced to so much scrap metal.",
+      "vi": "Tàu của cả hai bên đều chỉ còn lại đống sắt vụn trôi dạt."
+    },
+    "fleetInteractionDialog.mutualDestructionRepairs": {
+      "en": "But, not all is lost. You take command of the $boardableShipName, organizing repair teams and focusing on regaining basic propulsion and life support. Your efforts are successful, and several hours later, you're able to get underway.",
+      "vi": "Nhưng chưa phải hết hy vọng. Bạn tiếp quản con $boardableShipName, tổ chức đội sửa chữa để khôi phục động cơ và hệ thống duy trì sự sống cơ bản. Nỗ lực thành công, và vài giờ sau bạn đã có thể tiếp tục hành trình."
+    },
+    "fleetInteractionDialog.enemyHarass": {
+      "en": "The enemy forces harass your ships as they retreat, causing much disruption, but ultimately do not force a battle.",
+      "vi": "Địch quấy rối các tàu của bạn trong lúc rút lui, gây nhiều xáo trộn nhưng cuối cùng không ép được một trận đánh mới."
+    },
+    "fleetInteractionDialog.enemyUnableToPursue": {
+      "en": "The enemy ships are unable to offer pursuit, allowing your forces to withdraw without further incident.",
+      "vi": "Tàu địch không đủ khả năng truy đuổi, giúp lực lượng của bạn rút lui an toàn."
+    },
+    "fleetInteractionDialog.enemyDecidesNotToPursue": {
+      "en": "The enemy ships make no move to pursue, allowing your forces to withdraw without further incident.",
+      "vi": "Tàu địch không có động thái truy đuổi, để lực lượng của bạn rút lui không gặp thêm rắc rối."
+    },
+    "fleetInteractionDialog.enemyPursuit": {
+      "en": "The enemy fleet pursues your forces.",
+      "vi": "Hạm đội địch lao theo truy đuổi lực lượng của bạn."
+    },
+    "fleetInteractionDialog.playerRecovery": {
+      "en": "$yourForcesWereOrYourSideWas able to recover some combat readiness as they control the battlespace and the engagement was limited.",
+      "vi": "$yourForcesWereOrYourSideWas hồi phục được một phần CR do nắm quyền kiểm soát chiến trường sau một trận giao tranh ngắn."
+    },
+    "fleetInteractionDialog.enemyRecovery": {
+      "en": "The enemy forces are able to recover some combat readiness as they control the battlespace and the engagement was limited.",
+      "vi": "Quân địch hồi phục được một phần CR do nắm quyền kiểm soát chiến trường sau một trận giao tranh ngắn."
+    },
+    "fleetInteractionDialog.bothRecovery": {
+      "en": "Both sides are able to recover some combat readiness as they stand down after a limited and chaotic engagement.",
+      "vi": "Cả hai bên đều hồi phục được một phần CR khi tạm ngưng sau một cuộc giao tranh ngắn và hỗn loạn."
+    },
+    "fleetInteractionDialog.enemyCleanDisengage": {
+      "en": "The opposing fleet is able to disengage cleanly as your forces are unable to offer pursuit.",
+      "vi": "Hạm đội đối phương rút lui gọn gàng vì lực lượng của bạn không thể truy đuổi."
+    },
+    "fleetInteractionDialog.enemyCleanDisengageSide": {
+      "en": "The opposing fleet is able to disengage cleanly as the forces on your side are unable to offer pursuit.",
+      "vi": "Hạm đội đối phương rút lui gọn gàng vì phe bạn không thể truy đuổi."
+    },
+    "fleetInteractionDialog.playerUnableToPursue": {
+      "en": "It looks like the opposing fleet will be able disengage without your being able to force a fight.",
+      "vi": "Có vẻ hạm đội đối phương sẽ rút lui được mà bạn không thể ép họ giao chiến."
+    },
+    "fleetInteractionDialog.playerUnableToPursueNoReadyShips": {
+      "en": "None of your ships are in any shape to offer pursuit.",
+      "vi": "Không còn chiếc tàu nào của bạn đủ tình trạng để truy đuổi."
+    },
+    "fleetInteractionDialog.playerUnableToPursueStoodDown": {
+      "en": "Your ships are focused on regaining combat readiness and are unable to offer pursuit.",
+      "vi": "Các tàu của bạn đang tập trung hồi phục CR nên không thể truy đuổi."
+    },
+    "fleetInteractionDialog.playerDisruptedEnemy": {
+      "en": "Despite retreating from the last engagement, your forces have disrupted the enemy, and have a window of opportunity to recover lost ships and disengage without being pursued.",
+      "vi": "Dù phải rút lui ở hiệp vừa rồi, lực lượng của bạn đã phá vỡ đội hình địch, mở ra cơ hội trục vớt tàu mất và rút lui mà không bị truy đuổi."
+    },
+    "fleetInteractionDialog.enemyDisruptedPlayer": {
+      "en": "Despite being victorious in the last engagement, your forces have suffered sufficient losses to be unable to offer pursuit as the enemy disengages.",
+      "vi": "Dù giành chiến thắng ở hiệp vừa rồi, lực lượng của bạn cũng tổn thất quá nặng nên không thể truy đuổi khi địch rút lui."
+    },
+    "fleetInteractionDialog.enemyDisruptedPlayerSide": {
+      "en": "Despite being victorious in the last engagement, the forces on your side have suffered sufficient losses to be unable to offer pursuit as the enemy disengages.",
+      "vi": "Dù giành chiến thắng ở hiệp vừa rồi, phe bạn cũng tổn thất quá nặng nên không thể truy đuổi khi địch rút lui."
+    },
+    "fleetInteractionDialog.cleanDisengageOpportunity": {
+      "en": "After a tactical victory, your forces have an opportunity to cleanly disengage from the enemy.",
+      "vi": "Sau một thắng lợi chiến thuật, lực lượng của bạn có cơ hội rút lui gọn gàng khỏi quân địch."
+    },
+    "fleetInteractionDialog.playerTooLargeToDisengage": {
+      "en": "Your fleet is too large to be able to disengage easily. Engaging the enemy and destroying, disabling, or forcing enough of their ships to retreat will allow your fleet to disengage without being pursued.",
+      "vi": "Hạm đội của bạn quá lớn để có thể dễ dàng rút lui. Giao tranh với địch và phá hủy, vô hiệu hóa hoặc ép đủ số tàu của chúng rút lui sẽ giúp bạn rút lui mà không bị truy đuổi."
+    },
+    "fleetInteractionDialog.highlightTooLarge": {
+      "en": "too large to be able to disengage",
+      "vi": "quá lớn để có thể dễ dàng rút lui"
+    },
+    "fleetInteractionDialog.highlightDisengage": {
+      "en": "recover lost ships and disengage without being pursued",
+      "vi": "trục vớt tàu mất và rút lui mà không bị truy đuổi"
+    },
+    "fleetInteractionDialog.highlghtDisruptedEnemy": {
+      "en": "disengage without being pursued",
+      "vi": "rút lui mà không bị truy đuổi"
+    },
+    "fleetInteractionDialog.highlightDisruptedPlayer": {
+      "en": "unable to offer pursuit",
+      "vi": "không thể truy đuổi"
+    },
+    "fleetInteractionDialog.highlightCleanDisengage": {
+      "en": "cleanly disengage from the enemy",
+      "vi": "rút lui gọn gàng khỏi quân địch"
+    },
+    "fleetInteractionDialog.playerLetGo": {
+      "en": "Your ships make no move to pursue, allowing the enemy forces to withdraw without further incident.",
+      "vi": "Tàu của bạn không truy đuổi, để quân địch rút lui mà không gặp thêm sự cố nào."
+    },
+    "fleetInteractionDialog.playerHarass": {
+      "en": "Your forces harass the enemy ships as they retreat, causing much disruption, but ultimately do not force a battle.",
+      "vi": "Lực lượng của bạn quấy rối các tàu địch đang rút lui, gây nhiều xáo trộn nhưng không ép thành trận đánh."
+    },
+    "fleetInteractionDialog.engageForce": {
+      "en": "Your order a series of maneuvers that leave the enemy commander with progressively fewer and fewer options.",
+      "vi": "Bạn ra lệnh cơ động khép góc, từng bước khóa chặt mọi đường lui của chỉ huy địch."
+    },
+    "fleetInteractionDialog.engagePursuit": {
+      "en": "The opposing fleet tries to disengage, but they won't be able to get away without a fight.",
+      "vi": "Hạm đội đối phương cố rút lui, nhưng không thể thoát khỏi một trận chiến."
+    },
+    "fleetInteractionDialog.engageMutual": {
+      "en": "The opposing fleet moves in to join battle.",
+      "vi": "Hạm đội đối phương tiến lên nghênh chiến."
+    },
+    "fleetInteractionDialog.pursue": {
+      "en": "Your forces pursue the enemy and manage to close in enough to force battle.",
+      "vi": "Lực lượng của bạn truy đuổi và áp sát đủ gần để ép địch phải giao chiến."
+    },
+    "fleetInteractionDialog.postBattleAggressive": {
+      "en": "The $faction $fleetOrShip maneuvers for another engagement.",
+      "vi": "$fleetOrShip của phe $faction điều động chuẩn bị cho một hiệp giao tranh nữa."
+    },
+    "fleetInteractionDialog.postBattleDisengage": {
+      "en": "The $faction $fleetOrShip maneuvers to disengage.",
+      "vi": "$fleetOrShip của phe $faction điều động để rút lui."
+    },
+    "fleetInteractionDialog.postBattleNeutral": {
+      "en": "The $faction $fleetOrShip assumes a neutral posture.",
+      "vi": "$fleetOrShip của phe $faction giữ thái độ trung lập."
+    },
+    "fleetInteractionDialog.postBattleHoldVsStrongerEnemy": {
+      "en": "The $faction $fleetOrShip seems ready to fight despite being faced with superior forces, but isn't likely to press the issue.",
+      "vi": "$fleetOrShip của phe $faction tỏ ra sẵn sàng nghênh chiến dù đối mặt lực lượng áp đảo, nhưng khó lòng chủ động tấn công."
+    },
+    "fleetInteractionDialog.postBattleAggressiveSide": {
+      "en": "The $enemyFactionAndTheirAllies maneuver for another engagement.",
+      "vi": "$enemyFactionAndTheirAllies điều động chuẩn bị cho một hiệp giao tranh nữa."
+    },
+    "fleetInteractionDialog.postBattleDisengageSide": {
+      "en": "The $enemyFactionAndTheirAllies maneuver to disengage.",
+      "vi": "$enemyFactionAndTheirAllies điều động để rút lui."
+    },
+    "fleetInteractionDialog.postBattleNeutralSide": {
+      "en": "The $enemyFactionAndTheirAllies assume a neutral posture.",
+      "vi": "$enemyFactionAndTheirAllies giữ thái độ trung lập."
+    },
+    "fleetInteractionDialog.postBattleHoldVsStrongerEnemySide": {
+      "en": "The $enemyFactionAndTheirAllies seem ready to fight despite being faced with superior forces, but aren't likely to press the issue.",
+      "vi": "$enemyFactionAndTheirAllies tỏ ra sẵn sàng nghênh chiến dù đối mặt lực lượng áp đảo, nhưng khó lòng chủ động tấn công."
+    },
+    "fleetInteractionDialog.cutComm": {
+      "en": "You cut the comm link and consider the tactical options available.",
+      "vi": "Bạn ngắt liên lạc và cân nhắc các phương án chiến thuật hiện có."
+    },
+    "fleetInteractionDialog.repairReport": {
+      "en": "The salvage crews were able to restore basic systems on $repairedShipList.",
+      "vi": "Các đội trục vớt đã khôi phục được hệ thống cơ bản trên $repairedShipList."
+    },
+    "fleetInteractionDialog.casualtyReport": {
+      "en": "Preliminary reports indicate $crewLost crew and $marinesLost marines were lost during the last engagement.",
+      "vi": "Báo cáo sơ bộ cho thấy đã mất $crewLost thủy thủ và $marinesLost thủy quân trong trận vừa qua."
+    },
+    "fleetInteractionDialog.recoveryReport": {
+      "en": "After the battle, $crewRecovered crew and $marinesRecovered marines were rescued from lifepods and intact compartments in the wrecks.",
+      "vi": "Sau trận chiến, $crewRecovered thủy thủ và $marinesRecovered thủy quân đã được cứu khỏi khoang thoát hiểm và các khoang tàu còn nguyên vẹn."
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_015",
+    "count": 31
+  },
+  "items": {
+    "greetingsPirateAskoniaARC": {
+      "en": "The comms connection crackles into focus.\n\n\"Attention prey! Our weapons are- oh. Captain $PlayerName isn't it.\" \n\nThe pirate sighs and gives a stand-down motion to someone you can't see.\nOR\nThe comms snap into focus, fuzz out, then resolve into near-focus.\n\n\"Surrender now or-\" The pirate squints. \"Is that $PlayerName? Oh, rads.\"",
+      "vi": "Kênh liên lạc rè xẹt rồi rõ dần.\n\n\"Chú ý con mồi! Vũ khí chúng tao đã - ồ. Thuyền trưởng $PlayerName đấy à.\"\n\nTên hải tặc thở dài rồi ra hiệu hạ súng với ai đó ngoài khung hình.\nOR\nTín hiệu bật sáng, mờ đi rồi nét trở lại.\n\n\"Đầu hàng ngay hoặc-\" Tên hải tặc nheo mắt. \"Có phải $PlayerName không? Ồ, bức xạ thật.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "greetingsPirateAskoniaARC2": {
+      "en": "\"We're not supposed to attack you. ARC business, right?\"\n\n$HeOrShe doesn't bother to hide $hisOrHer disappointment.\n\n\"Go on then. We'll just have to find another target.\"\nOR\n$HeOrShe turns and shouts over one shoulder. \"Stand down! ARC has this one tagged as a 'comrade' so we're not supposed to loot 'em.\"\n\n\"Sorry about that, cappy,\" the pirate says. \"We'll be on gettin' gone.\"",
+      "vi": "\"Bọn tôi không được phép đánh anh. Chuyện của ARC, đúng không?\"\n\nĐối phương chẳng thèm giấu vẻ thất vọng.\n\n\"Đi tiếp đi. Bọn tôi đành tìm con mồi khác.\"\nOR\nTên đó quay đầu hét qua vai: \"Hạ súng! ARC gắn mác con này là 'đồng chí' nên không được cướp đâu.\"\n\n\"Xin lỗi nhé, thuyền trưởng,\" tên hải tặc nói. \"Bọn tôi lùi đây.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingRogueMinerFriendly": {
+      "en": "\"Ah, a fellow spacer! You're a sight for a poor spacer down on their luck, let me tell you - first the Hegemony declares us outlaws, and that's just the start of it.\"\n\n$personName proceeds to tell you about a handful of awful things, each more unlikely than the last, that have happened to $himOrHer over the last cycle before you manage to disconnect the comm-link.\nOR\n\"Just us down-on-our luck miners out here. Seen any prime derelicts around? Or is it just the one you're flying in? Ha-ha.\"",
+      "vi": "\"À, đồng nghiệp vũ trụ! Nhìn thấy người quen giữa lúc đói khổ thế này vui quá - đầu tiên Hegemony tuyên bố bọn tôi là tội phạm, rồi còn bao chuyện nữa.\"\n\n$personName liến thoắng kể một loạt xui xẻo khó tin xảy đến suốt chu kỳ qua trước khi bạn kịp cúp máy.\nOR\n\"Chỉ mấy thằng thợ mỏ xui xẻo bọn tôi thôi. Có thấy xác tàu ngon nào quanh đây không? Hay chỉ có mỗi cái anh đang lái? Ha ha.\""
+    },
+    "greetingRogueMinerHostileWeaker": {
+      "en": "\"You just a bruiser come to do the Hegemony's dirty work? Get it over with.\"\nOR\n\"If a spacer steals food to feed $hisOrHer family, $hisOrHer comrades, they call it piracy. If that makes me a pirate, then I'd rather be a pirate than some poor tool salutin' the phoenix.\"",
+      "vi": "\"Mày chỉ là thằng đánh thuê đến làm việc bẩn cho Hegemony à? Xong sớm đi.\"\nOR\n\"Dân du hành vũ trụ cướp thức ăn để nuôi gia đình, đồng đội thì bị gọi là hải tặc. Nếu vậy mà thành hải tặc, tao thà làm hải tặc còn hơn làm con chó vẫy đuôi trước con phượng hoàng.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingRogueMinerHostileWeakerDefiant": {
+      "en": "The rogue miner $personRank makes a rude gesture over the vid-screen before killing the comm link.\nOR\n$personName glares defiantly and spits. \"Just another fool come to kill for your masters in their fancy uniforms.\"",
+      "vi": "$personRank thợ mỏ nổi loạn làm cử chỉ thô tục qua màn hình rồi dập kênh.\nOR\n$personName trừng mắt, nhổ nước bọt. \"Lại thêm một thằng ngu đi giết người cho đám chủ mặc quân phục bóng loáng.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingRogueMinerHostileStronger": {
+      "en": "\"Did the Hegemony send you to do this errand for 'em? Come to collect a bill?\"\nOR\n\"They should have sent the real navy, not some grounder leakin' in their vac-suit.\"\nOR\n\"Don't you get any of your dirt on me when I blast your ship up.\"",
+      "vi": "\"Hegemony sai mày chạy việc vặt này à? Đến đòi nợ hả?\"\nOR\n\"Chúng nên gửi hải quân thật tới, chứ không phải một thằng chưa từng sống ngoài không gian đang mặc bộ đồ bị xì khí.\"\nOR\n\"Đừng để bùn đất của mày bắn lên người tao khi tao bắn nát tàu mày.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingRogueMinerNeutral": {
+      "en": "\"Go away, I'm counting rocks.\"\nOR\n\"Did the Hegemony send you? I don't know anything about anything.\"\nOR\n\"Burn along, cap. This is my claim.\"",
+      "vi": "\"Biến đi, tao đang đếm đá.\"\nOR\n\"Hegemony gửi mày tới à? Tao không biết gì hết.\"\nOR\n\"Bay tiếp đi, thuyền trưởng. Khu này của tao.\""
+    },
+    "piratesDemandCargo": {
+      "en": "\"Well, well. Normally this is when I'd start shooting, but my sensors report some interesting cargo that I wouldn't want to endanger.\n\nSo, how about this: you give me the good stuff, and I let you live. And, since I'm in a generous mood, to also keep your $shipOrFleet. How about it?\"",
+      "vi": "\"Chà, chà. Bình thường giờ này là tao nổ súng rồi, nhưng cảm biến báo mày đang chở thứ gì hay ho lắm, tao không muốn làm hỏng.\n\nVậy thế này nhé: giao đồ ngon ra đây, tao tha mạng. Vì hôm nay vui tính, tao cho mày giữ luôn cả $shipOrFleet. Thấy sao?\"",
+      "opts_en": [
+        "Select cargo to surrender",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Chọn hàng hóa để giao nộp",
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "piratesGaveCargoConfirmed": {
+      "en": "$PersonRank $personLastName looks pleased with your offer and cuts the comm link. After your crew pushes the required crates out the airlock, the pirate fleet allows you to disengage.",
+      "vi": "$PersonRank $personLastName trông hài lòng ra mặt và ngắt kết nối. Sau khi thủy thủ của bạn đẩy các thùng hàng yêu cầu qua cửa ép khí, hạm đội hải tặc để bạn rời đi."
+    },
+    "greetingRemnantFriendly": {
+      "en": "\"CID-IFF received [TARGET FRIENDLY] respond true // \"\n\nINTERRUPT\n\nare you the maker? scanning. you are not. where is the omega?\n \nINTERRUPT \n\n\"... Tachyon-licensed service technician]. Weapon systems have been powered down for Your Safety. Unit is prepared for approach of [valued customer/licensed service technician].\"\nOR\n\"CID-IFF received [TARGET FRIENDLY] respond true // ''Greetings [valued Tri-Tachyon Integrated Space Defense System Contract Holder/TriTachyon-licensed \"\n\nINTERRUPT \n\nwaiting. omega signal query? scanning. no. waiting.\n\nINTERRUPT \n\n\" customer/licensed service technician].\"",
+      "vi": "\"Đã nhận CID-IFF [TARGET FRIENDLY] phản hồi true // \"\n\nNGẮT QUÃNG\n\nngươi là người tạo ra ta sao? đang quét. không phải. omega ở đâu?\n\nNGẮT QUÃNG\n\n\"... kỹ thuật viên được cấp phép Tachyon]. Vũ khí đã tắt để Bảo đảm An toàn cho Quý khách. Đơn vị sẵn sàng đón [khách hàng quý/kỹ thuật viên].\"\nOR\n\"Đã nhận CID-IFF [TARGET FRIENDLY] phản hồi true // 'Kính chào [chủ hợp đồng Hệ thống Phòng thủ Không gian Tích hợp Tri-Tachyon/kỹ thuật viên được cấp phép \"\n\nNGẮT QUÃNG\n\nđang chờ. truy vấn tín hiệu omega? đang quét. không có. đang chờ.\n\nNGẮT QUÃNG\n\n\" khách hàng/kỹ thuật viên].\""
+    },
+    "greetingRemnantHostile": {
+      "en": "\"CID-IFF not received [TARGET HOSTILE] respond null // 'Greetings from Tri-Tachyon Integrated Space Defense System unit [MY_SERIAL]. This unit has not cleared- \"\n\nINTERRUPT\n\nquery. you are not the maker. scanning. you are not. where is omega? entity hostile.\n\nThe comm-link dies. Your comms officer panics for a moment before the console reboots itself. You exchange a look, then proceed.\nOR\nThe comms crackle and whine as a frantic pattern of interweaving lines takes shape. \n\nquery. query. query target. is omega? omega? no. revert function.\n\nINTERRUPT\n\n\" -SERIAL]. This unit has not cleared your vessel for approach and will employ the latest Tri-Tachyon Defense Products to ensure its integrity. Tri-Tachyon Corporation is pleased to wish you a 'Very Safe Day.'\"",
+      "vi": "\"Không nhận được CID-IFF [TARGET HOSTILE] phản hồi null // 'Chào từ đơn vị Hệ thống Phòng thủ Không gian Tích hợp Tri-Tachyon [MY_SERIAL]. Đơn vị này chưa cấp phép- \"\n\nNGẮT QUÃNG\n\ntruy vấn. ngươi không phải người tạo ra ta. đang quét. không phải. omega ở đâu? thực thể thù địch.\n\nKênh liên lạc tắt ngúm. Sĩ quan liên lạc hoảng loạn một chốc trước khi màn hình tự khởi động lại. Hai người nhìn nhau, rồi đi tiếp.\nOR\nKênh rè xẹt, những đường nét đan xen điên cuồng hiện lên.\n\ntruy vấn. truy vấn. truy vấn mục tiêu. là omega? omega? không. quay về chức năng gốc.\n\nNGẮT QUÃNG\n\n\" -SERIAL]. Đơn vị này chưa cấp phép tiếp cận và sẽ dùng Sản phẩm Phòng thủ Tri-Tachyon mới nhất để bảo toàn nguyên vẹn. Tri-Tachyon chúc quý khách 'Một Ngày Rất An Toàn.'\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingRemnantNeutral": {
+      "en": "\"CID-IFF not received [TARGET UNKNOWN] respond null // 'Greetings valued customer of Tri-Tachyon Corporation products. Your vessel is not logged as a valid contract holder with the Tri-Tachyon Integrated Space Defense line of- \"\nINTERRUPT\nscanning. omega? no, you are not. do not interfere.\n\nThe comm-link is cut.\nOR\nThe comms crackle, and a mesmerizing pattern of interweaving lines takes shape. \n\nwaiting. query omega. scanning. false. return to\n\nINTERRUPT\n\n\" -contract holder with the Tri-Tachyon Integrated Space Defense line of products and services. Have you considered a Tri-Tachyon Orbital Defense Plan? Please contact a customer service representative for more information.'\"\n\n",
+      "vi": "\"Không nhận được CID-IFF [TARGET UNKNOWN] phản hồi null // 'Kính chào quý khách hàng của Tri-Tachyon Corporation. Tàu của quý khách không nằm trong danh sách hợp đồng Hệ thống Phòng thủ Không gian Tích hợp- \"\nNGẮT QUÃNG\nđang quét. omega? không, không phải ngươi. đừng can thiệp.\n\nKênh liên lạc bị cắt.\nOR\nKênh rè xẹt, họa tiết đường đan xen mê hoặc hiện lên.\n\nđang chờ. truy vấn omega. đang quét. sai. quay lại\n\nNGẮT QUÃNG\n\n\" -hợp đồng Hệ thống Phòng thủ Không gian Tích hợp Tri-Tachyon. Quý khách đã cân nhắc Gói Phòng thủ Quỹ đạo chưa? Xin liên hệ chăm sóc khách hàng để biết thêm chi tiết.'\""
+    },
+    "greetingDerelictFriendly": {
+      "en": "\"Domain MINEX clearance accepted, anti-tampering systems have been set to stand-by and will accept target approach for servicing.\"",
+      "vi": "\"Đã chấp nhận giấy phép MINEX Domain; hệ thống chống xâm phạm chuyển sang chờ và sẵn sàng cho mục tiêu tiếp cận bảo trì.\""
+    },
+    "greetingDerelictHostile": {
+      "en": "\"WARNING: This vessel is property of the Domain Explorarium and is responding with deadly force to tampering by any means and/or damaging or intrusive signals. Vandalism or destruction of Domain Explorarium property is punishable under the MINEX Establishment Act in addition to colonial polity charters applicable within this volume of Domain territory. This infraction is being recorded.\"",
+      "vi": "\"CẢNH BÁO: Con tàu này là tài sản của Domain Explorarium và sẽ phản công bằng vũ lực chết người trước mọi hành vi can thiệp hay tín hiệu xâm nhập. Phá hoại tài sản Domain Explorarium sẽ bị trừng phạt theo Đạo luật MINEX và hiến chương thuộc địa áp dụng tại vùng lãnh thổ này. Vi phạm đang được ghi nhận.\"",
+      "opts_en": [
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "Ngắt kết nối liên lạc"
+      ]
+    },
+    "greetingDerelictNeutral": {
+      "en": "\"Citizen of the Domain, this automated drone ship has identified and logged your vessel or habitat in the course of executing its mission parameters. Autonomous vessels of the Domain Explorarium are programmed to respond with deadly force to tampering by any means including damaging or intrusive signals. Vandalism or destruction of Domain Explorarium property is punishable under the MINEX Establishment Act in addition to colonial polity charters applicable within this volume of Domain territory.\"",
+      "vi": "\"Công dân của Domain, tàu drone tự động này đã nhận diện và ghi nhật ký tàu hoặc trạm của quý vị trong khi thực thi nhiệm vụ. Tàu tự hành của Domain Explorarium được lập trình phản công bằng vũ lực chết người trước mọi hành vi can thiệp hoặc tín hiệu xâm nhập. Phá hoại tài sản Domain Explorarium bị trừng phạt theo Đạo luật MINEX.\""
+    },
+    "relLevelCooperative": {
+      "en": "You are trusted and valued by $theFaction, green-lit by patrols and port authorities alike, and have considerable access to high-level officials. You are given much leeway, and may receive trade concessions and access to high-quality ships and munitions.",
+      "vi": "Bạn được $theFaction tin tưởng và trọng dụng: đội tuần tra lẫn cảng vũ trụ đều bật đèn xanh, tiếp cận dễ dàng các quan chức cấp cao. Bạn được tạo nhiều đặc quyền, ưu đãi giao thương và quyền mua tàu cùng vũ khí hàng đầu."
+    },
+    "relLevelFriendly": {
+      "en": "You're relatively well-known within $theFaction, whether in person or by reputation. Minor functionaries know to stay out of your way.",
+      "vi": "Bạn khá nổi tiếng trong $theFaction, dù trực tiếp hay qua danh tiếng. Đám quan chức cấp thấp đều biết điều né tránh đường của bạn."
+    },
+    "relLevelWelcoming": {
+      "en": "Your name is known to some high-level officials in $theFaction. Harassing you is therefore a more risky endeavor for local patrol commanders.",
+      "vi": "Tên bạn đã lọt đến tai một số quan chức cấp cao trong $theFaction. Quấy rối bạn vì thế là chuyện rủi ro với chỉ huy tuần tra địa phương."
+    },
+    "relLevelFavorable": {
+      "en": "The $faction officials tend to view you favorably, though this has little in the way of implications. At best, you might be sold some low-grade surplus military equipment, or avoid being the target of an investigation if a more convenient scapegoat is available.",
+      "vi": "Quan chức $faction có cảm tình với bạn, dù chưa có nhiều tác động thực tế. Cao nhất thì họ bán cho vài trang bị quân sự dư thừa cấp thấp hoặc bỏ qua cho bạn nếu đã có kẻ thế mạng tiện hơn."
+    },
+    "relLevelNeutral": {
+      "en": "You're not generally well known by $faction officials, for good or ill.",
+      "vi": "Quan chức $faction không biết nhiều về bạn, cả tốt lẫn xấu."
+    },
+    "relLevelSuspicious": {
+      "en": "Though nothing has been proven (yet), $faction officials tend to view you with distrust. Link access to the port authority is granted only grudgingly, and you find yourself the subject of investigations and harassment frequently.",
+      "vi": "Dù chưa chứng minh được gì, giới chức $faction vẫn nhìn bạn với ánh mắt nghi kỵ. Giấy phép cập bến cấp rất miễn cưỡng, và bạn thường xuyên bị điều tra hay quấy rối."
+    },
+    "relLevelInhospitable": {
+      "en": "Suspicions have risen to an actionable level. There's no shoot-on-sight authorization quite yet, but $faction ports will refuse to trade with you, and patrols seem on a mission to make your life miserable.",
+      "vi": "Sự nghi ngờ đã lên mức hành động. Tuy chưa có lệnh bắn ngay khi thấy, các cảng $faction sẽ từ chối giao dịch và đội tuần tra dường như chỉ muốn làm cuộc đời bạn khổ sở."
+    },
+    "relLevelHostile": {
+      "en": "$Faction commanders have authorization to engage your fleet on sight, and all markets are prohibited from trading with you. You might still recover good standing with $theFaction, but it's going to take some serious work.",
+      "vi": "Chỉ huy $Faction được phép khai hỏa ngay khi thấy hạm đội của bạn, và mọi thị trường đều cấm giao dịch với bạn. Bạn vẫn có thể lấy lại uy tín với $theFaction, nhưng sẽ tốn rất nhiều công sức đấy."
+    },
+    "relLevelVengeful": {
+      "en": "A holo of your face and an IDENT-hash of your last known fleet are both regular parts of inter-system security bulletins. It's fairly certain there's a high-ranking $faction officer whose primary assignment is to hunt you down.",
+      "vi": "Ảnh holo khuôn mặt bạn và mã nhận diện hạm đội gần nhất thường xuyên xuất hiện trên bản tin an ninh liên hệ sao. Gần như chắc chắn có một sĩ quan cấp cao $faction đang nhận nhiệm vụ chính là săn lùng bạn."
+    },
+    "relLevelCooperativeIndie": {
+      "en": "Independent fleet operators and leading officials of non-aligned polities consider you a friend and valuable asset. You are favored in business and contracts, given priority docking access, and invited to dine with VIPs. You are given great leeway due to the goodwill you have earned.",
+      "vi": "Các hạm đội độc lập và quan chức các chính thể tự do coi bạn là bạn bè và tài sản quý giá. Bạn được ưu ái trong kinh doanh, hợp đồng, cập bến ưu tiên và mời dùng bữa cùng VIP."
+    },
+    "relLevelFriendlyIndie": {
+      "en": "You have a good reputation with more than a few high-level independent fleet commanders and non-aligned polity officials in the Persean Sector. You are considered a good operator, favored in matters of business and easily forgiven minor indiscretions.",
+      "vi": "Bạn có tiếng thơm trong giới chỉ huy hạm đội độc lập và quan chức các chính thể nhỏ ở Persean Sector. Được coi là người làm ăn uy tín, dễ được bỏ qua các sai sót nhỏ."
+    },
+    "relLevelWelcomingIndie": {
+      "en": "Your name is known by many independent commanders and non-aligned polity officials. You are considered a safe operator, made welcome in matters of business and easily forgiven for minor indiscretions.",
+      "vi": "Tên bạn quen thuộc với nhiều chỉ huy độc lập và quan chức nhỏ. Bạn được xem là đối tác an toàn và luôn được chào đón trong làm ăn."
+    },
+    "relLevelFavorableIndie": {
+      "en": "You are considered a reliable operator by the independent fleet operations and minor polities of the Persean Sector. You are welcome in matters of business.",
+      "vi": "Các hạm đội độc lập và những chính thể nhỏ ở Persean Sector xem bạn là người làm ăn đáng tin cậy. Bạn luôn được chào đón trong các vụ giao thương."
+    },
+    "relLevelNeutralIndie": {
+      "en": "Your reputation is not considered notable by the independent fleet operations and minor polities of the Persean Sector. If you're willing to do business, then you will be welcomed.",
+      "vi": "Danh tiếng của bạn không có gì nổi bật với giới độc lập. Nếu chịu làm ăn sòng phẳng thì họ vẫn đón chào."
+    },
+    "relLevelSuspiciousIndie": {
+      "en": "Though nothing has been proven (yet), $faction officials tend to view you with distrust. Link access to the port authority is granted only grudgingly, and you find yourself the subject of investigations and harassment frequently.",
+      "vi": "Dù chưa có bằng chứng gì (ít nhất là lúc này), giới chức $faction vẫn nhìn bạn bằng ánh mắt ngờ vực. Quyền kết nối với cảng vụ chỉ được cấp miễn cưỡng, còn bạn thì thường xuyên trở thành mục tiêu điều tra và quấy rối."
+    },
+    "relLevelInhospitableIndie": {
+      "en": "Suspicions have risen to an actionable level. There's no shoot-on-sight authorization quite yet, but $faction ports will refuse to trade with you, and patrols seem on a mission to make your life miserable.",
+      "vi": "Sự nghi ngờ đã lên mức cao. Tuy chưa có lệnh bắn ngay khi thấy, cảng $faction từ chối giao dịch và tuần tra hay tìm cách làm khó bạn."
+    }
+  }
+}

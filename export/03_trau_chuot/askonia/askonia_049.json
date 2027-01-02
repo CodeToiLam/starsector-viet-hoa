@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_049",
+    "count": 30
+  },
+  "items": {
+    "SD7SnomiosSOfriendC2": {
+      "en": "\"Now. When Cydonia was on Nomios, I did not make his acquaintance. All I know is he's not welcome back, and all I do is make sure the meat stays fresh. Not my concern where it comes from, or how.\"\n\n\"Don't much matter now though, because Doctor Cydonia is Kanta's being now. Under her protection. So any who's got blood with him's got to make a deal with Kanta. That's the beginning and end of it.\"",
+      "vi": "\"Nào. Hồi Cydonia còn ở Nomios, tôi không quen biết hắn. Tôi chỉ biết hắn không còn được chào đón quay lại, còn việc duy nhất của tôi là giữ cho thịt luôn tươi. Thịt từ đâu ra, hay bằng cách nào, không phải chuyện của tôi.\"\n\n\"Dù sao giờ cũng chẳng quan trọng nữa, vì Bác sĩ Cydonia giờ là vật sở hữu của Kanta rồi. Dưới sự bảo hộ của bà ta. Nên ai có nợ máu với hắn thì phải thương lượng với Kanta. Mọi chuyện bắt đầu và kết thúc ở đó.\""
+    },
+    "SD7SnomiosSOfriendC2biz": {
+      "en": "\"When Cydonia was on Nomios I did not have the pleasure of his acquaintance. All I do is make sure the meat stays fresh. Not my concern where it comes from, or how.\"\n\n\"You know as well as I that he isn't here now, he's Kanta's now. Under her protection. So if you've got blood with him, you'll need to make a deal with her. That's the beginning the end of it.\" ",
+      "vi": "\"Hồi Cydonia còn ở Nomios, tôi không hân hạnh quen biết hắn. Việc duy nhất của tôi là giữ cho thịt luôn tươi. Thịt từ đâu ra, hay bằng cách nào, không phải chuyện của tôi.\"\n\n\"Ngài cũng biết rõ như tôi là hắn không còn ở đây nữa, giờ hắn là người của Kanta rồi. Dưới sự bảo hộ của bà ta. Nên nếu ngài có nợ máu với hắn, ngài sẽ phải thương lượng với bà ta. Mọi chuyện bắt đầu và kết thúc ở đó.\""
+    },
+    "SD7SnomiosSOaskCydoniaOptCsel": {
+      "en": "\"I don't think I will,\" $heOrShe snaps.\n\n\"You think you're some kind of MuniSec coming in here like you make anyone answer whatever you've got bubblin' in your head? This is Mbaye-Gogol's world, my friend, and they've got the big guns to prove it.\"\n\n\"Now, if you've proper business, then we can have a conversation. If not, then burn yourself bright right away from here, copy?\"",
+      "vi": "\"Tôi không nghĩ mình sẽ trả lời đâu,\" đối phương gắt lên.\n\n\"Ngài tưởng mình là MuniSec xông vào đây ra lệnh cho người ta trả lời bất cứ thứ gì đang sủi bọt trong đầu ngài à? Đây là hành tinh của Mbaye-Gogol, bạn ạ, và họ có thừa súng lớn để chứng minh điều đó.\"\n\n\"Giờ nếu ngài có công việc đàng hoàng, ta có thể nói chuyện. Còn không thì cứ đốt động cơ mà biến khỏi đây cho khuất mắt, rõ chưa?\"",
+      "opts_en": [
+        "\"I apologize for my directness. It's a... sensitive matter.\"",
+        "\"I'll think about it.\" (back)"
+      ],
+      "opts_vi": [
+        "\"Tôi xin lỗi vì đã quá thẳng thừng. Đây là một vấn đề... nhạy cảm.\"",
+        "\"Tôi sẽ suy nghĩ về điều đó.\" (quay lại)"
+      ]
+    },
+    "SD7SnomiosSOapology": {
+      "en": "\"That right?\" $HeOrShe crosses $hisOrHer arms. \"Forgiveness don't come cheap. I can think of 5,000 reasons you should go burn off somewhere else.\"",
+      "vi": "\"Thế cơ à?\" Đối phương khoanh tay lại. \"Sự tha thứ không rẻ đâu. Tôi nghĩ ra tới 5,000 lý do để ngài nên đốt động cơ đi chỗ khác đấy.\"",
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOapologyYes": {
+      "opts_en": [
+        "Transfer 5,000 credits to smooth things over",
+        "\"I'll consider what you've said.\""
+      ],
+      "opts_vi": [
+        "Chuyển 5,000 Credits để làm dịu tình hình",
+        "\"Tôi sẽ cân nhắc lời anh nói.\""
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOapologyNo": {
+      "opts_en": [
+        "Transfer 5,000 credits to smooth things over",
+        "\"I'll consider what you've said.\""
+      ],
+      "opts_vi": [
+        "Chuyển 5,000 Credits để làm dịu tình hình",
+        "\"Tôi sẽ cân nhắc lời anh nói.\""
+      ],
+      "highlights": [
+        "5,000"
+      ]
+    },
+    "SD7SnomiosSOapologyBack": {
+      "en": "\"Don't hurt your head, hear,\" $heOrShe says.",
+      "vi": "\"Đừng suy nghĩ quá kẻo đau đầu đấy nhé,\" đối phương nói."
+    },
+    "SD7SnomiosSObribe": {
+      "en": "You hear a soft, cheerful ping from the $post's TriPad. $HeOrShe gives it a satisfied look then nods to you.\n\n\"Got a way with words, you do. Let's call us a sight better than a clean slate.\"\n\n\"So what's the deal, you looking for some choice meat? Or got a runner to the ice kingdom you want tracked?\"",
+      "vi": "Bạn nghe một tiếng bíp êm ái vui tai từ chiếc TriPad của vị $post. Người đó nhìn nó đầy hài lòng rồi gật đầu với bạn.\n\n\"Ngài ăn nói có duyên thật đấy. Cứ coi như quan hệ của ta còn tốt hơn cả xóa sạch hiềm khích đi.\"\n\n\"Vậy chuyện là sao, ngài đang tìm ít thịt tuyển chọn? Hay có kẻ chạy trốn vào vương quốc băng mà ngài muốn lần dấu?\""
+    },
+    "SD7SnomiosSObribeB": {
+      "en": "You hear a soft, cheerful ping from the $post's TriPad. $HeOrShe gives it a satisfied look then nods to you.\n\n\"Now I'll level with you, I always thought Mbaye-Gogol's number one pillar should be customer satisfaction.\"\n\n\"So what's the deal, you looking for some choice meat? Or got a runner to the ice kingdom you want tracked?\"",
+      "vi": "Bạn nghe một tiếng bíp êm ái vui tai từ chiếc TriPad của vị $post. Người đó nhìn nó đầy hài lòng rồi gật đầu với bạn.\n\n\"Nói thật với ngài nhé, tôi lúc nào cũng nghĩ trụ cột số một của Mbaye-Gogol nên là sự hài lòng của khách hàng.\"\n\n\"Vậy chuyện là sao, ngài đang tìm ít thịt tuyển chọn? Hay có kẻ chạy trốn vào vương quốc băng mà ngài muốn lần dấu?\""
+    },
+    "SD7SaskNomiosBarCyd1": {
+      "en": "As you put the question to your first target, a technician in a well-worn Mbaye-Gogol jumpsuit, they simply push their seat back with a scrape and leave the bar without a word.\n\nTheir drink was almost, but not quite, finished.",
+      "vi": "Khi bạn đặt câu hỏi cho mục tiêu đầu tiên, một kỹ thuật viên mặc bộ đồ liền thân Mbaye-Gogol đã sờn cũ, họ chỉ đơn giản đẩy ghế đứng dậy kéo lê thành tiếng rồi rời khỏi quán bar không nói một lời.\n\nLy đồ uống của họ vẫn còn dở một chút.",
+      "opts_en": [
+        "Try asking another group of employees"
+      ],
+      "opts_vi": [
+        "Thử hỏi một nhóm nhân viên khác"
+      ]
+    },
+    "SD7SaskNomiosBarCyd2": {
+      "en": "One of them just shakes her head, not meeting your eyes.\n\nThe second, the friendliest-looking, says \"Look captain - it's captain, isn't it? - it's against company policy to discuss work with outsiders. Mbaye-Gogol pays good, and besides...\" their eyes dart up, then back to yours.\n\nThe third gives you a suspicious glare as he takes a long draught, then sets his glass down heavily. He silently waits for you to leave.",
+      "vi": "Một người trong số họ chỉ lắc đầu, không nhìn vào mắt bạn.\n\nNgười thứ hai, trông thân thiện nhất, nói \"Nghe này thuyền trưởng - là thuyền trưởng phải không? - chính sách công ty cấm bàn chuyện công việc với người ngoài. Mbaye-Gogol trả lương hậu hĩnh, hơn nữa...\" mắt họ liếc nhanh lên trên, rồi quay lại nhìn bạn.\n\nNgười thứ ba trừng mắt đầy nghi ngờ trong lúc tu một ngụm dài, rồi đặt mạnh ly xuống bàn. Hắn im lặng chờ bạn rời đi.",
+      "opts_en": [
+        "\"I see. You've all been... helpful.\""
+      ],
+      "opts_vi": [
+        "\"Tôi hiểu rồi. Mọi người thật... hữu ích.\""
+      ]
+    },
+    "SD7SaskNomiosBarCyd3": {
+      "en": "You sit for a moment to rally after that disappointing foray. What looks like a small independent owner-operator sits beside you, sliding a small, cheap drink over.\n\n\"Buncha icecubes, aren't they.\" He glances at the M-B employees. \"I hear they do a psych test to get ones who won't talk. I'd fail like that,\" he snaps his fingers and grins.\n\n\"So what's your business? Meat trade? Or you lookin' to, ya'know-\" he plinks an icecube with a finger.",
+      "vi": "Bạn ngồi xuống một lát để định thần sau màn dò hỏi thất vọng đó. Một người trông như chủ tàu độc lập hạng nhỏ ngồi xuống bên cạnh, đẩy sang một ly rượu nhỏ rẻ tiền.\n\n\"Đúng là một lũ cục nước đá, nhỉ.\" Gã liếc nhìn đám nhân viên M-B. \"Tôi nghe nói họ có bài kiểm tra tâm lý để tuyển đúng những người kín miệng. Gặp tôi là rớt ngay tắp lự,\" gã búng tay và cười toe toét.\n\n\"Vậy việc làm ăn của ngài là gì? Buôn thịt? Hay đang tính, ngài biết đấy-\" gã gõ ngón tay vào một viên đá lạnh."
+    },
+    "SD7SaskNomiosBarOptA": {
+      "opts_en": [
+        "\"Do you know anything about a Doctor Cydonia?\""
+      ],
+      "opts_vi": [
+        "\"Anh có biết gì về một Bác sĩ Cydonia không?\""
+      ]
+    },
+    "SD7SaskNomiosBarOptAme": {
+      "opts_en": [
+        "\"Do you know about Doctor Cydonia's involvement here?\""
+      ],
+      "opts_vi": [
+        "\"Anh có biết về sự dính líu của Bác sĩ Cydonia ở đây không?\""
+      ]
+    },
+    "SD7SaskNomiosBarOptB": {
+      "opts_en": [
+        "\"I'm looking for someone who died here. Something went wrong.\""
+      ],
+      "opts_vi": [
+        "\"Tôi đang tìm một người đã chết ở đây. Có chuyện gì đó đã hỏng bét.\""
+      ]
+    },
+    "SD7SaskNomiosBarOptMeat": {
+      "opts_en": [
+        "\"What's the 'meat trade'?\""
+      ],
+      "opts_vi": [
+        "\"'Buôn thịt' là cái gì?\""
+      ]
+    },
+    "SD7SaskNomiosBarOptLeave": {
+      "opts_en": [
+        "Thank him for the drink and look back around the bar"
+      ],
+      "opts_vi": [
+        "Cảm ơn anh ta vì ly rượu và quan sát lại quanh quán bar"
+      ]
+    },
+    "SD7SaskNomiosBarOptLeaveAuto": {
+      "en": "The independent captain takes one last, long draw from his drink.\n\n\"Welp.\" He leverages himself off the bar and to a standing position. \"Got a sleep shift to catch. Good luck with the, uh, I guess you didn't say. Good luck with it, anyway.\"",
+      "vi": "Viên thuyền trưởng độc lập tu một hơi dài cạn nốt ly rượu.\n\n\"Chà.\" Gã chống tay vào quầy bar đứng dậy. \"Phải về tranh thủ ngủ ca nghỉ thôi. Chúc may mắn với chuyện, à, chắc ngài cũng không định nói. Dù sao cũng chúc may mắn nhé.\"",
+      "opts_en": [
+        "Wipe the crumbs off your uniform and look around the bar"
+      ],
+      "opts_vi": [
+        "Phủi vụn bánh trên quân phục và nhìn quanh quán bar"
+      ]
+    },
+    "SD7SaskNomiosBarLeave": {
+      "en": "The independent captain takes your snub in stride and has one last, long draw from his drink.\n\nHe leverages himself off the bar and to a standing position. \"Got a sleep shift to catch. Good luck with the, uh, I guess you didn't say. Good luck with it, anyway.\"",
+      "vi": "Viên thuyền trưởng độc lập chẳng mấy bận tâm trước sự phớt lờ của bạn, tu một hơi dài cạn nốt ly rượu.\n\nGã chống tay vào quầy bar đứng dậy. \"Phải về tranh thủ ngủ ca nghỉ thôi. Chúc may mắn với chuyện, à, chắc ngài cũng không định nói. Dù sao cũng chúc may mắn nhé.\""
+    },
+    "SD7SaskNomiosBarCyd4": {
+      "en": "You have a lovely but uninformative chat with the independent captain who is, if nothing else, thankful for some more talkative company before heading back to his ship to catch a sleep shift.",
+      "vi": "Bạn có một cuộc trò chuyện vui vẻ nhưng chẳng thu được thông tin nào với viên thuyền trưởng độc lập, người ít nhất cũng cảm thấy vui vì có người chịu trò chuyện trước khi quay về tàu ngủ ca nghỉ.",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quán bar"
+      ]
+    },
+    "SD7SaskNomiosBarKnowCyd": {
+      "en": "\"Cydonia.\" He sits back. \"Yeah, I've heard of 'im.\"\n\n\"That's Warlord Kanta's new... not sure what to call it, exactly. Cydonia talks for her when she holds court, like she does.\"\n\nHe gives you a nervous glance.\n\n\"So I hear. Not personally witnessed, mind. Heard from another captain what was big in the meat trade; smuggling, you know. Anyway, maybe Cydonia's working on keeping her - Kanta, that is - alive for another hundred cycles. Cybernetics, augments, fringe stuff.\"",
+      "vi": "\"Cydonia.\" Gã ngả người ra sau. \"Ừ, tôi có nghe về lão ta.\"\n\n\"Đó là... chẳng biết gọi chính xác là gì nữa, người mới của Lãnh chúa Kanta. Cydonia phát ngôn thay cho bà ta mỗi khi bà ta thiết triều.\"\n\nGã liếc bạn đầy thấp thỏm.\n\n\"Nghe đồn thế thôi. Không phải tôi tận mắt thấy đâu nhé. Nghe từ một thuyền trưởng khác làm lớn trong giới buôn thịt; buôn lậu ấy mà. Dù sao thì, nghe bảo Cydonia đang tìm cách giữ cho bà ta - Kanta ấy - sống thêm trăm chu kỳ nữa. Điều khiển học sinh học, cấy ghép, mấy trò ngoại vi.\"",
+      "opts_en": [
+        "\"Fringe stuff?\""
+      ],
+      "opts_vi": [
+        "\"Mấy trò ngoại vi?\""
+      ]
+    },
+    "SD7SaskNomiosBarKnowCyd2": {
+      "en": "\"Non-ethical, you might say,\" he says, waggling his eyebrows evocatively. \"Live specimens, it's said. Taken apart, hooked up to tubes and machines, injected with nanos and what-not. Testing theories, treatments.\"\n\nHe grabs a handful of salty snacks and puts them in his mouth, crunching away unselfconsciously.",
+      "vi": "\"Phi đạo đức, có thể gọi thế,\" gã nói, nhướng mày đầy ẩn ý. \"Mẫu vật sống, người ta đồn vậy. Bị mổ xẻ ra, nối vào ống dẫn với máy móc, tiêm nano đủ thứ. Thử nghiệm lý thuyết, phương pháp điều trị.\"\n\nGã bốc một vốc đồ ăn vặt mặn cho vào miệng, nhai rộp rộp chẳng chút ngại ngùng."
+    },
+    "SD7SaskNomiosBarKnowCydMet": {
+      "en": "\"Cydonia, here?\" He looks taken aback. \"I know of a Doctor Cydonia - everyone hears stories, you know. But he's over with Kanta, maybe working on keeping her alive another hundred cycles. Cybernetics, augments, fringe stuff.\"\n\n\"Non-ethical, you might say,\" he says, waggling his eyebrows evocatively. \"Live specimens, it's said. Taken apart, hooked up to tubes and machines, injected with nanos and what-not. Meat trade makes good money selling to his agents, but... it ain't clean.\"\n\nHe grabs a handful of salty snacks and puts them in his mouth, crunching away unselfconsciously.",
+      "vi": "\"Cydonia, ở đây á?\" Gã tỏ vẻ bất ngờ. \"Tôi biết một Bác sĩ Cydonia - ai mà chẳng nghe chuyện đồn. Nhưng lão ta ở bên chỗ Kanta cơ mà, nghe bảo đang tìm cách giúp bà ta sống thêm trăm chu kỳ nữa. Điều khiển học sinh học, cấy ghép, mấy trò ngoại vi.\"\n\n\"Phi đạo đức, có thể gọi thế,\" gã nói, nhướng mày đầy ẩn ý. \"Mẫu vật sống, người ta đồn vậy. Bị mổ xẻ ra, nối vào ống dẫn với máy móc, tiêm nano đủ thứ. Giới buôn thịt kiếm bộn tiền nhờ bán cho đám đặc vụ của lão, nhưng... thứ đó không sạch sẽ gì đâu.\"\n\nGã bốc một vốc đồ ăn vặt mặn cho vào miệng, nhai rộp rộp chẳng chút ngại ngùng.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "SD7SaskNomiosBarKnowCydMet2": {
+      "en": "\"Now, I know they do something akin of that here. Living longer, you know. Grow you a new body if your last one wore out, making it all work right and proper and better than before even.\"\n\nHe takes a long draught from his drink.\n\n\"But here it's clean work.\" A small belch interrupts. \"-And maybe it's not always what them Heggies might consider strictly lawful, but it's done proper and polite. High-class, top credits. I could see Cydonia wanting the respect of a place like this, but he'd never get it. He's a back-corridor cutter, even if he's the king of 'em.\"",
+      "vi": "\"Cơ mà tôi biết ở đây họ cũng làm thứ na ná thế. Sống lâu hơn ấy mà. Nuôi cho ngài một cơ thể mới nếu cái cũ rệu rã rồi, làm mọi thứ vận hành trơn tru chuẩn chỉnh thậm chí còn ngon hơn trước.\"\n\nGã tu một hơi dài từ ly rượu.\n\n\"Nhưng ở đây làm ăn sạch sẽ.\" Một tiếng ợ nhỏ cắt ngang. \"-Mà có thể không phải lúc nào cũng hoàn toàn hợp pháp theo mắt bọn Heggie, nhưng làm ăn đàng hoàng lịch sự. Đẳng cấp cao, giá tính bằng Credits. Tôi hiểu vì sao Cydonia thèm khát sự tôn trọng của một nơi như thế này, nhưng lão chẳng bao giờ có được đâu. Lão chỉ là thằng đồ tể hẻm tối, dù có là vua của lũ chúng đi nữa.\""
+    },
+    "SD7SaskNomiosBarWrong": {
+      "en": "He raises his eyebrows.\n\n\"Careful with those words, $playerSirOrMadam. Mbaye-Gogol is ver' mindful of its reputation, you know. They want folks putting all their credits here, entrusting the cryosanctum with waking them up in a thousand cycles.\"\n\n\"And me? Speak not ill of the hand that pays, is what I say. Don't know nothing about anything going wrong, and ain't never happens so far as I know.\"\n\nHe eyes you. \"Not meaning any disrespect to yourself, mind.\"",
+      "vi": "Gã nhướng mày.\n\n\"Cẩn thận lời ăn tiếng nói đấy, $playerSirOrMadam. Mbaye-Gogol cực kỳ để tâm tới danh tiếng của họ đấy ngài biết không. Họ muốn thiên hạ đổ hết Credits vào đây, giao phó cho thánh điện đông lạnh đánh thức họ dậy sau một nghìn chu kỳ.\"\n\n\"Còn tôi? Đừng nói xấu bàn tay trả tiền cho mình, châm ngôn của tôi là thế. Tôi chẳng biết gì về chuyện gì hỏng bét cả, và theo tôi biết thì chưa từng xảy ra bao giờ.\"\n\nGã nhìn bạn. \"Không có ý bất kính với ngài đâu nhé.\""
+    },
+    "SD7SaskNomiosBarMeat": {
+      "en": "\"You know.\" He pats his chest. \"Them bits what goes in here. And, well, lots of other pieces too a spacer might lose. Just about anything squishy, really. And spacer or no, sooner or later there's always someone that's got some bit going bad that could use a better one, am I right?\"\n\n\"And here,\" he sweeps with his hand; Nomios. \"They've got the best supply in the Sector - on ice.\"\n\nHe looks at you, the idea suddenly dawning on him. \"That's not why you're here?\"",
+      "vi": "\"Ngài biết đấy.\" Gã vỗ ngực. \"Mấy thứ nằm trong này này. Và à, còn khối bộ phận khác mà dân vũ trụ dễ mất nữa. Gần như bất cứ thứ gì mềm nhũn ấy. Mà dù có phải dân vũ trụ hay không, sớm muộn cũng có kẻ hỏng mất một bộ phận nào đó và cần hàng tốt hơn thay thế, tôi nói đúng không?\"\n\n\"Và ở đây,\" gã khoát tay chỉ Nomios. \"Họ có nguồn cung ngon nhất Khu vực - ướp lạnh hẳn hoi.\"\n\nGã nhìn bạn, chợt nảy ra ý nghĩ. \"Không phải ngài tới đây vì chuyện đó à?\"",
+      "opts_en": [
+        "\"Not on this occasion, no.\"",
+        "\"No. I don't trade in... meat.\"",
+        "\"Oh, I am. I simply hadn't heard the term.\"",
+        "\"You're telling me they sell parts from the cryosleepers?\""
+      ],
+      "opts_vi": [
+        "\"Lần này thì không.\"",
+        "\"Không. Tôi không buôn... thịt.\"",
+        "\"Ồ, đúng là thế. Chỉ là tôi chưa nghe thuật ngữ đó bao giờ.\"",
+        "\"Anh đang bảo tôi họ bán nội tạng của những người đang ngủ đông sao?\""
+      ]
+    },
+    "SD7SaskNomiosBarMeatA": {
+      "en": "He gives you a curious look, then shrugs.",
+      "vi": "Gã nhìn bạn đầy tò mò, rồi nhún vai."
+    },
+    "SD7SaskNomiosBarMeatB": {
+      "en": "He gives you a curious look for a moment, then shrugs.",
+      "vi": "Gã nhìn bạn đầy tò mò một thoáng, rồi nhún vai."
+    },
+    "SD7SaskNomiosBarMeatC": {
+      "en": "He gives you a curious look for a moment, then shrugs.",
+      "vi": "Gã nhìn bạn đầy tò mò một thoáng, rồi nhún vai."
+    },
+    "SD7SaskNomiosBarMeatD": {
+      "en": "He clears is throat, loudly, as if the noise might go back two seconds in time and cover up your words.\n\n\"I didn't tell nothing,\" he takes a careful sip of his drink, still looking around warily.\n\n\"Anyway, it's all legitimate and agreed-to. Not lots of folks have all the credits it'd take to get a good sleep-package, so... put some of your useful bits into the deal and knock the price down. Buy what's like 'em back, or good-enough augments, when you're awoke. Maybe on credit, maybe some investment works out in ten, a hundred cycles.\"\n\nHe pulls a crunchy snack out of a microgravity-safe container and pops it in his mouth.\n\n\"Just business.\"",
+      "vi": "Gã hắng giọng thật lớn, cứ như âm thanh đó có thể quay ngược hai giây để át đi lời bạn vừa nói.\n\n\"Tôi chẳng kể gì hết nhé,\" gã thận trọng nhấp một ngụm rượu, vẫn dáo dác nhìn quanh đầy cảnh giác.\n\n\"Dù sao thì mọi thứ đều hợp pháp và có thỏa thuận cả. Chẳng nhiều người đủ Credits mua một gói ngủ đông xịn, nên... góp bớt vài bộ phận hữu dụng vào hợp đồng để giảm giá xuống. Lúc tỉnh dậy thì mua lại đồ tương đương, hay cấy ghép đủ dùng. Có khi trả góp, có khi khoản đầu tư nào đó sinh lời sau mười hay trăm chu kỳ.\"\n\nGã móc một miếng đồ ăn giòn từ hộp chống vi trọng lực rồi bỏ vào miệng.\n\n\"Chỉ là làm ăn thôi.\""
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "source": "data/campaign/rules/askoniaCrisis2.csv",
+    "mode": "polish_current",
+    "part": "askonia_128",
+    "count": 17
+  },
+  "items": {
+    "DiktatSuppliedMercHail": {
+      "en": "The comms fizzle and crack, then stabilize.\n\n\"Well well well, finally I meet Captain $PlayerName, the killer of Andrada's babies.\"\n\n$HeOrShe looks you up and down, or at least makes a pretty good show of looking like that's what $heOrShe is doing. \"Can't say I blame you much for doin' em in, but they'll be paying good - real good - to do you in.\"\n\n\"Figured I'd do the courtesy of telling you before I took my shot, is all. You ready, then?\"",
+      "vi": "Đường truyền xèo xèo lạo xạo rồi ổn định lại.\n\n\"Chà chà chà, cuối cùng cũng gặp được Thuyền trưởng $PlayerName, kẻ sát hại mấy đứa con của Andrada.\"\n\nNgười đó nhìn bạn từ đầu đến chân, hay ít nhất làm bộ rất giống đang làm vậy. \"Chẳng trách gì ngài vì đã xử chúng, nhưng họ trả hậu hĩnh lắm - cực kỳ hậu hĩnh - để xử ngài.\"\n\n\"Nghĩ bụng lịch sự báo cho ngài một tiếng trước khi ra tay thôi. Sẵn sàng chưa nào?\"",
+      "opts_en": [
+        "\"Sure, let's get this over with. I do appreciate the courtesy, though.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Chắc chắn rồi, làm cho xong đi. Dù sao cũng cảm ơn sự lịch sự này.\"",
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "DiktatSuppliedMercOptA": {
+      "en": "\"No trouble at all,\" $heOrShe says. \"Could do with more politeness. Doesn't cost a credit, and life in the Sector's harsh enough as-is.\"\n\n$HeOrShe trails off.\n\n\"Welp. Guess I'd usually say 'burn bright', but...\"\n\nThe merc shrugs.",
+      "vi": "\"Không có gì đâu,\" người đó nói. \"Cư xử lịch sự thêm chút cũng tốt mà. Chẳng tốn Credits nào, mà cuộc sống ở Sector này vốn đã đủ khắc nghiệt rồi.\"\n\nNgười đó bỏ lửng.\n\n\"Chà. Thường thì tôi sẽ chúc 'cháy sáng lên nhé', nhưng mà...\"\n\nTay lính đánh thuê nhún vai.",
+      "opts_en": [
+        "\"Say, my scans show some... unusual hulls in your fleet.\" ",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Này, máy quét của tôi thấy vài... thân tàu khá bất thường trong hạm đội của ngài.\"",
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons1": {
+      "en": "\"Oh, these old things?\" $HeOrShe laughs.\n\n\"I'm joking of course - well spotted! Give my regards to your sensors officer!\"\n\n$HeOrShe looks around, as if admiring $hisOrHer own ship. \"The Sindies gave us some of their goodies as a downpayment on the job. Some cutting-edge stuff. Not bad once you rip out some of their 'special modifications' and all the portraits of Andrada. Underneath? Not what you'd expect from a pack of AM-farmers who spend all day marching around and beating up Luddies.\"\n\n$HeOrShe snaps $hisOrHer fingers. \"And you know what?\"",
+      "vi": "\"Ồ, mấy món đồ cũ này à?\" Người đó bật cười.\n\n\"Tôi đùa đấy - mắt tinh thật! Cho tôi gửi lời khen sĩ quan cảm biến của ngài nhé!\"\n\nNgười đó nhìn quanh như đang chiêm ngưỡng chính con tàu của mình. \"Đám Sindria đưa cho chúng tôi ít đồ chơi của họ làm tiền đặt cọc cho phi vụ. Toàn hàng tối tân cả. Không tệ chút nào sau khi ngài tháo bỏ bớt mấy cái 'tinh chỉnh đặc biệt' của họ và toàn bộ ảnh chân dung Andrada. Bên dưới lớp vỏ đó hả? Chẳng giống thứ ngài sẽ kỳ vọng từ một đám nông dân khai thác phản vật chất suốt ngày chỉ biết diễu hành và đánh đập dân Luddic đâu.\"\n\nNgười đó búng tay cái tách. \"Và ngài biết gì không?\"",
+      "opts_en": [
+        "\"What?\""
+      ],
+      "opts_vi": [
+        "\"Gì cơ?\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons2": {
+      "en": "\"It all came together when my techs were reviewing the software integration with our fire control. I've got some good techs - great even. The trick with 'em is you gotta listen when they get all fidgety. Not so good at talking, usually, but when they know their stuff...\"\n\nThe merc sits back in $hisOrHer command seat, getting comfortable.\n\n\"Well, there's me getting off-track. Point is, the interfaces? All custom post-Collapse Tri-Tachyon!\"",
+      "vi": "\"Mọi thứ vỡ lẽ khi đám kỹ thuật viên của tôi kiểm tra phần mềm tích hợp với hệ thống điều khiển hỏa lực. Tôi có vài tay kỹ thuật viên giỏi lắm - thậm chí là xuất sắc. Bí quyết với đám đó là phải chịu khó lắng nghe mỗi khi họ bồn chồn. Thường thì ăn nói chẳng ra sao đâu, nhưng động tới chuyên môn của họ thì...\"\n\nTay lính đánh thuê ngả lưng vào ghế chỉ huy, ngồi cho thoải mái.\n\n\"À, tôi lại nói lan man rồi. Tóm lại là mấy cái giao diện đó? Toàn hàng Tri-Tachyon chế riêng hậu Sụp đổ cả đấy!\"",
+      "opts_en": [
+        "\"The AI-piloted, automated Remnants from the first AI war are a bit of a giveaway.\"",
+        "\"Tri-Tachyon? No!\""
+      ],
+      "opts_vi": [
+        "\"Mấy con tàu Remnant tự động do AI điều khiển từ cuộc chiến AI đầu tiên cũng khá lộ liễu rồi.\"",
+        "\"Tri-Tachyon á? Không thể nào!\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons3a": {
+      "en": "\"Yes!\" $HeOrShe exclaims, clapping $hisOrHer hands.\n\n\"Thick as thieves, it turns out! Sindies and Tachies!\"",
+      "vi": "\"Đúng thế!\" Người đó thốt lên, vỗ hai tay vào nhau.\n\n\"Hóa ra bọn chúng cấu kết chặt với nhau lắm! Đám Sindria với đám Tachy!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons3b": {
+      "en": "\"What!\" $HeOrShe exclaims, clapping a hand to the side of $hisOrHer head.\n\n\"I suppose those are a little obvious,\" $heOrShe admits. \"Should have thought of it first thing. Too much time in the fringe hunting strays, not enough having a fine drink with the likes of yourself.\"\n\n\"Anyway, thick as thieves, those Sindies and Tachies!\"",
+      "vi": "\"Cái gì!\" Người đó thốt lên, tự vỗ một tay lên bên đầu.\n\n\"Đoán là mấy con tàu đó hơi lộ thật,\" người đó thừa nhận. \"Đáng lẽ phải nghĩ tới chuyện đó đầu tiên mới phải. Dành nhiều thời gian quá ngoài vùng rìa đi săn tàu lạc, chẳng có đủ thời gian ngồi làm ly rượu ngon với những người như ngài.\"\n\n\"Dù sao thì, cấu kết chặt như sam, đám Sindria với đám Tachy ấy!\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons4": {
+      "en": "\"Anyway,\" $heOrShe says, some of the joy leaving $hisOrHer voice as it trails into silence.\n\n\"I suppose we ought to get on with it.\" $HeOrShe rests $hisOrHer chin on a hand.",
+      "vi": "\"Dù sao thì,\" người đó nói, chút vui vẻ trong giọng điệu phai dần rồi chìm vào im lặng.\n\n\"Chắc chúng ta nên bắt đầu thôi nhỉ.\" Người đó chống cằm lên một tay.",
+      "opts_en": [
+        "\"I suppose so.\"",
+        "\"I suppose. But...\""
+      ],
+      "opts_vi": [
+        "\"Tôi cũng nghĩ vậy.\"",
+        "\"Chắc vậy. Nhưng mà...\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons5a": {
+      "en": "\"Yeah. Well.\" \n\n$HeOrShe takes a long breath.\n\n\"Was a good chat. It'll be a shame when you're dead.\"",
+      "vi": "\"Ừ. Chà.\"\n\nNgười đó hít một hơi dài.\n\n\"Trò chuyện vui lắm. Tiếc thật khi ngài sắp chết.\"",
+      "opts_en": [
+        "\"Yeah. You too. I'll try to make it quick?\""
+      ],
+      "opts_vi": [
+        "\"Ừ. Ngài cũng vậy. Tôi sẽ cố làm cho nhanh gọn nhé?\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons5b": {
+      "en": "The merc perks up.\n\n\"Yes?\"",
+      "vi": "Tay lính đánh thuê sáng mắt lên.\n\n\"Sao cơ?\"",
+      "opts_en": [
+        "\"What if we... didn't.\""
+      ],
+      "opts_vi": [
+        "\"Thế nếu chúng ta... không đánh thì sao.\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons6a": {
+      "en": "\"I appreciate it,\" $heOrShe says.\n\n\"Well. Better you cut the comms, then.\"",
+      "vi": "\"Cảm kích lắm,\" người đó nói.\n\n\"Chà. Vậy tốt hơn là ngài ngắt liên lạc trước đi.\"",
+      "opts_en": [
+        "Cut the comm link",
+        "\"I suppose. But...\""
+      ],
+      "opts_vi": [
+        "Ngắt đường truyền liên lạc",
+        "\"Chắc vậy. Nhưng mà...\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons6b": {
+      "en": "The merc laughs, scandalized.\n\n\"Stars! I'd be in such trouble. Not just with the Sindies, but with the guild and the association, and... well, lots of folks.\"",
+      "vi": "Tay lính đánh thuê bật cười, làm vẻ sửng sốt.\n\n\"Lạy các vì sao! Tôi sẽ gặp rắc rối to đấy. Không chỉ với đám Sindria, mà còn với nghiệp đoàn, hiệp hội và... ừm, cả khối người nữa.\"",
+      "opts_en": [
+        "\"I don't see them here right now, do you?\""
+      ],
+      "opts_vi": [
+        "\"Tôi đâu có thấy bọn họ ở đây lúc này, ngài có thấy không?\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeapons7": {
+      "en": "\"No... no I don't,\" $heOrShe says with a grin.\n\n\"Let's make a deal. I won't tell 'em if you won't. And,\" $heOrShe points a finger-pistol, \"you make sure to treat your crew right so they don't tell either. Deal?\"",
+      "vi": "\"Không... không thấy thật,\" người đó nói với nụ cười toe toét.\n\n\"Thỏa thuận thế này đi. Tôi sẽ không nói với họ nếu ngài cũng không nói. Và,\" người đó chĩa ngón tay làm dáng khẩu súng, \"nhớ đãi ngộ thủy thủ đoàn của ngài cho tốt để họ cũng đừng hé răng nhé. Chốt chứ?\"",
+      "opts_en": [
+        "\"Deal.\""
+      ],
+      "opts_vi": [
+        "\"Chốt.\""
+      ]
+    },
+    "DiktatSuppliedMercOptWeaponsOut": {
+      "en": "The merc laughs again, then puts $hisOrHer hands together.\n\n\"Well, see you around then. Burn bright, captain!\"",
+      "vi": "Tay lính đánh thuê lại bật cười, rồi chắp hai tay lại.\n\n\"Chà, hẹn gặp lại sau nhé. Cháy sáng lên nhé, thuyền trưởng!\"",
+      "opts_en": [
+        "\"Burn bright.\""
+      ],
+      "opts_vi": [
+        "\"Cháy sáng lên nhé.\""
+      ]
+    },
+    "TTCompetingExecutiveHail": {
+      "en": "\"$PlayerName! I'm so pleased to have found you.\"\n\n$HeOrShe blinks rapidly, and judging from the corresponding lightshow on your tactical officer's console, $hisOrHer fleet's weapons are now armed and ready. \n\n\"Your meddling in Askonia is cutting into my profits,\" $heOrShe says flatly. \"My. Markets. My. Territory. My. Profits.\"\n\nFor all that $heOrShe personifies the dead-eyed heavily-augmented senior executive class of TriTachyon, $heOrShe has built up to a respectable rage.",
+      "vi": "\"$PlayerName! Tôi mừng quá vì đã tìm thấy ngươi.\"\n\nNgười đó chớp mắt liên hồi, và xét theo màn trình diễn ánh sáng tương ứng trên bảng điều khiển của sĩ quan chiến thuật bên bạn, vũ khí của hạm đội kia giờ đã nạp đạn và sẵn sàng.\n\n\"Sự can thiệp của ngươi vào Askonia đang cắt xén lợi nhuận của tôi,\" người đó nói đều đều. \"Thị trường. Của tôi. Lãnh địa. Của tôi. Lợi nhuận. Của tôi.\"\n\nDù là hiện thân điển hình của tầng lớp lãnh đạo cấp cao cấy ghép dày đặc với đôi mắt vô hồn ở Tri-Tachyon, người đó vẫn đang dồn nén một cơn thịnh nộ đáng nể.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "TTCompetingExecutiveHail2": {
+      "en": "\"I decided!\" $heOrShe shouts, \"I alone decided to solve my problem - you - directly! Because no one around me, no one, has the sense to comprehend when a direct solve is called for!\"\n\n\"And that, $PlayerName, is your death.\"",
+      "vi": "\"Tôi quyết định rồi!\" người đó gào lên, \"Một mình tôi quyết định tự tay xử lý vấn đề của mình - chính là ngươi - thẳng thừng không vòng vo! Vì chẳng ai quanh tôi, không một ai, đủ não để hiểu lúc nào phải ra đòn trực diện!\"\n\n\"Và đòn đó, $PlayerName, chính là cái chết của ngươi.\"",
+      "opts_en": [
+        "\"Perhaps we could negotiate. How many credits?\"",
+        "\"You might want to get your cybernetics checked.\"",
+        "Cut the comm link"
+      ],
+      "opts_vi": [
+        "\"Có lẽ chúng ta có thể thương lượng. Bao nhiêu Credits?\"",
+        "\"Có lẽ ngài nên đi kiểm tra lại đám cấy ghép điều khiển học của mình đi.\"",
+        "Ngắt đường truyền liên lạc"
+      ]
+    },
+    "TTCompetingExecutiveHail3a": {
+      "en": "With an eye-twitching look of hatred, the comms cut.",
+      "vi": "Với ánh nhìn căm hận đến giật cả mí mắt, đường truyền bị ngắt."
+    },
+    "TTCompetingExecutiveHail3b": {
+      "en": "With an eye-twitching look of hatred, the comms cut.",
+      "vi": "Với ánh nhìn căm hận đến giật cả mí mắt, đường truyền bị ngắt."
+    }
+  }
+}

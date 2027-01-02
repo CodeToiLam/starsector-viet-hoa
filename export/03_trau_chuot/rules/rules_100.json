@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "source": "data/campaign/rules.csv",
+    "mode": "polish_current",
+    "part": "rules_100",
+    "count": 23
+  },
+  "items": {
+    "gaAddOptionCommDir": {
+      "opts_en": [
+        "Open the comm directory"
+      ],
+      "opts_vi": [
+        "Mở danh bạ liên lạc"
+      ]
+    },
+    "gaAddOptionLeave": {
+      "opts_en": [
+        "Leave"
+      ],
+      "opts_vi": [
+        "Rời đi"
+      ]
+    },
+    "gaOpenCommDirSel": {
+      "en": "You connect to the academy's comm directory and browse the public and otherwise known listings.",
+      "vi": "Bạn kết nối với danh bạ liên lạc của học viện và lướt xem các mục công khai cùng những địa chỉ có sẵn."
+    },
+    "gaInfoDump": {
+      "en": "The agent launches into a polished spiel, \"The Academy was founded pre-collapse, a humble institution of research and higher education on the grand frontier of the Domain. The dual foci were practical matters in fields from applied terraforming to engineering sciences and more theoretical pursuits, including study of local astrophysics and xenobiology. The Collapse of course, changed everything, and in the following cycles... \"\n\nYour eyes wander over the people coming and going. Groups of energetic youth display earnest association with various subcultures by modifying their standard Academy uniforms- knockoff hivescum holo tags, ironic Luddic weave, Hegemony officer coats done up in off-code colors and patterns, ill-fitted spacer rigging. A few proper academicians in pale coats study their datapads or walk swiftly in small groups to meetings and lectures.",
+      "vi": "Nhân viên bắt đầu một bài giới thiệu trơn tru, \"Học viện được thành lập trước Collapse, vốn là một viện nghiên cứu và giáo dục đại học khiêm tốn nơi biên cương vĩ đại của Domain. Hai trọng tâm là các lĩnh vực thực tiễn từ cải tạo hành tinh ứng dụng đến khoa học kỹ thuật, cùng các nghiên cứu lý thuyết bao gồm vật lý thiên văn địa phương và sinh học ngoài hành tinh. Tất nhiên Collapse đã thay đổi tất cả, và trong những chu kỳ tiếp theo...\"\n\nÁnh mắt bạn đảo qua dòng người đi lại. Những nhóm thanh niên đầy năng lượng say sưa thể hiện chất riêng qua cách chế biến bộ đồng phục chuẩn của Học viện - thẻ holo giả kiểu dân ổ chuột, vải dệt Luddic mang tính châm biếm, áo khoác sĩ quan Hegemony nhuộm sai màu và họa tiết quy chuẩn, bộ dây đai thợ vũ trụ rộng thùng thình. Vài học giả đúng mực trong áo choàng màu nhạt cắm cúi đọc datapad hoặc rảo bước nhanh theo nhóm nhỏ đến các buổi họp và giảng đường."
+    },
+    "goToGA_barEvent": {
+      "en": "As you approach, he looks over and says \"Captain $playerName! Don't look so surprised, you've got a fascinating reputation to, shall we say, movers and shakers the Sector over.\" \n\nHe dismisses the other officers with a promise to join them in a moment, then catches your eye, \"Dilettantes. Compared to yourself, I mean. I trust you've heard of the academy's new provost?\"",
+      "vi": "Khi bạn tiến lại gần, ông ta ngoảnh sang và nói \"Thuyền trưởng $playerName! Đừng ngạc nhiên thế chứ, danh tiếng của anh hấp dẫn lắm đấy trong mắt giới, phải nói sao nhỉ, những nhân vật máu mặt trên khắp Sector.\"\n\nÔng ta tiễn mấy viên sĩ quan kia bằng lời hứa sẽ quay lại ngay, rồi nhìn thẳng vào mắt bạn, \"Toàn lũ tay mơ. Ý tôi là so với anh. Tôi tin là anh đã nghe về viện trưởng mới của học viện rồi chứ?\"",
+      "opts_en": [
+        "\"The new what?\"",
+        "\"Oh, the Galatia Academy has a new chief executive?\""
+      ],
+      "opts_vi": [
+        "\"Cái gì mới cơ?\"",
+        "\"Ồ, Galatia Academy có lãnh đạo mới à?\""
+      ]
+    },
+    "goToGA_barEvent1a": {
+      "en": "\"My apologies,\" he grins apologetically, \"We ivory-tower academics get so lost in our own world. Everything revolves around the next paper, the next conference.\"\n\nThe senior academician waves an arm to dismiss all of that.\n\n\"The new provost. After that embarrassing incident with Provost Kallichore, the Academy has come under new leadership - bold leadership. To the new provost, Anahita Baird!\" He raises his glass in a toast.\n\nYou discover that you're holding a glass of something as well.",
+      "vi": "\"Thứ lỗi cho tôi,\" ông ta cười gượng, \"Đám học giả tháp ngà chúng tôi cứ mải mê trong thế giới riêng. Mọi thứ đều xoay quanh bài báo tiếp theo, hội nghị tiếp theo.\"\n\nVị học giả cao niên phất tay như để gạt bỏ tất cả những chuyện đó.\n\n\"Viện trưởng mới đấy. Sau sự cố đáng xấu hổ với Viện trưởng Kallichore, Học viện đã bước sang một ban lãnh đạo mới - táo bạo hơn. Nâng ly chúc mừng viện trưởng mới, Anahita Baird!\" Ông ta giơ ly lên.\n\nBạn chợt nhận ra trên tay mình cũng đang cầm một ly rượu nào đó.",
+      "opts_en": [
+        "Raise a glass",
+        "Set it down on the bar"
+      ],
+      "opts_vi": [
+        "Nâng ly",
+        "Đặt ly xuống quầy bar"
+      ]
+    },
+    "goToGA_barEvent1b": {
+      "en": "\"Ah, I knew you were as intelligent as you look.\" He winks.\n\n\"Yes, the academy is renewing itself! After that embarrassing incident with Provost Kallichore, the Academy has come under new leadership- bold leadership. To the new provost, Anahita Baird!\" He raises his glass in a toast. You discover that you're holding a glass of something as well.",
+      "vi": "\"À, tôi biết ngay anh thông minh như vẻ ngoài mà.\" Ông ta nháy mắt.\n\n\"Phải, học viện đang tự làm mới mình! Sau sự cố đáng xấu hổ với Viện trưởng Kallichore, Học viện đã bước sang một ban lãnh đạo mới - táo bạo hơn. Nâng ly chúc mừng viện trưởng mới, Anahita Baird!\" Ông ta giơ ly lên. Bạn chợt nhận ra trên tay mình cũng đang cầm một ly rượu nào đó.",
+      "opts_en": [
+        "Raise a glass",
+        "Set it down on the bar"
+      ],
+      "opts_vi": [
+        "Nâng ly",
+        "Đặt ly xuống quầy bar"
+      ]
+    },
+    "goToGA_barEvent2a": {
+      "en": "You raise your glass, and the senior academician enthusiastically hits it with their own, then downs the drink.",
+      "vi": "Bạn nâng ly lên, và vị học giả cao niên hào hứng cuồng nhiệt chạm ly mình vào ly bạn, rồi uống cạn."
+    },
+    "goToGA_barEvent2b": {
+      "en": "You set the glass down, giving the academician a skeptical look. He shrugs, and downs his own drink without your accompaniment.",
+      "vi": "Bạn đặt ly xuống, nhìn vị học giả với ánh mắt hoài nghi. Ông ta nhún vai, tự mình uống cạn ly rượu không cần bạn cụng ly."
+    },
+    "goToGA_barEvent3": {
+      "en": "\"To fresh blood, my enemies slaughtered and their lands conquered. Isn't that right? I mean this in purely metaphorical terms, of course, but I daresay the Hegemony purge has cleared out the old guard and opened up some opportunities. Which brings me to you.\"\n\nA hand lands on your shoulder, somewhat intrusively.\n\n\"The new provost asked me to find someone like you, and now I've found you. Come to the Galatia Academy- in the Galatia system of course, but you don't need me to tell you that, ha-ha. Meet with Provost Baird.\"",
+      "vi": "\"Vì những dòng máu mới, kẻ thù của tôi bị tàn sát và đất đai của chúng bị chinh phục. Đúng không nhỉ? Tất nhiên tôi chỉ nói theo nghĩa bóng thôi, nhưng tôi dám chắc cuộc thanh trừng của Hegemony đã quét sạch lớp cũ và mở ra vài cơ hội. Điều đó đưa tôi đến với bạn.\"\n\nMột bàn tay đặt lên vai bạn, hơi thiếu ý tứ.\n\n\"Viện trưởng mới nhờ tôi tìm một người như bạn, và giờ tôi đã tìm thấy. Hãy đến Galatia Academy - trong hệ Galatia tất nhiên rồi, nhưng bạn đâu cần tôi nhắc chuyện đó, ha-ha. Hãy đến gặp Viện trưởng Baird.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "goToGA_barEvent4": {
+      "en": "His face turns serious for a moment, \"She has a vision for the future, captain. And in times as extraordinary as these, she might just realize it. Hear what she has to say. Keep an open mind.\"\n\nHis tone lightens again, and $heOrShe glances at the officers he was previously carousing with. \"Now if you would pardon me, I do believe that I owe a round for my new friends. I shall see you around the Galatia Academy soon, I'm sure.\"",
+      "vi": "Gương mặt ông ta chợt nghiêm lại trong giây lát, \"Bà ấy có tầm nhìn cho tương lai, thuyền trưởng ạ. Và trong thời buổi phi thường như thế này, có khi bà ấy lại hiện thực hóa được nó. Hãy nghe những gì bà ấy nói. Cứ giữ tinh thần cởi mở.\"\n\nGiọng ông ta lại trở nên nhẹ nhàng, liền liếc nhìn đám sĩ quan ông ta vừa nhậu nhẹt lúc nãy. \"Giờ thì nếu anh không phiền, tôi nghĩ mình còn nợ những người bạn mới một chầu. Chắc chắn tôi sẽ sớm gặp lại anh ở Galatia Academy.\"",
+      "opts_en": [
+        "Return to the bar"
+      ],
+      "opts_vi": [
+        "Quay lại quán bar"
+      ]
+    },
+    "gaRequestMeeting": {
+      "en": "The academy agent makes a quiet request through their personal comms then gives you a patient look.\n\n\"The new provost is very, very busy. New administration after the, um, recent unpleasantness, you know? This could take some time. Days, weeks sometimes. You might want to leave your comms ID with me and come back in-\"\n\nThe comms unit chimes softly.\n\n\"Yes? ... Really? I mean, yes, we’ll come up immediately.\" The agent turns to you, \"Provost Baird will see you. Right now. Please follow me, captain.\"",
+      "vi": "Nhân viên học viện khẽ gửi yêu cầu qua thiết bị liên lạc cá nhân rồi nhìn bạn với vẻ kiên nhẫn.\n\n\"Viện trưởng mới rất, rất bận. Ban lãnh đạo mới sau, ừm, những chuyện khó chịu gần đây mà, anh biết đấy? Có thể mất khá lâu. Vài ngày, đôi khi vài tuần. Anh nên để lại mã liên lạc cho tôi rồi quay lại sau-\"\n\nThiết bị liên lạc ngân lên khẽ khàng.\n\n\"Vâng? ... Thật à? Ý tôi là, vâng, chúng tôi sẽ lên ngay.\" Nhân viên quay sang bạn, \"Viện trưởng Baird sẽ gặp ngài. Ngay bây giờ. Xin mời đi theo tôi, thuyền trưởng.\"",
+      "opts_en": [
+        "Follow the junior academy agent"
+      ],
+      "opts_vi": [
+        "Đi theo nhân viên cấp thấp"
+      ]
+    },
+    "gaRequestMeeting1": {
+      "en": "You are led through a discreet secure-access door to a series of passages that bypass the public concourses. A travel-lift activates at the academy agent’s presence and you step inside at the agent's encouraging nod.\n\nThe lift pod is wrapped by diamond-matrix through which you can see the canyon-like sweep of plazas pass by, filled with crowds of students, academics, and technicians. Raising your gaze, you see that the pod is approaching a tiered substructure which seems to hang over the curve of the station interior. The pod slows and you shuffle to adjust to the local grav-effect field gradient.\n\nYou must be near the core of Galatia Station.",
+      "vi": "Bạn được dẫn qua một cánh cửa an ninh kín đáo vào loạt hành lang tắt qua các đại sảnh công cộng. Một thang máy di chuyển tự kích hoạt khi nhân viên học viện tới gần, và bạn bước vào theo cái gật đầu khích lệ của người đó.\n\nKhoang thang máy được bọc lớp ma trận kim cương, nhìn xuyên ra những quảng trường sâu hun hút như hẻm núi trôi qua, đông nghịt sinh viên, học giả và kỹ thuật viên. Ngước lên, bạn thấy khoang thang đang tiến về một cụm kiến trúc phân tầng như treo lơ lửng trên vòm cong bên trong trạm. Khoang thang giảm tốc và bạn khẽ điều chỉnh bước chân để thích nghi với gradient trường trọng lực cục bộ.\n\nChắc hẳn bạn đang ở gần lõi của Galatia Station.",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRequestMeeting2": {
+      "en": "A guard wearing a mirrored faceplate dismisses the junior agent and ushers you to an antechamber filled with small groups waiting to meet with the provost. They have perfect hair and perfect skin unmarred by the radiation and burns that mark a spacer. Those cybernetics you can spot are consciously stylish adornments rather than crude augments. Many have brought their young progeny with them. The stench of wealth and influence is palpable.\n\nHeads turn as you are led past all of them toward a set of large doors inlaid with wood from what looks like real trees. You feel their glares on you like point defense fire on heavy armor.",
+      "vi": "Một lính gác đeo mặt nạ tráng gương cho nhân viên cấp thấp lui ra và mời bạn vào phòng chờ chật ních những nhóm nhỏ đang đợi gặp viện trưởng. Họ có mái tóc hoàn hảo và làn da mịn màng không hề mang vết bức xạ hay bỏng nhiệt đặc trưng của dân vũ trụ. Những bộ phận điều khiển sinh học mà bạn thoáng thấy đều là đồ trang sức thời trang có chủ đích chứ không phải cấy ghép thô sơ. Nhiều người còn dắt theo con cái nhỏ tuổi. Mùi của cải và quyền thế nồng nặc đến mức gần như chạm vào được.\n\nNhiều cái đầu quay lại khi bạn được dẫn thẳng qua tất cả họ, tiến tới đôi cánh cửa lớn khảm loại gỗ trông như gỗ cây thật. Bạn cảm nhận ánh mắt gằm ghè của họ ghim vào mình như hỏa lực PD bắn vào lớp giáp nặng.",
+      "opts_en": [
+        "Play it cool. Eyes forward.",
+        "Smile and wink at them. You're special and know it."
+      ],
+      "opts_vi": [
+        "Giữ bình tĩnh. Nhìn thẳng phía trước.",
+        "Mỉm cười nháy mắt với họ. Mình đặc biệt và mình biết điều đó."
+      ]
+    },
+    "gaRequestMeeting3": {
+      "en": "You enter the office and the doors close silently behind you. Provost Anahita Baird turns to acknowledge your entrance while concluding a call via her desk tablet. \n\nAncient wooden shelves for real, paper books gleam darkly in subdued light emanating tastefully from nowhere. The shelves are only half-stocked from crates scattered around the office. A brass orrery of the Galatia system adorns a plinth in the midst of a seating cluster. Parchments mounted behind the provost’s desk display intimidating intellectual rankings, their seals of authenticity glowing softly.\n\n\"I apologize for the mess,\" she says, having noted your examination. \"I've only just moved office.\"",
+      "vi": "Bạn bước vào văn phòng và cánh cửa khẽ khép lại sau lưng không một tiếng động. Viện trưởng Anahita Baird quay lại ghi nhận sự có mặt của bạn trong khi kết thúc cuộc gọi qua máy tính bảng trên bàn.\n\nNhững kệ sách bằng gỗ cổ xưa dành cho sách giấy thật ánh lên sắc tối dưới thứ ánh sáng dịu nhẹ tỏa ra tinh tế từ đâu đó. Các kệ mới chất đầy được một nửa từ những thùng hàng còn nằm rải rác quanh phòng. Một mô hình hệ Galatia bằng đồng thau đặt trên bệ giữa cụm ghế ngồi. Những bản giấy da treo sau bàn viện trưởng hiển thị bảng xếp hạng học thuật đầy uy lực, các con dấu chứng thực phát sáng dịu dịu.\n\n\"Tôi xin lỗi vì sự bừa bộn này,\" bà nói sau khi nhận thấy bạn đang quan sát. \"Tôi mới chuyển văn phòng thôi.\"",
+      "opts_en": [
+        "Continue"
+      ],
+      "opts_vi": [
+        "Tiếp tục"
+      ]
+    },
+    "gaRequestMeeting4noTutorial": {
+      "en": "Before you speak she raises a hand.\n\n\"You're not here to set up a donation. Why then? Because it is very much in my interest to know about the up-and-coming mercenary captain who is capable of reversing the unfortunate situation created by my ambitious but incautious predecessor.\"\n\nA pause.\n\n\"This institution is not devoted to purely theoretical work,\" she forms a cradle with her hands, as if to hold an idea as she explains it, \"For what use is knowledge if it does not give us the power, and wisdom, to change the world for the better?\"\n\nShe leaves the question hanging in the air for a moment.",
+      "vi": "Chưa kịp để bạn mở lời, bà đã giơ tay lên.\n\n\"Anh đến đây không phải để lập quỹ tài trợ. Vậy thì vì sao? Vì tôi rất quan tâm đến vị thuyền trưởng lính đánh thuê đang lên, người có khả năng đảo ngược tình thế đáng tiếc do người tiền nhiệm tham vọng nhưng bất cẩn của tôi gây ra.\"\n\nMột khoảng lặng.\n\n\"Cơ sở này không dành riêng cho nghiên cứu lý thuyết thuần túy,\" bà khum hai bàn tay như đang nâng niu một ý tưởng để giải thích, \"Tri thức còn có ích gì nếu nó không trao cho chúng ta sức mạnh, và sự minh triết, để thay đổi thế giới tốt đẹp hơn?\"\n\nBà để câu hỏi treo lơ lửng trong không khí một lúc."
+    },
+    "gaRequestMeeting4": {
+      "en": "Before you speak she raises a hand.\n\n\"You're not here to set up a donation. Why then? Because it is very much in my interest to know about the up-and-coming mercenary captain who corrected the unfortunate situation created by my ambitious but incautious predecessor.\"\n\nA pause.\n\n\"This institution is not devoted to purely theoretical work,\" she forms a cradle with her hands, as if to hold an idea as she explains it, \"For what use is knowledge if it does not give us the power, and wisdom, to change the world for the better?\"\n\nShe leaves the question hanging in the air for a moment.",
+      "vi": "Chưa kịp để bạn mở lời, bà đã giơ tay lên.\n\n\"Anh đến đây không phải để lập quỹ tài trợ. Vậy thì vì sao? Vì tôi rất quan tâm đến vị thuyền trưởng lính đánh thuê đang lên, người đã khắc phục tình thế đáng tiếc do người tiền nhiệm tham vọng nhưng bất cẩn của tôi gây ra.\"\n\nMột khoảng lặng.\n\n\"Cơ sở này không dành riêng cho nghiên cứu lý thuyết thuần túy,\" bà khum hai bàn tay như đang nâng niu một ý tưởng để giải thích, \"Tri thức còn có ích gì nếu nó không trao cho chúng ta sức mạnh, và sự minh triết, để thay đổi thế giới tốt đẹp hơn?\"\n\nBà để câu hỏi treo lơ lửng trong không khí một lúc."
+    },
+    "gaRequestMeeting4opts": {
+      "opts_en": [
+        "\"Knowledge is good for its own sake.\"",
+        "\"Knowledge uplifts the human spirit.\"",
+        "\"Knowledge can also be very profitable.\"",
+        "\"Knowledge brings us closer to the Creator.\"",
+        "\"Knowledge is power.\"",
+        "Say nothing"
+      ],
+      "opts_vi": [
+        "\"Tri thức tự thân nó đã là điều tốt đẹp.\"",
+        "\"Tri thức nâng tầm tinh thần con người.\"",
+        "\"Tri thức cũng có thể sinh lời rất lớn.\"",
+        "\"Tri thức đưa chúng ta đến gần hơn với Đấng Tạo Hóa.\"",
+        "\"Tri thức là sức mạnh.\"",
+        "Không nói gì"
+      ]
+    },
+    "gaRequestMeeting4a": {
+      "en": "Provost Baird cuts you off as you begin to speak, \"The question was rhetorical, captain.\"",
+      "vi": "Viện trưởng Baird cắt ngang khi bạn vừa mở lời, \"Đó là câu hỏi tu từ thôi, thuyền trưởng.\""
+    },
+    "gaRequestMeeting5": {
+      "en": "She brings her hands apart. \"The Galatia Academy could make use of someone like you. Someone capable, discreet,\" and here she pauses, a tactic for emphasis she appears to employ often,  \"And very well paid. I do not wish to make the same mistake as my predecessor. If one wants work done properly, appropriate incentive must be provided.\" \n\nShe leans back and looks to you, done speaking. For real, this time. Probably.",
+      "vi": "Bà tách hai bàn tay ra. \"Galatia Academy có thể dùng đến một người như anh. Một người có năng lực, kín tiếng,\" và đến đây bà ngừng lại, một thủ thuật nhấn mạnh mà bà có vẻ rất hay dùng, \"Và được trả công rất hậu. Tôi không muốn lặp lại sai lầm của người tiền nhiệm. Muốn công việc xong xuôi ra trò, phải có đãi ngộ tương xứng.\"\n\nBà ngả lưng ra ghế và nhìn bạn, nói xong rồi. Lần này là thật. Chắc thế."
+    },
+    "gaRequestMeeting5a": {
+      "opts_en": [
+        "\"I'm interested. What do you need done?\" (accept)",
+        "\"Thanks, but I have other priorities right now.\" (decline)"
+      ],
+      "opts_vi": [
+        "\"Tôi có hứng thú. Bà cần làm gì?\" (chấp nhận)",
+        "\"Cảm ơn, nhưng hiện tại tôi có ưu tiên khác.\" (từ chối)"
+      ]
+    },
+    "gaRequestMeeting5b": {
+      "opts_en": [
+        "\"Actually, I really did want to create a scholarship.\""
+      ],
+      "opts_vi": [
+        "\"Thật ra, tôi thực sự muốn lập một quỹ học bổng.\""
+      ]
+    },
+    "gaRequestMeeting5c": {
+      "opts_en": [
+        "Ask about the stipend you're receiving"
+      ],
+      "opts_vi": [
+        "Hỏi về khoản trợ cấp bạn đang nhận"
+      ]
+    }
+  }
+}
